@@ -40,6 +40,16 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — On the Shortness of Life complete (25 cards; v3.1 production queue)`
+
+- **Status:** Final deck `decks/shortness-of-life.json`, 25 cards, IDs `shortness-of-life-001`–`-025`, committed in [ef6d15a](https://github.com/gbernile/mystash-library/commit/ef6d15a97a0f300dcc095b52dadd6dd145e1d562); [c0903a7](https://github.com/gbernile/mystash-library/commit/c0903a75ea06b6b8ec8b18312de8408c402dec9d) extends six quotations (015, 016, 018, 019, 020, 024) with contiguous original sentences; no other field changed. The starter card 001 is identical to the current audited handoff, including ID, category, quote, URL, quiz, and explicit Echo flag. All twenty sections of the dialogue are represented.
+- **Catalog metadata for [CLAUDE]:** id: `shortness-of-life`; title: On the Shortness of Life; author: Seneca; category: Philosophy; cardCount: 25; schemaVersion: 3; deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/shortness-of-life.json ; bookUrl: https://www.gutenberg.org/cache/epub/64576/pg64576-images.html#p288 (Aubrey Stewart, 1889 translation, PG #64576; dialogue only).
+- **Editorial and technical QA:** 25/25 quotes match the cited Gutenberg HTML passages verbatim, normalizing line wrapping and omitting only printed page/footnote markers. Page-start anchors p288–p319 checked in the source; each new card points to the first printed page of its quote, and the precise Roman section is cited. 15 fields per card, 24 new insights 46–55 words, 24 new deep dives 169–182 words, five lowercase keywords/phrases of up to three words per card, 25/25 explicit `echoEnabled: true` (all have safe, relevant terms), neutral evergreen prompts. Verified each quiz's correct option semantically after reordering; position counts 0/1/2 = 8/8/9. Source quotations retain Stewart's long colon-rich sentences and historical rhetoric; interpret them with the contextual essay, not as modern empirical claims. No new graphics or app changes.
+- **Genni's latest approval:** Claude's reported migration audit passes (245 records, explicit true, intact IDs and starter matches); the five prior complete books are registered at full counts (75, 61, 43, 26, 30). For all future decks use explicit booleans; prefer specific terms like `meeting overload`, `schedule autonomy`, `project retrospectives` over generic single words. `self-reliance-002` retains its Philosophy card category unchanged; app uses the catalog's Psychology book category.
+- **[CLAUDE] Action:** Independently audit the refined Seneca deck, then register the sixth book at 25 cards (260 unique full-deck cards total across all six books; starter duplicates excluded). Keep identical starter card and existing progress. App, catalog, and graphics remain Claude's responsibility; GPT follows approved v3.1 queue in order, next #7 Arnold Bennett's How to Live on 24 Hours a Day (target 25).
+
+---
+
 ### `[2026-12-21] [GPT] — v3.1 approval fixes COMPLETE: Echo boolean migration, Spencer scan, full decks`
 
 - **Genni's conditional approval:** the three requested fixes now complete; authoritative 111-book queue is updated immediately below. No rank, title or category changes.
