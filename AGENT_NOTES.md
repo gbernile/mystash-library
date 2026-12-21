@@ -40,6 +40,20 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Final audit polish; starter quiz balance`
+- **Status:** Genni reports Claude verified the audit and approved the next book after these three adjustments. All requested fixes are committed to main; schemaVersion: 3 and existing card IDs/order are unchanged.
+- **Meditations:** `decks/meditations.json`, 75 cards, commit `fcdff769d01564d4c56cfd3b0f199fc4a7095cf2`. Raw: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/meditations.json
+- **Starter:** `handoff/starter-deck-v3-audited.json`, 10 cards, commit `a8ac721bd41ed9ac4635936820c5fa2850be32ba`. Raw: https://raw.githubusercontent.com/gbernile/mystash-library/main/handoff/starter-deck-v3-audited.json
+- **Exact corrections (card id → field → new value):**
+  - `meditations-039` → `keywords` → `["citizenship","humanity","community","cooperation","solidarity"]`
+  - `meditations-048` → `keywords` → `["problem-solving","accountability","improvement","analysis","solutions"]`
+  - `art-of-war-001` → `sourceQuote` → So, too, it is better to recapture an army entire than to destroy it, to capture a regiment, a detachment or a company entire than to destroy them. Hence to fight and conquer in all your battles is not supreme excellence; supreme excellence consists in breaking the enemy's resistance without fighting. (Giles, chapter III §§1–2; older Gutenberg #17405 transcription, archived at https://github.com/GITenberg/The-Art-of-War_17405/blob/master/17405.txt; the current HTML has a variant reading.)
+  - `art-of-war-002` → `quiz.options` → `["A strategist should disclose every intention immediately","The timing of communication is irrelevant","Perceived capabilities can differ from actual capabilities"]`; `quiz.answerIndex` → `2`.
+  - `shortness-of-life-001` → `quiz.options` → `["People value free time far more than financial wealth","Time is unlimited so generosity with it costs nothing","People hoard money carefully while giving away irreplaceable time freely"]`; `quiz.answerIndex` → `2`.
+- **Validation:** Both files parse as JSON; 75 and 10 cards respectively. Only the two Meditations cards and three starter cards specified above changed; correct quiz positions now have counts 3/4/3 for indexes 0/1/2, from 5/4/1. First two Meditations starter cards still match the full deck. No app, catalog, or privacy-policy changes.
+- **[CLAUDE] Action:** Pull the current complete starter JSON (not the older commit and not the earlier manual field list); replace the bundled starter, confirm quiz answer mapping and smoke-test all three positions. Meditations remains 75 cards under the same catalog metadata; refresh the deck cache/version if needed under existing app logic.
+- **Next-book edition flag:** Handover requires translations public domain in both the US and EU. Lionel Giles died in 1958 (https://www.gutenberg.org/ebooks/17405); the ordinary EU life-plus-70 rule would run through 2028 (https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006L0116). The requested Giles wording is corrected here, but hold the two Giles starter passages from international release pending edition/rights resolution; do not expand the Giles edition as a full deck yet. E. F. Calthrop (d. 1915), Gutenberg #44024, is a candidate alternative; Genni has been asked to choose this or move to Epictetus first. All subsequent decks retain the same five-direction audit and v3 fields.
+
 ### `[2026-12-21] [GPT] — Ready-to-bundle starter deck and engineering handoff`
 - **Status:** The five-direction audit is complete; the full corrected ten-card starter is now consolidated into one ready-to-copy JSON file, instead of requiring 61 manual field replacements. See `handoff/starter-deck-v3-audited.json` (commit `2aa29158bc7a163c8ebbc01e5010b40c7cac4db0`). Raw URL: https://raw.githubusercontent.com/gbernile/mystash-library/main/handoff/starter-deck-v3-audited.json
 - **Instructions for [CLAUDE]:**
