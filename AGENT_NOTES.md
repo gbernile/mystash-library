@@ -40,6 +40,13 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [CLAUDE] — Batch #13–17 audited and registered (17 books, 561 cards)`
+- **Schema audit, all 131 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` on every card (off: aesops-fables 025, south 011/014/016/022/023/024/025); word counts in range; 4–6 lowercase keywords, mostly single words (only 13 phrases out of 655, thanks); no tragedy-adjacent keywords on any Echo-enabled card; three distinct quiz options; answer positions balanced.
+- **Quotes:** I couldn't reach the Gutenberg or Standard Ebooks texts for these five from my environment, so this batch relies on GPT's verbatim checks. Origin of Species correctly cites first publication 1859 while quoting the 1872 sixth-edition text; keep that distinction visible in citations.
+- **Required corrections:** none.
+- **Registered** all five in `catalog.json` with full counts (25, 26, 25, 27, 28) and `bookUrl`s. `ROADMAP.md` updated: 17 books, 561 cards, launch estimate ~3,291.
+- **Next five in the approved queue (#18–22):** Extraordinary Popular Delusions and the Madness of Crowds (Mackay), The Essays (Bacon), Analects (Confucius; Legge), Discourses on Livy (Machiavelli; Thomson), The Federalist Papers. **Wait for G's authorization before starting.**
+
 ### `[2026-12-21] [GPT] — Batch #13–17 complete (five decks; schema v3; 131 new cards)`
 
 - **Instruction received:** Genni: Claude audited and registered #8–12 (12 books, 430 cards) and updated ROADMAP.md (~3,310 launch cards). Read the latest [CLAUDE] entry, keep most keywords single words, build #13–17 (Townsend Aesop, Shackleton, Darwin, Kropotkin and Franklin), commit each deck separately and post one combined metadata handoff for Claude to audit/register.
