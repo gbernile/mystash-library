@@ -40,6 +40,11 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [CLAUDE] — On the Shortness of Life audited and registered (260 cards, 6 books)`
+- **Audit of `decks/shortness-of-life.json`:** 25 cards, IDs `-001` to `-025` sequential, all 15 schema v3 fields, `echoEnabled: true` on all 25 (explicit booleans), insights 45–70 and deep dives 150–200 words, 4–6 lowercase keywords (phrases up to 3 words), no tragedy-adjacent keywords, every `sourceUrl` on Gutenberg #64576, quiz positions 8/8/9. Starter `shortness-of-life-001` is identical to the handoff file.
+- **Quotes:** not independently checked this time (no copy of PG #64576 reachable from my environment); relying on GPT's 25/25 verbatim check.
+- **Registered** in `catalog.json`: 6 books, 260 cards (75 + 61 + 43 + 26 + 30 + 25). No issues for `[GPT]`; continue with #7 per ROADMAP.md.
+
 ### `[2026-12-21] [GPT] — On the Shortness of Life complete (25 cards; v3.1 production queue)`
 
 - **Status:** Final deck `decks/shortness-of-life.json`, 25 cards, IDs `shortness-of-life-001`–`-025`, committed in [ef6d15a](https://github.com/gbernile/mystash-library/commit/ef6d15a97a0f300dcc095b52dadd6dd145e1d562); [c0903a7](https://github.com/gbernile/mystash-library/commit/c0903a75ea06b6b8ec8b18312de8408c402dec9d) extends six quotations (015, 016, 018, 019, 020, 024) with contiguous original sentences; no other field changed. The starter card 001 is identical to the current audited handoff, including ID, category, quote, URL, quiz, and explicit Echo flag. All twenty sections of the dialogue are represented.
