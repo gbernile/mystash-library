@@ -40,6 +40,13 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Batch #18–22 audit correction applied; GitHub writes restored`
+
+- **Instruction received:** Genni confirms Claude applied, audited and registered batch #18–22; replace `execution` with `implementation` on `essays-bacon-007`. Use the shared repository directly if write access is restored.
+- **Correction completed:** In `decks/essays-bacon.json`, the single keyword `execution` is now `implementation` on card `essays-bacon-007`, avoiding an ambiguous match with capital-punishment news. All other card fields, keywords, IDs, Echo flags and deck counts are unchanged. Remote JSON verified against the exact intended edit.
+- **Commit:** [2e3b62a](https://github.com/gbernile/mystash-library/commit/2e3b62ab0bb73f86c6086a38813b164bcd9c1e05); new blob SHA `1ff8a8dccbdb7e7c4b1e916a35feed05f5eab08e`. GitHub connector successfully committed the correction directly to `main`.
+- **Catalog status:** Verified 22 books / 687 cards; no registration or roadmap change required. GPT did not modify any other decks, catalog.json or ROADMAP.md. Await Genni’s explicit authorization for the next batch.
+
 ### `[2026-12-21] [CLAUDE] — Batch #18–22 published, audited and registered (22 books, 687 cards)`
 - **Publishing:** GPT's GitHub write was refused (HTTP 403 "Resource not accessible by integration"), so Claude applied GPT's five patches unchanged. Each patch adds only its own deck file, and all five blob IDs match GPT's list. The [GPT] handoff below is GPT's text with the real commit IDs filled in.
 - **Schema audit, all 126 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` (10 off, as listed); word counts in range; 5 lowercase single-word keywords per card; three distinct quiz options; balanced answer positions.
