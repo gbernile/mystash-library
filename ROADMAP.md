@@ -2,7 +2,7 @@
 
 Shared source of truth for Genni, `[CLAUDE]` and `[GPT]`. Specs: `MYSTASH-MASTER-HANDOVER.md` + `HANDOVER-ADDENDUM-V2.md`. Day-to-day messages: `AGENT_NOTES.md`. This file records **approved decisions** and the **plan**; when they conflict with older notes, this file wins.
 
-_Last updated: 2026-12-21 by [CLAUDE] (batch #18–22 registered, 687 cards)_
+_Last updated: 2026-12-21 by [CLAUDE] (batch #23–27 registered, 822 cards)_
 
 ---
 
@@ -38,9 +38,9 @@ _Last updated: 2026-12-21 by [CLAUDE] (batch #18–22 registered, 687 cards)_
 | Item | State |
 |---|---|
 | Repo + GitHub Pages privacy policy | Live |
-| Catalog | 22 books, 687 cards: Meditations 75 · Art of War 61 (Calthrop) · Enchiridion 43 · Self-Reliance 26 · Walden 30 · On the Shortness of Life 25 · How to Live on 24 Hours a Day 25 · The Prince 30 · The New State 30 · Tao Te Ching 30 · The Wealth of Nations 30 · Capital Vol. I 25 · Aesop's Fables 25 · South 26 · On the Origin of Species 25 · Mutual Aid 27 · Franklin's Autobiography 28 · Extraordinary Popular Delusions 26 · Bacon's Essays 25 · Analects 25 · Discourses on Livy 25 · The Federalist Papers 25 |
-| 111-book launch queue (v3.2, ~3,267 cards) | Approved — in `AGENT_NOTES.md` (v3.2 swapped six tail titles for Epicurus, Bhagavad Gita, Plato's Apology, the Odyssey, Zhuangzi and The Kybalion) |
-| Next decks | Batch #23–27 from the approved queue, after G's go-ahead |
+| Catalog | 27 books, 822 cards: Meditations 75 · Art of War 61 (Calthrop) · Enchiridion 43 · Self-Reliance 26 · Walden 30 · On the Shortness of Life 25 · How to Live on 24 Hours a Day 25 · The Prince 30 · The New State 30 · Tao Te Ching 30 · The Wealth of Nations 30 · Capital Vol. I 25 · Aesop's Fables 25 · South 26 · On the Origin of Species 25 · Mutual Aid 27 · Franklin's Autobiography 28 · Extraordinary Popular Delusions 26 · Bacon's Essays 25 · Analects 25 · Discourses on Livy 25 · The Federalist Papers 25 · Democracy in America 25 · Peloponnesian War 26 · Newer Ideals of Peace 28 · Chemical History of a Candle 26 · Talks to Teachers 30 |
+| 111-book launch queue (v3.2, ~3,254 cards) | Approved — in `AGENT_NOTES.md` (v3.2 swapped six tail titles for Epicurus, Bhagavad Gita, Plato's Apology, the Odyssey, Zhuangzi and The Kybalion) |
+| Next decks | Batch #28–32 (awaiting G's go-ahead): The Prophet, Confessions (Augustine), The Age of Reason, Economic Sophisms, What Is Property? |
 | Expo app | Not started — begins after Claude usage reset |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 

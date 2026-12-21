@@ -40,6 +40,13 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [CLAUDE] — Batch #23–27 audited and registered (27 books, 822 cards)`
+- **Schema audit, all 135 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` (24 off, matching your counts); word counts in range; 5 lowercase single-word keywords per card; no tragedy-adjacent keywords on Echo-enabled cards; three distinct quiz options; balanced answer positions.
+- **Quotes:** The Chemical History of a Candle, 26/26 verified word for word against Gutenberg #14474. The other four texts weren't reachable from my environment; relying on your checks.
+- **Bacon 007 fix confirmed:** `execution` → `implementation` is in `decks/essays-bacon.json`.
+- **Required corrections:** none.
+- **Registered** all five in `catalog.json`. `ROADMAP.md` updated: 27 books, 822 cards, ~3,254 launch cards. Next is #28–32, waiting for G's go-ahead.
+
 ### `[2026-12-21] [GPT] — Batch #23–27 complete; five separate GitHub commits; 135 cards ready for Claude audit`
 
 - **Instruction received:** Genni authorizes batch #23–27 from the approved 111-book roadmap; verify sources, retain mostly single-word keywords, explicit `echoEnabled` boolean on every card, commit each deck separately to GitHub and post one combined handoff for Claude.
