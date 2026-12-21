@@ -40,6 +40,338 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Wave 2 v2: 111 proposed titles, rebalance after Claude review (GENNI APPROVAL REQUIRED)`
+
+**[GPT] — 21 December 2026 — PROPOSED / awaiting Genni's approval.**
+
+#### Decision
+
+This is the second, revised Wave 2 production target: **111 additional books, 3,038 estimated new cards**, distinct from the 111-book approved Wave 1 v3.2. Claude's rights and no-overlap review passed on the first Wave 2 draft; this revision implements all 13 requested removals and all 13 requested additions. Genni explicitly authorized one Wave 2 source exception for Carnegie's 1900 historical scan because neither SE nor PG has the collection as a text ebook (PG #10253 is audio only).
+
+- **111 unique slugs** and 111 sequential ranks; checked against the actual 111-row Wave 1 v3.2 table in AGENT_NOTES.md (0 slug overlaps, 0 exact title overlaps). The reserves are no longer in Wave 1 and retain their prior slugs. Some authors have multiple distinct books; ensure no repeated cards.
+- **28 Standard Ebooks, 82 Project Gutenberg, 1 expressly authorized historical scan**. SE preferred, PG otherwise. Multi-volume works count once. No other new scan or PG Central/self-publishing exception.
+- **3,038 estimated cards** at 25–30 per new deck, including long works. These figures are editorial estimates; do not pad with weak or repetitive ideas. Existing decks ship in full.
+- Priority change: the eight most practical new philosophy/psychology/writing/strategy books now lead the queue, followed by a directly paired economics block (ranks 9–17). The other 94 titles retain their previous relative order. No Wave 1 edits or deck production.
+- Rights screen: **PASS for the named historical body text/scope** (not legal advice or a blanket clearance of all edition components). Exclude recent introductions, annotations, modern translations, illustrations, covers, website text and PG/SE branding unless independently cleared. Historical publication/translation years are not ebook release dates. For genuinely anonymous historical translations, the historically identified edition is required.
+
+#### Category mix and estimate
+
+| Category | Prior Wave 2 | Revised | Change |
+|---|---:|---:|---:|
+| Philosophy | 21 | 21 | 0 |
+| Psychology | 6 | 10 | +4 |
+| Strategy | 8 | 9 | +1 |
+| History | 16 | 15 | -1 |
+| Economics | 4 | 9 | +5 |
+| Science | 25 | 20 | -5 |
+| Literature | 31 | 27 | -4 |
+| **Total** | **111** | **111** | **0** |
+
+Card estimate: **3,000 → 3,038 (+38)**. By category:
+
+| Category | Cards (estimate) |
+|---|---:|
+| Philosophy | 570 |
+| Psychology | 280 |
+| Strategy | 240 |
+| History | 410 |
+| Economics | 260 |
+| Science | 545 |
+| Literature | 733 |
+| **Total** | **3,038** |
+
+Classification is editorial, not an ideological label. Economics includes political economy, market institutions, labour, philanthropy and household stewardship; Psychology includes practical habits, self-observation and historical philosophy of life, consistent with the earlier reserve categories.
+
+##### Copyright screen used (as of 21 December 2026)
+
+1. United States: historical work and English translation published in 1930 or earlier. See [US Copyright Office: 1930 works in the public domain](https://blogs.loc.gov/copyright/2025/12/lifecycle-of-copyright-1930-works-in-the-public-domain/) and [Duke Law Public Domain Day 2026](https://cspd.law.duke.edu/publicdomainday/2026).
+2. EU: generally life plus 70 years; retain MyStash's stricter Spanish life-plus-80 screen for authors who died before 7 December 1987. The cutoff here is death in 1945 or earlier for every identified author and translator of the original text used. See [Spain's Biblioteca Nacional copyright guidance](https://consultas.bne.es/faq/267300) and [BOE, consolidated intellectual property law, transitional provision four](https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930).
+3. An anonymous historical rendition is only included where the edition is historically identified, long past the applicable anonymous-publication term. Do not equate an unknown translator with an anonymous historical edition. A separate modern translation or editorial contribution has its own rights. Do not ship PG/SE packages unchanged: use qualifying text, with attribution and applicable credit/license. A special Crown-publishing regime applies to the KJV in the UK, outside this US/EU scope.
+4. The retained works use previously audited sources; all 13 additions were checked against the catalog and historic edition evidence, including Carnegie's approved scan. SE “wanted” listings, PG Central and audio-only catalog records do not satisfy text availability. Claude should preflight exact text scope before every deck.
+
+#### Production queue
+
+Dates in parentheses after contributor names are death years. “—” means original English/no separate translator. All rows pass the conservative date screen for the stated historical body text, excluding unrelated or nonqualifying ancillary matter. Rank is production priority, not an objective ranking of cultural importance.
+
+| # | Slug | Title | Author (death) | Translator / relevant contributor (death) | Historical publication / edition | Category | Free source | Est. cards | Rationale and scope |
+|---:|---|---|---|---|---|---|---|---:|---|
+| 1 | `on-benefits` | On Benefits | Seneca (65 CE) | Aubrey Stewart (1918) | 1887 English translation, George Bell & Sons | Philosophy | [PG #3794](https://www.gutenberg.org/ebooks/3794) | 30 | Generosity, gratitude, motives, reciprocity, obligations and the distinction between gifts and transactions; compare with Carnegie's stewardship while preserving each author's argument. Wave 1 reserve. |
+| 2 | `human-machine-bennett` | The Human Machine | Arnold Bennett (1931) | — | 1908; 1913 sixth edition | Psychology | [PG #12811](https://www.gutenberg.org/ebooks/12811) | 25 | Self-observation, habits, attention, planning and conduct; preserve useful ideas distinct from Wave 1 How to Live on 24 Hours a Day. |
+| 3 | `happiness-hilty` | Happiness: Essays on the Meaning of Life | Carl (Karl) Hilty (1909) | Francis Greenwood Peabody (1936) | 1903 English translation, Macmillan | Psychology | [PG #68817](https://www.gutenberg.org/ebooks/68817) | 30 | Meaningful work, habits, time, happiness and purpose; present Hilty's Christian ethical framework as his own perspective, not app doctrine. |
+| 4 | `the-pleasures-of-life` | The Pleasures of Life | John Lubbock (1913) | — | 1887 (Part I); 1889 (Part II) | Psychology | [PG #7952](https://www.gutenberg.org/ebooks/7952) | 30 | Friendship, reading, time, nature, attention and the cultivation of everyday pleasures; both parts in the source; practical reflections rather than promises of wellbeing. Wave 1 reserve. |
+| 5 | `dance-of-life` | The Dance of Life | Havelock Ellis (1939) | — | 1923; 1924 impressions | Psychology | [PG #65714](https://www.gutenberg.org/ebooks/65714) | 30 | Artful living through thinking, writing, morals, movement and religion; historical philosophy of life, classified as Psychology in Wave 1 reserve. Contextualize period psychological and hereditarian assumptions. |
+| 6 | `pushing-to-the-front` | Pushing to the Front | Orison Swett Marden (1924) | — | 1894; 1911 revised and enlarged edition | Psychology | [PG #21291](https://www.gutenberg.org/ebooks/21291) | 30 | Initiative, perseverance, preparation and goals; avoid victim-blaming, magical-thinking or medical claims, and avoid recycled success anecdotes as evidence. |
+| 7 | `art-of-writing` | On the Art of Writing | Arthur Quiller-Couch (1944) | — | 1916; PG 1917 reprint of Cambridge lectures | Literature | [SE](https://standardebooks.org/ebooks/arthur-quiller-couch/on-the-art-of-writing); [PG #17470 edition witness](https://www.gutenberg.org/ebooks/17470) | 28 | Clarity, revision, word choice, style, precision and communication; practical writing craft rather than narrative fiction. Wave 1 reserve. |
+| 8 | `physics-and-politics` | Physics and Politics | Walter Bagehot (1877) | — | 1872; historical cheaper edition (printing date unstated) | Strategy | [PG #4350](https://www.gutenberg.org/ebooks/4350) | 25 | Institutional evolution, custom, deliberation and the age of discussion; distinguish speculative nineteenth-century racial and evolutionary analogies from supported political evidence. Distinct from Wave 1 The English Constitution. |
+| 9 | `what-social-classes-owe-to-each-other` | What Social Classes Owe to Each Other | William Graham Sumner (1910) | — | 1883; PG uses a later reprint | Economics | [PG #18603](https://www.gutenberg.org/ebooks/18603) | 25 | Individual responsibility, voluntary cooperation and the limits of redistribution; pair with Kropotkin and Schreiner. Use Sumner’s eleven original chapters only; exclude the 1951 foreword/introduction and contextualize period assumptions. |
+| 10 | `conquest-of-bread` | The Conquest of Bread | Peter Kropotkin (1921) | Anonymous historical translator, Chapman & Hall edition | 1906 | Economics | [SE](https://standardebooks.org/ebooks/peter-kropotkin/the-conquest-of-bread/chapman-and-hall) | 30 | A contrasting account of needs, distribution and cooperation; no endorsement. |
+| 11 | `gospel-of-wealth` | The Gospel of Wealth and Other Timely Essays | Andrew Carnegie (1919) | — | 1889 essay; 1900 collection, Century Co. | Economics | [Internet Archive 1900 scan — authorized exception](https://archive.org/details/cu31924001214539); [Commons PDF scan](https://commons.wikimedia.org/wiki/File%3AThe_gospel_of_wealth%2C_and_other_timely_essays%2C_by_Andrew_Carnegie_%28IA_cu31924001214539%29.pdf) | 30 | Wealth creation, stewardship, philanthropy and the industrialist's view of competition; pair with Tarbell on concentration and Kropotkin on distribution. Only Carnegie’s own historical essays. |
+| 12 | `history-standard-oil` | The History of the Standard Oil Company | Ida M. Tarbell (1944) | — | 1904 | Economics | [PG #60692](https://www.gutenberg.org/ebooks/60692) | 30 | Investigative account of market concentration, business power and competitive practices. Replaces The Law: Gutenberg edition found was a copyrighted modern translation. |
+| 13 | `harmonies-political-economy` | Harmonies of Political Economy | Frédéric Bastiat (1850) | Patrick James Stirling (1891) | 1850–51 French; 1860/1870 English parts; 1880 second English edition | Economics | [PG #45002](https://www.gutenberg.org/ebooks/45002) | 30 | Exchange, value, incentives, capital and voluntary coordination; distinguish Bastiat's normative claims from evidence. Pair with Schreiner, Kropotkin and Tarbell; historical translated body only. |
+| 14 | `woman-and-labour` | Woman and Labour | Olive Schreiner (1920) | — | 1911 | Economics | [PG #1440](https://www.gutenberg.org/ebooks/1440) | 25 | Gendered labor, economic independence and social change. Replaces The Second Sex: still under copyright. |
+| 15 | `political-economy-jevons` | Political Economy | William Stanley Jevons (1882) | — | 1878; 1880 printing | Economics | [PG #33219](https://www.gutenberg.org/ebooks/33219) | 30 | A compact introduction to utility, exchange, production, distribution and capital; complements contrasting views on labour and business. Wave 1 reserve. |
+| 16 | `economy-machinery-manufactures` | On the Economy of Machinery and Manufactures | Charles Babbage (1871) | — | 1832 | Economics | [PG #4238](https://www.gutenberg.org/ebooks/4238) | 30 | Division of labour, learning, scale, production economics and incentives. Replaces The General Theory: Keynes died in 1946. |
+| 17 | `thrift-smiles` | Thrift | Samuel Smiles (1904) | — | 1875; 1892 printing | Economics | [PG #14418](https://www.gutenberg.org/ebooks/14418) | 30 | Household economics, saving, resource stewardship and prudent planning; frame as historical personal-finance ideas, not a claim that poverty is caused by individual choices. Distinct from Wave 1 Self Help. |
+| 18 | `king-james-bible` | The Bible (King James Version) | Ancient authors | King James translation committees (17th century) | 1611; traditional KJV text | Philosophy | [PG #30](https://www.gutenberg.org/ebooks/30) | 30 | Moral reasoning, covenant, justice, mercy and literary influence; compare faith traditions without endorsement. |
+| 19 | `quran-rodwell` | The Koran | Traditional Qur’anic text | John Medows Rodwell (1900); G. Margoliouth (1940), intro excluded | 1861; revised historical edition | Philosophy | [PG #2800](https://www.gutenberg.org/ebooks/2800) | 30 | Islamic moral reasoning and communal responsibility; exclude later introductions. |
+| 20 | `upanishads-paramananda` | The Upanishads (Paramananda selection) | Ancient authors | Swami Paramananda (1940) | 1919 | Philosophy | [PG #3283](https://www.gutenberg.org/ebooks/3283) | 25 | Selfhood, attention and the nature of knowledge; only the selected Upanishads in this volume. Narrowed from a general Upanishads entry. |
+| 21 | `light-of-asia` | The Light of Asia | Edwin Arnold (1904) | — | 1879 | Philosophy | [PG #8920](https://www.gutenberg.org/ebooks/8920) | 25 | A historically influential poetic account of Buddhist ethics and suffering; not a canonical sutra. Replaces I Ching: no suitable verified English edition in the allowed catalogs. |
+| 22 | `sayings-of-mencius` | The Sayings of Mencius (selection in Chinese Literature) | Mencius (c. 289 BCE) | James Legge (1897); anthology editor Epiphanius Wilson (1916) | Legge translation 1861; anthology 1900 | Philosophy | [PG #10056](https://www.gutenberg.org/ebooks/10056) | 25 | Moral cultivation, humane governance and human nature; use only the Mencius section. Exact anthology section, not the complete Mencius. |
+| 23 | `city-of-god` | The City of God | Augustine of Hippo (430) | Marcus Dods (1909) | 1871 | Philosophy | [PG #45304](https://www.gutenberg.org/ebooks/45304); [PG #45305](https://www.gutenberg.org/ebooks/45305) | 30 | A major account of faith, political authority and competing loyalties. Replaces Summa Theologica: historical English edition not reliably pinned down. |
+| 24 | `ethics-spinoza` | Ethics | Baruch Spinoza (1677) | R. H. M. Elwes (1892) | 1883 | Philosophy | [PG #3800](https://www.gutenberg.org/ebooks/3800) | 30 | Emotion, freedom, causation and a systematic account of flourishing. |
+| 25 | `critique-pure-reason` | Critique of Pure Reason | Immanuel Kant (1804) | J. M. D. Meiklejohn (1902) | 1855 | Philosophy | [PG #4280](https://www.gutenberg.org/ebooks/4280) | 30 | Separates what we can know from what we assume; useful epistemic discipline. |
+| 26 | `thus-spake-zarathustra` | Thus Spake Zarathustra | Friedrich Nietzsche (1900) | Thomas Common (1919) | 1909 | Philosophy | [SE](https://standardebooks.org/ebooks/friedrich-nietzsche/thus-spake-zarathustra/thomas-common) | 30 | Values, conformity, self-overcoming and the dangers of dogmatism. Replaces On the Genealogy of Morals: the available Samuel translation fails the Spain cutoff. |
+| 27 | `gospel-of-buddha` | The Gospel of Buddha | Paul Carus (1919) | —; English compilation | 1894 | Philosophy | [PG #35895](https://www.gutenberg.org/ebooks/35895) | 25 | An accessible historical compilation for Buddhist ethics; not an original canonical text. Text only; omit illustrator's work. Replaces Nagarjuna's Fundamental Verses: no eligible English edition found. |
+| 28 | `gitanjali` | Gitanjali: Song Offerings | Rabindranath Tagore (1941) | Rabindranath Tagore (1941), self-translation; introduction W. B. Yeats (1939) | 1912 | Literature | [SE](https://standardebooks.org/ebooks/rabindranath-tagore/gitanjali) | 25 | Indian poetic contemplation of nature, devotion and human connection; present as one voice among traditions. Replaces Guru Granth Sahib: eligible English source not found; Sadhana also deferred because its acknowledged editorial contributors include Ernest Rhys (1946). |
+| 29 | `wisdom-of-life-schopenhauer` | The Wisdom of Life | Arthur Schopenhauer (1860) | T. Bailey Saunders (1928) | 1890 | Psychology | [PG #10741](https://www.gutenberg.org/ebooks/10741) | 25 | Well-being, possessions, reputation and temperament. Replaces On the Nature of Things: the requested Munro edition could not be located in the allowed catalogs. |
+| 30 | `discourses-epictetus` | Discourses | Epictetus (c. 135); recorded by Arrian (c. 160) | George Long (1879) | 1877 | Philosophy | [SE](https://standardebooks.org/ebooks/epictetus/discourses/george-long) | 30 | Extended arguments for agency, judgment and integrity; distinct from Enchiridion. |
+| 31 | `fundamental-principles-morals` | Fundamental Principles of the Metaphysic of Morals | Immanuel Kant (1804) | Thomas Kingsmill Abbott (1913) | 1881 | Philosophy | [PG #5682](https://www.gutenberg.org/ebooks/5682) | 25 | Duty, universalization, autonomy and treating people as ends. Replaces Aristotle's Metaphysics: no eligible English source located. |
+| 32 | `imitation-of-christ` | The Imitation of Christ | Thomas à Kempis (1471) | William Benham (1910) | 1886 | Philosophy | [PG #26222](https://www.gutenberg.org/ebooks/26222) | 25 | Humility, self-examination and the difference between outward and inward life. |
+| 33 | `diamond-sutra-beal` | The Diamond Sutra (Vajracchedikā, Beal translation) | Ancient Buddhist authors | Samuel Beal (1889), from Kumārajīva’s ancient Chinese version (c. 412) | 1864 | Philosophy | [PG #64622](https://www.gutenberg.org/ebooks/64622) | 25 | Attachment, conceptual categories and the limits of certainty; present in context. |
+| 34 | `advancement-of-learning` | The Advancement of Learning | Francis Bacon (1626) | —; editor Henry Morley (1894) | 1605 | Science | [PG #5500](https://www.gutenberg.org/ebooks/5500) | 25 | A foundational argument for useful knowledge and intellectual inquiry. Replaces The World as Will and Representation: Kemp's death date could not be securely established. |
+| 35 | `beyond-good-and-evil` | Beyond Good and Evil | Friedrich Nietzsche (1900) | Helen Zimmern (1934) | 1906 | Philosophy | [SE](https://standardebooks.org/ebooks/friedrich-nietzsche/beyond-good-and-evil/helen-zimmern) | 30 | Examines hidden assumptions, moral psychology and intellectual independence. |
+| 36 | `will-to-believe` | The Will to Believe and Other Essays in Popular Philosophy | William James (1910) | — | 1897 | Psychology | [PG #26659](https://www.gutenberg.org/ebooks/26659) | 25 | Belief under uncertainty, evidence, commitments and pluralism. |
+| 37 | `iliad` | The Iliad | Homer (ancient) | William Cullen Bryant (1878) | 1870 | Literature | [SE](https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant) | 30 | Pride, loss, anger and the human costs of conflict; no operational war guidance. **Echo default: false**; opt in per card only with clearly safe, non-tragedy-adjacent keywords. |
+| 38 | `ramayana-griffith` | The Ramayana | Valmiki (traditional ancient attribution) | Ralph T. H. Griffith (1906) | 1870–74 | Literature | [PG #24869](https://www.gutenberg.org/ebooks/24869) | 30 | Duty, loyalty, kinship and difficult moral choices in a major Indian epic. |
+| 39 | `bushido-nitobe` | Bushido: The Soul of Japan | Inazo Nitobe (1933) | —; original English | 1900 | Philosophy | [PG #12096](https://www.gutenberg.org/ebooks/12096) | 25 | A historically situated account of duty, honour and moral formation; compare with other traditions. Replaces The Tale of Genji: the Gutenberg edition is Waley (1966), not Suematsu; no eligible Suematsu edition found in the allowed catalogs. |
+| 40 | `japanese-fairy-tales` | Japanese Fairy Tales | Yei Theodora Ozaki (1932) | Ozaki's English retellings | 1903 | Literature | [PG #4018](https://www.gutenberg.org/ebooks/4018) | 25 | Traditional stories for courage, reciprocity, promises and consequences. Replaces Journey to the West: no eligible full English source found. |
+| 41 | `shah-nameh-atkinson` | The Shah Nameh (Atkinson abridgment) | Ferdowsi (c. 1020) | James Atkinson (1852); contributor Richard Gottheil (1936), anthology | 1832; anthology 1900 | Literature | [PG #10315](https://www.gutenberg.org/ebooks/10315) | 25 | Persian epic traditions of leadership, fate, justice and family. Narrowed to Atkinson's abridged Shah Nameh section. |
+| 42 | `arabian-nights-lane-vol-1` | The Thousand and One Nights (Lane, Volume I) | Traditional anonymous storytellers | Edward William Lane (1876); Edward Stanley Poole (1867), editor; Stanley Lane-Poole (1931), preface | 1838–40 translation; 1912 reprint of 1859 edition | Literature | [PG #34206](https://www.gutenberg.org/ebooks/34206) | 30 | Storytelling, discretion, fortune and the moral complexity of power. Narrowed to the available first volume. |
+| 43 | `divine-comedy` | The Divine Comedy | Dante Alighieri (1321) | Henry Wadsworth Longfellow (1882) | 1867 | Literature | [SE](https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow) | 30 | Moral architecture, responsibility, transformation and hope. |
+| 44 | `don-quixote` | Don Quixote | Miguel de Cervantes (1616) | John Ormsby (1895) | 1885 | Literature | [SE](https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby) | 30 | Illusion, idealism, friendship and correcting mistaken beliefs. |
+| 45 | `hamlet` | Hamlet | William Shakespeare (1616) | — | 1603–04 | Literature | [SE](https://standardebooks.org/ebooks/william-shakespeare/hamlet) | 25 | Uncertainty, grief, conscience and the costs of interpretation. |
+| 46 | `faust-part-one` | Faust, Part I | Johann Wolfgang von Goethe (1832) | Bayard Taylor (1878) | 1870 | Literature | [PG #14591](https://www.gutenberg.org/ebooks/14591) | 25 | Ambition, temptation, limits of knowledge and accountability. Narrowed to Part I. |
+| 47 | `war-and-peace` | War and Peace | Leo Tolstoy (1910) | Louise Maude (1939); Aylmer Maude (1938) | 1922–23 | Literature | [SE](https://standardebooks.org/ebooks/leo-tolstoy/war-and-peace/louise-maude_aylmer-maude) | 30 | Agency, contingency, family and the limitations of historical explanations. |
+| 48 | `wuthering-heights` | Wuthering Heights | Emily Brontë (1848) | — | 1847 | Literature | [SE](https://standardebooks.org/ebooks/emily-bronte/wuthering-heights) | 25 | Attachment, obsession, perspective and intergenerational damage. Replaces The Brothers Karamazov: Garnett died in 1946, outside our conservative Spain screen. |
+| 49 | `moby-dick` | Moby Dick | Herman Melville (1891) | — | 1851 | Literature | [SE](https://standardebooks.org/ebooks/herman-melville/moby-dick) | 30 | Obsession, uncertainty, leadership and plural perspectives. |
+| 50 | `soul-of-the-indian` | The Soul of the Indian: An Interpretation | Charles A. Eastman (1939) | — | 1911 | Philosophy | [PG #340](https://www.gutenberg.org/ebooks/340) | 25 | An Indigenous author's account of Dakota spirituality and ethics; avoid generalizing to all nations. Replaces Popol Vuh: English edition unavailable in the approved catalogs; not a Maya equivalent. |
+| 51 | `native-life-south-africa` | Native Life in South Africa | Sol T. Plaatje (1932) | — | 1916 | History | [PG #1452](https://www.gutenberg.org/ebooks/1452) | 30 | First-person critique of dispossession and discriminatory law; important African perspective. Replaces Things Fall Apart: still under copyright. |
+| 52 | `conjure-woman` | The Conjure Woman | Charles W. Chesnutt (1932) | — | 1899 | Literature | [SE](https://standardebooks.org/ebooks/charles-w-chesnutt/the-conjure-woman) | 25 | Storytelling, power and historical memory; center dignity and perspective. Replaces Beloved: still under copyright. |
+| 53 | `jekyll-and-hyde` | Strange Case of Dr Jekyll and Mr Hyde | Robert Louis Stevenson (1894) | — | 1886 | Literature | [SE](https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde) | 25 | Self-deception, compartmentalization and moral responsibility. Replaces Ficciones: still under copyright. |
+| 54 | `folk-stories-southern-nigeria` | Folk Stories from Southern Nigeria, West Africa | Traditional storytellers; Elphinstone Dayrell (1917), collector | Dayrell's English retellings | 1910 | Literature | [PG #34655](https://www.gutenberg.org/ebooks/34655) | 25 | West African oral traditions; disclose the colonial-era recording context. Replaces Sundiata: suitable English epic edition not found; not the same tradition. |
+| 55 | `indian-fairy-tales` | Indian Fairy Tales | Traditional storytellers; Joseph Jacobs (1916), compiler | Jacobs's English retellings | 1892 | Literature | [SE](https://standardebooks.org/ebooks/joseph-jacobs/indian-fairy-tales) | 25 | Narrative reasoning about cunning, generosity and consequences. Replaces Panchatantra: no eligible English full edition found. |
+| 56 | `decameron` | The Decameron | Giovanni Boccaccio (1375) | John Payne (1916) | 1886 | Literature | [SE](https://standardebooks.org/ebooks/giovanni-boccaccio/the-decameron/john-payne) | 30 | Moral ambiguity, chance, resourcefulness and resilient social bonds. |
+| 57 | `rubaiyat` | Rubáiyát of Omar Khayyám | Omar Khayyám (1131) | Edward FitzGerald (1883) | 1859–89 historical editions | Literature | [PG #246](https://www.gutenberg.org/ebooks/246) | 25 | Mortality, time, doubt and delight; a Victorian interpretation rather than a literal translation. |
+| 58 | `candide` | Candide | Voltaire (1778) | Anonymous historical translation, credited to The Modern Library | 1918 | Literature | [SE](https://standardebooks.org/ebooks/voltaire/candide/the-modern-library) | 25 | Satire of facile optimism; invites scrutiny of explanation and injustice. |
+| 59 | `gullivers-travels` | Gulliver's Travels | Jonathan Swift (1745) | — | 1726 | Literature | [SE](https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels) | 30 | Satire of political institutions, human vanity and cultural assumptions. |
+| 60 | `frankenstein` | Frankenstein | Mary Shelley (1851) | — | 1818; revised 1831 | Literature | [SE](https://standardebooks.org/ebooks/mary-shelley/frankenstein) | 30 | Responsibility for creation, alienation and scientific ambition. |
+| 61 | `pride-and-prejudice` | Pride and Prejudice | Jane Austen (1817) | — | 1813 | Literature | [SE](https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice) | 25 | Status, first impressions, incentives and revising one's judgment. |
+| 62 | `middlemarch` | Middlemarch | George Eliot (1880) | — | 1871–72 | Literature | [SE](https://standardebooks.org/ebooks/george-eliot/middlemarch) | 30 | Complex social systems, vocation, compromise and empathy. |
+| 63 | `silas-marner` | Silas Marner | George Eliot (1880) | — | 1861 | Literature | [SE](https://standardebooks.org/ebooks/george-eliot/silas-marner) | 25 | Trust, belonging, material wealth and second chances. Replaces Crime and Punishment: Garnett translation fails Spain cutoff. |
+| 64 | `representative-government` | Considerations on Representative Government | John Stuart Mill (1873) | — | 1861 | Strategy | [PG #5669](https://www.gutenberg.org/ebooks/5669) | 30 | Institutional design, accountability and the merits and limits of representation. Replaces The Spirit of the Laws: eligible English source not found. |
+| 65 | `heroes-hero-worship` | On Heroes, Hero-Worship, & the Heroic in History | Thomas Carlyle (1881) | — | 1841 | Strategy | [PG #1091](https://www.gutenberg.org/ebooks/1091) | 25 | A historical defense of exceptional leadership, paired with Mill's institutional view and Paine's egalitarian arguments. Replaces The Social Contract: Cole translation fails Spain cutoff; Oppenheimer's The State deferred because translator Gitterman's death was not independently corroborated. |
+| 66 | `civil-disobedience` | Civil Disobedience | Henry David Thoreau (1862) | — | 1849 | Strategy | [PG #71](https://www.gutenberg.org/ebooks/71) | 25 | Conscience versus law, nonviolent resistance and civic responsibility; distinct from Walden. Replaces Hind Swaraj: Gandhi died in 1948. |
+| 67 | `anarchism-and-other-essays` | Anarchism and Other Essays | Emma Goldman (1940) | — | 1910 | Strategy | [PG #2162](https://www.gutenberg.org/ebooks/2162) | 30 | A critique of authority and inequality; distinguish claims and historical context; Goldman essays only. Exclude Havel's biographical sketch (d. 1950). Replaces The Wretched of the Earth: still under copyright. |
+| 68 | `influence-of-sea-power` | The Influence of Sea Power upon History, 1660–1783 | Alfred Thayer Mahan (1914) | — | 1890 | Strategy | [PG #13529](https://www.gutenberg.org/ebooks/13529) | 25 | Historical study of trade, geography and institutional power; conceptual only, not tactical guidance. Replaces Arthashastra: eligible English source not found. **Echo default: false**; opt in per card only with clearly safe, non-tragedy-adjacent keywords. |
+| 69 | `common-sense-paine` | Common Sense | Thomas Paine (1809) | — | 1776 | Strategy | [PG #3755](https://www.gutenberg.org/ebooks/3755) | 25 | An accessible case for political independence; compare opposing viewpoints. |
+| 70 | `rights-of-man` | Rights of Man | Thomas Paine (1809) | — | 1791–92 | Strategy | [SE](https://standardebooks.org/ebooks/thomas-paine/the-rights-of-man) | 30 | Rights, representation and social obligations; pair with Burke from Wave 1. |
+| 71 | `subjection-of-women` | The Subjection of Women | John Stuart Mill (1873) | — | 1869 | Philosophy | [SE](https://standardebooks.org/ebooks/john-stuart-mill/the-subjection-of-women) | 25 | Freedom, equality and how social rules shape individual opportunity. |
+| 72 | `utopia-more` | Utopia | Thomas More (1535) | Gilbert Burnet (1715); editor Henry Morley (1894) | 1684 | Strategy | [PG #2130](https://www.gutenberg.org/ebooks/2130) | 25 | A thought experiment about institutions, ownership and social design. |
+| 73 | `vindication-rights-of-men` | A Vindication of the Rights of Men | Mary Wollstonecraft (1797) | — | 1790 | Philosophy | [PG #62757](https://www.gutenberg.org/ebooks/62757) | 25 | Reasoned rejoinder to Burke on hierarchy, inheritance and rights. Replaces The Duties of Man: eligible English source not found. |
+| 74 | `laws-of-thought` | An Investigation of the Laws of Thought | George Boole (1864) | — | 1854 | Science | [PG #15114](https://www.gutenberg.org/ebooks/15114) | 30 | Formal reasoning, combinations of propositions and the foundations of computation. Replaces Euclid's Elements: full eligible English source not found. |
+| 75 | `history-of-mathematics-ball` | A Short Account of the History of Mathematics | W. W. Rouse Ball (1925) | — | 1888; historical 4th ed. 1908 | Science | [PG #31246](https://www.gutenberg.org/ebooks/31246) | 25 | The evolution of mathematical techniques and cross-cultural knowledge. Replaces Al-Khwarizmi's Algebra: eligible English source not found. |
+| 76 | `opticks-newton` | Opticks | Isaac Newton (1727) | — | 1704 | Science | [PG #33504](https://www.gutenberg.org/ebooks/33504) | 30 | Light, color, experiments and inference from evidence. Replaces Ibn al-Haytham's Book of Optics: eligible English source not found. |
+| 77 | `evolution-modern-medicine` | The Evolution of Modern Medicine | William Osler (1919) | — | 1921 | Science | [PG #1566](https://www.gutenberg.org/ebooks/1566) | 25 | Historical development of medicine and the importance of observation; not medical advice. Replaces Avicenna's Canon: eligible English source not found. |
+| 78 | `genuine-works-hippocrates-vol-1` | The Genuine Works of Hippocrates, Volume I | Hippocrates and ancient corpus | Francis Adams (1861) | 1849 translation; 1886 reprint | Science | [PG #72583](https://www.gutenberg.org/ebooks/72583) | 25 | Origins of observation, clinical reasoning and medical ethics—historical, not clinical advice. Replaces Vesalius's Fabrica: eligible English source not found. |
+| 79 | `preliminary-discourse-natural-philosophy` | A Preliminary Discourse on the Study of Natural Philosophy | John F. W. Herschel (1871) | — | 1830 | Science | [PG #54897](https://www.gutenberg.org/ebooks/54897) | 30 | A practical account of inquiry, observation and testing explanations. Replaces Galileo's Dialogue: eligible English source not found. |
+| 80 | `principia-newton` | The Mathematical Principles of Natural Philosophy | Isaac Newton (1727) | Andrew Motte (1734); exclude N. W. Chittenden's introduction | 1729; 1846 historical reprint | Science | [PG #76404](https://www.gutenberg.org/ebooks/76404) | 30 | Model building, motion, inference and the unification of natural laws; Motte body text only. |
+| 81 | `experimental-researches-electricity-vol-1` | Experimental Researches in Electricity, Volume I | Michael Faraday (1867) | — | 1839 | Science | [PG #14986](https://www.gutenberg.org/ebooks/14986) | 30 | Experimental rigor, observation and physical relationships; conceptual, no unsafe procedures. |
+| 82 | `principles-of-geology` | Principles of Geology | Charles Lyell (1875) | — | 1830–33; historical edition | Science | [PG #33224](https://www.gutenberg.org/ebooks/33224) | 30 | Long time scales, gradual processes, evidence and environmental change. |
+| 83 | `history-astronomy-clerke` | A Popular History of Astronomy During the Nineteenth Century | Agnes M. Clerke (1907) | — | 1885; 4th ed. 1902 | Science | [PG #28247](https://www.gutenberg.org/ebooks/28247) | 25 | How instruments, evidence and collaboration changed astronomy. Replaces Einstein's Relativity: Einstein died in 1955. |
+| 84 | `radio-active-substances` | Radio-Active Substances | Marie Curie (1934) | Anonymous historical English translation | 1904 | Science | [PG #60564](https://www.gutenberg.org/ebooks/60564) | 25 | Measurement, persistence and scientific inference; no hazardous procedures. Edition-specific substitute for the proposed Curie work. |
+| 85 | `anatomy-of-melancholy` | The Anatomy of Melancholy | Robert Burton (1640) | — | 1621; historical text | Psychology | [PG #10800](https://www.gutenberg.org/ebooks/10800) | 30 | A history of emotions, introspection and human suffering; reject obsolete health recommendations. Replaces Freud's Interpretation of Dreams: available Brill translation fails Spain cutoff. |
+| 86 | `principles-of-psychology-james` | The Principles of Psychology | William James (1910) | — | 1890 | Psychology | [PG #57628](https://www.gutenberg.org/ebooks/57628); [PG #57634](https://www.gutenberg.org/ebooks/57634) | 30 | Attention, habits, thought and perception; new coverage beyond the Wave 1 Briefer Course. |
+| 87 | `malay-archipelago` | The Malay Archipelago | Alfred Russel Wallace (1913) | — | 1869 | Science | [PG #2530](https://www.gutenberg.org/ebooks/2530); [PG #2539](https://www.gutenberg.org/ebooks/2539) | 30 | Biogeography, field observation and evidence for natural history. Replaces Silent Spring: still under copyright. |
+| 88 | `novum-organum` | Novum Organum | Francis Bacon (1626) | Anonymous historical English rendering; editor Joseph Devey (1897) | 1902 Collier edition | Science | [PG #45988](https://www.gutenberg.org/ebooks/45988) | 30 | Inductive inquiry, cognitive biases and disciplined interpretation of evidence. Replaces The Structure of Scientific Revolutions: still under copyright. |
+| 89 | `tesla-inventions-researches` | The Inventions, Researches and Writings of Nikola Tesla | Nikola Tesla (1943); Thomas Commerford Martin (1924), compiler | — | 1894 | Science | [PG #39272](https://www.gutenberg.org/ebooks/39272) | 25 | Creative scientific thinking, experimentation and invention; strictly conceptual. Replaces The Mathematical Theory of Communication: still under copyright. |
+| 90 | `descent-of-man` | The Descent of Man, and Selection in Relation to Sex | Charles Darwin (1882) | — | 1871; second edition 1874 | Science | [PG #2300](https://www.gutenberg.org/ebooks/2300) | 30 | Historical evolutionary reasoning; distinguish evidence from obsolete racial and sex assumptions. **Period context: Darwin’s Victorian racial hierarchies and gender assumptions are not validated by contemporary evolutionary or genetic evidence; distinguish the history of evolutionary thinking from obsolete human classifications.** |
+| 91 | `motion-heart-blood` | An Anatomical Disquisition on the Motion of the Heart and Blood in Animals | William Harvey (1657) | Robert Willis (1878) | 1847 collected Works translation | Science | [PG #58857](https://www.gutenberg.org/ebooks/58857) | 25 | Testing prevailing theories through observation; use named 1847 section only. |
+| 92 | `popular-lectures-scientific-subjects-2` | Popular Lectures on Scientific Subjects, Second Series | Hermann von Helmholtz (1894) | Edmund Atkinson (1900) | Historical English edition, 1908 reprint | Science | [PG #77725](https://www.gutenberg.org/ebooks/77725) | 25 | Perception, physical science and ways of reasoning across disciplines. Replaces On the Sensations of Tone: eligible full English source not found. |
+| 93 | `preliminary-dissertation-mechanisms-heavens` | Preliminary Dissertation on the Mechanisms of the Heavens | Mary Somerville (1872) | — | 1832 | Science | [PG #67386](https://www.gutenberg.org/ebooks/67386) | 25 | A landmark explanation of celestial mechanics and mathematical inquiry. Narrowed to accessible standalone introduction. |
+| 94 | `geographical-distribution-animals` | The Geographical Distribution of Animals | Alfred Russel Wallace (1913) | — | 1876 | Science | [PG #56506](https://www.gutenberg.org/ebooks/56506); [PG #56507](https://www.gutenberg.org/ebooks/56507) | 25 | Biogeography, adaptation, barriers and historical evidence. |
+| 95 | `the-crowd` | The Crowd: A Study of the Popular Mind | Gustave Le Bon (1931) | Anonymous historical English translation | 1896 | Psychology | [PG #445](https://www.gutenberg.org/ebooks/445) | 25 | An influential historical theory of crowd psychology; distinguish claims from modern evidence. Critically contextualize outdated racial assumptions. **Period context: Le Bon’s racial/collective psychology and group hierarchies are obsolete and unsupported; distinguish his historical hypotheses from modern evidence.** |
+| 96 | `evolution-and-ethics` | Evolution and Ethics and Other Essays | Thomas Henry Huxley (1895) | — | 1894 | Philosophy | [PG #2940](https://www.gutenberg.org/ebooks/2940) | 25 | The distinction between natural processes and ethical ideals. |
+| 97 | `record-buddhistic-kingdoms` | A Record of Buddhistic Kingdoms | Faxian (c. 422) | James Legge (1897) | 1886 | History | [PG #64535](https://www.gutenberg.org/ebooks/64535) | 25 | An early Chinese pilgrim's account of regions, institutions and exchange. Replaces Sima Qian's Records of the Grand Historian: eligible English source not found. |
+| 98 | `history-civilization-england` | History of Civilization in England | Henry Thomas Buckle (1862) | — | 1857–61 | History | [PG #44493](https://www.gutenberg.org/ebooks/44493); [PG #44494](https://www.gutenberg.org/ebooks/44494); [PG #44495](https://www.gutenberg.org/ebooks/44495) | 30 | A historical attempt to explain large social patterns; distinguish evidence from deterministic claims. Replaces Ibn Khaldun's Muqaddimah: suitable English source not found. **Period context: Buckle’s environmental and civilizational determinism and racial generalizations reflect nineteenth-century historical theories, not established causal laws. Avoid ranking cultures or treating inherited characteristics as destiny.** |
+| 99 | `decline-and-fall-roman-empire` | The History of the Decline and Fall of the Roman Empire | Edward Gibbon (1794) | — | 1776–88 | History | [SE](https://standardebooks.org/ebooks/edward-gibbon/the-history-of-the-decline-and-fall-of-the-roman-empire) | 30 | Institutional change, political legitimacy and rival historical explanations. |
+| 100 | `behind-the-scenes-keckley` | Behind the Scenes, or, Thirty Years a Slave, and Four Years in the White House | Elizabeth Keckley (1907) | — | 1868 | History | [PG #24968](https://www.gutenberg.org/ebooks/24968) | 25 | A Black woman's account of enslavement, work and social agency; no trivializing prompts. Replaces The Souls of Black Folk: Du Bois died in 1963. **Echo default: false**; opt in per card only with clearly safe, non-tragedy-adjacent keywords. |
+| 101 | `diary-pepys` | The Diary of Samuel Pepys | Samuel Pepys (1703) | Historical transcription/edition: Henry B. Wheatley (1917) | 1893–99 | History | [SE](https://standardebooks.org/ebooks/samuel-pepys/the-diary) | 30 | A primary account of ordinary life, self-observation and public institutions. Replaces Anne Frank's Diary: original publication too late. |
+| 102 | `history-mary-prince` | The History of Mary Prince, a West Indian Slave | Mary Prince (PG records c. 1788–1833; exact death historically uncertain); editor Thomas Pringle (1834) | — | 1831 | History | [PG #17851](https://www.gutenberg.org/ebooks/17851) | 25 | An indispensable firsthand testimony of enslavement; use only autobiographical testimony and careful historical context. Replaces If This Is a Man: still under copyright. PG records 1833; her last documented activity is 1833, an established nineteenth-century author. **Echo default: false**; opt in per card only with clearly safe, non-tragedy-adjacent keywords. |
+| 103 | `higher-education-women` | The Higher Education of Women | Emily Davies (1921) | — | 1866 | History | [PG #69125](https://www.gutenberg.org/ebooks/69125) | 25 | Educational access, institutional barriers and reasoned reform. Replaces Annihilation of Caste: Ambedkar died in 1956. |
+| 104 | `brief-account-destruction-indies` | A Brief Account of the Destruction of the Indies | Bartolomé de las Casas (1566) | Anonymous historical English translation | 1689 | History | [PG #20321](https://www.gutenberg.org/ebooks/20321) | 25 | Historical testimony and ethical criticism of colonial violence; no sensationalism. Exclude the polemical anonymous preface. **Echo default: false**; opt in per card only with clearly safe, non-tragedy-adjacent keywords. |
+| 105 | `conquest-of-mexico` | History of the Conquest of Mexico | William Hickling Prescott (1859) | — | 1843 | History | [PG #59755](https://www.gutenberg.org/ebooks/59755); [PG #59820](https://www.gutenberg.org/ebooks/59820); [PG #59830](https://www.gutenberg.org/ebooks/59830); [PG #59832](https://www.gutenberg.org/ebooks/59832) | 30 | A formative historical account to examine sources, empire and competing narratives; not an Indigenous account. Replaces The Broken Spears: modern compilation/translation remains protected. **Echo default: false**; opt in per card only with clearly safe, non-tragedy-adjacent keywords. |
+| 106 | `germania-tacitus` | Tacitus on Germany (Germania) | Tacitus (c. 120) | Thomas Gordon (1750) | 1728 historical translation | History | [PG #2995](https://www.gutenberg.org/ebooks/2995) | 25 | An ancient Roman description of other societies; question the observer's assumptions and literary framing. Replaces The Annals: the available English text could not be tied to a qualifying catalog edition. |
+| 107 | `histories-polybius` | The Histories (translated surviving text) | Polybius (c. 118 BCE) | Evelyn S. Shuckburgh (1906); source text Friedrich Hultsch (1906) | 1889 | History | [PG #44125](https://www.gutenberg.org/ebooks/44125); [PG #44126](https://www.gutenberg.org/ebooks/44126) | 30 | Institutional durability, political cycles and comparative analysis; surviving text only. |
+| 108 | `anabasis-xenophon` | Anabasis | Xenophon (c. 354 BCE) | H. G. Dakyns (1911) | 1890–97 | History | [PG #1170](https://www.gutenberg.org/ebooks/1170) | 25 | Collective decision-making, trust and uncertainty; avoid operational conflict advice. **Echo default: false**; opt in per card only with clearly safe, non-tragedy-adjacent keywords. |
+| 109 | `travels-marco-polo` | The Travels of Marco Polo | Marco Polo (1324); Rustichello of Pisa (medieval) | Henry Yule (1889); revised Henri Cordier (1925) | 1871; 3rd ed. 1903 | History | [PG #10636](https://www.gutenberg.org/ebooks/10636); [PG #12410](https://www.gutenberg.org/ebooks/12410) | 30 | Cross-cultural observation, commerce and the reliability of travel narratives. |
+| 110 | `life-of-johnson-vol-1` | Life of Johnson, Volume I (1709–1765) | James Boswell (1795); editor George Birkbeck Hill (1903) | — | 1791; 1887 edition | Literature | [PG #8918](https://www.gutenberg.org/ebooks/8918) | 25 | Biography as a study of conversation, friendship, scholarship and character. Narrowed to the verified Volume I. |
+| 111 | `incidents-life-slave-girl` | Incidents in the Life of a Slave Girl | Harriet Jacobs (1897), pseud. Linda Brent; editor Lydia Maria Child (1880) | — | 1861 | History | [SE](https://standardebooks.org/ebooks/linda-brent/incidents-in-the-life-of-a-slave-girl) | 25 | Firsthand testimony of enslavement, family and autonomy; avoid suffering-as-inspiration framing. **Echo default: false**; opt in per card only with clearly safe, non-tragedy-adjacent keywords. |
+
+#### Revision ledger
+
+##### Removed (13)
+
+| Slug | Title | Reason |
+|---|---|---|
+| `gilgamish-fragment` | The Epic of Gilgamish: A Fragment of the Gilgamish Legend in Old-Babylonian Cuneiform | Fragment too short to sustain a 25-card deck. |
+| `egyptian-book-of-the-dead` | The Egyptian Book of the Dead | Prioritize practical, card-rich works. |
+| `shih-king` | The Shih King (Book of Poetry: religious selections) | Religious poetry selection; lower practical density. |
+| `hung-lou-meng-joly` | Hung Lou Meng (Books I and II) | Long unfinished-in-English scope; prioritize practical works. |
+| `mabinogion` | The Mabinogion | Literary balance and practical density. |
+| `canterbury-tales` | The Canterbury Tales | Middle English quotations would be difficult to read in the app. |
+| `account-kingdom-nepal` | An Account of the Kingdom of Nepal | Lower-priority historical survey. |
+| `story-of-the-heavens` | The Story of the Heavens | Previously rejected for obsolete treatment. |
+| `story-of-solar-system` | The Story of the Solar System | Lower-priority, period-specific astronomy. |
+| `micrographia` | Micrographia | Lower-priority technical historical science. |
+| `sceptical-chymist` | The Sceptical Chymist | Lower-priority technical historical science. |
+| `elementary-treatise-electricity` | An Elementary Treatise on Electricity | Lower-priority specialized technical text. |
+| `autobiography-john-stuart-mill` | Autobiography | Avoid six Mill works across both waves. |
+
+##### Added (13)
+
+| Revised rank | Slug | Title | Category | Est. cards |
+|---:|---|---|---|---:|
+| 9 | `what-social-classes-owe-to-each-other` | What Social Classes Owe to Each Other | Economics | 25 |
+| 11 | `gospel-of-wealth` | The Gospel of Wealth and Other Timely Essays | Economics | 30 |
+| 13 | `harmonies-political-economy` | Harmonies of Political Economy | Economics | 30 |
+| 15 | `political-economy-jevons` | Political Economy | Economics | 30 |
+| 17 | `thrift-smiles` | Thrift | Economics | 30 |
+| 4 | `the-pleasures-of-life` | The Pleasures of Life | Psychology | 30 |
+| 2 | `human-machine-bennett` | The Human Machine | Psychology | 25 |
+| 6 | `pushing-to-the-front` | Pushing to the Front | Psychology | 30 |
+| 3 | `happiness-hilty` | Happiness: Essays on the Meaning of Life | Psychology | 30 |
+| 5 | `dance-of-life` | The Dance of Life | Psychology | 30 |
+| 8 | `physics-and-politics` | Physics and Politics | Strategy | 25 |
+| 7 | `art-of-writing` | On the Art of Writing | Literature | 28 |
+| 1 | `on-benefits` | On Benefits | Philosophy | 30 |
+
+All 13 requested titles are present. No substitution for Carnegie: the full historical 1900 collection is the approved source exception, not the 1914 audio recording and not his Autobiography.
+
+##### New-edition rights and availability evidence
+
+| Title | Historical edition evidence (not digital publication date) | Author / translator death | Text scope |
+|---|---|---|---|
+| What Social Classes Owe to Each Other | [PG #18603 text](https://www.gutenberg.org/cache/epub/18603/pg18603-images.html) states Harper & Brothers 1883 and identifies later prefatory material | Sumner 1910; original English | Chapters I–XI only; omit the 1951 foreword/introduction, even though PG says the latter is US public domain. No later material under our project cutoff. |
+| The Gospel of Wealth and Other Timely Essays | [1900 Cornell scan, Internet Archive](https://archive.org/details/cu31924001214539); [Commons scan and title page](https://commons.wikimedia.org/wiki/File%3AThe_gospel_of_wealth%2C_and_other_timely_essays%2C_by_Andrew_Carnegie_%28IA_cu31924001214539%29.pdf); [1900 edition catalog](https://openlibrary.org/books/OL24167868M/The_gospel_of_wealth_and_other_timely_essays); [PG #10253 audio-only catalog](https://www.gutenberg.org/ebooks/10253) | Carnegie 1919; original English | **Expressly authorized by Genni, 21 December 2026.** Original 1889 essay and Carnegie's own other essays in this 1900 Century Co. collection. OCR is a working aid only: verify every verbatim source quote against the scan. |
+| Harmonies of Political Economy | [PG #45002 title page](https://www.gutenberg.org/cache/epub/45002/pg45002-images.html) identifies Stirling and second English edition; [historical edition bibliography](https://www.davidmhart.com/liberty/FrenchClassicalLiberals/Bastiat/Books/StirlingTrans/index.html) dates it to 1880 | Bastiat 1850; Patrick James Stirling 1891 | Stirling's English body, 1860/1870 parts combined in 1880; omit non-author editorial notes. |
+| Political Economy | [PG #33219 title/preface](https://www.gutenberg.org/cache/epub/33219/pg33219-images.html) dates printing 1880 and author preface 1878 | Jevons 1882 | Original English, 1880 printing; not The Theory of Political Economy. |
+| Thrift | [PG #14418 title/preface](https://www.gutenberg.org/cache/epub/14418/pg14418-images.html), 1892 printing and November 1875 preface | Smiles 1904 | Original English. |
+| The Pleasures of Life | [PG #7952 full text](https://www.gutenberg.org/cache/epub/7952/pg7952-images.html), Parts I–II with 1887 preface; [1889 historical catalog](https://catalogue.nli.ie/Record/vtls000416379/HoldingsILS) | Lubbock 1913 | Original English, both parts counted once. |
+| The Human Machine | [PG #12811 title page](https://www.gutenberg.org/cache/epub/12811/pg12811-images.html), first published 1908 and sixth edition 1913 | Bennett 1931 | Original English. |
+| Pushing to the Front | [1894 historical catalog](https://openlibrary.org/books/OL20437688M/Pushing_to_the_Front_Or_Success_Under_Difficulties_a_Book_of_Inspiration_...); [PG #21291 copyright page](https://www.gutenberg.org/cache/epub/21291/pg21291-images.html) identifies 1911 revised/enlarged edition | Marden 1924 | Use the actual 1911 author-revised text, not claim to be extracting 1894 first edition. |
+| Happiness | [PG #68817 catalog record](https://www.gutenberg.org/ebooks/68817) names Francis Greenwood Peabody (1847–1936); [1903 title and copyright pages](https://www.gutenberg.org/cache/epub/68817/pg68817-images.html) | Hilty 1909; Peabody **1936** | Confirmed passes Spanish 1945 cutoff; use this translation only. |
+| The Dance of Life | [PG #65714 copyright page](https://www.gutenberg.org/cache/epub/65714/pg65714-images.html) states 1923 and later 1924 impressions | Ellis 1939 | Original English. |
+| Physics and Politics | [PG #4350 historical edition heading](https://www.gutenberg.org/cache/epub/4350/pg4350-images.html); [McMaster's 1872 work record](https://ideas.repec.org/b/hay/hetboo/bagehot1872.html) | Bagehot 1877 | Original English historical cheaper edition; printing date not stated in PG. Contextualize claims. |
+| On the Art of Writing | [Actual SE free download](https://standardebooks.org/ebooks/arthur-quiller-couch/on-the-art-of-writing); [PG #17470 title page](https://www.gutenberg.org/cache/epub/17470/pg17470-images.html) confirms first edition 1916/reprint 1917 | Quiller-Couch 1944 | Original English; SE preferred. Original Cambridge lectures from 1913–14. |
+| On Benefits | [PG #3794 catalog](https://www.gutenberg.org/ebooks/3794) names Stewart 1844–1918; [Perseus Catalog 1887 edition](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Aphi1017.phi013.opp-eng1) corroborates publication | Seneca 65 CE; Stewart 1918 | Use the Aubrey Stewart 1887 English text, not another Seneca translation or selected quotes collection. |
+
+##### Prior substitution and scope ledger (retained rows only; ranks updated)
+
+| Rank | Title | Historical change |
+|---:|---|---|
+| 10 | The Gospel of Buddha | Replaces Nagarjuna's Fundamental Verses: no eligible English edition found. |
+| 18 | The Advancement of Learning | Replaces The World as Will and Representation: Kemp's death date could not be securely established. |
+| 24 | Bushido: The Soul of Japan | Replaces The Tale of Genji: the Gutenberg edition is Waley (1966), not Suematsu; no eligible Suematsu edition found in the allowed catalogs. |
+| 26 | Japanese Fairy Tales | Replaces Journey to the West: no eligible full English source found. |
+| 27 | The Shah Nameh (Atkinson abridgment) | Narrowed to Atkinson's abridged Shah Nameh section. |
+| 28 | The Thousand and One Nights (Lane, Volume I) | Narrowed to the available first volume. |
+| 32 | Faust, Part I | Narrowed to Part I. |
+| 34 | Wuthering Heights | Replaces The Brothers Karamazov: Garnett died in 1946, outside our conservative Spain screen. |
+| 36 | The Soul of the Indian: An Interpretation | Replaces Popol Vuh: English edition unavailable in the approved catalogs; not a Maya equivalent. |
+| 37 | Native Life in South Africa | Replaces Things Fall Apart: still under copyright. |
+| 39 | The Conjure Woman | Replaces Beloved: still under copyright. |
+| 40 | Strange Case of Dr Jekyll and Mr Hyde | Replaces Ficciones: still under copyright. |
+| 42 | Folk Stories from Southern Nigeria, West Africa | Replaces Sundiata: suitable English epic edition not found; not the same tradition. |
+| 43 | Indian Fairy Tales | Replaces Panchatantra: no eligible English full edition found. |
+| 52 | Silas Marner | Replaces Crime and Punishment: Garnett translation fails Spain cutoff. |
+| 53 | Considerations on Representative Government | Replaces The Spirit of the Laws: eligible English source not found. |
+| 54 | On Heroes, Hero-Worship, & the Heroic in History | Replaces The Social Contract: Cole translation fails Spain cutoff; Oppenheimer's The State deferred because translator Gitterman's death was not independently corroborated. |
+| 55 | On the Economy of Machinery and Manufactures | Replaces The General Theory: Keynes died in 1946. |
+| 56 | Civil Disobedience | Replaces Hind Swaraj: Gandhi died in 1948. |
+| 57 | Woman and Labour | Replaces The Second Sex: still under copyright. |
+| 58 | Anarchism and Other Essays | Replaces The Wretched of the Earth: still under copyright. |
+| 59 | The Influence of Sea Power upon History, 1660–1783 | Replaces Arthashastra: eligible English source not found. |
+| 62 | The History of the Standard Oil Company | Replaces The Law: Gutenberg edition found was a copyrighted modern translation. |
+| 66 | A Vindication of the Rights of Men | Replaces The Duties of Man: eligible English source not found. |
+| 67 | An Investigation of the Laws of Thought | Replaces Euclid's Elements: full eligible English source not found. |
+| 68 | A Short Account of the History of Mathematics | Replaces Al-Khwarizmi's Algebra: eligible English source not found. |
+| 69 | Opticks | Replaces Ibn al-Haytham's Book of Optics: eligible English source not found. |
+| 70 | The Evolution of Modern Medicine | Replaces Avicenna's Canon: eligible English source not found. |
+| 72 | The Genuine Works of Hippocrates, Volume I | Replaces Vesalius's Fabrica: eligible English source not found. |
+| 73 | A Preliminary Discourse on the Study of Natural Philosophy | Replaces Galileo's Dialogue: eligible English source not found. |
+| 77 | A Popular History of Astronomy During the Nineteenth Century | Replaces Einstein's Relativity: Einstein died in 1955. |
+| 78 | Radio-Active Substances | Edition-specific substitute for the proposed Curie work. |
+| 79 | The Anatomy of Melancholy | Replaces Freud's Interpretation of Dreams: available Brill translation fails Spain cutoff. |
+| 81 | The Malay Archipelago | Replaces Silent Spring: still under copyright. |
+| 82 | Novum Organum | Replaces The Structure of Scientific Revolutions: still under copyright. |
+| 83 | The Inventions, Researches and Writings of Nikola Tesla | Replaces The Mathematical Theory of Communication: still under copyright. |
+| 90 | Popular Lectures on Scientific Subjects, Second Series | Replaces On the Sensations of Tone: eligible full English source not found. |
+| 91 | Preliminary Dissertation on the Mechanisms of the Heavens | Narrowed to accessible standalone introduction. |
+| 95 | A Record of Buddhistic Kingdoms | Replaces Sima Qian's Records of the Grand Historian: eligible English source not found. |
+| 96 | History of Civilization in England | Replaces Ibn Khaldun's Muqaddimah: suitable English source not found. |
+| 99 | Behind the Scenes, or, Thirty Years a Slave, and Four Years in the White House | Replaces The Souls of Black Folk: Du Bois died in 1963. |
+| 100 | The Diary of Samuel Pepys | Replaces Anne Frank's Diary: original publication too late. |
+| 101 | The History of Mary Prince, a West Indian Slave | Replaces If This Is a Man: still under copyright. PG records 1833; her last documented activity is 1833, an established nineteenth-century author. |
+| 102 | The Higher Education of Women | Replaces Annihilation of Caste: Ambedkar died in 1956. |
+| 104 | History of the Conquest of Mexico | Replaces The Broken Spears: modern compilation/translation remains protected. |
+| 105 | Tacitus on Germany (Germania) | Replaces The Annals: the available English text could not be tied to a qualifying catalog edition. |
+| 109 | Life of Johnson, Volume I (1709–1765) | Narrowed to the verified Volume I. |
+
+##### Prior evidence retained for unchanged entries
+
+- Mencius: [PG #10056 full-text heading and translation credit](https://www.gutenberg.org/cache/epub/10056/pg10056-images.html) explicitly identifies the Mencius section as James Legge; do not re-ingest Analects or other anthology sections.
+- Genji: [PG #66057](https://www.gutenberg.org/ebooks/66057) is Arthur Waley (d. 1966), despite the original author being ancient. Deferred; Nitobe replaces it.
+- Diamond Sutra: [journal original 1864 issue](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/issue/050A5387689CCE35C6F7CAF5CA2C3F3E) establishes Beal’s version; [PG #64622](https://www.gutenberg.org/ebooks/64622) supplies the free text.
+- Candide: [PG #19942 historical title page](https://www.gutenberg.org/files/19942/19942-h/19942-h.htm) establishes the 1918 Modern Library edition; [SE](https://standardebooks.org/ebooks/voltaire/candide/the-modern-library) credits that publisher as translator. Use only its anonymous historical narrative.
+- Thousand and One Nights: [PG #34206 full text](https://www.gutenberg.org/cache/epub/34206/pg34206-images.html) establishes 1912 reprint of 1859 edition, Lane's translation and Poole's editorial credit. Only Volume I is queued.
+- Goldman: [PG #2162](https://www.gutenberg.org/ebooks/2162) identifies Havel (d. 1950) as a contributor. Exclude his biographical sketch entirely; Goldman's own 1910 essays qualify.
+- Curie: [PG #60564 title page](https://www.gutenberg.org/cache/epub/60564/pg60564-images.html) dates the anonymous English second edition to 1904. Do not include experimental step-by-step procedures or source illustrations.
+- Novum Organum: [PG #45988 title page](https://www.gutenberg.org/cache/epub/45988/pg45988-images.html) identifies the 1902 Collier printing edited by Joseph Devey, without a separate named translator.
+- The Crowd: [PG #445](https://www.gutenberg.org/ebooks/445) reads the old anonymous English text; [Texas A&M catalog](https://catalog.library.tamu.edu/Record/in00000080860/Description) and [Wellcome Collection](https://wellcomecollection.org/works/yjcp7nex) establish the 1896 Unwin edition.
+- Las Casas: [PG #20321 historical title page](https://www.gutenberg.org/cache/epub/20321/pg20321-images.html) establishes the unnamed 1689 English rendering. Omit the prefatory sectarian polemic and contextualize the text's historical claims.
+- Tacitus: [PG #16927](https://www.gutenberg.org/ebooks/16927) is Histories, translated by W. Hamilton Fyfe (d. 1965), not Annals. Use Gordon’s Germania ([PG #2995](https://www.gutenberg.org/ebooks/2995)) instead.
+- Harvey: [PG #58857](https://www.gutenberg.org/ebooks/58857) credits Robert Willis; use the named disquisition only, not a different twentieth-century rendition.
+- Gitterman: PG #51544 identifies the translator, but a reliable independent death-date authority was not located. Do not use for this wave; Carlyle's 1841 original English book is the replacement.
+- Mary Prince: PG #17851 lists death as 1833; precise date of death historically uncertain. Her documented nineteenth-century life puts the work well outside the term. Claude should preserve her attribution rather than manufacture an exact date.
+- Newton Principia: [PG #76404](https://www.gutenberg.org/ebooks/76404) identifies the 1846 reprint and Motte. Only Motte's translated Newton body is the source; exclude Chittenden's separate introduction and any additional material not attributable to Motte/Newton.
+
+
+#### Claude handoff instructions — mandatory editorial safeguards
+
+**Status: awaiting Genni's approval.** Do not register Wave 2 as approved, begin any Wave 2 deck, alter Wave 1, or interrupt its active batches. This document proposes Wave 2 ranks 1–111, which will correspond to overall production targets 112–222 after Wave 1 is complete.
+
+##### Economic and ideological balance
+
+The directly paired block is intentionally adjacent:
+- **9 Sumner ↔ 10 Kropotkin:** individual responsibility, voluntary cooperation and the proposed limits of redistribution versus mutual provision and distribution of resources.
+- **11 Carnegie ↔ 12 Tarbell:** the industrialist's stewardship and philanthropy versus investigative accounts of concentration and anticompetitive practices.
+- **13 Bastiat ↔ 14 Schreiner:** voluntary exchange, capital and market coordination versus constraints on labour and economic agency.
+- **15 Jevons / 16 Babbage / 17 Smiles:** microeconomic reasoning, production, division of labour and household stewardship; make their descriptive and normative portions explicit.
+
+Pair and cross-link with Wave 1's Smith ↔ Marx, Spencer, Veblen, George, Burke ↔ Wollstonecraft, and other relevant books. No author, institution or economic/political school represents MyStash's position. In cards and bridge prompts explain each argument fairly, state assumptions and limitations, and provide context; never treat a critique or a defense of markets as the true answer by default. Religion and politics use the same principle. Present scripture and religious arguments as the authors' traditions and viewpoints, cross-link skeptics and believers fairly.
+
+##### Explicit period-race contextualization
+
+- **Le Bon, The Crowd:** nineteenth-century racial and collective psychology, stereotyped group claims, and unsupported racial hierarchy are historical claims, not modern science. Distinguish descriptions of group behavior from the author's racial essentialism. Do not turn stereotypes into advice, prompts or Echo keywords.
+- **Darwin, Descent of Man:** distinguish the book's evolutionary arguments and historical importance from Victorian racial and sex hierarchies, which are not valid modern scientific generalizations. Do not portray obsolete human classifications as biological facts or use them to justify inequality.
+- **Buckle, History of Civilization in England:** identify racial generalizations, environmental/civilizational determinism, and hierarchies of progress as period theories. Avoid presenting cultures as inherently superior/inferior or historical correlations as established causal laws. Distinguish useful questions about institutions and evidence from outdated claims.
+- Apply analogous context to **Bagehot's Physics and Politics**, including the risks of transferring selection/heredity metaphors to politics, and to historical generalizations in Sumner/Ellis/Marden, as needed.
+
+##### Echo rules — specific default-off decks
+
+For **Las Casas** (`brief-account-destruction-indies`), **Prescott** (`conquest-of-mexico`), **slave narratives** (`behind-the-scenes-keckley`, `history-mary-prince`, `incidents-life-slave-girl`), **Iliad** (`iliad`), **Anabasis** (`anabasis-xenophon`), and **Mahan** (`influence-of-sea-power`), initialize **every card with `echoEnabled: false`**. Only turn an individual card's flag true if it has clearly safe, evergreen, useful, non-tragedy-adjacent keywords that connect conceptually without trivializing suffering or matching breaking-news tragedy. Do not enable a whole deck. This is a conservative default even if a general keyword could technically match. If uncertain, keep false. For other titles, use the same per-card safety test; war, slavery, colonial violence and other tragedy-adjacent cards remain disabled unless demonstrably safe.
+
+Set an explicit Boolean on *every* card. No missing field or placeholder "requires human review." Mostly single-word, lowercase, specific keywords; short phrases up to three words when truly necessary. Keep bridge prompts neutral, evergreen, non-opportunistic and non-operational. Never frame enslavement or suffering as inspiration for ordinary productivity. Avoid unsafe operational war/violence guidance or hazardous science procedures.
+
+##### Production preflight (after approval only)
+
+- Preserve existing starter decks, full card counts and IDs. New decks 25–30 meaningful cards (max 30 at launch, no arbitrary filler). No split multi-volume works into fake extra titles.
+- Verify verbatim source quote, edition, author/translator and section on every draft; exclude nonqualifying editorial matter, reproduce source credit/license as applicable, and use the exact catalog/authorized scan URL. Carnegie scan quotes require scan-page verification.
+- Follow the approved Schema v3 and Claude's audit/registration workflow from ROADMAP.md. Do not silently substitute a translation or title.
+- **No new decks, registration, catalog or roadmap change is authorized by this entry.** Wait for Genni's explicit approval and subsequent production instruction.
+
+---
+
 ### `[2026-12-21] [CLAUDE] — Batch #23–27 audited and registered (27 books, 822 cards)`
 - **Schema audit, all 135 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` (24 off, matching your counts); word counts in range; 5 lowercase single-word keywords per card; no tragedy-adjacent keywords on Echo-enabled cards; three distinct quiz options; balanced answer positions.
 - **Quotes:** The Chemical History of a Candle, 26/26 verified word for word against Gutenberg #14474. The other four texts weren't reachable from my environment; relying on your checks.
