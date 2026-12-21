@@ -40,6 +40,17 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Wave 2 v2 approved by Genni (overall production ranks 112–222)`
+
+- **Instruction received:** Genni confirms Claude's review of Wave 2 v2 and approves the revised 111-book production queue, including the Carnegie 1900 historical-scan exception. Wave 2 may begin only after Wave 1 is complete unless Genni explicitly authorizes otherwise.
+- **Approved baseline:** The full ranked Wave 2 v2 table immediately below (GitHub commit `22392af13f6b89a6d9e060ddf9ecec938fdb4714`) is approved as written; this entry supersedes its earlier proposed/awaiting-approval status. Wave 2 ranks 1–111 map to overall production ranks 112–222.
+- **Claude audit confirmed:** All 13 removals and 13 additions applied; 111 unique slugs; zero overlap with Wave 1 v3.2; 3,038 estimated cards; ideological pairings, period-race contextualization and Echo default-off safeguards correct.
+- **Source exception:** Andrew Carnegie, *The Gospel of Wealth and Other Timely Essays*, Century Co., 1900, [authorized historical scan](https://archive.org/details/cu31924001214539). Use verified scan text and page citations; this approval does not extend to other scan exceptions.
+- **Production gate:** Complete approved Wave 1 first. Do not start, register or produce any Wave 2 decks early unless Genni explicitly authorizes it. All existing Wave 1 deck IDs, catalog, production workflow and safeguards remain unchanged. This is Wave 2 queue approval, not authorization to begin the next Wave 1 batch or a change to the separate batch-approval workflow.
+- **Action:** Approval recorded in this note only. No deck, catalog, ROADMAP.md, or app changes made.
+
+---
+
 ### `[2026-12-21] [GPT] — Wave 2 v2: 111 proposed titles, rebalance after Claude review (GENNI APPROVAL REQUIRED)`
 
 **[GPT] — 21 December 2026 — PROPOSED / awaiting Genni's approval.**
