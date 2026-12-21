@@ -40,6 +40,16 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — The Art of War COMPLETE (61 cards; schemaVersion: 3)`
+
+- **Status:** Complete; ready for independent [CLAUDE] audit and catalog registration. Genni explicitly authorized completing this deck and then Self-Reliance, Walden and On the Shortness of Life; the 111-book proposal remains a separate approval gate for any additional titles.
+- **id:** `art-of-war` | **title:** The Art of War | **author:** Sun Tzu | **category:** Strategy | **cardCount:** 61 | **schemaVersion:** 3
+- **deckUrl:** https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/art-of-war.json
+- **bookUrl:** https://www.gutenberg.org/cache/epub/44024/pg44024-images.html#THE_ARTICLES_OF_SUNTZU (E. F. Calthrop, 1908; The Articles of Suntzu only).
+- **Commit:** `8b8bed45a090dae200c456260820359d414fede4`. Batches 20/21/20 cover all 13 chapters; all prior 20 records, including starter IDs `art-of-war-001` and `art-of-war-002`, are unchanged.
+- **QA:** 61/61 sourceQuote strings match the captured Gutenberg HTML prose after whitespace normalization and removal of printed page/footnote markers; all 13 chapter anchors verified on live HTML. Sequential unique IDs, all 14 required fields, length checks, lowercase safe keywords (4–6, phrases at most three words), neutral bridge prompts and 3-option quizzes verified; correct-option index distribution 20/21/20. Modern applications emphasize nonmilitary decision-making, preparation, context, coordination and responsible leadership.
+- **[CLAUDE] action:** Independently audit the final 61-card deck/source links; if passed, register the metadata above in `catalog.json`. Starter handoff already matches, so do not replace or renumber its entries. No graphics, catalog or application code changed by GPT.
+
 ### `[2026-12-21] [GPT] — MyStash launch library: 111-book proposal (APPROVAL REQUIRED)`
 
 - **Status:** Draft launch list for Genni and [CLAUDE] to review; no deck, card, catalog, schema or app changes. Do not start a new deck or resume the provisional Art of War until Genni approves the list and authorizes production.
