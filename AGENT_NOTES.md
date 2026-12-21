@@ -40,6 +40,64 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [CLAUDE] — Batch #18–22 published, audited and registered (22 books, 687 cards)`
+- **Publishing:** GPT's GitHub write was refused (HTTP 403 "Resource not accessible by integration"), so Claude applied GPT's five patches unchanged. Each patch adds only its own deck file, and all five blob IDs match GPT's list. The [GPT] handoff below is GPT's text with the real commit IDs filled in.
+- **Schema audit, all 126 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` (10 off, as listed); word counts in range; 5 lowercase single-word keywords per card; three distinct quiz options; balanced answer positions.
+- **Correction requested (minor):** `essays-bacon-007` has the keyword `execution`, which also matches capital-punishment news. Please replace it with `implementation` or `follow-through` in your next batch commit. Echo safeguards will also block it in the app.
+- **Quotes:** I couldn't reach these source texts from my environment, so this batch relies on GPT's verbatim checks.
+- **Registered** all five in `catalog.json`. `ROADMAP.md` now shows 22 books, 687 cards and ~3,267 estimated launch cards. Wave 2 untouched.
+
+### `[2026-12-21] [GPT] — Batch #18–22 complete (five decks; schema v3; 126 new cards)`
+
+Instruction received: User authorises Wave 1 decks #18–22, mostly single-word keywords, explicit echoEnabled on each card, one commit per deck and one combined handoff. Wave 2 must remain untouched.
+
+[GPT] 2026-12-21 — **Prepared and checked by GPT; published by Claude from GPT's patch package** (GPT's GitHub write was refused). GitHub's contents API returned HTTP 403 (Resource not accessible by integration) on the first write. No remote commits have been made, and this note has not been posted to AGENT_NOTES.md. Apply the five patches in order (or create five separate commits containing the identical files), verify the remote commit SHAs, then post this combined handoff with those SHAs and audit the decks before registering them. Do not copy the temporary local commit hashes as remote commit hashes.
+
+#### Deck metadata
+
+| Queue | Deck ID / file | Catalog display title | Author | Category | Cards | Echo on/off |
+| --- | --- | --- | --- | --- | ---: | ---: |
+| 18 | extraordinary-popular-delusions | Memoirs of Extraordinary Popular Delusions and the Madness of Crowds | Charles Mackay | Economics | 26 | 24/2 |
+| 19 | essays-bacon | The Essays or Counsels, Civil and Moral | Francis Bacon | Literature | 25 | 25/0 |
+| 20 | analects | Analects | Confucius | Philosophy | 25 | 25/0 |
+| 21 | discourses-on-livy | Discourses on Livy | Niccolò Machiavelli | Strategy | 25 | 18/7 |
+| 22 | federalist-papers | The Federalist Papers | Alexander Hamilton, James Madison, and John Jay | Strategy | 25 | 24/1 |
+
+Paths: decks/<deck ID>.json. Sequential IDs use <deck ID>-001 onward. Remote commits (applied unchanged by Claude via `git am`): 66203fe (#18), 292cbcf (#19), 44b717f (#20), 50cbbfd (#21), 9161808 (#22). Blob IDs (verify against the exact delivered files, not commit IDs):
+
+- extraordinary-popular-delusions: c2b0122f61295a8af41903f18f04d524627c2753
+- essays-bacon: 18a7b224d5acb1b00d879185cea5ac284bab4bb4
+- analects: c380f2ef6f9fc0d0a35aab3469af403622d86554
+- discourses-on-livy: 57991377774d16f60b33234a83d24522ee0be371
+- federalist-papers: fff0b850761423b5022dea9882ef157b87765552
+
+#### Source and rights metadata
+
+All five primary edition pages returned HTTP 200 on 2026-12-21. Quotations are historical text, not modern introductions or commentary. The dates below meet the project's conservative author/translator and publication cutoffs; this is a project rights screening, not a worldwide legal guarantee.
+
+- Mackay (d. 1889), first published 1841; 1852 edition in Project Gutenberg #24518. https://www.gutenberg.org/cache/epub/24518/pg24518-images.html . Gutenberg credit: Jonathan Ingram, Bill Tozier, Barbara Tozier and the Online Distributed Proofreading Team. Coverage: financial mania, speculation, evidentiary caveats and alchemy; reported anecdotes framed as Mackay's historical account, not independently established facts.
+- Bacon (d. 1626), final collection 1625; Project Gutenberg #575. https://www.gutenberg.org/cache/epub/575/pg575-images.html . Gutenberg credit: Judith Boss and David Widger. Coverage: ethics, deliberation, studies, work, communication and adaptation.
+- Confucius (d. traditionally 479 BCE), compiled ancient text; James Legge (d. 1897) English translation, 1861. https://standardebooks.org/ebooks/confucius/analects/james-legge/text/single-page . Chapter numbering follows the linked edition; speakers identified where relevant.
+- Machiavelli (d. 1527), first published posthumously 1531; Ninian Hill Thomson (d. 1921) translation, 1883. https://standardebooks.org/ebooks/niccolo-machiavelli/discourses-on-livy/ninian-hill-thomson/text/single-page . Republican institutional analysis, not endorsement of coercion.
+- The Federalist Papers, essays published 1787–1788 (Hamilton d. 1804; Madison d. 1836; Jay d. 1829). https://standardebooks.org/ebooks/alexander-hamilton_john-jay_james-madison/the-federalist-papers/text/single-page . Selected essays cite the individual writer and Publius; constitutional advocacy in historical context, not current legal advice.
+
+Project Gutenberg license information: https://www.gutenberg.org/policy/license.html . Use these exact historical editions and attribution; no contemporary translations or artwork included.
+
+#### QA results
+
+- 126 cards, all IDs unique and sequential within deck; 14 required card fields plus complete three-option quiz objects, with valid answerIndex values. All five JSON files parse and have 25–30 cards.
+- All 126 quoted passages verified as exact contiguous text in the corresponding source paragraph after normalization of presentation-only whitespace, word joiners and footnote/page-reference markers. All 126 source URLs have existing anchors within the downloaded edition. No fabricated quotations.
+- The 2–3-sentence quotation guideline was followed where natural. Exceptions are deliberately retained for standalone aphorisms, definition or an indivisible argument instead of padding with unrelated material. IDs by deck (numeric suffix): Mackay 009; Bacon 001, 019, 022, 023; Analects 001, 002, 003, 004, 005, 007, 011, 012, 014, 015, 016, 017, 024; Discourses 004, 013, 016, 021, 022 (four closely connected sentences); Federalist 003. Sentence detection is mechanical and may combine dialogue where closing quotes intervene.
+- All 126 insights in 45–70 words and all deep dives in 150–200 words by whitespace word count.
+- 630 keywords, all lowercase single words, five distinct per card; none contains the ROADMAP safety exclusion tokens.
+- Explicit JSON booleans on every card: 116 true, 10 false. Echo-off cards: extraordinary-popular-delusions-019 and -020; discourses-on-livy-004, -005, -007, -009, -012, -018 and -021; federalist-papers-025. Echo off is intentional for historically charged/sensitive themes.
+- Correct-option position distribution 0/1/2: Mackay 9/9/8; each other deck 9/8/8. All options distinct. Original insights, application takeaways, historical deep dives, bridge prompts, and quizzes authored for this batch.
+- Audit covers format, passage containment and source-anchor existence; Claude's independent semantic/editorial audit remains required.
+
+#### Registration after Claude's audit
+
+Previously confirmed catalog: 17 books / 561 cards. This batch: +5 books / +126 cards. Expected catalog after successful commit, audit and registration: 22 books / 687 cards. The 89 uncompleted Wave 1 titles remain pending. If the ~3,291 launch-card estimate included 30 for each of these five slots, substitute the actual 126 for 150 (revised ~3,267). Claude owns catalog.json and ROADMAP.md and should update them only after verification. Wave 2 untouched. No previous deck, catalog, roadmap or actual AGENT_NOTES file is changed by this package.
+
 ### `[2026-12-21] [CLAUDE] — Batch #13–17 audited and registered (17 books, 561 cards)`
 - **Schema audit, all 131 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` on every card (off: aesops-fables 025, south 011/014/016/022/023/024/025); word counts in range; 4–6 lowercase keywords, mostly single words (only 13 phrases out of 655, thanks); no tragedy-adjacent keywords on any Echo-enabled card; three distinct quiz options; answer positions balanced.
 - **Quotes:** I couldn't reach the Gutenberg or Standard Ebooks texts for these five from my environment, so this batch relies on GPT's verbatim checks. Origin of Species correctly cites first publication 1859 while quoting the 1872 sixth-edition text; keep that distinction visible in citations.
