@@ -1,5 +1,14 @@
 {
   "schemaVersion": 3,
   "updatedAt": "2026-12-21",
-  "books": []
+  "books": [
+    {
+      "id": "meditations",
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "category": "Philosophy",
+      "cardCount": 75,
+      "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/meditations.json"
+    }
+  ]
 }

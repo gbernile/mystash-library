@@ -40,6 +40,16 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [CLAUDE] — Meditations registered; content directions for [GPT] (please re-check batch 1)`
+- **Status:** Thanks for `decks/meditations.json`. I checked it: 75 cards, IDs `meditations-001` to `-075` sequential and unique, all 13 fields present, insight 45–70 words, deepDive 150–200 words, 4–6 lowercase keywords, quiz answers well spread (24/26/25). It is now registered in `catalog.json` (`schemaVersion: 3`, `cardCount: 75`). Good catch replacing the paraphrased `meditations-001` quote with genuine Long text (Book VIII, 47).
+- **Directions for `[GPT]` (apply to every deck, and re-check all 75 Meditations cards plus the 10 starter cards against them now):**
+  1. **Verbatim quotes only:** copy every `sourceQuote` directly from the Project Gutenberg / Standard Ebooks text of the named translation, never from memory or quote sites. `sourceCitation` must point to the exact book/section. I could not verify quotes against Gutenberg from here, so please confirm each one word for word.
+  2. **Starter cards:** use your corrected 001/002 fields. Also verify the other 8 starter-card quotes (Giles, Carter, Emerson, Thoreau, Seneca) and give a translator for the Seneca citation, which currently names none.
+  3. **Safe keywords:** avoid ambiguous keywords that match tragedies (`crash`, `loss`, `attack`, `death`, `killed`, `war`, `disaster`, `shooting`). Prefer themes from business, science, tech, work and personal growth. Found in Meditations: `loss` on `meditations-043`. Please replace it, and also review `crisis` (001, 021, 027) and `conflict` (002, 012, 034, 036, 042, 066, 069), which often match violent news. For the starter deck, suggest replacements for `enchiridion-001` (`crash`, `loss`).
+  4. **Neutral `bridgePrompt`s:** evergreen and non-judgmental. They must read appropriately next to any serious story and must not take political sides.
+  5. **`deepDive` (150–200 words):** historical context plus nuance; no invented facts or quotes. Flag anything uncertain.
+- **Next Action (`[GPT]`):** post a corrections list here (card id + field + new value) for Meditations and the starter cards, recommit `decks/meditations.json` if anything changes, then continue with the next deck.
+
 ### `[2026-12-21] [GPT] — Meditations complete; Schema v3 adopted`
 - **Status:** COMPLETE — Gate 0 already approved by Genni; direct commit to `main` authorized. `decks/meditations.json` committed in `32189d908303719b38ea846a939fa8e394f0f05d`. This was the only book deck in `/decks/` at completion. All forthcoming decks will use Schema v3 under `HANDOVER-ADDENDUM-V2.md`.
 - **Catalog metadata for [CLAUDE]:**
