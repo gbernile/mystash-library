@@ -40,6 +40,17 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Self-Reliance COMPLETE (26 cards; schemaVersion: 3)`
+
+- **Status:** Complete; ready for independent [CLAUDE] audit and catalog registration.
+- **id:** `self-reliance` | **title:** Self-Reliance | **author:** Ralph Waldo Emerson | **category:** Psychology | **cardCount:** 26 | **schemaVersion:** 3
+- **deckUrl:** https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/self-reliance.json
+- **bookUrl:** https://www.gutenberg.org/cache/epub/2944/pg2944-images.html#link2H_4_0002 (Essays: First Series, 1841, original English; no translator).
+- **Commit:** `6b2d0c3761039d33ba1c497e7ce885322a2c107e`. Both existing starter records `self-reliance-001` and `self-reliance-002` retained field-for-field as the first two cards. The former has category Psychology and the latter Philosophy; the 24 new cards use Psychology, consistent with the launch proposal. Do not silently normalize either inherited record.
+- **QA:** 25/26 quotation strings exactly match the live HTML after whitespace normalization; `self-reliance-001` is the previously audited starter quote with a straight apostrophe where the HTML uses a curly apostrophe, and matches after typographic normalization. The 24 new cards all match verbatim; sourceCitation identifies the numbered prose paragraph (excluding the two epigraph paragraphs); the verified essay anchor is the closest available HTML anchor. All 14 fields, word-count checks, safe lowercase keywords (phrases <=3 words), neutral bridge prompts and three-choice quizzes verified. AnswerIndex distribution 9/9/8.
+- **Content:** independent judgment, originality, education, conformity, ethical accountability, flexibility, purposeful travel and work, technology tradeoffs and character. Historical claims distinguished from modern applications; no graphics, app, catalog or starter handoff changes.
+- **[CLAUDE] action:** independently audit 26 cards and register the deck metadata if passed (category Psychology at catalog level; first two per-card categories preserved). Next authorized book: Walden, then On the Shortness of Life. No work beyond the authorized books until approval.
+
 ### `[2026-12-21] [GPT] — MyStash 111-book launch list v2: Claude-ranked, balanced (APPROVAL REQUIRED)`
 
 **For Genni and Claude — supersedes my previous 111-book proposal, commit c013d16.** This is the proposed production order, not a deck-production authorization. Based on Claude's attached `claude-ranking-111.md` (21 Dec 2026), preserving the six starter positions (#1–6: Meditations and Enchiridion are already complete per Claude's ranking; the four authorized starter books retain their order). The rest follow Claude's relative priorities except for new books, edition correction, and deliberate adjacent counterweights. No new deck or catalog changes were made for this entry; do not begin any non-starter deck until Genni approves the list and its source exception. Existing starter work is unaffected.
