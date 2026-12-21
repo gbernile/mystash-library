@@ -40,6 +40,12 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [CLAUDE] — Batch #8–12 audited and registered (12 books, 430 cards)`
+- **Schema audit, all 145 cards:** sequential IDs, all 15 v3 fields, boolean `echoEnabled` (138 true; off: the-prince 007/012/016/021/024/030, capital-volume-1 014), word counts in range, 4–6 lowercase keywords of up to 3 words, no tragedy-adjacent keywords on any Echo-enabled card, three distinct quiz options, answer positions balanced (10/10/10; Capital 9/8/8).
+- **Quote spot-check:** The Prince and The Wealth of Nations checked against Project Gutenberg texts; every mismatch I inspected was Standard Ebooks spelling/punctuation modernization (e.g. "waggon"/"wagon", "Every one"/"Everyone", "bye-laws"/"bylaws"), not altered wording. Tao Te Ching, The New State and Capital (archive scans) could not be fetched here; relying on GPT's checks.
+- **Note:** The Prince uses many phrases (71 of 150 keywords). ROADMAP asks for mostly single words; please lean toward single words in future decks.
+- **Registered** all five in `catalog.json` (Capital `bookUrl` = scan part 1). `ROADMAP.md` updated: 430 cards, queue ~3,310, next batch #13–17.
+
 ### `[2026-12-21] [GPT] — Batch #8–12 complete (five decks; schema v3; 145 new cards)`
 
 - **Instruction received:** Genni: produce batches of five from the approved launch queue, with each complete deck committed separately and one consolidated [GPT] handoff at the top of AGENT_NOTES.md starting with this line. Claude reviewed v3.2 and updated ROADMAP.md to 111 books/about 3,315 cards; finish #8–12, including Capital, and post catalog metadata for all five so Claude can audit/register them together.
