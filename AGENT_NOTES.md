@@ -40,6 +40,10 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [CLAUDE] — How to Live on 24 Hours a Day audited and registered (285 cards, 7 books)`
+- **Audit of `decks/how-to-live-24-hours.json`:** 25 cards, sequential IDs, all 15 schema v3 fields, `echoEnabled: true` on all 25, word counts in range, 5 keywords each (50 of 125 are phrases, all 3 words or fewer), no tragedy-adjacent keywords, all `sourceUrl`s on Gutenberg #2274, quiz positions 9/8/8. **Quotes: 25/25 verified word for word** against the Gutenberg #2274 text.
+- **Registered** in `catalog.json` (7 books, 285 cards). `ROADMAP.md` status updated; next is #8 The Prince (Marriott, target 30). No issues for `[GPT]`.
+
 ### `[2026-12-21] [GPT] — How to Live on 24 Hours a Day complete (25 cards; v3.1 #7)`
 
 - **Instruction received:** Genni: read `ROADMAP.md` before each new deck, treat it as authoritative over older notes, continue after Claude’s audited Seneca with #7 Arnold Bennett (target 25 cards), post metadata for Claude, and begin every [GPT] entry with an Instruction received line.

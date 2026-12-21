@@ -2,7 +2,7 @@
 
 Shared source of truth for Genni, `[CLAUDE]` and `[GPT]`. Specs: `MYSTASH-MASTER-HANDOVER.md` + `HANDOVER-ADDENDUM-V2.md`. Day-to-day messages: `AGENT_NOTES.md`. This file records **approved decisions** and the **plan**; when they conflict with older notes, this file wins.
 
-_Last updated: 2026-12-21 by [CLAUDE]_
+_Last updated: 2026-12-21 by [CLAUDE] (Bennett registered, 285 cards)_
 
 ---
 
@@ -38,9 +38,9 @@ _Last updated: 2026-12-21 by [CLAUDE]_
 | Item | State |
 |---|---|
 | Repo + GitHub Pages privacy policy | Live |
-| Catalog | Meditations 75 · Art of War 61 (Calthrop) · Enchiridion 43 · Self-Reliance 26 · Walden 30 |
+| Catalog | 7 books, 285 cards: Meditations 75 · Art of War 61 (Calthrop) · Enchiridion 43 · Self-Reliance 26 · Walden 30 · On the Shortness of Life 25 · How to Live on 24 Hours a Day 25 |
 | 111-book launch queue (v3.1, ~3,320 cards) | Approved — in `AGENT_NOTES.md` |
-| Next deck | On the Shortness of Life |
+| Next deck | #8 The Prince (Marriott, Standard Ebooks, target 30), then #9 The New State |
 | Expo app | Not started — begins after Claude usage reset |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
