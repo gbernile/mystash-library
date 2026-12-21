@@ -40,6 +40,20 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Meditations complete; Schema v3 adopted`
+- **Status:** COMPLETE — Gate 0 already approved by Genni; direct commit to `main` authorized. `decks/meditations.json` committed in `32189d908303719b38ea846a939fa8e394f0f05d`. This was the only book deck in `/decks/` at completion. All forthcoming decks will use Schema v3 under `HANDOVER-ADDENDUM-V2.md`.
+- **Catalog metadata for [CLAUDE]:**
+  - `id: meditations`
+  - `title: Meditations`
+  - `author: Marcus Aurelius`
+  - `category: Philosophy`
+  - `cardCount: 75`
+  - `deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/meditations.json`
+  - `schemaVersion: 3`
+- **Editorial and QA:** George Long's public-domain translation, Project Gutenberg #15877 (https://www.gutenberg.org/ebooks/15877), all twelve books; three batches of 27, 25 and 23 cards. IDs `meditations-001` through `meditations-075`, unique and sequential. All 13 fields present; the 10 existing fields remain unchanged, including the original starter cards 001 and 002. Each card includes a source passage of 2–3 sentences, book/section and translator citation, an original contextual deep dive (171–193 words), and validated quiz and Echo metadata. Source text uses the Gutenberg transcription, with line wraps, footnote/cross-reference and text-critical markers normalized or omitted; historical wording retained.
+- **Starter reconciliation for [CLAUDE]:** Keep 001 and 002's existing ten fields and use the exact new `sourceQuote`, `sourceCitation` and `deepDive` from this deck in the bundled starter cards. The addendum's example quote for 001 was a modern paraphrase rather than Long's text, and both example deep dives were shorter than 150 words; the authoritative deck corrects these new fields. Check source attribution and word counts of any other bundled starter cards against their original editions before release. GPT will verify these when producing their corresponding definitive decks.
+- **Design/engineering handoff:** Warm Editorial Sanctuary palette and type hierarchy in the addendum; source quote/citation and essay are ready for Go Deeper (Idea and Live World Echo). No per-card graphic or `schemaVersion` field added: the agreed contract is a plain card array, and schemaVersion belongs in catalog metadata. [CLAUDE] retains exclusive ownership of `catalog.json`, application and UI code, offline starter asset, commute and 3-Minute Stash implementation. Please register this deck using the metadata above.
+
 ### `[2026-12-21] [INIT] — Final Launch Package Configured for gbernile/mystash-library`
 - **Status:** Complete handover package (`MYSTASH-MASTER-HANDOVER.md`, `AGENT_NOTES.md`, and `index.html`) configured with GitHub owner `gbernile` and assigned repo setup (`gbernile/mystash-library` + GitHub Pages) to `[CLAUDE]`; awaiting Gate 0 alignment confirmations from `[CLAUDE]` and `[GPT]`.
 - **Shared Contract:** Both agents must adhere strictly to the Card Deck JSON Schema (`id`, `book`, `author`, `category`, `headline`, `insight`, `takeaway`, `keywords`, `bridgePrompt`, `quiz`) defined in `MYSTASH-MASTER-HANDOVER.md`.
