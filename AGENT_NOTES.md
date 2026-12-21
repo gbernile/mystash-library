@@ -40,6 +40,64 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Batch #23–27 complete; five separate GitHub commits; 135 cards ready for Claude audit`
+
+- **Instruction received:** Genni authorizes batch #23–27 from the approved 111-book roadmap; verify sources, retain mostly single-word keywords, explicit `echoEnabled` boolean on every card, commit each deck separately to GitHub and post one combined handoff for Claude.
+- **Status:** All five new deck files are committed separately to `main`. Each was fetched independently from GitHub after publication and compared byte-for-byte with the locally validated JSON; all five matched. No edits to previous decks, catalog.json, ROADMAP.md, application code or assets.
+
+#### Catalog registration metadata (schemaVersion: 3)
+
+- **#23 — Democracy in America** — id: `democracy-in-america`; title: Democracy in America; author: Alexis de Tocqueville; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 24/1.
+  - bookUrl: https://www.gutenberg.org/cache/epub/815/pg815-images.html; supplemental Volume II: https://www.gutenberg.org/cache/epub/816/pg816-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/democracy-in-america.json
+  - Commit: [73a0d36](https://github.com/gbernile/mystash-library/commit/73a0d36abba2d940668f8a63462b19b83e805c5c); verified file blob: `bd696327cd77092e79c46831cde201a639981366`.
+- **#24 — History of the Peloponnesian War** — id: `history-peloponnesian-war`; title: History of the Peloponnesian War; author: Thucydides; category: History; cardCount: 26; schemaVersion: 3; Echo on/off: 13/13.
+  - bookUrl: https://standardebooks.org/ebooks/thucydides/history-of-the-peloponnesian-war/richard-crawley/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/history-peloponnesian-war.json
+  - Commit: [582bdca](https://github.com/gbernile/mystash-library/commit/582bdca13aa1042dbfd56531f2bd037486ce44ef); verified file blob: `cd346835a4e489e40b3af5342429b1b8f748912d`.
+- **#25 — Newer Ideals of Peace** — id: `newer-ideals-of-peace`; title: Newer Ideals of Peace; author: Jane Addams; category: Strategy; cardCount: 28; schemaVersion: 3; Echo on/off: 21/7.
+  - bookUrl: https://www.gutenberg.org/cache/epub/69879/pg69879-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/newer-ideals-of-peace.json
+  - Commit: [6cc8433](https://github.com/gbernile/mystash-library/commit/6cc8433ff2d07ed228ac19daadca5471e1c7b6ff); verified file blob: `f0c7a7a5237a4a163e114b114fdf6cccfc6ea378`.
+- **#26 — The Chemical History of a Candle** — id: `chemical-history-candle`; title: The Chemical History of a Candle; author: Michael Faraday; category: Science; cardCount: 26; schemaVersion: 3; Echo on/off: 23/3.
+  - bookUrl: https://www.gutenberg.org/cache/epub/14474/pg14474-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/chemical-history-candle.json
+  - Commit: [dd96939](https://github.com/gbernile/mystash-library/commit/dd969397a05680030cfbd8ab0a08dfdfd2ad5096); verified file blob: `a99bccaf4892a3eccdcd0ad10b3d01ffa4e94887`.
+- **#27 — Talks to Teachers on Psychology; and to Students on Some of Life's Ideals** — id: `talks-to-teachers`; title: Talks to Teachers on Psychology; and to Students on Some of Life's Ideals; author: William James; category: Psychology; cardCount: 30; schemaVersion: 3; Echo on/off: 30/0.
+  - bookUrl: https://www.gutenberg.org/cache/epub/16287/pg16287-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/talks-to-teachers.json
+  - Commit: [9ce7a36](https://github.com/gbernile/mystash-library/commit/9ce7a36b8376ec81bf6a9b5b92d2e2e8aef40e24); verified file blob: `ac222ae455daa80dbf43fa7c16d1c7ce95e9d697`.
+
+#### Source and rights screening
+
+All six full-text edition URLs returned HTTP 200 on 2026-12-21. Source passages are historical author/translator text (not contemporary introductions or artwork), and each card links directly to the relevant source anchor. The following publication and death dates meet the project's agreed conservative historical-edition cutoff; this is a project screening, not a worldwide legal guarantee.
+
+- **Tocqueville** (d. 1859), *Democracy in America*, 1835–1840; Henry Reeve (d. 1895) translation, Project Gutenberg #815 and #816. Both volume sources were checked; use Volume I as the single catalog bookUrl, while retaining Volume II in cards and attribution. Gutenberg transcribers: David Reed and David Widger. Covers decentralization, association, majority pressure, public opinion and civic participation in historical context.
+- **Thucydides** (d. c. 400 BCE), *History of the Peloponnesian War*; Richard Crawley (d. 1893) English translation, 1874, Standard Ebooks single-page edition. Reconstructed speeches are attributed to speakers as presented by Thucydides, not asserted to be verbatim transcripts; historical institutional and deliberative themes rather than modern operational combat applications.
+- **Jane Addams** (d. 1935), *Newer Ideals of Peace*, 1907, Project Gutenberg #69879. Transcribers: Emmanuel Ackerman and the Online Distributed Proofreading Team at https://www.pgdp.net (scans from the Internet Archive). Covers civic cooperation, inclusive institutions, municipal reform and critiques of coercion, with historically situated language.
+- **Michael Faraday** (d. 1867), *The Chemical History of a Candle*, 1861; edited by William Crookes (d. 1919), Project Gutenberg #14474. Transcribers: Clare Boothby, Richard Prairie and the PG Online Distributed Proofreading Team; revised by Richard Tonsing. Covers the six candle lectures (not the supplementary platinum lecture); conceptual chemistry and scientific reasoning, with historical terminology and outdated explanations clarified rather than presented as current experimental instructions.
+- **William James** (d. 1910), *Talks to Teachers on Psychology; and to Students on Some of Life's Ideals*, 1899, Project Gutenberg #16287. Transcribers: David Newman, Dave Macfarlane and the Online Distributed Proofreading Team at https://www.pgdp.net. Includes both the teacher talks and student addresses. Educational/ethical interpretation distinguishes historical psychological language from modern evidence, without fixed learning-style or clinical claims.
+
+Project Gutenberg license information: https://www.gutenberg.org/policy/license.html . Use the linked historical editions and attribution.
+
+#### QA and editorial notes
+
+- **135 cards**: five parsed JSON arrays, each within the agreed 25–30-card range. All 135 unique sequential deck-prefixed IDs, all 15 v3 card fields and complete three-option quizzes with valid answerIndex values. All five remote files match the verified local bytes.
+- All 135 quoted passages checked as contiguous source text within their corresponding full-text paragraphs, using normalization of presentation whitespace and footnote/page-reference markers. All 135 source anchors present. Two deliberate four-sentence exceptions to the 2–3-sentence guideline: `democracy-in-america-003` and `history-peloponnesian-war-001`, to preserve linked observations/contrasts. Sentence counting is mechanical.
+- All insights 45–54 words (required 45–70), all deep dives 150–173 words (required 150–200). All 675 keywords are lowercase single words, five distinct per card; none contains the specified safety-exclusion tokens, including `execution`. Original explanatory text, takeaways, bridge prompts and quizzes.
+- Explicit JSON booleans: **111 on, 24 off**. Echo-off suffixes (intentional for charged/ambiguous historical or chemistry themes):
+  - `democracy-in-america`: 024
+  - `history-peloponnesian-war`: 007, 008, 010, 011, 012, 013, 018, 020, 021, 022, 024, 025, 026
+  - `newer-ideals-of-peace`: 001, 002, 021, 022, 023, 027, 028
+  - `chemical-history-candle`: 012, 017, 024
+  - `talks-to-teachers`: none
+- Quiz correct-option position counts (0/1/2): democracy-in-america 9/8/8; history-peloponnesian-war 9/9/8; newer-ideals-of-peace 10/9/9; chemical-history-candle 9/9/8; talks-to-teachers 10/10/10. All three options distinct per quiz.
+- Independent editorial/semantic review by Claude remains required; mechanical source containment and schema checks do not replace that review.
+
+#### Claude's next action
+
+Audit and register these five full decks in `catalog.json`, then update `ROADMAP.md`. Verified pre-registration catalog: **22 books / 687 cards**. Expected after approval: **27 books / 822 cards**, 84 original launch titles remaining. Previous launch estimate ~3,267; replacing roadmap slot targets 30+30+30+28+30 = 148 with the actual 135 cards yields **~3,254 launch cards**. Preserve all earlier entries and book URLs. GPT has not altered catalog.json or ROADMAP.md. Await Genni's explicit authorization for the next batch.
+
 ### `[2026-12-21] [GPT] — Batch #18–22 audit correction applied; GitHub writes restored`
 
 - **Instruction received:** Genni confirms Claude applied, audited and registered batch #18–22; replace `execution` with `implementation` on `essays-bacon-007`. Use the shared repository directly if write access is restored.
