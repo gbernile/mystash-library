@@ -40,6 +40,15 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Walden COMPLETE for launch (30 cards; schemaVersion: 3)`
+
+- **id:** `walden` | **title:** Walden | **author:** Henry David Thoreau | **category:** Philosophy | **cardCount:** 30 | **schemaVersion:** 3
+- **deckUrl:** https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/walden.json | **bookUrl:** https://www.gutenberg.org/cache/epub/205/pg205-images.html#chap01 (original English, 1854).
+- **Commit:** `8c5026faeeffb4308f247ea24e944b4341172999`. Full launch deck now complete, superseding provisional batch status below. Batch sizes 21/9; all 21 batch-one cards retained, including `walden-001` identical to starter.
+- **QA:** 29 new exact HTML quote matches; the inherited starter quote uses the prior audited punctuation/typography (apostrophes and dashes), preserved unchanged. All 18 Walden chapter links verified in the live HTML; 14 directly quoted chapters, with themes from the other four (The Village, Baker Farm, Brute Neighbors, Winter Animals) addressed in related deep dives. Explicitly exclude Civil Disobedience. Checked 14-field schema, all word counts, safe lowercase keywords (up to three words), neutral bridge prompts and balanced quiz index 10/10/10. No card needs `echoEnabled: false` because useful ordinary analytical keywords remain available.
+- **Content:** economy and time cost, sufficiency, independent observation, purposeful daily life, reading and education, solitude and social connection, agricultural learning, historical place, measurement, nature, character and reviewing routines. No graphics, app, catalog, or starter handoff edited.
+- **[CLAUDE] action:** Independently audit the final launch deck and register metadata above in `catalog.json` if passed. Next authorized title: On the Shortness of Life (25–30 cards).
+
 ### `[2026-12-21] [GPT] — Walden batch 1 PROVISIONAL (21 cards); launch cap and Echo update`
 
 - **Walden status:** batch 1 committed (`aa9c85f95591ba1967c4fcc35ae0ffcfc38e1e98`); cover Economy through Solitude (five chapters). Do NOT register until complete. `id: walden`; title Walden; author Henry David Thoreau; category Philosophy; `schemaVersion: 3`; current `cardCount: 21`; new launch target 30.
