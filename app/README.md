@@ -77,10 +77,14 @@ video (`youtube`, its 11 characters), the number of the idea it is closest to (`
 The app plays it in TED's or YouTube's own player (`components/Player.web.tsx`), and loads nothing from them until the visitor presses play.
 
 - Every registered book needs a talk, and no talk is used twice. `tools/check_library.py` checks both.
-- Before adding a YouTube video, check that it may be embedded: `https://www.youtube.com/oembed?format=json&url=<its address>` must answer.
+- Before adding a YouTube video, check that it may be embedded: `https://www.youtube.com/oembed?format=json&url=<its address>` must answer. That isn't enough for a broadcast: play it once too, because one that was taken down still answers.
 - YouTube's rules: nothing may cover the player, and it must be at least 200 points high and wide. TED's: use its own player, with credit and a link.
 - The players' two hosts are allowed by `frame-src` in `hosting/_headers`.
 - On phones the talk opens at TED or YouTube for now (`components/Player.tsx`). A player inside the app needs `react-native-webview`, to be added with the phone build.
+- `debates` in the same file holds recorded debates, one for each question (`question`), with `ideas`: the ids of the ideas it argues about,
+  from whichever books they come. A debate belongs to ideas, not to a book, so a book may have none. Take real recordings of real people, from
+  the makers' own channel, and the whole evening rather than a clip where there is one (`minutes` tells the visitor). An idea has one debate at most. A debate shows only the ideas whose books are registered,
+  and stays hidden while it has none, but don't name an idea before its book may be published. To find ideas for a new debate, compare its question with `match/`, then read and choose.
 - To take a talk down, replace it. To close the hall, set `features.hall` to false in `catalog.json`.
 
 ## Match my content

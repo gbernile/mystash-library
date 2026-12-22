@@ -21,6 +21,8 @@ export type Routes = {
   Hall: undefined;
   HallTopic: { room: string };
   Talk: { bookId: string };
+  Debates: undefined;
+  Debate: { id: string };
   Collection: undefined;
   Desk: undefined;
   Guide: undefined;

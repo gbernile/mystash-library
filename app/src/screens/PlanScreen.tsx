@@ -26,7 +26,7 @@ export function PlanScreen() {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { width, height } = useStage();
-  const { rooms, features, byId } = useLibrary();
+  const { rooms, features, byId, debates } = useLibrary();
   const wing = features.hall ? WING : 0;
   const talks = [...byId.values()].filter((book) => book.talk).length;
   const { readPerBook } = useProgress();
@@ -83,13 +83,13 @@ export function PlanScreen() {
           {wing > 0 && (
             <Pressable
               accessibilityRole="button"
-              accessibilityLabel={`Lecture hall, ${talks} talks`}
+              accessibilityLabel={`Lecture hall, ${talks} talks and ${debates.length} debates`}
               onPress={() => nav.navigate('Hall')}
               style={[box(41, 15 - wing, 266, wing - 15), styles.room, { borderTopLeftRadius: 84 * scale, borderTopRightRadius: 84 * scale }]}
             >
               <Image source={require('../../assets/museum/plan-hall.jpg')} contentFit="cover" style={[StyleSheet.absoluteFill, { opacity: 0.8 }]} />
               <Text style={[styles.name, { fontSize: 24 * scale, lineHeight: 28 * scale }]}>Lecture hall</Text>
-              <Text style={[styles.count, { fontSize: 13 * scale, lineHeight: 18 * scale }]}>{talks} talks</Text>
+              <Text style={[styles.count, { fontSize: 13 * scale, lineHeight: 18 * scale }]}>{talks} talks{debates.length ? `, ${debates.length} debates` : ''}</Text>
             </Pressable>
           )}
           {(wing ? [...DOORS, ...HALL_DOORS] : DOORS).map((d, i) => (

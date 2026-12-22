@@ -6,16 +6,16 @@ import { builtInDeck, builtInPainting } from './builtIn';
 import { readCached, writeCached } from './deviceCache';
 import { isVersion } from './isVersion';
 import { inSections } from './sections';
-import { talksIn, type Talk } from './talks';
+import { debatesIn, talksIn, type Debate, type Talk } from './talks';
 import { typeset } from './typography';
 import type { ArtManifest, Book, Card, Catalog } from './types';
 
-export type Shelf = { catalog: Catalog; art: ArtManifest; talks: Map<string, Talk> };
+export type Shelf = { catalog: Catalog; art: ArtManifest; talks: Map<string, Talk>; debates: Debate[] };
 
 export const bundledShelf: Shelf = {
   catalog: bundledCatalog as Catalog,
   art: bundledArt as unknown as ArtManifest,
-  talks: talksIn(bundledTalks),
+  ...hallIn(bundledTalks),
 };
 
 const builtInVersions = new Map(bundledShelf.catalog.books.map((b) => [b.id, b.deckVersion]));
@@ -31,15 +31,19 @@ async function download(url: string, options?: RequestInit): Promise<string> {
 
 const isCatalog = (x: Catalog) => Array.isArray(x?.books) && x.books.every((b) => b.id && b.deckUrl && b.category);
 
+function hallIn(file: unknown) {
+  return { talks: talksIn(file), debates: debatesIn(file) };
+}
+
 /** The hall can do with the talks the app came with, so a list that is missing or damaged holds nothing else up. */
-function parseTalks(text: string | null) {
+function parseHall(text: string | null) {
   try {
-    const talks = talksIn(text && JSON.parse(text));
-    if (talks.size) return talks;
+    const hall = hallIn(text && JSON.parse(text));
+    if (hall.talks.size) return hall;
   } catch {
     // Fall through
   }
-  return bundledShelf.talks;
+  return { talks: bundledShelf.talks, debates: bundledShelf.debates };
 }
 
 function parseShelf(catalogText: string | null, artText: string | null, talksText: string | null): Shelf | null {
@@ -47,7 +51,7 @@ function parseShelf(catalogText: string | null, artText: string | null, talksTex
     if (!catalogText || !artText) return null;
     const catalog = JSON.parse(catalogText) as Catalog;
     const art = JSON.parse(artText) as ArtManifest;
-    return isCatalog(catalog) && art.works ? { catalog, art, talks: parseTalks(talksText) } : null;
+    return isCatalog(catalog) && art.works ? { catalog, art, ...parseHall(talksText) } : null;
   } catch {
     return null;
   }

@@ -5,7 +5,7 @@ import { test } from 'node:test';
 
 import { bestVoice, partsOf, placeOf, scriptFor, sentences } from '../src/audio/script.ts';
 import { nextSpeed, rateFor } from '../src/audio/speed.ts';
-import { ideaOf, pageOfTalk, playerOf, talksIn } from '../src/content/talks.ts';
+import { debatesIn, ideaOf, pageOfFilm, playerOf, talksIn } from '../src/content/talks.ts';
 import { decoded, publicPage } from '../hosting/article.mjs';
 import { given, mayNeedHelp } from '../src/matcher/given.ts';
 import { DEPTH, passagesOf } from '../../match/meaning.mjs';
@@ -448,14 +448,21 @@ test('a talk needs a plain name at TED or YouTube, and says which idea it goes w
   assert.deepEqual([...talks.keys()], ['a', 'b']);
   assert.equal(playerOf(talks.get('a')!), 'https://embed.ted.com/talks/someone_a_talk');
   assert.match(playerOf(talks.get('b')!), /^https:\/\/www\.youtube-nocookie\.com\/embed\/abc-DEF_123\?/);
-  assert.equal(pageOfTalk(talks.get('b')!), 'https://www.youtube.com/watch?v=abc-DEF_123');
+  assert.equal(pageOfFilm(talks.get('b')!), 'https://www.youtube.com/watch?v=abc-DEF_123');
   assert.equal(ideaOf('the-prince', talks.get('a')!), 'the-prince-007');
   for (const damaged of [null, [], {}, { talks: 3 }, 'x']) assert.equal(talksIn(damaged).size, 0);
 });
 
+test('a debate needs a question, a film that can play here, and ideas', () => {
+  const debate = { question: 'Why?', room: 'Philosophy', title: 'A', channel: 'B', why: 'Because.', youtube: 'abc-DEF_123', ideas: ['the-prince-007'] };
+  const debates = debatesIn({ debates: { a: debate, b: { ...debate, youtube: 'x"' }, c: { ...debate, ideas: 'the-prince-007' }, d: { ...debate, question: undefined }, e: null } });
+  assert.deepEqual(debates.map(({ id }) => id), ['a']);
+  for (const damaged of [null, [], {}, { debates: 3 }, 'x']) assert.equal(debatesIn(damaged).length, 0);
+});
+
 test('the lecture hall and its talks have addresses of their own', () => {
   const rooms = ['Philosophy'];
-  for (const hash of ['hall', 'hall-philosophy', 'talk-the-prince']) assert.equal(hashFor(placeFor(hash, rooms)), hash);
+  for (const hash of ['hall', 'hall-philosophy', 'talk-the-prince', 'debates', 'debate-free-will']) assert.equal(hashFor(placeFor(hash, rooms)), hash);
   assert.equal(placeFor('hall-nowhere', rooms).name, 'Entrance');
 });
 

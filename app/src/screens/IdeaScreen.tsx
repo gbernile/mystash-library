@@ -25,7 +25,7 @@ import { useNav, type Routes, type Walk } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
 import { useStories } from '../sources/StoriesProvider';
 import { colors, fonts, useStage } from '../theme';
-import { TalkPane } from './HallScreens';
+import { DebatePane, TalkPane } from './HallScreens';
 
 export function IdeaScreen({ route }: StaticScreenProps<Routes['Idea']>) {
   const nav = useNav();
@@ -118,6 +118,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
             <Idea card={card} at={lineAt} />
             <WindowPane card={card} />
             <TalkPane book={book} cardId={card.id} />
+            <DebatePane cardId={card.id} />
             <View>
               <Fold
                 title="Go deeper"

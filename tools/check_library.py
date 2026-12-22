@@ -128,6 +128,37 @@ def check_talks(books):
     return len(talks)
 
 
+def check_debates(card_ids, rooms):
+    """The recorded debates: one for each question, tied to ideas that are here, and one debate at most for each idea."""
+    file = read('talks.json')
+    debates = file.get('debates', {})
+    films = {talk.get('youtube') or talk.get('ted'): f'the talk for {bid}' for bid, talk in file.get('talks', {}).items()}
+    taken = {}
+    for did, debate in debates.items():
+        wrong = lambda what: problems.append(f'talks.json, debate {did}: {what}')
+        if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', did):
+            wrong('its name should be lowercase words joined by hyphens')
+        youtube = debate.get('youtube') or ''
+        if not re.fullmatch(r'[\w-]{11}', youtube):
+            wrong('needs the 11 characters of a YouTube video')
+        elif films.setdefault(youtube, did) != did:
+            wrong(f'is the same film as {films[youtube]}')
+        for key in ('question', 'title', 'channel', 'why') + (('speakers',) if 'speakers' in debate else ()):
+            text = debate.get(key)
+            if not isinstance(text, str) or not text.strip() or text != text.strip() or STRAY.search(text) or '"' in text or "'" in text:
+                wrong(f'{key} is missing, or has stray spaces, markup or straight quotation marks')
+        if debate.get('room') not in rooms:
+            wrong('room should be one of the topics')
+        if not debate.get('ideas'):
+            wrong('argues about no idea')
+        for idea in debate.get('ideas') or []:
+            if idea not in card_ids:
+                wrong(f'{idea} is not a registered idea')
+            if taken.setdefault(idea, did) != did:
+                wrong(f'{idea} already has the debate {taken[idea]}')
+    return len(debates)
+
+
 def house_style(decks):
     """How far the registered ideas are from the house style in ROADMAP.md. A count to watch, never a failure."""
     OWN = ('headline', 'insight', 'takeaway', 'deepDive', 'bridgePrompt')
@@ -228,12 +259,13 @@ def main():
             problems.append(f'decks/{name}: is not valid JSON ({error})')
 
     talks = check_talks(books)
+    debates = check_debates(seen_cards, {book.get('category') for book in books})
     for note in notes:
         print('Note:', note)
     print(house_style(decks))
     for problem in problems:
         print('PROBLEM:', problem)
-    print(f'{len(seen_books)} books and {len(seen_cards)} ideas checked, {talks} talks, {waiting} decks waiting to be registered: {len(problems)} problems, {len(notes)} notes')
+    print(f'{len(seen_books)} books and {len(seen_cards)} ideas checked, {talks} talks, {debates} debates, {waiting} decks waiting to be registered: {len(problems)} problems, {len(notes)} notes')
     sys.exit(1 if problems else 0)
 
 

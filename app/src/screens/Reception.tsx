@@ -152,7 +152,7 @@ export function ReceptionScreen() {
             </Pressable>
           )}
           {features.hall && (
-            <Pressable accessibilityRole="button" accessibilityLabel="Lecture hall: tonight’s talks" onPress={() => nav.navigate('Hall')} style={[features.guide ? place(0.49, 1.5575, 0.335, 0.115) : place(0.18, 1.5575, 0.645, 0.115), styles.guide]}>
+            <Pressable accessibilityRole="button" accessibilityLabel="Lecture hall: tonight’s talks and a debate" onPress={() => nav.navigate('Hall')} style={[features.guide ? place(0.49, 1.5575, 0.335, 0.115) : place(0.18, 1.5575, 0.645, 0.115), styles.guide]}>
               <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Lecture hall</Text>
               <Icon name="next" size={Math.min(20, width * 0.05)} />
             </Pressable>
