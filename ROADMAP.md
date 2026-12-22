@@ -2,7 +2,7 @@
 
 Shared source of truth for Genni, `[CLAUDE]` and `[GPT]`. Specs: `MYSTASH-MASTER-HANDOVER.md` + `HANDOVER-ADDENDUM-V2.md`. Day-to-day messages: `AGENT_NOTES.md`. This file records **approved decisions** and the **plan**; when they conflict with older notes, this file wins.
 
-_Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
+_Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progress)_
 
 ---
 
@@ -20,6 +20,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 - **bridgePrompts:** evergreen, neutral, never take political sides.
 - **Ideological balance:** no one-sided shelf. Capitalist classics are paired with counterweights (e.g. Smith ↔ Marx), same for politics and religion. Cards present ideas fairly without endorsing them.
 - **History balance:** the room must not be mostly memoirs. In Wave 3, at least 12 of the 18 History books are broad histories of peoples, periods or events; at most 6 are memoirs, diaries or biographies.
+- **Quizzes:** three options; the wrong ones must be believable misreadings, similar in length and tone to the right one.
 - **Deck size:** new decks 25–30 cards. Finished decks ship **in full**; `cardCount` = full deck size. No starter/launch subsets.
 
 ### Live World Echo
@@ -44,10 +45,10 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 | Item | State |
 |---|---|
 | Repo + GitHub Pages privacy policy | Live |
-| Catalog | Wave 1 complete: 111 books, 2,963 cards, all quotes checked against the source texts. Titles and counts are in `catalog.json` |
+| Catalog | 131 books, 3,489 cards (all of Wave 1 plus Wave 2 #112–131), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
-| Next for `[GPT]` | Wave 2, on hold until Genni's go-ahead |
+| Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–131 done; next is #132–151 |
 | Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 84 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
@@ -59,7 +60,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 2. **Full v1 features:** live RSS Echo with safeguards, BYOK AI (Gemini free tier first, Test Connection), audio, quizzes, streaks, reminders.
 3. **Web test-launch** on GitHub Pages.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
-5. **Store launch** with 111 books; then add books steadily ("New this week") toward 1,111.
+5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.
 
 ---
 
