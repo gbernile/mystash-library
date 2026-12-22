@@ -38,16 +38,18 @@ export function openText(index: BookIndex, texts: string[]): FullText | null {
 
 function paginate(index: BookIndex, lines: string[]): Page[] {
   const pages: Page[] = [];
+  const hidden = new Set((index.skip ?? []).flatMap(([a, b]) => Array.from({ length: b - a }, (_, i) => a + i)));
+  const sizeOf = (i: number) => (hidden.has(i) ? 0 : lines[i]!.length);
   index.chapters.forEach(([start, body], chapter) => {
     const part = index.parts.find(([a, b]) => start >= a && start < b) ?? index.parts[index.parts.length - 1]!;
     const end = Math.min(index.chapters[chapter + 1]?.[0] ?? Infinity, part[1]);
     let left = 0;
-    for (let i = body; i < end; i++) left += lines[i]!.length;
+    for (let i = body; i < end; i++) left += sizeOf(i);
     let from = start;
     let size = 0;
     for (let i = body; i < end; i++) {
-      size += lines[i]!.length;
-      left -= lines[i]!.length;
+      size += sizeOf(i);
+      left -= sizeOf(i);
       if (size >= PAGE && left > PAGE / 3 && !lines[i]!.trim()) {
         pages.push({ from, to: i, chapter, opens: from === start });
         from = i;

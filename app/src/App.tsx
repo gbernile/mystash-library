@@ -13,7 +13,6 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { NarratorProvider } from './audio/NarratorProvider';
 import { LibraryProvider, useLibrary } from './content/LibraryProvider';
-import { forgetOldKeys } from './guide/forgetOldKeys';
 import { navigationRef, type Routes } from './navigation/routes';
 import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
 import { NoteTab } from './notes/NoteTab';
@@ -69,10 +68,6 @@ function Museum() {
   const open = ready && (fontsLoaded || !!fontError);
   const start = useMemo(() => initialState(ROOM_NAMES), []);
   const onStateChange = useBrowserHistory(ROOM_NAMES);
-
-  useEffect(() => {
-    forgetOldKeys().catch(() => {});
-  }, []);
 
   useEffect(() => {
     if (open) SplashScreen.hideAsync();

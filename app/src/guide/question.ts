@@ -23,7 +23,7 @@ export function openersFor({ atWindow, story, plugin }: { atWindow?: boolean; st
 const SEARCH_NEWS =
   'Search the web for a real story from the past seven days, from a trusted news source, and give its headline, source, date and link. Choose a calm subject such as science, work, technology, nature or the arts, not a death, a disaster, a war, a crime or party politics. If you can’t search the web, or nothing fits well, say so and don’t invent a story. Say where the comparison breaks down.';
 
-type Subject = { card: Card; book: Book; story?: Pick<Story, 'title' | 'source' | 'url' | 'sample'>; webUrl?: string; plugin?: boolean };
+type Subject = { card: Card; book: Book; story?: Pick<Story, 'title' | 'source' | 'url'>; webUrl?: string; plugin?: boolean };
 
 const linkTo = (card: Card, webUrl?: string) =>
   webUrl?.startsWith('https://') && `${webUrl.replace(/[#/]*$/, '')}/#${hashFor({ name: 'Idea', params: { id: card.id, walk: 'book' } })}`;
@@ -37,12 +37,12 @@ export function messageFor(question: string, { card, book, story: inView, webUrl
     question.trim(),
     `I’m reading about an idea from ${book.title}, by ${book.author}.`,
     `The idea: ${card.headline}\n${card.insight}\n${card.takeaway}`,
-    `The original words (${card.sourceCitation}): “${card.sourceQuote}”`,
+    `The original words, from ${card.sourceCitation}: “${card.sourceQuote}”`,
     link && `This idea in the museum: ${link}`,
     plugin
       ? `Use the Museum of Human Ideas, which I’ve added to you as a plugin or connector. This idea’s ID there is ${card.id}. Link every idea and room you mention, with the links the museum gives you. If you can’t reach the museum, tell me, and don’t guess what it holds.`
       : link && 'If you mention the museum, use only that link. Don’t guess others.',
-    story && `${story.sample ? 'An invented news story' : 'A story in the news today'}: “${story.title}”${story.sample ? '' : ` (${story.source})`}${story.url ? `\n${story.url}` : ''}`,
+    story && `A recent news story: “${story.title}” (${story.source})\n${story.url}`,
     findStory && SEARCH_NEWS,
     `Please answer in plain, modern English, in about ${plugin ? 200 : 120} words. ${findStory ? 'From the book, quote' : 'Quote'} only the words above${plugin ? ' or quotations the museum gives you' : ''}, and say when you aren’t sure or when scholars disagree.${
       story ? ' You may only know the headline, so don’t guess at details, and say where the comparison breaks down.' : ''
@@ -52,17 +52,17 @@ export function messageFor(question: string, { card, book, story: inView, webUrl
     .join('\n\n');
 }
 
-/** Ways to begin at the front desk, where no idea is open. */
+/** Ways to begin at the reception, where no idea is open. */
 export const deskOpeners = (plugin: boolean) =>
   plugin
-    ? ['Plan a short museum visit about patience', 'What does the museum have on money and happiness?', 'Find two ideas that disagree about who should rule']
+    ? ['Plan a short museum visit about patience', 'What does the museum have on money and happiness?', 'Find two ideas that disagree about government']
     : ['What do today’s three ideas have in common?', 'Which of them could help me this week, and how?', 'Where would their authors disagree?'];
 
 export const deskNewsOpener = (plugin: boolean) => (plugin ? MUSEUM_NEWS_OPENER : 'Find a story in this week’s news that one of these ideas helps explain');
 
 type Desk = { ideas?: { card: Card; book: Book }[]; webUrl?: string; plugin: boolean; news?: boolean };
 
-/** A question asked at the front desk. With the plugin, the AI looks ideas up itself; otherwise the day's ideas go with it. */
+/** A question asked at the reception. With the plugin, the AI looks ideas up itself; otherwise the day's ideas go with it. */
 export function deskMessageFor(question: string, { ideas = [], webUrl, plugin, news }: Desk): string {
   const handed = plugin ? [] : ideas;
   const site = webUrl?.startsWith('https://') && webUrl;
@@ -76,7 +76,7 @@ export function deskMessageFor(question: string, { ideas = [], webUrl, plugin, n
         `${card.headline} (${book.title}, by ${book.author})`,
         card.insight,
         card.takeaway,
-        `The original words (${card.sourceCitation}): “${card.sourceQuote}”`,
+        `The original words, from ${card.sourceCitation}: “${card.sourceQuote}”`,
         linkTo(card, webUrl) && `In the museum: ${linkTo(card, webUrl)}`,
       ]
         .filter(Boolean)

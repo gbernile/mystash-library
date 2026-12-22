@@ -11,7 +11,7 @@ import { useProgress } from '../progress/ProgressProvider';
 import { useTodaysIdeas } from '../today/useTodaysIdeas';
 import { colors } from '../theme';
 
-/** The AI guide, asked at the front desk: a question, this week's news, or the whole museum in the reader's own AI. */
+/** The AI guide, asked at the reception: a question, this week's news, or the whole museum in the reader's own AI. */
 export function GuideScreen() {
   const { webUrl } = useLibrary().catalog;
   const { settings, toggleSetting } = useProgress();
@@ -25,7 +25,7 @@ export function GuideScreen() {
   return (
     <DimPage title="AI guide">
       <View style={{ gap: 12 }}>
-        <Small>Your question goes to the AI app you already use. The museum never sees the conversation, and it costs nothing extra here.</Small>
+        <Small>Your question goes to the AI app you already use. The museum never sees the conversation, and charges nothing.</Small>
         <PluginChoice handed="Today’s ideas" />
         <View style={{ marginTop: 8 }}>
           <Fold title="Ask the guide" line={plugin ? 'About anything in the museum' : 'About today’s three ideas'}>

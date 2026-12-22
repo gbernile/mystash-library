@@ -103,7 +103,7 @@ export function ReceptionScreen() {
           />
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={`Today’s special, ${tour.seen ? `${tour.seen} of 3 works seen` : '3 works'}`}
+            accessibilityLabel={`Today’s special, ${tour.seen ? `${tour.seen} of 3 ideas seen` : '3 ideas'}`}
             onPress={today}
             style={place(DOORS.today, DOOR.top, DOOR.width, DOOR.height)}
           />
@@ -137,7 +137,7 @@ export function ReceptionScreen() {
               <Icon name="next" size={20} />
             </Pressable>
           )}
-          <Pressable accessibilityLabel="Bell: ask at the front desk" onPress={() => nav.navigate(features.guide ? 'Guide' : 'Desk')} style={place(0.09, 1.31, 0.13, 0.13)} />
+          <Pressable accessibilityLabel="Bell: ask the AI guide" onPress={() => nav.navigate(features.guide ? 'Guide' : 'Desk')} style={place(0.09, 1.31, 0.13, 0.13)} />
           <Pressable accessibilityLabel="Printed floor plans" onPress={() => nav.navigate('Plan')} style={place(0.77, 1.34, 0.15, 0.12)} />
         </Animated.View>
       </ScrollView>
@@ -151,7 +151,7 @@ export function ReceptionScreen() {
         locations={[0, 0.38, 1]}
         style={[styles.footer, { paddingBottom: insets.bottom + 12 }]}
       >
-        {stuck && <Small style={styles.stuck}>Today’s works need a connection. Try again when you’re online.</Small>}
+        {stuck && <Small style={styles.stuck}>Today’s ideas need a connection. Try again when you’re online.</Small>}
         <View style={styles.links}>
           <Go quiet label="Floor plan" style={styles.link} onPress={() => nav.navigate('Plan')} />
           <Go quiet label="Audio guide" style={styles.link} onPress={listen} />

@@ -7,6 +7,7 @@ import { useLibrary } from '../content/LibraryProvider';
 import { useNav, type Routes } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
 import { COLLECTION_WALL, ROOM_NAMES, roomLook } from '../rooms';
+import { curly } from '../content/typography';
 import { useOpenBook } from '../today/openBook';
 
 export function RoomScreen({ route }: StaticScreenProps<Routes['Room']>) {
@@ -75,7 +76,7 @@ export function CollectionScreen() {
   const { kept } = useProgress();
   const works = kept.flatMap(({ id, headline }) => {
     const book = byId.get(bookIdOf(id));
-    return book ? [{ key: id, book, title: headline, line: `${book.author}, ${book.shortTitle}` }] : [];
+    return book ? [{ key: id, book, title: curly(headline), line: `${book.author}, ${book.shortTitle}` }] : [];
   });
   return (
     <Stage>
