@@ -2,6 +2,7 @@ import { LIBRARY_BASE, LIBRARY_ORIGIN } from '../config';
 import bundledArt from './bundled/art.json';
 import bundledCatalog from './bundled/catalog.json';
 import welcomeCards from './bundled/welcome-cards.json';
+import { inSections } from './sections';
 import { readCached, writeCached } from './deviceCache';
 import type { ArtManifest, Book, Card, Catalog } from './types';
 
@@ -51,7 +52,7 @@ export async function latestShelf(): Promise<Shelf | null> {
 }
 
 export function toBooks({ catalog, art }: Shelf): Book[] {
-  return catalog.books.map((book) => ({
+  return inSections(catalog).map((book) => ({
     ...book,
     shortTitle: (book.title.split(/[:;(]/)[0] ?? book.title).trim(),
     art: art.works[book.id],

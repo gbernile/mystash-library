@@ -16,7 +16,14 @@ import { roomLook } from '../rooms';
 import { colors, fonts } from '../theme';
 import { useOpenBook } from '../today/openBook';
 
-function ListPage<T extends { id: string }>({ category, title, note, data, renderItem, empty }: {
+function ListPage<T extends { id: string }>({
+  category,
+  title,
+  note,
+  data,
+  renderItem,
+  empty,
+}: {
   category: string;
   title: string;
   note?: string;
@@ -55,17 +62,20 @@ export function WorksScreen({ route }: StaticScreenProps<Routes['Works']>) {
   const open = useOpenBook();
   const { room } = route.params;
   const books = rooms.get(room) ?? [];
-  const row: ListRenderItem<Book> = ({ item }) => (
-    <Pressable accessibilityRole="button" onPress={() => open(item.id)} style={styles.work}>
-      <Artwork book={item} size="small" style={styles.thumb} />
-      <View style={{ flex: 1 }}>
-        <Text style={styles.name}>{item.shortTitle}</Text>
-        <Small>{item.author}</Small>
-        <Small style={{ color: colors.amber }}>
-          {readPerBook.get(item.id) ? `${readPerBook.get(item.id)} of ${item.cardCount} ideas read` : `${item.cardCount} ideas`}
-        </Small>
-      </View>
-    </Pressable>
+  const row: ListRenderItem<Book> = ({ item, index }) => (
+    <>
+      {item.section && item.section !== books[index - 1]?.section ? <Title style={styles.section}>{item.section}</Title> : null}
+      <Pressable accessibilityRole="button" onPress={() => open(item.id)} style={styles.work}>
+        <Artwork book={item} size="small" style={styles.thumb} />
+        <View style={{ flex: 1 }}>
+          <Text style={styles.name}>{item.shortTitle}</Text>
+          <Small>{item.author}</Small>
+          <Small style={{ color: colors.amber }}>
+            {readPerBook.get(item.id) ? `${readPerBook.get(item.id)} of ${item.cardCount} ideas read` : `${item.cardCount} ideas`}
+          </Small>
+        </View>
+      </Pressable>
+    </>
   );
   return <ListPage category={room} title={room} note={`${books.length} books in this room`} data={books} renderItem={row} />;
 }
@@ -99,6 +109,7 @@ export function IdeasScreen({ route }: StaticScreenProps<Routes['Ideas']>) {
 }
 
 const styles = StyleSheet.create({
+  section: { fontSize: 31, lineHeight: 36, color: colors.amber, marginTop: 6, marginBottom: 16 },
   work: { flexDirection: 'row', gap: 18, alignItems: 'center', marginBottom: 20 },
   thumb: { width: 84, height: 104 },
   name: { fontFamily: fonts.display, fontSize: 25, lineHeight: 28, color: colors.ivory, marginBottom: 2 },

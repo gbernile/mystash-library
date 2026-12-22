@@ -24,7 +24,7 @@ export function RoomScreen({ route }: StaticScreenProps<Routes['Room']>) {
         heading={room}
         works={books.map((book) => {
           const read = readPerBook.get(book.id);
-          return { key: book.id, book, title: book.shortTitle, line: `${book.author}. ${read ? `${read} of ${book.cardCount} ideas read` : `${book.cardCount} ideas`}` };
+          return { key: book.id, book, section: book.section, title: book.shortTitle, line: `${book.author}. ${read ? `${read} of ${book.cardCount} ideas read` : `${book.cardCount} ideas`}` };
         })}
         onOpen={(work) => open(work.book.id)}
         footer={

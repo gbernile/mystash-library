@@ -1,6 +1,12 @@
 {
   "schemaVersion": 3,
   "updatedAt": "2026-12-22",
+  "sections": {
+    "History": [
+      "The great histories",
+      "Lives"
+    ]
+  },
   "books": [
     {
       "id": "meditations",
@@ -124,6 +130,7 @@
       "title": "South",
       "author": "Ernest Shackleton",
       "category": "History",
+      "section": "Lives",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/south.json",
       "bookUrl": "https://standardebooks.org/ebooks/ernest-shackleton/south/text/single-page"
@@ -214,6 +221,7 @@
       "title": "History of the Peloponnesian War",
       "author": "Thucydides",
       "category": "History",
+      "section": "The great histories",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/history-peloponnesian-war.json",
       "bookUrl": "https://standardebooks.org/ebooks/thucydides/history-of-the-peloponnesian-war/richard-crawley/text/single-page"
@@ -340,6 +348,7 @@
       "title": "Narrative of the Life of Frederick Douglass",
       "author": "Frederick Douglass",
       "category": "History",
+      "section": "Lives",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/narrative-frederick-douglass.json",
       "bookUrl": "https://standardebooks.org/ebooks/frederick-douglass/narrative-of-the-life-of-frederick-douglass/text/single-page"
@@ -403,6 +412,7 @@
       "title": "Parallel Lives",
       "author": "Plutarch",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/plutarch-lives.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/14033/pg14033-images.html"
@@ -448,6 +458,7 @@
       "title": "Up from Slavery",
       "author": "Booker T. Washington",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/up-from-slavery.json",
       "bookUrl": "https://standardebooks.org/ebooks/booker-t-washington/up-from-slavery/text/single-page"
@@ -529,6 +540,7 @@
       "title": "Personal Memoirs of Ulysses S. Grant",
       "author": "Ulysses S. Grant",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/personal-memoirs-grant.json",
       "bookUrl": "https://standardebooks.org/ebooks/ulysses-s-grant/personal-memoirs-of-ulysses-s-grant/text/single-page"
@@ -619,6 +631,7 @@
       "title": "Histories",
       "author": "Herodotus",
       "category": "History",
+      "section": "The great histories",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/histories-herodotus.json",
       "bookUrl": "https://standardebooks.org/ebooks/herodotus/histories/g-c-macaulay/text/single-page"
@@ -691,6 +704,7 @@
       "title": "The Lives of the Caesars",
       "author": "Suetonius",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/lives-of-the-caesars.json",
       "bookUrl": "https://standardebooks.org/ebooks/suetonius/the-lives-of-the-caesars/j-c-rolfe/text/single-page"
@@ -781,6 +795,7 @@
       "title": "Wonderful Adventures of Mrs. Seacole in Many Lands",
       "author": "Mary Seacole",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/wonderful-adventures-mary-seacole.json",
       "bookUrl": "https://standardebooks.org/ebooks/mary-seacole/wonderful-adventures-of-mrs-seacole-in-many-lands/text/single-page"
@@ -862,6 +877,7 @@
       "title": "The Interesting Narrative of the Life of Olaudah Equiano",
       "author": "Olaudah Equiano",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/interesting-narrative-equiano.json",
       "bookUrl": "https://standardebooks.org/ebooks/olaudah-equiano/the-interesting-narrative-of-the-life-of-olaudah-equiano/text/single-page"
@@ -925,6 +941,7 @@
       "title": "Twenty Years at Hull House",
       "author": "Jane Addams",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/twenty-years-hull-house.json",
       "bookUrl": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/single-page"
@@ -952,6 +969,7 @@
       "title": "My Life in China and America",
       "author": "Yung Wing",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/my-life-china-america.json",
       "bookUrl": "https://standardebooks.org/ebooks/yung-wing/my-life-in-china-and-america/text/single-page"
@@ -979,6 +997,7 @@
       "title": "A Narrative of the Life and Travels of Mrs. Nancy Prince",
       "author": "Nancy Prince",
       "category": "History",
+      "section": "Lives",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/narrative-nancy-prince.json",
       "bookUrl": "https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/text/single-page"

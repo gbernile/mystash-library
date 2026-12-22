@@ -25,6 +25,8 @@ export type CatalogBook = {
   title: string;
   author: string;
   category: string;
+  /** Part of the room, such as "Lives". Most rooms have none. */
+  section?: string;
   cardCount: number;
   deckUrl: string;
   bookUrl?: string;
@@ -34,6 +36,8 @@ export type Catalog = {
   schemaVersion: number;
   updatedAt: string;
   books: CatalogBook[];
+  /** The parts of a room, in the order a visitor meets them. */
+  sections?: Record<string, string[]>;
   features?: Record<string, unknown>;
 };
 

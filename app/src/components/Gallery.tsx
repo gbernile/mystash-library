@@ -14,7 +14,7 @@ import { Frame } from './Frame';
 import { Icon } from './Icon';
 import { BackButton, Small, Title, TopBar } from './ui';
 
-export type Hung = { key: string; book: Book; title: string; line: string };
+export type Hung = { key: string; book: Book; title: string; line: string; section?: string };
 
 /** Each wall turns 45 degrees from the last, as if the visitor stood in an eight-sided room. */
 const TURN = Math.PI / 4;
@@ -132,7 +132,7 @@ export function Gallery({
         <Title numberOfLines={1} style={styles.heading}>
           {heading}
         </Title>
-        {note ? <Small style={styles.note}>{note}</Small> : null}
+        {(work?.section ?? note) ? <Small style={styles.note}>{work?.section ?? note}</Small> : null}
       </LinearGradient>
       <TopBar>
         <BackButton />

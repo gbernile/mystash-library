@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
+import { inSections } from '../src/content/sections.ts';
 import { findStory, isSensitive, score } from '../src/matcher/match.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
@@ -88,6 +89,16 @@ test('web addresses lead back to the same place', () => {
     assert.deepEqual(placeFor(`#${hashFor(place)}`, rooms), place);
   }
   assert.equal(placeFor('#nonsense', rooms).name, 'Entrance');
+});
+
+test('History shows its histories before its lives, and other rooms keep their order', () => {
+  const sorted = inSections(catalog);
+  assert.equal(sorted.length, catalog.books.length);
+  const history = sorted.filter((b) => b.category === 'History').map((b) => b.section);
+  assert.deepEqual([...new Set(history)], ['The great histories', 'Lives']);
+  assert.equal(history.lastIndexOf('The great histories') < history.indexOf('Lives'), true);
+  const ids = (books: { id: string; category: string }[]) => books.filter((b) => b.category === 'Philosophy').map((b) => b.id);
+  assert.deepEqual(ids(sorted), ids(catalog.books));
 });
 
 test('every book in the catalogue has a picture and its cards belong to it', () => {
