@@ -1,32 +1,53 @@
 import type { Book, Card } from '../content/types';
 
-/** What the audio guide says for one idea, sentence by sentence, so it can pause and carry on. */
-export function scriptFor(card: Pick<Card, 'headline' | 'insight' | 'takeaway'>, book: Pick<Book, 'author' | 'shortTitle'>) {
-  const headline = /[.!?]$/.test(card.headline) ? card.headline : `${card.headline}.`;
-  const { insight, takeaway } = linesOf(card);
-  return [headline, `${book.author}, ${book.shortTitle}.`, ...[...insight, ...takeaway].map((line) => line.text)];
+type Words = Pick<Card, 'insight' | 'takeaway' | 'sourceQuote' | 'deepDive'>;
+
+/** Something the voice says in one go, and its place in the script. */
+export type Line = { text: string; at: number };
+/** A paragraph of the card. The ones that go deeper are only read when asked for. */
+export type Part = { name: string; deeper: boolean; lines: Line[] };
+
+/** The card's paragraphs, line by line. In the script, the headline and the author come before them. */
+export function partsOf(card: Words): Part[] {
+  let at = 2;
+  const part = (name: string, deeper: boolean, text: string) => ({ name, deeper, lines: sentences(text).flatMap(breaths).map((line) => ({ text: line, at: at++ })) });
+  return [
+    part('insight', false, card.insight),
+    part('takeaway', false, card.takeaway),
+    part('quote', true, `“${card.sourceQuote}”`),
+    ...card.deepDive.split(/\n+/).map((text, i) => part(`deeper-${i}`, true, text)),
+  ];
 }
 
-/** A sentence of the card, and its place in the script. */
-export type Line = { text: string; at: number };
-
-/** The card's two paragraphs, line by line. The headline and the author come before them in the script. */
-export function linesOf(card: Pick<Card, 'insight' | 'takeaway'>): { insight: Line[]; takeaway: Line[] } {
-  const insight = sentences(card.insight).map((text, i) => ({ text, at: 2 + i }));
-  return { insight, takeaway: sentences(card.takeaway).map((text, i) => ({ text, at: 2 + insight.length + i })) };
+/** What the audio guide says for one idea, so it can pause and carry on. The deeper part comes last, so adding it never moves a line. */
+export function scriptFor(card: Words & Pick<Card, 'headline'>, book: Pick<Book, 'author' | 'shortTitle'>, deeper: boolean) {
+  const headline = /[.!?]$/.test(card.headline) ? card.headline : `${card.headline}.`;
+  const parts = partsOf(card).filter((part) => deeper || !part.deeper);
+  return [
+    headline,
+    `${book.author}, ${book.shortTitle}.`,
+    ...parts.flatMap(({ name, lines }) => lines.map(({ text }, i) => (name === 'quote' && i === 0 ? `From the book: ${text}` : text))),
+  ];
 }
 
 /** Which paragraph a line is in, and how far down it. Phones can't tell, but the share of letters before it comes close. */
-export function placeOf(card: Pick<Card, 'insight' | 'takeaway'>, at: number) {
-  const parts = linesOf(card);
-  for (const part of ['insight', 'takeaway'] as const) {
-    const lines = parts[part];
-    const n = lines.findIndex((line) => line.at === at);
-    const letters = (some: Line[]) => some.reduce((sum, line) => sum + line.text.length + 1, 0);
-    if (n >= 0) return { part, share: letters(lines.slice(0, n)) / letters(lines) };
-  }
-  return null;
+export function placeOf(card: Words, at: number) {
+  const part = partsOf(card).find(({ lines }) => lines.some((line) => line.at === at));
+  if (!part) return null;
+  const letters = (some: Line[]) => some.reduce((sum, line) => sum + line.text.length + 1, 0);
+  return { part: part.name, share: letters(part.lines.filter((line) => line.at < at)) / letters(part.lines) };
 }
+
+/** Some browser voices give up after about 15 seconds, so a long sentence is read in pieces, split where one would take a breath. */
+function breaths(text: string): string[] {
+  if (text.length <= LONGEST) return [text];
+  const gaps = [...text.matchAll(/(?<=[;:,—])\s+/g)].map((gap) => gap.index);
+  const spaces = gaps.length ? gaps : [...text.matchAll(/\s+/g)].map((gap) => gap.index);
+  const middle = text.length / 2;
+  const cut = spaces.sort((a, b) => Math.abs(a - middle) - Math.abs(b - middle))[0];
+  return cut ? [...breaths(text.slice(0, cut)), ...breaths(text.slice(cut).trimStart())] : [text];
+}
+const LONGEST = 200;
 
 /** Splits after . ! or ? when a new sentence follows, but not after initials and titles such as "J. S." or "Dr." */
 export function sentences(text: string) {

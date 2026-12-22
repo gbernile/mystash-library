@@ -8,7 +8,6 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
-import { Deeper } from '../components/CardText';
 import { FollowedPage } from '../components/FollowedPage';
 import { Icon } from '../components/Icon';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
@@ -29,8 +28,8 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
   const { height } = useStage();
   const { id, walk } = route.params;
   const { ids, at, card, book, loading } = useWalk(id, walk);
-  const { markRead, settings } = useProgress();
-  const { line, silent, play, pause, changeSpeed, chime } = useNarrator();
+  const { markRead, settings, toggleSetting } = useProgress();
+  const { line, silent, play, pause, changeSpeed, goDeeper, chime } = useNarrator();
   /** What the listener asked for. It stays true in the breath between two ideas. */
   const [on, setOn] = useState(true);
   const [ended, setEnded] = useState(false);
@@ -63,8 +62,8 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
   });
 
   useEffect(() => {
-    if (on && card && book) play(card, book, () => latest.current());
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- `play` changes with the speed, which must not start the idea again
+    if (on && card && book) play(card, book, settings.deeper, () => latest.current());
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `play` and the settings change along the way, which must not start the idea again
   }, [on, card, book]);
 
   // Leaving the room switches the guide off
@@ -118,7 +117,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
           card={card}
           at={line?.id === card.id ? line.at : undefined}
           on={on}
-          before={
+          top={
             <View>
               <View style={{ height: Math.max(220, height * 0.36) }}>
                 <Artwork book={book} style={StyleSheet.absoluteFill} />
@@ -135,12 +134,6 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
                 </Small>
                 <Small style={{ color: colors.amber }}>{where}</Small>
               </View>
-            </View>
-          }
-          after={
-            <View style={styles.deeper}>
-              <Body>Go deeper</Body>
-              <Deeper card={card} />
             </View>
           }
         />
@@ -163,10 +156,23 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
           <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} hitSlop={8} style={styles.speed}>
             <Text style={styles.speedText}>{settings.speed === 1 ? '1x' : '1.25x'}</Text>
           </Pressable>
+          <Pressable
+            accessibilityRole="switch"
+            accessibilityState={{ checked: settings.deeper }}
+            accessibilityLabel="Read Go deeper too"
+            onPress={() => {
+              toggleSetting('deeper');
+              goDeeper(!settings.deeper);
+            }}
+            hitSlop={8}
+            style={styles.speed}
+          >
+            <Text style={[styles.speedText, settings.deeper && { color: colors.amber }]}>Go deeper: {settings.deeper ? 'on' : 'off'}</Text>
+          </Pressable>
           {ended && walk === 'today' ? (
             <Go label="To the quiz" onPress={() => nav.navigate('Quiz')} />
           ) : (
-            <Go quiet label="Open this idea" onPress={() => nav.navigate('Idea', { id, walk }, { pop: true })} />
+            <Go quiet label="Open idea" onPress={() => nav.navigate('Idea', { id, walk }, { pop: true })} />
           )}
         </View>
       </View>
@@ -181,7 +187,6 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
 const styles = StyleSheet.create({
   head: { marginTop: -56, paddingHorizontal: 28 },
   headline: { fontSize: 38, lineHeight: 40, marginBottom: 12 },
-  deeper: { gap: 14, marginTop: 10, paddingTop: 18, borderTopWidth: 1, borderTopColor: colors.line },
   panel: { paddingHorizontal: 28, borderTopWidth: 1, borderTopColor: colors.line },
   controls: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 34, marginVertical: 12 },
   main: { width: 68, height: 68, borderRadius: 34, borderWidth: 1, borderColor: colors.amber, alignItems: 'center', justifyContent: 'center' },
@@ -189,6 +194,6 @@ const styles = StyleSheet.create({
   faint: { opacity: 0.3 },
   note: { textAlign: 'center', marginBottom: 12 },
   ends: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  speed: { minWidth: 56, minHeight: 44, justifyContent: 'center' },
-  speedText: { fontFamily: fonts.text, fontSize: 18, color: colors.ivory },
+  speed: { minWidth: 44, minHeight: 44, justifyContent: 'center' },
+  speedText: { fontFamily: fonts.text, fontSize: 17, color: colors.ivory },
 });

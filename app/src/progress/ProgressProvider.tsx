@@ -14,9 +14,11 @@ export type Saved = {
   bookmarks: Record<string, number>;
   /** Today's three works, fixed once chosen. */
   tour: { day: string; ids: string[] } | null;
-  /** `reminder` is the hour of the daily notification, or null for none. `speed` is the audio guide's. `plugin` is whether the reader says their AI has the museum plugin. */
-  settings: { window: boolean; largeText: boolean; plugin: boolean; reminder: number | null; speed: number };
+  /** `reminder` is the hour of the daily notification, or null for none. `speed` and `deeper` are the audio guide's: how fast it reads, and whether it reads "Go deeper" too. `plugin` is whether the reader says their AI has the museum plugin. */
+  settings: { window: boolean; largeText: boolean; plugin: boolean; reminder: number | null; speed: number; deeper: boolean };
 };
+
+type Switch = 'window' | 'largeText' | 'plugin' | 'deeper';
 
 const EMPTY: Saved = {
   read: [],
@@ -25,7 +27,7 @@ const EMPTY: Saved = {
   quizzes: {},
   bookmarks: {},
   tour: null,
-  settings: { window: true, largeText: false, plugin: false, reminder: null, speed: 1 },
+  settings: { window: true, largeText: false, plugin: false, reminder: null, speed: 1, deeper: false },
 };
 const KEY = 'mystash.progress.v1';
 
@@ -39,7 +41,7 @@ type Progress = Saved & {
   answerQuiz: (id: string, correct: boolean) => void;
   setBookmark: (bookId: string, line: number) => void;
   setTour: (ids: string[]) => void;
-  toggleSetting: (name: 'window' | 'largeText' | 'plugin') => void;
+  toggleSetting: (name: Switch) => void;
   setReminder: (hour: number | null) => void;
   setSpeed: (speed: number) => void;
 };
@@ -88,7 +90,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const setTour = useCallback((ids: string[]) => {
     setSaved((s) => ({ ...s, tour: { day: today(), ids } }));
   }, []);
-  const toggleSetting = useCallback((name: 'window' | 'largeText' | 'plugin') => {
+  const toggleSetting = useCallback((name: Switch) => {
     setSaved((s) => ({ ...s, settings: { ...s.settings, [name]: !s.settings[name] } }));
   }, []);
 

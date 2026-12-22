@@ -11,7 +11,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
 import { AskGuide } from '../components/AskGuide';
-import { Deeper, Spoken } from '../components/CardText';
+import { Deeper, Idea } from '../components/CardText';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
@@ -62,7 +62,9 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const { width, height } = useStage();
   const { markRead, toggleKept, kept } = useProgress();
   const { features } = useLibrary();
-  const { line } = useNarrator();
+  const { line, speaking, goDeeper } = useNarrator();
+  const [deeper, setDeeper] = useState(false);
+  const lineAt = line?.id === card.id ? line.at : undefined;
   const isKept = kept.some((k) => k.id === card.id);
   const hasPrevious = at > 0;
   const hasNext = at < count - 1 || walk === 'today';
@@ -115,12 +117,18 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
               </Small>
               <Small style={{ color: colors.amber }}>{where}</Small>
             </Pressable>
-            <Listen card={card} book={book} walk={walk} />
-            <Spoken card={card} at={line?.id === card.id ? line.at : undefined} />
+            <Listen card={card} book={book} walk={walk} deeper={deeper} />
+            <Idea card={card} at={lineAt} />
             <WindowPane card={card} />
             <View>
-              <Fold title="Go deeper">
-                <Deeper card={card} />
+              <Fold
+                title="Go deeper"
+                onToggle={(open) => {
+                  setDeeper(open);
+                  if (speaking === card.id) goDeeper(open);
+                }}
+              >
+                <Deeper card={card} at={lineAt} />
                 {features.fullText && book.fullText ? (
                   <Go label="Read it in the book" onPress={() => nav.navigate('Read', { bookId: book.id, card: card.id })} />
                 ) : card.sourceUrl?.startsWith('https://') ? (
@@ -183,8 +191,8 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   );
 }
 
-/** Reads this idea aloud, or hands over to the audio guide for the whole list. */
-function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
+/** Reads this idea aloud, with "Go deeper" if that is open, or hands over to the audio guide for the whole list. */
+function Listen({ card, book, walk, deeper }: { card: Card; book: Book; walk: Walk; deeper: boolean }) {
   const nav = useNav();
   const { settings } = useProgress();
   const { speaking, silent, play, pause, changeSpeed } = useNarrator();
@@ -203,7 +211,7 @@ function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
   const toggle = () => {
     mine.current = !on;
     if (on) pause();
-    else play(card, book);
+    else play(card, book, deeper);
   };
   const handsFree = () => {
     mine.current = false;
@@ -255,11 +263,15 @@ function WindowPane({ card }: { card: Card }) {
   );
 }
 
-function Fold({ title, children }: { title: string; children: ReactNode }) {
+function Fold({ title, onToggle, children }: { title: string; onToggle?: (open: boolean) => void; children: ReactNode }) {
   const [open, setOpen] = useState(false);
+  const toggle = () => {
+    setOpen(!open);
+    onToggle?.(!open);
+  };
   return (
     <View style={styles.fold}>
-      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={() => setOpen(!open)} style={styles.foldHead}>
+      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={toggle} style={styles.foldHead}>
         <Body>{title}</Body>
         <View style={open && { transform: [{ rotate: '90deg' }] }}>
           <Icon name="next" size={22} />
