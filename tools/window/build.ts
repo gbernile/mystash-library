@@ -8,17 +8,15 @@ import { fileURLToPath } from 'node:url';
 import { loadModel } from './embed.ts';
 import { FEEDS, parseFeed, type FeedStory } from './feeds.ts';
 import { loadJudge } from './judge.ts';
-import { candidates, cardTexts, closeness, isWelcome, publish, storyTexts, type IdeaCard, type Published } from './pair.ts';
+import { candidates, cardTexts, closeness, FITS, isWelcome, LEAVE_OUT, publish, storyTexts, type IdeaCard, type Published } from './pair.ts';
 
 const folder = process.argv[2] ?? '.';
 const output = join(folder, 'window.json');
 const verdictsFile = join(folder, 'verdicts.json');
-/** A first run reads some hundreds of pairs, which takes hours; later ones read only what is new. */
+/** A first run reads some thousands of pairs, which takes hours; later ones read only what is new. */
 const JUDGING_TIME = 3 * 60 * 60 * 1000;
 /** Change this when the model or its instructions change, so that everything is read again. */
 const JUDGE = 'gemma-4-26B-A4B/1';
-/** A story is left out when the judge is at least this sure it is about party politics or suffering. */
-const LEAVE_OUT = 0.35;
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const models = process.env.MODEL_DIR ?? fileURLToPath(new URL('model/', import.meta.url));
 
@@ -71,20 +69,20 @@ const judge = () => {
 const stop = Date.now() + JUDGING_TIME;
 /** The answer in `list`, or a new one while there is time. */
 const ask = async (list: Record<string, number>, key: string, question: () => Promise<number>) => {
-  if (list[key] === undefined && Date.now() < stop) list[key] = Math.round((await question()) * 100) / 100;
+  if (list[key] === undefined && Date.now() < stop) list[key] = Math.round((await question()) * 1000) / 1000;
   return list[key];
 };
 
 const pairs = candidates(close);
-const accepted: typeof pairs = [];
+const accepted: Parameters<typeof publish>[2] = [];
 let unread = 0;
-for (const pair of pairs) {
-  const [idea, news] = [cards[pair.card]!, stories[pair.story]!];
+for (const { card, story } of pairs) {
+  const [idea, news] = [cards[card]!, stories[story]!];
   const fit = await ask(fits, `${idea.id} ${news.id}`, async () => (await judge()).fits(idea, news));
   // Only a story that would be shown is worth the second question
-  const out = fit !== undefined && fit > 0.5 ? await ask(leaveOut, news.id, async () => (await judge()).leaveOut(news)) : undefined;
-  if (fit === undefined || (fit > 0.5 && out === undefined)) unread++;
-  else if (fit > 0.5 && out! < LEAVE_OUT) accepted.push(pair);
+  const out = fit !== undefined && fit >= FITS ? await ask(leaveOut, news.id, async () => (await judge()).leaveOut(news)) : undefined;
+  if (fit === undefined || (fit >= FITS && out === undefined)) unread++;
+  else if (fit >= FITS && out! < LEAVE_OUT) accepted.push({ card, story, score: fit });
 }
 writeFileSync(verdictsFile, JSON.stringify({ judge: JUDGE, fits, leaveOut } satisfies Verdicts));
 console.log(`${pairs.length} pairs worth reading, ${unread} left for the next run, ${accepted.length} accepted`);

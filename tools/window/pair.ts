@@ -3,10 +3,14 @@ import { MAX_AGE, type FeedStory } from './feeds.ts';
 
 /**
  * Two steps decide a match. `closeness` finds pairs that may fit, and the judge reads each of them and says
- * yes or no. The limits come from reading pairs from ten weeks of stories; see README.md.
+ * how likely it is that they belong together. The limits come from reading pairs from ten weeks of stories; see README.md.
  */
-const WORTH_JUDGING = 0.36;
-const JUDGED_PER_CARD = 2;
+const WORTH_JUDGING = 0.3;
+const JUDGED_PER_CARD = 3;
+/** The judge is strict: many pairs it calls unlikely are fine, but hardly any below this. */
+export const FITS = 0.1;
+/** A story is left out when the judge is at least this sure it is about party politics or suffering. */
+export const LEAVE_OUT = 0.35;
 const PER_CARD = 3;
 
 export type Published = {
@@ -15,7 +19,7 @@ export type Published = {
   stories: { id: string; title: string; source: string; url: string; date: string }[];
   /** Story ids by card id, best first. */
   matches: Record<string, string[]>;
-  /** How close each of `matches` is, in the same order. The app ignores them. */
+  /** How surely each of `matches` fits, from 0 to 1, in the same order. The app ignores them. */
   scores: Record<string, number[]>;
 };
 export type IdeaCard = { id: string; headline: string; insight: string; bridgePrompt: string; keywords: string[]; echoEnabled?: unknown };
@@ -72,8 +76,8 @@ export function candidates(scores: Float32Array[]): Candidate[] {
 export function publish(
   cards: IdeaCard[],
   stories: FeedStory[],
-  /** The pairs the judge said yes to. */
-  accepted: Candidate[],
+  /** The pairs the judge let through, and how surely each fits. */
+  accepted: { card: number; story: number; score: number }[],
   earlier: Published | null,
   never: string[] = [],
   now = Date.now(),
@@ -89,7 +93,7 @@ export function publish(
   const kept: Published['scores'] = {};
   cards.forEach((card, c) => {
     if (card.echoEnabled !== true) return;
-    const today = (fresh.get(c) ?? []).map(({ story, closeness }) => ({ id: stories[story]!.id, score: closeness }));
+    const today = (fresh.get(c) ?? []).map(({ story, score }) => ({ id: stories[story]!.id, score }));
     // Today's list decides on stories still in the feeds; pairs with stories that have left them stay
     const old = (earlier?.matches[card.id] ?? []).map((id, i) => ({ id, score: earlier!.scores[card.id]?.[i] ?? 0 })).filter(({ id }) => known.has(id) && !current.has(id));
     const best = [...today, ...old].sort((a, b) => b.score - a.score).slice(0, PER_CARD);

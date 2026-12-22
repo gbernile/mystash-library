@@ -32,7 +32,12 @@ jobs:
           mkdir "$RUNNER_TEMP/window"
           if git fetch --depth 1 origin window; then git archive FETCH_HEAD | tar x -C "$RUNNER_TEMP/window"; fi
           node tools/window/build.ts "$RUNNER_TEMP/window"
-      # A run started by hand on another branch only tries things out
+      # A run started by hand on another branch only tries things out: its result is on the run's page
+      - if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: window
+          path: ${{ runner.temp }}/window
       - name: Publish to the window branch, as its only commit
         if: github.ref == 'refs/heads/main'
         run: |

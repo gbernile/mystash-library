@@ -52,7 +52,7 @@ const now = Date.parse('2026-12-22T12:00:00Z');
 const story = (id: string, date = '2026-12-22T06:00:00.000Z', title = 'A title with enough words') => ({ id, title, summary: 'Secret', source: 'Test', url: `https://${id}.test/`, date });
 const idea = (id: string, echoEnabled: unknown = true): IdeaCard => ({ id, headline: '', insight: '', bridgePrompt: '', keywords: [], echoEnabled });
 const row = (...scores: number[]) => Float32Array.from(scores);
-const yes = (card: number, story: number, closeness: number) => ({ card, story, closeness });
+const yes = (card: number, story: number, score: number) => ({ card, story, score });
 
 test('only accepted pairs are published, best first, three at most, without summaries', () => {
   const stories = ['a', 'b', 'c', 'd', 'e'].map((id) => story(id));
@@ -80,9 +80,9 @@ test('a story that is a little close to everything loses part of its head start'
   assert.ok(first![0]! > first![1]!);
 });
 
-test('the closest two stories of each idea are judged, closest first', () => {
-  const pairs = candidates([row(0.5, 0.37, 0.41), row(0.2, 0.3, 0.45)]);
-  assert.deepEqual(pairs.map(({ card, story }) => [card, story]), [[0, 0], [1, 2], [0, 2]]);
+test('the closest three stories of each idea are judged, closest first', () => {
+  const pairs = candidates([row(0.5, 0.37, 0.41, 0.36), row(0.2, 0.29, 0.45, 0.3)]);
+  assert.deepEqual(pairs.map(({ card, story }) => [card, story]), [[0, 0], [1, 2], [0, 2], [0, 1], [1, 3]]);
 });
 
 test('text from a feed cannot end its turn in the conversation with the judge', () => {
