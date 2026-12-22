@@ -43,6 +43,8 @@ export type Catalog = {
   features?: Record<string, unknown>;
   /** Replaces the app's own list of news feeds. */
   feeds?: { source: string; url: string }[];
+  /** Where the museum can be visited on the web, once it is public. Shared questions then link back to their idea. */
+  webUrl?: string;
   /** Extra words that keep a story out of the window, on top of the app's own list. */
   neverMatch?: string[];
 };
