@@ -1,4 +1,4 @@
-import type { Story, StorySource } from './types';
+import type { Story } from './types';
 
 /**
  * Invented stories in the style of real feeds. Browsers block news feeds from other sites,
@@ -33,7 +33,10 @@ const samples: [title: string, summary: string][] = [
   ['A new bridge opens after a decade of patience', 'Engineers credit planning, testing and revision. Infrastructure officials praise coordination between towns.'],
 ];
 
-export const sampleStories: StorySource = {
-  load: async () =>
-    samples.map(([title, summary], i) => ({ id: `sample-${i + 1}`, title, summary, source: 'Sample story', sample: true })),
-};
+export const sampleStories: Story[] = samples.map(([title, summary], i) => ({
+  id: `sample-${i + 1}`,
+  title,
+  summary,
+  source: 'Sample story',
+  sample: true,
+}));

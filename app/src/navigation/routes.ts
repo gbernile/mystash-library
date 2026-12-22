@@ -12,11 +12,13 @@ export type Routes = {
   Works: { room: string };
   Ideas: { bookId: string };
   Idea: { id: string; walk: Walk };
+  Listen: { id: string; walk: Walk };
   Window: { id: string };
   Collection: undefined;
   Desk: undefined;
   Book: undefined;
   About: undefined;
+  Guide: undefined;
   Closing: undefined;
   Quiz: undefined;
 };

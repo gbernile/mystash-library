@@ -2,28 +2,43 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
+import { bestVoice, scriptFor, sentences } from '../src/audio/script.ts';
 import { inSections } from '../src/content/sections.ts';
-import { findStory, isSensitive, score } from '../src/matcher/match.ts';
+import { findStories, isSensitive, score } from '../src/matcher/match.ts';
+import { explain, modelFor, PROVIDER_IDS, PROVIDERS } from '../src/guide/providers.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
 import { nextHour, planReminders } from '../src/reminder/plan.ts';
-import { chooseBooks, chooseCard } from '../src/today/chooseTour.ts';
+import { FEEDS, parseFeed } from '../src/sources/feeds.ts';
+import { chooseBooks, chooseCard, chooseSpares } from '../src/today/chooseTour.ts';
 
 const story = (title: string, summary = '') => ({ id: title, title, summary, source: 'Test' });
 const card = (keywords: string[], echoEnabled: unknown = true) => ({ keywords, echoEnabled });
 
+const titles = (keywords: string[], ...stories: ReturnType<typeof story>[]) => findStories(card(keywords), stories).map((s) => s.title);
+
 test('the window only opens when echoEnabled is exactly true', () => {
   const stories = [story('Trust and patience in business')];
-  assert.ok(findStory(card(['trust', 'patience']), stories));
+  assert.equal(findStories(card(['trust', 'patience']), stories).length, 1);
   for (const flag of [false, undefined, null, 'true', 1]) {
-    assert.equal(findStory({ keywords: ['trust', 'patience'], echoEnabled: flag }, stories), null);
+    assert.deepEqual(findStories({ keywords: ['trust', 'patience'], echoEnabled: flag }, stories), []);
   }
 });
 
 test('one matching word is not enough; two words or one phrase are', () => {
-  assert.equal(findStory(card(['trust', 'geometry']), [story('Trust in banks grows')]), null);
-  assert.ok(findStory(card(['trust', 'bank']), [story('Trust in banks grows')]));
-  assert.ok(findStory(card(['climate change']), [story('Towns prepare for climate change')]));
+  assert.equal(titles(['trust', 'geometry'], story('Trust in banks grows')).length, 0);
+  assert.equal(titles(['trust', 'bank'], story('Trust in banks grows')).length, 1);
+  assert.equal(titles(['climate change'], story('Towns prepare for climate change')).length, 1);
+});
+
+test('a story must be about the subject, not only mention it', () => {
+  assert.equal(titles(['trust', 'patience', 'planning'], story('A quiet year', 'It took trust and patience.')).length, 0);
+  assert.equal(titles(['trust', 'patience', 'planning'], story('A quiet year', 'It took trust, patience and planning.')).length, 1);
+  assert.equal(titles(['trust', 'patience', 'planning'], story('A year of trust', 'It took patience.')).length, 1);
+});
+
+test('words that fit any story prove nothing', () => {
+  assert.equal(titles(['means', 'ends', 'time', 'work'], story('What it means when work ends on time')).length, 0);
 });
 
 test('keywords match whole words and simple plurals, and repeats count once', () => {
@@ -41,9 +56,89 @@ test('sensitive stories are never used, and look-alike words are fine', () => {
   }
 });
 
-test('the best-scoring story wins', () => {
-  const best = findStory(card(['trust', 'patience', 'planning']), [story('Trust and patience'), story('Trust, patience and planning')]);
-  assert.equal(best?.title, 'Trust, patience and planning');
+test('words added in the catalogue also keep a story out', () => {
+  assert.equal(isSensitive(story('A quarrel over statues')), false);
+  assert.ok(isSensitive(story('A quarrel over statues'), ['quarrel']));
+});
+
+test('the best stories come first, three at most', () => {
+  const found = titles(['trust', 'patience', 'planning'], story('Trust and patience'), story('Trust, patience and planning'), story('Patience and trust'), story('Planning on trust'));
+  assert.equal(found.length, 3);
+  assert.equal(found[0], 'Trust, patience and planning');
+});
+
+const RSS = `<rss><channel><title>BBC News</title><item>
+  <title><![CDATA[Bakers &amp; makers: it's back]]></title><description><![CDATA[A <b>small</b> revival.]]></description>
+  <link>https://www.bbc.co.uk/news/articles/a?x=1&amp;y=2</link><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item>
+  <item><title>Old</title><link>https://www.bbc.co.uk/old</link><pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate></item>
+  <item><title>Unsafe</title><link>javascript:alert(1)</link><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>`;
+const ATOM = `<feed xml:lang="en"><title>The Conversation</title><link rel="self" href="https://theconversation.com/feed"/><entry>
+  <published>2026-12-21T14:25:52Z</published><updated>2026-12-21T14:25:52Z</updated>
+  <link rel="alternate" type="text/html" href="https://theconversation.com/letters-1"/><title>Why we still write letters</title>
+  <content type="html">&lt;figure&gt;&lt;figcaption&gt;A photo&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Letters &amp;amp; patience.&lt;/p&gt;</content></entry></feed>`;
+
+test('news feeds of both kinds are read, without old stories or unsafe links', () => {
+  const now = Date.parse('2026-12-22T12:00:00Z');
+  assert.deepEqual(parseFeed(RSS, 'BBC News', now), [
+    {
+      id: 'https://www.bbc.co.uk/news/articles/a?x=1&y=2',
+      title: "Bakers & makers: it's back",
+      summary: 'A small revival.',
+      source: 'BBC News',
+      url: 'https://www.bbc.co.uk/news/articles/a?x=1&y=2',
+    },
+  ]);
+  const [letter] = parseFeed(ATOM, 'The Conversation', now);
+  assert.equal(letter?.url, 'https://theconversation.com/letters-1');
+  assert.equal(letter?.title, 'Why we still write letters');
+  assert.equal(letter?.summary, 'Letters & patience.');
+  assert.deepEqual(parseFeed('<html>Not a feed</html>', 'x', now), []);
+  assert.ok(FEEDS.every((f) => f.url.startsWith('https://')));
+});
+
+test('the audio guide reads a card in sentences and leaves nothing out', () => {
+  const said = scriptFor(
+    { headline: 'Trust takes time', insight: 'J. S. Mill disagreed. “Why?” he asked. Dr. Bain knew.', takeaway: 'Wait a day.' },
+    { author: 'John Stuart Mill', shortTitle: 'On Liberty' },
+  );
+  assert.deepEqual(said, ['Trust takes time.', 'John Stuart Mill, On Liberty.', 'J. S. Mill disagreed.', '“Why?” he asked.', 'Dr. Bain knew.', 'Wait a day.']);
+  const text = 'One thing. Another, at 3.5 percent! Is that all? Yes.';
+  assert.equal(sentences(text).join(' '), text);
+});
+
+test('the audio guide picks an English voice, and only when one stands out', () => {
+  const voice = (name: string, language: string, quality = 'Default') => ({ identifier: name, name, language, quality });
+  assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US'), voice('Kate', 'en-GB', 'Enhanced')])?.name, 'Kate');
+  assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US')]), undefined);
+});
+
+test('each AI service gets its key in a header, never in the address, and its answer is read', () => {
+  const question = { system: 'S', turns: [{ role: 'user' as const, text: 'Q' }] };
+  const replies = {
+    gemini: { candidates: [{ content: { parts: [{ text: 'hidden', thought: true }, { text: 'Hello' }] } }] },
+    openai: { output: [{ type: 'reasoning' }, { type: 'message', content: [{ type: 'output_text', text: 'Hello' }] }] },
+    anthropic: { stop_reason: 'end_turn', content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: 'Hello' }] },
+  };
+  for (const id of PROVIDER_IDS) {
+    const { url, headers, body } = PROVIDERS[id].request('SECRET', modelFor(id), question);
+    assert.ok(url.startsWith('https://') && !url.includes('SECRET') && !JSON.stringify(body).includes('SECRET'), id);
+    assert.ok(JSON.stringify(headers).includes('SECRET'), id);
+    assert.equal(PROVIDERS[id].read(replies[id]), 'Hello', id);
+    assert.equal(PROVIDERS[id].read({}), '', id);
+  }
+  assert.equal(PROVIDERS.anthropic.read({ stop_reason: 'refusal', content: [{ type: 'text', text: 'x' }] }), '');
+});
+
+test('the catalogue can name a newer AI model, but nothing else', () => {
+  assert.equal(modelFor('gemini', { gemini: 'gemini-5-flash' }), 'gemini-5-flash');
+  for (const bad of ['../../other', 'a b', '', 7, null]) assert.equal(modelFor('gemini', { gemini: bad }), PROVIDERS.gemini.model);
+});
+
+test('AI errors say what to do', () => {
+  assert.match(explain(400, '{"error":{"message":"API key not valid. Please pass a valid API key."}}'), /key wasn’t accepted/);
+  assert.match(explain(400, '{"error":{"message":"Your credit balance is too low"}}'), /no credit/);
+  assert.match(explain(429, '{"error":{"code":"insufficient_quota"}}'), /no credit/);
+  assert.match(explain(429, ''), /limit/);
 });
 
 const catalog = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));
@@ -54,6 +149,18 @@ test('today has three books from three rooms, the same for the whole day', () =>
     const books = chooseBooks(catalog.books, new Map(), key);
     assert.equal(new Set(books.map((b) => b.category)).size, 3);
     assert.deepEqual(chooseBooks(catalog.books, new Map(), key), books);
+  }
+});
+
+test('spare books for the third work never repeat a book or a room of the first two', () => {
+  for (const day of ['2027-02-01', '2027-02-02', '2027-02-03']) {
+    const chosen = chooseBooks(catalog.books, new Map(), day);
+    const spares = chooseSpares(catalog.books, new Map(), day);
+    assert.equal(spares.length, 12);
+    for (const spare of spares) {
+      assert.ok(!chosen.includes(spare));
+      assert.ok(![chosen[0]!.category, chosen[1]!.category].includes(spare.category));
+    }
   }
 });
 
@@ -85,6 +192,8 @@ test('web addresses lead back to the same place', () => {
     { name: 'Idea', params: { id: 'walden-001', walk: 'book' } },
     { name: 'Idea', params: { id: 'walden-001', walk: 'today' } },
     { name: 'Window', params: { id: 'art-of-war-012' } },
+    { name: 'Listen', params: { id: 'walden-001', walk: 'today' } },
+    { name: 'Guide', params: undefined },
     { name: 'Plan', params: undefined },
     { name: 'Reception', params: undefined },
     { name: 'Topics', params: undefined },

@@ -7,11 +7,17 @@ const NEVER = [
   'bomb', 'missile', 'airstrike', 'war', 'wars', 'massacre', 'genocide', 'hostage', 'casualt', 'victim', 'injur', 'wound',
   'crash', 'collision', 'earthquake', 'hurricane', 'tsunami', 'wildfire', 'flood', 'famine', 'epidemic', 'outbreak',
   'suicide', 'self-harm', 'overdose', 'rape', 'sexual', 'assault', 'abuse', 'traffick', 'kidnap', 'funeral', 'cancer',
-  'explosion', 'evacuat', 'tragedy', 'tragic', 'mourn', 'grief', 'drown', 'execut',
+  'explosion', 'evacuat', 'tragedy', 'tragic', 'mourn', 'grief', 'drown', 'execut', 'mudslide', 'landslide', 'ebola',
+  // Conflict and party politics: an old idea under one of these reads as taking a side
+  'pentagon', 'military', 'army', 'troops', 'soldier', 'weapon', 'gun', 'guns', 'refugee', 'deport', 'racis', 'racial', 'convict',
+  'trump', 'putin', 'netanyahu', 'republican', 'democrats', 'election',
 ];
 /** Short or ambiguous entries must match a whole word ("war", not "warm" or "award"). */
-const WHOLE = new Set(['war', 'wars', 'die', 'dies', 'died', 'dead', 'shot', 'rape']);
+const WHOLE = new Set(['war', 'wars', 'die', 'dies', 'died', 'dead', 'shot', 'rape', 'army', 'gun', 'guns']);
 const FALSE_ALARMS = new Set(['executive', 'executives']);
+
+/** Keywords that turn up in any story, in any sense ("means", "ends"). Alone or together they prove nothing. */
+const VAGUE = new Set(['mean', 'end', 'work', 'time', 'change', 'value', 'use', 'service', 'order', 'need', 'life', 'place', 'credit', 'support', 'research', 'practice', 'experience']);
 
 const words = (text: string) =>
   text
@@ -30,34 +36,33 @@ export function singular(word: string) {
 
 const normal = (text: string) => ` ${words(text).map(singular).join(' ')} `;
 
-export function isSensitive(story: Story) {
+export function isSensitive(story: Pick<Story, 'title' | 'summary'>, alsoNever: string[] = []) {
   return words(`${story.title} ${story.summary}`).some(
-    (word) => !FALSE_ALARMS.has(word) && NEVER.some((bad) => (WHOLE.has(bad) ? word === bad : word.startsWith(bad))),
+    (word) => !FALSE_ALARMS.has(word) && [...NEVER, ...alsoNever].some((bad) => (WHOLE.has(bad) ? word === bad : word.startsWith(bad))),
   );
 }
 
-/** 2 points for each matching phrase, 1 for each matching word. Two points are needed to match. */
+/** 2 points for each matching phrase, 1 for each matching word. */
 export function score(keywords: string[], text: string) {
   const haystack = normal(text);
   let points = 0;
   for (const keyword of new Set(keywords.map((k) => normal(k)))) {
-    if (keyword.trim() && haystack.includes(keyword)) points += keyword.trim().includes(' ') ? 2 : 1;
+    if (keyword.trim() && !VAGUE.has(keyword.trim()) && haystack.includes(keyword)) points += keyword.trim().includes(' ') ? 2 : 1;
   }
   return points;
 }
 
-/** The story that best fits a card, or null. Shared by the window and, later, "match my content". */
-export function findStory(card: Pick<Card, 'keywords' | 'echoEnabled'>, stories: Story[]): Story | null {
-  if (card.echoEnabled !== true) return null;
-  let best: Story | null = null;
-  let bestScore = 1;
-  for (const story of stories) {
-    if (isSensitive(story)) continue;
-    const points = score(card.keywords, `${story.title} ${story.summary}`);
-    if (points > bestScore) {
-      best = story;
-      bestScore = points;
-    }
-  }
-  return best;
+/**
+ * The stories that fit a card, best first. Shared by the window and, later, "match my content".
+ * A story needs two points, and has to be about the subject and not only mention it: at least one
+ * point comes from its title, or there are three in all.
+ */
+export function findStories(card: Pick<Card, 'keywords' | 'echoEnabled'>, stories: Story[], limit = 3): Story[] {
+  if (card.echoEnabled !== true) return [];
+  return stories
+    .map((story) => ({ story, points: score(card.keywords, `${story.title} ${story.summary}`) }))
+    .filter(({ story, points }) => points > 2 || (points === 2 && score(card.keywords, story.title) > 0))
+    .sort((a, b) => b.points - a.points)
+    .slice(0, limit)
+    .map((match) => match.story);
 }

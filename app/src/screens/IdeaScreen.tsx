@@ -1,21 +1,23 @@
-import type { StaticScreenProps } from '@react-navigation/native';
+import { useFocusEffect, type StaticScreenProps } from '@react-navigation/native';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useEffect, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { FadeIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { scheduleOnRN } from 'react-native-worklets';
 
+import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
+import { AskAboutIdea } from '../components/AskGuide';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
-import { bookIdOf } from '../content/library';
-import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
-import { useDeck } from '../content/useDeck';
+import { useWalk } from '../content/useWalk';
+import { useGuide } from '../guide/GuideProvider';
+import { thud, tick } from '../haptics';
 import { useNav, type Routes, type Walk } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
 import { useStories } from '../sources/StoriesProvider';
@@ -24,16 +26,7 @@ import { colors, fonts, useStage } from '../theme';
 export function IdeaScreen({ route }: StaticScreenProps<Routes['Idea']>) {
   const nav = useNav();
   const { id, walk } = route.params;
-  const { byId } = useLibrary();
-  const { cards, loading } = useDeck(bookIdOf(id));
-  const { kept, tour } = useProgress();
-
-  // The list being walked is fixed on arrival, so un-keeping an idea doesn't pull it from under the reader
-  const [fixed] = useState(() => (walk === 'kept' ? kept.map((k) => k.id) : walk === 'today' ? (tour?.ids ?? [id]) : null));
-  const ids = fixed ?? cards.map((c) => c.id);
-  const at = ids.indexOf(id);
-  const card = cards.find((c) => c.id === id);
-  const book = byId.get(bookIdOf(id));
+  const { ids, at, card, book, loading } = useWalk(id, walk);
 
   if (!card || !book) {
     return (
@@ -55,6 +48,7 @@ export function IdeaScreen({ route }: StaticScreenProps<Routes['Idea']>) {
 
   const go = (step: number) => {
     const next = ids[at + step];
+    tick();
     if (next) nav.setParams({ id: next });
     else if (step > 0 && walk === 'today') nav.navigate('Quiz');
   };
@@ -66,6 +60,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const insets = useSafeAreaInsets();
   const { width, height } = useStage();
   const { markRead, toggleKept, kept } = useProgress();
+  const guide = useGuide();
   const isKept = kept.some((k) => k.id === card.id);
   const hasPrevious = at > 0;
   const hasNext = at < count - 1 || walk === 'today';
@@ -101,7 +96,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   return (
     <Stage>
       <GestureDetector gesture={pan} touchAction="pan-y">
-        <ScrollView contentContainerStyle={{ paddingBottom: insets.bottom + 26 }}>
+        <ScrollView keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingBottom: insets.bottom + 26 }}>
           <View style={{ height: pictureHeight }}>
             <Artwork book={book} style={StyleSheet.absoluteFill} />
             <LinearGradient
@@ -118,6 +113,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
               </Small>
               <Small style={{ color: colors.amber }}>{where}</Small>
             </Pressable>
+            <Listen card={card} book={book} walk={walk} />
             <Body>{card.insight}</Body>
             <Body style={styles.takeaway}>{card.takeaway}</Body>
             <WindowPane card={card} />
@@ -134,6 +130,11 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
                   <Go label="Read the original" onPress={() => Linking.openURL(card.sourceUrl!)} />
                 )}
               </Fold>
+              {guide.open && (
+                <Fold title="Ask the guide">
+                  <AskAboutIdea card={card} book={book} />
+                </Fold>
+              )}
               {card.quiz && (
                 <Fold title="Test yourself">
                   <QuizQuestion card={card} />
@@ -171,7 +172,10 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
             accessibilityRole="button"
             accessibilityLabel={isKept ? 'Take this idea out of your collection' : 'Keep this idea'}
             accessibilityState={{ selected: isKept }}
-            onPress={() => toggleKept(card.id, card.headline)}
+            onPress={() => {
+              thud();
+              toggleKept(card.id, card.headline);
+            }}
             style={[ui.icon, ui.disc]}
           >
             <Icon name="keep" filled={isKept} color={isKept ? colors.amber : colors.ivory} />
@@ -179,6 +183,52 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
         </View>
       </TopBar>
     </Stage>
+  );
+}
+
+/** Reads this idea aloud, or hands over to the audio guide for the whole list. */
+function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
+  const nav = useNav();
+  const { settings } = useProgress();
+  const { speaking, silent, play, pause, changeSpeed } = useNarrator();
+  const on = speaking === card.id;
+  // Turning the page, or leaving, stops the voice. Not when the audio guide has just taken over.
+  const mine = useRef(false);
+  useFocusEffect(
+    useCallback(
+      () => () => {
+        if (mine.current) pause();
+        mine.current = false;
+      },
+      [pause],
+    ),
+  );
+  const toggle = () => {
+    mine.current = !on;
+    if (on) pause();
+    else play(card, book);
+  };
+  const handsFree = () => {
+    mine.current = false;
+    pause();
+    nav.navigate('Listen', { id: card.id, walk });
+  };
+  return (
+    <View>
+      <View style={styles.listen}>
+        <Pressable accessibilityRole="button" onPress={toggle} style={styles.listenButton}>
+          <Icon name={on ? 'pause' : 'sound'} color={colors.amber} />
+          <Text style={[styles.listenText, { color: colors.amber }]}>{on ? 'Pause' : 'Listen'}</Text>
+        </Pressable>
+        <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} style={styles.listenButton}>
+          <Text style={styles.listenText}>{settings.speed === 1 ? '1x' : '1.25x'}</Text>
+        </Pressable>
+        <Pressable accessibilityRole="button" onPress={handsFree} style={styles.listenButton}>
+          <Text style={styles.listenText}>Hands-free</Text>
+        </Pressable>
+      </View>
+      {silent === card.id && <Small>The voice didn’t start. Check that your device has an English voice.</Small>}
+    </View>
   );
 }
 
@@ -197,7 +247,7 @@ function WindowPane({ card }: { card: Card }) {
       <View style={{ flex: 1 }}>
         <Text style={styles.paneTitle}>{open ? 'Look out of the window' : 'The window is dark'}</Text>
         <Small>
-          {open ? 'Something happening today fits this idea.' : 'Nothing in today’s news truly fits this idea, so we left it that way.'}
+          {open ? 'Something in the news fits this idea.' : 'Nothing in the news truly fits this idea, so we left it that way.'}
         </Small>
       </View>
     </Pressable>
@@ -227,6 +277,9 @@ const styles = StyleSheet.create({
   idea: { marginTop: -74, paddingHorizontal: 28, gap: 18 },
   tools: { flexDirection: 'row', gap: 10 },
   headline: { fontSize: 43, lineHeight: 44 },
+  listen: { flexDirection: 'row', justifyContent: 'space-between', borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
+  listenButton: { minHeight: 48, minWidth: 48, flexDirection: 'row', alignItems: 'center', gap: 10 },
+  listenText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.ivory },
   takeaway: { fontFamily: fonts.italic, color: colors.amber },
   pane: { flexDirection: 'row', gap: 18, alignItems: 'center', marginTop: 10 },
   glass: { width: 112, height: 148 },

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import type { Card } from '../content/types';
+import { verdict } from '../haptics';
 import { useProgress } from '../progress/ProgressProvider';
 import { colors } from '../theme';
 import { Body } from './ui';
@@ -26,6 +27,7 @@ export function QuizQuestion({ card }: { card: Card }) {
             onPress={() => {
               setPicked(i);
               answerQuiz(card.id, right);
+              verdict(right);
             }}
             style={styles.option}
           >

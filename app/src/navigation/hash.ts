@@ -1,4 +1,4 @@
-import type { Routes } from './routes';
+import type { Routes, Walk } from './routes';
 
 export type Place = { [K in keyof Routes]: { name: K; params: Routes[K] } }[keyof Routes];
 
@@ -12,6 +12,7 @@ const PLAIN = {
   desk: 'Desk',
   visitors: 'Book',
   about: 'About',
+  guide: 'Guide',
   closing: 'Closing',
   quiz: 'Quiz',
 } as const;
@@ -28,6 +29,8 @@ export function hashFor(place: { name: string; params?: unknown }): string {
       return `ideas-${p.bookId}`;
     case 'Idea':
       return `${p.walk === 'book' ? 'idea' : p.walk}-${p.id}`;
+    case 'Listen':
+      return `listen-${p.walk}-${p.id}`;
     case 'Window':
       return `window-${p.id}`;
     default:
@@ -47,6 +50,8 @@ export function placeFor(hash: string, rooms: string[]): Place {
   if (kind === 'ideas') return { name: 'Ideas', params: { bookId: rest } };
   if (kind === 'idea') return { name: 'Idea', params: { id: rest, walk: 'book' } };
   if (kind === 'today' || kind === 'kept') return { name: 'Idea', params: { id: rest, walk: kind } };
+  const listen = /^(book|today|kept)-(.+)$/.exec(rest);
+  if (kind === 'listen' && listen) return { name: 'Listen', params: { id: listen[2]!, walk: listen[1] as Walk } };
   if (kind === 'window') return { name: 'Window', params: { id: rest } };
   return { name: 'Entrance', params: undefined };
 }

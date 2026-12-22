@@ -39,6 +39,12 @@ export type Catalog = {
   /** The parts of a room, in the order a visitor meets them. */
   sections?: Record<string, string[]>;
   features?: Record<string, unknown>;
+  /** Replaces the app's own list of news feeds. */
+  feeds?: { source: string; url: string }[];
+  /** Extra words that keep a story out of the window, on top of the app's own list. */
+  neverMatch?: string[];
+  /** Newer model names for the guide, by provider, for when an old one is retired. */
+  models?: Record<string, string>;
 };
 
 export type Artwork = {

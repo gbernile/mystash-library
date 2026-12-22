@@ -1,10 +1,12 @@
+import { Image } from 'expo-image';
 import type { ReactNode } from 'react';
-import { Pressable, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useNav } from '../navigation/routes';
 import { useReadingSize } from '../progress/ProgressProvider';
+import { roomLook } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
 import { Icon } from './Icon';
 
@@ -83,6 +85,24 @@ export function TopBar({ children }: { children: ReactNode }) {
     <View pointerEvents="box-none" style={[styles.bar, { paddingTop: top + 10 }]}>
       {children}
     </View>
+  );
+}
+
+/** A page of words over a dim wallpaper. */
+export function DimPage({ title, children }: { title: string; children: ReactNode }) {
+  const insets = useSafeAreaInsets();
+  return (
+    <Stage>
+      <Image source={roomLook('Philosophy').wallpaper} contentFit="cover" style={[StyleSheet.absoluteFill, { opacity: 0.16 }]} />
+      <ScrollView keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}>
+        <Title style={{ marginBottom: 24 }}>{title}</Title>
+        {children}
+      </ScrollView>
+      <TopBar>
+        <BackButton dark />
+        <PlanButton />
+      </TopBar>
+    </Stage>
   );
 }
 

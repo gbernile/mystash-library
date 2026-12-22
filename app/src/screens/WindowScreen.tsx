@@ -1,25 +1,31 @@
 import type { StaticScreenProps } from '@react-navigation/native';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
-import { Linking, ScrollView, StyleSheet, View } from 'react-native';
+import { Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { AskAboutStory } from '../components/AskGuide';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { bookIdOf } from '../content/library';
+import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
+import { useGuide } from '../guide/GuideProvider';
 import { useNav, type Routes } from '../navigation/routes';
 import { useStories } from '../sources/StoriesProvider';
 import { colors, useStage } from '../theme';
 
-/** Live World Echo: one story from today's news that fits the idea. */
+/** Live World Echo: up to three stories from the news that fit the idea. */
 export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { height } = useStage();
+  const { byId } = useLibrary();
   const { windowFor } = useStories();
   const card = useDeck(bookIdOf(route.params.id)).cards.find((c) => c.id === route.params.id);
   const view = card && windowFor(card);
-  const story = view?.state === 'open' ? view.story : null;
+  const [story, ...more] = view?.state === 'open' ? view.stories : [];
+  const book = byId.get(bookIdOf(route.params.id));
+  const guide = useGuide();
   const back = () => nav.navigate('Idea', { id: route.params.id, walk: 'book' }, { pop: true });
   return (
     <Stage>
@@ -31,21 +37,35 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
         style={styles.view}
       />
       <LinearGradient colors={['rgba(8,5,4,0)', 'rgba(8,5,4,0)', colors.night]} locations={[0, 0.4, 0.68]} style={StyleSheet.absoluteFill} />
-      <ScrollView contentContainerStyle={[styles.words, { minHeight: height, paddingBottom: insets.bottom + 24 }]}>
-        {story && card && (
-          <>
-            <Small>{story.sample ? 'In the news today (a sample story)' : `${story.source}. Matched automatically`}</Small>
-            <Title style={styles.title}>{story.title}</Title>
-            <View style={styles.why}>
-              <Body delta={-0.5}>{card.bridgePrompt}</Body>
-              <Body delta={-0.5} style={{ color: colors.amber }}>
-                {card.headline}
-              </Body>
-            </View>
-            {story.url && <Go label="Read the story" onPress={() => Linking.openURL(story.url!)} />}
-          </>
-        )}
-        <Go label="Back to the painting" onPress={() => (nav.canGoBack() ? nav.goBack() : back())} />
+      <ScrollView contentContainerStyle={{ minHeight: height, justifyContent: 'flex-end' }}>
+        <LinearGradient colors={['rgba(8,5,4,0)', 'rgba(8,5,4,0.86)', colors.night]} locations={[0, 0.2, 0.7]} style={[styles.words, { paddingBottom: insets.bottom + 24 }]}>
+          {story && card && (
+            <>
+              <Small>{story.sample ? 'In the news today (a sample story)' : `${story.source}. Matched automatically`}</Small>
+              <Title style={styles.title}>{story.title}</Title>
+              <View style={styles.why}>
+                <Body delta={-0.5}>{card.bridgePrompt}</Body>
+                <Body delta={-0.5} style={{ color: colors.amber }}>
+                  {card.headline}
+                </Body>
+              </View>
+              {story.url && <Go label="Read the story" onPress={() => Linking.openURL(story.url!)} />}
+              {guide.open && book && <AskAboutStory card={card} book={book} story={story} />}
+              {more.length > 0 && (
+                <View style={styles.why}>
+                  <Small>Also in view</Small>
+                  {more.map((other) => (
+                    <Pressable key={other.id} accessibilityRole={other.url ? 'link' : undefined} disabled={!other.url} onPress={() => Linking.openURL(other.url!)}>
+                      <Body delta={-0.5}>{other.title}</Body>
+                      <Small>{other.source}</Small>
+                    </Pressable>
+                  ))}
+                </View>
+              )}
+            </>
+          )}
+          <Go label="Back to the painting" onPress={() => (nav.canGoBack() ? nav.goBack() : back())} />
+        </LinearGradient>
       </ScrollView>
       <TopBar>
         <BackButton dark />
@@ -57,7 +77,7 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
 
 const styles = StyleSheet.create({
   view: { position: 'absolute', top: 0, left: 0, right: 0, height: '72%' },
-  words: { justifyContent: 'flex-end', paddingHorizontal: 28, gap: 10 },
+  words: { paddingTop: 84, paddingHorizontal: 28, gap: 10 },
   title: { fontSize: 37, lineHeight: 39 },
   why: { borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 12, marginTop: 4, gap: 8 },
 });

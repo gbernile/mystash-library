@@ -8,6 +8,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { scheduleOnRN } from 'react-native-worklets';
 
 import type { Book } from '../content/types';
+import { tick } from '../haptics';
 import { colors, fonts, useStage } from '../theme';
 import { Artwork } from './Artwork';
 import { Frame } from './Frame';
@@ -90,6 +91,7 @@ export function Gallery({
   const turnedAt = useRef(0);
   const settle = (index: number) => {
     turnedAt.current = Date.now();
+    if (index !== at) tick();
     face(index);
   };
   const press = (index: number, hung: Hung) => {

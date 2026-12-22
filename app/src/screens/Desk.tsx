@@ -1,19 +1,21 @@
 import { Image } from 'expo-image';
-import { useState, type ReactNode } from 'react';
-import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useState } from 'react';
+import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
+import { BackButton, Body, DimPage, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { Week } from '../components/Week';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
+import { canConnect } from '../guide/ask';
+import { useGuide } from '../guide/GuideProvider';
 import { useNav } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
 import { askToRemind, canRemind } from '../reminder/device';
 import { nextHour } from '../reminder/plan';
-import { ROOM_NAMES, roomLook } from '../rooms';
+import { ROOM_NAMES } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
 
 function Row({ label, value, onPress, minHeight, first }: { label: string; value?: string; onPress: () => void; minHeight: number; first?: boolean }) {
@@ -32,6 +34,7 @@ export function DeskScreen() {
   const nav = useNav();
   const { width, height } = useStage();
   const { settings, toggleSetting, setReminder } = useProgress();
+  const guide = useGuide();
   const [blocked, setBlocked] = useState(false);
   const changeReminder = async () => {
     if (!canRemind) return;
@@ -42,7 +45,7 @@ export function DeskScreen() {
     setBlocked(!allowed);
     setReminder(allowed ? hour : null);
   };
-  const minHeight = width * 0.114;
+  const minHeight = width * 0.086;
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
       <ScrollView contentContainerStyle={{ height: Math.max(height, width * 2.15) }}>
@@ -57,7 +60,7 @@ export function DeskScreen() {
           onPress={() => toggleSetting('largeText')}
           style={{ position: 'absolute', left: '66%', width: '24%', top: width * 0.68, height: width * 0.32 }}
         />
-        <View style={{ position: 'absolute', left: '14%', right: '14%', top: width * 1.208 }}>
+        <View style={{ position: 'absolute', left: '14%', right: '14%', top: width * 1.243 }}>
           <Row
             first
             minHeight={minHeight}
@@ -67,6 +70,14 @@ export function DeskScreen() {
           />
           <Row minHeight={minHeight} label="News in the window" value={settings.window ? 'On' : 'Off'} onPress={() => toggleSetting('window')} />
           <Row minHeight={minHeight} label="Reading size" value={settings.largeText ? 'Large' : 'Medium'} onPress={() => toggleSetting('largeText')} />
+          {guide.open && (
+            <Row
+              minHeight={minHeight}
+              label="Ask the guide"
+              value={guide.connected ? 'On' : canConnect ? 'Set up' : 'See how'}
+              onPress={() => nav.navigate('Guide')}
+            />
+          )}
           <Row minHeight={minHeight} label="About the museum" onPress={() => nav.navigate('About')} />
         </View>
       </ScrollView>
@@ -129,28 +140,17 @@ export function BookScreen() {
   );
 }
 
-function DimPage({ title, children }: { title: string; children: ReactNode }) {
-  const insets = useSafeAreaInsets();
-  return (
-    <Stage>
-      <Image source={roomLook('Philosophy').wallpaper} contentFit="cover" style={[StyleSheet.absoluteFill, { opacity: 0.16 }]} />
-      <ScrollView contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}>
-        <Title style={{ marginBottom: 24 }}>{title}</Title>
-        {children}
-      </ScrollView>
-      <TopBar>
-        <BackButton dark />
-        <PlanButton />
-      </TopBar>
-    </Stage>
-  );
-}
-
 const ABOUT = [
   ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any card to read them.'],
   ['The pictures', 'All in the public domain, from The Metropolitan Museum of Art’s open collection.'],
-  ['The window', 'News is matched to ideas by keywords, automatically. When nothing fits, the window stays dark. The stories you see for now are samples.'],
-  ['Opening later', 'An audio guide, and a guide who answers questions using your own AI.'],
+  [
+    'The window',
+    Platform.OS === 'web'
+      ? 'News is matched to ideas by keywords, automatically. When nothing fits, the window stays dark. The stories here are samples: real ones need the phone app.'
+      : 'Your phone reads the public feeds of news sites and matches stories to ideas by keywords, automatically. When nothing fits, the window stays dark. You can close it at the front desk.',
+  ],
+  ['The audio guide', 'Reads any idea aloud. Choose “Hands-free” to hear one after another.'],
+  ['The guide', 'Answers questions about an idea with AI, if you connect your own account. What it says can be wrong.'],
   ['The lecture hall', 'Talks by living speakers on the ideas you’ve read.'],
   ['Become a museum contributor', 'Send in an idea of your own. The best ones get hung, with your name on the label.'],
 ] as const;

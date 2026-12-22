@@ -50,6 +50,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 | Wave 1 clean-up and headline pass | Done and audited |
 | Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–131 done; next is #132–151 |
 | Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 104 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
+| Version 1 features | Built: audio guide, live news window, optional AI guide, reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
 ---
@@ -59,6 +60,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 1. **Web prototype** (Expo, browser + Expo Go): card reader, bundled starter deck, catalog sync, Go Deeper sheets, sample Echo, theme.
 2. **Full v1 features:** live RSS Echo with safeguards, BYOK AI (Gemini free tier first, Test Connection), audio, quizzes, streaks, reminders.
 3. **Web test-launch** on GitHub Pages.
+   - Before release: give readers a way to report an AI answer (Google Play asks for this), and check Google's terms for Gemini's free plan with readers in Europe.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
 5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.
 
