@@ -1,7 +1,7 @@
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from 'react';
+import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -160,24 +160,7 @@ export function Gallery({
           {heading}
         </Title>
         {note ? <Small style={styles.note}>{note}</Small> : null}
-        {sections.length > 1 && (
-          <View style={styles.sections}>
-            {sections.map((name) => {
-              const here = name === work?.section;
-              return (
-                <Pressable
-                  key={name}
-                  accessibilityRole="button"
-                  accessibilityState={{ selected: here }}
-                  onPress={() => face(works.findIndex((w) => w.section === name))}
-                  style={[styles.section, here && styles.sectionHere]}
-                >
-                  <Text style={[styles.sectionText, here && { color: colors.amber }]}>{name}</Text>
-                </Pressable>
-              );
-            })}
-          </View>
-        )}
+        {sections.length > 1 && <Parts names={sections} here={work?.section} onPress={(name) => face(works.findIndex((w) => w.section === name))} />}
       </LinearGradient>
       <TopBar>
         <BackButton />
@@ -261,6 +244,37 @@ function Painting({ work, size, active, onPress }: { work: Hung; size: Size; act
   );
 }
 
+/** The named parts of a room. They scroll sideways, keeping the one the visitor is in within sight. */
+function Parts({ names, here, onPress }: { names: string[]; here?: string; onPress: (name: string) => void }) {
+  const row = useRef<ComponentRef<typeof ScrollView>>(null);
+  const places = useRef(new Map<string, number>());
+  const show = (animated: boolean) => row.current?.scrollTo({ x: Math.max(0, (places.current.get(here ?? '') ?? 0) - 48), animated });
+  useEffect(() => show(true));
+  return (
+    <ScrollView
+      ref={row}
+      horizontal
+      showsHorizontalScrollIndicator={false}
+      onContentSizeChange={() => show(false)}
+      style={styles.sections}
+      contentContainerStyle={styles.sectionRow}
+    >
+      {names.map((name) => (
+        <Pressable
+          key={name}
+          accessibilityRole="button"
+          accessibilityState={{ selected: name === here }}
+          onLayout={(event) => places.current.set(name, event.nativeEvent.layout.x)}
+          onPress={() => onPress(name)}
+          style={[styles.section, name === here && styles.sectionHere]}
+        >
+          <Text style={[styles.sectionText, name === here && { color: colors.amber }]}>{name}</Text>
+        </Pressable>
+      ))}
+    </ScrollView>
+  );
+}
+
 function Arrow({ side, size, onPress }: { side: 'left' | 'right'; size: Size; onPress: () => void }) {
   return (
     <Pressable
@@ -281,11 +295,12 @@ const styles = StyleSheet.create({
   header: { position: 'absolute', top: 0, left: 0, right: 0, paddingLeft: 60, paddingRight: 24, paddingBottom: 46 },
   heading: { fontSize: 36, lineHeight: 46 },
   note: { color: '#E6D6C6', marginTop: 2 },
-  // starts under the back button, so both names fit on a small phone
-  sections: { flexDirection: 'row', gap: 22, marginLeft: -36, marginTop: 6 },
+  // from edge to edge, so a name cut off at the side shows there is more
+  sections: { marginLeft: -60, marginRight: -24, marginTop: 6 },
+  sectionRow: { gap: 22, paddingHorizontal: 24 },
   section: { minHeight: 44, justifyContent: 'center', borderBottomWidth: 2, borderBottomColor: 'transparent' },
   sectionHere: { borderBottomColor: colors.amber },
-  sectionText: { fontFamily: fonts.display, fontSize: 24, lineHeight: 30, color: colors.ivory },
+  sectionText: { fontFamily: fonts.display, fontSize: 23, lineHeight: 30, color: colors.ivory },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 74, paddingHorizontal: 24 },
   caption: { minHeight: 96 },
   captionTitle: { fontFamily: fonts.display, fontSize: 31, lineHeight: 41, color: colors.ivory, marginBottom: 2 },

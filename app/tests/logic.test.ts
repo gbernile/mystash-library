@@ -95,14 +95,19 @@ test('web addresses lead back to the same place', () => {
   assert.equal(placeFor('#nonsense', rooms).name, 'Entrance');
 });
 
-test('History shows its histories before its lives, and other rooms keep their order', () => {
+test('every room is hung part by part, in the order the catalogue gives', () => {
   const sorted = inSections(catalog);
   assert.equal(sorted.length, catalog.books.length);
-  const history = sorted.filter((b) => b.category === 'History').map((b) => b.section);
-  assert.deepEqual([...new Set(history)], ['The great histories', 'Lives']);
-  assert.equal(history.lastIndexOf('The great histories') < history.indexOf('Lives'), true);
-  const ids = (books: { id: string; category: string }[]) => books.filter((b) => b.category === 'Philosophy').map((b) => b.id);
-  assert.deepEqual(ids(sorted), ids(catalog.books));
+  for (const [room, parts] of Object.entries(catalog.sections as Record<string, string[]>)) {
+    const hung = sorted.filter((b) => b.category === room).map((b) => b.section);
+    // Changing part exactly once per part means none is split up
+    assert.deepEqual(hung.filter((part, i) => part !== hung[i - 1]), parts, room);
+  }
+});
+
+test('a book without a part still hangs in its room, after the others', () => {
+  const books = [{ id: 'x', category: 'History' }, ...catalog.books.filter((b: { category: string }) => b.category === 'History')];
+  assert.equal(inSections({ books, sections: catalog.sections } as never).at(-1)?.id, 'x');
 });
 
 test('every book in the catalogue has a picture and its cards belong to it', () => {
