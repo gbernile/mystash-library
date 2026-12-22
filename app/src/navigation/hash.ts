@@ -10,6 +10,7 @@ const PLAIN = {
   reception: 'Reception',
   topics: 'Topics',
   desk: 'Desk',
+  guide: 'Guide',
   visitors: 'Book',
   about: 'About',
   closing: 'Closing',

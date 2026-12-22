@@ -20,6 +20,7 @@ export type Routes = {
   Window: { id: string };
   Collection: undefined;
   Desk: undefined;
+  Guide: undefined;
   Book: undefined;
   About: undefined;
   Closing: undefined;

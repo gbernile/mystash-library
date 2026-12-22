@@ -137,7 +137,7 @@ const ABOUT = [
     'Stories from the public feeds of news sites are matched to ideas by meaning, automatically, a few times a day. When nothing fits, the window stays dark. Stories marked as samples are invented. You can close the window at the front desk.',
   ],
   ['The audio guide', 'Reads any idea aloud. Choose “Hands-free” to hear one after another.'],
-  ['The guide', 'Takes your question about an idea to the AI app you already use, together with the original words. The museum never sees that conversation. Add the free museum plugin to your AI, and it can look through every room and link you to what it finds; then the museum gets only its searches, and keeps none. What an AI says can be wrong.'],
+  ['The AI guide', 'Takes your question to the AI app you already use, together with the idea and its original words. Ask on any idea, or at the reception. The museum never sees that conversation. Add the free museum plugin to your AI, and it can look through every room and link you to what it finds; then the museum gets only its searches, and keeps none. What an AI says can be wrong.'],
   ['The lecture hall', 'Talks by living speakers on the ideas you’ve read.'],
   ['Become a museum contributor', 'Send in an idea of your own. The best ones get hung, with your name on the label.'],
 ] as const;

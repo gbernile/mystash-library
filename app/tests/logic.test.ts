@@ -8,7 +8,7 @@ import { nextSpeed, rateFor } from '../src/audio/speed.ts';
 import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
-import { messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
+import { deskMessageFor, deskNewsOpener, messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
 import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
@@ -392,4 +392,22 @@ test('spoken words follow what is already written', () => {
   assert.equal(withSpeech('First. ', [' then this']), 'First. then this');
   assert.equal(withSpeech('Kept', []), 'Kept');
   assert.equal(withSpeech('', ['x'.repeat(5000)]).length, 3000);
+});
+
+test('at the front desk the day’s ideas go with a question, unless the AI has the plugin', () => {
+  const idea = (id: string, headline: string) => ({
+    card: { id, headline, insight: 'I', takeaway: 'T', sourceQuote: `Q-${id}`, sourceCitation: 'C' } as Card,
+    book: { title: `Book ${id}`, author: 'A' } as Book,
+  });
+  const ideas = [idea('walden-001', 'H1'), idea('iliad-002', 'H2')];
+  const plain = deskMessageFor('Why?', { ideas, webUrl: 'https://example.com', plugin: false });
+  for (const part of ['H1', 'H2', '“Q-iliad-002”', 'https://example.com/#idea-walden-001', 'only its link above']) assert.ok(plain.includes(part), part);
+  assert.doesNotMatch(plain, /plugin|Search the web|undefined/);
+
+  const whole = deskMessageFor('Why?', { ideas, webUrl: 'https://example.com', plugin: true });
+  assert.match(whole, /plugin or connector/);
+  assert.ok(!whole.includes('H1'));
+  for (const plugin of [true, false]) {
+    assert.match(deskMessageFor(deskNewsOpener(plugin), { ideas, plugin, news: true }), /Search the web for a real story.*don’t invent a story/);
+  }
 });

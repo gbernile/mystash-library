@@ -9,6 +9,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Icon } from '../components/Icon';
 import { BackButton, Go, Small, Stage, TopBar } from '../components/ui';
 import { Week } from '../components/Week';
+import { useLibrary } from '../content/LibraryProvider';
 import { useNav } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
 import { colors, fonts, useStage } from '../theme';
@@ -31,6 +32,7 @@ export function ReceptionScreen() {
   const still = useReducedMotion();
   const tour = useOpenTour();
   const { streak, read } = useProgress();
+  const { features } = useLibrary();
   const [stuck, setStuck] = useState(false);
   const walking = useRef(false);
   const steps = useSharedValue(0);
@@ -120,14 +122,20 @@ export function ReceptionScreen() {
               <Text style={styles.hand}>{read.length === 1 ? 'idea read' : 'ideas read'}</Text>
             </View>
           </Pressable>
-          <Pressable accessibilityRole="button" accessibilityLabel="Open the visitors’ book" onPress={() => nav.navigate('Book')} style={[place(0.18, 1.595, 0.645, 0.335), styles.panel]}>
+          <Pressable accessibilityRole="button" accessibilityLabel="Open the visitors’ book" onPress={() => nav.navigate('Book')} style={[features.guide ? place(0.18, 1.6725, 0.645, 0.25) : place(0.18, 1.595, 0.645, 0.335), styles.panel]}>
             <View style={styles.panelHead}>
               <Text style={styles.panelTitle}>Visitors’ book</Text>
               <Icon name="next" size={20} />
             </View>
             <Week tone="wood" />
           </Pressable>
-          <Pressable accessibilityLabel="Bell: ask at the front desk" onPress={() => nav.navigate('Desk')} style={place(0.09, 1.31, 0.13, 0.13)} />
+          {features.guide && (
+            <Pressable accessibilityRole="button" accessibilityLabel="AI guide: ask a question" onPress={() => nav.navigate('Guide')} style={[place(0.18, 1.5575, 0.645, 0.115), styles.guide]}>
+              <Text style={styles.panelTitle}>AI guide</Text>
+              <Icon name="next" size={20} />
+            </Pressable>
+          )}
+          <Pressable accessibilityLabel="Bell: ask at the front desk" onPress={() => nav.navigate(features.guide ? 'Guide' : 'Desk')} style={place(0.09, 1.31, 0.13, 0.13)} />
           <Pressable accessibilityLabel="Printed floor plans" onPress={() => nav.navigate('Plan')} style={place(0.77, 1.34, 0.15, 0.12)} />
         </Animated.View>
       </ScrollView>
@@ -159,6 +167,7 @@ const styles = StyleSheet.create({
   hand: { fontFamily: fonts.hand, fontSize: 10.5, lineHeight: 24, color: colors.penInk },
   panel: { justifyContent: 'center', gap: 6 },
   panelHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  guide: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   panelTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 32, color: colors.ivory },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 34, paddingHorizontal: 20 },
   links: { flexDirection: 'row', justifyContent: 'space-between' },
