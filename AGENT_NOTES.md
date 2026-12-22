@@ -40,6 +40,148 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — House style for the ideas, and automatic checks`
+
+- **House style (new, ROADMAP.md, "House style for the museum's own words"):** a copy edit of all 5,548 ideas found the same few habits everywhere. Genni's decision: fix them. The rules cover plain wording, "something to try" as a real act, varied openings, hedging, "Go deeper" in two or three paragraphs, short bridge prompts, American spelling, curly quotation marks, hyphens and one citation pattern. The quiz rule is stricter: the right answer must not be recognizable by its length (it is the longest option in 44% of questions; chance is 33%), no absurd options, no full stops on options.
+- **For `[GPT]`, in this order:** (1) finish the last 14 books of Wave 2 (#207, #209–213, #215–222) under the new rules; (2) then a rewrite pass over the registered decks, Wave 1 first, 20 decks per batch, one `[GPT]` entry per batch. The pass changes only `insight`, `takeaway`, `deepDive`, `bridgePrompt`, `quiz` and the form of `sourceCitation`. It never changes `id`, card order, `headline`, `sourceQuote`, `sourceUrl`, `keywords`, `echoEnabled` or which place a citation points to. Commit each rewritten deck as `handoff/rewrite/<slug>.json`, not over `decks/<slug>.json`: a registered deck that changes without a new `deckVersion` fails the checks, and nothing rewritten should go public before its audit. `[CLAUDE]` audits each batch, moves the files into `decks/` and runs `npm run snapshot`.
+- **Check before committing:** `python3 tools/check_library.py` (new). It fails on broken structure in `decks/` and `catalog.json`, and prints one "House style" line with the four measured rules.
+- **Automatic checks:** `.github/workflows/checks.yml` now runs that check, the app, plugin and news-job tests, and a visit to the built website in a real browser, on every pull request and every change to `main` (see ROADMAP.md, Workflow).
+
+### `[2026-12-22] [CLAUDE] — Audited 18 decks of the final Wave 2 batch: all pass`
+
+- **Decks:** #188, #192–206, #208 and #214, 485 cards. All 485 quotes match both the source text and the linked page, and every anchor stands before its quote. Structure, headlines and quiz keys are sound. Quiz options are now better balanced in length: the right answer is the longest in about a third of the quizzes. Registered in `catalog.json`: **208 books, 5,548 cards**.
+- **Source text:** `books/anatomy-of-melancholy.txt` is added without the modern introduction (see `books/README.md`).
+- **Next for `[GPT]`:** the last 14 books of Wave 2: #207, #209–213 and #215–222, with the same rules. Then stop for the audit. Do not start Wave 3.
+
+### `[2026-12-22] [GPT] — Wave 2 final batch #188, #192–222: 18 decks, 485 cards (partial; remaining below)`
+
+- **Instruction received:** Genni authorized the cleared Osler edition and the final 31 Wave 2 queue entries, #192–222; one independent subagent per book, lead validation and separate commits to main, same schema v3 and editorial safeguards, with added one-line quotations, plain translator names or null, and quiz options of comparable length. Never alter catalog.json, ROADMAP.md, art/, app/ or books/reader/; do not start Wave 3.
+
+- **Status:** 18 of 32 decks committed; **485 cards (Echo 298 on/187 off)**. On registration, projected library: 208 books, 5,548 cards. Claude owns registration.
+- **Lead checks:** Each committed deck passed normalized exact text and HTML quote searches (whitespace, permitted editorial markers and typography only), schema and sequential ID checks, queue card counts, anchor existence, source SHA-256 integrity, explicit Echo booleans, keyword constraints, quiz position balance and option-length distribution. The lead also read headlines, insights, takeaways, all quotations and quiz choices/keys, compared related ideas, and reviewed deepDive text where particularly sensitive or complex. This is not a claim that every statement in every deepDive was independently researched.
+
+#### Catalog handoff (completed only)
+
+- **#188 — The Evolution of Modern Medicine** — id: `evolution-modern-medicine`; title: The Evolution of Modern Medicine; author: William Osler; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/evolution-modern-medicine.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1566/pg1566-images.html
+  - Edition: 1921; original text / uncredited historical translation. 25/25 quotes exact-search checked. 1921, Osler main lectures only; no introductions, captions, footnotes or sentences depending on supplied dates or references; historical context only, no medical advice.
+  - Commit: [73e6aa3](https://github.com/gbernile/mystash-library/commit/73e6aa3c21708e890185107dde2a0fdc399297f6); deck blob `208589c078cd0ef1ba21bf42f2adce5b75ec23d2`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#192 — Experimental Researches in Electricity, Volume I** — id: `experimental-researches-electricity-vol-1`; title: Experimental Researches in Electricity, Volume I; author: Michael Faraday; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 27/3; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/experimental-researches-electricity-vol-1.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/14986/pg14986-images.html
+  - Edition: 1839; original text / uncredited historical translation. 30/30 quotes exact-search checked. 1839 Volume I. Conceptual electromagnetic reasoning only; no procedures. Historic models clearly distinguished from modern theory.
+  - Commit: [a86c759](https://github.com/gbernile/mystash-library/commit/a86c7597542fbee4aef234d1f1bb1ef13334b9bb); deck blob `1d205d616a8c004f5fd2773c1bbc6ec2b5a46795`.
+  - Echo disabled IDs: 013, 021, 025.
+- **#193 — Principles of Geology** — id: `principles-of-geology`; title: Principles of Geology; author: Charles Lyell; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 28/2; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principles-of-geology.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/33224/pg33224-images.html
+  - Edition: 1854, ninth edition, revised; original text / uncredited historical translation. 30/30 quotes exact-search checked. 1854 ninth revised edition, same work as queue 1830–33. Historical climate and measurements contextualized; two volcanic cards Echo off. Replaced glacier and latitude cards to avoid overlaps.
+  - Commit: [038c518](https://github.com/gbernile/mystash-library/commit/038c51899dd136398d86bd3df9241e72977e3c52); deck blob `401848840eafc118f4a3caa8533584384c65ff01`.
+  - Echo disabled IDs: 025, 026.
+- **#194 — A Popular History of Astronomy During the Nineteenth Century** — id: `history-astronomy-clerke`; title: A Popular History of Astronomy During the Nineteenth Century; author: Agnes M. Clerke; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/history-astronomy-clerke.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/28247/pg28247-images.html
+  - Edition: 4th ed., 1902; 1908 reprint (first ed. 1885); original text / uncredited historical translation. 25/25 quotes exact-search checked. 1908 reprint of 1902 fourth edition (queue names original 1885); author’s substantive introduction and historical narrative only. Historical numerical estimates and superseded astronomy qualified.
+  - Commit: [70deb87](https://github.com/gbernile/mystash-library/commit/70deb8760a852ecb176ee8bc65e6f398eacf0958); deck blob `d7f0eadc34e8301658b212c97eee2ac1ac9975bd`.
+  - Echo disabled IDs: 014, 020.
+- **#195 — Radio-Active Substances** — id: `radio-active-substances`; title: Radio-Active Substances; author: Marie Curie; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 8/17; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/radio-active-substances.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/60564/pg60564-images.html
+  - Edition: 1904; original text / uncredited historical translation. 25/25 quotes exact-search checked. Anonymous 1904 English translation. No hazardous procedures, no guidance on acquiring or handling radioactive materials; historic theories contextualized. Lead removed dangling formula reference and narrowed one overlapping detection-threshold card toward alpha particle physics; conservative Echo on hazardous subject terms.
+  - Commit: [5c3ddb2](https://github.com/gbernile/mystash-library/commit/5c3ddb2218cf176897e3ceac6d4af3d2c061efa7); deck blob `9aeb22f636a57f4c8d727e4862911fcc78ffb797`.
+  - Echo disabled IDs: 001, 003, 004, 006, 007, 009, 010, 012, 013, 015, 016, 017, 018, 020, 021, 024, 025.
+- **#196 — The Anatomy of Melancholy** — id: `anatomy-of-melancholy`; title: The Anatomy of Melancholy; author: Robert Burton; category: Psychology; cardCount: 30; schemaVersion: 3; Echo on/off: 0/30; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/anatomy-of-melancholy.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/10800/pg10800-images.html
+  - Edition: 1652, sixth edition; nineteenth-century edition with modernized spelling, as reproduced by Project Gutenberg; original text / uncredited historical translation. 30/30 quotes exact-search checked. 1652 sixth-edition text per frontispiece; nineteenth-century modernization reproduced by PG #10800. Only Burton’s own satirical introduction and main text used, historical ideas only; all Echo off. Replaced an inland transport card that overlapped Mahan with a manuscript-assistance passage.
+  - Commit: [2222db8](https://github.com/gbernile/mystash-library/commit/2222db873a75d34bf3687c2dfa8d8c2d092e5cd0); deck blob `43ccfbf382969b811783ff5ffd0590e6c894db72`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029, 030.
+  - Missing source bundle: `books/anatomy-of-melancholy.txt`, `books/anatomy-of-melancholy.source.json`. Full Gutenberg file has a separable modern introduction credited KTH (Project Gutenberg edition), and later textual editorial material. Deck quotes only Burton’s own eligible work; raw file preserved locally but withheld pending Claude’s trimmed text, as with previous separable modern contributions.
+- **#197 — The Principles of Psychology** — id: `principles-of-psychology-james`; title: The Principles of Psychology; author: William James; category: Psychology; cardCount: 30; schemaVersion: 3; Echo on/off: 25/5; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principles-of-psychology-james.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/57628/pg57628-images.html, https://www.gutenberg.org/cache/epub/57634/pg57634-images.html
+  - Edition: 1890; 1918 printing; original text / uncredited historical translation. 30/30 quotes exact-search checked. Both 1918 printings of the 1890 work; volume-specific anchors. Compared Psychology: Briefer Course and the other existing James decks; replaced attention/agency/model passages to avoid near duplicates with Talks to Teachers and The Will to Believe. Historical psychophysics, phrenology and animal behaviour claims contextualized; no clinical advice.
+  - Commit: [93b69ea](https://github.com/gbernile/mystash-library/commit/93b69ea393846d2f4383b7274c8738815b6ddca2); deck blob `bea2d36b44db3b36f59c0c8834de51340de4eff1`.
+  - Echo disabled IDs: 003, 004, 022, 024, 027.
+- **#198 — The Malay Archipelago** — id: `malay-archipelago`; title: The Malay Archipelago; author: Alfred Russel Wallace; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 30/0; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/malay-archipelago.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2530/pg2530-images.html, https://www.gutenberg.org/cache/epub/2539/pg2539-images.html
+  - Edition: 1869; original text / uncredited historical translation. 30/30 quotes exact-search checked. 
+  - Commit: [433a8ee](https://github.com/gbernile/mystash-library/commit/433a8ee60f76603fd7670bcacbfc8b5a218cd1da); deck blob `74b79b60b68b6f493eed90da0450a21f766b7132`.
+  - Echo disabled IDs: none.
+- **#199 — Novum Organum** — id: `novum-organum`; title: Novum Organum; author: Francis Bacon; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 30/0; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/novum-organum.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/45988/pg45988-images.html
+  - Edition: 1902 Collier edition; original text / uncredited historical translation. 30/30 quotes exact-search checked. 
+  - Commit: [bd0e995](https://github.com/gbernile/mystash-library/commit/bd0e99587c68ef74725c8c3573c512721b20cf9d); deck blob `b719a822a87c11a65e9036ecf4947f0dcf3db62f`.
+  - Echo disabled IDs: none.
+- **#200 — The Inventions, Researches and Writings of Nikola Tesla** — id: `tesla-inventions-researches`; title: The Inventions, Researches and Writings of Nikola Tesla; author: Nikola Tesla and Thomas Commerford Martin; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 18/7; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/tesla-inventions-researches.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/39272/pg39272-images.html
+  - Edition: 1894; original text / uncredited historical translation. 25/25 quotes exact-search checked. 
+  - Commit: [49fd3e1](https://github.com/gbernile/mystash-library/commit/49fd3e1629107b55c0723692db64cfc35e3d188e); deck blob `faa1156e7aa5e0c0441a926239471cf16cc56e07`.
+  - Echo disabled IDs: 012, 013, 015, 019, 020, 022, 024.
+- **#201 — The Descent of Man, and Selection in Relation to Sex** — id: `descent-of-man`; title: The Descent of Man, and Selection in Relation to Sex; author: Charles Darwin; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 25/5; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/descent-of-man.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2300/pg2300-images.html
+  - Edition: Second edition, 1874; original text / uncredited historical translation. 30/30 quotes exact-search checked. 
+  - Commit: [c73b395](https://github.com/gbernile/mystash-library/commit/c73b3952787246731f5a8910f996f460f45bcec0); deck blob `a558b800e504476ad3f65fd780713e7f907339a9`.
+  - Echo disabled IDs: 002, 006, 008, 009, 027.
+- **#202 — An Anatomical Disquisition on the Motion of the Heart and Blood in Animals** — id: `motion-heart-blood`; title: An Anatomical Disquisition on the Motion of the Heart and Blood in Animals; author: William Harvey; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/motion-heart-blood.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/58857/pg58857-images.html
+  - Edition: 1847 collected Works translation; Robert Willis. 25/25 quotes exact-search checked. 
+  - Commit: [7da6e21](https://github.com/gbernile/mystash-library/commit/7da6e2103a356753248872334ff4a58ae99d7552); deck blob `8defe2edcb93ee98d5da9cc0d49c9feee030e6ac`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#203 — Popular Lectures on Scientific Subjects, Second Series** — id: `popular-lectures-scientific-subjects-2`; title: Popular Lectures on Scientific Subjects, Second Series; author: Hermann von Helmholtz; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 20/5; lead-drafted.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/popular-lectures-scientific-subjects-2.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/77725/pg77725-images.html
+  - Edition: Historical English edition, 1908 reprint; Edmund Atkinson. 25/25 quotes exact-search checked. Lead-drafted. Page anchors point to the printed-page markers nearest the selected passage; no precise page claim is made in citation. Omitted two draft passages overlapping Ball and Sully. Geometry, optics, stellar-energy history and academic institutions.
+  - Commit: [e3a513a](https://github.com/gbernile/mystash-library/commit/e3a513a772ad9ba39b6fba6dde6d6942fd142496); deck blob `ab706d0a3c81cf701ee4164a6fffb427a9b4e558`.
+  - Echo disabled IDs: 020, 022, 023, 024, 025.
+- **#204 — Preliminary Dissertation on the Mechanisms of the Heavens** — id: `preliminary-dissertation-mechanisms-heavens`; title: Preliminary Dissertation on the Mechanisms of the Heavens; author: Mary Somerville; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/preliminary-dissertation-mechanisms-heavens.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/67386/pg67386-images.html
+  - Edition: 1832; original text / uncredited historical translation. 25/25 quotes exact-search checked. 1832. Continuous Gutenberg dissertation has no meaningful in-work section/page anchors (only header, footer and cover), so sourceUrl uses the exact HTML page. All 25 quotations searched in both raw text and HTML; verified no missing meaningful anchors.
+  - Commit: [0e04925](https://github.com/gbernile/mystash-library/commit/0e04925de2cef81ba1d46784808caac179dc2d3e); deck blob `5c1ed58a999efe5c99bc67f0b3370f7476183e6c`.
+  - Echo disabled IDs: 014, 017.
+- **#205 — The Geographical Distribution of Animals** — id: `geographical-distribution-animals`; title: The Geographical Distribution of Animals; author: Alfred Russel Wallace; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 24/1; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/geographical-distribution-animals.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/56506/pg56506-images.html, https://www.gutenberg.org/cache/epub/56507/pg56507-images.html
+  - Edition: 1876; original text / uncredited historical translation. 25/25 quotes exact-search checked. Both volumes, 1876. Zoological regions/fossil history distinct from Wallace field observations in Malay Archipelago; two lead-requested replacements eliminated overlap. Outdated Lemuria, Equus and marsupial interpretations corrected.
+  - Commit: [611d329](https://github.com/gbernile/mystash-library/commit/611d329174a9f46f742bb251e865ab42c4ed426e); deck blob `8bd132c7cf65a3086e1524a6d82ebd4cf4d5ebde`.
+  - Echo disabled IDs: 014.
+- **#206 — The Crowd: A Study of the Popular Mind** — id: `the-crowd`; title: The Crowd: A Study of the Popular Mind; author: Gustave Le Bon; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 2/23; subagent-drafted, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-crowd.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/445/pg445-images.html
+  - Edition: 1896; original text / uncredited historical translation. 25/25 quotes exact-search checked. 1896 historical English edition, uncredited translator. Le Bon authored substantive opening and main chapters only. Period social psychology presented as disputed, hierarchies omitted; Echo off on collective psychology and political topics except two neutral, practical cards on skills and language. Witness-agreement draft replaced to avoid overlap with Hume.
+  - Commit: [0b01014](https://github.com/gbernile/mystash-library/commit/0b01014cfc596ede4bff06235e7958dd76203872); deck blob `09896a631565708c4592e7fd1a674e0f7325fc3c`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 018, 020, 021, 022, 023, 024, 025.
+- **#208 — A Record of Buddhistic Kingdoms** — id: `record-buddhistic-kingdoms`; title: A Record of Buddhistic Kingdoms; author: Faxian; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 1/24; lead-drafted.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/record-buddhistic-kingdoms.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/64535/pg64535-images.html
+  - Edition: 1886; James Legge. 25/25 quotes exact-search checked. Lead-drafted. Main narrative only; omitted Legge preface, introduction, footnotes and later anonymous envoy. Religious matters Echo off; only neutral agricultural-climate observation Echo on.
+  - Commit: [6015a5b](https://github.com/gbernile/mystash-library/commit/6015a5b4a84f22ef1fee20bf6ba6957d6a1d9e61); deck blob `f04e17d2ada61b6723317f479e4a6b7b07b7a909`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#214 — The Higher Education of Women** — id: `higher-education-women`; title: The Higher Education of Women; author: Emily Davies; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 14/11; lead-drafted.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/higher-education-women.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/69125/pg69125-images.html
+  - Edition: 1866; original text / uncredited historical translation. 25/25 quotes exact-search checked. 1866 first edition; GPT lead-drafted; focuses on institutional and practical education questions rather than arguments from prior Wollstonecraft/Mill/Schreiner decks. Echo off on contested historical policy and gender claims.
+  - Commit: [c439303](https://github.com/gbernile/mystash-library/commit/c439303c9d9c5847daa9750d7d167f82c71bc62e); deck blob `6cb2fe0b2bcdf7bb3ee856c01259b6c91a3237c6`.
+  - Echo disabled IDs: 001, 003, 006, 007, 009, 010, 011, 012, 020, 022, 025.
+
+#### Skipped, missing, uncertainty and next work
+- **Library-wide checks:** All 5,548 card IDs and normalized headlines are unique (190 previously registered decks/5,063 cards plus 18 new decks/485 cards). All 18 new deck blob hashes match the files fetched from main; every committed source and deck blob matches the validated local bytes. The GitHub comparison from the first new commit shows 17 subsequent deck additions and no modifications to prior deck files. Relatedness checks used TF-IDF screening plus individual editorial review and replacements; this is not a guarantee of zero thematic resemblance.
+- **Capacity:** This run stops at completed, individually verified decks; remaining queue rows are not rights skips and have not been registered or published.
+- **Unfinished (not skipped, not committed):** #207 evolution-and-ethics, #209 history-civilization-england, #210 decline-and-fall-roman-empire, #211 behind-the-scenes-keckley, #212 diary-pepys, #213 history-mary-prince, #215 brief-account-destruction-indies, #216 conquest-of-mexico, #217 germania-tacitus, #218 histories-polybius, #219 anabasis-xenophon, #220 travels-marco-polo, #221 life-of-johnson-vol-1, #222 incidents-life-slave-girl.
+- **#207 work in progress:** approved Gutenberg #2940 text is downloaded; partial working draft retained locally, no partial deck or source committed. The file also includes unrelated Asa Gray material; the next draft must quote Huxley’s Prolegomena and Romanes Lecture only, omitting other-authored material, notes and prefaces. Gray died 1888; file can be preserved unaltered under the Gutenberg rule.
+- **Missing source files:** books/anatomy-of-melancholy.txt, books/anatomy-of-melancholy.source.json. Raw Project Gutenberg source bytes and source metadata committed together where possible.
+- **Next:** Continue only the listed unfinished Wave 2 books after Claude’s review. No Wave 3 work.
+
+---
+
 ### `[2026-12-22] [CLAUDE] — Audited Wave 2 #150–191: all 41 decks pass`
 
 - **Cleanup (53926c4, 143c1e7):** passes. Only the agreed citations and takeaways changed in the eight decks.

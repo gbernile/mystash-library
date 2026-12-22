@@ -1,5 +1,5 @@
 import { Image } from 'expo-image';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -9,6 +9,7 @@ import { useReadingSize } from '../progress/ProgressProvider';
 import { roomLook } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
 import { Icon } from './Icon';
+import { useScrollArrows } from './ScrollArrows';
 
 /** The phone-wide column every screen is drawn in. */
 export function Stage({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
@@ -78,6 +79,33 @@ export function PlanButton() {
   );
 }
 
+/** A heading that opens in place. `line` says what is inside. */
+export function Fold({ title, line, onToggle, children }: { title: string; line?: string; onToggle?: (open: boolean) => void; children: ReactNode }) {
+  const [open, setOpen] = useState(false);
+  const toggle = () => {
+    setOpen(!open);
+    onToggle?.(!open);
+  };
+  return (
+    <View style={styles.fold}>
+      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={toggle} style={[styles.foldHead, !!line && { paddingVertical: 12 }]}>
+        <View style={{ flex: 1 }}>
+          <Body>{title}</Body>
+          {line && <Small>{line}</Small>}
+        </View>
+        <View style={open && { transform: [{ rotate: '90deg' }] }}>
+          <Icon name="next" size={22} />
+        </View>
+      </Pressable>
+      {open && (
+        <Animated.View entering={FadeIn.duration(250)} style={styles.foldBody}>
+          {children}
+        </Animated.View>
+      )}
+    </View>
+  );
+}
+
 /** Buttons that float over the top of a screen. */
 export function TopBar({ children }: { children: ReactNode }) {
   const { top } = useSafeAreaInsets();
@@ -91,13 +119,15 @@ export function TopBar({ children }: { children: ReactNode }) {
 /** A page of words over a dim wallpaper. */
 export function DimPage({ title, children }: { title: string; children: ReactNode }) {
   const insets = useSafeAreaInsets();
+  const { watch, arrows } = useScrollArrows();
   return (
     <Stage>
       <Image source={roomLook('Philosophy').wallpaper} contentFit="cover" style={[StyleSheet.absoluteFill, { opacity: 0.16 }]} />
-      <ScrollView keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}>
+      <ScrollView {...watch} keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}>
         <Title style={{ marginBottom: 24 }}>{title}</Title>
         {children}
       </ScrollView>
+      {arrows}
       <TopBar>
         <BackButton dark />
         <PlanButton />
@@ -114,6 +144,9 @@ export const styles = StyleSheet.create({
   small: { fontFamily: fonts.text, fontSize: 14.5, lineHeight: 21, color: colors.soft },
   go: { minHeight: 44, justifyContent: 'center' },
   goText: { fontFamily: fonts.text, fontSize: 18, lineHeight: 26, color: colors.amber },
+  fold: { borderTopWidth: 1, borderTopColor: colors.line },
+  foldHead: { minHeight: 54, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  foldBody: { gap: 14, paddingTop: 4, paddingBottom: 22 },
   icon: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   disc: { borderRadius: 22, backgroundColor: 'rgba(8,5,4,0.8)' },
   bar: {

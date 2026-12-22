@@ -1,0 +1,12 @@
+{
+  "name": "museum-smoke",
+  "private": true,
+  "type": "module",
+  "description": "Opens the built website in a real browser, before a change is allowed to go public",
+  "scripts": {
+    "test": "node visit.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.57.0"
+  }
+}

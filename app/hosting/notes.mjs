@@ -3,9 +3,10 @@
 const KEY_SHA256 = '2f8dcc0a7d7696aa08107ce1e8ee8bbdcbd9ed5251fa791084aabeb635cccd92';
 
 export const FACES = ['love', 'ok', 'lost', 'bad'];
-const MOST_AT_ONCE = 50;
-/** Far more than testers write. It keeps a prankster from filling the storage. */
-const MOST_PER_DAY = 500;
+/** The app sends no more than this in one go. */
+const MOST_AT_ONCE = 20;
+/** Far more than testers write. Together they keep a prankster from filling the storage, or from using up everyone's day. */
+export const MOST_PER_DAY = { sender: 60, all: 2000 };
 const LARGEST = 400_000;
 
 const text = (value, longest) => (typeof value === 'string' ? value.trim().slice(0, longest) : '');
@@ -36,12 +37,12 @@ async function hasKey(request) {
 
 const answer = (body, status = 200) => Response.json(body, { status, headers: { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
 
-/** `box` keeps the notes: add(notes, day, most), list(after), remove(ids). */
+/** `box` keeps the notes: add(notes, now, most, sender), list(after), remove(ids). */
 export async function answerNotes(request, box) {
   const url = new URL(request.url);
   if (request.method === 'POST') {
     const from = request.headers.get('origin');
-    if (from && from !== url.origin) return answer({ error: 'Notes come from the museum itself' }, 403);
+    if (from !== url.origin) return answer({ error: 'Notes come from the museum itself' }, 403);
     if (Number(request.headers.get('content-length')) > LARGEST) return answer({ error: 'Too long' }, 413);
     const raw = await request.text();
     if (raw.length > LARGEST) return answer({ error: 'Too long' }, 413);
@@ -52,7 +53,7 @@ export async function answerNotes(request, box) {
       // Not JSON: nothing to keep
     }
     if (!notes.length) return answer({ error: 'No note in it' }, 400);
-    const kept = await box.add(notes, new Date().toISOString(), MOST_PER_DAY);
+    const kept = await box.add(notes, new Date().toISOString(), MOST_PER_DAY, request.headers.get('cf-connecting-ip') ?? '');
     return kept ? answer({ ok: true }) : answer({ error: 'Enough notes for today' }, 429);
   }
   if (!(await hasKey(request))) return answer({ error: 'Private' }, 401);

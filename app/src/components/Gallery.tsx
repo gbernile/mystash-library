@@ -61,7 +61,7 @@ export function Gallery({
   const insets = useSafeAreaInsets();
   const still = useReducedMotion();
   const last = Math.max(0, works.length - 1);
-  const [at, setAt] = useState(() => Math.min(lastWall.get(id) ?? (works.length > 2 ? 1 : 0), last));
+  const [at, setAt] = useState(() => Math.min(lastWall.get(id) ?? 0, last));
   const position = useSharedValue(at);
   const from = useSharedValue(at);
 

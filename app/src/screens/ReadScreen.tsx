@@ -1,10 +1,12 @@
 import type { StaticScreenProps } from '@react-navigation/native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View, type ListRenderItem, type ScrollViewInstance } from 'react-native';
+import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View, type ListRenderItem } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Icon } from '../components/Icon';
+import { MissingBook, NotHere } from '../components/NotHere';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, DimPage, Go, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
@@ -17,10 +19,11 @@ import { blocksOf, licenceOf, noticeOf, pageOf, runsOf, type Block, type FullTex
 import { colors, fonts } from '../theme';
 import { ListPage } from './Lists';
 
-function useFullText(bookId: string) {
+function useFullText(bookId: string, inMuseum: boolean) {
   const [state, setState] = useState<{ bookId: string; text: FullText | null }>();
   const [tries, setTries] = useState(0);
   useEffect(() => {
+    if (!inMuseum) return;
     let current = true;
     fullText(bookId).then(
       (text) => current && setState({ bookId, text }),
@@ -29,7 +32,7 @@ function useFullText(bookId: string) {
     return () => {
       current = false;
     };
-  }, [bookId, tries]);
+  }, [bookId, inMuseum, tries]);
   const mine = state?.bookId === bookId ? state : undefined;
   return {
     text: mine?.text ?? undefined,
@@ -47,9 +50,9 @@ export function ReadScreen({ route }: StaticScreenProps<Routes['Read']>) {
   const { byId } = useLibrary();
   const { bookmarks, setBookmark } = useProgress();
   const { cards } = useDeck(bookId);
-  const { text, failed, retry } = useFullText(bookId);
   const nav = useNav();
   const book = byId.get(bookId);
+  const { text, failed, retry } = useFullText(bookId, !!book?.fullText);
 
   const passage = card ? text?.index.places[card] : undefined;
   const at = text ? pageOf(text.pages, passage ?? line ?? bookmarks[bookId] ?? 0) : 0;
@@ -61,7 +64,7 @@ export function ReadScreen({ route }: StaticScreenProps<Routes['Read']>) {
   }, [page, passage, bookId, setBookmark]);
 
   if (!book || !text || !page) {
-    return <Waiting book={book} failed={failed || !book} retry={retry} />;
+    return <Waiting book={book} failed={failed} retry={retry} />;
   }
   const turn = (step: number) => {
     tick();
@@ -71,24 +74,25 @@ export function ReadScreen({ route }: StaticScreenProps<Routes['Read']>) {
 }
 
 function Waiting({ book, failed, retry }: { book?: Book; failed: boolean; retry: () => void }) {
+  if (!book) return <MissingBook />;
+  const online = book.bookUrl && <Go quiet={failed && !!book.fullText} label="Read it online" onPress={() => Linking.openURL(book.bookUrl!)} />;
+  // Scans and garbled formulas read badly, so these books have no pages here
+  if (!book.fullText) {
+    return (
+      <NotHere title={book.shortTitle} line="The museum has the ideas from this book, but not its pages.">
+        {online}
+      </NotHere>
+    );
+  }
   return (
-    <Stage style={{ justifyContent: 'center', padding: 28 }}>
-      <Title>{book?.shortTitle ?? 'Not in the museum'}</Title>
-      {book && (
-        <Body style={{ marginTop: 14 }}>
-          {failed ? 'We couldn’t fetch this book. It needs a connection the first time you open it.' : 'Fetching the book from the library…'}
-        </Body>
-      )}
-      {book && failed && (
-        <View style={styles.ends}>
+    <NotHere title={book.shortTitle} line={failed ? 'We couldn’t fetch this book. It needs a connection the first time you open it.' : 'Fetching the book from the library…'}>
+      {failed && (
+        <>
           <Go label="Try again" onPress={retry} />
-          {book.bookUrl && <Go quiet label="Read it online" onPress={() => Linking.openURL(book.bookUrl!)} />}
-        </View>
+          {online}
+        </>
       )}
-      <TopBar>
-        <BackButton dark />
-      </TopBar>
-    </Stage>
+    </NotHere>
   );
 }
 
@@ -96,7 +100,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { settings, toggleSetting } = useProgress();
-  const scroll = useRef<ScrollViewInstance>(null);
+  const { page: scroll, watch, arrows } = useScrollArrows();
   const { index, pages } = text;
   const page = pages[at]!;
   const chapter = index.chapters[page.chapter]![2];
@@ -105,7 +109,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
 
   return (
     <Stage>
-      <ScrollView ref={scroll} contentContainerStyle={{ paddingTop: top, paddingBottom: insets.bottom + 26, paddingHorizontal: 26, gap: 17 }}>
+      <ScrollView {...watch} contentContainerStyle={{ paddingTop: top, paddingBottom: insets.bottom + 26, paddingHorizontal: 26, gap: 17 }}>
         {at === 0 && (
           <View style={styles.titlePage}>
             <Title>{book.shortTitle}</Title>
@@ -116,7 +120,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
             {notice && <Small style={styles.notice}>{notice}</Small>}
           </View>
         )}
-        {page.opens ? <Title style={styles.chapter}>{chapter}</Title> : <Small>{chapter}</Small>}
+        {page.opens ? <Title style={styles.chapter}>{chapter}</Title> : <Small numberOfLines={2}>{chapter}</Small>}
         {blocksOf(text, page, passage).map((block) => {
           const here = passage !== undefined && block.from <= passage && block.to > passage;
           const ideas = cards.filter((c) => {
@@ -127,7 +131,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
             <View
               key={block.from}
               style={here && styles.passage}
-              onLayout={here ? (event) => scroll.current?.scrollTo({ y: Math.max(0, event.nativeEvent.layout.y - top - 8), animated: false }) : undefined}
+              onLayout={here ? (event) => scroll.current?.scrollTo?.({ y: Math.max(0, event.nativeEvent.layout.y - top - 8), animated: false }) : undefined}
             >
               {here && <Small style={{ color: colors.amber, marginBottom: 6 }}>The words behind the idea</Small>}
               <BlockView block={block} />
@@ -154,6 +158,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
           </Pressable>
         </View>
       </ScrollView>
+      {arrows}
       <LinearGradient pointerEvents="none" colors={[colors.night, 'rgba(8,5,4,0.85)', 'rgba(8,5,4,0)']} style={[styles.veil, { height: top }]} />
       <TopBar>
         <BackButton dark />
@@ -201,9 +206,9 @@ export function ContentsScreen({ route }: StaticScreenProps<Routes['Contents']>)
   const nav = useNav();
   const { byId } = useLibrary();
   const { bookmarks } = useProgress();
-  const { text, failed, retry } = useFullText(bookId);
   const book = byId.get(bookId);
-  if (!book || !text) return <Waiting book={book} failed={failed || !book} retry={retry} />;
+  const { text, failed, retry } = useFullText(bookId, !!book?.fullText);
+  if (!book || !text) return <Waiting book={book} failed={failed} retry={retry} />;
 
   const { chapters, parts } = text.index;
   const partOf = (line: number) => parts.findIndex(([, end]) => line < end);
@@ -217,7 +222,7 @@ export function ContentsScreen({ route }: StaticScreenProps<Routes['Contents']>)
     <>
       {item.volume && <Title style={styles.volume}>{item.volume}</Title>}
       <Pressable accessibilityRole="button" onPress={() => nav.navigate('Read', { bookId, line: item.line }, { pop: true })} style={styles.row}>
-        <Body delta={-0.5} style={[{ flex: 1 }, index === reading && { color: colors.amber }]}>
+        <Body delta={-0.5} numberOfLines={2} style={[{ flex: 1 }, index === reading && { color: colors.amber }]}>
           {item.title}
         </Body>
         <Small>{item.page}</Small>
@@ -231,9 +236,9 @@ export function ContentsScreen({ route }: StaticScreenProps<Routes['Contents']>)
 export function EditionScreen({ route }: StaticScreenProps<Routes['Edition']>) {
   const { bookId } = route.params;
   const { byId } = useLibrary();
-  const { text, failed, retry } = useFullText(bookId);
   const book = byId.get(bookId);
-  if (!book || !text) return <Waiting book={book} failed={failed || !book} retry={retry} />;
+  const { text, failed, retry } = useFullText(bookId, !!book?.fullText);
+  if (!book || !text) return <Waiting book={book} failed={failed} retry={retry} />;
   const { edition, translator, sourceUrl } = text.index;
   return (
     <DimPage title="About this text">

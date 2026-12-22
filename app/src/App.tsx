@@ -13,7 +13,6 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { NarratorProvider } from './audio/NarratorProvider';
 import { LibraryProvider, useLibrary } from './content/LibraryProvider';
-import { forgetOldKeys } from './guide/forgetOldKeys';
 import { navigationRef, type Routes } from './navigation/routes';
 import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
 import { NoteTab } from './notes/NoteTab';
@@ -21,6 +20,7 @@ import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
+import { GuideScreen } from './screens/GuideScreen';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
 import { ListenScreen } from './screens/ListenScreen';
@@ -70,10 +70,6 @@ function Museum() {
   const onStateChange = useBrowserHistory(ROOM_NAMES);
 
   useEffect(() => {
-    forgetOldKeys().catch(() => {});
-  }, []);
-
-  useEffect(() => {
     if (open) SplashScreen.hideAsync();
   }, [open]);
 
@@ -104,6 +100,7 @@ function Museum() {
         <Stack.Screen name="Window" component={WindowScreen} />
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
+        {features.guide && <Stack.Screen name="Guide" component={GuideScreen} />}
         <Stack.Screen name="Book" component={BookScreen} />
         <Stack.Screen name="About" component={AboutScreen} />
         <Stack.Screen name="Closing" component={ClosingScreen} />

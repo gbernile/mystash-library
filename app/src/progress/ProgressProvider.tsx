@@ -3,33 +3,14 @@ import { createContext, use, useCallback, useEffect, useMemo, useState, type Rea
 
 import { bookIdOf } from '../content/library';
 import { streakFrom, today } from './days';
-
-/** Everything is keyed by card ID, so new or longer decks never reset anyone's progress. */
-export type Saved = {
-  read: string[];
-  kept: { id: string; headline: string }[];
-  days: string[];
-  quizzes: Record<string, boolean>;
-  /** The line you reached in each whole book. */
-  bookmarks: Record<string, number>;
-  /** Today's three works, fixed once chosen. */
-  tour: { day: string; ids: string[] } | null;
-  /** `reminder` is the hour of the daily notification, or null for none. `speed` and `deeper` are the audio guide's: how fast it reads, and whether it reads "Go deeper" too. `plugin` is whether the reader says their AI has the museum plugin. */
-  settings: { window: boolean; largeText: boolean; plugin: boolean; reminder: number | null; speed: number; deeper: boolean };
-};
+import { onOtherTab } from './otherTabs';
+import { EMPTY, join, parseSaved, type Saved } from './saved';
 
 type Switch = 'window' | 'largeText' | 'plugin' | 'deeper';
 
-const EMPTY: Saved = {
-  read: [],
-  kept: [],
-  days: [],
-  quizzes: {},
-  bookmarks: {},
-  tour: null,
-  settings: { window: true, largeText: false, plugin: false, reminder: null, speed: 1, deeper: false },
-};
 const KEY = 'mystash.progress.v1';
+/** Where a damaged record goes, so that it can still be rescued by hand. */
+const DAMAGED = 'mystash.progress.damaged';
 
 type Progress = Saved & {
   ready: boolean;
@@ -52,20 +33,28 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const [saved, setSaved] = useState(EMPTY);
   const [ready, setReady] = useState(false);
 
+  /** False when the record couldn't even be looked at. Then this visit isn't saved, so that nothing is lost. */
+  const [safe, setSafe] = useState(true);
+
   useEffect(() => {
-    AsyncStorage.getItem(KEY)
-      .then((text) => {
-        if (!text) return;
-        const stored = JSON.parse(text) as Partial<Saved>;
-        setSaved({ ...EMPTY, ...stored, settings: { ...EMPTY.settings, ...stored.settings } });
-      })
-      .catch(() => {})
+    (async () => {
+      const text = await AsyncStorage.getItem(KEY).catch(() => AsyncStorage.getItem(KEY));
+      if (!text) return;
+      const found = parseSaved(text);
+      if (!found?.whole) await AsyncStorage.setItem(DAMAGED, text);
+      if (found) setSaved(found.saved);
+    })()
+      .catch(() => setSafe(false))
       .finally(() => setReady(true));
+    return onOtherTab(KEY, (text) => {
+      const theirs = parseSaved(text);
+      if (theirs?.whole) setSaved((mine) => join(mine, theirs.saved));
+    });
   }, []);
 
   useEffect(() => {
-    if (ready) AsyncStorage.setItem(KEY, JSON.stringify(saved)).catch(() => {});
-  }, [ready, saved]);
+    if (ready && safe) AsyncStorage.setItem(KEY, JSON.stringify(saved)).catch(() => {});
+  }, [ready, safe, saved]);
 
   const markRead = useCallback((id: string) => {
     setSaved((s) => {

@@ -3,13 +3,17 @@ import { useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { NotHere } from '../components/NotHere';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, DimPage, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { Week } from '../components/Week';
+import { PRIVACY_PAGE } from '../config';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
 import { useNav } from '../navigation/routes';
+import { today } from '../progress/days';
 import { useProgress } from '../progress/ProgressProvider';
 import { askToRemind, canRemind } from '../reminder/device';
 import { nextHour } from '../reminder/plan';
@@ -27,10 +31,11 @@ function Row({ label, value, onPress, minHeight, first }: { label: string; value
 
 const clock = (hour: number) => new Date(2000, 0, 1, hour).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
 
-/** The front desk: settings live on its panel, and the objects on top work too. */
+/** The settings, on the panel of the front desk, and the objects on top work too. */
 export function DeskScreen() {
   const nav = useNav();
   const { width, height } = useStage();
+  const { watch, arrows } = useScrollArrows();
   const { settings, toggleSetting, setReminder } = useProgress();
   const [blocked, setBlocked] = useState(false);
   const changeReminder = async () => {
@@ -42,11 +47,11 @@ export function DeskScreen() {
     setBlocked(!allowed);
     setReminder(allowed ? hour : null);
   };
-  const minHeight = width * 0.086;
+  const minHeight = width * 0.104;
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
-      <ScrollView contentContainerStyle={{ height: Math.max(height, width * 2.15) }}>
-        <Image source={require('../../assets/museum/desk.jpg')} accessibilityLabel="The museum’s reception desk, with a visitors’ book, a bell and a lamp" style={{ width, height: width * 2.3 }} />
+      <ScrollView {...watch} contentContainerStyle={{ height: Math.max(height, width * 2.15) }}>
+        <Image source={require('../../assets/museum/desk.jpg')} accessibilityLabel="The museum’s front desk, with a visitors’ book, a bell and a lamp" style={{ width, height: width * 2.3 }} />
         <Pressable
           accessibilityLabel="Open the visitors’ book"
           onPress={() => nav.navigate('Book')}
@@ -62,14 +67,15 @@ export function DeskScreen() {
             first
             minHeight={minHeight}
             label="Daily reminder"
-            value={!canRemind ? 'In the phone app' : blocked ? 'Allow in Settings' : settings.reminder === null ? 'Off' : clock(settings.reminder)}
+            value={!canRemind ? 'Phone app only' : blocked ? 'Allow in Settings' : settings.reminder === null ? 'Off' : clock(settings.reminder)}
             onPress={changeReminder}
           />
           <Row minHeight={minHeight} label="News in the window" value={settings.window ? 'On' : 'Off'} onPress={() => toggleSetting('window')} />
-          <Row minHeight={minHeight} label="Reading size" value={settings.largeText ? 'Large' : 'Medium'} onPress={() => toggleSetting('largeText')} />
+          <Row minHeight={minHeight} label="Text size" value={settings.largeText ? 'Large' : 'Normal'} onPress={() => toggleSetting('largeText')} />
           <Row minHeight={minHeight} label="About the museum" onPress={() => nav.navigate('About')} />
         </View>
       </ScrollView>
+      {arrows}
       <TopBar>
         <BackButton dark />
         <PlanButton />
@@ -82,13 +88,14 @@ export function DeskScreen() {
 export function BookScreen() {
   const nav = useNav();
   const insets = useSafeAreaInsets();
+  const { watch, arrows } = useScrollArrows();
   const { rooms } = useLibrary();
   const { days, read, kept, quizzes, streak, readPerBook } = useProgress();
   const line = streak > 1 ? `${streak} days in a row` : days.length ? (streak ? 'You came today. Welcome.' : 'Good to see you again.') : 'The page is waiting for you.';
   return (
     <Stage>
       <Image source={require('../../assets/museum/page.jpg')} contentFit="fill" style={StyleSheet.absoluteFill} />
-      <ScrollView contentContainerStyle={{ paddingTop: insets.top + 64, paddingBottom: insets.bottom + 26, paddingLeft: 44, paddingRight: 26 }}>
+      <ScrollView {...watch} contentContainerStyle={{ paddingTop: insets.top + 64, paddingBottom: insets.bottom + 26, paddingLeft: 44, paddingRight: 26 }}>
         <Title style={{ color: colors.ink, fontSize: 43 }}>Visitors’ book</Title>
         <Text style={styles.hand}>{line}</Text>
         <View style={styles.week}>
@@ -113,12 +120,13 @@ export function BookScreen() {
                 <View style={[styles.done, { width: `${books.length ? (seen / books.length) * 100 : 0}%` }]} />
               </View>
               <Text style={styles.letter}>
-                {seen} of {books.length}
+                {seen} of {books.length} books
               </Text>
             </Pressable>
           );
         })}
       </ScrollView>
+      {arrows}
       <TopBar>
         <View style={styles.inkBack}>
           <BackButton dark />
@@ -130,16 +138,16 @@ export function BookScreen() {
 }
 
 const ABOUT = [
-  ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any card to read them, and to step into the book itself. A book you’ve opened stays on your phone.'],
+  ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any idea to read them, and to step into the book itself. A book you’ve opened stays on your device.'],
   ['The pictures', 'All in the public domain, from The Metropolitan Museum of Art’s open collection.'],
   [
     'The window',
-    'Stories from the public feeds of news sites are matched to ideas by meaning, automatically, a few times a day. When nothing fits, the window stays dark. Stories marked as samples are invented. You can close the window at the front desk.',
+    'Stories from the public feeds of news sites are matched to ideas by meaning, automatically, a few times a day. When nothing fits, the window stays dark. You can close it in Settings, under “News in the window”.',
   ],
   ['The audio guide', 'Reads any idea aloud. Choose “Hands-free” to hear one after another.'],
-  ['The guide', 'Takes your question about an idea to the AI app you already use, together with the original words. The museum never sees that conversation. Add the free museum plugin to your AI, and it can look through every room and link you to what it finds; then the museum gets only its searches, and keeps none. What an AI says can be wrong.'],
+  ['The AI guide', 'Takes your question to the AI app you already use, together with the idea and its original words. Ask on any idea, or at the reception. The museum never sees that conversation. Add the free museum plugin to your AI, and it can look through every room and link you to what it finds. The plugin sees only what your AI searches for, and stores nothing. What an AI says can be wrong.'],
   ['The lecture hall', 'Talks by living speakers on the ideas you’ve read.'],
-  ['Become a museum contributor', 'Send in an idea of your own. The best ones get hung, with your name on the label.'],
+  ['Become a museum contributor', 'Send in an idea of your own. The best are hung, with your name on the label.'],
 ] as const;
 
 export function AboutScreen() {
@@ -151,6 +159,11 @@ export function AboutScreen() {
           <Small>{text}</Small>
         </View>
       ))}
+      <View style={styles.about}>
+        <Body>Privacy</Body>
+        <Small>No accounts, no advertising, no tracking. What you read and keep stays on your device.</Small>
+        <Go label="Read the privacy page" onPress={() => Linking.openURL(PRIVACY_PAGE)} />
+      </View>
     </DimPage>
   );
 }
@@ -164,14 +177,24 @@ function TourQuestion({ id }: { id: string }) {
   ) : null;
 }
 
-/** After the third work: one question on each, before the farewell. */
+/** After the third idea: one question on each of those seen, before the farewell. */
 export function QuizScreen() {
   const nav = useNav();
-  const { tour, quizzes } = useProgress();
-  const answered = tour?.ids.some((id) => id in quizzes);
+  const { tour, quizzes, readIds } = useProgress();
+  const seen = tour && tour.day === today() ? tour.ids.filter((id) => readIds.has(id)) : [];
+  if (!seen.length) {
+    return (
+      <NotHere title="No questions yet" line="They are about today’s three ideas, once you’ve seen them.">
+        <Go label="To the reception" onPress={() => nav.navigate('Reception', undefined, { pop: true })} />
+      </NotHere>
+    );
+  }
+  const answered = seen.some((id) => id in quizzes);
   return (
     <DimPage title="What stayed with you?">
-      {tour?.ids.map((id) => <TourQuestion key={id} id={id} />)}
+      {seen.map((id) => (
+        <TourQuestion key={id} id={id} />
+      ))}
       <Go label={answered ? 'Finish for today' : 'Skip the quiz'} onPress={() => nav.navigate('Closing')} />
     </DimPage>
   );

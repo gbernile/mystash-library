@@ -1,6 +1,6 @@
 // Builds a self-contained web version in dist/: the app plus its own copy of the library, with
 // only relative addresses, so it can be hosted in any folder. Run: npm run web:preview
-// Decks are packed into one file per room, and the books' lists of chapters into one file, to stay under hosting limits on the number of files.
+// Every deck and book is a file of its own, so opening an idea fetches only what it needs.
 import { execSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { cpSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
@@ -33,58 +33,47 @@ const appFile = `app-${createHash('sha256').update(code).digest('hex').slice(0, 
 writeFileSync(join(dist, appFile), code);
 rmSync(join(dist, '_expo'), { recursive: true });
 
-const { books } = JSON.parse(readFileSync(join(root, 'catalog.json'), 'utf8'));
-const rooms = [...new Set(books.map((b) => b.category))];
-const packOf = Object.fromEntries(books.map((b) => [b.id, rooms.indexOf(b.category)]));
-const unpack = `<script>
-      {
-        const packOf = ${JSON.stringify(packOf)};
-        const packs = {};
-        const load = window.fetch.bind(window);
-        window.fetch = async (url, options) => {
-          const book = /library\\/books\\/reader\\/(.+)\\.json$/.exec(String(url))?.[1];
-          if (book) {
-            packs.reader ??= load('./library/reader.json').then((r) => r.json());
-            packs.reader.catch(() => delete packs.reader);
-            return new Response(JSON.stringify((await packs.reader)[book]));
-          }
-          const id = /library\\/decks\\/(.+)\\.json$/.exec(String(url))?.[1];
-          if (!(id in packOf)) return load(url, options);
-          const n = packOf[id];
-          packs[n] ??= load('./library/decks-' + n + '.json').then((r) => r.json());
-          packs[n].catch(() => delete packs[n]);
-          return new Response(JSON.stringify((await packs[n])[id]));
-        };
-      }
-    </script>`;
+const { books, webUrl } = JSON.parse(readFileSync(join(root, 'catalog.json'), 'utf8'));
+// What a search result or a shared link says
+const words = 'Short ideas from classic books, hung in a museum of paintings. Choose a room, stop at a picture, and read a few minutes a day.';
+const about = [
+  `<meta name="description" content="${words}">`,
+  '<meta property="og:type" content="website">',
+  '<meta property="og:title" content="The Museum of Human Ideas">',
+  `<meta property="og:description" content="${words}">`,
+  `<meta property="og:url" content="${webUrl}/">`,
+  `<meta property="og:image" content="${webUrl}/share.jpg">`,
+  '<meta name="twitter:card" content="summary_large_image">',
+]
+  .map((tag) => `\n    ${tag}`)
+  .join('');
+cpSync(join(app, 'assets/museum/hall.jpg'), join(dist, 'share.jpg'));
+cpSync(join(root, 'index.html'), join(dist, 'privacy.html'));
 
 const page = join(dist, 'index.html');
 writeFileSync(
   page,
   readFileSync(page, 'utf8')
-    .replace(/<script src="[^"]*\.js"/, () => `${unpack}\n  <script src="./${appFile}"`)
+    .replace(/<script src="[^"]*\.js"/, () => `<script src="./${appFile}"`)
     .replace('href="/', 'href="./')
     .replace(
       /<title>.*<\/title>/,
-      '<title>The Museum of Human Ideas</title>\n    <meta name="claude:search" content="A working prototype of a reading app designed as a museum. You enter a grand hall, choose a room from a floor plan, turn from wall to wall past framed paintings, and open one to read short ideas from a classic book. A window beside some ideas shows a related sample news story. Dark, painterly, made for a phone.">',
+      () => `<title>The Museum of Human Ideas</title>${about}`,
     ),
 );
 
+const compact = (file) => JSON.stringify(JSON.parse(readFileSync(file, 'utf8')));
 const library = join(dist, 'library');
 mkdirSync(library);
 cpSync(join(root, 'catalog.json'), join(library, 'catalog.json'));
-rooms.forEach((room, n) => {
-  const decks = books.filter((b) => b.category === room).map((b) => [b.id, JSON.parse(readFileSync(join(root, 'decks', `${b.id}.json`), 'utf8'))]);
-  writeFileSync(join(library, `decks-${n}.json`), JSON.stringify(Object.fromEntries(decks)));
-});
+mkdirSync(join(library, 'decks'));
+for (const { id } of books) writeFileSync(join(library, 'decks', `${id}.json`), compact(join(root, 'decks', `${id}.json`)));
 cpSync(join(root, 'art'), join(library, 'art'), { recursive: true });
 
 // Whole books, for the ones the app can open
-mkdirSync(join(library, 'books'));
-const indexes = {};
+mkdirSync(join(library, 'books/reader'), { recursive: true });
 for (const { id } of books.filter((b) => b.fullText)) {
-  const index = JSON.parse(readFileSync(join(root, 'books/reader', `${id}.json`), 'utf8'));
-  indexes[id] = index;
-  for (const file of index.files) cpSync(join(root, 'books', file), join(library, 'books', file));
+  const index = compact(join(root, 'books/reader', `${id}.json`));
+  writeFileSync(join(library, 'books/reader', `${id}.json`), index);
+  for (const file of JSON.parse(index).files) cpSync(join(root, 'books', file), join(library, 'books', file));
 }
-writeFileSync(join(library, 'reader.json'), JSON.stringify(indexes));

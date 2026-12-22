@@ -6,6 +6,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Artwork } from '../components/Artwork';
 import { Icon } from '../components/Icon';
+import { MissingBook } from '../components/NotHere';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
@@ -35,10 +37,12 @@ export function ListPage<T extends { id: string }>({
   action?: ReactElement;
 }) {
   const insets = useSafeAreaInsets();
+  const { watch, arrows } = useScrollArrows();
   return (
     <Stage>
       <Image source={roomLook(category).wallpaper} contentFit="cover" style={[StyleSheet.absoluteFill, { opacity: 0.16 }]} />
       <FlatList
+        {...watch}
         data={data}
         keyExtractor={(item) => item.id}
         renderItem={renderItem}
@@ -52,6 +56,7 @@ export function ListPage<T extends { id: string }>({
         }
         contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}
       />
+      {arrows}
       <TopBar>
         <BackButton dark />
         <PlanButton />
@@ -92,6 +97,7 @@ export function IdeasScreen({ route }: StaticScreenProps<Routes['Ideas']>) {
   const { readIds, bookmarks } = useProgress();
   const book = byId.get(route.params.bookId);
   const { cards, loading } = useDeck(route.params.bookId);
+  if (!book) return <MissingBook />;
   const row: ListRenderItem<Card> = ({ item, index }) => (
     <Pressable accessibilityRole="button" onPress={() => nav.navigate('Idea', { id: item.id, walk: 'book' }, { pop: true })} style={styles.idea}>
       <Text style={styles.number}>{index + 1}</Text>
@@ -103,17 +109,17 @@ export function IdeasScreen({ route }: StaticScreenProps<Routes['Ideas']>) {
   );
   return (
     <ListPage
-      category={book?.category ?? ''}
-      title={book?.shortTitle ?? 'Not in the museum'}
-      note={book && `${book.author}. ${book.cardCount} ideas`}
+      category={book.category}
+      title={book.shortTitle}
+      note={`${book.author}. ${book.cardCount} ideas`}
       data={cards}
       renderItem={row}
       action={
-        book?.fullText && features.fullText ? (
+        book.fullText && features.fullText ? (
           <Go label={book.id in bookmarks ? 'Go on reading the book' : 'Read the whole book'} onPress={() => nav.navigate('Read', { bookId: book.id })} />
         ) : undefined
       }
-      empty={<Body>{loading ? 'Opening the book…' : 'This book needs a connection the first time you open it.'}</Body>}
+      empty={<Body>{loading ? 'Opening the book…' : 'This book needs a connection the first time you open it. Try again when you’re online.'}</Body>}
     />
   );
 }

@@ -6,52 +6,22 @@ import { test } from 'node:test';
 import { bestVoice, partsOf, placeOf, scriptFor, sentences } from '../src/audio/script.ts';
 import { nextSpeed, rateFor } from '../src/audio/speed.ts';
 import { inSections } from '../src/content/sections.ts';
-import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
+import { isSensitive, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
-import { messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
+import { deskMessageFor, deskNewsOpener, messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
 import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
+import { curly } from '../src/content/typography.ts';
+import { walkState, withWalk } from '../src/navigation/walkState.ts';
 import { streakFrom } from '../src/progress/days.ts';
+import { EMPTY, join, parseSaved } from '../src/progress/saved.ts';
 import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
 import { nextHour, planReminders } from '../src/reminder/plan.ts';
 import { parseNews } from '../src/sources/news.ts';
 import { chooseBooks, chooseCard, chooseSpares } from '../src/today/chooseTour.ts';
 
-const story = (title: string, summary = '') => ({ id: title, title, summary, source: 'Test' });
-const card = (keywords: string[], echoEnabled: unknown = true) => ({ keywords, echoEnabled });
-
-const titles = (keywords: string[], ...stories: ReturnType<typeof story>[]) => findStories(card(keywords), stories).map((s) => s.title);
-
-test('the window only opens when echoEnabled is exactly true', () => {
-  const stories = [story('Trust and patience in business')];
-  assert.equal(findStories(card(['trust', 'patience']), stories).length, 1);
-  for (const flag of [false, undefined, null, 'true', 1]) {
-    assert.deepEqual(findStories({ keywords: ['trust', 'patience'], echoEnabled: flag }, stories), []);
-  }
-});
-
-test('one matching word is not enough; two words or one phrase are', () => {
-  assert.equal(titles(['trust', 'geometry'], story('Trust in banks grows')).length, 0);
-  assert.equal(titles(['trust', 'bank'], story('Trust in banks grows')).length, 1);
-  assert.equal(titles(['climate change'], story('Towns prepare for climate change')).length, 1);
-});
-
-test('a story must be about the subject, not only mention it', () => {
-  assert.equal(titles(['trust', 'patience', 'planning'], story('A quiet year', 'It took trust and patience.')).length, 0);
-  assert.equal(titles(['trust', 'patience', 'planning'], story('A quiet year', 'It took trust, patience and planning.')).length, 1);
-  assert.equal(titles(['trust', 'patience', 'planning'], story('A year of trust', 'It took patience.')).length, 1);
-});
-
-test('words that fit any story prove nothing', () => {
-  assert.equal(titles(['means', 'ends', 'time', 'work'], story('What it means when work ends on time')).length, 0);
-});
-
-test('keywords match whole words and simple plurals, and repeats count once', () => {
-  assert.equal(score(['art'], 'The party started'), 0);
-  assert.equal(score(['habits', 'habit'], 'A habit worth keeping'), 1);
-  assert.equal(score(['economies'], 'A small economy'), 1);
-});
+const story = (title: string) => ({ title });
 
 test('sensitive stories are never used, and look-alike words are fine', () => {
   for (const title of ['Three killed in crash', 'War enters second year', 'Deaths rise after floods', 'Town mourns its mayor']) {
@@ -67,21 +37,16 @@ test('words added in the catalogue also keep a story out', () => {
   assert.ok(isSensitive(story('A quarrel over statues'), ['quarrel']));
 });
 
-test('the best stories come first, three at most', () => {
-  const found = titles(['trust', 'patience', 'planning'], story('Trust and patience'), story('Trust, patience and planning'), story('Patience and trust'), story('Planning on trust'));
-  assert.equal(found.length, 3);
-  assert.equal(found[0], 'Trust, patience and planning');
-});
-
 const list = (over = {}) =>
   JSON.stringify({ updatedAt: '2026-12-22T06:00:00Z', stories: [{ id: 'a', title: 'A', source: 'Test', url: 'https://a.test/' }, { id: 'b', title: 'B', source: 'Test', url: 'https://b.test/' }], matches: { 'x-001': ['b', 'gone', 'a'] }, ...over });
 const now = Date.parse('2026-12-22T12:00:00Z');
 
 test('published pairs are followed in order, and only for cards that allow it', () => {
   const news = parseNews(list(), now)!;
-  const idea = (id: string, echoEnabled: unknown = true) => ({ id, keywords: ['a', 'b'], echoEnabled });
+  const idea = (id: string, echoEnabled: unknown = true) => ({ id, echoEnabled });
   assert.deepEqual(storiesFor(idea('x-001'), news).map((s) => s.id), ['b', 'a']);
-  assert.deepEqual(storiesFor(idea('x-001', 'true'), news), []);
+  for (const flag of [false, null, 'true', 1]) assert.deepEqual(storiesFor(idea('x-001', flag), news), []);
+  assert.deepEqual(storiesFor({ id: 'x-001' }, news), []);
   assert.deepEqual(storiesFor(idea('x-002'), news), []);
   assert.deepEqual(storiesFor(idea('constructor'), news), []);
 });
@@ -163,11 +128,10 @@ test('a question for an AI app carries the idea, its original words and the stor
   assert.ok(!/news|undefined|museum/.test(plain));
   assert.ok(messageFor('Why?', { card: { ...idea, id: 'walden-001' }, book, webUrl: 'https://example.com/museum/' }).includes('https://example.com/museum/#idea-walden-001'));
   const real = messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'BBC', url: 'https://example.com/1' } });
-  for (const part of ['in the news today', 'S1', 'BBC', 'https://example.com/1']) assert.ok(real.includes(part), part);
-  assert.match(messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'Test', sample: true } }), /An invented news story/);
+  for (const part of ['recent news story', 'S1', 'BBC', 'https://example.com/1']) assert.ok(real.includes(part), part);
 
   // Looking for a story leaves the one in view out, and asks for a real one
-  const search = messageFor(NEWS_OPENER, { card: idea, book, story: { title: 'S1', source: 'BBC' } });
+  const search = messageFor(NEWS_OPENER, { card: idea, book, story: { title: 'S1', source: 'BBC', url: 'https://example.com/1' } });
   assert.match(search, /Search the web for a real story/);
   assert.match(search, /don’t invent a story/);
   assert.ok(!search.includes('S1') && !real.includes('Search the web'));
@@ -239,9 +203,8 @@ test('web addresses lead back to the same place', () => {
   for (const place of [
     { name: 'Room', params: { room: 'Science' } },
     { name: 'Idea', params: { id: 'walden-001', walk: 'book' } },
-    { name: 'Idea', params: { id: 'walden-001', walk: 'today' } },
     { name: 'Window', params: { id: 'art-of-war-012' } },
-    { name: 'Listen', params: { id: 'walden-001', walk: 'today' } },
+    { name: 'Listen', params: { id: 'book-of-tea-001', walk: 'book' } },
     { name: 'Read', params: { bookId: 'walden' } },
     { name: 'Read', params: { bookId: 'walden', card: 'walden-001' } },
     { name: 'Contents', params: { bookId: 'walden' } },
@@ -367,7 +330,7 @@ test('a note names its screen in words', () => {
   const titleOf = (id: string) => (id === 'walden' ? 'Walden' : undefined);
   assert.equal(screenName({ name: 'Idea', params: { id: 'walden-003', walk: 'book' } }, titleOf), 'Idea: Walden');
   assert.equal(screenName({ name: 'Room', params: { room: 'History' } }, titleOf), 'Room: History');
-  assert.equal(screenName({ name: 'Desk' }, titleOf), 'Front desk');
+  assert.equal(screenName({ name: 'Desk' }, titleOf), 'Settings');
   assert.equal(asText({ who: 'Ann', waiting: [note('a')] }), 'Reception (#reception)\nI love it\nNice\nFrom Ann');
 });
 
@@ -379,8 +342,10 @@ test('only the promised fields of a note are kept, and only with the key can the
   assert.equal(kept!.text.length, 3000);
 
   const box = { add: () => true, list: () => ['secret'], remove: () => 1 };
+  const origin = 'https://museum.test';
   const ask = async (init?: RequestInit) => (await answerNotes(new Request('https://museum.test/notes', init), box)).status;
-  assert.equal(await ask({ method: 'POST', body: JSON.stringify(sent) }), 200);
+  assert.equal(await ask({ method: 'POST', body: JSON.stringify(sent), headers: { origin } }), 200);
+  assert.equal(await ask({ method: 'POST', body: JSON.stringify(sent) }), 403);
   assert.equal(await ask({ method: 'POST', body: JSON.stringify(sent), headers: { origin: 'https://elsewhere.test' } }), 403);
   assert.equal(await ask(), 401);
   assert.equal(await ask({ headers: { authorization: 'Bearer guess' } }), 401);
@@ -392,4 +357,82 @@ test('spoken words follow what is already written', () => {
   assert.equal(withSpeech('First. ', [' then this']), 'First. then this');
   assert.equal(withSpeech('Kept', []), 'Kept');
   assert.equal(withSpeech('', ['x'.repeat(5000)]).length, 3000);
+});
+
+test('at the front desk the day’s ideas go with a question, unless the AI has the plugin', () => {
+  const idea = (id: string, headline: string) => ({
+    card: { id, headline, insight: 'I', takeaway: 'T', sourceQuote: `Q-${id}`, sourceCitation: 'C' } as Card,
+    book: { title: `Book ${id}`, author: 'A' } as Book,
+  });
+  const ideas = [idea('walden-001', 'H1'), idea('iliad-002', 'H2')];
+  const plain = deskMessageFor('Why?', { ideas, webUrl: 'https://example.com', plugin: false });
+  for (const part of ['H1', 'H2', '“Q-iliad-002”', 'https://example.com/#idea-walden-001', 'only its link above']) assert.ok(plain.includes(part), part);
+  assert.doesNotMatch(plain, /plugin|Search the web|undefined/);
+
+  const whole = deskMessageFor('Why?', { ideas, webUrl: 'https://example.com', plugin: true });
+  assert.match(whole, /plugin or connector/);
+  assert.ok(!whole.includes('H1'));
+  for (const plugin of [true, false]) {
+    assert.match(deskMessageFor(deskNewsOpener(plugin), { ideas, plugin, news: true }), /Search the web for a real story.*don’t invent a story/);
+  }
+});
+
+test('an address names the idea, and only this browser remembers the walk', () => {
+  const today = { name: 'Idea' as const, params: { id: 'walden-001', walk: 'today' as const } };
+  assert.equal(hashFor(today), 'idea-walden-001');
+  const opened = placeFor('#idea-walden-001', []);
+  assert.deepEqual(withWalk(opened, walkState(today)), today);
+  // Someone else's browser remembers nothing
+  for (const state of [null, undefined, {}, { walk: 'nonsense' }]) assert.deepEqual(withWalk(opened, state), opened);
+  assert.deepEqual(withWalk(placeFor('#plan', []), { walk: 'today' }), placeFor('#plan', []));
+});
+
+test('straight quotes turn curly the right way round', () => {
+  for (const [straight, right] of [
+    [`"Why?" he asked. "It isn't."`, '“Why?” he asked. “It isn’t.”'],
+    [`the 'inner' life, and men's`, 'the ‘inner’ life, and men’s'],
+    [`He said, "Don't say 'never'."`, 'He said, “Don’t say ‘never’.”'],
+    [`'Tis the '90s ("so")`, '’Tis the ’90s (“so”)'],
+    [`life—"all" of it`, 'life—“all” of it'],
+    ['“Already” curly’s', '“Already” curly’s'],
+  ] as const) {
+    assert.equal(curly(straight), right);
+    assert.equal(curly(right), right);
+  }
+});
+
+test('damaged progress is noticed, and what is left of it is kept', () => {
+  assert.equal(parseSaved('{"read":["a-001"'), null);
+  assert.equal(parseSaved('[]'), null);
+  assert.deepEqual(parseSaved('{}'), { saved: EMPTY, whole: true });
+  const some = parseSaved(JSON.stringify({ ...EMPTY, read: ['a-001'], days: 7, settings: { speed: 1.5 } }))!;
+  assert.equal(some.whole, false);
+  assert.deepEqual(some.saved.read, ['a-001']);
+  assert.deepEqual(some.saved.days, []);
+  assert.equal(some.saved.settings.speed, 1.5);
+  assert.equal(some.saved.settings.window, true);
+});
+
+test('two open tabs never lose each other’s reading, and come to rest', () => {
+  const mine = { ...EMPTY, read: ['a', 'b'], quizzes: { a: true }, kept: [{ id: 'a', headline: 'A' }] };
+  const theirs = { ...EMPTY, read: ['a', 'c'], quizzes: { a: false, c: true }, kept: [] };
+  const both = join(mine, theirs);
+  assert.deepEqual(both.read, ['a', 'c', 'b']);
+  assert.deepEqual(both.quizzes, { a: false, c: true });
+  // Taking an idea out of the collection in one tab takes it out in the other
+  assert.deepEqual(both.kept, []);
+  // The other tab then takes this over as it is, so they don't keep answering each other
+  assert.equal(JSON.stringify(join(theirs, both)), JSON.stringify(both));
+});
+
+test('one sender can’t use up everybody’s notes, and addresses aren’t kept with them', async () => {
+  let seen: unknown[] = [];
+  const box = { add: (...all: unknown[]) => ((seen = all), true), list: () => [], remove: () => 0 };
+  const headers = { origin: 'https://museum.test', 'cf-connecting-ip': '1.2.3.4' };
+  await answerNotes(new Request('https://museum.test/notes', { method: 'POST', headers, body: JSON.stringify({ notes: Array.from({ length: 50 }, (_, i) => note(`n${i}`)) }) }), box);
+  const [notes, , most, sender] = seen as [unknown[], string, { sender: number; all: number }, string];
+  assert.equal(notes.length, 20);
+  assert.ok(most.sender < most.all / 10);
+  assert.equal(sender, '1.2.3.4');
+  assert.ok(!JSON.stringify(notes).includes('1.2.3.4'));
 });

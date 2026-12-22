@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "MyStash",
+    "name": "Museum of Human Ideas",
     "slug": "mystash",
     "version": "0.1.0",
     "orientation": "portrait",
@@ -34,12 +34,6 @@
           "icon": "./assets/android-icon-monochrome.png",
           "color": "#E0A06A",
           "enableRemoteNotifications": false
-        }
-      ],
-      [
-        "expo-secure-store",
-        {
-          "faceIDPermission": false
         }
       ],
       [

@@ -1,0 +1,143 @@
+name: Checks
+
+# The website, the plugin and the phone apps are meant to follow the `release` branch, not `main`.
+# Every change to `main` is checked here first, and `release` receives it only when everything passes.
+# A pull request gets the same checks, so a problem shows before it is merged.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# On main, a newer change replaces one still waiting, and checks run one at a time, so `release` never steps back
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  library:
+    name: Catalogue, ideas and books fit together
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check_library.py
+
+  app:
+    name: App
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test
+
+  plugin:
+    name: Plugin
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: plugin
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: plugin/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test
+
+  window:
+    name: News job
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: tools/window
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: tools/window/package-lock.json
+      - run: npm ci --no-audit --no-fund
+        env:
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+      - run: npm test
+
+  site:
+    name: The built website opens in a browser
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            app/package-lock.json
+            tools/smoke/package-lock.json
+      - name: Build the website as Cloudflare does
+        working-directory: app
+        run: |
+          npm ci --no-audit --no-fund
+          npm run web:host
+      - name: Walk a few screens in Chrome
+        working-directory: tools/smoke
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+
+  release:
+    name: Let the checked version go public
+    needs: [library, app, plugin, window, site]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      # `release` holds the files of the checked commit, without .github: the job's own token may not
+      # write workflow files, and nothing that is published needs them. Each step forward is one commit.
+      - name: Copy this commit's files to the release branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: repos/${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tree=$(gh api "$REPO/git/commits/$GITHUB_SHA" --jq .tree.sha)
+          entries=$(gh api "$REPO/git/trees/$tree" --jq '[.tree[] | select(.path != ".github") | {path, mode, type, sha}]')
+          checked=$(jq -n --argjson tree "$entries" '{tree: $tree}' | gh api -X POST "$REPO/git/trees" --input - --jq .sha)
+
+          before=$(gh api "$REPO/git/ref/heads/release" --jq .object.sha 2>/dev/null) || before=''
+          if [ -n "$before" ] && [ "$(gh api "$REPO/git/commits/$before" --jq .tree.sha)" = "$checked" ]; then
+            echo "release already holds these files"
+            exit 0
+          fi
+
+          parents=$(jq -n --arg before "$before" '[$before | select(. != "")]')
+          commit=$(jq -n --arg tree "$checked" --argjson parents "$parents" --arg message "Checked: main at $GITHUB_SHA" \
+            '{message: $message, tree: $tree, parents: $parents}' | gh api -X POST "$REPO/git/commits" --input - --jq .sha)
+          if [ -n "$before" ]; then
+            gh api -X PATCH "$REPO/git/refs/heads/release" -f sha="$commit" -F force=false --silent
+          else
+            gh api -X POST "$REPO/git/refs" -f ref=refs/heads/release -f sha="$commit" --silent
+          fi
+          echo "release now holds main at $GITHUB_SHA"

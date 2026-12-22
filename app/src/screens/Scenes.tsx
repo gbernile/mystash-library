@@ -44,9 +44,10 @@ export function EntranceScreen() {
 /** The farewell at the end of the day's visit. */
 export function ClosingScreen() {
   const nav = useNav();
-  const { tour, quizzes } = useProgress();
+  const { tour, quizzes, readIds } = useProgress();
   const answers = (tour?.ids ?? []).flatMap((id) => quizzes[id] ?? []);
   const right = answers.filter(Boolean).length;
+  const all = !!tour && tour.ids.every((id) => readIds.has(id));
   return (
     <Scene
       image={require('../../assets/museum/closing.jpg')}
@@ -55,7 +56,7 @@ export function ClosingScreen() {
     >
       <Title>Closing time</Title>
       <Body style={styles.line}>
-        You’ve seen today’s three works{right ? `, and got ${right} of ${answers.length} right` : ''}. The doors open again in the morning.
+        {all ? 'You’ve seen today’s three ideas' : 'Thank you for coming'}{right ? `, and got ${right} of ${answers.length} right` : ''}. The doors open again in the morning.
       </Body>
       <View style={styles.two}>
         <Go label="Leave" onPress={() => nav.navigate('Entrance', undefined, { pop: true })} />

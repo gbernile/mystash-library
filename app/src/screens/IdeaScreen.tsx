@@ -1,7 +1,7 @@
 import { useFocusEffect, type StaticScreenProps } from '@react-navigation/native';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { FadeIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
@@ -13,8 +13,10 @@ import { Artwork } from '../components/Artwork';
 import { AskGuide } from '../components/AskGuide';
 import { Deeper, Idea } from '../components/CardText';
 import { Icon } from '../components/Icon';
+import { MissingIdea } from '../components/NotHere';
 import { QuizQuestion } from '../components/QuizQuestion';
-import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
+import { useScrollArrows } from '../components/ScrollArrows';
+import { BackButton, Body, Fold, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { useWalk } from '../content/useWalk';
@@ -26,20 +28,13 @@ import { colors, fonts, useStage } from '../theme';
 
 export function IdeaScreen({ route }: StaticScreenProps<Routes['Idea']>) {
   const nav = useNav();
-  const { id, walk } = route.params;
-  const { ids, at, card, book, loading } = useWalk(id, walk);
+  const { id } = route.params;
+  const { ids, at, card, book, loading, offline, walk } = useWalk(id, route.params.walk);
 
   if (!card || !book) {
+    if (!loading) return <MissingIdea offline={offline} />;
     return (
       <Stage style={{ justifyContent: 'center', padding: 28 }}>
-        {!loading && (
-          <>
-            <Title>{book ? 'This room is still locked' : 'This work has moved'}</Title>
-            <Body style={{ marginTop: 14 }}>
-              {book ? 'A book needs a connection the first time you open it.' : 'We couldn’t find this idea in the museum.'}
-            </Body>
-          </>
-        )}
         <TopBar>
           <BackButton />
         </TopBar>
@@ -63,6 +58,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const { markRead, toggleKept, kept } = useProgress();
   const { features } = useLibrary();
   const { line, speaking, goDeeper } = useNarrator();
+  const { watch, arrows } = useScrollArrows();
   const [deeper, setDeeper] = useState(false);
   const lineAt = line?.id === card.id ? line.at : undefined;
   const isKept = kept.some((k) => k.id === card.id);
@@ -93,14 +89,14 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
     opacity: 1 - Math.min(0.6, Math.abs(slide.value) / width),
   }));
 
-  const where = walk === 'today' ? `Work ${at + 1} of ${count}` : walk === 'kept' ? `${at + 1} of ${count} kept` : `Idea ${at + 1} of ${count}`;
-  const nextLabel = walk === 'today' ? (at < count - 1 ? 'Next work' : 'Finish for today') : 'Next idea';
+  const where = walk === 'today' ? `Idea ${at + 1} of today’s ${count}` : walk === 'kept' ? `${at + 1} of ${count} kept` : `Idea ${at + 1} of ${count}`;
+  const nextLabel = walk === 'today' && at === count - 1 ? 'Finish for today' : 'Next idea';
   const pictureHeight = Math.max(330, height * 0.56);
 
   return (
     <Stage>
       <GestureDetector gesture={pan} touchAction="pan-y">
-        <ScrollView keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingBottom: insets.bottom + 26 }}>
+        <ScrollView {...watch} keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingBottom: insets.bottom + 26 }}>
           <View style={{ height: pictureHeight }}>
             <Artwork book={book} style={StyleSheet.absoluteFill} />
             <LinearGradient
@@ -169,6 +165,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
           </Animated.View>
         </ScrollView>
       </GestureDetector>
+      {arrows}
       <TopBar>
         <BackButton dark />
         <View style={styles.tools}>
@@ -255,34 +252,11 @@ function WindowPane({ card }: { card: Card }) {
       <View style={{ flex: 1 }}>
         <Text style={styles.paneTitle}>{open ? 'Look out of the window' : 'The window is dark'}</Text>
         <Small>
-          {open ? 'Something in the news fits this idea.' : 'Nothing in the news truly fits this idea, so we left it that way.'}
+          {open ? 'Something in the news fits this idea.' : 'Nothing in the news fits this idea, so the window stays dark.'}
         </Small>
         {!open && leads && <Small style={{ color: colors.amber }}>Ask your AI to look further</Small>}
       </View>
     </Pressable>
-  );
-}
-
-function Fold({ title, onToggle, children }: { title: string; onToggle?: (open: boolean) => void; children: ReactNode }) {
-  const [open, setOpen] = useState(false);
-  const toggle = () => {
-    setOpen(!open);
-    onToggle?.(!open);
-  };
-  return (
-    <View style={styles.fold}>
-      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={toggle} style={styles.foldHead}>
-        <Body>{title}</Body>
-        <View style={open && { transform: [{ rotate: '90deg' }] }}>
-          <Icon name="next" size={22} />
-        </View>
-      </Pressable>
-      {open && (
-        <Animated.View entering={FadeIn.duration(250)} style={styles.foldBody}>
-          {children}
-        </Animated.View>
-      )}
-    </View>
   );
 }
 
@@ -297,8 +271,5 @@ const styles = StyleSheet.create({
   glass: { width: 112, height: 148 },
   dark: { position: 'absolute', backgroundColor: 'rgba(8,5,4,0.84)' },
   paneTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 27, color: colors.ivory, marginBottom: 5 },
-  fold: { borderTopWidth: 1, borderTopColor: colors.line },
-  foldHead: { minHeight: 54, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  foldBody: { gap: 14, paddingTop: 4, paddingBottom: 22 },
   ends: { flexDirection: 'row', justifyContent: 'space-between', borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 10 },
 });

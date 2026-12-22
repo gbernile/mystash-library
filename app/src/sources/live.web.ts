@@ -1,12 +1,11 @@
 import { WINDOW_URL } from '../config';
 import { parseNews } from './news';
-import { sampleStories } from './sampleStories';
-import type { News } from './types';
+import { NO_NEWS, type News } from './types';
 
-/** Real news where the page may fetch it. A preview that blocks other sites shows invented stories, marked as samples. */
+/** Today's stories and the ideas they fit, matched beforehand by tools/window. Without them, every window stays dark. */
 export async function loadNews(): Promise<News> {
-  const news = await fetch(WINDOW_URL, { signal: AbortSignal.timeout(3000) })
+  const news = await fetch(WINDOW_URL, { signal: AbortSignal.timeout(8000) })
     .then(async (response) => (response.ok ? parseNews(await response.text()) : null))
     .catch(() => null);
-  return news ?? { stories: sampleStories };
+  return news ?? NO_NEWS;
 }
