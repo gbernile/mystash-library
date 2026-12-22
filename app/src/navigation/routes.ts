@@ -5,6 +5,8 @@ export type Walk = 'book' | 'today' | 'kept';
 
 export type Routes = {
   Entrance: undefined;
+  Reception: undefined;
+  Topics: undefined;
   Plan: undefined;
   Room: { room: string };
   Works: { room: string };
@@ -12,7 +14,7 @@ export type Routes = {
   Idea: { id: string; walk: Walk };
   Window: { id: string };
   Collection: undefined;
-  Reception: undefined;
+  Desk: undefined;
   Book: undefined;
   About: undefined;
   Closing: undefined;

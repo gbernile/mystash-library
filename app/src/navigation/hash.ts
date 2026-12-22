@@ -8,6 +8,8 @@ const PLAIN = {
   plan: 'Plan',
   collection: 'Collection',
   reception: 'Reception',
+  topics: 'Topics',
+  desk: 'Desk',
   visitors: 'Book',
   about: 'About',
   closing: 'Closing',

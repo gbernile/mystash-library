@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Linking, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { BackButton, Body, Go, Small, Stage, Title, TopBar } from '../components/ui';
+import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { bookIdOf } from '../content/library';
 import { useDeck } from '../content/useDeck';
 import { useNav, type Routes } from '../navigation/routes';
@@ -49,6 +49,7 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
       </ScrollView>
       <TopBar>
         <BackButton dark />
+        <PlanButton />
       </TopBar>
     </Stage>
   );

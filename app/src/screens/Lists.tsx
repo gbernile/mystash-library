@@ -6,7 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Artwork } from '../components/Artwork';
 import { Icon } from '../components/Icon';
-import { BackButton, Body, Small, Stage, Title, TopBar } from '../components/ui';
+import { BackButton, Body, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { useDeck } from '../content/useDeck';
@@ -50,6 +50,7 @@ function ListPage<T extends { id: string }>({
       />
       <TopBar>
         <BackButton dark />
+        <PlanButton />
       </TopBar>
     </Stage>
   );

@@ -35,7 +35,7 @@ export function EntranceScreen() {
     <Scene image={require('../../assets/museum/hall.jpg')} label="A vast imaginary gallery hung with paintings, by Giovanni Paolo Panini">
       <Title style={{ fontSize: 52, lineHeight: 53 }}>The Museum of Human Ideas</Title>
       <Body style={styles.line}>Today’s window on classic ideas.</Body>
-      <Go label="Come in" onPress={() => nav.navigate('Plan')} />
+      <Go label="Come in" onPress={() => nav.navigate('Reception')} />
     </Scene>
   );
 }
@@ -52,7 +52,7 @@ export function ClosingScreen() {
       <Body style={styles.line}>You’ve seen today’s three works. The doors open again in the morning.</Body>
       <View style={styles.two}>
         <Go label="Take the quiz" onPress={() => nav.navigate('Quiz')} />
-        <Go quiet label="Stay a little longer" onPress={() => nav.navigate('Plan')} />
+        <Go quiet label="Stay a little longer" onPress={() => nav.navigate('Reception', undefined, { pop: true })} />
       </View>
     </Scene>
   );

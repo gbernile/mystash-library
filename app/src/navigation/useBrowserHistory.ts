@@ -46,11 +46,11 @@ export function useBrowserHistory(rooms: string[]) {
   return onStateChange;
 }
 
-/** Opens on the place named in the address, with the floor plan behind it. */
+/** Opens on the place named in the address, with the reception behind it. */
 export function initialState(rooms: string[]) {
   if (!onWeb) return undefined;
   const place = placeFor(window.location.hash, rooms);
   if (place.name === 'Entrance') return undefined;
-  if (place.name === 'Plan') return { index: 0, routes: [place] };
-  return { index: 1, routes: [{ name: 'Plan' }, place] };
+  if (place.name === 'Reception') return { index: 0, routes: [place] };
+  return { index: 1, routes: [{ name: 'Reception' }, place] };
 }

@@ -6,11 +6,10 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Go, Stage, Title } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import { useNav } from '../navigation/routes';
-import { today } from '../progress/days';
 import { useProgress } from '../progress/ProgressProvider';
 import { ROOMS } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
-import { useTour } from '../today/useTour';
+import { useOpenTour } from '../today/useOpenTour';
 
 /** Doorways between rooms, on the 348 x 560 plan. */
 const DOORS: [number, number, number, number][] = [
@@ -23,8 +22,8 @@ export function PlanScreen() {
   const insets = useSafeAreaInsets();
   const { width, height } = useStage();
   const { rooms } = useLibrary();
-  const { readPerBook, readIds, tour } = useProgress();
-  const startTour = useTour();
+  const { readPerBook } = useProgress();
+  const tour = useOpenTour();
   const [stuck, setStuck] = useState(false);
 
   const scale = Math.min((width - 40) / 348, (height - insets.top - insets.bottom - 190) / 560);
@@ -36,12 +35,10 @@ export function PlanScreen() {
     height: h * scale,
   });
 
-  const seenToday = tour?.day === today() ? tour.ids.filter((id) => readIds.has(id)).length : 0;
   const openTour = async () => {
-    const ids = await startTour();
-    const id = ids.find((x) => !readIds.has(x)) ?? ids[0];
+    const id = await tour.find().catch(() => undefined);
     setStuck(!id);
-    if (id) nav.navigate('Idea', { id, walk: 'today' });
+    if (id) tour.open(id);
   };
 
   return (
@@ -81,14 +78,14 @@ export function PlanScreen() {
           <Pressable accessibilityRole="button" accessibilityLabel="Today, three works" onPress={openTour} style={[box(137, 355, 74, 205), styles.room, styles.hall]}>
             <Text style={[styles.name, { fontSize: 25 * scale, lineHeight: 28 * scale, color: colors.amber }]}>Today</Text>
             <Text style={[styles.count, { fontSize: 13 * scale, lineHeight: 18 * scale }]}>
-              {stuck ? 'Try again when you’re online' : seenToday ? `${seenToday} of 3 seen` : '3 works'}
+              {stuck ? 'Try again when you’re online' : tour.seen ? `${tour.seen} of 3 seen` : '3 works'}
             </Text>
           </Pressable>
         </View>
       </View>
       <View style={styles.two}>
         <Go quiet label="Your collection" onPress={() => nav.navigate('Collection')} />
-        <Go quiet label="Reception" onPress={() => nav.navigate('Reception')} />
+        <Go quiet label="Reception" onPress={() => nav.navigate('Reception', undefined, { pop: true })} />
       </View>
     </Stage>
   );

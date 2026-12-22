@@ -1,6 +1,6 @@
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
@@ -14,7 +14,8 @@ import { Frame } from './Frame';
 import { Icon } from './Icon';
 import { BackButton, Small, Title, TopBar } from './ui';
 
-export type Hung = { key: string; book: Book; title: string; line: string; section?: string };
+/** `wall` is for a picture that brings its own wall, as each topic does in the hall of topics. */
+export type Hung = { key: string; book: Book; title: string; line: string; section?: string; wall?: number };
 
 /** Each wall turns 45 degrees from the last, as if the visitor stood in an eight-sided room. */
 const TURN = Math.PI / 4;
@@ -24,6 +25,9 @@ const EYE_LEVEL = 0.43;
 
 /** Remembers which wall each room was left on, until the app closes. */
 const lastWall = new Map<string, number>();
+
+/** Dark corners, so that walls from different rooms can stand side by side. */
+const SHADE = ['rgba(8,5,4,0.96)', 'rgba(8,5,4,0)', 'rgba(8,5,4,0)', 'rgba(8,5,4,0.96)'] as const;
 
 type Size = { width: number; height: number; depth: number; side: number };
 
@@ -50,7 +54,7 @@ export function Gallery({
   works: Hung[];
   onOpen: (work: Hung) => void;
   empty?: { title: string; line: string };
-  footer: ReactNode;
+  footer: ReactNode | ((facing?: Hung) => ReactNode);
 }) {
   const size = useRoomSize();
   const insets = useSafeAreaInsets();
@@ -82,6 +86,18 @@ export function Gallery({
     return () => window.removeEventListener('keydown', onKey);
   });
 
+  // Letting go of the mouse after a drag also counts as a click on the picture under it
+  const turnedAt = useRef(0);
+  const settle = (index: number) => {
+    turnedAt.current = Date.now();
+    face(index);
+  };
+  const press = (index: number, hung: Hung) => {
+    if (Date.now() - turnedAt.current < 300) return;
+    if (index === at) onOpen(hung);
+    else face(index);
+  };
+
   const pan = usePanGesture({
     activeOffsetX: [-10, 10],
     failOffsetY: [-16, 16],
@@ -100,7 +116,7 @@ export function Gallery({
       const flick = Math.abs(event.velocityX) > 350;
       const far = Math.abs(event.translationX) > size.width * 0.22;
       const step = flick || far ? -Math.sign(event.translationX) : 0;
-      scheduleOnRN(face, Math.round(from.value) + step);
+      scheduleOnRN(settle, Math.round(from.value) + step);
     },
   });
 
@@ -112,8 +128,18 @@ export function Gallery({
     if (i < -1 || i > works.length) continue;
     const here = works[i];
     walls.push(
-      <Wall key={i} index={i} position={position} size={size} image={wall}>
-        {here && <Painting work={here} size={size} active={i === at} onPress={() => (i === at ? onOpen(here) : face(i))} />}
+      <Wall key={i} index={i} position={position} size={size} image={here?.wall ?? wall}>
+        {here?.wall && (
+          <LinearGradient
+            pointerEvents="none"
+            colors={SHADE}
+            locations={[0, 0.17, 0.83, 1]}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 0 }}
+            style={styles.wall}
+          />
+        )}
+        {here && <Painting work={here} size={size} active={i === at} onPress={() => press(i, here)} />}
       </Wall>,
     );
   }
@@ -172,7 +198,7 @@ export function Gallery({
           </Text>
           <Small>{work?.line ?? empty?.line}</Small>
         </Pressable>
-        <View style={styles.links}>{footer}</View>
+        <View style={styles.links}>{typeof footer === 'function' ? footer(work) : footer}</View>
       </LinearGradient>
     </View>
   );
@@ -262,7 +288,7 @@ const styles = StyleSheet.create({
   sectionText: { fontFamily: fonts.display, fontSize: 24, lineHeight: 30, color: colors.ivory },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 74, paddingHorizontal: 24 },
   caption: { minHeight: 96 },
-  captionTitle: { fontFamily: fonts.display, fontSize: 31, lineHeight: 36, color: colors.ivory, marginBottom: 5 },
+  captionTitle: { fontFamily: fonts.display, fontSize: 31, lineHeight: 41, color: colors.ivory, marginBottom: 2 },
   links: { flexDirection: 'row', justifyContent: 'space-between' },
   arrow: {
     position: 'absolute',

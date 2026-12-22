@@ -6,7 +6,7 @@ import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useNav, type Routes } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
-import { COLLECTION_WALL, roomLook } from '../rooms';
+import { COLLECTION_WALL, ROOM_NAMES, roomLook } from '../rooms';
 import { useOpenBook } from '../today/openBook';
 
 export function RoomScreen({ route }: StaticScreenProps<Routes['Room']>) {
@@ -33,6 +33,37 @@ export function RoomScreen({ route }: StaticScreenProps<Routes['Room']>) {
             <Go quiet label={`All ${books.length} books`} onPress={() => nav.navigate('Works', { room })} />
           </>
         }
+      />
+    </Stage>
+  );
+}
+
+/** Behind the "Topic rooms" door: one wall for each room, in that room's own colours. */
+export function TopicsScreen() {
+  const nav = useNav();
+  const { rooms } = useLibrary();
+  const { readPerBook } = useProgress();
+  const works = ROOM_NAMES.flatMap((room) => {
+    const books = rooms.get(room) ?? [];
+    const seen = books.filter((b) => readPerBook.get(b.id)).length;
+    // Each room is announced by the next book to open in it
+    const book = books.find((b) => !readPerBook.get(b.id)) ?? books[0];
+    return book ? [{ key: room, book, title: room, line: seen ? `${seen} of ${books.length} books seen` : `${books.length} books`, wall: roomLook(room).wall as number }] : [];
+  });
+  return (
+    <Stage>
+      <Gallery
+        id="topics"
+        wall={COLLECTION_WALL}
+        heading="Topic rooms"
+        works={works}
+        onOpen={(work) => nav.navigate('Room', { room: work.key })}
+        footer={(facing) => (
+          <>
+            <Go quiet label="Floor plan" onPress={() => nav.navigate('Plan', undefined, { pop: true })} />
+            {facing && <Go label={`Go into ${facing.title}`} onPress={() => nav.navigate('Room', { room: facing.key })} />}
+          </>
+        )}
       />
     </Stage>
   );

@@ -16,11 +16,12 @@ import { navigationRef, type Routes } from './navigation/routes';
 import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
 import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ROOM_NAMES } from './rooms';
+import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
 import { PlanScreen } from './screens/PlanScreen';
-import { AboutScreen, BookScreen, QuizScreen, ReceptionScreen } from './screens/Reception';
-import { CollectionScreen, RoomScreen } from './screens/Rooms';
+import { ReceptionScreen } from './screens/Reception';
+import { CollectionScreen, RoomScreen, TopicsScreen } from './screens/Rooms';
 import { ClosingScreen, EntranceScreen } from './screens/Scenes';
 import { WindowScreen } from './screens/WindowScreen';
 import { StoriesProvider } from './sources/StoriesProvider';
@@ -76,6 +77,8 @@ function Museum() {
       <StatusBar style="light" />
       <Stack.Navigator screenOptions={{ headerShown: false, animation: 'fade', contentStyle: { backgroundColor: colors.night } }}>
         <Stack.Screen name="Entrance" component={EntranceScreen} />
+        <Stack.Screen name="Reception" component={ReceptionScreen} />
+        <Stack.Screen name="Topics" component={TopicsScreen} />
         <Stack.Screen name="Plan" component={PlanScreen} />
         <Stack.Screen name="Room" component={RoomScreen} />
         <Stack.Screen name="Works" component={WorksScreen} />
@@ -83,7 +86,7 @@ function Museum() {
         <Stack.Screen name="Idea" component={IdeaScreen} />
         <Stack.Screen name="Window" component={WindowScreen} />
         <Stack.Screen name="Collection" component={CollectionScreen} />
-        <Stack.Screen name="Reception" component={ReceptionScreen} />
+        <Stack.Screen name="Desk" component={DeskScreen} />
         <Stack.Screen name="Book" component={BookScreen} />
         <Stack.Screen name="About" component={AboutScreen} />
         <Stack.Screen name="Closing" component={ClosingScreen} />

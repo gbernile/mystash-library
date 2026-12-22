@@ -85,6 +85,9 @@ test('web addresses lead back to the same place', () => {
     { name: 'Idea', params: { id: 'walden-001', walk: 'today' } },
     { name: 'Window', params: { id: 'art-of-war-012' } },
     { name: 'Plan', params: undefined },
+    { name: 'Reception', params: undefined },
+    { name: 'Topics', params: undefined },
+    { name: 'Desk', params: undefined },
   ]) {
     assert.deepEqual(placeFor(`#${hashFor(place)}`, rooms), place);
   }

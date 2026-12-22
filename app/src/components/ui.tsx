@@ -54,10 +54,24 @@ export function Go({
 
 export function BackButton({ dark, onPress }: { dark?: boolean; onPress?: () => void }) {
   const nav = useNav();
-  const back = () => (nav.canGoBack() ? nav.goBack() : nav.navigate('Plan'));
+  const back = () => (nav.canGoBack() ? nav.goBack() : nav.navigate('Reception'));
   return (
     <Pressable accessibilityRole="button" accessibilityLabel="Back" onPress={onPress ?? back} style={[styles.icon, dark && styles.disc]}>
       <Icon name="back" />
+    </Pressable>
+  );
+}
+
+export function PlanButton() {
+  const nav = useNav();
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel="Floor plan"
+      onPress={() => nav.navigate('Plan', undefined, { pop: true })}
+      style={[styles.icon, styles.disc]}
+    >
+      <Icon name="plan" />
     </Pressable>
   );
 }

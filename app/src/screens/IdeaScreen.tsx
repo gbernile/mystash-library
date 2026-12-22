@@ -11,7 +11,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { Artwork } from '../components/Artwork';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
-import { BackButton, Body, Go, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
+import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
@@ -165,15 +165,18 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
       </GestureDetector>
       <TopBar>
         <BackButton dark />
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={isKept ? 'Take this idea out of your collection' : 'Keep this idea'}
-          accessibilityState={{ selected: isKept }}
-          onPress={() => toggleKept(card.id, card.headline)}
-          style={[ui.icon, ui.disc]}
-        >
-          <Icon name="keep" filled={isKept} color={isKept ? colors.amber : colors.ivory} />
-        </Pressable>
+        <View style={styles.tools}>
+          <PlanButton />
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={isKept ? 'Take this idea out of your collection' : 'Keep this idea'}
+            accessibilityState={{ selected: isKept }}
+            onPress={() => toggleKept(card.id, card.headline)}
+            style={[ui.icon, ui.disc]}
+          >
+            <Icon name="keep" filled={isKept} color={isKept ? colors.amber : colors.ivory} />
+          </Pressable>
+        </View>
       </TopBar>
     </Stage>
   );
@@ -222,6 +225,7 @@ function Fold({ title, children }: { title: string; children: ReactNode }) {
 
 const styles = StyleSheet.create({
   idea: { marginTop: -74, paddingHorizontal: 28, gap: 18 },
+  tools: { flexDirection: 'row', gap: 10 },
   headline: { fontSize: 43, lineHeight: 44 },
   takeaway: { fontFamily: fonts.italic, color: colors.amber },
   pane: { flexDirection: 'row', gap: 18, alignItems: 'center', marginTop: 10 },
