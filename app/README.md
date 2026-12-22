@@ -20,7 +20,7 @@ npm run web:host       # the same, with the settings for its public address
 | `src/reader/` | Whole books: fetches a text from `books/` and its list of chapters from `books/reader/`, keeps both on the phone, and lays them out in pages. See `books/README.md` |
 | `src/sources/` | Today's news. The app downloads one small list, `window.json`, made four times a day by `tools/window` and kept on the `window` branch. A web page that can't reach it shows invented samples |
 | `src/matcher/` | Finds a card's stories in that list. Opens the window only when `echoEnabled === true`, and holds the words that mark sensitive news. Keyword matching is only for the samples |
-| `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free |
+| `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free, with the card on screen, scrolling along and marking the sentence being read |
 | `src/guide/` | "Ask the guide": puts a question, the idea and its original words into one message, and hands it to the reader's own AI app through the share menu or by copying. No keys, no calls to AI services. The reader says whether their AI has the museum plugin, which changes the ready-made questions and the message |
 | `src/haptics.ts` | Small vibrations |
 | `src/progress/` | Read, kept, streak, quizzes and settings, saved on the device and keyed by card ID |

@@ -11,6 +11,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
 import { AskGuide } from '../components/AskGuide';
+import { Deeper, Spoken } from '../components/CardText';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
@@ -61,6 +62,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const { width, height } = useStage();
   const { markRead, toggleKept, kept } = useProgress();
   const { features } = useLibrary();
+  const { line } = useNarrator();
   const isKept = kept.some((k) => k.id === card.id);
   const hasPrevious = at > 0;
   const hasNext = at < count - 1 || walk === 'today';
@@ -114,18 +116,11 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
               <Small style={{ color: colors.amber }}>{where}</Small>
             </Pressable>
             <Listen card={card} book={book} walk={walk} />
-            <Body>{card.insight}</Body>
-            <Body style={styles.takeaway}>{card.takeaway}</Body>
+            <Spoken card={card} at={line?.id === card.id ? line.at : undefined} />
             <WindowPane card={card} />
             <View>
               <Fold title="Go deeper">
-                <Body style={{ fontFamily: fonts.italic }}>“{card.sourceQuote}”</Body>
-                <Small>{card.sourceCitation}</Small>
-                {card.deepDive.split(/\n+/).map((text, i) => (
-                  <Body key={i} delta={-0.5}>
-                    {text}
-                  </Body>
-                ))}
+                <Deeper card={card} />
                 {features.fullText && book.fullText ? (
                   <Go label="Read it in the book" onPress={() => nav.navigate('Read', { bookId: book.id, card: card.id })} />
                 ) : card.sourceUrl?.startsWith('https://') ? (
@@ -286,7 +281,6 @@ const styles = StyleSheet.create({
   listen: { flexDirection: 'row', justifyContent: 'space-between', borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   listenButton: { minHeight: 48, minWidth: 48, flexDirection: 'row', alignItems: 'center', gap: 10 },
   listenText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.ivory },
-  takeaway: { fontFamily: fonts.italic, color: colors.amber },
   pane: { flexDirection: 'row', gap: 18, alignItems: 'center', marginTop: 10 },
   glass: { width: 112, height: 148 },
   dark: { position: 'absolute', backgroundColor: 'rgba(8,5,4,0.84)' },

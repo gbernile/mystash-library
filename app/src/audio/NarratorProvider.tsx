@@ -12,6 +12,8 @@ const PATIENCE = 8000;
 type Narrator = {
   /** The card being read aloud right now. */
   speaking: string | null;
+  /** The line of the script being read, or where it was paused. */
+  line: { id: string; at: number } | null;
   /** The card whose reading couldn't start. */
   silent: string | null;
   /** Reads a card, from where it was paused if it was. `then` runs only when it is read to the end. */
@@ -28,6 +30,7 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
   const { settings, setSpeed } = useProgress();
   const [speaking, setSpeaking] = useState<string | null>(null);
   const [silent, setSilent] = useState<string | null>(null);
+  const [line, setLine] = useState<Narrator['line']>(null);
   const voice = useRef<string | undefined>(undefined);
   const bell = useRef<AudioPlayer | null>(null);
   /** Each reading gets a number, so late news from an earlier one is ignored. */
@@ -84,10 +87,12 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
             if (!mine()) return;
             clearTimeout(waiting.current);
             place.current = { id: card.id, at: from + i };
+            setLine(place.current);
           },
           onDone: () => {
             if (!mine() || i < rest.length - 1) return;
             place.current = null;
+            setLine(null);
             setSpeaking(null);
             then?.();
           },
@@ -119,7 +124,7 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
-  const value = useMemo(() => ({ speaking, silent, play, pause, changeSpeed, chime }), [speaking, silent, play, pause, changeSpeed, chime]);
+  const value = useMemo(() => ({ speaking, line, silent, play, pause, changeSpeed, chime }), [speaking, line, silent, play, pause, changeSpeed, chime]);
   return <NarratorContext value={value}>{children}</NarratorContext>;
 }
 

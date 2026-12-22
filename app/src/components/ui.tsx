@@ -54,11 +54,11 @@ export function Go({
   );
 }
 
-export function BackButton({ dark, onPress }: { dark?: boolean; onPress?: () => void }) {
+export function BackButton({ dark, label = 'Back', onPress }: { dark?: boolean; label?: string; onPress?: () => void }) {
   const nav = useNav();
   const back = () => (nav.canGoBack() ? nav.goBack() : nav.navigate('Reception'));
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel="Back" onPress={onPress ?? back} style={[styles.icon, dark && styles.disc]}>
+    <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress ?? back} style={[styles.icon, dark && styles.disc]}>
       <Icon name="back" />
     </Pressable>
   );

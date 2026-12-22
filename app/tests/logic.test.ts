@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
-import { bestVoice, scriptFor, sentences } from '../src/audio/script.ts';
+import { bestVoice, linesOf, placeOf, scriptFor, sentences } from '../src/audio/script.ts';
 import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
@@ -99,6 +99,18 @@ test('the audio guide reads a card in sentences and leaves nothing out', () => {
   assert.deepEqual(said, ['Trust takes time.', 'John Stuart Mill, On Liberty.', 'J. S. Mill disagreed.', '“Why?” he asked.', 'Dr. Bain knew.', 'Wait a day.']);
   const text = 'One thing. Another, at 3.5 percent! Is that all? Yes.';
   assert.equal(sentences(text).join(' '), text);
+});
+
+test('the card on screen marks the same line that the voice is at', () => {
+  const card = { headline: 'Trust takes time', insight: 'One. Two is longer. Three.', takeaway: 'Wait. Then act.' };
+  const said = scriptFor(card, { author: 'A', shortTitle: 'B' });
+  const { insight, takeaway } = linesOf(card);
+  for (const line of [...insight, ...takeaway]) assert.equal(said[line.at], line.text);
+  assert.equal(insight.length + takeaway.length + 2, said.length);
+  assert.equal(placeOf(card, 0), null);
+  assert.deepEqual(placeOf(card, 2), { part: 'insight', share: 0 });
+  assert.deepEqual(placeOf(card, 5), { part: 'takeaway', share: 0 });
+  assert.ok(placeOf(card, 4)!.share > placeOf(card, 3)!.share);
 });
 
 test('the audio guide picks an English voice, and only when one stands out', () => {

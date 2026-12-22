@@ -8,13 +8,15 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
+import { Deeper } from '../components/CardText';
+import { FollowedPage } from '../components/FollowedPage';
 import { Icon } from '../components/Icon';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { useWalk } from '../content/useWalk';
 import { tick } from '../haptics';
 import { useNav, type Routes } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
-import { colors, fonts } from '../theme';
+import { colors, fonts, useStage } from '../theme';
 
 /** A breath, with a chime in it, between one idea and the next. */
 const BREATH = 1800;
@@ -24,10 +26,11 @@ const AWAKE = 'audio-guide';
 export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
   const nav = useNav();
   const insets = useSafeAreaInsets();
+  const { height } = useStage();
   const { id, walk } = route.params;
   const { ids, at, card, book, loading } = useWalk(id, walk);
   const { markRead, settings } = useProgress();
-  const { speaking, silent, play, pause, changeSpeed, chime } = useNarrator();
+  const { line, silent, play, pause, changeSpeed, chime } = useNarrator();
   /** What the listener asked for. It stays true in the breath between two ideas. */
   const [on, setOn] = useState(true);
   const [ended, setEnded] = useState(false);
@@ -110,26 +113,45 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
 
   return (
     <Stage>
-      <Animated.View key={card.id} entering={FadeIn.duration(700)} style={StyleSheet.absoluteFill}>
-        <Artwork book={book} style={styles.picture} />
-        <LinearGradient
-          colors={['rgba(8,5,4,0.3)', 'rgba(8,5,4,0)', 'rgba(8,5,4,0)', colors.night]}
-          locations={[0, 0.15, 0.35, 0.68]}
-          style={StyleSheet.absoluteFill}
+      <Animated.View key={card.id} entering={FadeIn.duration(700)} style={{ flex: 1 }}>
+        <FollowedPage
+          card={card}
+          at={line?.id === card.id ? line.at : undefined}
+          on={on}
+          before={
+            <View>
+              <View style={{ height: Math.max(220, height * 0.36) }}>
+                <Artwork book={book} style={StyleSheet.absoluteFill} />
+                <LinearGradient
+                  colors={['rgba(8,5,4,0.3)', 'rgba(8,5,4,0)', 'rgba(8,5,4,0)', colors.night]}
+                  locations={[0, 0.22, 0.45, 0.99]}
+                  style={StyleSheet.absoluteFill}
+                />
+              </View>
+              <View style={styles.head}>
+                <Title style={styles.headline}>{card.headline}</Title>
+                <Small>
+                  {book.author}, {book.shortTitle}
+                </Small>
+                <Small style={{ color: colors.amber }}>{where}</Small>
+              </View>
+            </View>
+          }
+          after={
+            <View style={styles.deeper}>
+              <Body>Go deeper</Body>
+              <Deeper card={card} />
+            </View>
+          }
         />
       </Animated.View>
-      <View style={[styles.words, { paddingBottom: insets.bottom + 26 }]}>
-        <Title style={styles.headline}>{card.headline}</Title>
-        <Small>
-          {book.author}, {book.shortTitle}
-        </Small>
-        <Small style={{ color: colors.amber }}>{where}</Small>
+      <View style={[styles.panel, { paddingBottom: insets.bottom + 10 }]}>
         <View style={styles.controls}>
           <Pressable accessibilityRole="button" accessibilityLabel="Previous idea" disabled={at <= 0} onPress={() => step(ids[at - 1])} style={[styles.side, at <= 0 && styles.faint]}>
             <Icon name="back" size={34} />
           </Pressable>
           <Pressable accessibilityRole="button" accessibilityLabel={on ? 'Pause' : 'Play'} onPress={toggle} style={styles.main}>
-            <Icon name={on ? 'pause' : 'play'} size={40} color={colors.amber} />
+            <Icon name={on ? 'pause' : 'play'} size={34} color={colors.amber} />
           </Pressable>
           <Pressable accessibilityRole="button" accessibilityLabel="Next idea" disabled={!next} onPress={() => step(next)} style={[styles.side, !next && styles.faint]}>
             <Icon name="next" size={34} />
@@ -144,7 +166,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
           {ended && walk === 'today' ? (
             <Go label="To the quiz" onPress={() => nav.navigate('Quiz')} />
           ) : (
-            <Go quiet label="Read this one" onPress={() => nav.navigate('Idea', { id, walk }, { pop: true })} />
+            <Go quiet label="Open this idea" onPress={() => nav.navigate('Idea', { id, walk }, { pop: true })} />
           )}
         </View>
       </View>
@@ -157,11 +179,12 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
 }
 
 const styles = StyleSheet.create({
-  picture: { position: 'absolute', top: 0, left: 0, right: 0, height: '68%' },
-  words: { flex: 1, justifyContent: 'flex-end', paddingHorizontal: 28 },
+  head: { marginTop: -56, paddingHorizontal: 28 },
   headline: { fontSize: 38, lineHeight: 40, marginBottom: 12 },
-  controls: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 34, marginVertical: 22 },
-  main: { width: 84, height: 84, borderRadius: 42, borderWidth: 1, borderColor: colors.amber, alignItems: 'center', justifyContent: 'center' },
+  deeper: { gap: 14, marginTop: 10, paddingTop: 18, borderTopWidth: 1, borderTopColor: colors.line },
+  panel: { paddingHorizontal: 28, borderTopWidth: 1, borderTopColor: colors.line },
+  controls: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 34, marginVertical: 12 },
+  main: { width: 68, height: 68, borderRadius: 34, borderWidth: 1, borderColor: colors.amber, alignItems: 'center', justifyContent: 'center' },
   side: { width: 56, height: 56, alignItems: 'center', justifyContent: 'center' },
   faint: { opacity: 0.3 },
   note: { textAlign: 'center', marginBottom: 12 },

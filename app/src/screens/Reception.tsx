@@ -7,7 +7,7 @@ import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, w
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Icon } from '../components/Icon';
-import { Go, Small, Stage } from '../components/ui';
+import { BackButton, Go, Small, Stage, TopBar } from '../components/ui';
 import { Week } from '../components/Week';
 import { useNav } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
@@ -131,6 +131,9 @@ export function ReceptionScreen() {
           <Pressable accessibilityLabel="Printed floor plans" onPress={() => nav.navigate('Plan')} style={place(0.77, 1.34, 0.15, 0.12)} />
         </Animated.View>
       </ScrollView>
+      <TopBar>
+        <BackButton dark label="Leave the museum" onPress={() => nav.navigate('Entrance', undefined, { pop: true })} />
+      </TopBar>
       <LinearGradient
         pointerEvents="box-none"
         colors={['rgba(13,8,6,0)', 'rgba(13,8,6,0.97)', '#0d0806']}

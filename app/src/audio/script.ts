@@ -3,7 +3,29 @@ import type { Book, Card } from '../content/types';
 /** What the audio guide says for one idea, sentence by sentence, so it can pause and carry on. */
 export function scriptFor(card: Pick<Card, 'headline' | 'insight' | 'takeaway'>, book: Pick<Book, 'author' | 'shortTitle'>) {
   const headline = /[.!?]$/.test(card.headline) ? card.headline : `${card.headline}.`;
-  return [headline, `${book.author}, ${book.shortTitle}.`, ...sentences(card.insight), ...sentences(card.takeaway)];
+  const { insight, takeaway } = linesOf(card);
+  return [headline, `${book.author}, ${book.shortTitle}.`, ...[...insight, ...takeaway].map((line) => line.text)];
+}
+
+/** A sentence of the card, and its place in the script. */
+export type Line = { text: string; at: number };
+
+/** The card's two paragraphs, line by line. The headline and the author come before them in the script. */
+export function linesOf(card: Pick<Card, 'insight' | 'takeaway'>): { insight: Line[]; takeaway: Line[] } {
+  const insight = sentences(card.insight).map((text, i) => ({ text, at: 2 + i }));
+  return { insight, takeaway: sentences(card.takeaway).map((text, i) => ({ text, at: 2 + insight.length + i })) };
+}
+
+/** Which paragraph a line is in, and how far down it. Phones can't tell, but the share of letters before it comes close. */
+export function placeOf(card: Pick<Card, 'insight' | 'takeaway'>, at: number) {
+  const parts = linesOf(card);
+  for (const part of ['insight', 'takeaway'] as const) {
+    const lines = parts[part];
+    const n = lines.findIndex((line) => line.at === at);
+    const letters = (some: Line[]) => some.reduce((sum, line) => sum + line.text.length + 1, 0);
+    if (n >= 0) return { part, share: letters(lines.slice(0, n)) / letters(lines) };
+  }
+  return null;
 }
 
 /** Splits after . ! or ? when a new sentence follows, but not after initials and titles such as "J. S." or "Dr." */
