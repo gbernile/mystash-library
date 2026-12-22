@@ -1,0 +1,777 @@
+[
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-001",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Understanding a discovery takes different skills",
+    "insight": "Somerville distinguishes the mathematical preparation needed to make original discoveries from the preparation needed to follow discoveries made by others. She argues that the second goal may be attainable by readers who have been discouraged by imagining they need the expertise required for the first. She does not promise that understanding will require no effort.",
+    "takeaway": "Choose a learning goal before deciding how much technical preparation it requires.",
+    "sourceQuote": "Nevertheless a sufficient skill in analysis to follow the general outline, to see the mutual dependence of the different parts of the system, and to comprehend by what means some of the most extraordinary conclusions have been arrived at, is within the reach of many who shrink from the task, appalled by difficulties, which perhaps are not more formidable than those incident to the study of the elements of every branch of knowledge, and possibly overrating them by not making a sufficient distinction between the degree of mathematical acquirement necessary for making discoveries, and that which is requisite for understanding what others have done.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of mathematical preparation (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "In introducing physical astronomy, Somerville acknowledges that understanding its most advanced methods requires considerable mathematical knowledge. She does not attempt to conceal the difficulty of deriving new results about the movements of celestial bodies. But she also believes that readers who have not yet studied very advanced mathematics can acquire enough skill to follow the general relationships involved in the theory. Her distinction is important because learning a subject has different possible aims. A reader who wants to understand what a particular calculation establishes need not yet possess every ability required to invent that calculation. The required preparation still depends on the complexity of the result and the depth of understanding sought. Somerville's encouragement is therefore more substantial than a promise to make science effortless: it calls for a realistic distinction between different levels of engagement. The dissertation itself embodies that purpose, providing an explanatory account of the theory while remaining honest about the much greater technical knowledge that a full development would require.",
+    "keywords": [
+      "learning",
+      "astronomy",
+      "mathematics",
+      "skills",
+      "education"
+    ],
+    "bridgePrompt": "What subject might become more approachable if you distinguish understanding existing results from making new discoveries?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Which distinction does Somerville make about mathematical preparation?",
+      "options": [
+        "The skill to understand a discovery differs from making it.",
+        "The same preparation is needed to follow a result.",
+        "Understanding a result needs still more specialized preparation."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-002",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "A planet can be treated as a point",
+    "insight": "Somerville explains why nearly spherical celestial bodies at sufficiently large distances can often be approximated as concentrated masses. This simplifies the investigation of their gravitational interactions. The approximation does not claim that planets have no size or internal structure; departures from spherical symmetry can remain important for some questions.",
+    "takeaway": "Identify which physical properties a useful simplification omits and when they matter.",
+    "sourceQuote": "This however is not the case with a spheroid, but the celestial bodies are so nearly spherical, and at such remote distances from each other, that they attract and are attracted as if each were a dense point situate in its centre of gravity, a circumstance which greatly facilitates the investigation of their motions.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of spherical gravitation (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Somerville begins this discussion with the result associated with Newton that the gravitational attraction outside a spherically symmetric body is the same as if its mass were concentrated at its center. That exact result does not generally extend to bodies of every shape. She accordingly explains why the approximation is nonetheless useful for celestial mechanics. Planets are relatively close to spherical, and the distance between astronomical bodies can greatly exceed their own dimensions. Under those conditions, a calculation of their mutual attraction may be greatly simplified by representing each as a point mass. In modern astronomy, corrections for nonspherical structure are important in situations where the influence of a body's detailed distribution of mass can be measured. Somerville's later discussion of effects of Earth's equatorial bulge on the Moon is an example of the kind of qualification that matters. The point mass is not a claim about a planet's literal shape. Its usefulness depends on the physical question being investigated and the accuracy required of its answer.",
+    "keywords": [
+      "gravity",
+      "planets",
+      "models",
+      "approximations",
+      "physics"
+    ],
+    "bridgePrompt": "When might ignoring the detailed shape of an object be appropriate, and when might that simplification be misleading?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What justifies the point-mass approximation in Somerville's account?",
+      "options": [
+        "The bodies possess the same mass despite different sizes.",
+        "Celestial bodies are nearly spherical and relatively far apart.",
+        "Their distributions of mass must be entirely uniform."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-003",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "A push off center can cause rotation",
+    "insight": "Somerville distinguishes between giving an impulse directly through a sphere's center of gravity and giving it an impulse that does not pass through that center. The latter can produce both motion of the body as a whole and rotation about its center. The point is about the line of action, not merely the strength of the impulse.",
+    "takeaway": "Ask where a force acts relative to the center of the object it affects.",
+    "sourceQuote": "If a sphere at rest in space receives an impulse passing through its centre of gravity, all its parts will move with an equal velocity in a straight line; but if the impulse does not pass through the centre of gravity, its particles having unequal velocities, will give it a rotatory motion at the same time that it is translated in space.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of rotation and translation (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The dissertation distinguishes two ways in which the movement of a solid body can change. One is translation, or the movement of the object as a whole from one location to another. The other is rotation, or turning about an axis. A single interaction may alter both. Somerville illustrates the difference by considering a sphere initially at rest. The line along which an impulse acts relative to the center of gravity helps determine whether the body begins to turn as well as to move bodily. This is an example of what modern mechanics describes using the concept of torque. It explains why identifying the force alone does not completely specify its effect on a body of finite size. The geometry of the interaction is also important. Somerville goes on to consider nineteenth-century ideas about the origins of the motions of celestial bodies. Her example of a hypothetical initial impulse should not be read as an established account of the formation of planets. The distinction between translation and rotation itself remains useful.",
+    "keywords": [
+      "rotation",
+      "translation",
+      "torque",
+      "mechanics",
+      "forces"
+    ],
+    "bridgePrompt": "How might the location at which a force is applied change the movement it produces?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What happens when the impulse does not pass through the sphere's center?",
+      "options": [
+        "It may produce translation but cannot produce rotation.",
+        "It may produce rotation but cannot produce translation.",
+        "It may produce rotation as well as translation."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-004",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Small bodies can feel large disturbances",
+    "insight": "Somerville notes the unequal extent to which small planets, now understood here as asteroids, disturb larger bodies and are disturbed by them. Their own paths can be strongly affected while their influence on the larger planets is comparatively slight. Mutual gravitational interaction does not imply that both participants undergo equally important changes of motion.",
+    "takeaway": "Separate the existence of a two-way influence from the size of its effects on each side.",
+    "sourceQuote": "These little planets have no sensible effect in disturbing the rest, though their own motions are rendered very irregular by the proximity of Jupiter and Saturn.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of small planets (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Astronomers of Somerville's time had begun to investigate the orbits of bodies such as Pallas, which were much smaller than the planets most familiar to earlier astronomy. Her comparison points out that the disturbances of some of these small bodies by large nearby planets could be significant even though the effects of the same small bodies on major planets were not appreciable in the observations then available. This is compatible with the mutual nature of gravitational attraction. The force on each of a pair of interacting bodies is equal and opposite in classical mechanics, but the accelerations of the two bodies differ because the same magnitude of force acts on different masses. The orbital changes also depend on the geometrical and dynamical circumstances of an encounter. Somerville's statement about there being no sensible effect on the larger planets should therefore be read as saying no detectable or important effect for her purpose, not no force at all. The passage shows why the effects of interactions cannot be judged by reciprocity alone.",
+    "keywords": [
+      "asteroids",
+      "planets",
+      "orbits",
+      "perturbations",
+      "gravity"
+    ],
+    "bridgePrompt": "When can reciprocal influences produce very unequal changes in the things interacting?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What makes the changes in the small planets' motions important?",
+      "options": [
+        "The influence of the large planets can be comparatively great.",
+        "The influence of the small planets on larger ones is greater.",
+        "The small planets are disturbed without exerting any gravitational force."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-005",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Even entire orbits slowly change",
+    "insight": "Somerville distinguishes the relatively short-term disturbances arising from planets' current positions from slow changes affecting the sizes, shapes, or orientations of their paths over very long periods. These secular effects mean that the orbit itself can evolve, even when individual revolutions remain recognizably similar to one another over a limited span of time.",
+    "takeaway": "Check whether a recurring process follows an underlying path that is itself changing slowly.",
+    "sourceQuote": "The inequalities of the other kind, though occasioned likewise by the disturbing energy of the planets, are entirely independent of their relative positions; they depend on the relative positions of the orbits alone, whose forms and places in space are altered by very minute quantities in immense periods of time, and are therefore called Secular Inequalities.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of secular inequalities (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The dissertation describes how astronomers classify changes in the motions of planets. A planet's observed movement is not entirely captured by a fixed individual ellipse because all the planets attract one another. Some irregularities depend on the changing places of the planets during their revolutions. Others are associated with very slow variations in the elements that describe their orbits. Somerville uses the traditional astronomical term secular inequalities for the latter category. Here secular is a technical indication of changes proceeding over long times, unrelated to the ordinary contrast between secular and religious matters. An apparent regularity can thus be assessed at more than one timescale: the planet repeatedly follows a path whose characteristics are nevertheless undergoing gradual variation. Somerville's nineteenth-century account also expresses more confidence about the indefinite stability of the solar system than modern research can warrant. The useful distinction remains the separation of shorter-period effects from slow evolution in the averaged description of the system, without assuming that all long-term changes can be predicted perpetually.",
+    "keywords": [
+      "orbits",
+      "cycles",
+      "perturbations",
+      "timescales",
+      "astronomy"
+    ],
+    "bridgePrompt": "What recurring phenomenon might look stable over one cycle but undergo noticeable changes across many cycles?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What characterizes secular inequalities in Somerville's account?",
+      "options": [
+        "Short variations caused by changing relative positions.",
+        "Slow variations in the characteristics of the planets' orbits.",
+        "Slow variations in the planets’ own rates of rotation."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-006",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Shifting orbits need a steady reference",
+    "insight": "Somerville discusses Laplace's invariable plane as a reference for comparing the long-term motions of the planetary system. Individual orbital planes change their orientations, so it is useful to identify a reference that does not share those same variations. The modern formulation relates the invariable plane to the system's total angular momentum.",
+    "takeaway": "Look for the relatively stable reference behind comparisons extending across long periods.",
+    "sourceQuote": "This plane of greatest inertia, by no means peculiar to the solar system, but existing in every system of bodies submitted to their mutual attractions only, always remains parallel to itself, and maintains a fixed position, whence the oscillations of the system may be estimated through unlimited time.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the invariable plane (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Astronomers need a way to specify the orientations of planetary motions, but those motions do not provide permanently fixed reference planes of their own. Somerville points to Laplace's mathematical result about a plane associated with the whole planetary system. In modern terms, the invariable plane is perpendicular to the system's total angular momentum vector. For an isolated system this vector is conserved, even as the bodies composing the system exchange angular momentum with one another. It can therefore provide a direction that remains fixed within the assumptions of the calculation. Somerville's account of a plane suited to very long-term comparisons is a notable example of the use of a system-wide property to study its changing parts. Her reference to unlimited time belongs to an idealized gravitational system, not a guarantee of prediction for the actual solar system indefinitely into the future. The conceptual value of her explanation is that a changing quantity is better understood when the reference against which it is compared is deliberately chosen and its stability conditions are stated.",
+    "keywords": [
+      "reference",
+      "orbits",
+      "planes",
+      "astronomy",
+      "coordinates"
+    ],
+    "bridgePrompt": "What stable feature makes comparing long-term changes possible when the individual parts are moving?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does Somerville value the invariable plane?",
+      "options": [
+        "It prevents the planets from changing their orbital planes.",
+        "It makes each planet's orbital plane parallel to every other.",
+        "It gives a common reference for shifting orbital planes."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-007",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Three moons keep time together",
+    "insight": "Somerville explains a remarkable relationship among the motions of Jupiter's first three known satellites, now called Io, Europa, and Ganymede. She describes the historical theoretical idea that their mutual attractions could establish and maintain the relationship. Modern astronomy recognizes the linked orbital timing as a resonance, not exact equality of their orbital periods.",
+    "takeaway": "Notice how repeated interactions can help maintain a relationship between different orbital cycles.",
+    "sourceQuote": "It is proved by theory, that if these relations had only been approximate when the satellites were first launched into space, their mutual attractions would have established and maintained them.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of Jupiter’s satellites (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The moons in this part of Somerville's account are not simply three independent objects following separate paths around Jupiter. Their mutual gravitational influences are small compared with the influence of Jupiter itself, but repeated interactions help maintain a characteristic relationship among their orbital motions. Io, Europa, and Ganymede complete roughly four, two, and one orbits respectively over the same span of time. Their linked timing forms the pattern called the Laplace resonance. The dissertation reports the theoretical result that such linked behavior could be maintained rather than arising only from perfectly specified starting conditions. Modern research examines how orbital evolution and tidal effects contributed to the formation and persistence of that resonance. Somerville's account of a moment when the moons were launched into space is historical language rather than a modern account of their formation. The example is especially instructive because repeated effects among several bodies can create a regularity in the system as a whole that would be missed by considering each satellite's revolution in complete isolation.",
+    "keywords": [
+      "jupiter",
+      "moons",
+      "resonance",
+      "orbits",
+      "cycles"
+    ],
+    "bridgePrompt": "What property of a group of interacting bodies might be lost when each is studied independently?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Somerville identify in the motions of three Jovian moons?",
+      "options": [
+        "Their mutual attraction helps maintain linked orbital periods.",
+        "Their mutual attraction makes every orbital period identical.",
+        "Their periods remain unrelated despite frequent gravitational interactions."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-008",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Moving observers see slightly displaced stars",
+    "insight": "Somerville describes the apparent displacement of celestial positions produced by the aberration of light. Because light travels at finite speed and the observer also moves, the measured direction can differ slightly from the direction that would be measured in another state of motion. The phenomenon is distinct from ordinary parallax.",
+    "takeaway": "Distinguish changes of the observer's motion from changes of the object being located.",
+    "sourceQuote": "In consequence of aberration, none of the heavenly bodies are in the place in which they seem to be.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of aberration (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The position of a celestial body is described in astronomy partly by the direction from which its light appears to come. Somerville describes a correction to that observed direction required because the Earth moves in its orbit and light does not propagate instantaneously. Astronomers call this phenomenon stellar aberration. It should not be confused with parallax, in which a change of viewing position reveals a change in direction relative to a more distant background. Aberration instead arises from the velocity of the observer relative to the reference frame in which the incoming light is described. Annual changes in Earth's orbital velocity produce small systematic apparent changes in the directions of stars. The dissertation explains the phenomenon using the classical reasoning of its era; modern physics describes aberration more generally within special relativity. The historical claim does not imply that stars are constantly making the same small movements in space. It illustrates the care necessary when interpreting observations of distant objects made from a moving Earth, where the observed direction incorporates an effect of the observer's own motion.",
+    "keywords": [
+      "aberration",
+      "starlight",
+      "velocity",
+      "astronomy",
+      "observations"
+    ],
+    "bridgePrompt": "What apparent displacement could reflect the movement of the observer rather than the movement of the object?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What produces stellar aberration in Somerville's discussion?",
+      "options": [
+        "Parallax produced by changes in the observer’s position.",
+        "The observer's motion combined with light's finite speed.",
+        "The actual displacement of stars during their own orbits."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-009",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Two sky phenomena measured light's speed",
+    "insight": "Somerville compares two historical determinations of the speed of light, one using the apparent directional displacement of stars and the other using eclipses of Jupiter's innermost moon. Their agreement supported the conclusion that light travels at a finite and measurable speed. Modern estimates refine the early numerical determinations and their theoretical explanations.",
+    "takeaway": "Value agreement between measurements that depend on genuinely different observable effects.",
+    "sourceQuote": "The velocity of light deduced from the observed aberration of the fixed stars, perfectly corresponds with that given by the eclipses of the first satellite. The same result obtained from sources so different, leaves not a doubt of its truth.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of velocity of light (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Somerville describes two ways in which the finite speed of light left observable consequences in the sky. One concerns the apparent direction of starlight from the moving Earth. The other concerns the times at which an eclipse of Jupiter's satellite Io appeared to occur, according to the changing distance of Jupiter from Earth. The two phenomena differ substantially: one involves the direction of arriving light and the other involves delays associated with its travel time. Yet nineteenth-century astronomers were able to estimate a common physical quantity from each. The agreement made the case stronger than a single calculation based on either phenomenon could provide on its own. The historical measurements were not literally perfect. Modern determinations provide a much more precise value, and Somerville's surrounding discussion of hypothetical ether vibrations is not part of the accepted modern description of light. Nevertheless, the paired examples show how a physical quantity that cannot easily be measured directly in a given setting can be investigated through different observable effects.",
+    "keywords": [
+      "starlight",
+      "measurement",
+      "aberration",
+      "eclipses",
+      "physics"
+    ],
+    "bridgePrompt": "Which two different kinds of evidence could provide independent estimates of the same quantity?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does Somerville emphasize the two light-speed estimates?",
+      "options": [
+        "Both primarily measure delays in eclipses of Jupiter’s moons.",
+        "Both primarily measure shifts in the apparent direction of stars.",
+        "They agree despite using two different types of observed effects."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-010",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "The Moon reveals Earth's hidden structure",
+    "insight": "Somerville explains that lunar motion can provide evidence about Earth's internal structure as well as its shape. Earth's equatorial bulge slightly influences the Moon's orbit. Comparing those effects with the expected shape of a rotating body of uniform density helped show that the real Earth has a nonuniform internal distribution of matter.",
+    "takeaway": "Ask what an object's measurable influence might reveal about something hidden inside it.",
+    "sourceQuote": "Thus the moon's eclipses show the earth to be round, and her inequalities not only determine the form, but the internal structure of our planet; results of analysis which could not have been anticipated.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the figure and density of Earth (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The passage describes an important connection between celestial mechanics and the physical characteristics of Earth. A theory of lunar motion needs to take account of how matter is distributed within Earth, rather than representing it as perfectly spherical in every situation. Its equatorial bulge produces small but calculable effects on the Moon's motion. Somerville compares the shape inferred from those effects with the shape expected for an ideal homogeneous rotating fluid mass. The difference is informative because a uniform internal density would give a different relationship between rotation and flattening. The conclusion that density varies inside Earth is still valid, although the quantitative details of its internal structure are now established using many additional forms of evidence. Seismology, for example, supplies a rich set of constraints on the internal layers. Somerville does not show that lunar motion by itself provides a complete map of Earth's interior. Her achievement is to explain why an observation of a body outside Earth could constrain an otherwise difficult question about matter deep inside our own planet.",
+    "keywords": [
+      "moon",
+      "earth",
+      "density",
+      "interior",
+      "gravity"
+    ],
+    "bridgePrompt": "How could the influence of an unseen internal property be measured from outside the object?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What inference does the lunar-motion discussion support?",
+      "options": [
+        "Earth's internal matter is not distributed with a uniform density.",
+        "Earth has a constant density despite its changing shape.",
+        "The Moon necessarily has the same density as Earth."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-011",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "The Moon once helped locate ships",
+    "insight": "Somerville describes the historical use of lunar events, published predictions, and local observations to determine a person's longitude. Comparing local time with the predicted timing at a reference meridian reveals a difference of longitude. This was an application of mathematical astronomy to navigation, before later timing and positioning technologies became available.",
+    "takeaway": "Notice how a shared reference event can help establish position when location is otherwise uncertain.",
+    "sourceQuote": "The lunar theory is brought to such perfection, that the times of these phenomena, observed under any meridian, when compared with that computed for Greenwich in the Nautical Almanack, gives the longitude of the observer within a few miles.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the lunar theory and longitude (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "An observer trying to find longitude needs more than knowledge of the local sky at one moment. The astronomical time established at the observer's place must be related to time at a known meridian. Somerville describes a historical method that relied on carefully calculated information about the Moon and stars, published in the Nautical Almanack. Lunar events and relationships among celestial bodies gave navigators a way to connect local measurements with a reference used far away. The value of the method depended heavily on the accuracy of predictions and on the quality of the observations. It was accordingly important to improve lunar theory, not merely for the intellectual study of gravitation, but also because practical astronomical calculations could improve along with it. Chronometers and, later, radio and satellite navigation provided other means of finding position. Somerville's account explains the earlier conceptual link between timing and longitude and why a small improvement in an astronomical table could have significant consequences for navigation. It is not a substitute for contemporary navigation systems.",
+    "keywords": [
+      "longitude",
+      "moon",
+      "navigation",
+      "time",
+      "almanacs"
+    ],
+    "bridgePrompt": "What shared reference might connect the measurements made at two distant locations?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why did accurately predicting lunar phenomena help navigators?",
+      "options": [
+        "It identified the observer's position without any reference time.",
+        "It related local time to a known reference meridian.",
+        "It revealed the Moon's distance directly from the observer's latitude."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-012",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Sea level defines an imagined surface",
+    "insight": "Somerville describes the figure of Earth through an imagined continuous surface everywhere perpendicular to local gravity. It corresponds to the surface the sea would approximately take if it extended beneath the continents. This is a distinction between the planet's actual rough terrain and a useful idealized physical reference surface.",
+    "takeaway": "Identify the reference surface before comparing the heights of features above or below it.",
+    "sourceQuote": "The courses of the great rivers, which are in general navigable to a considerable extent, prove that the curvature of the land differs but little from that of the ocean; and as the heights of the mountains and continents are, at any rate, quite inconsiderable when compared with the magnitude of the earth, its figure is understood to be determined by a surface at every point perpendicular to the direction of gravity, or of the plumb-line, and is the same which the sea would have if it were continued all round the earth beneath the continents.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the figure of Earth (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "A description of Earth's figure does not always mean describing the exact outline of every mountain, valley, and continent. Somerville explains why the earth's shape can be characterized by thinking of the average level of the oceans as extending below the land. She connects this idealized surface with the direction given by a plumb line, which responds to the local effective gravity. Modern geodesy uses the related concept of the geoid: an equipotential surface of Earth's gravitational field, including the effect of Earth's rotation, that approximates global mean sea level. The actual sea surface differs from the geoid because it is affected by ocean circulation, temperature, tides, and other processes. The geoid is also not a perfectly regular mathematical ellipsoid. It gives geodesists a physically defined reference when they need heights or an account of Earth's gravitational shape. Somerville's description shows why a useful model of the figure of a planet may differ from both its visible landscape and a perfectly smooth geometrical sphere.",
+    "keywords": [
+      "geodesy",
+      "gravity",
+      "geoid",
+      "elevation",
+      "earth"
+    ],
+    "bridgePrompt": "When comparing heights in different places, what reference level makes the comparison meaningful?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What surface represents Earth's figure in this passage?",
+      "options": [
+        "The planet’s physical surface, including mountains and valleys.",
+        "A smooth ellipsoid defined solely by its outer dimensions.",
+        "An idealized sea-level surface perpendicular to local gravity."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-013",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "A degree need not span equal ground",
+    "insight": "Somerville explains that a degree measured along a meridian need not correspond to the same linear distance at all latitudes. On a sphere it would; a varying length reveals differences in curvature. Comparing these distances therefore provides evidence that can distinguish the shape of the actual Earth from a perfect sphere.",
+    "takeaway": "Distinguish an angular unit from the physical distance it represents on a particular surface.",
+    "sourceQuote": "Were the lengths and curvatures of different meridians known, the figure of the earth might be determined; but the length of one degree is sufficient to give the figure of the earth, if it be measured on different meridians, and in a variety of latitudes; for if the earth were a sphere, all degrees would be of the same length, but if not, the lengths of the degrees will be greatest where the curvature is least; a comparison of the length of the degrees in different parts of the earth's surface will therefore determine its size and form.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of meridian arc measurements (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The geometry used to describe Earth involves angular measures such as latitude, but those angles can be taken together with measurements of distance. Somerville explains that on an ideal sphere each degree along a meridian would span the same length of surface. The radius of curvature would be constant along the path. On a slightly flattened Earth, however, the relationship between the change in latitude and the travelled distance changes with location. Historical expeditions to measure meridian arcs helped establish both Earth's size and its shape by making comparisons across widely separated latitudes. Modern geodesy uses methods and data sources much more extensive and precise than the nineteenth-century measurements Somerville describes. The underlying idea is still valuable: a difference that might look like a measurement discrepancy can actually provide the evidence needed to determine which geometry is appropriate. A statement that two places are one degree apart specifies a difference in angular coordinate, and does not by itself specify an identical distance for all possible locations.",
+    "keywords": [
+      "latitude",
+      "meridians",
+      "curvature",
+      "geodesy",
+      "distance"
+    ],
+    "bridgePrompt": "What measurements would distinguish a uniform coordinate interval from a uniform physical distance?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What would varying meridian degree lengths indicate?",
+      "options": [
+        "The curvature of the planet varies with latitude.",
+        "The latitude coordinates are measured from different equators.",
+        "The actual measurements define different sizes of angular degrees."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-014",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Venus's transit helped measure the solar system",
+    "insight": "Somerville explains how the observed duration of a transit of Venus varies with the observer's location on Earth. The geometrical difference contributed historical evidence about the distance to the Sun. Timings of a shared event could thus provide a measurement difficult to obtain from an ordinary direct estimate of angular displacement.",
+    "takeaway": "Recognize how timing differences from separate locations can contain geometrical information.",
+    "sourceQuote": "This difference of time, being entirely the effect of parallax, furnishes the means of computing it from the known motions of the earth and Venus, by the same method as for the eclipses of the sun.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of solar parallax and Venus’s transit (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Somerville describes why a transit of Venus was particularly valuable to historical astronomy. The Sun is so distant that measuring the slight change in its apparent position from separated locations on Earth was extremely difficult with the instruments of the era. During a transit, Venus crosses the apparent face of the Sun from Earth's perspective. The apparent path across the solar disc depends somewhat on where the observer is situated, and the difference can affect the duration of the event. Combining information about that timing with the known relationships among the planetary orbits made it possible to estimate the solar parallax and thus the distance from Earth to the Sun. Several historical expeditions gathered such measurements, though exact results were complicated by observational uncertainties. Modern astronomy determines these distances with different and much more precise techniques. The conceptual accomplishment was the use of an indirect geometrical measurement containing useful information about a very great distance. This account is historical; direct viewing of the Sun is hazardous and the historical observations are not instructions to reproduce them.",
+    "keywords": [
+      "venus",
+      "transits",
+      "parallax",
+      "astronomy",
+      "geometry"
+    ],
+    "bridgePrompt": "How can the difference between two timed observations reveal a geometric relationship?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What information aided estimates of the Sun's distance?",
+      "options": [
+        "Transit durations revealed only the orbital period of Venus.",
+        "The transit durations differed for observers located in different places.",
+        "The apparent size of Venus directly gave the solar parallax."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-015",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Starlight is news from the past",
+    "insight": "Somerville explains that even light travelling at a tremendous speed takes years to reach us from nearby stars. An astronomical observation can therefore describe a state that existed long before the observation was made. Her numerical estimate is from the nineteenth century; the finite propagation time remains a central fact of modern astronomy.",
+    "takeaway": "Ask when the information received from a distant event actually began its journey.",
+    "sourceQuote": "Light, flying at the rate of 200000 miles in a second, would take three years and seven days to travel over that space; one of the nearest stars may therefore have been kindled or extinguished more than three years before we could have been aware of so mighty an event.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the distances of the fixed stars (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The quotation places the enormous distances of the stellar system in relation to something more familiar: the passage of time. Somerville asks what the finite speed of light means for an observer watching events at such remoteness. Light carries information from a source to the observer, but the journey is not instantaneous. If the light reaching Earth today departed a distant star many years ago, that observation represents the star as it was at the time of emission. Somerville's numerical speed estimate in miles per second is higher than the modern measured value of about 186,000 miles per second, and her example is a historical calculation, not a current precise distance estimate. The conceptual relationship between distance and travel time is nevertheless correct. Astronomers observing objects at vastly greater distances can receive light emitted much earlier in the history of the universe. The passage invites a change in the interpretation of what it means to see something: the moment of detection and the moment when its information originated can be very far apart.",
+    "keywords": [
+      "starlight",
+      "distances",
+      "time",
+      "astronomy",
+      "observations"
+    ],
+    "bridgePrompt": "How does a long travel time change what information an observation gives about its source?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What consequence follows from light's finite speed?",
+      "options": [
+        "A distant object’s light represents its state at the receiving moment.",
+        "Light from all stars reaches us after the same time interval.",
+        "A distant object is observed in the state it had earlier."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-016",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Saturn's rings can look like lines",
+    "insight": "Somerville explains how the appearance of Saturn's rings changes with viewing perspective because their plane is inclined relative to the plane of Earth's orbit. A broad ring can become a very narrow apparent ellipse, especially when viewed nearly edge-on. This apparent change of shape need not indicate a corresponding physical transformation.",
+    "takeaway": "Check how the viewing angle affects the apparent outlines of objects.",
+    "sourceQuote": "Their plane is inclined to the ecliptic at an angle of 31°; and in consequence of this obliquity of position they always appear elliptical to us, but with an eccentricity so variable as even to be occasionally like a straight line drawn across the planet.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of Saturn’s rings (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Saturn's rings are an unusually striking example of the difference between physical form and visible outline. From Earth we see an arrangement whose apparent shape changes over the course of Saturn's orbit around the Sun. At some times it looks like a broad oval surrounding the planet; at others it appears much narrower. Somerville describes that variation by taking account of the inclination of the plane of the rings. A nearly circular structure seen obliquely can produce an elliptical outline, and seen almost precisely edge-on it can look like a thin line. Modern observations establish that Saturn's ring system is much more complex than the simplified description of two concentric rings offered by the nineteenth-century book. The geometrical explanation of its changing apparent outline is still central to understanding the appearance from Earth. A person interpreting pictures of successive observations therefore has to account for the difference in perspective before inferring a physical change to the structure itself. The sequence of appearances can also help describe the orientation of that structure in space.",
+    "keywords": [
+      "saturn",
+      "rings",
+      "perspective",
+      "geometry",
+      "astronomy"
+    ],
+    "bridgePrompt": "How could several different apparent shapes arise from one object viewed at different angles?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does the outline of Saturn's rings sometimes appear very narrow?",
+      "options": [
+        "The rings are viewed almost edge-on from Earth.",
+        "The rings’ physical eccentricity changes throughout Saturn’s orbit.",
+        "The rings’ width changes with their distance from Earth."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-017",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "The solid ring model had a flaw",
+    "insight": "Somerville reports a nineteenth-century finding that imagined uniform solid rings around Saturn would not maintain stable motion under the assumed conditions. She went on to favor nonuniform solid rings, an incorrect view now superseded by evidence of orbiting particles. The passage shows how stability can constrain an explanation of visible structure.",
+    "takeaway": "Test whether a proposed physical structure could remain in the state it is meant to explain.",
+    "sourceQuote": "It is a singular result of the theory, that the rings could not maintain their stability of rotation if they were everywhere of uniform thickness; for the smallest disturbance would destroy the equilibrium, which would become more and more deranged, till at last they would be precipitated on the surface of the planet.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the stability of Saturn’s rings (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The image of Saturn encircled by broad bands prompted early astronomers to ask what kind of physical object those bands represented. Somerville describes a theoretical analysis that cast doubt on an imagined solid ring of uniform thickness. In that account a small disturbance would grow instead of dying away, undermining the ring's ability to persist. This required researchers to reconcile the observed appearance with the mechanical behavior expected from their model. Somerville herself accepted an explanation in terms of uneven solid rings. We now know that Saturn's rings are not solid hoops at all, but are made primarily of innumerable particles of water ice together with other material moving in orbit. They are subject to interactions and evolution that require a very different physical description. The historical analysis remains instructive because it identified a difficulty that could not be addressed merely by saying that the model looked like the observed structure. For a model of a persistent astronomical arrangement, dynamical behavior is also relevant to deciding whether it offers a plausible account.",
+    "keywords": [
+      "saturn",
+      "rings",
+      "stability",
+      "models",
+      "astronomy"
+    ],
+    "bridgePrompt": "What additional requirement should a model meet if it is meant to explain a structure that persists over time?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What did the historical stability analysis challenge?",
+      "options": [
+        "The existence of a ring-like appearance in the observed sky.",
+        "The idea of a stable uniform solid ring around Saturn.",
+        "The need to account for gravitational interactions in the system."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-018",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "The Moon has its own longitude",
+    "insight": "Somerville describes the use of a reference meridian to locate features on the lunar surface. Even for a distant world, observations can be organized into a geographical map rather than as an unconnected collection of visual features. A common longitude reference makes observations at different times more readily comparable.",
+    "takeaway": "Find the common coordinates that allow independent descriptions of features to be compared.",
+    "sourceQuote": "In the curve passing through the poles, and that diameter of the moon which always points to the earth, nature has furnished a permanent meridian, to which the different spots on her surface have been referred, and their positions determined with as much accuracy as those of many of the most remarkable places on the surface of our globe.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of lunar mapping (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Somerville's description of lunar mapping shows how astronomy and geography can use similar forms of organization. Features such as visible spots on the Moon can be located with respect to a chosen coordinate system. The passage connects a lunar meridian to the axis of rotation and to the direction toward Earth, a useful feature of a body whose rotation and orbit around Earth are closely linked. A set of observations can then be expressed as positions relative to a shared geographical reference. This does not imply that individual marks occupy precisely the same apparent position in every view from Earth; viewing circumstances and the small changes known as librations complicate the appearance. Modern lunar mapping uses formally defined reference frames and data extending well beyond those available to Somerville. Nevertheless, the passage conveys a crucial transition from descriptions of what features look like at a moment to an account of where they are on the body itself. That transition helps different observers build a coherent map.",
+    "keywords": [
+      "moon",
+      "mapping",
+      "coordinates",
+      "longitude",
+      "geography"
+    ],
+    "bridgePrompt": "What common reference would help people describe the positions of features on a distant object?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What role does the lunar meridian play?",
+      "options": [
+        "It specifies how far individual lunar features lie from Earth.",
+        "It specifies distances between lunar features without assigning coordinates.",
+        "It supplies a shared reference for locating lunar features."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-019",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "A day could have ten hours",
+    "insight": "Somerville describes a historical decimal division of the day used by some French astronomical writers, contrasting it with the familiar twenty-four-hour convention. The competing systems partitioned the same physical duration into different named units. Ease of calculation was an argument for decimal time, but the arrangement did not become ordinary civil practice.",
+    "takeaway": "Distinguish the duration being measured from the convention used to divide it.",
+    "sourceQuote": "In England it is divided into twenty-four hours, which are counted by twelve and twelve; but in France, astronomers adopting decimal division, divide the day into ten hours, the hour into one hundred minutes, and the minute into a hundred seconds, because of the facility in computation, and in conformity with their system of weights and measures.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of divisions of the day (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The passage reminds readers that the hour, minute, and second in their familiar relationship are not the only possible way to subdivide a day. Somerville describes a French decimal arrangement in which the day was divided into ten hours with further decimal subdivisions. The French Revolutionary period encouraged the use of decimal systems for various measures, including time. Counting these units would allow some calculations to follow the same decimal conventions used elsewhere. The physical cycle used to define a day did not thereby become shorter or longer. Nor did a decimal hour necessarily correspond to the same duration as a conventional hour simply because the same word was used. Somerville notes that this arrangement was not in ordinary civil use and reports its historical presence in some scientific writing. Astronomers today also use different time conventions suited to precise measurement and coordination. The distinction between a physical quantity and the numerical system chosen for its representation helps make sense of the variety without treating one subdivision as nature's uniquely correct choice.",
+    "keywords": [
+      "time",
+      "units",
+      "decimals",
+      "measurement",
+      "conventions"
+    ],
+    "bridgePrompt": "What advantage might a different subdivision offer without changing the quantity being measured?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What was one aim of the decimal division of time?",
+      "options": [
+        "Arithmetic calculations used a consistent decimal system for time units.",
+        "Time units could correspond to whole-number fractions of a year.",
+        "The same named time units could retain their exact prior duration."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-020",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Leap days solve an uneven division",
+    "insight": "Somerville explains why years cannot be represented by an unchanging whole number of days without gradually departing from the astronomical cycle. Adding a leap day every four years nearly corrects the difference, but the fraction is less than a quarter day. Additional calendar adjustments are therefore needed over longer periods.",
+    "takeaway": "Check whether a recurring whole-number correction leaves a smaller residual error.",
+    "sourceQuote": "Since the fraction is nearly the fourth of a day, four years are nearly equal to four revolutions of the sun, so that the addition of a supernumerary day every fourth year nearly compensates the difference; but in process of time further correction will be necessary, because the fraction is less than the fourth of a day.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the calendar (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Two different astronomical cycles help organize civil time: Earth's daily rotation and its yearly journey around the Sun. The year, measured in days, includes a fractional part that cannot be represented by a fixed civil year containing only a whole number of complete days. Somerville explains why a correction of a day roughly every four years keeps the calendar close to the yearly cycle. Because the fraction is not precisely a quarter of a day, this correction by itself would slowly introduce another discrepancy. The Gregorian calendar addresses this by generally omitting leap days in years divisible by one hundred, while retaining them in years divisible by four hundred. Even this arrangement is a carefully chosen approximation, not an exact identity for all astronomical cycles over all time. Somerville's explanation makes clear why the calendar is not simply an arbitrary sequence of named days. It is an attempt to reconcile cycles of different durations within a practical structure suitable for coordinating civil life.",
+    "keywords": [
+      "calendars",
+      "leap years",
+      "time",
+      "cycles",
+      "precision"
+    ],
+    "bridgePrompt": "Where else can a regular correction approximate a relationship between cycles yet leave a small accumulated difference?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why is one leap day every four years insufficient indefinitely?",
+      "options": [
+        "The year’s extra fraction is more than a quarter day.",
+        "The year's extra fraction is less than a quarter day.",
+        "The year’s extra fraction varies randomly each calendar year."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-021",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "The seasons have unequal lengths",
+    "insight": "Somerville explains that the lengths of Earth's astronomical seasons differ because its orbit is slightly elliptical. Earth's orientation relative to its orbital path determines how long particular seasons last, and that relationship changes over long times. Her discussion concerns the duration of astronomical seasons, rather than a prediction of local weather.",
+    "takeaway": "Separate the duration of an astronomical season from the weather experienced during it.",
+    "sourceQuote": "Were the earth's orbit circular, the seasons would be equal; their differences arise from the eccentricity of the earth's orbit, small as it is; but the changes are so gradual as to be imperceptible in the short space of human life.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the lengths of the seasons (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "A year can be divided into astronomical seasons according to the equinoxes and solstices. These intervals would be equal in an ideal circular orbit with a constant orbital speed. Earth's actual orbit is slightly elliptical, and Earth moves faster along some parts of it than along others. Equal sectors between seasonal reference directions need not take equal amounts of time to traverse. Somerville also explains how the relative orientation of the orbit with respect to the seasonal reference points changes over very long periods. As a result the relationship among the lengths of the seasons itself slowly changes. This is separate from the primary explanation of the annual seasons, which depends upon the tilt of Earth's rotation axis and the resulting variation in sunlight during the year. It also does not determine the particulars of weather in a given locality. Somerville's comparison helps distinguish a familiar way of dividing time into four named periods from the actual physical intervals that those names specify.",
+    "keywords": [
+      "seasons",
+      "orbits",
+      "ellipses",
+      "astronomy",
+      "time"
+    ],
+    "bridgePrompt": "What familiar divisions of a repeating cycle turn out not to be equal in duration?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why do astronomical seasons differ in length?",
+      "options": [
+        "Earth's axis tilt changes the duration of each day.",
+        "Earth's weather patterns lengthen some parts of its orbit.",
+        "Earth's elliptical orbit means that its orbital speed varies."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-022",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Ancient skies can help date records",
+    "insight": "Somerville describes the application of astronomical calculations to historical chronology. Reconstructed celestial appearances can be compared with old accounts, helping scholars test proposed dates or investigate discrepancies. If a record is reliable and sufficiently specific, it can also help test the calculations themselves. Neither the record nor the model automatically guarantees the other's accuracy.",
+    "takeaway": "Treat a match between an old record and a reconstructed event as evidence that needs careful identification.",
+    "sourceQuote": "The ancient state of the heavens may now be computed with great accuracy; and by comparing the results of computation with ancient observations, the exact period at which they were made may be verified if true, or if false, their error may be detected.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of astronomical chronology (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Historical observations of the sky can contain information about their own dates as well as about the past behavior of celestial bodies. Somerville explains that mathematical astronomy can sometimes reconstruct what the sky would have looked like at an earlier time. A specific configuration of heavenly bodies, if described clearly enough, may restrict the range of periods consistent with an old written account. Among the examples later in the dissertation is an Egyptian manuscript that was dated historically by reference to the configuration recorded in it. The value of that method does not depend on accepting astrological interpretations of the configuration. Reliable identification of the relevant objects and the circumstances of an observation is important, and an ambiguous description may have several possible matches. Somerville also notes the reciprocal use of this evidence. If a date and observation are independently secure, they can check the accuracy of predictions extrapolated into the past. The relationship between historical records and astronomy can therefore support inquiry in both directions.",
+    "keywords": [
+      "chronology",
+      "records",
+      "astronomy",
+      "history",
+      "dating"
+    ],
+    "bridgePrompt": "What independently reconstructible event could help test the date of an old document?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How can past astronomical calculations help historians?",
+      "options": [
+        "By comparing recorded sky configurations with those reconstructed mathematically.",
+        "By assuming descriptions record sky positions at known dates.",
+        "By applying a modern calendar without reconstructing the sky."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-023",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Tides need differences in gravitational pull",
+    "insight": "Somerville explains that if the Moon exerted equal and parallel gravitational accelerations throughout Earth, the waters and the solid Earth would share the same motion and there would be no corresponding distortion of the sea. The tide-generating effect arises from differences in the gravitational influence across the planet, not simply from the existence of lunar attraction.",
+    "takeaway": "Look for the differences in influence across a system, not just the influence on the system as a whole.",
+    "sourceQuote": "If the moon attracted the centre of gravity of the earth and all its particles with equal and parallel forces, the whole system of the earth and the waters that cover it, would yield to these forces with a common motion, and the equilibrium of the seas would remain undisturbed.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of the tide-generating forces (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "The Moon's gravitational influence on Earth is necessary to the familiar lunar tides, but Somerville explains a further subtlety about the mechanism. A completely uniform pull on Earth and everything covering it would simply contribute to the movement of the whole system. Such a pull would not by itself distort one part relative to another. Lunar gravitational attraction, however, varies slightly with position across the extent of Earth. The accelerations it produces differ in magnitude and direction between locations. This relative or differential gravitational effect is the source of the tide-generating forces associated with the Moon; analogous effects arise from the Sun. The actual motion of ocean water is much more complicated than this description alone, involving the rotation of Earth, the shapes and depths of ocean basins, and other factors. Somerville's hypothetical comparison isolates an essential feature of the physical cause before the complications of the seas are considered. It illustrates the importance of separating an influence on the movement of a whole body from variations of that influence that can affect its internal arrangement.",
+    "keywords": [
+      "tides",
+      "moon",
+      "gravity",
+      "ocean",
+      "differences"
+    ],
+    "bridgePrompt": "When could a shared force move an entire system without changing the relation between its parts?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What makes lunar gravitational attraction capable of producing tides?",
+      "options": [
+        "The direction of lunar attraction stays parallel across Earth.",
+        "The gravitational influence differs across the extent of Earth.",
+        "The Moon’s gravity acts more strongly on water than land."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-024",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Coasts reshape the tides they receive",
+    "insight": "Somerville explains why treating Earth as a regular body entirely covered by water gives poor predictions of actual tides. Continents, varying ocean depths, coastlines, and currents affect the movement of the sea. The gravitational cause remains essential, but knowledge of local conditions is needed to account for the tides at particular ports.",
+    "takeaway": "Include the physical circumstances of a locality when interpreting a prediction made for an ideal global system.",
+    "sourceQuote": "The periodic motions of the waters of the ocean on the hypothesis of an ellipsoid of revolution entirely covered by the sea, are very far from according with observation; this arises from the very great irregularities in the surface of the earth, which is but partially covered by the sea, the variety in the depths of the ocean, the manner in which it is spread out on the earth, the position and inclination of the shores, the currents, the resistance the waters meet with, all of them causes which it is impossible to estimate, but which modify the oscillations of the great mass of the ocean.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of ocean tides (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "Somerville's tidal discussion identifies a difficulty that appears after the main astronomical cause of tides has been understood. The real oceans have complex boundaries, uneven depths, land masses separating them, and forms of motion already present in the water. As a result they do not behave like an idealized ocean of regular extent covering the whole of Earth. A gravitational theory of tide-generating forces is therefore not sufficient, by itself, to predict exactly when and by how much the water will rise everywhere. Local geographical conditions shape the response. Somerville notes the value of observations for particular ports even alongside a general physical account. Contemporary tidal science uses extensive data and numerical models that can represent much more of this complexity than was possible in the early nineteenth century. The distinction she makes still matters: the cause of the force and the behavior of the system responding to that force are separate questions. To understand an actual result in a particular location, a theory must account for the characteristics of that responding system.",
+    "keywords": [
+      "tides",
+      "coasts",
+      "oceans",
+      "geography",
+      "models"
+    ],
+    "bridgePrompt": "Which local conditions could make the same general influence produce different behavior in different places?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does an ideal ocean model fail to describe all actual tides?",
+      "options": [
+        "The model leaves out the influence of the Sun on tides.",
+        "The model assumes tidal water has a different density from seawater.",
+        "Real coastlines and varied ocean depths modify how the water responds."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "preliminary-dissertation-mechanisms-heavens-025",
+    "book": "Preliminary Dissertation on the Mechanisms of the Heavens",
+    "author": "Mary Somerville",
+    "category": "Science",
+    "headline": "Other suns might have planets too",
+    "insight": "Somerville observes that distant stars shine by their own light and reasons by analogy with our Sun that other stars might have planets revolving around them. She acknowledges elsewhere in the paragraph that direct proof was lacking. Exoplanets are now known to exist, but that later evidence was unavailable to her.",
+    "takeaway": "Separate the grounds for a plausible astronomical hypothesis from the evidence that later establishes it.",
+    "sourceQuote": "So numerous are the objects which meet our view in the heavens, that we cannot imagine a part of space where some light would not strike the eye: but as the fixed stars would not be visible at such distances, if they did not shine by their own light, it is reasonable to infer that they are suns; and if so, they are in all probability attended by systems of opaque bodies, revolving about them as the planets do about ours.",
+    "sourceCitation": "A Preliminary Dissertation on the Mechanisms of the Heavens, discussion of possible planetary systems around stars (1832; Project Gutenberg #67386)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67386/pg67386-images.html",
+    "deepDive": "In the closing sections of the dissertation Somerville considers a problem beyond the familiar planets of our solar system. The stars appeared to astronomers as luminous bodies whose distances were so great that much about them was inaccessible to the instruments of the day. The realization that the Sun is itself a star made our own planetary system a possible source of analogies for investigating other stars. Somerville considers it likely that other stars might be attended by opaque orbiting bodies, much as the Sun is accompanied by planets. In the following sentence she specifically acknowledges the absence of proof for such planets. In modern astronomy thousands of planets around stars other than the Sun have been identified through various methods. Their discovery provides evidence for a widespread class of systems that nineteenth-century readers could only conjecture about. It does not show that every star has planets of the same kinds or arrangement as those in the solar system. This historical passage preserves both an expansive inference by analogy and the distinction between that inference and a confirmed finding.",
+    "keywords": [
+      "exoplanets",
+      "stars",
+      "astronomy",
+      "hypotheses",
+      "discovery"
+    ],
+    "bridgePrompt": "When does an analogy provide a promising research question rather than an established answer?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How does Somerville regard the idea of planets around other stars?",
+      "options": [
+        "As a plausible inference for which proof was not yet available.",
+        "As an established conclusion drawn from the Sun’s planetary system.",
+        "As an idea possible only for stars resembling the Sun exactly."
+      ],
+      "answerIndex": 0
+    }
+  }
+]
