@@ -2,17 +2,18 @@ import { isSensitive } from '../../app/src/matcher/match.ts';
 import { MAX_AGE, type FeedStory } from './feeds.ts';
 
 /**
- * Two steps decide a match. `closeness` finds pairs that may fit, and the judge reads those pairs. The final
- * score adds a little for its yes and takes a little away for its no. The limits come from reading pairs
- * from ten weeks of stories; see README.md.
+ * Two steps decide a match. `closeness` finds pairs that may fit, and the judge reads each of them and says
+ * how likely it is that they belong together. The limits come from reading pairs from ten weeks of stories; see README.md.
  */
-export const CLOSE_ENOUGH = 0.4;
-const WORTH_JUDGING = 0.36;
-const JUDGED_PER_CARD = 2;
-const WEIGHT = 0.01;
-/** A pair the judge had no time for counts as a mild no, so it must be closer. */
-const NOT_JUDGED = -3;
+const WORTH_JUDGING = 0.3;
+const JUDGED_PER_CARD = 3;
+/** The judge is strict: many pairs it calls unlikely are fine, but hardly any below this. */
+export const FITS = 0.1;
+/** A story is left out when the judge is at least this sure it is about party politics or suffering. */
+export const LEAVE_OUT = 0.35;
 const PER_CARD = 3;
+/** Ideas one story can stand beside, so that readers don't keep meeting the same one. */
+const PER_STORY = 5;
 
 export type Published = {
   schemaVersion: 1;
@@ -20,7 +21,7 @@ export type Published = {
   stories: { id: string; title: string; source: string; url: string; date: string }[];
   /** Story ids by card id, best first. */
   matches: Record<string, string[]>;
-  /** The scores behind `matches`, in the same order. The app ignores them. */
+  /** How surely each of `matches` fits, from 0 to 1, in the same order. The app ignores them. */
   scores: Record<string, number[]>;
 };
 export type IdeaCard = { id: string; headline: string; insight: string; bridgePrompt: string; keywords: string[]; echoEnabled?: unknown };
@@ -73,14 +74,12 @@ export function candidates(scores: Float32Array[]): Candidate[] {
     .sort((a, b) => b.closeness - a.closeness);
 }
 
-export const finalScore = (closeness: number, verdict = NOT_JUDGED) => closeness + WEIGHT * verdict;
-
 /** The new list: today's pairs, plus earlier ones whose story is still recent. */
 export function publish(
   cards: IdeaCard[],
   stories: FeedStory[],
-  /** Scores by card (row) and story, 0 for pairs that were not worth judging. */
-  scores: Float32Array[],
+  /** The pairs the judge let through, and how surely each fits. */
+  accepted: { card: number; story: number; score: number }[],
   earlier: Published | null,
   never: string[] = [],
   now = Date.now(),
@@ -90,19 +89,23 @@ export function publish(
   const current = new Set(stories.map((s) => s.id));
   for (const { id, title, source, url, date } of stories) known.set(id, { id, title, source, url, date });
 
-  const used = new Set<string>();
+  const pairs = accepted.map(({ card, story, score }) => ({ card: cards[card]!, id: stories[story]!.id, score }));
+  // Today's list decides on stories still in the feeds; pairs with stories that have left them stay
+  for (const card of cards)
+    earlier?.matches[card.id]?.forEach((id, i) => {
+      if (known.has(id) && !current.has(id)) pairs.push({ card, id, score: earlier.scores[card.id]?.[i] ?? 0 });
+    });
+
   const matches: Published['matches'] = {};
   const kept: Published['scores'] = {};
-  cards.forEach((card, c) => {
-    if (card.echoEnabled !== true) return;
-    const fresh = stories.map((story, s) => ({ id: story.id, score: scores[c]![s]! }));
-    // A story still in the feeds is judged again; one that has left them keeps its earlier score
-    const old = (earlier?.matches[card.id] ?? []).map((id, i) => ({ id, score: earlier!.scores[card.id]?.[i] ?? 0 })).filter(({ id }) => known.has(id) && !current.has(id));
-    const best = [...fresh, ...old].filter(({ score }) => score >= CLOSE_ENOUGH).sort((a, b) => b.score - a.score).slice(0, PER_CARD);
-    if (!best.length) return;
-    best.forEach(({ id }) => used.add(id));
-    matches[card.id] = best.map(({ id }) => id);
-    kept[card.id] = best.map(({ score }) => Math.round(score * 1000) / 1000);
-  });
+  const used = new Map<string, number>();
+  // The surest pairs choose first
+  for (const { card, id, score } of pairs.sort((a, b) => b.score - a.score)) {
+    const times = used.get(id) ?? 0;
+    if (card.echoEnabled !== true || times === PER_STORY || matches[card.id]?.length === PER_CARD) continue;
+    used.set(id, times + 1);
+    (matches[card.id] ??= []).push(id);
+    (kept[card.id] ??= []).push(Math.round(score * 1000) / 1000);
+  }
   return { schemaVersion: 1, updatedAt: new Date(now).toISOString(), stories: [...known.values()].filter(({ id }) => used.has(id)), matches, scores: kept };
 }

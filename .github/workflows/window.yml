@@ -5,24 +5,28 @@ on:
     - cron: '17 */6 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
-concurrency: window
+concurrency: window-${{ github.ref }}
 
 jobs:
-  publish:
+  # Runs other people's packages, so it may only read
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 240
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - uses: actions/cache@v4
         with:
-          path: tools/window/model
-          key: all-MiniLM-L6-v2+gemma-4-E4B-Q4_K_M
+          path: tools/window/model/onnx
+          key: all-MiniLM-L6-v2
       - run: npm ci && npm test && ./get-model.sh
         working-directory: tools/window
         env:
@@ -32,10 +36,30 @@ jobs:
           mkdir "$RUNNER_TEMP/window"
           if git fetch --depth 1 origin window; then git archive FETCH_HEAD | tar x -C "$RUNNER_TEMP/window"; fi
           node tools/window/build.ts "$RUNNER_TEMP/window"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: window
+          path: ${{ runner.temp }}/window/*.json
+          if-no-files-found: error
+
+  # A run started by hand on another branch only tries things out: its result is on the run's page
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: window
+          path: ${{ runner.temp }}/window
       - name: Publish to the window branch, as its only commit
         run: |
           git switch --orphan publish
-          cp "$RUNNER_TEMP"/window/*.json .
+          cp "$RUNNER_TEMP"/window/window.json "$RUNNER_TEMP"/window/verdicts.json .
           git add window.json verdicts.json
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Today's window"
           git push --force origin publish:window

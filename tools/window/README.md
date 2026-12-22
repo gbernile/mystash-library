@@ -4,23 +4,31 @@ Pairs today's news with ideas by meaning and publishes the result as one small f
 `.github/workflows/window.yml` runs it four times a day; the app only downloads the file.
 
 ```bash
-npm ci && ./get-model.sh   # the two language models, about 5 GB (Apache 2.0)
+npm ci && ./get-model.sh   # the small model that finds pairs (Apache 2.0)
 npm test
-npm run build              # writes window.json and verdicts.json here; the first run takes about 20 minutes
+npm run build              # writes window.json and verdicts.json here; a first run fetches the judge (11 GB) and takes hours
 ```
 
 1. Reads the feeds in `feeds.ts`: sections of BBC News, The Conversation, NPR and Smithsonian Magazine, plus eight magazines. No health or politics sections.
 2. Drops stories with sensitive words (`app/src/matcher/match.ts`, plus `neverMatch` in `catalog.json`).
 3. Finds pairs that may fit: compares each story with every idea in `catalog.json` whose `echoEnabled` is exactly `true`
-   (all-MiniLM-L6-v2), and takes up to two stories per idea.
-4. Reads each of those pairs with a small language model (Gemma 4 E4B, running inside the job: no account, key or cost) that
-   says whether they truly belong together. `verdicts.json` remembers the answers, so later runs only read new pairs.
-5. Keeps the pairs that score at least `CLOSE_ENOUGH` (`pair.ts`). Pairs from earlier runs stay for 14 days.
+   (all-MiniLM-L6-v2), and takes up to three stories per idea.
+4. A larger language model, the judge, reads each of those pairs and says how likely it is that they belong together
+   (Gemma 4 26B A4B, Apache 2.0, running inside the job: no account, key or cost). Pairs of at least `FITS` (`pair.ts`) stay.
+5. The judge also reads each story that would be shown, and leaves out party politics and suffering that the word list missed.
+6. One story stands beside five ideas at most, and an idea has three stories at most. Pairs from earlier runs stay for 14 days.
 
-Measured on 24 November to 8 December 2026 (149 books, 397 stories): the judge raised ideas with a story from 94 to 176 and
-the share of pairs that made sense from 77% to 83%, by Claude's reading, without knowing which method chose each pair.
+The judge needs a machine with 16 GB of memory. `verdicts.json` remembers its answers, so later runs only read new pairs.
+A run reads for three hours at most, the most promising pairs first, and leaves the rest to the next one. Change `JUDGE` in
+`build.ts` along with the model or its instructions, so that everything is read again.
+
+Measured on 13 to 27 October 2026, a fortnight not used for choosing any setting, with a third of the ideas and by Claude's
+reading, without knowing which method chose each pair: against the earlier, smaller judge, the share of loose pairs fell from
+26% to 12%, and ideas with a story rose from 52 to 57. Of 13 headlines about party politics in a test set of 377 the judge left
+out all 13, and with them 9 harmless ones. `FITS` = 0.5 instead of 0.1 would leave 5% loose pairs and 48 ideas.
 
 Only titles, sources, links and dates are published, never a story's text. When the file is more than three days old the app
 closes the window. GitHub pauses scheduled jobs in a repository with no activity for 60 days; the Actions page turns them back on.
 
-To judge a change, read the pairs: `scores` in `window.json` lists how close each one is.
+To judge a change, read the pairs: `scores` in `window.json` lists how surely each one fits.
+To try a change on GitHub without publishing, start "Window news" by hand on your branch; the result is attached to the run.
