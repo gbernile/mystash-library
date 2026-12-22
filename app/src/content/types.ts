@@ -45,8 +45,6 @@ export type Catalog = {
   feeds?: { source: string; url: string }[];
   /** Extra words that keep a story out of the window, on top of the app's own list. */
   neverMatch?: string[];
-  /** Newer model names for the guide, by provider, for when an old one is retired. */
-  models?: Record<string, string>;
 };
 
 export type Artwork = {

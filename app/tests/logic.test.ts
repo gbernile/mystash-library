@@ -5,7 +5,8 @@ import { test } from 'node:test';
 import { bestVoice, scriptFor, sentences } from '../src/audio/script.ts';
 import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score } from '../src/matcher/match.ts';
-import { explain, modelFor, PROVIDER_IDS, PROVIDERS } from '../src/guide/providers.ts';
+import type { Book, Card } from '../src/content/types.ts';
+import { messageFor } from '../src/guide/question.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
 import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
@@ -113,33 +114,16 @@ test('the audio guide picks an English voice, and only when one stands out', () 
   assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US')]), undefined);
 });
 
-test('each AI service gets its key in a header, never in the address, and its answer is read', () => {
-  const question = { system: 'S', turns: [{ role: 'user' as const, text: 'Q' }] };
-  const replies = {
-    gemini: { candidates: [{ content: { parts: [{ text: 'hidden', thought: true }, { text: 'Hello' }] } }] },
-    openai: { output: [{ type: 'reasoning' }, { type: 'message', content: [{ type: 'output_text', text: 'Hello' }] }] },
-    anthropic: { stop_reason: 'end_turn', content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: 'Hello' }] },
-  };
-  for (const id of PROVIDER_IDS) {
-    const { url, headers, body } = PROVIDERS[id].request('SECRET', modelFor(id), question);
-    assert.ok(url.startsWith('https://') && !url.includes('SECRET') && !JSON.stringify(body).includes('SECRET'), id);
-    assert.ok(JSON.stringify(headers).includes('SECRET'), id);
-    assert.equal(PROVIDERS[id].read(replies[id]), 'Hello', id);
-    assert.equal(PROVIDERS[id].read({}), '', id);
-  }
-  assert.equal(PROVIDERS.anthropic.read({ stop_reason: 'refusal', content: [{ type: 'text', text: 'x' }] }), '');
-});
-
-test('the catalogue can name a newer AI model, but nothing else', () => {
-  assert.equal(modelFor('gemini', { gemini: 'gemini-5-flash' }), 'gemini-5-flash');
-  for (const bad of ['../../other', 'a b', '', 7, null]) assert.equal(modelFor('gemini', { gemini: bad }), PROVIDERS.gemini.model);
-});
-
-test('AI errors say what to do', () => {
-  assert.match(explain(400, '{"error":{"message":"API key not valid. Please pass a valid API key."}}'), /key wasn’t accepted/);
-  assert.match(explain(400, '{"error":{"message":"Your credit balance is too low"}}'), /no credit/);
-  assert.match(explain(429, '{"error":{"code":"insufficient_quota"}}'), /no credit/);
-  assert.match(explain(429, ''), /limit/);
+test('a question for an AI app carries the idea, its original words and the story', () => {
+  const idea = { headline: 'H1', insight: 'I1', takeaway: 'T1', sourceQuote: 'Q1', sourceCitation: 'C1' } as Card;
+  const book = { title: 'Walden', author: 'Thoreau' } as Book;
+  const plain = messageFor(' Why? ', { card: idea, book });
+  assert.ok(plain.startsWith('Why?\n\n'));
+  for (const part of ['Walden', 'Thoreau', 'H1', 'I1', 'T1', '“Q1”', 'C1']) assert.ok(plain.includes(part), part);
+  assert.ok(!/news|undefined/.test(plain));
+  const real = messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'BBC', url: 'https://example.com/1' } });
+  for (const part of ['in the news today', 'S1', 'BBC', 'https://example.com/1']) assert.ok(real.includes(part), part);
+  assert.match(messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'Test', sample: true } }), /An invented news story/);
 });
 
 const catalog = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));
@@ -194,7 +178,9 @@ test('web addresses lead back to the same place', () => {
     { name: 'Idea', params: { id: 'walden-001', walk: 'today' } },
     { name: 'Window', params: { id: 'art-of-war-012' } },
     { name: 'Listen', params: { id: 'walden-001', walk: 'today' } },
-    { name: 'Guide', params: undefined },
+    { name: 'Read', params: { bookId: 'walden' } },
+    { name: 'Read', params: { bookId: 'walden', card: 'walden-001' } },
+    { name: 'Contents', params: { bookId: 'walden' } },
     { name: 'Plan', params: undefined },
     { name: 'Reception', params: undefined },
     { name: 'Topics', params: undefined },

@@ -22,7 +22,6 @@ export type Routes = {
   Desk: undefined;
   Book: undefined;
   About: undefined;
-  Guide: undefined;
   Closing: undefined;
   Quiz: undefined;
 };

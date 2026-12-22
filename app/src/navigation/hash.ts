@@ -12,7 +12,6 @@ const PLAIN = {
   desk: 'Desk',
   visitors: 'Book',
   about: 'About',
-  guide: 'Guide',
   closing: 'Closing',
   quiz: 'Quiz',
 } as const;

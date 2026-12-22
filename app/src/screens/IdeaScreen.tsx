@@ -10,14 +10,13 @@ import { scheduleOnRN } from 'react-native-worklets';
 
 import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
-import { AskAboutIdea } from '../components/AskGuide';
+import { AskGuide } from '../components/AskGuide';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { useWalk } from '../content/useWalk';
-import { useGuide } from '../guide/GuideProvider';
 import { thud, tick } from '../haptics';
 import { useNav, type Routes, type Walk } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
@@ -61,7 +60,6 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const insets = useSafeAreaInsets();
   const { width, height } = useStage();
   const { markRead, toggleKept, kept } = useProgress();
-  const guide = useGuide();
   const { features } = useLibrary();
   const isKept = kept.some((k) => k.id === card.id);
   const hasPrevious = at > 0;
@@ -134,9 +132,9 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
                   <Go label="Read the original" onPress={() => Linking.openURL(card.sourceUrl!)} />
                 ) : null}
               </Fold>
-              {guide.open && (
+              {features.guide && (
                 <Fold title="Ask the guide">
-                  <AskAboutIdea card={card} book={book} />
+                  <AskGuide card={card} book={book} />
                 </Fold>
               )}
               {card.quiz && (
