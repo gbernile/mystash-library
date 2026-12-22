@@ -9,7 +9,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 ## 1. Approved decisions
 
 ### Content & schema
-- **Schema v3** on every card: `id, book, author, category, headline, insight, takeaway, sourceQuote, sourceCitation, sourceUrl, deepDive, keywords, bridgePrompt, echoEnabled, quiz`. Catalog entries carry `bookUrl`. `catalog.json` uses `schemaVersion: 3`.
+- **Schema v3** on every card: `id, book, author, category, headline, insight, takeaway, sourceQuote, sourceCitation, sourceUrl, deepDive, keywords, bridgePrompt, echoEnabled, quiz`. Catalog entries carry `bookUrl`. History books also carry `section`: `The great histories` or `Lives` (order set in the catalog's `sections`). `catalog.json` uses `schemaVersion: 3`.
 - **Verbatim quotes only**, copied from the named public-domain translation (Standard Ebooks preferred, otherwise Project Gutenberg). Keep Gutenberg credit/license wording wherever Gutenberg files are used.
 - **Source texts:** every deck's source text is stored in `books/` with its source and license (rules in `books/README.md`). New decks and their texts are committed together.
 - **Headlines:** 3–8 words (10 at most), sentence case, plain and concrete, one clear idea that makes someone want to tap. True to the card, neutral on politics and religion, no clickbait, no final full stop, no duplicates across the library.
@@ -19,6 +19,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 - **Keywords:** lowercase; mostly single words; short phrases up to 3 words allowed when a concept needs it. Avoid tragedy-adjacent terms. Prefer specific over generic words.
 - **bridgePrompts:** evergreen, neutral, never take political sides.
 - **Ideological balance:** no one-sided shelf. Capitalist classics are paired with counterweights (e.g. Smith ↔ Marx), same for politics and religion. Cards present ideas fairly without endorsing them.
+- **History balance:** the room must not be mostly memoirs. In Wave 3, at least 12 of the 18 History books are broad histories of peoples, periods or events; at most 6 are memoirs, diaries or biographies.
 - **Deck size:** new decks 25–30 cards. Finished decks ship **in full**; `cardCount` = full deck size. No starter/launch subsets.
 
 ### Live World Echo
@@ -46,7 +47,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
 | Next for `[GPT]` | Wave 2, on hold until Genni's go-ahead |
-| Expo app | Not started — begins after Claude usage reset |
+| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 84 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
 ---

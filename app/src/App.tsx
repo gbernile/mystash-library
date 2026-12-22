@@ -1,0 +1,97 @@
+import { HomemadeApple_400Regular } from '@expo-google-fonts/homemade-apple/400Regular';
+import { LibreCaslonCondensed_400Regular } from '@expo-google-fonts/libre-caslon-condensed/400Regular';
+import { LibreCaslonText_400Regular } from '@expo-google-fonts/libre-caslon-text/400Regular';
+import { LibreCaslonText_400Regular_Italic } from '@expo-google-fonts/libre-caslon-text/400Regular_Italic';
+import { DarkTheme, NavigationContainer } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { useFonts } from 'expo-font';
+import * as SplashScreen from 'expo-splash-screen';
+import { StatusBar } from 'expo-status-bar';
+import { useEffect, useMemo } from 'react';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+
+import { LibraryProvider } from './content/LibraryProvider';
+import { navigationRef, type Routes } from './navigation/routes';
+import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
+import { ProgressProvider, useProgress } from './progress/ProgressProvider';
+import { ROOM_NAMES } from './rooms';
+import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
+import { IdeaScreen } from './screens/IdeaScreen';
+import { IdeasScreen, WorksScreen } from './screens/Lists';
+import { PlanScreen } from './screens/PlanScreen';
+import { ReceptionScreen } from './screens/Reception';
+import { CollectionScreen, RoomScreen, TopicsScreen } from './screens/Rooms';
+import { ClosingScreen, EntranceScreen } from './screens/Scenes';
+import { WindowScreen } from './screens/WindowScreen';
+import { StoriesProvider } from './sources/StoriesProvider';
+import { colors } from './theme';
+
+SplashScreen.preventAutoHideAsync();
+
+const Stack = createNativeStackNavigator<Routes>();
+const theme = { ...DarkTheme, colors: { ...DarkTheme.colors, background: colors.night } };
+
+export default function App() {
+  return (
+    <GestureHandlerRootView style={{ flex: 1, backgroundColor: colors.night }}>
+      <SafeAreaProvider>
+        <ProgressProvider>
+          <LibraryProvider>
+            <StoriesProvider>
+              <Museum />
+            </StoriesProvider>
+          </LibraryProvider>
+        </ProgressProvider>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
+  );
+}
+
+function Museum() {
+  const [fontsLoaded, fontError] = useFonts({
+    HomemadeApple_400Regular,
+    LibreCaslonCondensed_400Regular,
+    LibreCaslonText_400Regular,
+    LibreCaslonText_400Regular_Italic,
+  });
+  const { ready } = useProgress();
+  const open = ready && (fontsLoaded || !!fontError);
+  const start = useMemo(() => initialState(ROOM_NAMES), []);
+  const onStateChange = useBrowserHistory(ROOM_NAMES);
+
+  useEffect(() => {
+    if (open) SplashScreen.hideAsync();
+  }, [open]);
+
+  if (!open) return null;
+  return (
+    <NavigationContainer
+      ref={navigationRef}
+      theme={theme}
+      initialState={start}
+      onReady={onStateChange}
+      onStateChange={onStateChange}
+      documentTitle={{ formatter: () => 'The Museum of Human Ideas' }}
+    >
+      <StatusBar style="light" />
+      <Stack.Navigator screenOptions={{ headerShown: false, animation: 'fade', contentStyle: { backgroundColor: colors.night } }}>
+        <Stack.Screen name="Entrance" component={EntranceScreen} />
+        <Stack.Screen name="Reception" component={ReceptionScreen} />
+        <Stack.Screen name="Topics" component={TopicsScreen} />
+        <Stack.Screen name="Plan" component={PlanScreen} />
+        <Stack.Screen name="Room" component={RoomScreen} />
+        <Stack.Screen name="Works" component={WorksScreen} />
+        <Stack.Screen name="Ideas" component={IdeasScreen} />
+        <Stack.Screen name="Idea" component={IdeaScreen} />
+        <Stack.Screen name="Window" component={WindowScreen} />
+        <Stack.Screen name="Collection" component={CollectionScreen} />
+        <Stack.Screen name="Desk" component={DeskScreen} />
+        <Stack.Screen name="Book" component={BookScreen} />
+        <Stack.Screen name="About" component={AboutScreen} />
+        <Stack.Screen name="Closing" component={ClosingScreen} />
+        <Stack.Screen name="Quiz" component={QuizScreen} />
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
+}
