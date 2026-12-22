@@ -11,6 +11,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
 import { AskGuide } from '../components/AskGuide';
+import { Deeper, Idea } from '../components/CardText';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
@@ -61,6 +62,9 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const { width, height } = useStage();
   const { markRead, toggleKept, kept } = useProgress();
   const { features } = useLibrary();
+  const { line, speaking, goDeeper } = useNarrator();
+  const [deeper, setDeeper] = useState(false);
+  const lineAt = line?.id === card.id ? line.at : undefined;
   const isKept = kept.some((k) => k.id === card.id);
   const hasPrevious = at > 0;
   const hasNext = at < count - 1 || walk === 'today';
@@ -113,19 +117,18 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
               </Small>
               <Small style={{ color: colors.amber }}>{where}</Small>
             </Pressable>
-            <Listen card={card} book={book} walk={walk} />
-            <Body>{card.insight}</Body>
-            <Body style={styles.takeaway}>{card.takeaway}</Body>
+            <Listen card={card} book={book} walk={walk} deeper={deeper} />
+            <Idea card={card} at={lineAt} />
             <WindowPane card={card} />
             <View>
-              <Fold title="Go deeper">
-                <Body style={{ fontFamily: fonts.italic }}>“{card.sourceQuote}”</Body>
-                <Small>{card.sourceCitation}</Small>
-                {card.deepDive.split(/\n+/).map((text, i) => (
-                  <Body key={i} delta={-0.5}>
-                    {text}
-                  </Body>
-                ))}
+              <Fold
+                title="Go deeper"
+                onToggle={(open) => {
+                  setDeeper(open);
+                  if (speaking === card.id) goDeeper(open);
+                }}
+              >
+                <Deeper card={card} at={lineAt} />
                 {features.fullText && book.fullText ? (
                   <Go label="Read it in the book" onPress={() => nav.navigate('Read', { bookId: book.id, card: card.id })} />
                 ) : card.sourceUrl?.startsWith('https://') ? (
@@ -188,8 +191,8 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   );
 }
 
-/** Reads this idea aloud, or hands over to the audio guide for the whole list. */
-function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
+/** Reads this idea aloud, with "Go deeper" if that is open, or hands over to the audio guide for the whole list. */
+function Listen({ card, book, walk, deeper }: { card: Card; book: Book; walk: Walk; deeper: boolean }) {
   const nav = useNav();
   const { settings } = useProgress();
   const { speaking, silent, play, pause, changeSpeed } = useNarrator();
@@ -208,7 +211,7 @@ function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
   const toggle = () => {
     mine.current = !on;
     if (on) pause();
-    else play(card, book);
+    else play(card, book, deeper);
   };
   const handsFree = () => {
     mine.current = false;
@@ -223,7 +226,7 @@ function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
           <Text style={[styles.listenText, { color: colors.amber }]}>{on ? 'Pause' : 'Listen'}</Text>
         </Pressable>
         <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} style={styles.listenButton}>
-          <Text style={styles.listenText}>{settings.speed === 1 ? '1x' : '1.25x'}</Text>
+          <Text style={styles.listenText}>{settings.speed}x</Text>
         </Pressable>
         <Pressable accessibilityRole="button" onPress={handsFree} style={styles.listenButton}>
           <Text style={styles.listenText}>Hands-free</Text>
@@ -260,11 +263,15 @@ function WindowPane({ card }: { card: Card }) {
   );
 }
 
-function Fold({ title, children }: { title: string; children: ReactNode }) {
+function Fold({ title, onToggle, children }: { title: string; onToggle?: (open: boolean) => void; children: ReactNode }) {
   const [open, setOpen] = useState(false);
+  const toggle = () => {
+    setOpen(!open);
+    onToggle?.(!open);
+  };
   return (
     <View style={styles.fold}>
-      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={() => setOpen(!open)} style={styles.foldHead}>
+      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={toggle} style={styles.foldHead}>
         <Body>{title}</Body>
         <View style={open && { transform: [{ rotate: '90deg' }] }}>
           <Icon name="next" size={22} />
@@ -286,7 +293,6 @@ const styles = StyleSheet.create({
   listen: { flexDirection: 'row', justifyContent: 'space-between', borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   listenButton: { minHeight: 48, minWidth: 48, flexDirection: 'row', alignItems: 'center', gap: 10 },
   listenText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.ivory },
-  takeaway: { fontFamily: fonts.italic, color: colors.amber },
   pane: { flexDirection: 'row', gap: 18, alignItems: 'center', marginTop: 10 },
   glass: { width: 112, height: 148 },
   dark: { position: 'absolute', backgroundColor: 'rgba(8,5,4,0.84)' },

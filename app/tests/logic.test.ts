@@ -3,7 +3,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
-import { bestVoice, scriptFor, sentences } from '../src/audio/script.ts';
+import { bestVoice, partsOf, placeOf, scriptFor, sentences } from '../src/audio/script.ts';
+import { nextSpeed, rateFor } from '../src/audio/speed.ts';
 import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
@@ -92,19 +93,55 @@ test('a damaged or old list closes the window, and unsafe links are dropped', ()
 });
 
 test('the audio guide reads a card in sentences and leaves nothing out', () => {
-  const said = scriptFor(
-    { headline: 'Trust takes time', insight: 'J. S. Mill disagreed. “Why?” he asked. Dr. Bain knew.', takeaway: 'Wait a day.' },
-    { author: 'John Stuart Mill', shortTitle: 'On Liberty' },
-  );
-  assert.deepEqual(said, ['Trust takes time.', 'John Stuart Mill, On Liberty.', 'J. S. Mill disagreed.', '“Why?” he asked.', 'Dr. Bain knew.', 'Wait a day.']);
+  const card = {
+    headline: 'Trust takes time',
+    insight: 'J. S. Mill disagreed. “Why?” he asked. Dr. Bain knew.',
+    takeaway: 'Wait a day.',
+    sourceQuote: 'Be patient. Be kind.',
+    deepDive: 'First part.\n\nSecond part. The end.',
+  };
+  const book = { author: 'John Stuart Mill', shortTitle: 'On Liberty' };
+  const short = ['Trust takes time.', 'John Stuart Mill, On Liberty.', 'J. S. Mill disagreed.', '“Why?” he asked.', 'Dr. Bain knew.', 'Wait a day.'];
+  assert.deepEqual(scriptFor(card, book, false), short);
+  assert.deepEqual(scriptFor(card, book, true), [...short, 'From the book: “Be patient.', 'Be kind.”', 'First part.', 'Second part.', 'The end.']);
   const text = 'One thing. Another, at 3.5 percent! Is that all? Yes.';
   assert.equal(sentences(text).join(' '), text);
+
+  // The card on screen marks the same line that the voice is at
+  const said = scriptFor(card, book, true);
+  const lines = partsOf(card).flatMap((part) => part.lines);
+  assert.equal(lines.length + 2, said.length);
+  for (const line of lines) assert.ok(said[line.at]?.endsWith(line.text));
+  assert.equal(placeOf(card, 0), null);
+  assert.deepEqual(placeOf(card, 2), { part: 'insight', share: 0 });
+  assert.deepEqual(placeOf(card, 5), { part: 'takeaway', share: 0 });
+  assert.ok(placeOf(card, 4)!.share > placeOf(card, 3)!.share);
+});
+
+test('every idea can be read aloud in short pieces, word for word', () => {
+  const words = (text: string) => text.split(/\s+/).filter(Boolean).join(' ');
+  for (const { id } of catalog.books) {
+    for (const card of JSON.parse(readFileSync(new URL(`../../decks/${id}.json`, import.meta.url), 'utf8')) as Card[]) {
+      const lines = partsOf(card).flatMap((part) => part.lines.map((line) => line.text));
+      assert.equal(lines.join(' '), words(`${card.insight} ${card.takeaway} “${card.sourceQuote}” ${card.deepDive}`), card.id);
+      assert.ok(lines.every((line) => line.length <= 260), card.id);
+    }
+  }
 });
 
 test('the audio guide picks an English voice, and only when one stands out', () => {
   const voice = (name: string, language: string, quality = 'Default') => ({ identifier: name, name, language, quality });
   assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US'), voice('Kate', 'en-GB', 'Enhanced')])?.name, 'Kate');
   assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US')]), undefined);
+});
+
+test('the speeds go round, and Windows voices really read faster', () => {
+  assert.deepEqual([1, 1.25, 1.5].map(nextSpeed), [1.25, 1.5, 1]);
+  assert.equal(rateFor(1.25, false), 1.25);
+  // What Chrome does with a rate, and what a Windows voice does with the result
+  const heard = (rate: number) => 3 ** (Math.trunc(10 * Math.log10(rate)) / 10);
+  assert.equal(heard(1.25), 1);
+  for (const speed of [1, 1.25, 1.5]) assert.ok(Math.abs(heard(rateFor(speed, true)) - speed) < 0.06, String(speed));
 });
 
 test('links from outside keep opening the museum in the same places', () => {
