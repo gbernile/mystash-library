@@ -62,6 +62,12 @@ test('only accepted pairs are published, best first, three at most, without summ
   assert.ok(!JSON.stringify(list).includes('Secret'));
 });
 
+test('a story stands beside five ideas at most, those it fits best', () => {
+  const deck = [1, 2, 3, 4, 5, 6].map((n) => idea(`x-${n}`));
+  const list = publish(deck, [story('a')], [0.3, 0.9, 0.5, 0.8, 0.2, 0.7].map((score, card) => yes(card, 0, score)), null, [], now);
+  assert.deepEqual(Object.keys(list.matches).sort(), ['x-1', 'x-2', 'x-3', 'x-4', 'x-6']);
+});
+
 test('earlier pairs stay for two weeks, unless their story or idea is no longer welcome', () => {
   const cards = [idea('x-1')];
   const first = publish(cards, [story('a')], [yes(0, 0, 0.5)], null, [], now);

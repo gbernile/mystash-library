@@ -12,6 +12,8 @@ export const FITS = 0.1;
 /** A story is left out when the judge is at least this sure it is about party politics or suffering. */
 export const LEAVE_OUT = 0.35;
 const PER_CARD = 3;
+/** Ideas one story can stand beside, so that readers don't keep meeting the same one. */
+const PER_STORY = 5;
 
 export type Published = {
   schemaVersion: 1;
@@ -87,20 +89,23 @@ export function publish(
   const current = new Set(stories.map((s) => s.id));
   for (const { id, title, source, url, date } of stories) known.set(id, { id, title, source, url, date });
 
-  const used = new Set<string>();
-  const fresh = Map.groupBy(accepted, ({ card }) => card);
+  const pairs = accepted.map(({ card, story, score }) => ({ card: cards[card]!, id: stories[story]!.id, score }));
+  // Today's list decides on stories still in the feeds; pairs with stories that have left them stay
+  for (const card of cards)
+    earlier?.matches[card.id]?.forEach((id, i) => {
+      if (known.has(id) && !current.has(id)) pairs.push({ card, id, score: earlier.scores[card.id]?.[i] ?? 0 });
+    });
+
   const matches: Published['matches'] = {};
   const kept: Published['scores'] = {};
-  cards.forEach((card, c) => {
-    if (card.echoEnabled !== true) return;
-    const today = (fresh.get(c) ?? []).map(({ story, score }) => ({ id: stories[story]!.id, score }));
-    // Today's list decides on stories still in the feeds; pairs with stories that have left them stay
-    const old = (earlier?.matches[card.id] ?? []).map((id, i) => ({ id, score: earlier!.scores[card.id]?.[i] ?? 0 })).filter(({ id }) => known.has(id) && !current.has(id));
-    const best = [...today, ...old].sort((a, b) => b.score - a.score).slice(0, PER_CARD);
-    if (!best.length) return;
-    best.forEach(({ id }) => used.add(id));
-    matches[card.id] = best.map(({ id }) => id);
-    kept[card.id] = best.map(({ score }) => Math.round(score * 1000) / 1000);
-  });
+  const used = new Map<string, number>();
+  // The surest pairs choose first
+  for (const { card, id, score } of pairs.sort((a, b) => b.score - a.score)) {
+    const times = used.get(id) ?? 0;
+    if (card.echoEnabled !== true || times === PER_STORY || matches[card.id]?.length === PER_CARD) continue;
+    used.set(id, times + 1);
+    (matches[card.id] ??= []).push(id);
+    (kept[card.id] ??= []).push(Math.round(score * 1000) / 1000);
+  }
   return { schemaVersion: 1, updatedAt: new Date(now).toISOString(), stories: [...known.values()].filter(({ id }) => used.has(id)), matches, scores: kept };
 }
