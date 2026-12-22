@@ -9,6 +9,8 @@ Lets a reader's own AI (Claude, ChatGPT and others that accept MCP servers) use 
 | `plan_visit` | A shortlist on a theme, each by a different author, for the AI to choose stops from |
 | `list_books` | The rooms, their parts and their books |
 
+It also has a ready-made prompt, `ideas_in_the_news`, which asks the reader's AI to pair ideas with this week's news. The AI searches the web itself; the plugin has no news. Ideas whose `echoEnabled` isn't `true` are marked `keep_from_news`.
+
 ```bash
 npm install
 npm test             # against the real collection

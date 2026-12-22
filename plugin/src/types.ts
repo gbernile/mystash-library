@@ -3,7 +3,7 @@ export type Room = { name: string; sections: string[] };
 export type Book = { id: string; title: string; author: string; room: string; section?: string };
 
 /** What a search needs to know about an idea. The rest is in its deck. */
-export type Entry = { id: string; headline: string; takeaway: string; book: number };
+export type Entry = { id: string; headline: string; takeaway: string; book: number; /** Too grave to pair with the news */ noNews?: true };
 
 /** Built from catalog.json and decks/ by scripts/build.mjs. */
 export type Library = {

@@ -6,7 +6,7 @@ import { bestVoice, scriptFor, sentences } from '../src/audio/script.ts';
 import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
-import { messageFor } from '../src/guide/question.ts';
+import { messageFor, NEWS_OPENER } from '../src/guide/question.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
 import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
@@ -125,6 +125,12 @@ test('a question for an AI app carries the idea, its original words and the stor
   const real = messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'BBC', url: 'https://example.com/1' } });
   for (const part of ['in the news today', 'S1', 'BBC', 'https://example.com/1']) assert.ok(real.includes(part), part);
   assert.match(messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'Test', sample: true } }), /An invented news story/);
+
+  // Looking for a story leaves the one in view out, and asks for a real one
+  const search = messageFor(NEWS_OPENER, { card: idea, book, story: { title: 'S1', source: 'BBC' } });
+  assert.match(search, /Search the web for a real story/);
+  assert.match(search, /don’t invent a story/);
+  assert.ok(!search.includes('S1') && !real.includes('Search the web'));
 });
 
 const catalog = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));

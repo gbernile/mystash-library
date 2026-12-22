@@ -236,12 +236,15 @@ function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
 
 function WindowPane({ card }: { card: Card }) {
   const nav = useNav();
+  const { features } = useLibrary();
   const { ready, windowFor } = useStories();
   const view = windowFor(card);
   if (view.state === 'off' || !ready) return null;
   const open = view.state === 'open';
+  // A dark window still leads somewhere: the reader's own AI can look further
+  const leads = open || features.guide;
   return (
-    <Pressable accessibilityRole={open ? 'button' : undefined} disabled={!open} onPress={() => nav.navigate('Window', { id: card.id })} style={styles.pane}>
+    <Pressable accessibilityRole={leads ? 'button' : undefined} disabled={!leads} onPress={() => nav.navigate('Window', { id: card.id })} style={styles.pane}>
       <View>
         <Image source={require('../../assets/museum/window.jpg')} contentFit="cover" style={styles.glass} />
         {!open && <View style={[styles.glass, styles.dark]} />}
@@ -251,6 +254,7 @@ function WindowPane({ card }: { card: Card }) {
         <Small>
           {open ? 'Something in the news fits this idea.' : 'Nothing in the news truly fits this idea, so we left it that way.'}
         </Small>
+        {!open && leads && <Small style={{ color: colors.amber }}>Ask your AI to look further</Small>}
       </View>
     </Pressable>
   );
