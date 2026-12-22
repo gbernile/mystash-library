@@ -18,7 +18,7 @@ import { useOpenTour } from '../today/useOpenTour';
 
 /** Height of the picture divided by its width. Places in it are fractions of its width too. */
 const PICTURE = 2.3;
-const DOOR = { width: 0.28, top: 0.39, height: 0.86 };
+const DOOR = { width: 0.28, top: 0.43, height: 0.7 };
 const DOORS = { today: 0, topics: 0.36, hall: 0.72 };
 /** On short screens the ceiling goes first. */
 const CEILING = 0.1;
@@ -52,7 +52,7 @@ export function ReceptionScreen() {
 
   const walk = useAnimatedStyle(() => ({
     // Growing around the middle of the doorway looks like stepping up to it
-    transformOrigin: [towards.value * width, 0.95 * width, 0],
+    transformOrigin: [towards.value * width, 0.86 * width, 0],
     transform: [{ translateX: steps.value * (0.5 - towards.value) * width }, { scale: 1 + steps.value * 1.5 }],
     opacity: 1 - steps.value * 0.5,
   }));
@@ -110,7 +110,7 @@ export function ReceptionScreen() {
         <Animated.View style={[{ width, height: width * PICTURE, marginTop: -lift }, walk]}>
           <Image
             source={require('../../assets/museum/reception.jpg')}
-            accessibilityLabel="The reception of the Museum of Human Ideas, with three open doors behind the desk"
+            accessibilityLabel="The reception of the Museum of Human Ideas: a vaulted stone hall full of daylight, with three open arches behind the desk"
             style={StyleSheet.absoluteFill}
           />
           <Pressable

@@ -26,8 +26,8 @@ import { ListPage } from './Lists';
 
 const HALL = require('../../assets/museum/lecture-hall.jpg') as number;
 /** Height of the picture divided by its width, and where its screen is, as fractions of the width. */
-const PICTURE = 1.3;
-const SCREEN = { left: 0.119, top: 0.179, width: 0.762, height: 0.429 };
+const PICTURE = 1.56;
+const SCREEN = { left: 0.119, top: 0.574, width: 0.762, height: 0.429 };
 
 type Shown = Book & { talk: Talk };
 const withTalk = (book: Book | undefined): book is Shown => !!book?.talk;
@@ -104,14 +104,16 @@ export function HallScreen() {
     <Stage>
       <ScrollView {...watch} contentContainerStyle={{ paddingBottom: insets.bottom + 28 }}>
         <View style={{ height: width * PICTURE }}>
-          <Image source={HALL} accessibilityLabel="The museum’s lecture hall: rows of red seats facing a stage and a large screen" style={StyleSheet.absoluteFill} />
-          <View style={[place(width), styles.center]}>
-            <Text style={[styles.onScreen, { fontSize: width * 0.105, lineHeight: width * 0.115 }]}>Lecture hall</Text>
-            <Text style={[styles.onScreenSmall, { fontSize: width * 0.04, lineHeight: width * 0.062 }]}>Talks and debates on the ideas in this museum</Text>
+          <Image source={HALL} accessibilityLabel="The museum’s lecture hall: a vaulted stone room full of daylight, with rows of seats facing David’s The Death of Socrates on the screen" style={StyleSheet.absoluteFill} />
+          {/* On the dark wall above Socrates, like the title of a film */}
+          <View style={[place(width), { paddingTop: width * 0.022 }]}>
+            <Text style={[styles.onScreen, { fontSize: width * 0.088, lineHeight: width * 0.1 }]}>Talks & Debates</Text>
           </View>
           <LinearGradient colors={['rgba(8,5,4,0)', colors.night]} style={styles.floor} />
         </View>
         <View style={styles.words}>
+          <Title style={styles.sub}>Lecture hall</Title>
+          <Small style={{ marginBottom: 26 }}>Talks and debates on the ideas in this museum.</Small>
           <Title style={styles.sub}>Tonight’s program</Title>
           <Small style={{ marginBottom: 14 }}>
             {tonight && !talks.length ? 'Tonight’s program needs a connection. Try again when you’re online.' : 'One talk for each of today’s three books.'}
@@ -376,8 +378,7 @@ const place = (width: number) => ({
 
 const styles = StyleSheet.create({
   center: { alignItems: 'center', justifyContent: 'center' },
-  onScreen: { fontFamily: fonts.display, color: colors.ink, textAlign: 'center' },
-  onScreenSmall: { fontFamily: fonts.text, color: colors.inkSoft, textAlign: 'center' },
+  onScreen: { fontFamily: fonts.display, color: '#F6E7C9', textAlign: 'center' },
   floor: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '34%' },
   words: { marginTop: -58, paddingHorizontal: 24 },
   sub: { fontSize: 32, lineHeight: 36 },
