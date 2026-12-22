@@ -9,6 +9,7 @@ type Library = {
   byId: Map<string, Book>;
   rooms: Map<string, Book[]>;
   features: Features;
+  catalog: Catalog;
   getDeck: (bookId: string) => Promise<Card[]>;
 };
 
@@ -68,7 +69,7 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
   );
 
   const value = useMemo(
-    () => ({ books, byId, rooms, features: readFeatures(shelf.catalog), getDeck }),
+    () => ({ books, byId, rooms, features: readFeatures(shelf.catalog), catalog: shelf.catalog, getDeck }),
     [books, byId, rooms, shelf, getDeck],
   );
   return <LibraryContext value={value}>{children}</LibraryContext>;

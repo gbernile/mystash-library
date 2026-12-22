@@ -12,8 +12,8 @@ export type Saved = {
   quizzes: Record<string, boolean>;
   /** Today's three works, fixed once chosen. */
   tour: { day: string; ids: string[] } | null;
-  /** `reminder` is the hour of the daily notification, or null for none. */
-  settings: { window: boolean; largeText: boolean; reminder: number | null };
+  /** `reminder` is the hour of the daily notification, or null for none. `speed` is the audio guide's. */
+  settings: { window: boolean; largeText: boolean; reminder: number | null; speed: number };
 };
 
 const EMPTY: Saved = {
@@ -22,7 +22,7 @@ const EMPTY: Saved = {
   days: [],
   quizzes: {},
   tour: null,
-  settings: { window: true, largeText: false, reminder: null },
+  settings: { window: true, largeText: false, reminder: null, speed: 1 },
 };
 const KEY = 'mystash.progress.v1';
 
@@ -37,6 +37,7 @@ type Progress = Saved & {
   setTour: (ids: string[]) => void;
   toggleSetting: (name: 'window' | 'largeText') => void;
   setReminder: (hour: number | null) => void;
+  setSpeed: (speed: number) => void;
 };
 
 const ProgressContext = createContext<Progress | null>(null);
@@ -88,6 +89,10 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     setSaved((s) => ({ ...s, settings: { ...s.settings, reminder } }));
   }, []);
 
+  const setSpeed = useCallback((speed: number) => {
+    setSaved((s) => ({ ...s, settings: { ...s.settings, speed } }));
+  }, []);
+
   const value = useMemo(() => {
     const readPerBook = new Map<string, number>();
     for (const id of saved.read) readPerBook.set(bookIdOf(id), (readPerBook.get(bookIdOf(id)) ?? 0) + 1);
@@ -103,8 +108,9 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       setTour,
       toggleSetting,
       setReminder,
+      setSpeed,
     };
-  }, [saved, ready, markRead, toggleKept, answerQuiz, setTour, toggleSetting, setReminder]);
+  }, [saved, ready, markRead, toggleKept, answerQuiz, setTour, toggleSetting, setReminder, setSpeed]);
 
   return <ProgressContext value={value}>{children}</ProgressContext>;
 }

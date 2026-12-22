@@ -65,6 +65,11 @@ export function ReceptionScreen() {
     if (id) enter(DOORS.today, () => tour.open(id));
     else walking.current = false;
   };
+  const listen = async () => {
+    const id = await tour.find().catch(() => undefined);
+    setStuck(!id);
+    if (id) nav.navigate('Listen', { id, walk: 'today' });
+  };
   const topics = () => {
     if (walking.current) return;
     walking.current = true;
@@ -135,7 +140,8 @@ export function ReceptionScreen() {
         {stuck && <Small style={styles.stuck}>Today’s works need a connection. Try again when you’re online.</Small>}
         <View style={styles.links}>
           <Go quiet label="Floor plan" style={styles.link} onPress={() => nav.navigate('Plan')} />
-          <Go quiet label="Your collection" style={styles.link} onPress={() => nav.navigate('Collection')} />
+          <Go quiet label="Audio guide" style={styles.link} onPress={listen} />
+          <Go quiet label="Collection" style={styles.link} onPress={() => nav.navigate('Collection')} />
           <Go quiet label="Settings" style={styles.link} onPress={() => nav.navigate('Desk')} />
         </View>
       </LinearGradient>
@@ -151,8 +157,8 @@ const styles = StyleSheet.create({
   panel: { justifyContent: 'center', gap: 6 },
   panelHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   panelTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 32, color: colors.ivory },
-  footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 34, paddingHorizontal: 24 },
+  footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 34, paddingHorizontal: 20 },
   links: { flexDirection: 'row', justifyContent: 'space-between' },
-  link: { fontSize: 16.5 },
+  link: { fontSize: 15 },
   stuck: { textAlign: 'center', marginBottom: 4 },
 });

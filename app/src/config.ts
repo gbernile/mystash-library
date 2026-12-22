@@ -5,5 +5,7 @@ export const LIBRARY_BASE = process.env.EXPO_PUBLIC_LIBRARY_BASE ?? LIBRARY_ORIG
 /** Feature switches. catalog.json can override any of these with a `features` object. */
 export const DEFAULT_FEATURES = {
   window: true,
+  /** Answers from the reader's own AI account. */
+  guide: true,
 };
 export type Features = typeof DEFAULT_FEATURES;

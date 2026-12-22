@@ -36,9 +36,10 @@ export function planReminders({
   for (let i = 0; i <= DAYS_AHEAD; i++) {
     const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i, hour);
     if (at <= now || days.includes(dayKey(at))) continue;
-    const [first, second, third] = chooseBooks(books, readPerBook, dayKey(at)).map((b) => b.shortTitle);
-    if (!first || !second || !third) continue;
-    plan.push({ at, title: 'Today’s three works are up', body: `${first}, ${second} and ${third}` });
+    // The third book can still change with the day's news
+    const [first, second] = chooseBooks(books, readPerBook, dayKey(at)).map((b) => b.shortTitle);
+    if (!first || !second) continue;
+    plan.push({ at, title: 'Today’s three works are up', body: `${first}, ${second} and one more` });
   }
   return plan;
 }

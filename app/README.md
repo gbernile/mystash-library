@@ -16,15 +16,22 @@ npm run web:preview    # self-contained web build in dist/
 | Folder | What it does |
 |---|---|
 | `src/content/` | Reads `catalog.json`, `decks/` and `art/` from this repo, keeps a copy on the phone, and falls back to the bundled catalogue and ten welcome cards when offline |
-| `src/sources/` | Where news stories come from. Only invented samples for now; RSS feeds plug in as another `StorySource` |
-| `src/matcher/` | Pairs a card with a story. Opens the window only when `echoEnabled === true`, needs two keyword hits or one phrase, and skips sensitive news |
+| `src/sources/` | News stories. The phone reads public RSS and Atom feeds (`feeds.ts`) at most twice a day; browsers can't, so the web version shows invented samples |
+| `src/matcher/` | Pairs a card with a story. Opens the window only when `echoEnabled === true`, needs two keyword hits or one phrase with the subject in the title, and skips sensitive news |
+| `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free |
+| `src/guide/` | The optional AI guide: Gemini, OpenAI or Claude with the reader's own key, kept in the phone's secure storage. The web version takes no key and gives a sample answer |
+| `src/haptics.ts` | Small vibrations |
 | `src/progress/` | Read, kept, streak, quizzes and settings, saved on the device and keyed by card ID |
-| `src/today/` | Chooses the day's three works |
+| `src/today/` | Chooses the day's three works, with a story in the window for at least one when it can |
 | `src/navigation/` | Screens, and the web address for each one |
 | `src/reminder` | The daily notification: which books it names, and the phone's own list |
 | `src/rooms.ts` | The rooms: walls and place on the floor plan |
 
-`catalog.json` can switch features off for everyone with a `features` object, for example `"features": { "window": false }`.
+`catalog.json` can switch features off for everyone with a `features` object, for example `"features": { "window": false, "guide": false }`. It can also carry, without an app update:
+
+- `feeds`: a new list of `{ source, url }`, if a news feed closes
+- `neverMatch`: more word beginnings that keep a story out of the window
+- `models`: newer AI model names, such as `{ "gemini": "…" }`, when one is retired
 
 Set `EXPO_PUBLIC_LIBRARY_BASE` to read the library from somewhere other than the `main` branch.
 
@@ -34,6 +41,6 @@ Set `EXPO_PUBLIC_LIBRARY_BASE` to read the library from somewhere other than the
 `tools/build_art.py` holds the choices (object, crop, focus) and rebuilds the files. Entries with `"approved": false`
 are provisional.
 
-## Not built yet
+## Not tried on a phone yet
 
-Live RSS, AI with the reader's own key, audio, reminders, haptics.
+Reminders, vibration, the audio guide's voice, live news and the AI guide with a real key.

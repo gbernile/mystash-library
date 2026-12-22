@@ -11,15 +11,19 @@ import { useEffect, useMemo } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
+import { NarratorProvider } from './audio/NarratorProvider';
 import { LibraryProvider } from './content/LibraryProvider';
+import { GuideProvider } from './guide/GuideProvider';
 import { navigationRef, type Routes } from './navigation/routes';
 import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
 import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
+import { GuideScreen } from './screens/GuideScreen';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
+import { ListenScreen } from './screens/ListenScreen';
 import { PlanScreen } from './screens/PlanScreen';
 import { ReceptionScreen } from './screens/Reception';
 import { CollectionScreen, RoomScreen, TopicsScreen } from './screens/Rooms';
@@ -40,7 +44,11 @@ export default function App() {
         <ProgressProvider>
           <LibraryProvider>
             <StoriesProvider>
-              <Museum />
+              <NarratorProvider>
+                <GuideProvider>
+                  <Museum />
+                </GuideProvider>
+              </NarratorProvider>
             </StoriesProvider>
           </LibraryProvider>
         </ProgressProvider>
@@ -85,11 +93,13 @@ function Museum() {
         <Stack.Screen name="Works" component={WorksScreen} />
         <Stack.Screen name="Ideas" component={IdeasScreen} />
         <Stack.Screen name="Idea" component={IdeaScreen} />
+        <Stack.Screen name="Listen" component={ListenScreen} />
         <Stack.Screen name="Window" component={WindowScreen} />
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
         <Stack.Screen name="Book" component={BookScreen} />
         <Stack.Screen name="About" component={AboutScreen} />
+        <Stack.Screen name="Guide" component={GuideScreen} />
         <Stack.Screen name="Closing" component={ClosingScreen} />
         <Stack.Screen name="Quiz" component={QuizScreen} />
       </Stack.Navigator>

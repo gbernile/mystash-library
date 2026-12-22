@@ -31,6 +31,18 @@ export function chooseBooks(books: Book[], readPerBook: Map<string, number>, day
 }
 
 /**
+ * More books to try for the day's third work when none of the three has a story in the window.
+ * They come from other rooms than the first two.
+ */
+export function chooseSpares(books: Book[], readPerBook: Map<string, number>, day: string, count = 12) {
+  const chosen = chooseBooks(books, readPerBook, day);
+  const taken = new Set(chosen.slice(0, 2).map((b) => b.category));
+  return shuffle(books, seeded(day))
+    .filter((b) => !chosen.includes(b) && !taken.has(b.category) && (readPerBook.get(b.id) ?? 0) < b.cardCount)
+    .slice(0, count);
+}
+
+/**
  * An unread idea from anywhere in the book, since first cards are often about prefaces.
  * One with a story in the window is preferred.
  */

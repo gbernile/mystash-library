@@ -7,6 +7,9 @@ const paths = {
   next: 'M9 5l7 7-7 7',
   plan: 'M4 4h16v16H4zM4 11h5M12 11h1.5M13.5 4v7M13.5 15v5M13.5 14h6.5',
   keep: 'M7 4h10v16l-5-4-5 4z',
+  play: 'M8 5l11 7-11 7z',
+  pause: 'M8.5 5v14M15.5 5v14',
+  sound: 'M4 10v4h3l5 4V6l-5 4zM15.5 9.5a3.6 3.6 0 0 1 0 5M18 7a7.2 7.2 0 0 1 0 10',
 };
 
 export function Icon({

@@ -1,0 +1,171 @@
+import { useFocusEffect, type StaticScreenProps } from '@react-navigation/native';
+import { LinearGradient } from 'expo-linear-gradient';
+import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import Animated, { FadeIn } from 'react-native-reanimated';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+
+import { useNarrator } from '../audio/NarratorProvider';
+import { Artwork } from '../components/Artwork';
+import { Icon } from '../components/Icon';
+import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
+import { useWalk } from '../content/useWalk';
+import { tick } from '../haptics';
+import { useNav, type Routes } from '../navigation/routes';
+import { useProgress } from '../progress/ProgressProvider';
+import { colors, fonts } from '../theme';
+
+/** A breath, with a chime in it, between one idea and the next. */
+const BREATH = 1800;
+const AWAKE = 'audio-guide';
+
+/** The audio guide, hands-free: reads one idea after another until the list ends. */
+export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
+  const nav = useNav();
+  const insets = useSafeAreaInsets();
+  const { id, walk } = route.params;
+  const { ids, at, card, book, loading } = useWalk(id, walk);
+  const { markRead, settings } = useProgress();
+  const { speaking, silent, play, pause, changeSpeed, chime } = useNarrator();
+  /** What the listener asked for. It stays true in the breath between two ideas. */
+  const [on, setOn] = useState(true);
+  const [ended, setEnded] = useState(false);
+  const breath = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const next = ids[at + 1];
+
+  const step = (to: string | undefined) => {
+    if (!to) return;
+    tick();
+    clearTimeout(breath.current);
+    pause();
+    setEnded(false);
+    nav.setParams({ id: to });
+  };
+
+  const finished = () => {
+    if (!card) return;
+    markRead(card.id);
+    if (!next) {
+      setOn(false);
+      setEnded(true);
+      return;
+    }
+    chime();
+    breath.current = setTimeout(() => nav.setParams({ id: next }), BREATH);
+  };
+  const latest = useRef(finished);
+  useEffect(() => {
+    latest.current = finished;
+  });
+
+  useEffect(() => {
+    if (on && card && book) play(card, book, () => latest.current());
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `play` changes with the speed, which must not start the idea again
+  }, [on, card, book]);
+
+  // Leaving the room switches the guide off
+  useFocusEffect(
+    useCallback(
+      () => () => {
+        clearTimeout(breath.current);
+        setOn(false);
+        pause();
+      },
+      [pause],
+    ),
+  );
+
+  useEffect(() => {
+    if (!on || Platform.OS === 'web') return;
+    activateKeepAwakeAsync(AWAKE).catch(() => {});
+    return () => void deactivateKeepAwake(AWAKE).catch(() => {});
+  }, [on]);
+
+  const stuck = !!card && silent === card.id;
+  useEffect(() => {
+    if (stuck) setOn(false);
+  }, [stuck]);
+
+  if (!card || !book) {
+    return (
+      <Stage style={{ justifyContent: 'center', padding: 28 }}>
+        {!loading && <Body>The audio guide can’t find this idea. It may need a connection.</Body>}
+        <TopBar>
+          <BackButton />
+        </TopBar>
+      </Stage>
+    );
+  }
+
+  const toggle = () => {
+    if (on) {
+      clearTimeout(breath.current);
+      pause();
+    }
+    setEnded(false);
+    setOn(!on);
+  };
+  const where = walk === 'today' ? `Work ${at + 1} of ${ids.length}` : `Idea ${at + 1} of ${ids.length}`;
+
+  return (
+    <Stage>
+      <Animated.View key={card.id} entering={FadeIn.duration(700)} style={StyleSheet.absoluteFill}>
+        <Artwork book={book} style={styles.picture} />
+        <LinearGradient
+          colors={['rgba(8,5,4,0.3)', 'rgba(8,5,4,0)', 'rgba(8,5,4,0)', colors.night]}
+          locations={[0, 0.15, 0.35, 0.68]}
+          style={StyleSheet.absoluteFill}
+        />
+      </Animated.View>
+      <View style={[styles.words, { paddingBottom: insets.bottom + 26 }]}>
+        <Title style={styles.headline}>{card.headline}</Title>
+        <Small>
+          {book.author}, {book.shortTitle}
+        </Small>
+        <Small style={{ color: colors.amber }}>{where}</Small>
+        <View style={styles.controls}>
+          <Pressable accessibilityRole="button" accessibilityLabel="Previous idea" disabled={at <= 0} onPress={() => step(ids[at - 1])} style={[styles.side, at <= 0 && styles.faint]}>
+            <Icon name="back" size={34} />
+          </Pressable>
+          <Pressable accessibilityRole="button" accessibilityLabel={on ? 'Pause' : 'Play'} onPress={toggle} style={styles.main}>
+            <Icon name={on ? 'pause' : 'play'} size={40} color={colors.amber} />
+          </Pressable>
+          <Pressable accessibilityRole="button" accessibilityLabel="Next idea" disabled={!next} onPress={() => step(next)} style={[styles.side, !next && styles.faint]}>
+            <Icon name="next" size={34} />
+          </Pressable>
+        </View>
+        {stuck && <Small style={styles.note}>The voice didn’t start. Tap play to try again, or check that your device has an English voice.</Small>}
+        {ended && <Small style={styles.note}>{walk === 'today' ? 'Those were today’s three works.' : 'That was the last one.'}</Small>}
+        <View style={styles.ends}>
+          <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} hitSlop={8} style={styles.speed}>
+            <Text style={styles.speedText}>{settings.speed === 1 ? '1x' : '1.25x'}</Text>
+          </Pressable>
+          {ended && walk === 'today' ? (
+            <Go label="To the quiz" onPress={() => nav.navigate('Quiz')} />
+          ) : (
+            <Go quiet label="Read this one" onPress={() => nav.navigate('Idea', { id, walk }, { pop: true })} />
+          )}
+        </View>
+      </View>
+      <TopBar>
+        <BackButton dark />
+        <PlanButton />
+      </TopBar>
+    </Stage>
+  );
+}
+
+const styles = StyleSheet.create({
+  picture: { position: 'absolute', top: 0, left: 0, right: 0, height: '68%' },
+  words: { flex: 1, justifyContent: 'flex-end', paddingHorizontal: 28 },
+  headline: { fontSize: 38, lineHeight: 40, marginBottom: 12 },
+  controls: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 34, marginVertical: 22 },
+  main: { width: 84, height: 84, borderRadius: 42, borderWidth: 1, borderColor: colors.amber, alignItems: 'center', justifyContent: 'center' },
+  side: { width: 56, height: 56, alignItems: 'center', justifyContent: 'center' },
+  faint: { opacity: 0.3 },
+  note: { textAlign: 'center', marginBottom: 12 },
+  ends: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  speed: { minWidth: 56, minHeight: 44, justifyContent: 'center' },
+  speedText: { fontFamily: fonts.text, fontSize: 18, color: colors.ivory },
+});
