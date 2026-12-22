@@ -262,10 +262,13 @@ test('every book opens at the passage of every idea, and shows its licence', () 
     for (const card of JSON.parse(readFileSync(new URL(`decks/${id}.json`, root), 'utf8'))) {
       const line = index.places[card.id]!;
       const page = pages[pageOf(pages, line)]!;
-      const at: Block | undefined = blocksOf(text, page).find((b) => b.from <= line && b.to > line);
-      assert.ok(at, `${card.id} is not on its page`);
+      const blocks: Block[] = blocksOf(text, page);
+      const n = blocks.findIndex((b) => b.from <= line && b.to > line);
+      assert.ok(n >= 0, `${card.id} is not on its page`);
       const quote = new Set(words(card.sourceQuote));
-      assert.ok(words(at.text).filter((w) => quote.has(w)).length >= 3, `${card.id} opens at another passage`);
+      const shared = (b?: Block) => words(b?.text ?? '').filter((w) => quote.has(w)).length;
+      // A quote can start on the last two words of a line of verse, so the next line counts too
+      assert.ok(shared(blocks[n]) >= 2 && shared(blocks[n]) + shared(blocks[n + 1]) >= 3, `${card.id} opens at another passage`);
     }
     if (index.edition === 'Public domain') continue;
     const licence = licenceOf(text).map((b) => b.text).join(' ');

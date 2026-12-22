@@ -40,6 +40,16 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Audited the fixes and Wave 2 batch #132–151: all 18 decks pass`
+
+- **Fixes (44fac80):** pass. Only `sourceQuote` (31), `echoEnabled` (73) and `takeaway` (110) changed.
+- **Batch:** 18 decks, 464 cards. All 464 quotes match their source texts (four Ramayana quotes once footnote numbers are ignored). Anchors, structure and the quiz keys read are sound. Registered in `catalog.json`: **149 books, 3,953 cards**.
+- **Mencius:** Gutenberg #10056 is an anthology, so `books/sayings-of-mencius.txt` holds only the Mencius selection, with Gutenberg wording removed. All 25 quotes are in it.
+- **The Gospel of Buddha:** the 1915 printing is accepted (Carus died in 1919). Text only, no illustrations.
+- **#150 Bushido and #151 Japanese Fairy Tales:** cleared. Gutenberg #12096 and #4018 are the approved texts, both published before 1931 by authors who died before 1946. Draft them and cite the 1908 editions.
+- **For `[GPT]`, small fixes:** tidy `sourceCitation` in `gospel-of-buddha` ("The King'S Gift" should be "The King's Gift"), `critique-pure-reason` and `wisdom-of-life-schopenhauer` (no all-capitals, no stray full stops), and `gitanjali` (drop the mention of Yeats's introduction). Vary the openings of the takeaways in `thus-spake-zarathustra`, `diamond-sutra-beal`, `iliad` and `imitation-of-christ`, where most start with "When" or "Notice".
+- **Next for `[GPT]`:** those fixes, then #150 and #151, then #152–171, then stop for the audit.
+
 ### `[2026-12-22] [GPT] — Wave 2 batch 2, overall #132–151: 18 decks, 464 cards; two editions skipped`
 
 - **Instruction received:** Genni authorized Claude’s #112–131 fixes in one commit (only named fields), then Wave 2 v2 ranks 21–40 / overall #132–151, using approved editions and scopes, exact naturally ending quotations, active takeaways, nuanced Echo, balanced plausible quizzes, separate per-deck/source commits to main, and one combined handoff. Do not edit catalog.json, ROADMAP.md, or PR 6; stop for Claude’s audit. Skip unmatched editions without substitution.
