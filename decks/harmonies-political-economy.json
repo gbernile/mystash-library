@@ -50,7 +50,7 @@
       "resources"
     ],
     "bridgePrompt": "How can the contributions of natural conditions and human labor be distinguished in the production of a particular good?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What is Bastiat emphasizing about useful results?",
       "options": [
@@ -112,7 +112,7 @@
       "exchange"
     ],
     "bridgePrompt": "Why might two physically similar transport facilities produce different benefits in different communities?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What does Bastiat identify as a factor affecting the services an exchange facility provides?",
       "options": [
@@ -131,7 +131,7 @@
     "headline": "Trade brings costs as well as savings",
     "insight": "Bastiat describes exchange as a way to economize effort that itself requires effort to arrange. He proposes that its expansion reaches a limit when this cost equals the savings available. His formulation provides a model of transaction costs, although real trade depends on additional conditions and consequences.",
     "takeaway": "Compare the effort saved by an exchange with the additional effort needed to arrange and complete it.",
-    "sourceQuote": "If Exchange saves efforts, it also exacts them. It extends, and spreads, and increases, up to the point at which the effort it exacts becomes equal to the effort which it saves,",
+    "sourceQuote": "If Exchange saves efforts, it also exacts them. It extends, and spreads, and increases, up to the point at which the effort it exacts becomes equal to the effort which it saves",
     "sourceCitation": "Harmonies of Political Economy, Chapter IV: Exchange (Patrick James Stirling translation, 1880 second English edition; Project Gutenberg #45002)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/45002/pg45002-images.html#IV",
     "deepDive": "Bastiat argues that people can obtain goods through exchange rather than producing those goods directly, sometimes with a substantial saving of effort. Yet exchange is not costless. Parties must find each other, establish terms, arrange payment, transport items, and deal with uncertainties about whether the agreed conditions will be fulfilled. These requirements can make the exchange less attractive even when the thing obtained is useful. His model predicts that voluntary exchange will expand until the costs of extending it match the additional benefits available. Improvements in communication and transport may alter that limit by reducing some of the necessary effort. The argument assumes that parties can identify the relevant costs and benefits and that their decision captures the consequences of the exchange. This may fail when important costs fall on third parties, information is incomplete, or bargaining options are constrained. Bastiat goes on to oppose restrictions on exchange, a further conclusion that depends on those assumptions. The narrower model provides a framework for examining the practical resources a trade requires.",
@@ -143,7 +143,7 @@
       "efficiency"
     ],
     "bridgePrompt": "Which costs of arranging an exchange could offset the advantages of obtaining something through trade?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What limit does Bastiat identify for the expansion of exchange?",
       "options": [
@@ -174,7 +174,7 @@
       "buyers"
     ],
     "bridgePrompt": "How could the effort needed to obtain something independently affect the value a purchaser places on a supplier’s service?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What circumstance does Bastiat add to the analysis of value?",
       "options": [
@@ -236,7 +236,7 @@
       "contracts"
     ],
     "bridgePrompt": "How can the options available to each party affect the range of prices at which an exchange becomes possible?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What creates a possible range of agreement in Bastiat’s example?",
       "options": [
@@ -298,7 +298,7 @@
       "comparison"
     ],
     "bridgePrompt": "What practical benchmark could be used for a comparison across time even if its own economic value is not perfectly stable?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why does Bastiat doubt that a permanently fixed measure of value can be found?",
       "options": [
@@ -329,7 +329,7 @@
       "costs"
     ],
     "bridgePrompt": "What factors determine whether making or buying a reusable instrument is preferable to performing a task directly each time?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What calculation does Bastiat attribute to the potential maker of a tool?",
       "options": [
@@ -360,7 +360,7 @@
       "delay"
     ],
     "bridgePrompt": "How might the time between an outlay and its recovery affect the comparison of otherwise similar projects?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What aspect of capital does Bastiat emphasize in this passage?",
       "options": [
@@ -391,7 +391,7 @@
       "capital"
     ],
     "bridgePrompt": "How might the expected duration of a farm improvement affect the way its expenses and benefits are assessed?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What difference does Bastiat draw among types of agricultural work?",
       "options": [
@@ -546,7 +546,7 @@
       "preferences"
     ],
     "bridgePrompt": "How might expenditures with similar present costs differ in their effects on future opportunities?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What is Bastiat illustrating by comparing instruction with dinners?",
       "options": [
@@ -577,7 +577,7 @@
       "stability"
     ],
     "bridgePrompt": "What features of historical observations affect their usefulness when estimating obligations under a risk-sharing arrangement?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What does Bastiat identify as a foundation of insurance?",
       "options": [
@@ -608,7 +608,7 @@
       "management"
     ],
     "bridgePrompt": "How can participants remain part of a shared organization while assigning operational responsibilities to others?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What change does Bastiat describe in the insurance association?",
       "options": [
@@ -639,7 +639,7 @@
       "reserves"
     ],
     "bridgePrompt": "When might pooling resources provide more predictable support than relying on separate individual reserves?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why might a common fund help with uncertain interruptions of employment?",
       "options": [
@@ -782,7 +782,7 @@
     "headline": "Consider the cost of enforcing a rule",
     "insight": "Bastiat asks readers to compare the possible benefit of a rule with the resources and restrictions involved in enforcing it. His example expresses skepticism about policing individual effort. The costs of enforcement need to be considered alongside the harm a rule may prevent, not as evidence that rules are generally undesirable.",
     "takeaway": "Assess a rule by both its intended effects and the practical costs of administering and enforcing it.",
-    "sourceQuote": "But we must ask, at what price would this benefit, whatever it were, be purchased;",
+    "sourceQuote": "But we must ask, at what price would this benefit, whatever it were, be purchased",
     "sourceCitation": "Harmonies of Political Economy, Chapter XX: Responsibility (Patrick James Stirling translation, 1880 second English edition; Project Gutenberg #45002)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/45002/pg45002-images.html#XX",
     "deepDive": "In his chapter on responsibility, Bastiat questions whether legal enforcement could effectively address a behavior authorities classify as idleness. He asks readers to consider the extensive inquiries required to distinguish that behavior from reasonable rest, intellectual activity, or circumstances beyond an individual's control. He then argues that the costs of such enforcement would outweigh its uncertain benefits. His example is directed toward a particular kind of intrusive rule rather than providing a complete account of regulation. Some rules can be administered through observable criteria, and their enforcement may prevent substantial losses to other people. In other cases the expense, disruption, and risk of erroneous judgments can be significant. Comparing rules therefore requires assessing not only their stated objectives but how they would actually operate and which alternatives might achieve those objectives. Bastiat gives strong weight to the burdens of legal intervention in the example. Whether his conclusion holds elsewhere depends on the severity of the problem, available evidence, enforcement design, and the likely effectiveness of other ways of addressing it.",
@@ -813,7 +813,7 @@
     "headline": "Using knowledge needn’t leave less for others",
     "insight": "Bastiat describes knowledge as a shared accumulation from which many people can draw without necessarily depleting it. He contrasts this feature with resources that diminish when consumed. The observation helps explain how intellectual contributions can have wider and longer-lasting effects than the immediate benefit obtained by their original contributors.",
     "takeaway": "Distinguish resources that are exhausted through use from information that can be used repeatedly by different people.",
-    "sourceQuote": "all that vast treasury of utilities and of acquired knowledge which each may draw upon without diminishing it, or augment without being aware of it,",
+    "sourceQuote": "all that vast treasury of utilities and of acquired knowledge which each may draw upon without diminishing it, or augment without being aware of it",
     "sourceCitation": "Harmonies of Political Economy, Chapter XXI: Solidarity (Patrick James Stirling translation, 1880 second English edition; Project Gutenberg #45002)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/45002/pg45002-images.html#XXI",
     "deepDive": "In his chapter on solidarity, Bastiat discusses the influence that people and generations exert upon one another. He includes conversation, discoveries, literature, and learned knowledge among the channels through which those influences travel. His image of a treasury that can be drawn upon without diminishing it highlights a difference between information and many physical goods. Learning a principle does not ordinarily remove that principle from the knowledge of another person. Multiple users may therefore benefit from material that has already been developed, even when they did not participate in developing it. Access is still not necessarily costless. Instruction, accurate recording, translation, maintenance of collections, and the time needed to understand information require resources. Rights or other restrictions can influence who is able to use it. Bastiat takes the cumulative character of knowledge as evidence for his optimistic account of social solidarity. Other arrangements can support or restrict its diffusion in different ways. The narrower insight concerns the special characteristics of knowledge as a resource whose usefulness may extend far beyond its initial application.",
@@ -825,7 +825,7 @@
       "resources"
     ],
     "bridgePrompt": "How do the characteristics of information affect comparisons of different arrangements for producing and distributing it?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What aspect of accumulated knowledge does Bastiat emphasize?",
       "options": [

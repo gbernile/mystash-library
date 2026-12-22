@@ -19,7 +19,7 @@
       "negotiation"
     ],
     "bridgePrompt": "What kinds of resources or alternatives can affect someone's ability to decline an unfavorable offer?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What additional function does a reserve have in Smiles's account?",
       "options": [
@@ -37,7 +37,7 @@
     "category": "Economics",
     "headline": "Bank records cannot count every saver",
     "insight": "When comparing occupations among Birmingham's postal savings depositors, Smiles notices that relatively well-paid artisans form a comparatively small portion. He acknowledges that they may have saved in other ways. The qualification matters because a list of people participating in one institution is not a comprehensive record of their financial activities.",
-    "takeaway": "Distinguish evidence about participation in a particular service from evidence about the wider activities of the people eligible to use it.",
+    "takeaway": "When using one institution’s records, ask which eligible people might use another service instead.",
     "sourceQuote": "They only constitute about one-tenth of the entire depositors, though it is possible that they may deposit their savings in some other investments.",
     "sourceCitation": "Thrift, Savings Banks (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00477",
@@ -50,7 +50,7 @@
       "investments"
     ],
     "bridgePrompt": "What additional information would help interpret why some people are absent from one institution's records?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What qualification does Smiles add to his figures?",
       "options": [
@@ -99,7 +99,7 @@
     "category": "Economics",
     "headline": "A budget ratio needs its context",
     "insight": "Smiles considers the question of what proportion of income should go toward rent. He does not think that every household's circumstances fit a single exact rule, and discusses different ratios in different places. His nineteenth-century examples are not current benchmarks; the useful distinction is between a rough comparison and a universal standard.",
-    "takeaway": "A financial proportion may be informative as a description of circumstances without functioning as a rule for every household.",
+    "takeaway": "Compare household circumstances before treating a budget percentage as a useful benchmark.",
     "sourceQuote": "It is difficult to fix the precise limits of economy. Bacon says that if a man would live well within his income, he ought not to expend more than one-half, and save the rest. This is perhaps too exacting; and Bacon himself did not follow his own advice. What proportion of one's income should be expended on rent? That depends upon circumstances.",
     "sourceCitation": "Thrift, Methods Of Economy (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00363",
@@ -130,7 +130,7 @@
     "category": "Economics",
     "headline": "The mill shared profits by purchases",
     "insight": "Smiles describes a Hull cooperative mill distributing annual profits according to how much flour each member's household consumed. Its distribution formula connected the buyers' purchases to their share of the surplus. This was a particular institutional arrangement, not a guarantee that every cooperative would prosper or that every member benefited equally.",
-    "takeaway": "When examining a jointly owned enterprise, distinguish the basis of participation from the formula used to divide its surplus.",
+    "takeaway": "For a cooperative, check whether eligibility and the formula for distributing the surplus are based on the same thing.",
     "sourceQuote": "The society manufactures flour, and sells it to the members at market price, dividing the profits annually amongst the shareholders, according to the quantity consumed in each member's family.",
     "sourceCitation": "Thrift, Methods Of Economy (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00363",
@@ -143,7 +143,7 @@
       "consumption"
     ],
     "bridgePrompt": "What different purposes might be served by distributing a shared business's surplus according to purchase amounts rather than capital contributed?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What formula does Smiles attribute to the Hull mill?",
       "options": [
@@ -161,7 +161,7 @@
     "category": "Economics",
     "headline": "Small subscriptions bought a shared sack",
     "insight": "Smiles follows the growth of a society that began by collecting tiny regular contributions and eventually accumulated enough to buy oatmeal collectively. The example shows how purchasers who could not individually meet a supplier's bulk quantity could pool funds and divide the resulting goods. The arrangement still required reliable contributions, administration and distribution.",
-    "takeaway": "Examine how pooling limited resources might alter the scale at which a group can carry out an otherwise inaccessible transaction.",
+    "takeaway": "Imagine a bulk purchase: ask which minimum order a group could reach together and what coordination it would need.",
     "sourceQuote": "The weekly subscription was twopence each; and when about fifty-two calls of twopence each had been made, they found that they were able to buy a sack of oatmeal, which they distributed at cost-price amongst the members of the society.",
     "sourceCitation": "Thrift, Methods Of Economy (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00363",
@@ -174,7 +174,7 @@
       "groceries"
     ],
     "bridgePrompt": "What conditions would a group need to share a bulk purchase fairly?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why was the subscription arrangement useful for this society?",
       "options": [
@@ -205,7 +205,7 @@
       "allocation"
     ],
     "bridgePrompt": "How might members decide what share of an enterprise's resources belongs in common facilities rather than individual distributions?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What was unusual about the financing Smiles describes?",
       "options": [
@@ -223,7 +223,7 @@
     "category": "Economics",
     "headline": "Why Rochdale traded for ready cash",
     "insight": "Smiles credits the Rochdale cooperative's cash-only transactions with keeping its trading arrangements sound and supporting its eventual division of profits. The policy reduced reliance on outstanding customer debts in the model he describes. But cash-only trade can also exclude purchasers who cannot pay immediately, a trade-off his praise does not fully address.",
-    "takeaway": "Treat the handling of outstanding payments as an institutional design choice with consequences for both traders and customers.",
+    "takeaway": "When examining a cash-only service, ask what changes for its customers as well as for its accounts.",
     "sourceQuote": "They give no credit. Everything is done for cash; the profit of the trade being divided amongst the members.",
     "sourceCitation": "Thrift, Methods Of Economy (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00363",
@@ -236,7 +236,7 @@
       "accounting"
     ],
     "bridgePrompt": "What risks does a cash-only sales policy shift between a business and the people purchasing its goods?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What did Smiles value about Rochdale's sales policy?",
       "options": [
@@ -254,7 +254,7 @@
     "category": "Economics",
     "headline": "A building society gave saving a purpose",
     "insight": "Smiles describes nineteenth-century land and building societies as another cooperative mechanism: members subscribed to a common institution through which some could eventually acquire homes. He likens the arrangement to saving toward a specified end. Its feasibility depended on the terms of membership, housing prices, and the ability to make regular contributions.",
-    "takeaway": "Distinguish an institution organized around a particular long-term acquisition from an account that merely holds money without a designated purpose.",
+    "takeaway": "Ask whether a savings arrangement is designed for a specified future purchase or for general use.",
     "sourceQuote": "The building-society is thus a savings bank, where money accumulates for a certain purpose.",
     "sourceCitation": "Thrift, Methods Of Economy (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00363",
@@ -267,7 +267,7 @@
       "societies"
     ],
     "bridgePrompt": "What differences arise when an institution ties contributions to a particular future purchase rather than leaving their purpose open?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What role does the building society serve in Smiles's account?",
       "options": [
@@ -285,7 +285,7 @@
     "category": "Economics",
     "headline": "A seasonal savings plan added a bonus",
     "insight": "Smiles recounts a Wendon savings experiment in 1799 in which a parish clergyman accepted small sums during summer and returned them at Christmas with an additional amount. The extra payment was intended to encourage advance provision. The historical account does not explain how such a subsidy could be sustained at larger scale.",
-    "takeaway": "Distinguish a return generated by an account's underlying assets from a bonus supplied to encourage a particular pattern of participation.",
+    "takeaway": "Look for the source of a savings bonus before comparing it with an ordinary return on deposited money.",
     "sourceQuote": "the Rev. Joseph Smith, of Wendon, commenced a plan of receiving small sums from his parishioners during summer, and returning them at Christmas, with the addition of one-third as a stimulus to prudence and forethought.",
     "sourceCitation": "Thrift, Savings Banks (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00477",
@@ -298,7 +298,7 @@
       "participation"
     ],
     "bridgePrompt": "What information would distinguish a bonus paid to encourage participation from a return earned by the underlying funds?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "How does Smiles describe the seasonal arrangement?",
       "options": [
@@ -360,7 +360,7 @@
       "funds"
     ],
     "bridgePrompt": "How might a member-funded organization distinguish the costs of researching improvements from funds committed to participants' existing benefits?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What funding distinction does the surrounding passage explain?",
       "options": [
@@ -378,7 +378,7 @@
     "category": "Economics",
     "headline": "Privacy can affect whether workers save",
     "insight": "Smiles recounts a concern among some British workers that employers might discover the amount they had saved and respond by seeking to reduce their pay. He gives the example of someone reluctant to visit a bank directed by his employer. The passage describes a perceived risk, not proof that every employer acted this way.",
-    "takeaway": "An apparently accessible institution may deter people when participation exposes information they reasonably regard as sensitive.",
+    "takeaway": "Before assuming a banking service is accessible, ask who can see that someone has used it.",
     "sourceQuote": "They do not like it to be known to their employers that they are saving money, being under the impression that it might lead to attempts to lower their wages.",
     "sourceCitation": "Thrift, Savings Banks (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00477",
@@ -391,7 +391,7 @@
       "employment"
     ],
     "bridgePrompt": "What protections might make someone more willing to use a service that collects sensitive information?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why might workers avoid the savings banks Smiles describes?",
       "options": [
@@ -422,7 +422,7 @@
       "minimums"
     ],
     "bridgePrompt": "How might the minimum size of a payment affect who is able to use a service?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What distinctive feature of Penny Banks does Smiles emphasize?",
       "options": [
@@ -440,7 +440,7 @@
     "category": "Economics",
     "headline": "A week's notice delayed larger withdrawals",
     "insight": "Smiles records a Penny Bank rule requiring advance notice for withdrawals above a specified amount. In the example, a boy sought a larger payment to help with his family's rent. The episode illustrates a tension between the rules used to manage a savings institution and the immediate needs of its depositors.",
-    "takeaway": "A restriction on withdrawal timing can matter as much as the amount available when evaluating an account's accessibility.",
+    "takeaway": "When comparing account terms, check how long a withdrawal can take as well as the balance.",
     "sourceQuote": "According to the rules of the Penny Bank a week's notice must be given before any sum exceeding 20s. can be withdrawn, and the cashier demurred to making the payment.",
     "sourceCitation": "Thrift, Savings Banks (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00477",
@@ -453,7 +453,7 @@
       "accounts"
     ],
     "bridgePrompt": "How could a service balance the need to plan payments against a member's unexpectedly urgent need to use available funds?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What limitation did the boy encounter at the Penny Bank?",
       "options": [
@@ -471,7 +471,7 @@
     "category": "Economics",
     "headline": "A passbook made saving visible",
     "insight": "Smiles describes a child's passbook as a portable record of deposits, dates and interest. He argues that the booklet made the workings of saving visible to family members who might otherwise have had little contact with a bank. Its informational role could extend beyond the person named on the account.",
-    "takeaway": "A record that people can inspect and understand may make the operation of an unfamiliar institution easier to grasp.",
+    "takeaway": "Ask whether a record lets its reader follow each change rather than showing only a final total.",
     "sourceQuote": "A boy goes on for weeks paying his pence, and taking home his pass-book.",
     "sourceCitation": "Thrift, Savings Banks (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00477",
@@ -515,7 +515,7 @@
       "availability"
     ],
     "bridgePrompt": "What information about people's schedules would help determine whether a service's published opening hours are practical?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What barrier is identified in Smiles's description?",
       "options": [
@@ -546,7 +546,7 @@
       "networks"
     ],
     "bridgePrompt": "What aspects of an existing network might be reusable when introducing a different public service?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What opportunity did Sikes and other observers recognize?",
       "options": [
@@ -608,7 +608,7 @@
       "networks"
     ],
     "bridgePrompt": "What would a local service need to coordinate with other branches so that a participant could continue using it after moving?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What benefit does Smiles identify in this passage?",
       "options": [
@@ -626,7 +626,7 @@
     "category": "Economics",
     "headline": "Two banks could serve different roles",
     "insight": "Smiles argues that the Yorkshire Penny Bank could complement the Post Office Savings Bank rather than act simply as its rival. He assigns the local institution a particular role in teaching children to save. The case suggests that institutions in the same broad field need not offer identical services or reach identical participants.",
-    "takeaway": "Distinguish between institutions whose services partially overlap and the specific functions in which each specializes.",
+    "takeaway": "Look at the tasks two similar institutions perform; ask where they complement each other.",
     "sourceQuote": "The Yorkshire Penny Bank does not interfere with the Post Office Savings Bank. It has a special function, that of teaching the young of either sex the habit of saving.",
     "sourceCitation": "Thrift, Masters And Men (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00667",
@@ -639,7 +639,7 @@
       "services"
     ],
     "bridgePrompt": "What evidence would help determine whether two broadly similar services are redundant or perform complementary functions?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why does Smiles believe the Yorkshire Penny Bank can coexist with the postal bank?",
       "options": [
@@ -657,7 +657,7 @@
     "category": "Economics",
     "headline": "The interest ignored a shrinking balance",
     "insight": "Smiles describes a loan club that collected weekly instalments while continuing to calculate its interest charge on the original amount, even as the debt was being reduced. His analysis draws attention to a distinction between the figure called the interest rate and the amount of outstanding capital on which the charge is calculated.",
-    "takeaway": "The quoted rate alone does not describe the cost structure of a loan; the timing of repayments and the basis of the charge also matter.",
+    "takeaway": "When comparing historical loan terms, identify the amount on which each interest charge is computed.",
     "sourceQuote": "But though ten shillings are repaid weekly until the debt is wiped off, interest at five per cent, is charged upon the whole amount until the last instalment is paid off.",
     "sourceCitation": "Thrift, Great Debtors (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id00895",
@@ -670,7 +670,7 @@
       "calculation"
     ],
     "bridgePrompt": "What details about two repayment schedules would be needed to understand why identical quoted rates might produce different total charges?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What calculation method does Smiles describe?",
       "options": [
@@ -719,7 +719,7 @@
     "category": "Economics",
     "headline": "Smiles questions the cost of better design",
     "insight": "Smiles argues that some improvements in housing could be incorporated through better design and knowledge without greatly increasing the builders' expenditure. He points to the arrangement of space, air and light. His claim about relative costs reflects a nineteenth-century view and cannot establish the actual cost of improving any particular dwelling.",
-    "takeaway": "Distinguish improvements that require additional resources from improvements potentially achievable through a different use of existing resources.",
+    "takeaway": "When comparing building plans, ask which improvements require extra materials and which come from using existing space differently.",
     "sourceQuote": "To build a wholesome dwelling costs little more than to build an unwholesome one.",
     "sourceCitation": "Thrift, Healthy Homes (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id01046",
@@ -732,7 +732,7 @@
       "costs"
     ],
     "bridgePrompt": "How might two designs using similar quantities of material provide different practical benefits, and what other costs might matter?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What assumption does Smiles challenge?",
       "options": [
@@ -750,7 +750,7 @@
     "category": "Economics",
     "headline": "Street improvements and homes were linked",
     "insight": "Smiles distinguishes municipal improvements, such as drainage and water supply, from changes in the dwellings served by them. He argues that urban works alone would not bring all the improvements he sought. His account reflects historical assumptions about the limits of public authority rather than a determination of what those limits should be today.",
-    "takeaway": "Examine how community-level infrastructure and the arrangements inside individual buildings affect one another.",
+    "takeaway": "Trace which parts of a shared service are provided centrally and which depend on individual buildings.",
     "sourceQuote": "Mere improvement of towns, however,—as respects drainage, sewerage, paving, water supply, and abolition of cellar dwellings,—will effect comparatively little, unless we can succeed in carrying the improvement further,—namely, into the Homes of the people themselves.",
     "sourceCitation": "Thrift, Healthy Homes (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id01046",
@@ -781,7 +781,7 @@
     "category": "Economics",
     "headline": "Printmakers brought art to more homes",
     "insight": "Smiles celebrates the work of engravers, lithographers and other printmakers in making images of famous artworks available beyond the owners of the originals. The reproductions allowed many people to see versions of works without acquiring the unique objects. A print was not identical to the original, but it created a different form of access.",
-    "takeaway": "Consider the role of the means of reproduction and distribution in determining who can experience a work.",
+    "takeaway": "When viewing a reproduction, ask what makes it more accessible and what features of the original it cannot convey.",
     "sourceQuote": "The wood-cutter, the lithographer, and the engraver, are the popular interpreters of the great artist.",
     "sourceCitation": "Thrift, The Art Of Living (1875; 1892 printing; Project Gutenberg #14418)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html#id01156",

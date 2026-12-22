@@ -19,7 +19,7 @@
       "precision"
     ],
     "bridgePrompt": "How might the design of a tool change the time and materials required to learn a particular operation?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What advantage does Babbage identify in the improved glass-cutting tool?",
       "options": [
@@ -38,7 +38,7 @@
     "headline": "Needle shape helps needles sort themselves",
     "insight": "Babbage explains a workshop method in which a large collection of randomly oriented needles is arranged in parallel using a tray. The process takes advantage of the elongated shape of the needles and their tendency to align. It illustrates how a useful mechanism can exploit properties already present in its materials.",
     "takeaway": "Look for features of a material that could make a repetitive handling or sorting task easier.",
-    "sourceQuote": "Yet this is an operation which must be performed many times in the manufacture of needles; and it is accomplished in a few minutes by a very simple tool;",
+    "sourceQuote": "Yet this is an operation which must be performed many times in the manufacture of needles; and it is accomplished in a few minutes by a very simple tool",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 1: Sources of the Advantages arising from Machinery and Manufactures (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00029",
     "deepDive": "The author describes the apparently tedious task of arranging many thousands of needles that have been mixed in a container. Individually handling each needle would consume considerable time, especially when the operation needs to occur repeatedly. Babbage reports that the operation can be carried out in minutes using a simple tray. Its shape and movement work with the tendency of slender objects to settle alongside one another. The approach is significant because it does not depend on a complex machine individually identifying and repositioning each object. It instead creates conditions in which the objects can settle into a useful arrangement. The process exploits a characteristic of the objects themselves, which means that the same device might not work equally well on items of a very different shape or weight. Even within one product type, handling requirements can differ. The example offers a practical way to think about machinery and organization: sometimes a process can be improved by studying how materials naturally respond to a common treatment, instead of treating every item as a separate task.",
@@ -50,7 +50,7 @@
       "design"
     ],
     "bridgePrompt": "What properties of an item could help a batch of such items reach a useful arrangement without being handled one by one?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What makes the needle-arranging process economical in Babbage’s example?",
       "options": [
@@ -81,7 +81,7 @@
       "performance"
     ],
     "bridgePrompt": "How might an equipment comparison change if consistency of performance matters alongside peak output?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What feature of machinery does Babbage emphasize in discussing regulation?",
       "options": [
@@ -112,7 +112,7 @@
       "information"
     ],
     "bridgePrompt": "What kinds of preparation become possible when information about a shipment can reach its destination before the shipment itself?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What advantage does the Liverpool signaling system illustrate?",
       "options": [
@@ -131,7 +131,7 @@
     "headline": "Measure production while it is happening",
     "insight": "Babbage describes textile finishing in which manually measuring each length of cloth would consume a substantial portion of the margin earned on a low-priced operation. A measuring mechanism records length as goods pass through the process. The improvement combines measurement with production rather than requiring a separate counting task.",
     "takeaway": "Look for opportunities to record useful process information without requiring a distinct operation after each item is completed.",
-    "sourceQuote": "A machine has, therefore, been contrived for measuring and registering the length of the goods as they pass rapidly through the hands of the operator,",
+    "sourceQuote": "A machine has, therefore, been contrived for measuring and registering the length of the goods as they pass rapidly through the hands of the operator",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 8: Registering Operations (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00165",
     "deepDive": "In his chapter on instruments for registering operations, Babbage examines the finishing of large quantities of patterned textiles. Payments for the service depend on the lengths treated, but the price for each unit is small. A separate manual measurement of every completed length could therefore represent a considerable expense relative to the earnings from the activity. The measuring mechanism he describes records length while the goods pass through the operator's hands. This illustrates how information collection can be incorporated into an existing workflow, potentially reducing interruption and the resources needed to establish an accurate account. However, the instrument itself must remain suitable for the range and characteristics of the material, and its readings may require calibration or checks. The cost of the instrument, errors that occur under unusual operating conditions, and the value of the information all affect whether the arrangement is worthwhile. Babbage's emphasis on measurement alongside production helps explain why even a relatively small administrative task can matter when a manufacturing activity is conducted at high volume and low unit margins.",
@@ -143,7 +143,7 @@
       "costs"
     ],
     "bridgePrompt": "When might recording a measurement during production be more useful than measuring each item after completion?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why is integrated measurement useful in Babbage’s textile example?",
       "options": [
@@ -174,7 +174,7 @@
       "measurement"
     ],
     "bridgePrompt": "How might different methods of charging for a shared service influence how people use it?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What economic role does the gas meter have in Babbage’s argument?",
       "options": [
@@ -205,7 +205,7 @@
       "precision"
     ],
     "bridgePrompt": "How could two methods producing identical boards differ in the amount of wood they require?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Which economy does Babbage identify in this comparison?",
       "options": [
@@ -236,7 +236,7 @@
       "assembly"
     ],
     "bridgePrompt": "When does the ability to exchange parts between objects matter more than making each object individually?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What is distinctive about the result of the fixed tool adjustment?",
       "options": [
@@ -267,7 +267,7 @@
       "investment"
     ],
     "bridgePrompt": "How should expected reuse influence the amount of care spent preparing an original?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why might a manufacturer spend heavily on a master object?",
       "options": [
@@ -298,7 +298,7 @@
       "factories"
     ],
     "bridgePrompt": "What questions would be worth writing down before observing an unfamiliar process?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why does Babbage suggest carrying a prepared list of questions?",
       "options": [
@@ -329,7 +329,7 @@
       "production"
     ],
     "bridgePrompt": "What would change your choice of equipment if a trial order became a reliable continuing contract?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What changed between the trial tank and the larger contract?",
       "options": [
@@ -360,7 +360,7 @@
       "verification"
     ],
     "bridgePrompt": "What kinds of evidence can help compare products when their important qualities are not visible?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What difficulty does the finished hardware example illustrate?",
       "options": [
@@ -391,7 +391,7 @@
       "accounts"
     ],
     "bridgePrompt": "What earlier processes are included in something that a business calls a raw material?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why does Babbage count malleable iron as a raw material?",
       "options": [
@@ -422,7 +422,7 @@
       "accuracy"
     ],
     "bridgePrompt": "When could an independent consistency check be more useful than repeating an entire calculation?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What role does the intermediate group play in the account?",
       "options": [
@@ -453,7 +453,7 @@
       "priorities"
     ],
     "bridgePrompt": "How would you decide which of two possible process improvements deserved more attention?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why does Babbage favor improving the pin-head attachment operation?",
       "options": [
@@ -484,7 +484,7 @@
       "charges"
     ],
     "bridgePrompt": "How might minimum order charges change the way a small experiment or print run is planned?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What disadvantage does Babbage see in the charging convention?",
       "options": [
@@ -515,7 +515,7 @@
       "processes"
     ],
     "bridgePrompt": "How might the best proportion of people assigned to different tasks change as a team grows?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What qualification does Babbage make about his staffing calculation?",
       "options": [
@@ -546,7 +546,7 @@
       "integration"
     ],
     "bridgePrompt": "When might combining different production activities make better use of their materials?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why might two otherwise separate trades be combined in Babbage’s example?",
       "options": [
@@ -577,7 +577,7 @@
       "investment"
     ],
     "bridgePrompt": "Which advantages of an established workplace would need to be recreated after a move?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What makes an established factory difficult to relocate in Babbage’s account?",
       "options": [
@@ -608,7 +608,7 @@
       "estimates"
     ],
     "bridgePrompt": "What information would help establish the likely demand for a small component used in other products?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Which practical question does Babbage emphasize for a proposed manufacture?",
       "options": [
@@ -639,7 +639,7 @@
       "production"
     ],
     "bridgePrompt": "Which repair or improvement activities might be easier to undertake during a period of low demand?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "How does Babbage propose responding to an oversupplied market?",
       "options": [
@@ -670,7 +670,7 @@
       "feasibility"
     ],
     "bridgePrompt": "What evidence of changed conditions might justify revisiting a previously abandoned idea?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why might an invention rejected earlier succeed at a later time?",
       "options": [
@@ -701,7 +701,7 @@
       "alternatives"
     ],
     "bridgePrompt": "What additional questions need answering after a prototype has demonstrated that it works as intended?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why might a technically successful invention fail to enter general use?",
       "options": [
@@ -732,7 +732,7 @@
       "costs"
     ],
     "bridgePrompt": "When might satisfying a precise quality requirement be more important than minimizing the expense of making an item?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "Why might very expensive tools be constructed for only a few components?",
       "options": [
@@ -763,7 +763,7 @@
       "investment"
     ],
     "bridgePrompt": "How might a lower purchase price change whether older equipment remains practical for a different user?",
-    "echoEnabled": false,
+    "echoEnabled": true,
     "quiz": {
       "question": "What possible advantage does the purchaser of the older machines obtain?",
       "options": [
