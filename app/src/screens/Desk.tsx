@@ -9,8 +9,6 @@ import { Week } from '../components/Week';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
-import { canConnect } from '../guide/ask';
-import { useGuide } from '../guide/GuideProvider';
 import { useNav } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
 import { askToRemind, canRemind } from '../reminder/device';
@@ -34,7 +32,6 @@ export function DeskScreen() {
   const nav = useNav();
   const { width, height } = useStage();
   const { settings, toggleSetting, setReminder } = useProgress();
-  const guide = useGuide();
   const [blocked, setBlocked] = useState(false);
   const changeReminder = async () => {
     if (!canRemind) return;
@@ -70,14 +67,6 @@ export function DeskScreen() {
           />
           <Row minHeight={minHeight} label="News in the window" value={settings.window ? 'On' : 'Off'} onPress={() => toggleSetting('window')} />
           <Row minHeight={minHeight} label="Reading size" value={settings.largeText ? 'Large' : 'Medium'} onPress={() => toggleSetting('largeText')} />
-          {guide.open && (
-            <Row
-              minHeight={minHeight}
-              label="Ask the guide"
-              value={guide.connected ? 'On' : canConnect ? 'Set up' : 'See how'}
-              onPress={() => nav.navigate('Guide')}
-            />
-          )}
           <Row minHeight={minHeight} label="About the museum" onPress={() => nav.navigate('About')} />
         </View>
       </ScrollView>
@@ -141,14 +130,14 @@ export function BookScreen() {
 }
 
 const ABOUT = [
-  ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any card to read them.'],
+  ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any card to read them, and to step into the book itself. A book you’ve opened stays on your phone.'],
   ['The pictures', 'All in the public domain, from The Metropolitan Museum of Art’s open collection.'],
   [
     'The window',
     'Stories from the public feeds of news sites are matched to ideas by meaning, automatically, a few times a day. When nothing fits, the window stays dark. Stories marked as samples are invented. You can close the window at the front desk.',
   ],
   ['The audio guide', 'Reads any idea aloud. Choose “Hands-free” to hear one after another.'],
-  ['The guide', 'Answers questions about an idea with AI, if you connect your own account. What it says can be wrong.'],
+  ['The guide', 'Takes your question about an idea to the AI app you already use, together with the original words. The museum never sees it. What an AI says can be wrong.'],
   ['The lecture hall', 'Talks by living speakers on the ideas you’ve read.'],
   ['Become a museum contributor', 'Send in an idea of your own. The best ones get hung, with your name on the label.'],
 ] as const;

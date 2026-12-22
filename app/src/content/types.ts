@@ -30,6 +30,8 @@ export type CatalogBook = {
   cardCount: number;
   deckUrl: string;
   bookUrl?: string;
+  /** The whole text can be read in the app. Set by tools/build_reader.py. */
+  fullText?: boolean;
 };
 
 export type Catalog = {
@@ -39,10 +41,10 @@ export type Catalog = {
   /** The parts of a room, in the order a visitor meets them. */
   sections?: Record<string, string[]>;
   features?: Record<string, unknown>;
+  /** Where the museum can be visited on the web, once it is public. Shared questions then link back to their idea. */
+  webUrl?: string;
   /** Extra words that keep a story out of the window, on top of the app's own list. */
   neverMatch?: string[];
-  /** Newer model names for the guide, by provider, for when an old one is retired. */
-  models?: Record<string, string>;
 };
 
 export type Artwork = {

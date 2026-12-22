@@ -13,18 +13,18 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { NarratorProvider } from './audio/NarratorProvider';
 import { LibraryProvider } from './content/LibraryProvider';
-import { GuideProvider } from './guide/GuideProvider';
+import { forgetOldKeys } from './guide/forgetOldKeys';
 import { navigationRef, type Routes } from './navigation/routes';
 import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
 import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
-import { GuideScreen } from './screens/GuideScreen';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
 import { ListenScreen } from './screens/ListenScreen';
 import { PlanScreen } from './screens/PlanScreen';
+import { ContentsScreen, EditionScreen, ReadScreen } from './screens/ReadScreen';
 import { ReceptionScreen } from './screens/Reception';
 import { CollectionScreen, RoomScreen, TopicsScreen } from './screens/Rooms';
 import { ClosingScreen, EntranceScreen } from './screens/Scenes';
@@ -45,9 +45,7 @@ export default function App() {
           <LibraryProvider>
             <StoriesProvider>
               <NarratorProvider>
-                <GuideProvider>
-                  <Museum />
-                </GuideProvider>
+                <Museum />
               </NarratorProvider>
             </StoriesProvider>
           </LibraryProvider>
@@ -68,6 +66,10 @@ function Museum() {
   const open = ready && (fontsLoaded || !!fontError);
   const start = useMemo(() => initialState(ROOM_NAMES), []);
   const onStateChange = useBrowserHistory(ROOM_NAMES);
+
+  useEffect(() => {
+    forgetOldKeys().catch(() => {});
+  }, []);
 
   useEffect(() => {
     if (open) SplashScreen.hideAsync();
@@ -94,12 +96,14 @@ function Museum() {
         <Stack.Screen name="Ideas" component={IdeasScreen} />
         <Stack.Screen name="Idea" component={IdeaScreen} />
         <Stack.Screen name="Listen" component={ListenScreen} />
+        <Stack.Screen name="Read" component={ReadScreen} />
+        <Stack.Screen name="Contents" component={ContentsScreen} />
+        <Stack.Screen name="Edition" component={EditionScreen} />
         <Stack.Screen name="Window" component={WindowScreen} />
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
         <Stack.Screen name="Book" component={BookScreen} />
         <Stack.Screen name="About" component={AboutScreen} />
-        <Stack.Screen name="Guide" component={GuideScreen} />
         <Stack.Screen name="Closing" component={ClosingScreen} />
         <Stack.Screen name="Quiz" component={QuizScreen} />
       </Stack.Navigator>

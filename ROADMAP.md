@@ -24,13 +24,13 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 - **Deck size:** new decks 25–30 cards. Finished decks ship **in full**; `cardCount` = full deck size. No starter/launch subsets.
 
 ### Live World Echo
-- Echo runs **only** when `card.echoEnabled === true`. Missing/false/non-boolean = off (RSS and BYOK alike).
+- Echo runs **only** when `card.echoEnabled === true`. Missing/false/non-boolean = off.
 - Safeguards: tragedy-topic blocklist; stories are paired with ideas by meaning, not by shared keywords, in a scheduled GitHub job (`tools/window/README.md`); calmer feeds (business, science, tech, education, arts); "Matched automatically" label; user switch to turn Echo off; show only title + source + link, never article text.
-- BYOK AI output is labelled AI-generated and prompted to stay neutral and descriptive.
+- The museum never pays for AI answers (G, 2026-12-22). "Ask the guide" hands the question to the reader's own AI app; answers appear there, not in the museum. No API keys: Google's and Anthropic's API terms say "not for consumer use".
 
 ### App architecture
 - **One Expo (React Native + TypeScript) codebase**: web test-launch first (hosted free on GitHub Pages), then native iOS/Android via EAS. No rewrite.
-- Modular: content, matcher (shared by Echo and "Match my content"), AI provider (BYOK), news sources, progress.
+- Modular: content, matcher (shared by Echo and "Match my content"), AI hand-over, news sources, progress.
 - Daily reminder: an optional notification (off by default) that names today's three books and opens today's works. The phone schedules it itself, so no server is needed. It stops after a month without a visit.
 - Progress keyed by card ID, so deck updates never reset streaks or duplicate cards.
 - App tolerates unknown fields (future-proof); feature switches can live in `catalog.json`.
@@ -50,7 +50,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 | Wave 1 clean-up and headline pass | Done and audited |
 | Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–131 done; next is #132–151 |
 | Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 104 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
-| Version 1 features | Built: audio guide, live news window, optional AI guide, reminders, vibration. Phone-only parts are tested after the prototype is frozen |
+| Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
 ---
@@ -58,9 +58,11 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 ## 3. Plan
 
 1. **Web prototype** (Expo, browser + Expo Go): card reader, bundled starter deck, catalog sync, Go Deeper sheets, sample Echo, theme.
-2. **Full v1 features:** live RSS Echo with safeguards, BYOK AI (Gemini free tier first, Test Connection), audio, quizzes, streaks, reminders.
+2. **Full v1 features:** live RSS Echo with safeguards, "Ask the guide" through the reader's own AI app, audio, quizzes, streaks, reminders.
 3. **Web test-launch** on GitHub Pages.
-   - Before release: give readers a way to report an AI answer (Google Play asks for this), and check Google's terms for Gemini's free plan with readers in Europe.
+   - After the freeze: try on real phones how ChatGPT, Claude and Gemini receive shared text. A link back into the museum can be added once the app has web links.
+   - Before release: improve how often news fits an idea. On 2026-12-22 real headlines matched about 1 idea in 100, some loosely (G: important). Options: more feeds, better keywords in the decks, or a smarter matcher.
+   - If the app is ever sold or shows ads: Project Gutenberg's licence then asks for a royalty or for its name and pages to be taken out of the texts. Check it first.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
 5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.
 
@@ -68,7 +70,8 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 
 ## 4. Future features (after v1)
 
-- **Match my content:** user shares text/link (free, on-device matcher) or audio/video (via BYOK AI) → app suggests matching cards. Share-sheet entry ("Share to MyStash").
+- **Full books in the app** (G chose this first, 2026-12-22): built. Each idea opens the book at its passage. The three scanned works are not shown, only linked.
+- **Match my content:** user shares text/link (free, on-device matcher) or audio/video (needs AI; no way without keys chosen yet) → app suggests matching cards. Share-sheet entry ("Share to MyStash").
 - **Community cards:** in-app submission (form/email, no server) → Genni curates → `[GPT]` formats → ships in updates with `contributor` credit. Curated-only publishing avoids live-UGC moderation rules.
 - **Contests:** e.g. "Card of the Month"; official rules name the developer as sponsor (Apple guideline 5.3).
 - **Offline full-book reader:** book texts stored in the repo (`books/`), downloaded on demand. Scanned books (Capital, The Man Versus the State) need a clean text first.

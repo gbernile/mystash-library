@@ -13,12 +13,15 @@ export type Routes = {
   Ideas: { bookId: string };
   Idea: { id: string; walk: Walk };
   Listen: { id: string; walk: Walk };
+  /** The book itself: at an idea's passage, at a line, or where the reader left off. */
+  Read: { bookId: string; card?: string; line?: number };
+  Contents: { bookId: string };
+  Edition: { bookId: string };
   Window: { id: string };
   Collection: undefined;
   Desk: undefined;
   Book: undefined;
   About: undefined;
-  Guide: undefined;
   Closing: undefined;
   Quiz: undefined;
 };

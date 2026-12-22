@@ -9,7 +9,9 @@ export const WINDOW_URL =
 /** Feature switches. catalog.json can override any of these with a `features` object. */
 export const DEFAULT_FEATURES = {
   window: true,
-  /** Answers from the reader's own AI account. */
+  /** Questions about an idea, handed over to the reader's own AI app. */
   guide: true,
+  /** Whole books, opened from their ideas. */
+  fullText: true,
 };
 export type Features = typeof DEFAULT_FEATURES;
