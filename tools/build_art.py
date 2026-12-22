@@ -136,6 +136,28 @@ PROVISIONAL = {
     'science-and-education': (436840, (.1, .07, .92, .93), (.5, .4), 'Self-Portrait with Two Pupils', 'Adélaïde Labille-Guiard', '1785'),
     'natural-history-selborne': (435923, F, (.55, .5), 'Stoke-by-Nayland', 'John Constable', 'about 1810–11'),
     'forms-of-water': (11130, F, (.35, .5), 'Northeaster', 'Winslow Homer', '1895'),
+    # Wave 2, first batch
+    'on-benefits': (437422, F, (.45, .3), 'Charity', 'Guido Reni', 'about 1630'),
+    'king-james-bible': (436205, F, (.5, .7), 'Landscape with Moses and the Burning Bush', 'Domenichino', '1610–16'),
+    # Calligraphy only: no pictures of people for the Koran
+    'quran-rodwell': (454662, (.07, .13, .86, .87), (.5, .5), 'Folio from the “Blue Qur’an”', 'Unidentified calligrapher', '800s to mid-900s'),
+    'upanishads-paramananda': (75909, (.13, .1, .85, .9), (.5, .5), 'Palampore (bed cover) with a flowering tree', 'Unidentified maker', 'early 1700s'),
+    'physics-and-politics': (436782, F, (.5, .5), 'Capriccio with St. Paul’s and Old London Bridge', 'Antonio Joli', 'about 1745'),
+    'human-machine-bennett': (451402, (.08, .04, .94, .97), (.5, .5), 'The Elephant Clock', 'Unidentified artist, from a book by al-Jazari', '1315'),
+    'happiness-hilty': (436882, F, (.55, .45), 'The Grape Harvest', 'Léon-Augustin Lhermitte', '1884'),
+    'the-pleasures-of-life': (437301, F, (.45, .5), 'The Public Garden at Pontoise', 'Camille Pissarro', '1874'),
+    'dance-of-life': (438817, F, (.4, .5), 'The Dance Class', 'Edgar Degas', '1874'),
+    'pushing-to-the-front': (10158, F, (.6, .4), 'Sunrise on the Matterhorn', 'Albert Bierstadt', 'after 1875'),
+    'what-social-classes-owe-to-each-other': (21126, F, (.5, .4), 'Young Husband: First Marketing', 'Lilly Martin Spencer', '1854'),
+    'conquest-of-bread': (437082, F, (.6, .5), 'The Baker’s Cart', 'Jean Michelin', '1656'),
+    'gospel-of-wealth': (438815, F, (.45, .4), 'Madame Georges Charpentier and Her Children', 'Auguste Renoir', '1878'),
+    'history-standard-oil': (437309, F, (.65, .5), 'Steamboats in the Port of Rouen', 'Camille Pissarro', '1896'),
+    'harmonies-political-economy': (437680, F, (.3, .5), 'The Bridge at Villeneuve-la-Garenne', 'Alfred Sisley', '1872'),
+    'woman-and-labour': (436932, F, (.38, .5), 'The Lacemaker', 'Nicolaes Maes', 'about 1656'),
+    'political-economy-jevons': (436012, F, (.5, .5), 'The Fishing Boat', 'Gustave Courbet', '1865'),
+    'economy-machinery-manufactures': (13180, F, (.75, .5), 'The Factory Village', 'Julian Alden Weir', '1897'),
+    'thrift-smiles': (437656, F, (.45, .5), 'The Gardener', 'Georges Seurat', '1882–83'),
+    'art-of-writing': (10828, F, (.45, .5), 'The Writing Master', 'Thomas Eakins', '1882'),
 }
 
 
@@ -190,5 +212,7 @@ if __name__ == '__main__':
         works.update(pool.map(build, todo))
     books = [b['id'] for b in json.loads((ROOT / 'catalog.json').read_text())['books']]
     print('no work yet:', [b for b in books if b not in works])
-    manifest.write_text(json.dumps({'schemaVersion': 1, 'works': {b: works[b] for b in books if b in works}},
+    # Pictures may be ready before their books are in the catalogue
+    order = books + [b for b in {**APPROVED, **PROVISIONAL} if b not in books]
+    manifest.write_text(json.dumps({'schemaVersion': 1, 'works': {b: works[b] for b in order if b in works}},
                                    ensure_ascii=False, indent=1) + '\n')
