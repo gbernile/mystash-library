@@ -40,6 +40,13 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — House style for the ideas, and automatic checks`
+
+- **House style (new, ROADMAP.md, "House style for the museum's own words"):** a copy edit of all 5,548 ideas found the same few habits everywhere. Genni's decision: fix them. The rules cover plain wording, "something to try" as a real act, varied openings, hedging, "Go deeper" in two or three paragraphs, short bridge prompts, American spelling, curly quotation marks, hyphens and one citation pattern. The quiz rule is stricter: the right answer must not be recognizable by its length (it is the longest option in 44% of questions; chance is 33%), no absurd options, no full stops on options.
+- **For `[GPT]`, in this order:** (1) finish the last 14 books of Wave 2 (#207, #209–213, #215–222) under the new rules; (2) then a rewrite pass over the registered decks, Wave 1 first, 20 decks per batch, one `[GPT]` entry per batch. The pass changes only `insight`, `takeaway`, `deepDive`, `bridgePrompt`, `quiz` and the form of `sourceCitation`. It never changes `id`, card order, `headline`, `sourceQuote`, `sourceUrl`, `keywords`, `echoEnabled` or which place a citation points to. Commit each rewritten deck as `handoff/rewrite/<slug>.json`, not over `decks/<slug>.json`: a registered deck that changes without a new `deckVersion` fails the checks, and nothing rewritten should go public before its audit. `[CLAUDE]` audits each batch, moves the files into `decks/` and runs `npm run snapshot`.
+- **Check before committing:** `python3 tools/check_library.py` (new). It fails on broken structure in `decks/` and `catalog.json`, and prints one "House style" line with the four measured rules.
+- **Automatic checks:** `.github/workflows/checks.yml` now runs that check, the app, plugin and news-job tests, and a visit to the built website in a real browser, on every pull request and every change to `main` (see ROADMAP.md, Workflow).
+
 ### `[2026-12-22] [CLAUDE] — Audited 18 decks of the final Wave 2 batch: all pass`
 
 - **Decks:** #188, #192–206, #208 and #214, 485 cards. All 485 quotes match both the source text and the linked page, and every anchor stands before its quote. Structure, headlines and quiz keys are sound. Quiz options are now better balanced in length: the right answer is the longest in about a third of the quizzes. Registered in `catalog.json`: **208 books, 5,548 cards**.
