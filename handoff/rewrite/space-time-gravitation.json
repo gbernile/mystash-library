@@ -1,0 +1,777 @@
+[
+  {
+    "id": "space-time-gravitation-001",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "The light race ended in a tie",
+    "insight": "Michelson and Morley tested whether light traveling in different directions would take different amounts of time to complete its journeys. Rotating the apparatus swapped the two routes, but the expected difference still failed to appear.",
+    "takeaway": "Rotate a ruler when checking an ordinary drawing to see whether its orientation changes your reading.",
+    "sourceQuote": "To test this, the whole apparatus was rotated through a right angle, so that what had been the up-and-down course became the transverse course, and vice versa. Our two competitors interchanged courses, but still the result was a dead-heat.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter I: The FitzGerald Contraction, p. 16 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 28)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=28",
+    "deepDive": "The physicists Albert Michelson and Edward Morley investigated an expected consequence of the hypothesis that light traveled through a stationary medium called the aether. The laboratory’s motion relative to that proposed medium might affect two perpendicular light journeys differently. If it did, the apparatus ought to reveal the difference.\n\nEddington presents the null result through a comparison with two competitors reaching their destination together. Rotation was a significant part of the investigation because it exchanged which of the physical paths was associated with each orientation. The result could not readily be dismissed by assuming that one of the original directions had accidentally been favorable.\n\nThe null result did not on its own establish every feature of Einstein’s later theory, but it was an important contribution to the investigation of motion and the propagation of light. In this example, deliberately changing the direction of the apparatus made a mathematical expectation easier to test experimentally.",
+    "keywords": [
+      "michelson",
+      "interferometer",
+      "light",
+      "rotation",
+      "orientation"
+    ],
+    "bridgePrompt": "Why would switching two directions be a useful test of a predicted difference?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What happened when the experimental apparatus was rotated by a right angle?",
+      "options": [
+        "The expected difference between the two paths still failed to appear",
+        "The expected difference changed direction when the paths were swapped",
+        "The expected difference doubled when the two directions were exchanged"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "space-time-gravitation-002",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Could different materials contract the same way?",
+    "insight": "FitzGerald’s historical contraction hypothesis had to explain the same experimental result for wood, stone, and metal. Eddington points out that the proposed contraction could not depend on the material of the apparatus.",
+    "takeaway": "Compare the reading from a wooden ruler and a metal ruler when measuring the same object.",
+    "sourceQuote": "The course is marked out in the rigid material apparatus, and we have to suppose that the length of any part of the apparatus changes as it is turned in different directions with respect to the aether-current. It is found that the kind of material—metal, stone or wood—makes no difference to the experiment. The contraction must be the same for all kinds of matter; the expected delay depends only on the ratio of the speed of the aether current to the speed of light, and the contraction which compensates it must be equally definite.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter I: The FitzGerald Contraction, p. 17 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 29)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=29",
+    "deepDive": "Eddington’s explanation starts with the problem of explaining why the difference expected in interferometer measurements did not appear. One historical response was to propose that the physical dimensions of the apparatus changed with its orientation relative to the proposed aether. Merely imagining a flexible scale was insufficient.\n\nIf the effect had depended on the particular elasticity or composition of the apparatus, replacing its material could have exposed a different result. Eddington emphasizes that the required amount of contraction was fixed by the very difference in light travel times it was meant to explain. In modern special relativity, length contraction is a relation between measurements in different inertial frames and not a material deformation caused by passage through a preferred aether.\n\nA rod has its proper length in its own inertial rest frame. The historical hypothesis is valuable in context because its demands reveal why the problem could not be addressed merely by assigning each substance a different convenient response. The explanation had to account for different materials.",
+    "keywords": [
+      "contraction",
+      "materials",
+      "interferometer",
+      "dimensions",
+      "hypothesis"
+    ],
+    "bridgePrompt": "Why does the same observation across different materials matter when testing an explanation?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What did the historical contraction explanation require?",
+      "options": [
+        "A different contraction for each kind of material in the apparatus",
+        "The same compensating contraction for every apparatus material",
+        "A contraction depending on the material’s ordinary elasticity"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "space-time-gravitation-003",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Why moving observers disagree about clock speed",
+    "insight": "In special relativity, two observers moving uniformly relative to each other each measure their own clock’s duration normally and assign a longer duration to the corresponding process of the other observer. Eddington illustrates the symmetry of the two measurements.",
+    "takeaway": "Label your departure and arrival times with the clock you used when keeping a travel diary.",
+    "sourceQuote": "He therefore judges that our cigar lasted 60 minutes, or twice as long as his own. His cigar lasted 30 minutes by his watch (because the same retardation affects both watch and cigar); and that was in our opinion twice as long as ours, because his watch was going at half-speed.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter I: The FitzGerald Contraction, p. 22 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 34)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=34",
+    "deepDive": "The counterintuitive feature of time dilation is not simply that clocks in relative motion can be assigned different rates. For two ideal observers in uniform relative motion, the comparison goes both ways. Each can regard the other observer’s clock as running slowly when the measurements are made using the observer’s own system of synchronized clocks.\n\nEddington illustrates the result using ordinary processes of equal duration in their respective rest frames. The passage uses a historical example involving cigars as timing devices, but modern treatments use ideal clocks instead. There is no reason to adopt the historical example as a practical activity. There is no contradiction because the observers do not use the same assignments of time to distant events.\n\nComparing clocks at a later actual reunion requires looking at their complete paths through spacetime; that is a different experiment from the pair of indefinitely inertial observers. By distinguishing the clocks’ individual readings from measurements assigned within a specified reference frame, the descriptions become compatible predictions rather than conflicting reports about an absolute universal time.",
+    "keywords": [
+      "dilation",
+      "clocks",
+      "relativity",
+      "motion",
+      "duration"
+    ],
+    "bridgePrompt": "Why does comparing distant durations require knowing which observer’s clocks are used?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What happens in Eddington’s example of two observers in relative motion?",
+      "options": [
+        "Each finds that the other observer’s own process stops entirely",
+        "Both agree that just one of the watches has a slower rate",
+        "Each assigns a longer duration to the other observer’s process"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "space-time-gravitation-004",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Rotating viewpoints change the equations of motion",
+    "insight": "The Newtonian equations used for an unaccelerated observer need extra terms when someone uses rotating coordinates. Eddington gives centrifugal force as an example of a term introduced to account for the rotating frame.",
+    "takeaway": "Turn a printed street map around and see how a single route changes its direction on the page.",
+    "sourceQuote": "The laws of motion are formulated with respect to an unaccelerated observer, and do not apply to a frame of reference rotating with the earth. Yet mathematicians frequently do use a rotating frame. Some modification of the laws is then necessary; and the modification is made by introducing a centrifugal force—not regarded as a real force like gravitation, but as a mathematical fiction employed to correct for the improper choice of a frame of reference.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter II: Relativity, p. 37 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 49)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=49",
+    "deepDive": "A diagram of moving objects can be constructed from the point of view of someone who is turning with a rotating platform or from that of someone observing the platform from a laboratory that is approximately inertial, or unaccelerated. Their descriptions of the paths will differ. A freely moving object can follow a simple path relative to the laboratory while appearing to curve relative to the platform.\n\nNewtonian equations for the rotating frame can include inertial forces that account for the acceleration of its axes. Eddington regards this need for modified equations as a clue about how classical mechanics distinguishes certain classes of observers.\n\nGeneral relativity expresses physical law in a form compatible with arbitrary smooth coordinate descriptions, but this does not make rotation physically indistinguishable from uniform inertial motion. The geometry and the physical conditions still matter. In practical calculations, the rotating reference frame is often convenient precisely because it remains fixed relative to objects whose positions are of interest, even though its equations of motion include additional terms.",
+    "keywords": [
+      "rotation",
+      "coordinates",
+      "mechanics",
+      "reference",
+      "centrifugal"
+    ],
+    "bridgePrompt": "Why can a useful viewpoint require us to change the equations we use?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington say is introduced when using a rotating frame?",
+      "options": [
+        "Additional terms such as a centrifugal force",
+        "A separate gravitational force at every point",
+        "New terms that hold every object stationary"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "space-time-gravitation-005",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "An event specifies both where and when",
+    "insight": "An event in spacetime includes a particular place and a particular instant. Eddington also uses the word event for the physical happening that identifies that place and time, such as a light switching on.",
+    "takeaway": "Write both the place and the time beside an entry in your daily journal.",
+    "sourceQuote": "A point in this space-time, that is to say a given instant at a given place, is called an “event.” An event in its customary meaning would be the physical happening which occurs at and identifies a particular place and time. However, we shall use the word in both senses, because it is scarcely possible to think of a point in space-time without imagining some identifying occurrence.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter III: The World of Four Dimensions, p. 41 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 53)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=53",
+    "deepDive": "Two lights turning on in the same room at different times can be close together in space and yet represent distinct events. Similarly, lights turning on at different locations at the same time as assigned by a particular system of clocks represent different events in another way. In relativistic physics, the location and time coordinates together identify an event within a coordinate description.\n\nThe history of a physical object can then be represented by a series of events, rather than by a spatial shape considered without reference to time. Eddington notes that people often think of these points through physical occurrences which identify them, such as a pulse of light being emitted or a clock showing a given reading.\n\nThe particular numerical coordinates assigned to an event depend on the chosen coordinate system. The event, however, need not be confused with those numbers: another observer may assign different coordinates to the same occurrence. This conceptual distinction is central to the geometric way relativity describes the world.",
+    "keywords": [
+      "spacetime",
+      "events",
+      "coordinates",
+      "occurrence",
+      "history"
+    ],
+    "bridgePrompt": "Why do we need both place and time to identify an event?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington mean by an event in spacetime?",
+      "options": [
+        "A particular place without a specified time",
+        "A particular place and instant in spacetime",
+        "The whole journey of an object through space"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "space-time-gravitation-006",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Observers agree on the interval between events",
+    "insight": "Observers moving relative to one another may assign different time and space separations to events. Eddington explains that the spacetime interval calculated from those separations is independent of the particular observer.",
+    "takeaway": "Describe the same object on a shelf first from your left and then from somebody else’s viewpoint.",
+    "sourceQuote": "We may think of the interval as something intrinsic in external nature—an absolute relation of the two events, which postulates no particular observer. Its practical measurement is suggested by analogy with the distance of two points in space.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter III: The World of Four Dimensions, p. 42 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 54)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=54",
+    "deepDive": "A spacetime diagram is typically drawn using the coordinates of a specified inertial observer, with time along one axis and a spatial coordinate along another. Another inertial observer can describe the same pair of events with different coordinates. The theory specifies how the two descriptions are related, and the interval squared, calculated from the time and space separations, is unchanged by that transformation.\n\nThis is not a claim that the spatial and temporal separations themselves are invariant. Unlike the sum of squares that supplies ordinary distance in Euclidean geometry, the spacetime calculation involves a difference of squares when suitable units have been chosen. Different conventions may use the opposite overall sign without changing the physical distinction.\n\nEddington presents the interval as part of the search for features of the physical world not tied to the motion of an individual observer. For readers, it provides a mathematically precise illustration of what remains common even when observers do not agree on the separate amounts of space and time.",
+    "keywords": [
+      "interval",
+      "invariance",
+      "spacetime",
+      "geometry",
+      "coordinates"
+    ],
+    "bridgePrompt": "What remains the same when different observers assign different space and time coordinates?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Which relation does Eddington describe as independent of the particular observer?",
+      "options": [
+        "The individual spatial distance assigned to the events",
+        "The individual time coordinate assigned to the events",
+        "The spacetime interval between two particular events"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "space-time-gravitation-007",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Cause and effect keep their order",
+    "insight": "If one event sends information that reaches an observer before a second event happens to them, their order is objective. Eddington emphasizes that different inertial observers agree on the order of events capable of causal connection.",
+    "takeaway": "Keep sent and received times distinct when recording the delivery of a message.",
+    "sourceQuote": "To have actual evidence of the occurrence of one event before experiencing the second is a clear proof of their absolute order in nature, which should convince not merely the observer concerned but any other observer with whom he can communicate.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter III: The World of Four Dimensions, p. 45 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 57)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=57",
+    "deepDive": "At first sight, disagreement between moving observers about time might appear to imply that two observers could disagree about whether a particular signal was sent before it was received. Relativity does not permit that reversal. If a signal travels from one event to another at or below the speed of light, both events are in the causal ordering preserved by the allowed transformations between inertial observers.\n\nEddington illustrates this result using the transmission of information to an observer who subsequently experiences another event. The example shows why the conventional choice of distant simultaneity does not remove every objective feature of temporal relations.\n\nPairs of events too far apart in space for a light signal to travel between them in the available time do not have the same kind of invariant ordering. This distinction helps explain the scope of the theory: relativity of time is compatible with a consistent account of causal influence, rather than implying that consequences could be observed before the connected causes.",
+    "keywords": [
+      "causality",
+      "signals",
+      "order",
+      "events",
+      "spacetime"
+    ],
+    "bridgePrompt": "What preserves the order of events that can affect one another?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington regard as proof of the absolute order of two events?",
+      "options": [
+        "Receiving evidence of one event before experiencing the second",
+        "Assigning coordinates to both events from a distant point",
+        "Seeing both events at once from a stationary reference frame"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "space-time-gravitation-008",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Moving observers may disagree on what happens together",
+    "insight": "Special relativity does not give a single observer-independent present moment for events at different places. Eddington depicts different systems of synchronized clocks as associating the same local event with different distant events.",
+    "takeaway": "Note the time zone used when comparing the timestamps of two distant appointments.",
+    "sourceQuote": "Although there is an absolute past and future, there is between them an extended neutral zone; and simultaneity of events at different places has no absolute meaning. For our selected observer all events along OX are simultaneous with one another; for another observer the line of events simultaneous with O would lie in a different direction. The denial of absolute simultaneity is a natural complement to the denial of absolute motion.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter III: The World of Four Dimensions, p. 46 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 58)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=58",
+    "deepDive": "A clock provides a local reading, but deciding that another distant clock has the same reading at the same time requires a way to synchronize clocks across space. Special relativity gives different sets of synchronized clocks to observers in different inertial frames. Eddington represents their assignments geometrically as lines of events that are simultaneous with a selected event.\n\nThose lines point in different directions for observers moving relative to one another. The result is not simply a practical delay in seeing a distant clock, which can be corrected using the time required for a signal to travel. Even after making the appropriate corrections within each frame, the resulting assignments of simultaneity differ.\n\nThe theory nevertheless maintains the invariant order of events capable of affecting one another. This distinction helps clarify the restricted meaning of a present moment that includes distant places. A local occurrence can be dated and experienced directly; which faraway and causally disconnected events count as simultaneous depends on the chosen inertial frame.",
+    "keywords": [
+      "simultaneity",
+      "clocks",
+      "synchronization",
+      "distance",
+      "relativity"
+    ],
+    "bridgePrompt": "Why do moving observers assign different distant events to the same moment?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington say about simultaneity at different places?",
+      "options": [
+        "It means the same thing for every moving observer",
+        "It depends on the observer’s assignment of time",
+        "It means seeing several light signals at once"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "space-time-gravitation-009",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "You can feel weightless even where gravity acts",
+    "insight": "Feeling your weight comes from support, such as the chair or floor keeping you from falling freely. Eddington uses that distinction to explain why an astronaut can feel weightless while remaining in Earth’s gravitational field.",
+    "takeaway": "Notice how your chair supports you while you are sitting still.",
+    "sourceQuote": "It will be seen that the sensation of weight is not felt when we are free to respond to the force of gravitation; it is only felt when something interferes to prevent our falling. It is primarily the floor or the chair which causes the sensation of weight by checking the fall.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter IV: Fields of Force, p. 59 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 71)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=71",
+    "deepDive": "An astronaut orbiting Earth does not ordinarily experience the pressure of standing on a floor, even though Earth’s gravitation is important in determining the orbit. Instead, the astronaut and the nearby spacecraft follow nearly the same paths in free fall. A spring scale that requires a supported load would measure little or no apparent weight during ideal free fall.\n\nEddington contrasts this situation with the familiar sensation of standing or sitting, when contact with a support prevents a body from following its natural freely falling motion. This does not mean that no gravitational effects exist around the astronaut. Different parts of an extended object can experience tidal effects resulting from the variation of the gravitational influence across space.\n\nThe important distinction concerns the local force from the supporting surface. In everyday situations it is easy to identify what a scale reads with the gravitational field itself. The free fall example shows why the conditions of support and motion are also significant when interpreting such a measurement.",
+    "keywords": [
+      "weightlessness",
+      "gravitation",
+      "support",
+      "orbit",
+      "mechanics"
+    ],
+    "bridgePrompt": "How can an astronaut feel weightless when Earth’s gravity still acts?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What produces the familiar sensation of weight in the example?",
+      "options": [
+        "The absence of anything that supports the body",
+        "The distance between the body and sources of gravity",
+        "The support that prevents a body from falling freely"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "space-time-gravitation-010",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Why an accelerating lift makes you feel heavier",
+    "insight": "An accelerating lift pushes a person upward more strongly than a lift rising at a steady speed. Eddington points out that acceleration changes both the felt weight and the measurable supporting force.",
+    "takeaway": "Notice when the sensation of changing weight begins and ends on an ordinary elevator ride.",
+    "sourceQuote": "The feeling disappears as soon as the motion becomes uniform; it is associated only with the change of motion of the lift, that is to say, the acceleration. Increased weight is not only a matter of sensation; it is shown by any physical experiments that can be performed.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter IV: Fields of Force, p. 58 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 70)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=70",
+    "deepDive": "A scale measures the force exerted on its sensing mechanism, which can change when the supporting platform accelerates. If a lift accelerates upward, its floor must exert additional supporting force on a person inside, and a scale resting on that floor registers a greater apparent weight. When the lift moves upward with a steady velocity, the additional supporting force is no longer required.\n\nEddington uses the contrast to examine the physical effects of acceleration, emphasizing that the experience is not confined to a subjective feeling. The behavior of mechanical instruments changes as well. Across a sufficiently small laboratory, a uniformly accelerated frame resembles a laboratory experiencing an additional uniform gravitational field.\n\nOver an extended area, differences in gravitational effects from place to place may allow the two situations to be distinguished. The lift is useful as a relatively familiar thought experiment because it shows which features of the motion matter to local mechanical measurement: acceleration changes the relevant forces, whereas uniform motion does not.",
+    "keywords": [
+      "acceleration",
+      "weight",
+      "instruments",
+      "lift",
+      "motion"
+    ],
+    "bridgePrompt": "Why does acceleration feel different from movement at a steady speed?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "When does the lift’s additional sensation of weight disappear?",
+      "options": [
+        "When the upward movement becomes uniform again",
+        "When the lift reaches its highest absolute speed",
+        "When the lift returns to the floor where it began"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "space-time-gravitation-011",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "A clock measures time along its own path",
+    "insight": "A clock measures the elapsed time along its own path through spacetime. Eddington calls this proper time and distinguishes it from the time an independent observer assigns to events along that path.",
+    "takeaway": "Use the same clock to note the start and finish of your next walk.",
+    "sourceQuote": "It is the time as perceived by an observer, or measured by a clock, carried on the particle. This is called the proper-time; and, of course, it will not in general agree with the time-reckoning of the independent onlooker who is supposed to be watching the whole proceedings.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter IV: Fields of Force, p. 64 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 76)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=76",
+    "deepDive": "A clock traveling with an object supplies a sequence of readings along that object’s particular history. The difference between two of those readings gives the object’s elapsed proper time between the corresponding events. In special relativity, proper time depends on the spacetime path linking the events. In general relativity, the geometry of spacetime further enters the calculation.\n\nEddington introduces the term through the contrast between a clock traveling with a particle and an independent observer using another coordinate system. Both observers can describe the history of the same traveling clock, but the time coordinate they use need not equal its proper time.\n\nAn especially useful feature of proper time is that it refers to a particular physical process: a clock moving along a chosen trajectory and recording its ticks. There is no need to identify an absolute distant time coordinate before considering the readings of that clock. This helps connect the mathematical treatment of spacetime to the ordinary act of timing a journey with a clock.",
+    "keywords": [
+      "clocks",
+      "trajectory",
+      "interval",
+      "duration",
+      "timing"
+    ],
+    "bridgePrompt": "How does a clock measure the duration along its own path through spacetime?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington call proper time?",
+      "options": [
+        "The elapsed time always assigned by an independent onlooker",
+        "The elapsed time measured by a clock traveling with the particle",
+        "The same absolute time reading everywhere throughout space"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "space-time-gravitation-012",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Free-falling paths reveal the shape of spacetime",
+    "insight": "Ideal objects falling freely follow geodesics, and their paths can help reveal spacetime’s geometry. Eddington treats those natural tracks as evidence of the world’s underlying geometric properties.",
+    "takeaway": "Look at the orbit of a satellite in a reliable diagram and notice how its path follows the surroundings.",
+    "sourceQuote": "Such tracks are called geodesics. Geodesics can be traced practically, because they are the tracks of particles undisturbed by material impacts. By the practical tracing of these geodesics we have the best means of studying the character of the natural geometry of the world.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter IV: Fields of Force, p. 68 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 80)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=80",
+    "deepDive": "The geometric description of gravitation changes the role of the trajectory of a freely falling test object. In a classical description, an object not traveling in a straight line at a steady speed may be explained by introducing an attractive gravitational force. General relativity describes the corresponding ideal free motion using the geodesics of spacetime geometry.\n\nLocal measurements along a freely falling trajectory can agree with those of an inertial observer, while the relationship between neighboring trajectories can reflect the curvature of spacetime. Eddington presents the tracks of particles as a practical means of learning about this geometry. The approximation requires excluding non-gravitational interactions such as pushes from material objects.\n\nIt also distinguishes a test particle from a massive body whose own gravitational effects must be included in the description. Observations of appropriate trajectories can therefore help determine geometrical properties rather than merely supplying examples of a geometry already known. The motion and the geometry are related through a testable theory.",
+    "keywords": [
+      "geodesic",
+      "trajectories",
+      "curvature",
+      "gravitation",
+      "geometry"
+    ],
+    "bridgePrompt": "How can the paths of freely falling objects help us understand spacetime?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Which tracks does Eddington identify as useful for studying the geometry of the world?",
+      "options": [
+        "Trajectories determined only by contact and friction",
+        "Curves marked along the walls of a rigid container",
+        "Geodesics traced by particles free of material impacts"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "space-time-gravitation-013",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "A curved-looking surface can mislead",
+    "insight": "Different two-dimensional geometries are distinguished by measurements made within them. Eddington warns that imagining such spaces as surfaces in ordinary three-dimensional space can help in some respects and mislead in others.",
+    "takeaway": "Roll graph paper loosely into a tube and notice whether its marked squares change size along the paper.",
+    "sourceQuote": "We thus see that there are different kinds of two-dimensional space, betrayed by different metrical properties. They are naturally visualised as different surfaces in Euclidean space of three dimensions. This picture is helpful in some ways, but perhaps misleading in others.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter V: Kinds of Space, p. 73 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 85)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=85",
+    "deepDive": "A flat sheet of graph paper can be rolled into a cylinder without substantially changing the lengths of its grid lines or the angles at which neighboring lines meet. The paper’s appearance in surrounding space changes dramatically, yet local measurements confined to the paper can remain the same.\n\nA sheet cannot generally be laid smoothly over a sphere without stretching, compressing, or cutting it. Eddington uses examples of this kind to distinguish geometries through their own measurable properties rather than the shapes visible from outside. This is useful preparation for understanding relativity, where a picture of spacetime bending into another dimension is not the definition of its curvature.\n\nThe intrinsic relations can be specified mathematically without first describing a surrounding space in which spacetime is embedded. When using a curved surface as an illustration, the distinction also prevents misleading interpretations: bending a thin sheet changes some features of the larger spatial arrangement while potentially preserving all its local intrinsic distances.",
+    "keywords": [
+      "intrinsic",
+      "geometry",
+      "cylinder",
+      "sphere",
+      "surface"
+    ],
+    "bridgePrompt": "How can we tell a surface’s own geometry apart from its appearance from outside?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How does Eddington distinguish different kinds of two-dimensional space?",
+      "options": [
+        "By their differing measurable geometric properties",
+        "By the distinct materials of which they are made",
+        "By their appearance from three-dimensional space"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "space-time-gravitation-014",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Acceleration cannot undo every effect of gravity",
+    "insight": "Free fall can remove the locally felt gravitational field, but acceleration cannot erase every gravitational effect across space. Eddington distinguishes that local force from the objective changes to spacetime caused by matter.",
+    "takeaway": "Find a diagram of tides and notice how the Moon’s pull varies across different parts of Earth.",
+    "sourceQuote": "Thus, although a gravitational field of force is not an absolute thing, and can be imitated or annulled at any point by an acceleration of the observer or a change of his mesh-system, nevertheless the presence of a heavy particle does modify the world around it in an absolute way which cannot be imitated artificially. Gravitational force is relative; but there is this more complex character of gravitational influence which is absolute.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter V: Kinds of Space, p. 77 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 89)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=89",
+    "deepDive": "At one particular location a freely falling observer can describe nearby motion using an approximately inertial frame. However, gravitational effects extending across a region of spacetime involve more than the apparent acceleration at a single point. Two nearby freely falling objects can change their separation because their geodesics differ.\n\nSuch tidal effects depend upon the curvature of spacetime, and remain relevant even if the observers themselves do not feel a supporting force. Eddington stresses this distinction when explaining why the equivalence between a local gravitational field and the effects of acceleration cannot erase every physical difference associated with a mass. The local nature of the argument matters.\n\nConditions throughout a laboratory need not be identical to those measured at a single event. By comparing the motions of neighboring test objects, investigators can probe features that are not recorded by the individual accelerometer of a freely falling observer. This is one of the ways the geometry of spacetime acquires a concrete link to observations in the theory.",
+    "keywords": [
+      "curvature",
+      "tidal",
+      "acceleration",
+      "geodesics",
+      "gravitation"
+    ],
+    "bridgePrompt": "Why can free fall remove a local supporting force without removing spacetime curvature?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What gravitational influence does Eddington say cannot be erased by acceleration?",
+      "options": [
+        "The local apparent force measured by an individual standing observer",
+        "The modification of the surrounding world due to a massive particle",
+        "The gravitational acceleration assigned to a body in a particular grid"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "space-time-gravitation-015",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Empty space need not have flat geometry",
+    "insight": "An empty region need not be geometrically flat. Eddington says the law of gravitation restricts which kinds of spacetime can occur even where there is no matter.",
+    "takeaway": "Look at a map of an empty stretch of countryside and notice that absence of buildings does not imply flat terrain.",
+    "sourceQuote": "The answer is that only certain kinds of space-time can occur in an empty region in nature. The law which determines what kinds can occur is the law of gravitation.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter V: Kinds of Space, p. 77 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 89)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=89",
+    "deepDive": "The space outside a star is a useful idealization for thinking about this question. Even in a model containing no matter just outside the star, a freely falling test object moving through that region can follow a trajectory different from the one it would follow in flat spacetime.\n\nThe gravitational field in general relativity is described using a metric and the associated curvature of spacetime. In the simplest vacuum equations, particular combinations of curvature vanish while the complete curvature need not vanish. This distinction allows a theoretical description of the geometry surrounding a massive body without requiring matter at each location through which the test object moves.\n\nEddington presents the law of gravitation as restricting the permitted geometries of empty regions. His discussion helps readers recognize that vacuum is not another term for geometric flatness. Information about how a region fits into a larger spacetime, including boundary conditions and the surrounding distribution of matter, can be relevant to determining its geometry.",
+    "keywords": [
+      "vacuum",
+      "curvature",
+      "geometry",
+      "gravitation",
+      "matter"
+    ],
+    "bridgePrompt": "Why can otherwise empty space still have a curved geometry?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What governs which kinds of spacetime can occur in an empty region?",
+      "options": [
+        "The presence of local material particles at every point",
+        "The choice to permit every possible geometry equally",
+        "The gravitational law that restricts its permitted geometry"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "space-time-gravitation-016",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Light’s locally measured speed stays constant",
+    "insight": "A speed calculated using coordinates across the solar system is not the same as a speed measured locally. Eddington explains that light near the Sun has the same locally measured speed as light measured in a terrestrial experiment.",
+    "takeaway": "Compare the distance measured on a street map with the actual distance you walk along a marked route.",
+    "sourceQuote": "This does not mean that an observer determining the velocity of light experimentally at a spot near the sun would detect the decrease; if he performed Fizeau’s experiment, his result in kilometres per second would be exactly the same as that of a terrestrial observer. It is the coordinate velocity that is here referred to, described in terms of the quantities r, θ, t, introduced by the observer who is contemplating the whole solar system at the same time.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VI: The New Law of Gravitation and the Old Law, p. 98 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 110)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=110",
+    "deepDive": "A coordinate system spanning a large region of curved spacetime assigns numbers to locations and times. Those numbers do not necessarily reproduce every local distance and clock reading. A calculated coordinate speed of light can therefore depend on the position or particular coordinate system chosen.\n\nEddington discusses an example near the Sun and explicitly distinguishes the coordinate speed from the result of an experiment performed locally. Locally, an inertial observer measures the ordinary vacuum speed of light. The distinction prevents a mathematical result about coordinate rates from being read as a claim about a different local physical constant.\n\nWhen an observer describes the course of a light signal across a large region, the geometry matters to its travel time as expressed in the relevant coordinates. A description of the actual local measurement and a computation involving the global coordinates can both be legitimate, provided we do not confuse their quantities.",
+    "keywords": [
+      "light",
+      "velocity",
+      "coordinates",
+      "measurement",
+      "locality"
+    ],
+    "bridgePrompt": "How can a coordinate speed vary while a locally measured speed remains constant?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington say an observer measuring light locally near the Sun would find?",
+      "options": [
+        "The same measured speed of light as a terrestrial observer",
+        "A lower measured vacuum light speed than on the Earth",
+        "A changing local light speed depending on its direction"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "space-time-gravitation-017",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Trapped light adds mass to a system",
+    "insight": "Radiation inside an enclosed system adds to the total inertia of that system, Eddington explains. The contained energy contributes to its mass even though a single photon has zero rest mass.",
+    "takeaway": "Look up how a rechargeable battery stores energy even though its casing appears unchanged.",
+    "sourceQuote": "Imagine a hollow body, with radiant heat or light-waves traversing the hollow; the mass of the body will be the sum of the masses of the material and of the radiant energy in the hollow; a greater force will be required to shift it because of the light-waves contained in it. Now let us weigh it with scales or a spring-balance. Will it also weigh heavier on account of the radiation contained, or will the weight be that of the solid material alone?",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VII: Weighing Light, p. 102 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 114)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=114",
+    "deepDive": "A sealed, idealized container can provide a useful model because its contents may include more than material particles at rest. Electromagnetic radiation repeatedly reflected from its walls possesses energy and momentum. If the total energy of the closed container increases in its rest frame, its mass increases according to the mass and energy relation.\n\nEddington describes this aspect of radiation by imagining that a force must move the entire body, including the contribution of the radiation inside it. The system should be distinguished from an isolated photon. Photons have zero invariant mass; the total invariant mass of a collection depends on the system’s combined energy and momentum.\n\nThis distinction helps explain how radiation contributes to mechanical and gravitational effects. It does not give individual photons the same rest mass as material objects. The example is especially helpful if one is accustomed to treating matter as the only contribution to a body’s mass, since it indicates why other forms of energy also matter to the calculation.",
+    "keywords": [
+      "radiation",
+      "energy",
+      "inertia",
+      "mass",
+      "photons"
+    ],
+    "bridgePrompt": "Why does energy within a closed system contribute to the mass of that system?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What contributes to the inertia of the hypothetical body Eddington describes?",
+      "options": [
+        "The material container without any of its radiant energy",
+        "The material container as well as the radiation inside it",
+        "The radiant energy alone, independently of its container"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "space-time-gravitation-018",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Two eclipse sites reduced weather risk",
+    "insight": "Weather can make a rare astronomical observation impossible at one site. Eddington explains that two expeditions were sent to separate locations during the 1919 eclipse so a local setback would not spoil the whole opportunity.",
+    "takeaway": "Plan a nearby sheltered alternative to an outdoor visit that might be affected by poor weather.",
+    "sourceQuote": "Two expeditions were sent to different places on the line of totality to minimise the risk of failure by bad weather.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VII: Weighing Light, p. 104 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 116)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=116",
+    "deepDive": "The total solar eclipse of 1919 presented an opportunity to examine the apparent positions of stars whose light traveled close to the Sun. The eclipse allowed such measurements because the bright Sun normally prevents us seeing nearby stars. Only sites where the eclipse was total could supply these observations.\n\nLocal weather could determine whether a photograph was usable. Eddington records that expeditions were sent to separate sites, Sobral in Brazil and Principe in the Gulf of Guinea, so that unfavorable weather at either would not necessarily prevent all observations.\n\nThe experimental design also created opportunities for comparisons among observations made using different arrangements. The expeditions used special astronomical equipment. This historical account is not an invitation to look directly at the Sun. More sites did not themselves guarantee that the results would be accurate; each instrument and reading still required evaluation. A scientific test requires attention not only to the prediction but to the practical opportunity to test it.",
+    "keywords": [
+      "eclipse",
+      "astronomy",
+      "observations",
+      "weather",
+      "redundancy"
+    ],
+    "bridgePrompt": "How can using more than one location help protect an observation from local weather?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why were the two eclipse expeditions sent to different places?",
+      "options": [
+        "To ensure they experienced different dates of the eclipse",
+        "To obtain the readings with the same physical instrument",
+        "To reduce the risk of losing observations to bad weather"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "space-time-gravitation-019",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Comets helped test why starlight bends",
+    "insight": "Eddington considers whether a dense atmosphere around the Sun could bend starlight by refraction. He uses the behavior of comets passing through that region to test another effect such a dense medium would produce.",
+    "takeaway": "Look for one other sign a proposed explanation should account for when something behaves unexpectedly at home.",
+    "sourceQuote": "Several comets have been known to approach the sun within the limits of distance here considered. If they had to pass through an atmosphere of the density required to account for the displacement, they would have suffered enormous resistance. Dr Crommelin has shown that a study of these comets sets an upper limit to the density of the corona, which makes the refractive effect quite negligible.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VII: Weighing Light, p. 111 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 123)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=123",
+    "deepDive": "Deflection of light by itself may leave open a question about which mechanism produced the observed change of direction. Refraction in a material medium is familiar from observations of light passing through lenses or layers of different density. Eddington discusses the suggestion that a medium around the Sun might account for the apparent star displacements recorded during the eclipse.\n\nIf that medium had the density needed to supply the required deflection, comets traveling through it should also have encountered considerable resistance. He reports that the behavior of such comets supported limits on the density incompatible with the proposed refractive explanation. This is a historical example of telling proposed mechanisms apart by examining consequences in another area.\n\nIts force depends on the assumed properties of the proposed medium and the accuracy of the comparisons. A plausible account of one measured effect becomes less satisfactory when it would have to produce a separate effect that other observations constrain. Multiple kinds of evidence can sharpen a test beyond the original measurement.",
+    "keywords": [
+      "refraction",
+      "comets",
+      "corona",
+      "deflection",
+      "alternatives"
+    ],
+    "bridgePrompt": "How can a proposed explanation be tested by looking for another effect it predicts?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What independent observation did Eddington use to test the refractive explanation?",
+      "options": [
+        "The motion of comets that came close to the Sun",
+        "The orbits of planets far away from the Sun",
+        "The brightness of stars photographed in daylight"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "space-time-gravitation-020",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Why Mercury's orbit slowly turns",
+    "insight": "Newton’s ideal two-body planetary orbit is a fixed ellipse. Eddington notes that Einstein’s theory predicts a nearly elliptical path that advances a little with each revolution, a difference that helped test the theory using Mercury.",
+    "takeaway": "Notice the difference between moving around an oval and turning the oval itself on a page.",
+    "sourceQuote": "According to Newton’s law a planet moves round the sun in an ellipse, and if there are no other planets disturbing it, the ellipse remains the same for ever. According to Einstein’s law the path is very nearly an ellipse, but it does not quite close up; and in the next revolution the path has advanced slightly in the same direction as that in which the planet was moving.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VIII: Other Tests of the Theory, p. 113 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 125)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=125",
+    "deepDive": "When drawing an ideal planetary orbit from Newtonian mechanics, one commonly represents a single ellipse and imagines the planet completing successive journeys along that fixed curve. That description assumes the isolated two-body case, without the disturbances caused by other planets. General relativity predicts a small further change in the orbit, advancing the point of closest approach, or perihelion, over successive revolutions.\n\nEddington explains this by noting that the path almost forms an ellipse but does not close perfectly. The distinction between traveling along an orbit and changing the direction of the orbit’s longest axis makes the effect easier to visualize.\n\nFor Mercury, the observed precession has contributions from the gravitational influence of other planets as well as a residual effect accounted for by general relativity. The test depends on carefully accounting for these different contributions, not merely noticing the orbit’s rotation. The example shows how predictive differences can become significant when a model’s small effects accumulate across many orbital revolutions.",
+    "keywords": [
+      "orbit",
+      "mercury",
+      "perihelion",
+      "relativity",
+      "astronomy"
+    ],
+    "bridgePrompt": "Why does the slow turning of Mercury’s orbit help test competing theories?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How does the ideal relativistic planetary path differ from the Newtonian ellipse?",
+      "options": [
+        "The elliptical path keeps its original direction each revolution",
+        "The nearly elliptical path advances slightly each revolution",
+        "The elliptical path closes sooner in the direction of travel"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "space-time-gravitation-021",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Einstein's laws still account for Newton's successes",
+    "insight": "A new theory can explain the successful predictions of an older one as an approximation. Eddington contrasts relativistic tests with the conditions in which Newton’s law remains accurate.",
+    "takeaway": "Use both an approximate shopping total and the precise receipt to see where extra accuracy matters.",
+    "sourceQuote": "We have tested Einstein’s law of gravitation for fast movement (light) and for moderately slow movement (Mercury). For very slow movement it agrees with Newton’s law, and the general accordance of the latter with observation can be transferred to Einstein’s law. These tests appear to be sufficient to establish the law firmly.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VIII: Other Tests of the Theory, p. 115 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 127)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=127",
+    "deepDive": "For many astronomical calculations involving moderate distances from massive bodies and speeds small compared with the speed of light, Newtonian gravitation provides highly accurate predictions. General relativity can account for the same observations under those approximate conditions while predicting additional effects when its differences become measurable. Eddington describes the relationship between the theories through a sequence of observational tests.\n\nLight moving close to the Sun and the orbit of Mercury provide examples in which relativistic corrections become significant. For the Newtonian limit, both sufficiently weak gravitational fields and sufficiently low speeds are relevant; slow motion by itself is not a universal guarantee of Newtonian accuracy.\n\nThe modern understanding clarifies that the earlier law retains considerable practical value. For a particular calculation the choice of approximation depends on the required accuracy and the physical conditions of the system, rather than solely on when the theories were developed. Recovering familiar successful predictions is an important condition for a replacement theory to be physically informative.",
+    "keywords": [
+      "approximation",
+      "newton",
+      "gravitation",
+      "mercury",
+      "regimes"
+    ],
+    "bridgePrompt": "Why must a new theory account for what an older theory predicted well?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington emphasize about the connection between Einstein’s law and Newton’s?",
+      "options": [
+        "Einstein’s law disagrees with Newton’s observations at all speeds and distances",
+        "Einstein’s law is only relevant for light and cannot describe slower bodies",
+        "Einstein’s law agrees with Newton’s in the very slow-motion limit described"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "space-time-gravitation-022",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Atoms can serve as clocks",
+    "insight": "Vibrations associated with similar atoms provide a way to think of reproducible local clocks. Eddington connects the intervals between events to the physical processes that define a clock’s rate.",
+    "takeaway": "Identify the regular process that keeps time in a clock you use every day by reading its manual or label.",
+    "sourceQuote": "It seems reasonable to suppose that a vibrating atom is an ideal type of clock. The beginning and end of a single vibration constitute two events, and the interval ds between two events is an absolute quantity independent of any mesh-system. This interval must be determined by the nature of the atom; and hence atoms which are absolutely similar will measure by their vibrations equal values of the absolute interval ds.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VIII: Other Tests of the Theory, p. 117 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 129)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=129",
+    "deepDive": "In Eddington’s explanation, the idea of an ideal atomic clock supplies a connection between the numerical description of spacetime and observations available through spectroscopy. He treats the beginning and end of an atomic vibration as two events separated by an interval that depends upon the nature of the atom.\n\nContemporary atomic clocks make use of well-defined transitions, and particular frequencies provide precise standards for measuring time. The historical account should not be read as a complete description of how modern atomic clocks are constructed. It introduces the broader insight that comparable local atomic processes can make precise physical timing possible at very different locations. If their emitted signals are compared using a specified procedure, differences can reflect effects of motion and gravitational potential.\n\nInvestigators must also account for ordinary influences on atomic transitions and signal measurements. The value of these clocks for relativity lies in their connection to reproducible local physical processes, rather than in assuming that clocks at different places always show an identical rate according to one universal time.",
+    "keywords": [
+      "atomic",
+      "clocks",
+      "frequency",
+      "spectroscopy",
+      "intervals"
+    ],
+    "bridgePrompt": "Why does a reproducible physical process make a useful basis for a clock?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington propose as a type of ideal clock?",
+      "options": [
+        "The regular vibrations associated with an atom",
+        "The changing labels assigned to a reference grid",
+        "The estimated passage of time felt by an observer"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "space-time-gravitation-023",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "An inconclusive test does not disprove a prediction",
+    "insight": "A measurement too uncertain to reveal an effect is not the same as evidence that the effect does not exist. Eddington identifies this difference while discussing the predicted shift of solar spectral lines.",
+    "takeaway": "Try a more precise ruler if an ordinary one cannot resolve a small difference between two lengths.",
+    "sourceQuote": "In estimating the importance of this observational result in regard to the relativity theory, we must distinguish between a failure of the test and a definite conclusion that the lines are undisplaced.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VIII: Other Tests of the Theory, p. 119 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 131)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=131",
+    "deepDive": "A prediction of general relativity is that light emitted from the surface of an idealized star will be observed with a different frequency by a stationary observer far from the star, because the two local clock standards relate differently to the chosen time coordinate. For the Sun, historical attempts to test the predicted redshift by comparing spectral lines were difficult.\n\nEffects of the solar atmosphere could also shift the lines, and the measurements were uncertain. Eddington draws a distinction between an experimental result that does not supply reliable support for a predicted effect and one that reliably establishes a different result. In 1920 he considers the available claims and acknowledges the limits to his ability to judge conflicting readings.\n\nGravitational redshift has since been established by other, more controlled experiments. The historical episode nevertheless shows the importance of specifying what the measurement can actually settle. A test that cannot separate the proposed effect from unrelated disturbances may call for a better measurement rather than an immediate confident statement that the effect does not exist.",
+    "keywords": [
+      "spectroscopy",
+      "redshift",
+      "uncertainty",
+      "frequencies",
+      "measurement"
+    ],
+    "bridgePrompt": "What separates an inconclusive test from reliable evidence that an effect is absent?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What distinction does Eddington emphasize in the passage?",
+      "options": [
+        "A failed test versus the selection of a different line to measure",
+        "A failed test versus reliable evidence of no spectral-line shift",
+        "The distinction between two different names for one observed line"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "space-time-gravitation-024",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Bent light needn’t visibly shift a star",
+    "insight": "The bending angle of a light ray and the observed shift in a star’s position need not be equal. Eddington explains how the relative arrangement of the source, intervening mass, and observer changes the apparent effect.",
+    "takeaway": "Look at a pencil partly submerged in water from two ordinary viewing angles and compare its apparent position.",
+    "sourceQuote": "It is only in these conditions that the apparent displacement of the object is equal to the deflection undergone by its light. It is easy to see that where this ratio is reversed, as in the case of the double star, the apparent displacement is an extremely small fraction of the deflection of the light. It would be quite imperceptible to observation.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter VIII: Other Tests of the Theory, p. 122 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 134)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=134",
+    "deepDive": "A light ray approaching a massive object can change direction due to the surrounding spacetime geometry. But an observer wants to understand what that change does to the apparent position of the distant light source. The answer depends on the geometric arrangement of source, mass, and observer.\n\nEddington points this out while discussing binary stars: their components are ordinarily vastly closer to each other than either is to an observer on Earth. A bending effect around one component therefore does not produce the same apparent shift as a comparable deflection when the source lies very far behind the intervening mass. Modern gravitational lensing observations include many additional situations, including distortions, changes in brightness, and multiple images.\n\nThe historical discussion addresses one particular proposed test rather than ruling out lensing by stars. The comparison reminds us that a calculated angle of deflection along a ray is not itself a complete prediction of an image observed elsewhere. The geometry connecting ray, source and observer must also be considered.",
+    "keywords": [
+      "lensing",
+      "binaries",
+      "astronomy",
+      "angles",
+      "deflection"
+    ],
+    "bridgePrompt": "Why can similar bending angles produce different observed shifts in a light source’s position?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Eddington say about the apparent shift in the double-star arrangement?",
+      "options": [
+        "It has to equal the full deflection of the light in all cases",
+        "It varies only with the size of the telescope receiving light",
+        "It is only a very small fraction of the deflection of the light"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "space-time-gravitation-025",
+    "book": "Space, Time and Gravitation",
+    "author": "Arthur Stanley Eddington",
+    "category": "Science",
+    "headline": "Energy and momentum are connected in relativity",
+    "insight": "Conservation of energy and conservation of momentum in three spatial directions form four connected equations in Eddington’s account. Relativity combines energy and momentum in one mathematical structure.",
+    "takeaway": "Describe the direction as well as the speed when recording a toy car’s motion across a flat tabletop.",
+    "sourceQuote": "The conservation of energy and the conservation of momentum in three independent directions, constitute together four laws or equations which are fundamental in all branches of mechanics. Although they apply when gravitation in the ordinary sense is not acting, they must be deducible like everything else in mechanics from the law of gravitation.",
+    "sourceCitation": "Space, Time and Gravitation, Chapter IX: Momentum and Energy, p. 128 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF page 140)",
+    "sourceUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf#page=140",
+    "deepDive": "In classical mechanics one can examine momentum conservation in separate spatial directions and treat energy conservation in another calculation. Relativity reveals a closer relationship between these quantities, since transformations between inertial observers mix time and spatial coordinates. In special relativity, energy and momentum are combined into a four-vector, whose components are expressed differently by observers with different inertial motions.\n\nEddington draws attention to the connection when explaining his understanding of the conservation laws within Einstein’s theory. In general relativity the local conservation law concerns energy and momentum of matter and non-gravitational fields. Defining a total energy for an arbitrary curved spacetime requires further conditions.\n\nThe historical text uses a broad account of the joining together of the laws of mechanics that should be read with this qualification. The significance of the grouping is that the conservation laws no longer appear simply as independent statements about observations: their mathematical and physical relationships become important to the structure of the relativistic theory.",
+    "keywords": [
+      "energy",
+      "momentum",
+      "conservation",
+      "mechanics",
+      "vector"
+    ],
+    "bridgePrompt": "How does treating energy and momentum together help clarify their relationship?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How many conservation equations does Eddington identify in total?",
+      "options": [
+        "Four: one for energy and three for directional momentum",
+        "Three: one for momentum in each of the spatial directions",
+        "Two: one for energy and one for the entire spatial motion"
+      ],
+      "answerIndex": 0
+    }
+  }
+]
