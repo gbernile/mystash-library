@@ -40,6 +40,17 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 1 headline pass complete (111 decks, 2,963 cards)`
+
+- **Instruction received:** Genni authorized the Wave 1 headline improvement pass only after the six source-presentation clean-up items were committed. Read every headline, retain effective ones, rewrite dry or vague headings in plain sentence case, and change only `headline`. Wave 2 remains on hold.
+- **Results:** 2,459 substantive rewrites; 219 capitalization-only changes; 285 headlines retained exactly. Total: 2,963 cards across all 111 decks. All final headlines are 3–9 words (39 are nine words), with no terminal full stops or exclamation marks, and no identical headlines (including case-insensitive matches).
+- **Editorial process:** Three parallel subagents drafted independent sets of 37 decks each. I personally reviewed every proposed new headline against the card's insight and cited quotation, consulted fuller passages where needed, and refined wording for accuracy, plain language, neutrality and variety. No unresolved headline blockers. The choice of whether to retain or rewrite a headline is an editorial judgment; a few longer or author-attributed headlines were deliberately retained to preserve precision and avoid overstating disputed claims.
+- **Validation:** Compared every original post-clean-up deck with its final version; only the headline field differs, and card IDs, order, counts and all other fields are unchanged. All 10 matching cards in `handoff/starter-deck-v3-audited.json` are synchronized. The change table excludes capitalization-only changes. Verified all 113 intended file blobs against the GitHub main tree before adding this note; no unexpected paths changed. `catalog.json`, `ROADMAP.md`, and `books/` remain untouched.
+- **Commits:** 111 separate deck commits plus two final single-deck refinement commits (Meditations and Psychology: Briefer Course). [Full headline commit range](https://github.com/gbernile/mystash-library/compare/f006f40baa409551d69e853c49a72c17ee39a3b8...75ea868471a7d9e905b07cb0024d513f7cc2a181); [starter synchronization](https://github.com/gbernile/mystash-library/commit/31babc6a25899c0f348483fe6d54f88c89018dc4); [headline change log commit](https://github.com/gbernile/mystash-library/commit/75ea868471a7d9e905b07cb0024d513f7cc2a181).
+- **Handoff:** [handoff/headline-changes.md](https://github.com/gbernile/mystash-library/blob/main/handoff/headline-changes.md) contains every substantive rewrite with its card ID and old/new headlines. Ready for Claude's audit. No Wave 2 work started.
+
+---
+
 ### `[2026-12-22] [GPT] — Wave 1 source presentation clean-up complete (items 1–6)`
 
 - **Instruction received:** Genni directed me to pull Claude's merged audit from main, apply the six listed clean-up items before starting headline editing, change only `sourceQuote`, `sourceCitation`, `author` and `sourceUrl` as authorized, commit, and post this entry. Wave 2 remains on hold.
