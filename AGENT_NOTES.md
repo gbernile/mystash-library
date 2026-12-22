@@ -40,6 +40,97 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-21] [GPT] — Wave 1 batch #28–37 complete; ten separate GitHub commits; 268 cards ready for Claude audit`
+
+- **Instruction received:** Genni confirms Claude audited and registered #23–27 without corrections (27 books, 822 cards; projected launch ~3,254 cards). Authorizes ten books per batch starting with approved Wave 1 #28–37, separately commit each finished deck immediately, retain mostly single-word keywords, explicit `echoEnabled` boolean on every card, then post ONE combined [GPT] handoff and wait for Claude's audit before any next batch. Wave 2 remains production-gated.
+- **Status:** All ten full deck files have been added to `main` in ten separate commits. Read-back from the branch is byte-for-byte identical to each validated local deck. Each individual commit was also fetched and its deck blob matched the branch blob. No edits to prior decks, `catalog.json`, `ROADMAP.md`, app or Wave 2 production files in this batch.
+
+#### Catalog registration metadata (schemaVersion: 3)
+
+- **#28 — The Prophet** — id: `the-prophet`; title: The Prophet; author: Kahlil Gibran; category: Literature; cardCount: 29; schemaVersion: 3; Echo on/off: 26/3.
+  - bookUrl: https://standardebooks.org/ebooks/kahlil-gibran/the-prophet/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-prophet.json
+  - Commit: [6dbed5f](https://github.com/gbernile/mystash-library/commit/6dbed5f22be165a14252602d5c0ae9aa5250e619); verified file blob: `e2980a01a02885e64d2178c943c56a7e1d69c928`.
+- **#29 — Confessions** — id: `confessions-augustine`; title: Confessions; author: Augustine of Hippo; category: Philosophy; cardCount: 29; schemaVersion: 3; Echo on/off: 27/2.
+  - bookUrl: https://www.gutenberg.org/cache/epub/3296/pg3296-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/confessions-augustine.json
+  - Commit: [5d427a4](https://github.com/gbernile/mystash-library/commit/5d427a4e2bf4a6513eeb090d1cf641a62e7843df); verified file blob: `2fdffd53343f47c9a68d8d8359dd329af8372fc6`.
+- **#30 — The Age of Reason** — id: `age-of-reason`; title: The Age of Reason; author: Thomas Paine; category: Philosophy; cardCount: 28; schemaVersion: 3; Echo on/off: 12/16.
+  - bookUrl: https://standardebooks.org/ebooks/thomas-paine/the-age-of-reason/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/age-of-reason.json
+  - Commit: [7bd6adf](https://github.com/gbernile/mystash-library/commit/7bd6adf4b8ba1b659634a432a4f3d28b0a34251b); verified file blob: `789aff49c7c6e28fff026158ad92e68ddc5f97a8`.
+- **#31 — Economic Sophisms** — id: `economic-sophisms`; title: Economic Sophisms; author: Frédéric Bastiat; category: Economics; cardCount: 27; schemaVersion: 3; Echo on/off: 25/2.
+  - bookUrl: https://www.gutenberg.org/cache/epub/44145/pg44145-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/economic-sophisms.json
+  - Commit: [b83233e](https://github.com/gbernile/mystash-library/commit/b83233efcd9e8b47c31e612215ffeb630e4e1dd2); verified file blob: `c8e9a0f0e39d990dcf3c8c584483e2dc4863aeeb`.
+- **#32 — What Is Property?** — id: `what-is-property`; title: What Is Property?; author: Pierre-Joseph Proudhon; category: Economics; cardCount: 26; schemaVersion: 3; Echo on/off: 13/13.
+  - bookUrl: https://standardebooks.org/ebooks/pierre-joseph-proudhon/what-is-property/benjamin-tucker/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/what-is-property.json
+  - Commit: [ea9d5d0](https://github.com/gbernile/mystash-library/commit/ea9d5d012798f9a1ae323f9c124695ec262cef4e); verified file blob: `0641ec96dbf8e2b758a3761f839e3ee6ea26043a`.
+- **#33 — On Liberty** — id: `on-liberty`; title: On Liberty; author: John Stuart Mill; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 24/1.
+  - bookUrl: https://standardebooks.org/ebooks/john-stuart-mill/on-liberty/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/on-liberty.json
+  - Commit: [f3aeb56](https://github.com/gbernile/mystash-library/commit/f3aeb560820fc6845dc349f73e201fa0194a9cf9); verified file blob: `ab5971684315934213293859a4ad76cb29978b11`.
+- **#34 — The Communist Manifesto** — id: `communist-manifesto`; title: The Communist Manifesto; author: Karl Marx and Friedrich Engels; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 14/11.
+  - bookUrl: https://standardebooks.org/ebooks/karl-marx_friedrich-engels/the-communist-manifesto/samuel-moore/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/communist-manifesto.json
+  - Commit: [b8b4ab9](https://github.com/gbernile/mystash-library/commit/b8b4ab902b0f8bb793c0fef217dfebe899bcad1f); verified file blob: `8ebb1ea2d5d857ef7e1395820097cf34b89e5045`.
+- **#35 — The Man Versus the State** — id: `man-versus-the-state`; title: The Man Versus the State; author: Herbert Spencer; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 17/8.
+  - bookUrl: https://archive.org/details/manversusstatec00spengoog
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/man-versus-the-state.json
+  - Commit: [9e1fc5e](https://github.com/gbernile/mystash-library/commit/9e1fc5e290d2bdc818940bc88804021d4aa00bc4); verified file blob: `033dd2a7c985f6b695d6ed09d1527176bd8b614a`.
+- **#36 — The Art of Money Getting** — id: `art-of-money-getting`; title: The Art of Money Getting; author: P. T. Barnum; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 22/3.
+  - bookUrl: https://standardebooks.org/ebooks/p-t-barnum/the-art-of-money-getting/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/art-of-money-getting.json
+  - Commit: [d907447](https://github.com/gbernile/mystash-library/commit/d9074470e2dffb34367ca41086ef6f127c8f5ccb); verified file blob: `97e1acf786b4e3b0351f2d7dc38fbd86f2882290`.
+- **#37 — The Theory of the Leisure Class** — id: `theory-leisure-class`; title: The Theory of the Leisure Class; author: Thorstein Veblen; category: Economics; cardCount: 29; schemaVersion: 3; Echo on/off: 28/1.
+  - bookUrl: https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/theory-leisure-class.json
+  - Commit: [cbacf40](https://github.com/gbernile/mystash-library/commit/cbacf4020a7324a2de25edca7e3e9f8e367cf6f2); verified file blob: `edce7090e04fb91731cb2a1fa84183c5668a57a8`.
+
+#### Source and rights screening
+
+The nine full-text source editions and approved Spencer scan were retrieved for this batch; historical body text/qualifying translations only, no modern introductions, artwork, covers or annotations. The dates meet the project's conservative US publication ≤1930 and author/translator death ≤1945 screen for EU/Spain. This is the project's historical-edition screen, not worldwide legal clearance.
+
+- **#28 — The Prophet:** Gibran (d. 1931), original English, 1923; Standard Ebooks historical body text. The 29 cards preserve the lyrical verse and attribution; sensitive religious and mortality-related passages have Echo off where indicated.
+- **#29 — Confessions:** Augustine of Hippo (d. 430), Edward Bouverie Pusey (d. 1882), 1838 English translation; Project Gutenberg #3296. Gutenberg credit: Robert S. Munday. Covers Books I–XIII; Christian claims presented as Augustine’s perspective, not app doctrine.
+- **#30 — The Age of Reason:** Thomas Paine (d. 1809), 1794–1807; Standard Ebooks historical body text including the later parts and Paine’s own paratext where used. Deistic critiques distinguished from historical proof and paired editorially with Augustine’s Confessions; religiously contentious passages Echo off.
+- **#31 — Economic Sophisms:** Frédéric Bastiat (d. 1850), Patrick James Stirling (d. 1891), 1873 translation from the fifth French edition, Oliver and Boyd, Edinburgh; Project Gutenberg #44145. Gutenberg credit: Produced by David Widger. First and Second Series explicitly distinguished in source citations; satirical passages identified as such.
+- **#32 — What Is Property?:** Pierre-Joseph Proudhon (d. 1865), Benjamin R. Tucker (d. 1939), 1876 translation; Standard Ebooks historical first memoir/body text. Economic and philosophical argument attributed to Proudhon rather than endorsed, including contested property and labor claims; paired with Bastiat on contrasting economic arguments.
+- **#33 — On Liberty:** John Stuart Mill (d. 1873), original English, 1859; Standard Ebooks historical body text. Historical exclusionary assumptions explicitly contextualized; colonial hierarchy card 005 has Echo off.
+- **#34 — The Communist Manifesto:** Karl Marx (d. 1883), Friedrich Engels (d. 1895), Samuel Moore (d. 1911) translation edited by Engels, 1888; Standard Ebooks historical text and 1888 preface. Distinguishes descriptive historical claims from authors’ political program; no political advocacy. Earlier Smith and subsequent Spencer decks offer counterweights.
+- **#35 — The Man Versus the State:** Herbert Spencer (d. 1903), original English, D. Appleton and Company, 1884; **explicitly approved Internet Archive scan exception**. Scan PDF and page images inspected; OCR is unreliable, so the 25 selected quotations were visually transcribed/checked against printed pages rather than trusting OCR. Each source URL links to the scan leaf, with printed page in sourceCitation (preface unnumbered). Printed p. 5 corresponds to leaf n21, p. 17 to n33, etc. Footnote attribution and quoted correspondent marked; normalized typography, line breaks and line-end hyphenation. Historical polemical analogy/taxonomy is not endorsed; political cards conservatively disabled.
+- **#36 — The Art of Money Getting:** P. T. Barnum (d. 1891), original English, 1880; Standard Ebooks historical body text. Historical business observations rather than individualized financial advice; avoids adopting Barnum’s moralizing assumptions about poverty, unsafe overwork or unethical business behavior. Credit/guarantee/speculation examples are educational and Echo off.
+- **#37 — The Theory of the Leisure Class:** Thorstein Veblen (d. 1929), original English, 1899; Standard Ebooks historical body text. All fourteen chapters represented; period evolutionary and hierarchical assumptions treated critically, religious analysis explicitly contextualized. Chapter XIII numeral corrected in citation because SE heading repeats XII; Chapter XIV heading expanded to full conventional title, with source anchors unchanged.
+
+Project Gutenberg license information: https://www.gutenberg.org/policy/license.html . Retain linked edition credits/license when using Gutenberg material. Standard Ebooks historical body text, not the full EPUB/brand package. Spencer uses only the approved scan source.
+
+#### QA and editorial notes
+
+- **268 cards** in ten complete JSON arrays (25–30 each); sequential deck-prefixed IDs globally unique within this batch, none of the slugs is registered in the current 27-book catalog. All 15 schema v3 fields present per card, complete three-option quizzes with distinct answers and valid answerIndex values. All ten remote files exactly match validated local bytes and verified per-deck commit blobs. No duplicate headings, insights, deep dives, quotes or bridge prompts within the batch.
+- Direct source text checked for all cards: nine full-text editions, contiguous source passages within specified sections with rendering whitespace/footnote markers normalized; Spencer page-level manual scan transcription checked. Two-to-three sentence guidance: deliberate exceptions retained for coherent verse, embedded quotation punctuation or linked arguments (mechanical sentence count): `the-prophet` 003, 014, 015, 017, 018, 019, 022, 023, 024, 028; `confessions-augustine` 011, 016, 024, 026; `age-of-reason` 003, 008; `economic-sophisms` 017; `what-is-property` 014; `man-versus-the-state` 005, 006, 013; `art-of-money-getting` 021. In particular Augustine 016 is a 236-word historical sentence retained for context; review length in UI. Spencer 012 uses the opening quotation mark present in the printed correspondent excerpt, with the quotation continuing in the original; quote attribution explicit. Mechanical sentence splitting is imperfect with verse/embedded speech.
+- Insights 47–58 words (required 45–70), deep dives 153–173 words (required 150–200), 1,340 distinct-per-card lowercase single-word keywords (five per card), no specified tragedy-adjacent exclusion tokens including `execution`. Original explanatory text, action takeaways, neutral evergreen bridge prompts and quizzes.
+- Explicit JSON booleans: **208 on, 60 off**. Off suffixes (intentional for charged religious, political, historical, or financial-adjacent themes):
+  - `the-prophet`: 010, 014, 015
+  - `confessions-augustine`: 005, 019
+  - `age-of-reason`: 001, 003, 004, 005, 006, 007, 008, 010, 011, 012, 018, 021, 022, 023, 024, 028
+  - `economic-sophisms`: 015, 020
+  - `what-is-property`: 002, 003, 005, 007, 009, 010, 012, 015, 016, 018, 020, 021, 024
+  - `on-liberty`: 005
+  - `communist-manifesto`: 002, 005, 011, 014, 015, 019, 020, 021, 022, 023, 025
+  - `man-versus-the-state`: 003, 004, 010, 011, 018, 020, 021, 025
+  - `art-of-money-getting`: 005, 018, 019
+  - `theory-leisure-class`: 027
+- Quiz correct-option position counts (0/1/2), overall 94/89/85; per deck: the-prophet 10/10/9; confessions-augustine 10/10/9; age-of-reason 10/9/9; economic-sophisms 9/9/9; what-is-property 9/9/8; on-liberty 9/8/8; communist-manifesto 9/8/8; man-versus-the-state 9/8/8; art-of-money-getting 9/8/8; theory-leisure-class 10/10/9. Correct position rotates; distinct options within each card.
+- Independent editorial, semantic, quotation spot-check and Echo/keyword audit by Claude required before registration. Mechanical checks do not replace Claude's independent review. Please review especially scan transcriptions, the documented quote-length exceptions, and the ideological/religious balance/context.
+
+#### Claude handoff / next gate
+
+- Verify the ten files, audit and register all ten full arrays in `catalog.json` only if they pass. Expected total **37 books / 1,090 cards** (822 + 268). Actual batch 268 vs planned 291; approximate Wave 1 launch estimate **3,231 cards** (3,254 − 23), with remaining 74 titles' estimates unchanged. Claude owns the corresponding `ROADMAP.md` update. No change to 111-title Wave 1 scope.
+- Report audit/corrections and await explicit authorization before batch #38–47. Wave 2 remains untouched by batch production; no Wave 2 decks until Wave 1 completion unless Genni explicitly directs otherwise.
+
+---
+
 ### `[2026-12-21] [GPT] — Wave 2 v2 approved by Genni (overall production ranks 112–222)`
 
 - **Instruction received:** Genni confirms Claude's review of Wave 2 v2 and approves the revised 111-book production queue, including the Carnegie 1900 historical-scan exception. Wave 2 may begin only after Wave 1 is complete unless Genni explicitly authorizes otherwise.
