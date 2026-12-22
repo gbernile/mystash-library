@@ -1,0 +1,777 @@
+[
+  {
+    "id": "radio-active-substances-001",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "One discovery leaves others open",
+    "insight": "Curie distinguishes the confirmation of a new chemical element from the much less settled attempt to understand its physical properties. Their research could answer the question of radium's existence without settling the nature of its emissions or their origin. The passage directs attention to which precise claims the available evidence establishes.",
+    "takeaway": "Separate what a discovery confirms from the further questions that it makes possible.",
+    "sourceQuote": "If, from the chemical point of view, the question that we undertook primarily may be looked upon as solved, the study of the physical properties of the radio-active bodies is in full evolution. Certain important points have been established, but a large number of the conclusions are still of a provisional character.",
+    "sourceCitation": "Radio-Active Substances, INTRODUCTION, p. 4, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_4",
+    "deepDive": "Curie's introductory remarks explain the state of a collaborative program of research at the time she writes. One central question was whether certain chemical materials contained a previously unknown element. She considers that question answered in the case of radium. However, the physical investigation of radioactive substances involves additional questions about the components of their emissions, their interactions with matter and the source of the energy released. The answers to those questions are at different stages of development. Consequently, what counts as an established conclusion in one part of the project cannot simply be carried over as certainty in the others. Recognition of radium as an element did not instantly establish its complete nuclear properties, a concept that would become available through subsequent developments in physics. Curie sees the provisional nature of some of these conclusions as unsurprising given the complexity of the phenomena and differences among the substances. Her introduction provides a carefully bounded assessment of what the work has accomplished and what it leaves to investigate.",
+    "keywords": [
+      "discovery",
+      "radium",
+      "chemistry",
+      "physics",
+      "evidence"
+    ],
+    "bridgePrompt": "What further questions can be raised by confirming the existence of something without yet establishing all its properties?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "Which distinction does Curie make about the state of research?",
+      "options": [
+        "The chemical discovery is established while physical inquiries remain open.",
+        "Every physical property follows from the discovery of the element.",
+        "The physical effects are established but radium's existence remains hypothetical."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "radio-active-substances-002",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Some reported rays remained unconfirmed",
+    "insight": "Curie recalls claims that particular phosphorescent substances emitted previously unrecognized rays. Repeated efforts to reproduce the reports had failed, so she does not treat the alleged emissions as established. The caution is important because these claims formed part of the historical background against which genuinely radioactive substances were later investigated.",
+    "takeaway": "Check whether independent observations support a claim before relying on it to explain another effect.",
+    "sourceQuote": "The experiences just cited have not been reproduced, in spite of numerous attempts to this end. It cannot therefore be considered as proved that zinc sulphide and calcium sulphide are capable of emitting, under the action of light, invisible rays which traverse black paper and act on photographic plates.",
+    "sourceCitation": "Radio-Active Substances, Historical, p. 5, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_5",
+    "deepDive": "Curie recounts the origins of the study of radioactive substances in investigations connected with fluorescence, phosphorescence and Röntgen rays. Some early researchers believed that other materials produced invisible emissions capable of acting on photographic plates. Curie records their reports while also noting that attempts to reproduce them had been unsuccessful. This limits their status as evidence. The origin of a productive line of inquiry may involve suggestions or observations that later prove inadequately supported, and Curie is careful to distinguish those historical antecedents from experimental findings that were subsequently confirmed. Their relevance to the development of the questions does not make the reported effects established facts. This distinction also prevents similarities among different luminescent and photographic phenomena from being treated as proof that they share a physical cause. In contrast, the unusual effects of uranium were investigated repeatedly by different researchers and became the basis of the study of radioactivity. The passage clearly distinguishes the historical sequence of proposals from the strength of the evidence for the proposed emissions.",
+    "keywords": [
+      "reproducibility",
+      "fluorescence",
+      "phosphorescence",
+      "evidence",
+      "photography"
+    ],
+    "bridgePrompt": "Why might an unconfirmed earlier report remain useful for explaining the history of a later discovery without validating the report itself?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What is Curie's assessment of the earlier reports?",
+      "options": [
+        "Confirmation of uranium radiation establishes those earlier reports as true.",
+        "The alleged emissions remain unproved because reproduction repeatedly failed.",
+        "The reports establish that all phosphorescent materials emit identical rays."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "radio-active-substances-003",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Radioactivity does not require fluorescence",
+    "insight": "Curie explains how Becquerel's investigations separated uranium radiation from visible fluorescence, despite his initial expectation that the phenomena might be associated. Uranium's emissions were observable even in substances that did not fluoresce. Modern physics explains radioactive decay through nuclear transformations, rather than the processes involved in the reemission of absorbed light.",
+    "takeaway": "Do not let the presence of visible light determine whether two physical phenomena share a cause.",
+    "sourceQuote": "But the conclusion of his experiments showed that the phenomenon observed was in no way related to the fluorescence.",
+    "sourceCitation": "Radio-Active Substances, Historical, p. 5, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_5",
+    "deepDive": "Curie's historical account emphasizes that Becquerel's initial interpretation changed as observations accumulated. The early interest in fluorescent uranium compounds was connected to questions concerning materials that appeared to be associated with the production of invisible rays. However, Becquerel concluded that the characteristic effects of uranium did not depend on visible fluorescence. Hence the original selection of a fluorescent substance had brought an unsuspected phenomenon into view, without providing the correct explanation for it. Modern accounts distinguish fluorescence, which involves emission of light after excitation, from radioactive decay, in which an unstable atomic nucleus undergoes a transformation. Radioactive emission may cause other materials to luminesce, but that is an additional physical interaction, not a condition required for decay itself. Curie's historical distinction was important because it freed the investigation from dependence on the original idea linking the effects to fluorescence. Different uranium compounds could be compared on the basis of their radioactive emissions without classifying them solely by their visible response to light.",
+    "keywords": [
+      "fluorescence",
+      "luminescence",
+      "radioactivity",
+      "nuclei",
+      "physics"
+    ],
+    "bridgePrompt": "What might reveal that two effects noticed together have distinct physical origins?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What changed in Becquerel's understanding according to Curie?",
+      "options": [
+        "He established fluorescence as an essential condition of the emission.",
+        "He concluded that only visible light could explain uranium effects.",
+        "He learned the observed uranium emission was independent of fluorescence."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "radio-active-substances-004",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "The emission persists without illumination",
+    "insight": "Curie describes uranium radiation as spontaneous and persistent over the period studied. Its apparent constancy without illumination distinguished it from emissions that depend on the material's recent absorption of light. Today uranium's very long-lived radioactive isotopes explain why a measurable decline may be negligible on the time scale of such historical observations.",
+    "takeaway": "Compare the time scale of an observation with the time scale of the process before claiming permanence.",
+    "sourceQuote": "The radiation seems to be spontaneous; it loses nothing in intensity, even on keeping the compounds in complete darkness for several years; hence there is no question of the phosphorescence being specially produced by light.",
+    "sourceCitation": "Radio-Active Substances, CHAPTER I. Radio-activity of Uranium and Thorium. Radio-active Minerals, p. 6, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_6",
+    "deepDive": "The historical puzzle Curie describes is the apparent continuity of an emission whose origin was not yet known. Unlike some familiar luminous phenomena, the uranium emission showed no appreciable decline after a prolonged period without outside illumination. Curie presents this persistence as evidence against an explanation based upon previously absorbed light. The apparent stability of the observed intensity is not a claim that uranium can emit energy forever or that the quantity of radioactive atoms remains exactly unchanged. Modern nuclear physics identifies uranium isotopes with decay rates extraordinarily slow on ordinary observational time scales. Their activity consequently changes by amounts that may be impossible to detect over a few years with the instruments of that period. This gives a precise modern explanation of the persistence without making the process literally perpetual. Curie's passage captures what made the phenomenon remarkable before that explanation was available: the absence of an evident source replenishing the emissions and their striking continuity in the absence of illumination.",
+    "keywords": [
+      "uranium",
+      "radioactivity",
+      "decay",
+      "persistence",
+      "light"
+    ],
+    "bridgePrompt": "What kinds of physical processes could appear constant simply because their characteristic time is long relative to an observation?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "Why was uranium's prolonged emission historically puzzling?",
+      "options": [
+        "It did not require a recent supply of external light.",
+        "It increased continuously whenever the surroundings remained without illumination.",
+        "It ceased whenever fluorescent compounds were unable to absorb light."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "radio-active-substances-005",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Independent findings deserve distinct credit",
+    "insight": "Curie explicitly credits Schmidt as the first to publish the radioactivity of thorium compounds, explaining that she independently obtained the same result at approximately the same time. Her statement distinguishes the chronology of public reporting from the circumstances of a researcher's own discovery. Agreement does not imply that one finding was copied from the other.",
+    "takeaway": "Keep priority of publication separate from independent arrival at the same result.",
+    "sourceQuote": "M. Schmidt was the first to publish that thorium and its compounds possess exactly the same property. A similar research, made contemporaneously, gave me the same result. I published this not knowing at the time of Schmidt’s publication.",
+    "sourceCitation": "Radio-Active Substances, CHAPTER I. Radio-activity of Uranium and Thorium. Radio-active Minerals, p. 6, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_6",
+    "deepDive": "In surveying the discovery of radioactive substances, Curie explains that Schmidt first published results establishing effects of thorium compounds resembling those of uranium. She also describes her own contemporary investigation, which produced the same finding before she knew of his publication. Both observations are relevant to the scientific history, but they answer different questions. One concerns the sequence in which evidence entered the public record. The other concerns whether the conclusion was reached independently through another research program. Curie's acknowledgment enables readers to credit earlier publication without assuming that her own investigation was derived from it. The agreement of independent research also strengthens confidence that the extension of radioactivity beyond uranium was not peculiar to a single observer's work. Scientific collaboration and competition often create circumstances in which people investigate very similar questions simultaneously. The passage gives a concrete example in which chronology, independence and reproducibility can be stated distinctly without treating priority as the only meaningful aspect of the discovery.",
+    "keywords": [
+      "thorium",
+      "publication",
+      "independence",
+      "priority",
+      "credit"
+    ],
+    "bridgePrompt": "What evidence would let us distinguish publication priority from independent discovery in a scientific history?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Curie acknowledge about Schmidt's finding?",
+      "options": [
+        "She published the thorium result first and he later replicated it.",
+        "He published the thorium result first; she reached it independently.",
+        "He informed her of the result before her investigations began."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "radio-active-substances-006",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Radioactivity belongs to the atom",
+    "insight": "Curie finds that radioactivity is associated with the presence of particular elements rather than with one particular chemical compound. This underpins her investigation of new radioactive elements. Modern science locates the origin of ordinary radioactive decay within unstable atomic nuclei. Chemical conditions rarely alter decay rates appreciably, although some decay processes have small exceptions.",
+    "takeaway": "Distinguish a property of the atoms from properties arising through the way those atoms are combined.",
+    "sourceQuote": "The radio-activity of thorium and uranium compounds appears as an atomic property.",
+    "sourceCitation": "Radio-Active Substances, Radio-activity of the Compounds of Uranium and Thorium, p. 13, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_13",
+    "deepDive": "Curie's investigation compares the radioactive behavior of compounds containing uranium or thorium. She concludes that the emission depends on the presence and quantity of the relevant element, and that changes of physical or chemical form do not account for the additional property in question. This is a different kind of explanation from one that would link the radiation specifically to the molecular structure of a fluorescent salt. The modern account of spontaneous radioactive decay places the essential instability in the atomic nucleus. Ordinary changes of chemical combination do not generally transform a nucleus or greatly change its decay rate. There are limited exceptions to complete environmental independence for some decay modes, and observed radiation from a sample also depends on the emissions of its decay products and how the radiation is measured. Curie's statement is significant as an early identification of radioactivity as a property associated with the atom itself, before the detailed structure of atoms and nuclei had been established.",
+    "keywords": [
+      "atoms",
+      "nuclei",
+      "isotopes",
+      "chemistry",
+      "radioactivity"
+    ],
+    "bridgePrompt": "What evidence would distinguish a property of the atoms in a substance from a property of their chemical arrangement?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What central relationship does Curie infer?",
+      "options": [
+        "Activity belongs exclusively to one arrangement of a fluorescent salt.",
+        "Activity depends on chemical compounds sharing the same visible color.",
+        "Activity is associated with particular atoms across chemical compounds."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "radio-active-substances-007",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Unexpected activity points beyond composition",
+    "insight": "Curie identifies a discrepancy between the accepted account of a mineral's radioactivity and the intensity observed in some specimens. If activity were attributable solely to the known elements they contained, the results would have been different. This anomaly suggested a further constituent and led to an investigation of whether previously unknown radioactive elements existed.",
+    "takeaway": "Compare an observed property with the contribution that known constituents should account for.",
+    "sourceQuote": "All the minerals which showed radio-activity contained uranium or thorium: their activity is therefore not surprising, but the intensity of the action in certain cases is unexpected.",
+    "sourceCitation": "Radio-Active Substances, Radio-active Minerals, p. 15, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_15",
+    "deepDive": "Curie had established a relationship between the radioactive properties of uranium and thorium compounds and the presence of those elements. This provided an expectation against which the behavior of naturally occurring minerals could be compared. A positive indication of radioactivity was unsurprising where the known radioactive elements were present. The surprising aspect was the magnitude of the observed effect in certain cases, relative to the contribution predicted from their known composition. Curie's later inference was that another, previously unrecognized radioactive element might contribute to the results. An anomaly of this kind does not by itself identify what the additional constituent is, and the development of the subsequent research required distinct evidence for the chemical identity of the new element. Modern understanding also recognizes that radioactive decay chains can contribute multiple nuclides to the activity of naturally occurring material. Curie's passage captures the reasoning that preceded the later characterization: the normal account of composition and observed activity did not explain the entire effect, suggesting that the inventory of constituents needed reconsideration.",
+    "keywords": [
+      "minerals",
+      "composition",
+      "elements",
+      "anomalies",
+      "chemistry"
+    ],
+    "bridgePrompt": "What would help distinguish a missing constituent from an inaccurate prediction of the contributions of known constituents?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "Why was the observed activity of some minerals unexpected?",
+      "options": [
+        "The known radioactive constituents did not fully explain the intensity.",
+        "The minerals contained no elements known to have radioactive properties.",
+        "Their observed intensity was exactly what their composition had predicted."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "radio-active-substances-008",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "A spectrum provides independent evidence",
+    "insight": "Curie explains why detecting strong radioactive effects was not enough to establish the existence of a new chemical element. In the case of radium, spectroscopic analysis supplied corroboration independent of the original measurement of activity. Distinctive spectral lines helped substantiate a claim about elemental identity rather than merely the presence of unusual emissions.",
+    "takeaway": "Seek evidence that identifies the proposed cause independently of the anomaly that suggested it.",
+    "sourceQuote": "It was of the first importance to check, by all possible means, the hypothesis, underlying this work, of new radio-active elements. In the case of radium, spectrum analysis was the means of confirming this hypothesis.",
+    "sourceCitation": "Radio-Active Substances, Spectrum of Radium, p. 18, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_18",
+    "deepDive": "The hypothesis of new radioactive elements emerged from observations of unusually active materials. Curie emphasizes that the chemical identity of an unknown constituent needed confirmation by other means. The approach she highlights in the case of radium is spectrum analysis, undertaken with the assistance of the spectroscopist Eugène Demarçay. Chemical elements can exhibit characteristic patterns of spectral lines, providing ways of distinguishing them that do not depend on measurements of radioactive activity alone. The correspondence between increasingly distinct spectral features and the emerging chemical account helped move the hypothesis beyond the original observation that the activity was unexpectedly strong. In present science, the identification of elements and isotopes draws on a wider array of chemical, spectral and nuclear evidence. Curie is describing an earlier stage in that development, when agreement between distinct kinds of observations was especially important. Her passage shows the need to identify an unknown element through properties that discriminate its identity, rather than treating an unusually large reading on the original indicator as the whole demonstration.",
+    "keywords": [
+      "spectroscopy",
+      "elements",
+      "spectra",
+      "chemistry",
+      "evidence"
+    ],
+    "bridgePrompt": "What independent property could confirm an identity first suggested by an unusual measurement?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What did spectrum analysis contribute to the claim about radium?",
+      "options": [
+        "A repetition of the same measurement of electrical activity.",
+        "Independent confirmation of the existence of a new element.",
+        "A demonstration that unusual activity alone identifies an element."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "radio-active-substances-009",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Activity can precede spectral identification",
+    "insight": "In contrast to the successful spectral identification of radium, Curie reports that some other strongly active materials had not yet displayed distinct new spectral lines. The absence of confirming lines left the evidence incomplete at that stage. Polonium and actinium were eventually established as elements; this early difficulty reflects the limits of the observations then available.",
+    "takeaway": "Distinguish a positive signal in one method from the lack of confirmation by another.",
+    "sourceQuote": "Bismuth containing polonium and thorium containing actinium, both very active, examined by Demarçay, have so far each only yielded bismuth and thorium lines.",
+    "sourceCitation": "Radio-Active Substances, Spectrum of Radium, p. 19, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_19",
+    "deepDive": "This observation follows Curie's description of the spectrum analysis of radioactive materials. Radium displayed characteristic spectral lines, but samples associated with polonium and actinium had not yielded comparable evidence of new lines. At this stage the activity of the samples and the identity indicated by the spectral observations did not provide the same information. A detectable radioactive effect may be associated with a very small amount of a constituent, whereas its own spectral features can remain obscured in the presence of other material. Curie's wording records the results up to the time of writing, not a declaration that no additional element could exist. Modern chemistry recognizes both polonium and actinium as distinct chemical elements, and the detailed behavior of their radioactive isotopes can also be studied through nuclear methods. The historical comparison with radium illustrates a practical problem of scientific identification: different lines of evidence do not always become available simultaneously, even where an initial effect is very apparent.",
+    "keywords": [
+      "spectroscopy",
+      "identification",
+      "polonium",
+      "actinium",
+      "spectra"
+    ],
+    "bridgePrompt": "What would make a signal in one kind of observation easier to detect than confirmation of its proposed source by another?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What limitation does Curie report about these samples?",
+      "options": [
+        "The observed spectral lines conclusively disproved the existence of polonium.",
+        "The spectral analysis independently identified all the hypothesized new elements.",
+        "Their distinct activity had not yielded newly identifiable spectral lines."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "radio-active-substances-010",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Radium has a chemical family",
+    "insight": "Curie classifies radium with the alkaline earth metals because of its chemical properties. Its unusual radioactive behavior did not require a separate chemical family. In the modern periodic table radium is in group 2 below barium, consistent with the increasing atomic weight along the family described using Curie's historical terminology.",
+    "takeaway": "Compare the ordinary chemical properties of an unusual element as well as the property that makes it remarkable.",
+    "sourceQuote": "From its chemical properties, radium is an element of the group of alkaline earths, being the member next above barium.",
+    "sourceCitation": "Radio-Active Substances, Determination of the Atomic Weight of Radium, p. 30, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_30",
+    "deepDive": "Radium attracted attention because of its extraordinary radioactive effects, but establishing its chemical identity involved investigating its ordinary chemical relations as well. Curie recognizes that its chemical behavior assigns it to the group of alkaline earth metals, also including elements such as barium. The physical phenomenon that originally motivated the inquiry was therefore not the category by which its chemical properties were classified. In modern periodic terminology, barium and radium occupy group 2, with radium placed below barium in commonly arranged tables. Curie's description of the member next above barium refers to its position by increasing atomic weight in the historical chemical ordering, not its placement above barium in the modern display. Today the similarities of chemical behavior among these elements are related to their electron structures, whereas the radioactive behavior of radium concerns the instability of its atomic nuclei. The passage illustrates how an exceptional nuclear property can coexist with chemical behavior that fits an existing periodic family.",
+    "keywords": [
+      "periodic table",
+      "radium",
+      "barium",
+      "elements",
+      "chemistry"
+    ],
+    "bridgePrompt": "How can a substance have an unusual property yet belong to a familiar chemical family?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "Which group does Curie assign radium to?",
+      "options": [
+        "The alkaline earth metals associated chemically with barium.",
+        "A separate group defined exclusively by spontaneous radioactive emission.",
+        "The group of halogens associated chemically with chlorine."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "radio-active-substances-011",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Different detectors measure different effects",
+    "insight": "Curie distinguishes electrical, photographic and fluorescent observations of radiation. These methods respond to different physical interactions and do not necessarily supply directly comparable readings from the same material. A quantitative measurement requires attention to what the detector responds to, rather than assuming that any indication of radiation provides the same measure.",
+    "takeaway": "Identify which physical effect an instrument detects before comparing its readings with those of another instrument.",
+    "sourceQuote": "The results obtained with the three methods just considered are not strictly comparable the one with the other.",
+    "sourceCitation": "Radio-Active Substances, Methods of Investigation of the Radiation, p. 31, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_31",
+    "deepDive": "Curie introduces several ways radiation can be observed through the physical changes it produces. One relies on its interaction with photographic materials, another on electrically measurable ionization, and another on the production of fluorescence. She distinguishes their capabilities for quantitative determination from their usefulness in showing that a phenomenon occurs. The important qualification is that each receiver responds to the radiation through a particular mechanism. Two kinds of receivers can consequently produce readings that differ in their dependence on the radiation, its energy and the physical conditions of the observations. Modern detectors likewise have characteristic efficiencies and response functions, which have to be understood when relating their signals to a physical quantity of interest. Curie's historical instruments should not be confused with contemporary radiation measurement systems, but her distinction remains intelligible in the modern context. The fact that two instruments are responsive to a phenomenon does not imply that the numbers or visual appearances they give are equivalent measures of the same feature.",
+    "keywords": [
+      "measurement",
+      "detectors",
+      "ionization",
+      "photography",
+      "fluorescence"
+    ],
+    "bridgePrompt": "What must be known about two detectors before their readings can be compared quantitatively?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does Curie limit comparisons among the three methods?",
+      "options": [
+        "Every receiver converts an equal fraction of the incoming energy.",
+        "The receivers respond through different physical interactions with radiation.",
+        "All three methods give the same kinds of quantitative observations."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "radio-active-substances-012",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "One emission can contain several kinds",
+    "insight": "Curie summarizes the research that showed radioactive emissions could not be described as a single kind of ray. Differences in their response to magnetic fields and interactions with matter led researchers to distinguish several components. Modern alpha, beta and gamma radiation have different physical natures, corresponding to helium nuclei, charged leptons and photons.",
+    "takeaway": "Investigate whether a seemingly unified signal contains physically distinguishable components.",
+    "sourceQuote": "The researches of various physicists (MM. Becquerel, Meyer and von Schweidler, Giesel, Villard, Rutherford, M. and Mdme. Curie) have proved the complex nature of the radiation of radio-active bodies.",
+    "sourceCitation": "Radio-Active Substances, Complex Nature of the Radiation, p. 32, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_32",
+    "deepDive": "Curie begins her account of the nature of radioactive emissions by crediting the investigations of several researchers who had established their complexity. She subsequently adopts the alpha, beta and gamma terminology used by Rutherford to organize the different characteristics under discussion. The importance of the classification is that the differences are not merely varying degrees of a single property. The components behave differently under magnetic influences and in their interactions with material, suggesting that their physical nature differs. In modern terms alpha radiation is composed of helium nuclei, beta radiation consists of electrons or positrons associated with nuclear transformations, and gamma radiation consists of high energy photons. This understanding extends beyond what was fully known about the components in Curie's 1904 edition. The classification was a step in the development of that knowledge. It illustrates how a term such as radioactive emission can identify a recognizable overall physical phenomenon while leaving open the task of discriminating the contributions from its different constituents.",
+    "keywords": [
+      "radiation",
+      "particles",
+      "photons",
+      "classification",
+      "physics"
+    ],
+    "bridgePrompt": "What distinctions would help establish whether a physical signal consists of more than one component?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What do the researches Curie summarizes establish?",
+      "options": [
+        "All radioactive rays have the same physical characteristics.",
+        "Every radioactive substance emits precisely the same proportions of rays.",
+        "Radioactive emission contains components with differing physical characteristics."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "radio-active-substances-013",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Alpha particles can bend too",
+    "insight": "Curie reports that she observed no magnetic deflection of polonium's alpha rays under her experimental conditions, yet explicitly notes that a slight deflection could have escaped detection. Alpha particles carry positive charge and can be deflected by magnetic fields. Her caution distinguishes a specific nonobservation from a universal claim about those particles.",
+    "takeaway": "Notice how the charge of a particle affects its motion in a magnetic field.",
+    "sourceQuote": "The rays of polonium are α-rays. In the experiments just described, I observed no action of the magnetic field upon them, but the experimental conditions were such that a slight deflection would pass unnoticed.",
+    "sourceCitation": "Radio-Active Substances, Action of the Magnetic Field, p. 36, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_36",
+    "deepDive": "Curie recognizes polonium's radiation as alpha radiation and comments on how a magnetic effect could have gone unnoticed in her own observations. Alpha rays were for a time thought to be unaffected by magnetic fields. The later recognition of their deflection helped establish important differences between alpha and beta radiation. In modern terms alpha particles are helium nuclei carrying a positive electric charge. Their interaction with magnetic fields is governed by the behavior of moving charged particles, but their deflection under particular conditions can be comparatively difficult to detect. Curie's qualification preserves the difference between the negative finding in a specified investigation and a claim that the rays can never respond to a magnetic field. She does not retrospectively turn an observation that failed to show a deflection into one that actually demonstrated the deflection. Instead, she identifies why a finding of no discernible response was compatible with the more complete account emerging through the work of other researchers.",
+    "keywords": [
+      "alpha particles",
+      "magnetism",
+      "deflection",
+      "measurement",
+      "resolution"
+    ],
+    "bridgePrompt": "How should a null reading be described when the expected response may be smaller than the instrument can resolve?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "How does modern physics explain the possible magnetic deflection?",
+      "options": [
+        "Alpha particles are moving positively charged helium nuclei.",
+        "Alpha particles are electrically neutral packets of light.",
+        "Alpha particles acquire charge only from magnetic fields."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "radio-active-substances-014",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Physicists had to rethink particle motion",
+    "insight": "Curie discusses early evidence relating the motion of beta particles to their electrical and dynamical behavior. The historical language suggests that a particle's mass increases with speed. Modern relativity instead ordinarily uses invariant rest mass and explains the changing relationship between velocity, energy and momentum without describing that rest mass as increasing.",
+    "takeaway": "Distinguish historical descriptions of measurements from the modern theoretical language used to explain them.",
+    "sourceQuote": "We are therefore led to the conclusion that the mass of the particle, m, increases with increase of velocity.",
+    "sourceCitation": "Radio-Active Substances, Relation of the Charge to the Mass for a Particle Negatively Charged Emitted by Radium, p. 42, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_42",
+    "deepDive": "Curie's account of the electrical properties of radiation brings her into contact with investigations of rapidly moving charged particles. The interpretation she describes associates the measured behavior with a mass that changes as the velocity changes. The discussion predates the general adoption of the relativistic framework that now characterizes the dynamics of particles moving at speeds approaching that of light. In modern physics the rest mass of an electron is invariant, while its energy and momentum depend on its motion. The relationship between force and acceleration consequently differs from the simple Newtonian description that is appropriate at much lower speeds. Historical expressions about an increase of mass with velocity can therefore convey an aspect of the observed behavior without corresponding to the usual modern definition of mass. Curie's passage records a moment when measurements concerning radioactive emissions contributed to physical questions extending beyond the investigation of the emissions themselves. Those questions involved how electrical charge, motion and dynamical properties were to be understood for rapidly moving particles.",
+    "keywords": [
+      "relativity",
+      "momentum",
+      "electrons",
+      "mass",
+      "velocity"
+    ],
+    "bridgePrompt": "Why can a historical theory's terminology change even when later theories explain the original observations?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How is Curie's historical wording usually expressed in modern terms?",
+      "options": [
+        "An electron's rest mass increases whenever its speed becomes greater.",
+        "Rest mass is invariant while energy and momentum vary with motion.",
+        "A particle's energy remains fixed whenever its rest mass is invariant."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "radio-active-substances-015",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Brighter does not always mean more active",
+    "insight": "Curie reports Giesel's observation that a material's luminosity diminished as its measured radioactivity increased. The visual appearance was influenced by the material's own changing optical properties. Brightness could not therefore serve as a direct, universal indication of how much radioactive activity was present, even within observations of the same material.",
+    "takeaway": "Do not infer the magnitude of an underlying process solely from the brightness of its visible effect.",
+    "sourceQuote": "In this state the salt is much less luminous, although its radio-activity is increased.",
+    "sourceCitation": "Radio-Active Substances, Fluorescent and Luminous Effects, p. 63, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_63",
+    "deepDive": "The observations Curie attributes to Giesel concern a material that changed in appearance with time. Its luminosity diminished while the degree of activity, determined independently, had increased. This apparent divergence reveals why the visual phenomenon and the radioactive property are not interchangeable. The light emitted by a luminescent substance depends on its response to energy deposited within it and on its ability to produce and transmit visible light. Changes in its structure or optical characteristics can modify the visible output even when the process supplying energy has not decreased. Contemporary physics similarly distinguishes the activity of radioactive nuclei from the efficiency with which luminescent materials convert deposited energy into observable light. Curie uses a striking empirical comparison to make the distinction visible. The same specimen may become a less effective source of visible illumination despite an increase in the activity contributing to that effect. Consequently, a visually impressive or visually diminished appearance cannot by itself establish the amount of radioactive activity involved.",
+    "keywords": [
+      "luminescence",
+      "brightness",
+      "optics",
+      "measurement",
+      "radiation"
+    ],
+    "bridgePrompt": "What additional factors could change an object's brightness without a corresponding change in the underlying source of energy?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What relationship did Curie report from Giesel's observations?",
+      "options": [
+        "Luminosity and measured activity increased in identical proportion.",
+        "Visible brightness remained unchanged as radioactivity diminished.",
+        "Luminosity decreased even as the measured activity increased."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "radio-active-substances-016",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Radioactive decay supplies thermal energy",
+    "insight": "Curie records the finding that radium salts continuously produce heat without an evident ordinary fuel source. This was an additional manifestation of radioactive energy, beyond the rays detected by other methods. Modern physics explains decay heat through energy released in nuclear transformations and transferred to matter by the resulting emissions.",
+    "takeaway": "Trace energy through changes in its form rather than identifying it with a single visible manifestation.",
+    "sourceQuote": "MM. Curie and Laborde have recently discovered that the salts of radium are the source of a spontaneous and continuous evolution of heat.",
+    "sourceCitation": "Radio-Active Substances, Evolution of Heat by the Salts of Radium, p. 64, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_64",
+    "deepDive": "Curie reports an investigation by Pierre Curie and Albert Laborde that established the thermal effects of radioactive substances. The importance of the finding lay in the continuous evolution of heat despite the absence of an ordinary chemical process accounting for a sustained release of energy. It broadened the nature of the problem: radioactivity was not only a source of observable rays or electrical effects but also a source of a measurable transfer of thermal energy. Contemporary nuclear physics describes energy released during transformations of unstable nuclei. Some of that energy appears in the movement of particles or electromagnetic radiation and can subsequently be transferred to surrounding matter as heat. The total process must be understood in accordance with conservation of energy; a long lasting heat output does not constitute a perpetual source of energy. Curie's account belongs to the historical period before this detailed nuclear explanation. The connection between radiation and thermal effects brought the question of the energy underlying radioactive activity into much sharper view.",
+    "keywords": [
+      "heat",
+      "energy",
+      "nuclear decay",
+      "thermodynamics",
+      "physics"
+    ],
+    "bridgePrompt": "How could observing an additional form of energy help clarify the nature of a process previously studied through another kind of effect?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "Why was the finding of continuous heat significant?",
+      "options": [
+        "It revealed another manifestation of the energy associated with radioactivity.",
+        "It proved that the salts had an unlimited supply of energy.",
+        "It established that radioactivity consisted exclusively of ordinary thermal effects."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "radio-active-substances-017",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Activity can come from the surroundings",
+    "insight": "Curie notes that the temporary radioactive effects observed near radium did not depend in the expected way on the substance of the receiving screen. Rather than attributing the effect to a specific kind of material becoming intrinsically radioactive, this suggested an influence carried through the surrounding environment. The historical phenomenon involved radioactive decay products.",
+    "takeaway": "Distinguish a material's intrinsic properties from activity associated with material deposited from its surroundings.",
+    "sourceQuote": "Other things being equal, the radio-activity induced by the same radium product upon different screens is independent of the nature of the screen.",
+    "sourceCitation": "Radio-Active Substances, CHAPTER IV. Communication of Radio-activity to Substances Initially Inactive, p. 69, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_69",
+    "deepDive": "Curie introduces what she and Pierre Curie termed induced radioactivity, referring here to activity appearing in objects in the vicinity of radium compounds. Her observation concerns the lack of dependence, in the described circumstances, on the underlying substance of the receiving surface. Modern understanding distinguishes several physically different phenomena that can be described as induced or secondary activity. In this particular historical context an important contribution came from radioactive radon and the decay products that could be deposited upon nearby surfaces. The substrate itself need not undergo a nuclear transformation to register the activity of radioactive material associated with it. This differs from modern activation in which nuclear reactions create radioactive isotopes in an initially stable material. Curie's terminology belongs to the stage of investigation before those distinctions were fully established. The comparison among different receiving materials is significant because it helps distinguish characteristic properties of the substrate from the effects of radioactive substances present on or near it.",
+    "keywords": [
+      "materials",
+      "surfaces",
+      "radon",
+      "contamination",
+      "radioactivity"
+    ],
+    "bridgePrompt": "What evidence would distinguish a material's own response from an additional substance that has become associated with its surface?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What observation led Curie beyond a material-specific explanation?",
+      "options": [
+        "Every receiving material produced a unique type of radioactive emission.",
+        "The induced effect could be similar on different receiving materials.",
+        "The effect depended exclusively upon the receiving material's chemical composition."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "radio-active-substances-018",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "An emanation became a recognized gas",
+    "insight": "Curie records a historical disagreement about the nature of the radioactive emanation associated with radium. Rutherford proposed a gaseous material capable of carrying activity; the Curies did not yet regard that interpretation as justified. Later research identified radon's isotopes as radioactive noble gases. The passage preserves the distinction between the competing interpretations at the time.",
+    "takeaway": "Ask what independently identifies a proposed carrier, rather than only showing that an effect moves through a medium.",
+    "sourceQuote": "Mr. Rutherford suggests that radio-active bodies generate an emanation or gaseous material which carries the radio-activity. In the opinion of M. Curie and myself, the generation of a gas by radium is a supposition which is not so far justified.",
+    "sourceCitation": "Radio-Active Substances, Part played by Gases in the Phenomena of Induced Radio-activity, p. 72, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_72",
+    "deepDive": "Curie's discussion of induced activity turns toward the question of what is responsible for transferring effects through a gaseous environment. Rutherford proposed that the radioactive bodies generate an emanation possessing a material existence as a gas. Curie and Pierre Curie did not at that time believe this interpretation had been sufficiently established. They instead spoke of a form of radioactive energy associated with the gas, a view that remained open to reconsideration. Contemporary knowledge identifies radioactive noble gases involved in the decay chains of elements such as radium and thorium; these include isotopes of radon. Their presence accounts for important aspects of the phenomena under investigation. The quoted paragraph thus documents a genuine disagreement in the development of the science, rather than two equally accepted modern descriptions. It shows the distance between detecting the geographical spread of an effect and establishing the physical identity of the agent responsible for that spread. Subsequent characterization allowed the gas interpretation to be made much more precise.",
+    "keywords": [
+      "radon",
+      "emanation",
+      "gases",
+      "hypotheses",
+      "radioactivity"
+    ],
+    "bridgePrompt": "How would a researcher distinguish a material carrier from an effect merely associated with material?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What was Rutherford's proposal as described by Curie?",
+      "options": [
+        "The surrounding gas played no role in the observed phenomenon.",
+        "The identity of the emanation had already been completely established.",
+        "A gaseous material was generated that could carry radioactivity."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "radio-active-substances-019",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Radioactivity can follow exponential decay",
+    "insight": "Curie identifies an exponential pattern in the decline of activity associated with radium's emanation. Such a pattern loses the same fraction of its remaining quantity over equal intervals, not a constant absolute amount. Modern radioactive decay provides a physical account of this relationship through a characteristic decay probability for unstable nuclei.",
+    "takeaway": "Compare fractional changes over equal intervals to understand an exponential decline.",
+    "sourceQuote": "The law of dissipation is an exponential law.",
+    "sourceCitation": "Radio-Active Substances, Dissipation of Activity in a Confined Space. Velocity of Destruction of the Emanation, p. 73, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_73",
+    "deepDive": "Curie's discussion of the dissipation of activity includes a quantitative law describing how an emanation's effects diminish with time. The exponential form is important because its rate of decline depends on the amount remaining. Equal intervals therefore correspond to equal proportional changes, rather than equal numerical subtractions. This gives a characteristic time scale by which radioactive processes can be compared. Modern nuclear theory explains the exponential law for an isolated population of nuclei of a specified radioactive isotope through a constant probability of radioactive decay per unit time. The observed activity of complex systems containing multiple radioactive species or decay chains need not be described by a single exponential throughout their evolution. Curie's use of the mathematical form in the historical analysis brings out a feature of the particular phenomenon that can be investigated independently of a complete understanding of the microscopic process. It also distinguishes a proportional pattern of decline from the superficially similar appearance of an amount simply being depleted at a fixed absolute rate.",
+    "keywords": [
+      "exponential decay",
+      "rates",
+      "proportions",
+      "mathematics",
+      "time"
+    ],
+    "bridgePrompt": "What is the difference between losing the same fraction and losing the same absolute amount over equal intervals?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does the exponential pattern imply?",
+      "options": [
+        "Equal time intervals correspond to equal proportional reductions.",
+        "Equal time intervals correspond to equal absolute reductions.",
+        "The quantity remains steady until an abrupt final disappearance."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "radio-active-substances-020",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "The laboratory acquired its own signal",
+    "insight": "Curie describes how equipment and objects used in historical radioactivity research developed measurable activity of their own. This made it difficult to distinguish a sample's contribution from the experimental environment's background. Modern understanding recognizes contamination and radioactive decay products as important contributors; historical laboratory conditions should not be treated as acceptable present-day practice.",
+    "takeaway": "Take account of background signals that may have developed through previous work.",
+    "sourceQuote": "The different objects used in the chemical laboratory and those used for physical experiments soon acquire radio-activity, and act upon photographic plates through black paper.",
+    "sourceCitation": "Radio-Active Substances, Dissemination of Radio-active Particles and Induced Radio-activity of the Laboratory, p. 80, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_80",
+    "deepDive": "Curie's account of conditions in the laboratory reveals how persistent effects of the materials under investigation could alter subsequent observations. Objects in the room and items used in different parts of the work became associated with radioactive activity, so that effects appearing in later measurements could arise from the surroundings rather than from the particular specimen then being considered. In modern terms, environmental contamination by radioactive substances and the deposition of radioactive decay products are relevant to the interpretation of such observations. This history also illustrates the inadequacy of early working conditions when viewed through contemporary knowledge of the hazards. It is not a description of acceptable laboratory procedures. The scientific question raised by the passage is how to attribute a measurement when its experimental setting has been physically changed by previous research. Curie's report makes clear that the environment was no longer simply an inert background. Earlier investigations could leave signals that remained present and complicated efforts to characterize the properties of the substances accurately.",
+    "keywords": [
+      "contamination",
+      "background",
+      "measurement",
+      "laboratories",
+      "radioactivity"
+    ],
+    "bridgePrompt": "How could persistent effects from earlier observations make a later measurement harder to interpret?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What complication did Curie observe in her laboratory?",
+      "options": [
+        "The surroundings stayed unchanged throughout all of their investigations.",
+        "Previously used objects acquired measurable activity of their own.",
+        "Activity could be attributed exclusively to the currently measured specimen."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "radio-active-substances-021",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Decay rates can differ enormously",
+    "insight": "Curie contrasts the observable decrease in activity of polonium specimens with the apparently constant activity of radium over many years. Modern science explains the different behavior through the decay rates of particular isotopes. Radium's apparent permanence in those observations was not literal permanence; the decay of its long-lived isotope was slow relative to the observation period.",
+    "takeaway": "Compare changing signals across their characteristic time scales rather than labeling one short-lived and the other permanent.",
+    "sourceQuote": "In contrast to that which occurs with polonium, radium salts possess a permanent radio-activity which evidences no appreciable diminution after many years.",
+    "sourceCitation": "Radio-Active Substances, Variations of Activity of Radio-active Bodies. Effects of Solution, p. 81, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_81",
+    "deepDive": "Curie discusses the changes in the activity of specimens associated with polonium and radium. Polonium's activity was observed to diminish, whereas the principal activity associated with radium was apparently sustained during the period of observation. Her choice of the word permanent reflects the historical contrast rather than an absolute property of an inexhaustible material. Modern nuclear physics distinguishes isotopes by the characteristic rates at which their nuclei undergo decay. The radium isotope prominent in the historical investigation has a much longer half-life than the polonium isotope initially investigated. Measurements on mixed samples may also reflect the activity of several nuclides or the changing contribution of decay products. These distinctions allow modern science to understand the different temporal behavior without assuming that either substance has an unlimited energy supply. The passage shows why the time dependence of an observed signal can be a significant characteristic of radioactive substances. Materials whose radioactive behavior seemed similar in some respects could be distinguished by the rate of development of their activity over time.",
+    "keywords": [
+      "isotopes",
+      "half-life",
+      "polonium",
+      "radium",
+      "decay"
+    ],
+    "bridgePrompt": "Why might two processes governed by similar kinds of laws appear very different over the same observation period?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What explains the contrast in contemporary nuclear physics?",
+      "options": [
+        "Radium nuclei continue emitting without any possibility of decay.",
+        "Different amounts of material explain all observed changes.",
+        "The relevant isotopes have very different characteristic decay rates."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "radio-active-substances-022",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "A steady level can disguise ongoing changes",
+    "insight": "Curie discusses a proposed account of radioactive effects involving continued gain and loss that balance at equilibrium. The resulting activity can remain constant despite ongoing changes inside the system. Modern decay-chain models offer a distinct physical explanation of comparable balances, when production of a radioactive daughter nuclide offsets its own decay.",
+    "takeaway": "At a stable level, ask which continuing gains and losses may be equal rather than assuming all change has stopped.",
+    "sourceQuote": "The system is necessarily in equilibrium when the double loss of which I have just made mention compensates the constant gain due to the action of radium.",
+    "sourceCitation": "Radio-Active Substances, Theory of Radio-activity, p. 75, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_75",
+    "deepDive": "In considering the behavior of radioactive activity, Curie describes a historical model in which a continuing source is balanced by processes of dissipation. She compares this form of reasoning with the treatment of heat in a system having constant generation and loss. A stable observed level does not necessarily mean that the processes supplying and removing the relevant quantity have ceased. The detailed explanation in terms of stored radioactive energy belonged to the Curies' historical theory and is not the modern description of radioactive matter. Contemporary accounts of radioactive decay chains can describe circumstances in which the number of nuclei of a daughter isotope remains nearly constant because its rate of production balances its decay. The physical quantities and mechanisms must be defined appropriately in each setting. The passage nonetheless identifies a recognizable reasoning pattern: equilibrium may involve continuing processes in opposite directions, and a description of the stable state alone does not establish that each individual process has stopped.",
+    "keywords": [
+      "equilibrium",
+      "balance",
+      "systems",
+      "rates",
+      "mathematics"
+    ],
+    "bridgePrompt": "What could demonstrate that a stable measured level reflects ongoing balanced changes rather than an absence of change?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What circumstance defines equilibrium in the reasoning Curie describes?",
+      "options": [
+        "A continuing gain is matched by continuing loss.",
+        "The gain and loss have both stopped completely.",
+        "The gain continues while the loss remains entirely absent."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "radio-active-substances-023",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "The model left out a loss",
+    "insight": "Curie compares a theoretical account of the renewal of radioactivity with observed behavior and judges the agreement unsatisfactory. A loss omitted from the model may be important, while aspects of the proposed relation still appear relevant. The model's partial success does not make its complete prediction accurate, nor does the mismatch identify every assumption as false.",
+    "takeaway": "Identify which process a simplified model leaves out when its predictions fail to agree with observations.",
+    "sourceQuote": "The preceding theory is incomplete, since the loss of emanation to the exterior has been neglected. It is also difficult to determine the manner in which this acts as a function of the time. In comparing the results of experiment with those of this incomplete theory, there is found to be no satisfactory agreement; the conviction is, however, retained that the theory in question is partially true.",
+    "sourceCitation": "Radio-Active Substances, Theory of Interpretation of the Causes of Variations of Activity of Radium Salts after Solution and after Heating, p. 91, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_91",
+    "deepDive": "Curie considers a mathematical description of the changing activity of a radioactive material and discusses a limitation of the account itself. The model neglects an important form of loss whose contribution over time is difficult to determine. This means that it cannot be expected to represent every process affecting the observed behavior. When she compares the predictions with experiment, she openly describes the agreement as unsatisfactory, while retaining confidence that part of the reasoning is meaningful. This is a distinction between the validity of a particular simplified model over its intended range and the validity of the entire physical interpretation. Modern accounts of radioactive systems draw careful distinctions among the identities, production, transport and decay of the relevant nuclides, rather than treating radioactive energy as a substance accumulated and lost in the manner envisioned by the older theory. Curie's remarks show how an explicit omission can help explain why a quantitative prediction is incomplete without establishing that the original simplifying assumption was sufficient.",
+    "keywords": [
+      "models",
+      "prediction",
+      "mathematics",
+      "evidence",
+      "agreement"
+    ],
+    "bridgePrompt": "How could a researcher identify which omitted process matters when a model captures only part of the observed behavior?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Curie conclude about her simplified theory?",
+      "options": [
+        "Its partial explanatory relevance proves all its predictions are accurate.",
+        "Its agreement with experiment is poor, although part may be useful.",
+        "The mismatch identifies every process considered by the theory as false."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "radio-active-substances-024",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "A crystal can store its luminous history",
+    "insight": "Curie describes thermoluminescence, in which certain materials emit light at a later time because of an earlier physical change. The effect differs from ordinary incandescence caused by temperature alone. Modern explanations involve charges retained in defects in a material until released, enabling a subsequent luminous response to reflect previous events.",
+    "takeaway": "Notice whether light reflects a current energy input or a physical change accumulated earlier.",
+    "sourceQuote": "Certain bodies, such as fluorite, become luminous when heated; they are thermo-luminescent. Their luminosity disappears after some time, but the capacity of becoming luminous afresh through heat is restored to them by the action of a spark, and also by the action of radium.",
+    "sourceCitation": "Radio-Active Substances, Chemical Effects produced by the New Radio-active Bodies, p. 65, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_65",
+    "deepDive": "Curie describes thermoluminescence in connection with changes produced in certain crystalline materials. Some materials can emit light when their temperature rises, with the amount of light dependent on changes that occurred at an earlier time. Once the relevant stored condition has been altered, the same material need not display the previous luminosity under otherwise similar circumstances. Modern models of thermoluminescence describe electrons or other charges trapped in states associated with defects in the crystal. Their release and subsequent transitions can produce visible light, which carries information about the material's history. Such light is distinguished from the thermal radiation of an ordinary incandescent object. Curie's historical observations concern the restoration of a material's capacity for this later emission, an indication that its luminous properties are not determined only by its present temperature and gross chemical composition. Contemporary applications, including certain dating methods, build upon this relation between prior physical events, changes in the internal state of a material and a subsequently observed luminous response.",
+    "keywords": [
+      "thermoluminescence",
+      "crystals",
+      "luminescence",
+      "materials",
+      "defects"
+    ],
+    "bridgePrompt": "What can a physical response at one moment reveal about a previous change in the material's internal state?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What differentiates thermoluminescence in the account Curie describes?",
+      "options": [
+        "Brightness is determined solely by the present temperature of the object.",
+        "The light must be emitted at the moment of initial excitation.",
+        "A later luminous response depends on a prior physical change."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "radio-active-substances-025",
+    "book": "Radio-Active Substances",
+    "author": "Marie Curie",
+    "category": "Science",
+    "headline": "Day and night gave matching readings",
+    "insight": "Curie and Pierre Curie considered whether the energy associated with uranium radiation might originate in unknown solar emissions. Their comparison of activity at different times of day showed no difference detectable in the observations. The modern explanation of spontaneous decay involves nuclear transformations rather than a continuing supply of solar energy.",
+    "takeaway": "Look for an observable consequence that would differ if a proposed outside influence were responsible.",
+    "sourceQuote": "We have determined the radio-activity of uranium at midday and at midnight, thinking that if the hypothetical primary radiation had its origin in the sun it would be partly absorbed in traversing the earth. The experiment showed no difference in the two determinations.",
+    "sourceCitation": "Radio-Active Substances, Nature and Cause of the Phenomena of Radio-activity, p. 93, anonymous English translation, 1904, Project Gutenberg #60564.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/60564/pg60564-images.html#Page_93",
+    "deepDive": "Among the historical explanations proposed for the persistence of radioactive emission was the idea of an unknown external radiation that might be transformed into radioactive effects. Curie and Pierre Curie considered a particular version of this suggestion in which the source was associated with the sun. They reasoned that such an influence, if affected by passage through Earth, might differ according to the sun's position relative to the observation. The reported comparison yielded no detectable variation. This did not by itself exclude every imaginable form of external energy, since the argument relied on assumptions about how the hypothetical radiation would interact with matter. Nor does Curie's description establish that variations could never be detected with different instruments. It provides a historical example of investigating a specific consequence of the solar hypothesis and finding no support for that consequence. Modern nuclear physics supplies a different established explanation of spontaneous radioactive decay, treating the observed emissions as arising from processes within unstable atomic nuclei rather than from such a hypothetical external supply.",
+    "keywords": [
+      "solar",
+      "energy",
+      "hypotheses",
+      "observation",
+      "physics"
+    ],
+    "bridgePrompt": "What makes a comparison informative when a hypothesis predicts that an effect should vary with an external condition?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What did the historical comparison reveal?",
+      "options": [
+        "No detectable variation supporting the particular solar hypothesis.",
+        "A clear daily variation confirming the proposed solar cause.",
+        "An absolute proof against every conceivable environmental influence."
+      ],
+      "answerIndex": 0
+    }
+  }
+]
