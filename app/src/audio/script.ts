@@ -60,7 +60,14 @@ export function sentences(text: string) {
   return parts;
 }
 
-export type Voice = { identifier: string; name: string; language: string; quality?: string };
+export type Voice = {
+  identifier: string;
+  name: string;
+  language: string;
+  quality?: string;
+  /** Only in browsers: whether the voice lives on the device. */
+  localService?: boolean;
+};
 
 /** The most natural English voice on the device, if one stands out. */
 export function bestVoice(voices: Voice[]) {

@@ -1,13 +1,16 @@
 import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from 'expo-audio';
 import * as Speech from 'expo-speech';
 import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Platform } from 'react-native';
 
 import type { Book, Card } from '../content/types';
 import { useProgress } from '../progress/ProgressProvider';
-import { bestVoice, scriptFor } from './script';
+import { bestVoice, scriptFor, type Voice } from './script';
+import { nextSpeed, rateFor } from './speed';
 
 /** If the device hasn't said a word by now, it has no voice to say it with. */
 const PATIENCE = 8000;
+const chromeOnWindows = Platform.OS === 'web' && /Windows.*Chrome\//.test(navigator.userAgent);
 
 type Narrator = {
   /** The card being read aloud right now. */
@@ -33,7 +36,7 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
   const [speaking, setSpeaking] = useState<string | null>(null);
   const [silent, setSilent] = useState<string | null>(null);
   const [line, setLine] = useState<Narrator['line']>(null);
-  const voice = useRef<string | undefined>(undefined);
+  const voice = useRef<Voice | undefined>(undefined);
   const bell = useRef<AudioPlayer | null>(null);
   /** Each reading gets a number, so late news from an earlier one is ignored. */
   const reading = useRef(0);
@@ -43,7 +46,7 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     Speech.getAvailableVoicesAsync()
-      .then((voices) => (voice.current = bestVoice(voices)?.identifier))
+      .then((voices) => (voice.current = bestVoice(voices)))
       .catch(() => {});
     // People listening on purpose want to hear it, also with the phone on silent
     setAudioModeAsync({ playsInSilentMode: true }).catch(() => {});
@@ -60,7 +63,7 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const start = useCallback(
-    async (card: Card, book: Book, deeper: boolean, rate: number, then?: () => void) => {
+    async (card: Card, book: Book, deeper: boolean, speed: number, then?: () => void) => {
       const stopped = hush();
       const me = reading.current;
       const mine = () => reading.current === me;
@@ -87,11 +90,12 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
       waiting.current = setTimeout(giveUp, PATIENCE);
       await stopped;
       if (!mine()) return;
+      const rate = rateFor(speed, chromeOnWindows && voice.current?.localService !== false);
       // Handed over all at once, so there is no gap between sentences
       script.slice(from).forEach((text, i, rest) =>
         Speech.speak(text, {
           language: 'en-US',
-          voice: voice.current,
+          voice: voice.current?.identifier,
           rate,
           onStart: () => {
             if (!mine()) return;
@@ -115,7 +119,7 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
     setSpeaking(null);
   }, [hush]);
   const changeSpeed = useCallback(() => {
-    const speed = settings.speed === 1 ? 1.25 : 1;
+    const speed = nextSpeed(settings.speed);
     setSpeed(speed);
     const now = current.current;
     if (speaking && now) start(now.card, now.book, now.deeper, speed, now.then);

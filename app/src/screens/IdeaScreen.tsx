@@ -226,7 +226,7 @@ function Listen({ card, book, walk, deeper }: { card: Card; book: Book; walk: Wa
           <Text style={[styles.listenText, { color: colors.amber }]}>{on ? 'Pause' : 'Listen'}</Text>
         </Pressable>
         <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} style={styles.listenButton}>
-          <Text style={styles.listenText}>{settings.speed === 1 ? '1x' : '1.25x'}</Text>
+          <Text style={styles.listenText}>{settings.speed}x</Text>
         </Pressable>
         <Pressable accessibilityRole="button" onPress={handsFree} style={styles.listenButton}>
           <Text style={styles.listenText}>Hands-free</Text>

@@ -154,7 +154,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
         {ended && <Small style={styles.note}>{walk === 'today' ? 'Those were today’s three works.' : 'That was the last one.'}</Small>}
         <View style={styles.ends}>
           <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} hitSlop={8} style={styles.speed}>
-            <Text style={styles.speedText}>{settings.speed === 1 ? '1x' : '1.25x'}</Text>
+            <Text style={styles.speedText}>{settings.speed}x</Text>
           </Pressable>
           <Pressable
             accessibilityRole="switch"

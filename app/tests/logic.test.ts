@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
 import { bestVoice, partsOf, placeOf, scriptFor, sentences } from '../src/audio/script.ts';
+import { nextSpeed, rateFor } from '../src/audio/speed.ts';
 import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
@@ -132,6 +133,15 @@ test('the audio guide picks an English voice, and only when one stands out', () 
   const voice = (name: string, language: string, quality = 'Default') => ({ identifier: name, name, language, quality });
   assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US'), voice('Kate', 'en-GB', 'Enhanced')])?.name, 'Kate');
   assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US')]), undefined);
+});
+
+test('the speeds go round, and Windows voices really read faster', () => {
+  assert.deepEqual([1, 1.25, 1.5].map(nextSpeed), [1.25, 1.5, 1]);
+  assert.equal(rateFor(1.25, false), 1.25);
+  // What Chrome does with a rate, and what a Windows voice does with the result
+  const heard = (rate: number) => 3 ** (Math.trunc(10 * Math.log10(rate)) / 10);
+  assert.equal(heard(1.25), 1);
+  for (const speed of [1, 1.25, 1.5]) assert.ok(Math.abs(heard(rateFor(speed, true)) - speed) < 0.06, String(speed));
 });
 
 test('links from outside keep opening the museum in the same places', () => {
