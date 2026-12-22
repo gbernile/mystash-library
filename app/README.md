@@ -8,7 +8,7 @@ npm start              # scan the code with Expo Go, or press w for the browser
 npm run typecheck
 npm test
 npm run snapshot       # after any change to catalog.json, decks/ or art/: refresh deck versions and the catalogue inside the app
-npm run web:preview    # self-contained web build in dist/
+npm run web:preview    # web build in dist/, with one file per book
 npm run web:host       # the same, with the settings for its public address
 ```
 
@@ -18,8 +18,8 @@ npm run web:host       # the same, with the settings for its public address
 |---|---|
 | `src/content/` | Reads `catalog.json`, `decks/` and `art/` from this repo, and keeps a copy on the phone. The phone app is built with every deck and small painting inside (`builtIn.ts`), so all ideas open offline; it downloads only full-size paintings and decks that changed since. The web version fetches everything when needed |
 | `src/reader/` | Whole books: fetches a text from `books/` and its list of chapters from `books/reader/`, keeps both on the phone, and lays them out in pages. See `books/README.md` |
-| `src/sources/` | Today's news. The app downloads one small list, `window.json`, made four times a day by `tools/window` and kept on the `window` branch. A web page that can't reach it shows invented samples |
-| `src/matcher/` | Finds a card's stories in that list. Opens the window only when `echoEnabled === true`, and holds the words that mark sensitive news. Keyword matching is only for the samples |
+| `src/sources/` | Today's news. The app downloads one small list, `window.json`, made four times a day by `tools/window` and kept on the `window` branch. When it can't be reached, the windows stay dark |
+| `src/matcher/` | Finds a card's stories in that list. Opens the window only when `echoEnabled === true`, and holds the words that mark sensitive news |
 | `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free, with the card on screen, scrolling along and marking the sentence being read. It reads "Go deeper" too when that is switched on, or open on the idea page |
 | `src/guide/` | "Ask the guide": puts a question, the idea and its original words into one message, and hands it to the reader's own AI app through the share menu or by copying. No keys, no calls to AI services. The reader says whether their AI has the museum plugin, which changes the ready-made questions and the message. `GuideScreen` offers the same at the reception, with the day's three ideas |
 | `src/haptics.ts` | Small vibrations |
@@ -43,7 +43,16 @@ Cloudflare builds and hosts it for free, from `main`, as the project `museum-web
 `npm run web:host`. Deploy command: `npx wrangler@4 deploy`. Watch paths: `app/*`, `art/*`, `books/*`, `decks/*`, `catalog.json`.
 While it is a test version, `hosting/_headers` keeps it out of search engines.
 
+### Addresses
+
+Every screen has an address (`src/navigation/hash.ts`). Ideas are always shared as `#idea-<id>`, so a link works for anyone; the walk the
+reader is on (today's three, a collection, a book) is kept in the browser's history (`walkState.ts`). `/privacy` is the `index.html` at the
+top of the repository, copied in by the build. A change to that file alone doesn't start a build.
+
 ### Testers' notes
+
+Limits: 60 notes a day from one address (counted in memory, never stored) and 2,000 a day in all.
+
 
 The note tab on every screen sends a tester's note to `/notes` (`hosting/worker.mjs`, `hosting/notes.mjs`). Notes are kept in a private
 Durable Object at Cloudflare, not in this repository, because the repository is public. Reading and deleting them takes a key; only its SHA-256

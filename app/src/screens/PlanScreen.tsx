@@ -75,10 +75,10 @@ export function PlanScreen() {
           {DOORS.map((d, i) => (
             <View key={i} style={[box(...d), styles.hall]} />
           ))}
-          <Pressable accessibilityRole="button" accessibilityLabel="Today, three works" onPress={openTour} style={[box(137, 355, 74, 205), styles.room, styles.hall]}>
-            <Text style={[styles.name, { fontSize: 25 * scale, lineHeight: 28 * scale, color: colors.amber }]}>Today</Text>
+          <Pressable accessibilityRole="button" accessibilityLabel="Today’s special, three ideas" onPress={openTour} style={[box(137, 355, 74, 205), styles.room, styles.hall]}>
+            <Text style={[styles.name, { fontSize: 25 * scale, lineHeight: 28 * scale, color: colors.amber }]}>Today’s special</Text>
             <Text style={[styles.count, { fontSize: 13 * scale, lineHeight: 18 * scale }]}>
-              {stuck ? 'Try again when you’re online' : tour.seen ? `${tour.seen} of 3 seen` : '3 works'}
+              {stuck ? 'Try again when you’re online' : tour.seen ? `${tour.seen} of 3 seen` : '3 ideas'}
             </Text>
           </Pressable>
         </View>

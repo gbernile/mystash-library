@@ -10,6 +10,9 @@ export const WINDOW_URL =
 export const PLUGIN_ADDRESS = 'https://museum-ai.continuami.com/mcp';
 export const PLUGIN_PAGE = 'https://museum-ai.continuami.com/#add';
 
+/** Served from the root index.html of the repository, which scripts/web-preview.mjs copies. */
+export const PRIVACY_PAGE = 'https://museum.continuami.com/privacy';
+
 /** Feature switches. catalog.json can override any of these with a `features` object. */
 export const DEFAULT_FEATURES = {
   window: true,

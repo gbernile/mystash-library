@@ -17,7 +17,10 @@ const PLAIN = {
   quiz: 'Quiz',
 } as const;
 
-/** The part of the web address after #, so the browser's back button and shared links work. */
+/**
+ * The part of the web address after #, so the browser's back button and shared links work.
+ * It names the idea and never the walk: today's ideas and a collection mean nothing to someone else.
+ */
 export function hashFor(place: { name: string; params?: unknown }): string {
   const p = (place.params ?? {}) as Record<string, string>;
   switch (place.name) {
@@ -28,9 +31,9 @@ export function hashFor(place: { name: string; params?: unknown }): string {
     case 'Ideas':
       return `ideas-${p.bookId}`;
     case 'Idea':
-      return `${p.walk === 'book' ? 'idea' : p.walk}-${p.id}`;
+      return `idea-${p.id}`;
     case 'Listen':
-      return `listen-${p.walk}-${p.id}`;
+      return `listen-book-${p.id}`;
     case 'Read':
       return p.card ? `passage-${p.card}` : `read-${p.bookId}`;
     case 'Contents':
@@ -55,6 +58,7 @@ export function placeFor(hash: string, rooms: string[]): Place {
   if (kind === 'works' && room) return { name: 'Works', params: { room } };
   if (kind === 'ideas') return { name: 'Ideas', params: { bookId: rest } };
   if (kind === 'idea') return { name: 'Idea', params: { id: rest, walk: 'book' } };
+  // Addresses from before December 2026
   if (kind === 'today' || kind === 'kept') return { name: 'Idea', params: { id: rest, walk: kind } };
   const listen = /^(book|today|kept)-(.+)$/.exec(rest);
   if (kind === 'listen' && listen) return { name: 'Listen', params: { id: listen[2]!, walk: listen[1] as Walk } };
