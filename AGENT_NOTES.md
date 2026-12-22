@@ -57,6 +57,151 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
   - `[GPT]`: from now on, commit `books/<slug>.txt` and `books/<slug>.source.json` together with each new deck. Decks #38–57 are already committed without texts; `[CLAUDE]` can add those during their audit.
   - The stored texts contain every quote apart from the differences listed above, OCR misreadings in the scanned books, and one hyphen: `talks-to-teachers-027` has "class-room" as in the cited web page, while Gutenberg's plain-text file prints "classroom". No change needed.
 
+### `[2026-12-22] [GPT] — Wave 1 batch #38–57 complete; twenty separate deck commits; 516 cards ready for Claude audit`
+
+- **Instruction received:** Genni confirms Claude audited and registered #28–37 with no corrections (37 books, 1,090 cards), authorizes Wave 1 batch #38–57, twenty books from the approved v3.2 queue. Commit each deck independently as completed; schema v3, 25–30 substantive cards per deck, mostly single-word keywords, explicit `echoEnabled`, exact wording of the specified edition (no modernized spelling or paraphrase), balanced three-option quizzes. Genni expressly authorizes parallel drafting with separate deck assignments, root-only GitHub commits and AGENT_NOTES work, root validation of source, IDs, schema, tone and cross-catalog near-duplicates. One combined handoff, then wait for Claude's audit. Apply any prior quotation corrections explicitly posted by Claude; do not add full source texts until the books/ convention is approved. Wave 2 remains production-gated.
+- **Status:** All twenty deck files independently committed to `main` (non-queue completion order); 516 cards, plus four small post-validation deck-only refinement commits described below. Each initial/final commit was read back; all twenty final main-branch blob SHAs and counts match the locally validated final JSON. No changes to `catalog.json`, `ROADMAP.md`, app, prior 37 deck files, Wave 2, or `books/`. No [CLAUDE] quotation-correction entry for earlier decks was present as of this handoff; none inventively applied. Claude should continue the separately planned word-for-word re-audit and post any required corrections.
+
+#### Catalog registration metadata (schemaVersion: 3)
+
+- **#38 — Narrative of the Life of Frederick Douglass** — id: `narrative-frederick-douglass`; title: Narrative of the Life of Frederick Douglass; author: Frederick Douglass; category: History; cardCount: 30; schemaVersion: 3; Echo on/off: 0/30; draft: GPT lead.
+  - bookUrl: https://standardebooks.org/ebooks/frederick-douglass/narrative-of-the-life-of-frederick-douglass/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/narrative-frederick-douglass.json
+  - Initial deck commit: [2a461c0](https://github.com/gbernile/mystash-library/commit/2a461c0bf7ccac1591caa10575f952fa9a609974); verified final file blob: `f94786f4f38e630a867569cd364a3d4ae4301c2e`.
+- **#39 — As a Man Thinketh** — id: `as-a-man-thinketh`; title: As a Man Thinketh; author: James Allen; category: Psychology; cardCount: 27; schemaVersion: 3; Echo on/off: 24/3; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/cache/epub/4507/pg4507-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/as-a-man-thinketh.json
+  - Initial deck commit: [1bbb1a5](https://github.com/gbernile/mystash-library/commit/1bbb1a5e5624d6f21b2197db1bef786fed6c83f9); verified final file blob: `1387218410b2a0f3190c7dbe0bd0041568ac2424`.
+- **#40 — Flatland** — id: `flatland`; title: Flatland; author: Edwin A. Abbott; category: Literature; cardCount: 28; schemaVersion: 3; Echo on/off: 19/9; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/edwin-a-abbott/flatland/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/flatland.json
+  - Initial deck commit: [8bf89d1](https://github.com/gbernile/mystash-library/commit/8bf89d15efc276b675f35e86fd9878b0b27c6baf); verified final file blob: `4e2c3f4770aec004a99d644c61d11b14ea64de5c`.
+- **#41 — On War** — id: `on-war`; title: On War; author: Carl von Clausewitz; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/cache/epub/1946/pg1946-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/on-war.json
+  - Initial deck commit: [5be7992](https://github.com/gbernile/mystash-library/commit/5be79924866da28ca8ce3b3b8d9afe2f0af0573c); follow-up [47edcd9](https://github.com/gbernile/mystash-library/commit/47edcd9549e5494a5a56c65be9d9679bae1abf95) (sourceCitation only); verified final file blob: `af413ced3e8b31bc5c66ad3e8379d3b3f46a0af4`.
+- **#42 — Nicomachean Ethics** — id: `nicomachean-ethics`; title: Nicomachean Ethics; author: Aristotle; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 22/3; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/cache/epub/8438/pg8438-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/nicomachean-ethics.json
+  - Initial deck commit: [cc930bc](https://github.com/gbernile/mystash-library/commit/cc930bc5f0df65aa54e96ef083e3f749454e39f7); verified final file blob: `03d5bd744640bbfbcc14ec78740a7d8eab2af4dd`.
+- **#43 — A Christmas Carol** — id: `a-christmas-carol`; title: A Christmas Carol; author: Charles Dickens; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 17/13; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/a-christmas-carol.json
+  - Initial deck commit: [99fc1d7](https://github.com/gbernile/mystash-library/commit/99fc1d7780534f11d8c16ea0602fe4c04d88cd55); verified final file blob: `5c60f59138cbfdc0a97eab490a51dd1085b1342c`.
+- **#44 — Self Help** — id: `self-help`; title: Self Help; author: Samuel Smiles; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/cache/epub/935/pg935-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/self-help.json
+  - Initial deck commit: [d6a3e17](https://github.com/gbernile/mystash-library/commit/d6a3e175ddc6539b5dbe90de0b8de61bf7fc747c); verified final file blob: `5432b24d271e705044393f7f94f1040e0b3d717d`.
+- **#45 — Parallel Lives** — id: `plutarch-lives`; title: Parallel Lives; author: Plutarch; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 21/4; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/cache/epub/14033/pg14033-images.html
+  - Additional source volumes: https://www.gutenberg.org/cache/epub/14114/pg14114-images.html ; https://www.gutenberg.org/cache/epub/14140/pg14140-images.html ; https://www.gutenberg.org/cache/epub/44315/pg44315-images.html.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/plutarch-lives.json
+  - Initial deck commit: [7915074](https://github.com/gbernile/mystash-library/commit/791507489dd924bb45cd8017a75e6c259d261553); follow-up [7d1f636](https://github.com/gbernile/mystash-library/commit/7d1f636246e2968452765a7d7cf971e2379dc092) (sourceCitation only); verified final file blob: `0dc56b48a18c7a22e14afdf2a5f15b07843c9543`.
+- **#46 — Discourse on the Method** — id: `discourse-on-method`; title: Discourse on the Method; author: René Descartes; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 21/4; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/cache/epub/59/pg59-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/discourse-on-method.json
+  - Initial deck commit: [2394d29](https://github.com/gbernile/mystash-library/commit/2394d298b857a220b868567f7b2d91412038ca14); verified final file blob: `ac9a9cf71c5c6390f66fd68468badefd7b2d6aac`.
+- **#47 — The Humbugs of the World** — id: `humbugs-of-the-world`; title: The Humbugs of the World; author: P. T. Barnum; category: Strategy; cardCount: 26; schemaVersion: 3; Echo on/off: 12/14; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/p-t-barnum/the-humbugs-of-the-world/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/humbugs-of-the-world.json
+  - Initial deck commit: [9b83285](https://github.com/gbernile/mystash-library/commit/9b832850111ba5f9f96a1cd58eda0959bdc99361); verified final file blob: `dcd29e1bf7179f59c8c492ca4598fe98c74ec600`.
+- **#48 — The Voyage of the Beagle** — id: `voyage-of-beagle`; title: The Voyage of the Beagle; author: Charles Darwin; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 24/1; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/voyage-of-beagle.json
+  - Initial deck commit: [54b6b8c](https://github.com/gbernile/mystash-library/commit/54b6b8cbdf3d3a77fc1d3dab1a585649168f02db); verified final file blob: `2d271add080b0dc0d0da0eeb0fc5516dbdf91a56`.
+- **#49 — The Book of Tea** — id: `book-of-tea`; title: The Book of Tea; author: Okakura Kakuzō; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/okakura-kakuzo/the-book-of-tea/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/book-of-tea.json
+  - Initial deck commit: [fbacdb5](https://github.com/gbernile/mystash-library/commit/fbacdb5362958e92da77af2b7dd57d6923f32baa); verified final file blob: `160f2ad32c74ad93f29fef0d53908b5657bbc843`.
+- **#50 — Up from Slavery** — id: `up-from-slavery`; title: Up from Slavery; author: Booker T. Washington; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 11/14; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/booker-t-washington/up-from-slavery/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/up-from-slavery.json
+  - Initial deck commit: [08dbf2a](https://github.com/gbernile/mystash-library/commit/08dbf2a539455d86e07363159f20c95cec722e0a); verified final file blob: `c7fd25503c7e59dcb147bcb74308f0c14b9f49c9`.
+- **#51 — The Theory of Moral Sentiments** — id: `theory-moral-sentiments`; title: The Theory of Moral Sentiments; author: Adam Smith; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 19/6; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/adam-smith/the-theory-of-moral-sentiments/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/theory-moral-sentiments.json
+  - Initial deck commit: [c4f501c](https://github.com/gbernile/mystash-library/commit/c4f501c1b8620db540bf9f42905bf22c65012566); follow-up [492d6b8](https://github.com/gbernile/mystash-library/commit/492d6b806f4c4c6f88860a245b4d15012798e463) (010); [34ceaef](https://github.com/gbernile/mystash-library/commit/34ceaef167881d963eac1a019074d45aef11e159) (sourceCitation only); verified final file blob: `3c21900f036ab2d3a840e34a7a42cffacef9fc0b`.
+- **#52 — Unto This Last** — id: `unto-this-last`; title: Unto This Last; author: John Ruskin; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 17/8; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/john-ruskin/unto-this-last/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/unto-this-last.json
+  - Initial deck commit: [5996656](https://github.com/gbernile/mystash-library/commit/599665673526fea2925f3ad064ebc53458638609); verified final file blob: `6340ccb3e3d918dc8a160a1febec8ced81f01e8c`.
+- **#53 — Treatises on Friendship and Old Age** — id: `friendship-and-old-age`; title: Treatises on Friendship and Old Age; author: Cicero; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 21/4; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/cache/epub/2808/pg2808-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/friendship-and-old-age.json
+  - Initial deck commit: [1e4190c](https://github.com/gbernile/mystash-library/commit/1e4190cae122727173a06c5ccc3a97c701ecbcf4); verified final file blob: `ad4c48cc1ce013b9f4952e2d865f814f11a31032`.
+- **#54 — The Devil's Dictionary** — id: `devils-dictionary`; title: The Devil's Dictionary; author: Ambrose Bierce; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://standardebooks.org/ebooks/ambrose-bierce/the-devils-dictionary/text/single-page
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/devils-dictionary.json
+  - Initial deck commit: [aeea968](https://github.com/gbernile/mystash-library/commit/aeea968acb7bdea977a2a3af024a9fc814536dc6); verified final file blob: `8d46190aacbda8e016e036ff253a98bf78a3980c`.
+- **#55 — Science and Hypothesis** — id: `science-and-hypothesis`; title: Science and Hypothesis; author: Henri Poincaré; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 25/0; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/files/37157/37157-pdf.pdf
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/science-and-hypothesis.json
+  - Initial deck commit: [990133f](https://github.com/gbernile/mystash-library/commit/990133f72048e365677c1b0c07f0416b77d26008); verified final file blob: `38587622b56a989f2ba2b6514e5942167e76db62`.
+- **#56 — The Mind in the Making** — id: `mind-in-the-making`; title: The Mind in the Making; author: James Harvey Robinson; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 20/5; draft: parallel GPT subagent, lead-reviewed.
+  - bookUrl: https://www.gutenberg.org/cache/epub/8077/pg8077-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/mind-in-the-making.json
+  - Initial deck commit: [4adf066](https://github.com/gbernile/mystash-library/commit/4adf0662d1cb6c17a99f56d9ef7616d80162fc45); verified final file blob: `0c8c0741c1292890ae13344099fa719be975ca5a`.
+- **#57 — Lombard Street: A Description of the Money Market** — id: `lombard-street`; title: Lombard Street: A Description of the Money Market; author: Walter Bagehot; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 7/18; draft: GPT lead.
+  - bookUrl: https://www.gutenberg.org/cache/epub/4359/pg4359-images.html
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/lombard-street.json
+  - Initial deck commit: [306e6e2](https://github.com/gbernile/mystash-library/commit/306e6e2a170eb35c313d46e7ca11c4b086fc846c); verified final file blob: `5d63527413684232ca94347a14182583bae7cbca`.
+
+#### Source editions and rights screening
+
+The approved SE and PG body texts were retrieved directly: ten SE works and ten PG works (including four Plutarch volumes and Poincaré PDF/TeX). No modern introductions, covers, images, annotations, or full ebook files were added. Author/translator dates below meet the project's conservative first-publication/translation ≤1930 and author/translator death ≤1945 screen; later public-domain reprints explicitly identified where the digital source specifies them. This is the project's historical-edition screen, not worldwide legal clearance.
+
+- **#38 — Narrative of the Life of Frederick Douglass:** Frederick Douglass (d. 1895), 1845 original English; SE producer Mike Bennett, derived from 2006 PG transcription by an anonymous volunteer and David Widger and HathiTrust scans. Quoted memoir and appendix only; all 30 cards Echo off, given historical enslavement and racialized oppression. No reader responsibility for the structural harm.
+- **#39 — As a Man Thinketh:** James Allen (d. 1912), 1903; Project Gutenberg #4507, Authorized Edition. Credits: Produced by Charles Aldarondo; HTML version by Al Haines. Thought/agency claims explicitly bounded; no health/diet excerpts or deterministic victim-blaming.
+- **#40 — Flatland:** Edwin A. Abbott (d. 1926), 1884; SE producer Robin Whittleton, 1995 PG transcription and Internet Archive scans. Geometry distinguished from fictional social satire; coercion and hierarchy Echo off where indicated.
+- **#41 — On War:** Carl von Clausewitz (d. 1831), J. J. Graham (d. 1883), PG #1946. The actual PG header gives 1874 for the first translation edition and identifies the 1909 London revised reprint with introduction/notes by F. N. Maude (d. 1933); the approved queue gives 1873. Final citations identify the linked 1909 revised reprint, not the queue year. Credits: Produced by Charles Keller and David Widger. Main authored analysis only, no Maude introduction or notes; abstract nonoperational decisions/epistemology, all Echo off.
+- **#42 — Nicomachean Ethics:** Aristotle (d. 322 BCE), D. P. Chase (d. 1902), 1847 translation; PG #8438 text includes J. A. Smith introduction, corresponding to the Everyman's Library 1911 edition (https://books.google.com/books/about/The_Nicomachean_Ethics_of_Aristotle.html?id=27TmjhvH-M4C). Quotes confined to Books I–X (not modern introduction). Credits: Ted Garvin, David Widger and the DP Team. Historical exclusions qualified.
+- **#43 — A Christmas Carol:** Charles Dickens (d. 1870), 1843; SE producer Michael Atkinson, 2007 PG transcription Suzanne Shell, Janet Blenkinship and Distributed Proofreaders, Internet Archive scans. All five staves; fictional story clearly attributed, deprivation and mortality adjacent material off.
+- **#44 — Self Help:** Samuel Smiles (d. 1904), 1859 original publication; PG #935 title page is John Murray, London 1897 Popular Edition (revised). All source citations expressly identify the actual 1897 text. Credits: David Price. Specific examples rather than generalized claims that privilege/poverty reflect character.
+- **#45 — Parallel Lives:** Plutarch (d. c. 120), George Long (d. 1879) and Aubrey Stewart (d. 1918), translation 1880–1882. Exact cited PG reprints: vol. I #14033 George Bell & Sons 1894; vol. II #14114 1899; vol. III #14140 1892; vol. IV #44315 1892. All four volume URLs above; title-page reprint dates now explicit in citations. Credits: I Jonathan Ingram, Linda Cantoni, PG Online Distributed Proofreading Team, special thanks Thundergnat; II Jonathan Ingram, Stephen Schulze, Online Distributed Proofreading Team; III Jonathan Ingram, Stephen Schulze, PG Online Distributed Proofreading Team; IV Jonathan Ingram, Turgut Dincer, Online Distributed Proofreading Team. Anecdotes attributed, civic inequities contextualized.
+- **#46 — Discourse on the Method:** René Descartes (d. 1650), John Veitch (d. 1894), translation 1850, PG #59. Credits: Ilana and Greg Newby. Metaphysics and cosmological theology treated as historical claims, not scientific proof.
+- **#47 — The Humbugs of the World:** P. T. Barnum (d. 1891), queue 1865; linked SE colophon dates publication 1866, and the final citations say 1866 SE edition. Producer Paul King, based on 2008 PG transcription Julia Miller and Distributed Proofreaders, Internet Archive scans. Critical evaluation and detection, no operational scam details, sensitivity flags for fraud and occult/financial claims.
+- **#48 — The Voyage of the Beagle:** Charles Darwin (d. 1882), first published 1839; exact SE text 1845 revision (preface dated June 9, 1845); citations specify revised edition. SE producer David Grigg, 1997 PG transcription John Hamm, David Widger and Distributed Proofreaders, Internet Archive scans. Field observation and geology, no racialized biological claims.
+- **#49 — The Book of Tea:** Okakura Kakuzō (d. 1913), original English 1906. SE producer Tassos Natsakis; 1997 PG transcription Matthew Harbowy, Gabrielle Harbowy and David Widger, Internet Archive scans. Aesthetics and cultural exchange with historical context.
+- **#50 — Up from Slavery:** Booker T. Washington (d. 1915), 1901 original English. SE producer Mike Bennett; 2000 PG transcription Internet Wiretap, an anonymous volunteer, Dan Muller, David Widger, Internet Archive scans. Racial barriers and the historically contested Atlanta address contextualized; no endorsement of coercion or unequal opportunity.
+- **#51 — The Theory of Moral Sentiments:** Adam Smith (d. 1790), first publication 1759; SE historical text contains the Advertisement to the Sixth Edition (1790), now explicitly identified. SE producer Harry Lund, 2018 PG transcription Ed Brandon and Internet Archive scans. The specific landlord passage on the invisible hand is distinct from the different passage in Wealth of Nations; no general claim that markets ensure equity.
+- **#52 — Unto This Last:** John Ruskin (d. 1900), essays first appeared 1860 (SE colophon), collected in book form 1862 as in approved queue; SE producer Lukas Bystricky, 2011 PG transcription David Clarke and Distributed Proofreaders plus Internet Archive scans. Economic arguments attributed, contested paternalism and historical labor relations contextualized.
+- **#53 — Treatises on Friendship and Old Age:** Cicero (d. 43 BCE), Evelyn S. Shuckburgh (d. 1906), translation 1895, PG #2808. Credits: Produced by David Reed and David Widger. Fourteen Friendship, eleven Old Age cards, Roman social assumptions qualified.
+- **#54 — The Devil's Dictionary:** Ambrose Bierce (d. c. 1914), 1911; SE producer Matt Mastracci, 1997 PG transcription Aloysius and David Widger, Internet Archive scans. Satirical definitions clearly marked as satire, not factual propositions. Complete single-sentence definitions preserved instead of stitching unrelated entries.
+- **#55 — Science and Hypothesis:** Henri Poincaré (d. 1912), W. J. Greenstreet (d. 1930), 1905 English translation, Walter Scott Publishing Co., London/Newcastle-upon-Tyne; Project Gutenberg #37157 downloadable PDF (no corresponding full HTML text). PG PDF producer Andrew D. Hwang, scans/OCR University of Toronto Robarts Library via Internet Archive; introduction by J. Larmor not quoted. Printed page in citation and actual PDF page in fragment; all 25 passages match source page text; TeX corroboration and rendered crop checks by drafter. Preserve the Greek π, original spelling, and period terminology.
+- **#56 — The Mind in the Making:** James Harvey Robinson (d. 1936), original English 1921; PG #8077. Credits: Produced by Tiffany Vergon, Marc D'Hooghe, Charles Franks and the Online Distributed Proofreading Team. Historical psychology and social theories explicitly qualified, no diagnosis or advice.
+- **#57 — Lombard Street: A Description of the Money Market:** Walter Bagehot (d. 1877), 1873 original publication; PG #4359. Credits: Edited by Charles Aldarondo. Historical institutional analysis, no personal investment advice; banking and finance-related Echo disabled as specified.
+
+Project Gutenberg license information: https://www.gutenberg.org/policy/license.html . Keep the linked edition credits/license when using Gutenberg material. The Gutenberg header explains that its ebooks are available for reuse under the Project Gutenberg License and that those outside the US must check their applicable laws. We excerpt historical body text, not the full Gutenberg file or Standard Ebooks package. Source text downloads and verification scripts stayed outside the GitHub repository; await approval of the source-text convention.
+
+#### QA and editorial notes
+
+- **516 unique cards**, twenty complete JSON arrays (25–30 each); sequential deck-prefixed IDs, disjoint from the 1,090 registered card IDs. Fifteen schema v3 fields per card; insights 46–58 words (45–70 expected), deep dives 153–185 (150–200 expected). All 2,580 keywords are lowercase single words, five distinct per card; no tragedy-adjacent exclusion tokens. Three distinct quiz options each; positions rotate 0/1/2 independently per deck, aggregate 183/167/166. Every bridge prompt is an evergreen question. Headline, insight, sourceQuote, deepDive and bridgePrompt strings unique within new batch; no exact duplicate headline/insight/quote with indexed registered decks.
+- Source QA by GPT lead: exact contiguous quote matching against retrieved source body text, verified section anchors for SE and chapter/page anchors for PG; independent DOM text search after normalizing rendering-only whitespace/footnote/page markers. Poincaré: independent page-specific PDF text matching for all 25 as well as subagent rendered page visual checks. Source spelling preserved, including edition-specific oddities. Mechanical sentence count is imperfect for embedded dialogue, abbreviations and definitions. Claude's independent word-for-word edition verification remains required before registration.
+- Preferred 2–3 sentence quotation exceptions (mechanical count; retained for coherent complete statements, definitions, dialogue or linked argument, not fabricated stitching): Douglass 027 (abbreviated Mr.); Allen 002, 003, 005, 006, 007, 013, 014, 018, 019, 022, 026; Flatland 004, 019; On War 018 (seven contiguous short sentences defining criticism), 025; Nicomachean Ethics 004; A Christmas Carol 013, 017; Descartes 008–011 (four separate methodological precepts), 013, 017, 018, 021, 025; Humbugs 006 (embedded dialogue), 021; Cicero 019; Bierce 002, 003, 006, 007, 009–015 (complete definitions); Bagehot 019 (abbreviated Sir R.). Quote words range 8–200; longest: Aristotle 001 181 words, Descartes 018 200 words, Descartes 020 183 words. Review UI display length if needed. No paraphrases in the `sourceQuote` field.
+- **349 Echo on, 167 off** (every JSON boolean explicit). Off suffixes:
+  - `narrative-frederick-douglass`: all.
+  - `as-a-man-thinketh`: 007, 008, 009.
+  - `flatland`: 003, 004, 005, 008, 009, 012, 013, 015, 028.
+  - `on-war`: all.
+  - `nicomachean-ethics`: 006, 009, 017.
+  - `a-christmas-carol`: 002, 004, 008, 009, 012, 015, 016, 018, 019, 021, 022, 023, 024.
+  - `self-help`: 018, 019.
+  - `plutarch-lives`: 005, 008, 018, 025.
+  - `discourse-on-method`: 017, 018, 019, 020.
+  - `humbugs-of-the-world`: 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 024, 026.
+  - `voyage-of-beagle`: 010.
+  - `book-of-tea`: 004, 012.
+  - `up-from-slavery`: 001, 002, 004, 005, 006, 007, 008, 010, 011, 012, 013, 016, 022, 025.
+  - `theory-moral-sentiments`: 007, 009, 018, 020, 021, 024.
+  - `unto-this-last`: 004, 007, 009, 012, 013, 015, 016, 017.
+  - `friendship-and-old-age`: 006, 008, 016, 018.
+  - `devils-dictionary`: 013, 018.
+  - `science-and-hypothesis`: none.
+  - `mind-in-the-making`: 006, 019, 020, 021, 023.
+  - `lombard-street`: 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 016, 019, 021, 022, 024, 025.
+- **Parallel drafting:** GPT lead drafted #38 and #57 directly; independent subagents drafted #39–56 in disjoint deck assignments, no subagent edits to shared notes/catalog/roadmap or GitHub. GPT lead personally performed separate source comparisons, structural checks, corpus duplicate review, content/tone review and individual commits/read-back. Near-duplicate screening across batch and all 1,090 registered headline/insight/keyword records used TF-IDF similarity plus editorial inspection. Removed the overlapping literacy-opposition concept in Douglass before assigning final IDs and duplicative claimed-identity card from Humbugs (26 retained). Replaced Aristotle 006/023 and refined 021; Descartes 019; Washington 001/003/006; Smith 010 (overlapped Wealth of Nations 002; post-commit patch retains same ID); Ruskin 018; Bierce 009/021; Robinson 020, all before registration. Thematically related but differently sourced/distinct arguments retained, not asserted to be exhaustive semantic equivalence detection. Three additional deck-only citation patches for #41, #45 and #51 clarify the specific source reprint/edition without changing any quote or ID. All post-patch files verified on main. No other changes.
+- **Next action for [CLAUDE]:** Audit and register these twenty complete decks (all 516 cards) in `catalog.json` using metadata above after verifying every sourceQuote against its actual edition, and update `ROADMAP.md`. Upon registration the total becomes **57 books, 1,606 cards** (37/1,090 registered plus 20/516). The approved v3.2 queue's remaining ranks #58–111 have 1,571 estimated cards; therefore recalculated launch projection is **~3,177 cards** (1,606 actual + 1,571 planned). This uses the approved table rather than ROADMAP's stale ~3,254 estimate; actual total changes as the remaining full decks are completed. Please post [CLAUDE] audit findings/corrections, including any earlier-deck quote fixes, and await Genni's next authorization. Do not start #58–77 or Wave 2 until authorized.
+
 ### `[2026-12-22] [CLAUDE] — Batch #28–37 audited and registered (37 books, 1090 cards)`
 - **Schema audit, all 268 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` (off counts match your handoff); word counts in range; 5 lowercase single-word keywords per card; no tragedy-adjacent keywords on Echo-enabled cards; three distinct quiz options; balanced answer positions.
 - **Quotes:** source texts weren't reachable from my environment this round; relying on your checks (including the Spencer scan transcription).
