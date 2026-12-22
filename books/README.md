@@ -6,6 +6,8 @@ The full text behind each deck, so quotes can be checked without internet access
 - `<slug>.source.json`: `title`, `author`, `translator`, `deck`, `edition`, `sourceUrl`, `license`, `machineReadScan`, `retrievedAt` and the `sha256` of the text file.
 - `reader/<slug>.json`: chapters and the place of each idea's passage, for reading the book in the app. Made by `python3 tools/build_reader.py [slug ...]`, never by hand. Run it when a deck is registered, or when a text or deck changes. It also sets `fullText` in `catalog.json`.
 
+Texts from Standard Ebooks need the lines of each stanza kept together, with a blank line only between stanzas. If a text was made with a blank line after every line of verse, `python3 tools/join_verse.py <slug>` repairs it without touching a word. Run it before `build_reader.py`.
+
 ## Rules
 
 - Commit a new deck and its source text together, using the edition the cards cite.

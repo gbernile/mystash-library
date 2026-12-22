@@ -71,9 +71,17 @@ export function pageOf(pages: Page[], line: number): number {
   return low;
 }
 
-export function blocksOf({ index, lines }: FullText, page: Page): Block[] {
+export function blocksOf({ index, lines }: FullText, page: Page, passage?: number): Block[] {
   const start = page.opens ? index.chapters[page.chapter]![1] : page.from;
-  return blocksIn(lines, start, page.to, index.skip);
+  return blocksIn(lines, start, page.to, index.skip).flatMap((block) => {
+    // A speech in an epic can run to a hundred lines, so the passage starts a block of its own
+    if (block.kind !== 'verse' || passage === undefined || passage < block.from + 4 || passage >= block.to) return [block];
+    const cut = passage - block.from;
+    const verse = block.text.split('\n');
+    // Lines with nothing but a print mark are left out of the text, and then the two can't be matched
+    if (verse.length !== block.to - block.from) return [block];
+    return [{ ...block, to: passage, text: verse.slice(0, cut).join('\n') }, { ...block, from: passage, text: verse.slice(cut).join('\n') }];
+  });
 }
 
 export function blocksIn(lines: string[], start: number, end: number, skip: [number, number][] = []): Block[] {
@@ -112,7 +120,7 @@ function shape(raw: string[]): Pick<Block, 'kind' | 'text'> | null {
 
   // Prose fills its lines; verse ends them where the poet did
   const longest = Math.max(...lines.map((line) => line.trim().length));
-  const uneven = lines.length > 1 && (longest < 50 || (margin >= 2 && lines.slice(0, -1).some((line) => line.trim().length < longest * 0.72)));
+  const uneven = lines.length > 1 && (longest < 50 || (margin >= 2 && longest < 58) || (margin >= 2 && lines.slice(0, -1).some((line) => line.trim().length < longest * 0.72)));
   if (uneven) return { kind: 'verse', text: inner.map((line) => '\u2003'.repeat(Math.min(4, Math.floor((line.length - line.trimStart().length) / 2))) + line.trim()).join('\n') };
   return { kind: 'prose', text: text.replace(/ {2,}/g, ' ') };
 }

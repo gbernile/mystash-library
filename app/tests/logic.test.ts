@@ -262,7 +262,7 @@ test('every book opens at the passage of every idea, and shows its licence', () 
     for (const card of JSON.parse(readFileSync(new URL(`decks/${id}.json`, root), 'utf8'))) {
       const line = index.places[card.id]!;
       const page = pages[pageOf(pages, line)]!;
-      const blocks: Block[] = blocksOf(text, page);
+      const blocks: Block[] = blocksOf(text, page, line);
       const n = blocks.findIndex((b) => b.from <= line && b.to > line);
       assert.ok(n >= 0, `${card.id} is not on its page`);
       const quote = new Set(words(card.sourceQuote));
