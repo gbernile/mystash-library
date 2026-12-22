@@ -6,7 +6,7 @@ import { bestVoice, scriptFor, sentences } from '../src/audio/script.ts';
 import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
-import { messageFor, NEWS_OPENER } from '../src/guide/question.ts';
+import { messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
 import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
@@ -131,6 +131,23 @@ test('a question for an AI app carries the idea, its original words and the stor
   assert.match(search, /Search the web for a real story/);
   assert.match(search, /don’t invent a story/);
   assert.ok(!search.includes('S1') && !real.includes('Search the web'));
+});
+
+test('the guide differs with and without the museum plugin', () => {
+  const card = { id: 'walden-001', headline: 'H1', insight: 'I1', takeaway: 'T1', sourceQuote: 'Q1', sourceCitation: 'C1' } as Card;
+  const book = { title: 'Walden', author: 'Thoreau' } as Book;
+  const ask = (plugin: boolean, question = 'Why?') => messageFor(question, { card, book, webUrl: 'https://example.com', plugin });
+  assert.match(ask(false), /use only that link/);
+  assert.doesNotMatch(ask(false), /plugin/);
+  assert.match(ask(true), /ID there is walden-001/);
+  assert.match(ask(true), /Link every idea and room/);
+  assert.doesNotMatch(ask(true), /use only that link/);
+  assert.match(ask(true, MUSEUM_NEWS_OPENER), /Search the web for a real story/);
+
+  const openers = (atWindow: boolean, story: boolean, plugin: boolean) => openersFor({ atWindow, story, plugin });
+  assert.ok(openers(false, false, true).every((one) => !openers(false, false, false).includes(one)));
+  assert.deepEqual(openers(true, false, false), [NEWS_OPENER]);
+  assert.deepEqual(openers(true, false, true), [NEWS_OPENER, MUSEUM_NEWS_OPENER]);
 });
 
 const catalog = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));
