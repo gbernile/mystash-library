@@ -65,8 +65,8 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
 | Catalog | 222 books, 5,928 cards (all of Waves 1 and 2), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
-| Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). Production starts only after Wave 2 is finished |
-| Next for `[GPT]` | House-style rewrite of the registered decks, staged in `handoff/rewrite/` and audited by `[CLAUDE]` batch by batch. Batches 1 and 2 (57 decks) are done; the 14 newest decks were written in the house style. 151 decks are left. Batch 3 is `lombard-street`, `essays-montaigne`, `personal-memoirs-grant` and the 34 decks after `enquiry-human-understanding` in `catalog.json`. Wave 3 waits for Genni's go-ahead |
+| Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). Production of 107 books started on 23 December 2026; the four January books wait |
+| Next for `[GPT]` | Wave 3 production, authorized by Genni on the night of 22 December 2026: the 107 books of `handoff/wave-3-list-v3.md` outside the January hold, in the house style from the start. The style rewrite waits meanwhile: batches 1 to 3 (94 decks) are done, the 14 newest decks were written in the house style, and 114 decks are left |
 | Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 195 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |
