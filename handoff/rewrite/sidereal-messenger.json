@@ -1,0 +1,777 @@
+[
+  {
+    "id": "sidereal-messenger-001",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Galileo built better telescopes in stages",
+    "insight": "A better telescope came from repeated improvements, not a single leap. Galileo describes building several instruments, each stronger than the last.",
+    "takeaway": "Improve one feature of a tool you use often, then test whether the change actually helps.",
+    "sourceQuote": "Then bringing my eye to the concave lens I saw objects satisfactorily large and near, for they appeared one-third of the distance off and nine times larger than when they are seen with the natural eye alone. I shortly afterwards constructed another telescope with more nicety, which magnified objects more than sixty times. At length, by sparing neither labour nor expense, I succeeded in constructing for myself an instrument so superior that objects seen through it appear magnified nearly a thousand times, and more than thirty times nearer than if viewed by the natural powers of sight alone.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — construction of the telescope (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "The opening of the book explains how Galileo made increasingly powerful telescopes. His account emphasizes the work between the first model and the instrument he used for astronomy.\n\nHis figures reflect the way he described apparent size in 1610; they should not be read as modern linear magnifications.",
+    "keywords": [
+      "telescopes",
+      "lenses",
+      "refraction",
+      "magnification",
+      "instruments"
+    ],
+    "bridgePrompt": "How did Galileo improve the telescope?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What changes did Galileo make to successive telescopes?",
+      "options": [
+        "Increasing magnification in successive models",
+        "Reducing magnification in successive models",
+        "Keeping magnification constant across models"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-002",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "A wall becomes an optical scale",
+    "insight": "Two circles on a wall can turn a telescope’s apparent enlargement into a measurement. Galileo compares the images seen through the instrument and by the unaided eye.",
+    "takeaway": "Measure two similar objects before judging which is larger by sight alone.",
+    "sourceQuote": "But in order that any one may be a little more certain about the magnifying power of his instrument, he shall fashion two circles, or two square pieces of paper, one of which is 400 times greater than the other, but that will be when the diameter of the greater is twenty times the length of the diameter of the other. Then he shall view from a distance simultaneously both surfaces, fixed on the same wall, the smaller with one eye applied to the telescope, and the larger with the other eye unassisted; for that may be done without inconvenience at one and the same instant with both eyes open. Then both figures will appear of the same size, if the instrument magnifies objects in the desired proportion.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — measuring magnification (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "The larger circle is twenty times the smaller one’s diameter, but four hundred times its area. The comparison tests linear magnification.\n\nThis is an early example of checking an instrument against a known scale rather than trusting its appearance.",
+    "keywords": [
+      "calibration",
+      "magnification",
+      "geometry",
+      "circles",
+      "optics"
+    ],
+    "bridgePrompt": "How can I check whether a magnifying tool enlarges images as claimed?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How large is the area of the bigger test circle?",
+      "options": [
+        "Four hundred times the smaller circle’s area",
+        "One hundred times the smaller circle’s area",
+        "Two hundred times the smaller circle’s area"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-003",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Small holes help measure gaps between stars",
+    "insight": "A telescope can measure a gap in the sky in degrees or minutes of arc. Galileo proposes using holes of known sizes to create a scale for small angles.",
+    "takeaway": "Estimate the width of a table from a fixed viewpoint, then measure it to see how close you came.",
+    "sourceQuote": "Hence the ratio of the distance E H to the line H I being known, we shall be able to find, by means of a table of sines, the magnitude of the angle subtended at the eye by the object H I, which we shall find to contain only some minutes. But if we fit on the lens C D thin plates of metal, pierced, some with larger, others with smaller apertures, by putting on over the lens sometimes one plate, sometimes another, as may be necessary, we shall construct at our pleasure different subtending angles of more or fewer minutes, by the help of which we shall be able to measure conveniently the intervals between stars separated by an angular distance of some minutes, within an error of one or two minutes.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — angular distances (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo outlines a method based on interchangeable perforated plates. Their openings correspond to known angles.\n\nThe technique illustrates the difference between angular separation and actual distance: two stars close together in the sky may be very far apart.",
+    "keywords": [
+      "angles",
+      "apertures",
+      "arcminutes",
+      "measurement",
+      "separation"
+    ],
+    "bridgePrompt": "Why do astronomers measure angles instead of distances in the sky?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Galileo propose measuring with the apertures?",
+      "options": [
+        "The apparent widths of star disks",
+        "Small angular gaps between stars",
+        "The changing phases of the Moon"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "sidereal-messenger-004",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "An uneven shadow reveals the Moon’s mountains",
+    "insight": "The ragged border between sunlight and darkness on the Moon is evidence of uneven ground. Bright peaks and dark recesses break the smooth curve Galileo expected from a sphere.",
+    "takeaway": "Observe the Moon’s light and dark boundary on a clear evening and sketch any irregularities you can see.",
+    "sourceQuote": "The appearances from which we may gather these conclusions are of the following nature:—On the fourth or fifth day after new-moon, when the Moon presents itself to us with bright horns, the boundary which divides the part in shadow from the enlightened part does not extend continuously in an ellipse, as would happen in the case of a perfectly spherical body, but it is marked out by an irregular, uneven, and very wavy line, as represented in the figure given, for several bright excrescences, as they may be called, extend beyond the boundary of light and shadow into the dark part, and on the other hand pieces of shadow encroach upon the light:—nay, even a great quantity of small blackish spots, altogether separated from the dark part, sprinkle everywhere almost the whole space which is at the time flooded with the Sun’s light, with the exception of that part alone which is occupied by the great and ancient spots. I have noticed that the small spots just mentioned have this common characteristic always and in every case, that they have the dark part towards the Sun’s position, and on the side away from the Sun they have brighter boundaries, as if they were crowned with shining summits.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — ruggedness of the Moon (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "In the discussion of the crescent Moon, Galileo compares what he sees with the outline of a perfectly smooth sphere. The dark and bright patches suggest relief.\n\nA telescope gives a better view than the naked eye. The Moon’s surface is rugged, even though its outer outline looks nearly round.",
+    "keywords": [
+      "moon",
+      "terminator",
+      "topography",
+      "shadows",
+      "relief"
+    ],
+    "bridgePrompt": "Why does the Moon’s shadow line look so uneven?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What feature suggests an uneven lunar surface?",
+      "options": [
+        "The dividing line stays evenly curved",
+        "The dividing line keeps a fixed shape",
+        "The dividing line is jagged and wavy"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "sidereal-messenger-005",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Light arrives at the summit first",
+    "insight": "Sunlight reaches a high peak before the plain beneath it. Galileo uses this familiar sight to explain bright points appearing in the Moon’s dark region.",
+    "takeaway": "Watch the order in which morning sunlight reaches the tops and bases of nearby buildings.",
+    "sourceQuote": "Now, is it not the case on the Earth before sunrise, that while the level plain is still in shadow, the peaks of the most lofty mountains are illuminated by the Sun’s rays? After a little while does not the light spread further, while the middle and larger parts of those mountains are becoming illuminated; and at length, when the Sun has risen, do not the illuminated parts of the plains and hills join together?",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — illuminated lunar summits (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo draws a comparison between the Moon and a landscape at sunrise. High ground receives light while low ground is still shaded.\n\nThe analogy helps explain why bright patches appear beyond the main sunlit area. It is an inference from the pattern of light, not direct contact with the terrain.",
+    "keywords": [
+      "summits",
+      "sunlight",
+      "mountains",
+      "lunar",
+      "illumination"
+    ],
+    "bridgePrompt": "Why can lunar mountains shine before nearby ground does?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What earthly sight helps explain the bright lunar points?",
+      "options": [
+        "Mountain slopes shaded by the clouds",
+        "Mountain peaks lit before the plains",
+        "Mountains reflected in a quiet lake"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "sidereal-messenger-006",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Shadows reveal the shape of lunar terrain",
+    "insight": "Ridges and hollows cast shadows in opposite directions. Galileo uses the side facing the Sun to tell raised land from a depression.",
+    "takeaway": "Shine a lamp across a shallow bowl and a raised object, then notice which sides are bright.",
+    "sourceQuote": "But the brighter part stands out most near the spots, so that both before the first quarter and about the third quarter also, around a certain spot in the upper part of the figure, that is, occupying the northern region of the Moon, some vast prominences on the upper and lower sides of it rise to an enormous elevation, as the illustrations show. This same spot before the third quarter is seen to be walled round with boundaries of a deeper shade, which just like very lofty mountain summits appear darker on the side away from the Sun, and brighter on the side where they face the Sun; but in the case of the cavities the opposite happens, for the part of them away from the Sun appears brilliant, and that part which lies nearer to the Sun dark and in shadow.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — lunar spots and ridges (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "In the Moon section, Galileo describes bright and shaded edges around a spot. A ridge catches light on the side facing the Sun, while the opposite inner wall of a hollow catches it.\n\nThe direction of light matters more than a patch’s brightness alone when trying to read its shape.",
+    "keywords": [
+      "ridges",
+      "craters",
+      "shadows",
+      "direction",
+      "sunlight"
+    ],
+    "bridgePrompt": "How can shadows help tell a bump from a hollow?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How do ridges and cavities differ in the passage?",
+      "options": [
+        "They have equally bright surfaces on both sides",
+        "They have opposite patterns of light and shade",
+        "They have matching patterns of light and shade"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "sidereal-messenger-007",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Why a crater’s rim lights up first",
+    "insight": "A ring of peaks around a lunar hollow can catch sunlight before the hollow’s floor does. Galileo draws on an imagined mountain-ringed landscape to explain the effect.",
+    "takeaway": "Turn a lamp toward a shallow dish and see when its far rim lights up.",
+    "sourceQuote": "It is this:—The middle of the Moon, as it seems, is occupied by a certain cavity larger than all the rest, and in shape perfectly round. I have looked at this depression near both the first and third quarters, and I have represented it as well as I can in the second illustration already given. It produces the same appearance as to effects of light and shade as a tract like Bohemia would produce on the Earth, if it were shut in on all sides by very lofty mountains arranged on the circumference of a perfect circle; for the tract in the Moon is walled in with peaks of such enormous height that the furthest side adjacent to the dark portion of the Moon is seen bathed in sunlight before the boundary between light and shade reaches half-way across the circular space.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — a circular lunar depression (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo describes a large circular depression in the Moon and the bright far edge seen before the interior lights up. His comparison is with an imagined ring of mountains around Bohemia.\n\nThe sequence of illumination helps reveal elevation in a way that the circular outline alone cannot.",
+    "keywords": [
+      "craters",
+      "rim",
+      "depressions",
+      "topography",
+      "moon"
+    ],
+    "bridgePrompt": "What makes the far rim of a lunar crater shine first?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How does Galileo describe the large depression?",
+      "options": [
+        "A circular plateau rising above the plain",
+        "A circular plain with no elevated rim",
+        "A circular hollow bounded by high peaks"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "sidereal-messenger-008",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Permanent markings differ from passing shadows",
+    "insight": "Some marks on the Moon persist as the Sun’s angle changes; others grow, shrink, or vanish. Galileo distinguishes stable features from passing shadows by watching them over time.",
+    "takeaway": "Photograph the same outdoor surface in morning and evening to distinguish lasting marks from temporary shadows.",
+    "sourceQuote": "Still, in the great spots there do exist some spaces rather less dark than the rest, as I have noted in the illustrations, but these spaces always have the same appearance, and the depth of their shadow is neither intensified nor diminished; they do appear indeed sometimes a little more shaded, sometimes a little less, but the change of colour is very slight, according as the Sun’s rays fall upon them more or less obliquely; and besides, they are joined to the adjacent parts of the spots with a very gradual connection, so that their boundaries mingle and melt into the surrounding region. But it is quite different with the spots which occupy the brighter parts of the Moon’s surface, for, just as if they were precipitous crags with numerous rugged and jagged peaks, they have well-defined boundaries through the sharp contrast of light and shade. Moreover, inside those great spots certain other tracts are seen brighter than the surrounding region, and some of them very bright indeed, but the appearance of these, as well as of the darker parts, is always the same; there is no change of shape or brightness or depth of shadow, so that it becomes a matter of certainty and beyond doubt that their appearance is owing to real dissimilarity of parts, and not to unevennesses only in their configuration, changing in different ways the shadows of the same parts according to the variations of their illumination by the Sun, which really happens in the case of the other smaller spots occupying the brighter portion of the Moon, for day by day they change, increase, decrease, or disappear, inasmuch as they derive their origin only from the shadows of prominences.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — bright and dark lunar tracts (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo compares the great lunar spots with smaller dark patches on brighter ground. The first retain much of their character, while the latter change with the light.\n\nA single observation can confuse color with shadow. Repeated views under different lighting help separate surface properties from relief.",
+    "keywords": [
+      "markings",
+      "reflectance",
+      "terrain",
+      "phases",
+      "shadows"
+    ],
+    "bridgePrompt": "How did Galileo tell fixed markings from shadows?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Which marks does Galileo infer are not just shadows?",
+      "options": [
+        "Marks that change greatly as the lighting shifts",
+        "Marks that vanish as the surrounding light shifts",
+        "Marks that remain recognizable as the lighting shifts"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "sidereal-messenger-009",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "A rugged surface can cast a smooth silhouette",
+    "insight": "A rough landscape can look smooth from far away. Galileo explains that peaks lined up across the view can hide the hollows between them.",
+    "takeaway": "Look along a row of trees from a distance, then change your viewpoint to see what the first view hid.",
+    "sourceQuote": "So on the Earth, the summits of a number of mountains close together appear situated in one plane, if the spectator is a long way off and standing at the same elevation. So when the sea is rough, the tops of the waves seem to form one plane, although between the billows there is many a gulf and chasm, so deep that not only the hulls, but even the bulwarks, masts, and sails of stately ships are hidden amongst them. Therefore, as within the Moon, as well as round her circumference, there is a manifold arrangement of prominences and cavities, and the eye, regarding them from a great distance, is placed in nearly the same plane with their summits, no one need think it strange that they present themselves to the visual ray which just grazes them as an unbroken line quite free from unevennesses.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — appearance of the lunar circumference (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo compares the Moon’s smooth-looking edge with distant mountains and waves at sea. Overlapping ridges obscure gaps along the line of sight.\n\nThe shape seen in a silhouette is not a complete map of a three-dimensional object. Other viewpoints or lighting reveal what it hides.",
+    "keywords": [
+      "silhouettes",
+      "ridges",
+      "projection",
+      "perspective",
+      "limb"
+    ],
+    "bridgePrompt": "Why can a rugged Moon have a smooth-looking edge?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why might lunar mountains form a smooth-looking outline?",
+      "options": [
+        "Nearby ridges hide the hollows between them",
+        "Distant ridges flatten at the Moon’s edge",
+        "The Moon’s edge is made of smooth ground"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-010",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "A triangle measures a distant height",
+    "insight": "A distant height can be estimated with geometry. Galileo uses a triangle in which the Moon’s radius and the distance of a lit peak from darkness are known or estimated.",
+    "takeaway": "Draw a right triangle to estimate an inaccessible height using measurements you can make safely.",
+    "sourceQuote": "Then the arc C A or the straight line C D will be 100 of such units, as C E contains 1000. The sum of the squares of D C, C E is therefore 1,010,000, and the square of D E is equal to this; therefore the whole E D will be more than 1004; and A D will be more than 4 of such units, as C E contained 1000.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — estimating the height of lunar mountains (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "The calculation uses the sum of the squares of two sides of a right triangle to find the third. Galileo’s diagram relates sunlight, the lunar surface, and a summit.\n\nThe result depends on the assumed radius and the accuracy of the observation. It is a historical estimate rather than a precise modern measurement.",
+    "keywords": [
+      "triangles",
+      "geometry",
+      "elevation",
+      "tangent",
+      "estimation"
+    ],
+    "bridgePrompt": "How can geometry reveal the height of a mountain on the Moon?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What relationship appears in Galileo’s calculation?",
+      "options": [
+        "The product of two squared triangle sides",
+        "The sum of two squared triangle side lengths",
+        "The difference of two squared triangle sides"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "sidereal-messenger-011",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "A bright crescent can hide the dark Moon",
+    "insight": "A faint part of the Moon becomes easier to see when the bright crescent is blocked from view. Galileo shows that glare can hide a feature without changing it.",
+    "takeaway": "Shield a dim display from a nearby lamp to see whether its details become easier to read.",
+    "sourceQuote": "At the first glance only a fine circumference appears shining, on account of the darker part of the sky adjacent to it; whereas, on the contrary, the rest of the surface appears dark, on account of the contiguity of the shining horns, which destroys the clearness of our sight. But if any one chooses such a position for himself, that by the interposition of a roof, or a chimney, or some other object between his sight and the Moon, but at a considerable distance from his eye, the shining horns are hidden, and the rest of the Moon’s orb is left exposed to his view, then he will find that this tract of the Moon also, although deprived of sunlight, gleams with considerable light, and particularly so if the gloom of the night has already deepened through the absence of the Sun; for with a darker background the same light appears brighter.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — seeing the Moon’s faint surface (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo describes using a distant roof or chimney to hide the bright crescent while leaving the faint part of the Moon visible.\n\nThe background and surrounding brightness affect what the eye can distinguish. The observation helped him explore the source of the Moon’s faint light.",
+    "keywords": [
+      "contrast",
+      "crescent",
+      "glare",
+      "visibility",
+      "moon"
+    ],
+    "bridgePrompt": "Why does blocking bright light make faint objects easier to see?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What helps reveal the Moon’s faint surface?",
+      "options": [
+        "Viewing the bright horns at noon",
+        "Hiding the faint region from view",
+        "Hiding the bright horns from view"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "sidereal-messenger-012",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Why Galileo rejected light passing through the Moon",
+    "insight": "An explanation must fit the way an observation changes. Galileo rejects the idea that sunlight shines through the Moon because the faint glow fades as the phase changes.",
+    "takeaway": "Write down what two explanations predict before checking which fits an everyday observation.",
+    "sourceQuote": "But that this light is derived from the Sun penetrating with its light the solid mass of the Moon, and rendering it luminous, is equally untenable. For then this light would never lessen, since the hemisphere of the Moon is always illumined by the Sun, except at the moment of a lunar eclipse, yet really it quickly decreases while the Moon is drawing near to the end of her first quarter, and when she has passed her first quarter it becomes quite dull.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — alternatives for secondary illumination (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo examines a proposed explanation for the Moon’s secondary light: sunlight passing through its solid body. He argues that this does not explain the changing glow.\n\nThe strength of a proposed cause is tested by whether it predicts the variation that is actually seen.",
+    "keywords": [
+      "earthshine",
+      "phases",
+      "explanation",
+      "variation",
+      "illumination"
+    ],
+    "bridgePrompt": "Why did Galileo reject the idea that sunlight passes through the Moon?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does Galileo reject the transmission explanation?",
+      "options": [
+        "It fails to explain the changing glow",
+        "It fails to explain the Moon’s shape",
+        "It fails to explain the Moon’s size"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-013",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Earth reflects sunlight back to the Moon",
+    "insight": "The faint glow of the dark part of a crescent Moon is sunlight reflected from Earth. Galileo explains why the glow gets weaker as the Moon moves through its phases.",
+    "takeaway": "Look for the faint outline of the Moon beside its bright crescent on a clear evening.",
+    "sourceQuote": "But the benefit of her light to the Earth is balanced and repaid by the benefit of the light of the Earth to her; for while the Moon is found near the Sun about the time of conjunction, she has in front of her the entire surface of that hemisphere of the Earth which is exposed to the Sun, and vividly illumined with his beams, and so receives light reflected from the Earth. Owing to such reflexion, the hemisphere of the Moon nearer to us, though deprived of sunlight, appears of considerable brightness. Again, when removed from the Sun through a quadrant, the Moon sees only one-half of the Earth’s hemisphere illuminated, namely the western half, for the other, the eastern, is covered with the shades of night; the Moon is, therefore, less brightly enlightened by the Earth, and accordingly that secondary light appears fainter to us.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — earth-light and lunar phases (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo describes Earth lighting the part of the Moon that faces it. The amount of sunlit Earth visible from that part of the Moon affects the glow.\n\nThis is called earthshine. It is distinct from the direct sunlight that produces the bright crescent.",
+    "keywords": [
+      "earthshine",
+      "sunlight",
+      "reflection",
+      "phases",
+      "geometry"
+    ],
+    "bridgePrompt": "Why is earthshine strongest near the new Moon?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What provides the Moon’s secondary light in this account?",
+      "options": [
+        "Sunlight reflected back from Mars",
+        "Sunlight beamed through the Moon",
+        "Sunlight reflected back from Earth"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "sidereal-messenger-014",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "A star’s glare makes it look larger",
+    "insight": "Glare can make a point of light appear larger than it really is. Galileo notices that stars look smaller in twilight than they do against a dark sky.",
+    "takeaway": "Compare the appearance of a distant fixed light before and after the sky darkens.",
+    "sourceQuote": "But the reason of this is as follows:—When stars are viewed with our natural eyesight they do not present themselves to us of their bare, real size, but beaming with a certain vividness, and fringed with sparkling rays, especially when the night is far advanced; and from this circumstance they appear much larger than they would if they were stripped of those adventitious fringes, for the angle which they subtend at the eye is determined not by the primary disc of the star, but by the brightness which so widely surrounds it. Perhaps you will understand this most clearly from the well-known circumstance that when stars rise just at sunset, in the beginning of twilight, they appear very small, although they may be stars of the first magnitude; and even the planet Venus itself, on any occasion when it may present itself to view in broad daylight, is so small to see that it scarcely seems to equal a star of the last magnitude. It is different in the case of other objects, and even of the Moon, which, whether viewed in the light of midday or in the depth of night, always appears of the same size.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — appearance of stars (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo argues that sparkling fringes add to the apparent size of stars seen with the naked eye. Twilight gives him a way to observe the difference.\n\nModern optical effects also limit apparent size measurements of stars. Brightness and physical diameter are not the same thing.",
+    "keywords": [
+      "stars",
+      "glare",
+      "twilight",
+      "resolution",
+      "diameter"
+    ],
+    "bridgePrompt": "Why do bright stars look larger to my eyes?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How do stars sometimes look at the start of twilight?",
+      "options": [
+        "Round even when they are very faint",
+        "Small even when they are very bright",
+        "Larger even when they are very faint"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "sidereal-messenger-015",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Why planets look rounder through a telescope",
+    "insight": "A telescope reveals a planet as a small disk, while most stars still look like points of light. Galileo describes the contrast in terms of disks and sparkling rays.",
+    "takeaway": "Compare a picture of a planet with a star image and identify which shows a visible disk.",
+    "sourceQuote": "The difference between the appearance of the planets and the fixed stars seems also deserving of notice. The planets present their discs perfectly round, just as if described with a pair of compasses, and appear as so many little moons, completely illuminated and of a globular shape; but the fixed stars do not look to the naked eye bounded by a circular circumference, but rather like blazes of light, shooting out beams on all sides and very sparkling, and with a telescope they appear of the same shape as when they are viewed by simply looking at them, but so much larger that a star of the fifth or sixth magnitude seems to equal Sirius, the largest of all the fixed stars.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — planets and fixed stars (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo reports that planets look strikingly round through his instrument, unlike the radiant appearance of stars.\n\nOrdinary stars are too distant for a small telescope to resolve their surfaces. Apparent fringes are largely optical effects, not their true diameters.",
+    "keywords": [
+      "planets",
+      "disks",
+      "stars",
+      "angular",
+      "resolution"
+    ],
+    "bridgePrompt": "Why do planets look like disks but stars usually look like points?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What contrast does Galileo describe?",
+      "options": [
+        "Planets look round, stars look sparkling",
+        "Stars look round, planets look sparkling",
+        "Both stars and planets look equally round"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-016",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "How Galileo mapped newly visible stars",
+    "insight": "A good map tells readers not only where things are, but how they were found. Galileo uses different outlines to distinguish familiar stars from newly visible ones.",
+    "takeaway": "Use two different symbols on a hand-drawn map to distinguish places you have visited from places you plan to explore.",
+    "sourceQuote": "For this reason I have selected the three stars in Orion’s Belt and the six in his Sword, which have been long well-known groups, and I have added eighty other stars recently discovered in their vicinity, and I have preserved as exactly as possible the intervals between them. The well-known or old stars, for the sake of distinction, I have depicted of larger size, and I have outlined them with a double line; the others, invisible to the naked eye, I have marked smaller and with one line only. I have also preserved the differences of magnitude as much as I could.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — the diagram of Orion (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "In Orion, Galileo selects the familiar belt and sword and records eighty additional stars. He preserves their relative positions and uses larger double outlines for known stars.\n\nThe symbols make the difference between naked-eye and telescopic observations clear without requiring separate maps.",
+    "keywords": [
+      "orion",
+      "cartography",
+      "astronomy",
+      "diagrams",
+      "legends"
+    ],
+    "bridgePrompt": "How did Galileo show newly discovered stars on his maps?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How did Galileo mark the previously known stars?",
+      "options": [
+        "Smaller symbols with a double outline",
+        "Larger symbols with a double outline",
+        "Larger symbols with a single outline"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "sidereal-messenger-017",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Six familiar stars hide a whole cluster",
+    "insight": "Six easily seen stars in the Pleiades are only a small part of a much larger cluster. Galileo notes that even a seventh familiar star is hard to spot.",
+    "takeaway": "Find the Pleiades on a clear evening and count the points you can see without an instrument.",
+    "sourceQuote": "As a second example I have depicted the six stars of the constellation Taurus, called the Pleiades (I say six intentionally, since the seventh is scarcely ever visible), a group of stars which is enclosed in the heavens within very narrow precincts. Near these there lie more than forty others invisible to the naked eye, no one of which is much more than half a degree off any of the aforesaid six; of these I have noticed only thirty-six in my diagram. I have preserved their intervals, magnitudes, and the distinction between the old and the new stars, just as in the case of the constellation Orion.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — the Pleiades (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo deliberately labels six familiar stars in his diagram and adds dozens revealed by the telescope. He preserves their relative positions and brightness as best he can.\n\nThe count of visible stars depends on eyesight, conditions, and equipment. It is not the total number of stars in the cluster.",
+    "keywords": [
+      "pleiades",
+      "clusters",
+      "stars",
+      "visibility",
+      "astronomy"
+    ],
+    "bridgePrompt": "Why can different people count different numbers of stars in the Pleiades?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does Galileo specify six familiar stars?",
+      "options": [
+        "The seventh is outside the sky region",
+        "The seventh is rarely visible unaided",
+        "The seventh is always hidden by Earth"
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "sidereal-messenger-018",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "The Milky Way breaks into countless stars",
+    "insight": "The cloudy band of the Milky Way breaks into countless individual stars through a telescope. Galileo presents this observation as a way to settle an old debate.",
+    "takeaway": "Look at a detailed image of the Milky Way and find places where individual stars blend into a bright band.",
+    "sourceQuote": "The next object which I have observed is the essence or substance of the Milky Way. By the aid of a telescope any one may behold this in a manner which so distinctly appeals to the senses that all the disputes which have tormented philosophers through so many ages are exploded at once by the irrefragable evidence of our eyes, and we are freed from wordy disputes upon this subject, for the Galaxy is nothing else but a mass of innumerable stars planted together in clusters. Upon whatever part of it you direct the telescope straightway a vast crowd of stars presents itself to view; many of them are tolerably large and extremely bright, but the number of small ones is quite beyond determination.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — the Milky Way (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo turns his instrument on the Galaxy and sees crowds of stars, many too faint to count. The finding changes the interpretation of a familiar night-sky feature.\n\nModern studies show that the Milky Way contains gas, dust, and other matter as well as stars. Galileo’s result was a major step, not a complete description.",
+    "keywords": [
+      "galaxy",
+      "stars",
+      "telescope",
+      "resolution",
+      "luminosity"
+    ],
+    "bridgePrompt": "What did telescopes reveal about the Milky Way?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Galileo see through the telescope?",
+      "options": [
+        "A vast crowd of separate stars",
+        "A single shining planetary disk",
+        "A vast cloud of uniform light"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-019",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Galileo found stars inside a glowing patch",
+    "insight": "A glowing patch can conceal dozens of stars. Galileo’s observation of Præsepe shows that an apparently single object may resolve into a cluster.",
+    "takeaway": "Zoom into a photograph with a hazy-looking patch and see whether it contains distinct details.",
+    "sourceQuote": "The second cluster contains the nebula called Præsepe, which is not one star only, but a mass of more than forty small stars. I have noticed thirty-six stars, besides the Aselli, arranged in the order of the accompanying diagram.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — the nebula called Præsepe (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo identifies more than forty small stars in the patch called Præsepe. He plots thirty-six besides the Aselli in his diagram.\n\nAstronomers once used nebula for various fuzzy objects. Præsepe, now also called the Beehive Cluster, is a star cluster rather than a cloud of gas.",
+    "keywords": [
+      "praesepe",
+      "clusters",
+      "nebulae",
+      "classification",
+      "stars"
+    ],
+    "bridgePrompt": "Why did Galileo call some star clusters nebulae?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What did Galileo find in Præsepe?",
+      "options": [
+        "A patch of light lacking any stars",
+        "One large star with a faint fringe",
+        "Many small stars forming a cluster"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "sidereal-messenger-020",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Clouds interrupted Galileo’s observations of Jupiter",
+    "insight": "Clouds can stop an observation just when it is most needed. Galileo records his frustration with the weather instead of filling the gap with a guess.",
+    "takeaway": "Mark missing measurements as missing when you keep a diary or track a household expense.",
+    "sourceQuote": "At this point, although I had not turned my thoughts at all upon the approximation of the stars to one another, yet my surprise began to be excited, how Jupiter could one day be found to the east of all the aforesaid fixed stars when the day before it had been west of two of them; and forthwith I became afraid lest the planet might have moved differently from the calculation of astronomers, and so had passed those stars by its own proper motion. I therefore waited for the next night with the most intense longing, but I was disappointed of my hope, for the sky was covered with clouds in every direction.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — January 8–9, 1610 (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo has noticed an unexpected change in Jupiter’s position relative to nearby points and wants another observation. The sky turns cloudy, preventing it.\n\nThe gap belongs in the record. It is evidence of poor viewing conditions, not evidence that the objects disappeared.",
+    "keywords": [
+      "clouds",
+      "astronomy",
+      "observation",
+      "records",
+      "weather"
+    ],
+    "bridgePrompt": "Why should missing observations be recorded instead of guessed?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What prevents Galileo’s next observation?",
+      "options": [
+        "Haze surrounding the Moon alone",
+        "Mist obscuring the telescope lens",
+        "Clouds covering the whole night sky"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "sidereal-messenger-021",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "A missing moon might be hiding behind Jupiter",
+    "insight": "A missing point of light need not have vanished. Galileo suggests that one of Jupiter’s companions is hidden behind the planet.",
+    "takeaway": "Look behind nearby obstacles before deciding that an object you were tracking has gone somewhere else.",
+    "sourceQuote": "But on January 10th the stars appeared in the following position with regard to Jupiter; there were two only, and both on the east side of Jupiter, the third, as I thought, being hidden by the planet (Fig. 3). They were situated just as before, exactly in the same straight line with Jupiter, and along the Zodiac.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — January 10, 1610 (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "On January 10, Galileo sees two points instead of three beside Jupiter. He considers whether the third is blocked by the planet itself.\n\nThis is a proposed explanation, not a direct observation of the hidden body. Changing views help test the idea of an orbit.",
+    "keywords": [
+      "jupiter",
+      "satellites",
+      "occultation",
+      "geometry",
+      "visibility"
+    ],
+    "bridgePrompt": "How can astronomers tell when a moon is hidden behind a planet?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Where does Galileo think the third point might be?",
+      "options": [
+        "Hidden behind the body of Jupiter",
+        "Hidden behind the body of Saturn",
+        "Hidden beyond the western horizon"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-022",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Two close bodies can look like one",
+    "insight": "Two very close points of light can appear to be one. Galileo suggests that a satellite emerging near another had previously blended with it in his view.",
+    "takeaway": "View two small marks from farther away until they seem to merge, then move nearer again.",
+    "sourceQuote": "But four hours after, that is, nearly at the fifth hour, a third satellite began to emerge on the east side, which, before its appearance, as I think, had been joined with the former of the two other satellites, and the position was of this kind (Fig. 11). The middle satellite was very near indeed to the satellite on the east, and was only 20´´ from it; and was a little towards the south of the straight line drawn through the two extreme satellites and Jupiter.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — January 17, 1610 (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "On January 17, Galileo reports that another satellite appeared close to the eastern one after several hours. He suggests the two had previously appeared joined.\n\nAn instrument has limits on the detail it can separate. Changing separation can make previously unresolved objects visible.",
+    "keywords": [
+      "resolution",
+      "satellites",
+      "separation",
+      "optics",
+      "jupiter"
+    ],
+    "bridgePrompt": "Why can a telescope show two moons as one point?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Galileo think happened before the satellite appeared?",
+      "options": [
+        "Its image blended with another satellite",
+        "Its image moved far from another satellite",
+        "Its image had drifted toward the west"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-023",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "A distant star helps track Jupiter",
+    "insight": "A fixed reference helps distinguish the motion of a whole system from movement within it. Galileo adds a distant star to his records of Jupiter and its companions.",
+    "takeaway": "Use a stationary landmark when tracking the movement of an object outside your window.",
+    "sourceQuote": "But the satellite on the east was seen to be further off than before, being at a distance of 11´ from Jupiter. On this night, for the first time, I determined to observe the motion of Jupiter and the adjacent planets (his satellites) along the zodiac, by reference to some fixed star; for there was a fixed star in view, eastwards of Jupiter, at a distance of 11´ from the satellite on the east, and a little to the south, in the following manner (Fig. 59).",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — February 26, 1610 (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo has been recording satellite positions with respect to Jupiter. On February 26, he also records a nearby fixed star to follow the system’s movement along the zodiac.\n\nThe star is effectively fixed on the short timescale of his observations. Different reference points reveal different motions.",
+    "keywords": [
+      "jupiter",
+      "references",
+      "astronomy",
+      "motion",
+      "coordinates"
+    ],
+    "bridgePrompt": "Why did Galileo use a fixed star when tracking Jupiter?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does Galileo include a fixed star in his records?",
+      "options": [
+        "To estimate the moons’ brightness in the sky",
+        "To find the moons’ diameters against the sky",
+        "To track the system’s motion against the sky"
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "sidereal-messenger-024",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Jupiter’s inner moons orbit more quickly",
+    "insight": "Jupiter’s nearer moons move around it more quickly. Galileo infers this from how often the nearest points switch sides of the planet.",
+    "takeaway": "Compare diagrams of two planetary orbits and find which completes a circuit in less time.",
+    "sourceQuote": "Moreover, they revolve in unequal circles, which is evidently the conclusion to be drawn from the fact that I have never been permitted to see two satellites in conjunction when their distance from Jupiter was great, whereas near Jupiter two, three, and sometimes all (four), have been found closely packed together. Moreover, it may be detected that the revolutions of the satellites which describe the smallest circles round Jupiter are the most rapid, for the satellites nearest to Jupiter are often to be seen in the east, when the day before they have appeared in the west, and contrariwise.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — orbital sizes and speeds (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo reports that the satellites appear in different groups and that those in smaller orbits change sides more frequently. This leads him to conclude that their revolutions are faster.\n\nA complete orbit takes longer than one observed change of side; repeated observations are needed to measure its period.",
+    "keywords": [
+      "satellites",
+      "orbits",
+      "periods",
+      "jupiter",
+      "motion"
+    ],
+    "bridgePrompt": "Why do Jupiter’s inner moons orbit more quickly?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Galileo observe about the smaller orbits?",
+      "options": [
+        "Their satellites complete revolutions faster",
+        "Their satellites complete revolutions more slowly",
+        "Their satellites complete revolutions together"
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "sidereal-messenger-025",
+    "book": "The Sidereal Messenger of Galileo Galilei",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "headline": "Moons can orbit a moving planet",
+    "insight": "A moon can circle a planet while the planet travels around the Sun. Galileo points to Jupiter’s four observed satellites to answer an objection to the Copernican model.",
+    "takeaway": "Draw a small circle around a dot, then sketch a second circle showing the dot’s own path.",
+    "sourceQuote": "Also the satellite moving in the greatest orbit seems to me, after carefully weighing the occasions of its returning to positions previously noticed, to have a periodic time of half a month. Besides, we have a notable and splendid argument to remove the scruples of those who can tolerate the revolution of the planets round the Sun in the Copernican system, yet are so disturbed by the motion of one Moon about the Earth, while both accomplish an orbit of a year’s length about the Sun, that they consider that this theory of the constitution of the universe must be upset as impossible; for now we have not one planet only revolving about another, while both traverse a vast orbit about the Sun, but our sense of sight presents to us four satellites circling about Jupiter, like the Moon about the Earth, while the whole system travels over a mighty orbit about the Sun in the space of twelve years.",
+    "sourceCitation": "The Sidereal Messenger of Galileo Galilei, The Astronomical Messenger — nested planetary motions (Edward Stafford Carlos translation, 1880; Project Gutenberg #46036)",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+    "deepDive": "Galileo uses the Jupiter system as an analogy for Earth and its Moon: a small orbit can accompany a much larger one.\n\nThe observation refutes the claim that combined motions are impossible, without by itself proving every part of the Copernican system.",
+    "keywords": [
+      "copernicus",
+      "jupiter",
+      "moons",
+      "orbits",
+      "astronomy"
+    ],
+    "bridgePrompt": "How did Jupiter’s moons weaken an objection to the Copernican model?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What objection do Jupiter’s satellites help answer?",
+      "options": [
+        "That moons cannot appear near planets",
+        "That moons cannot orbit moving planets",
+        "That moons must orbit distant stars"
+      ],
+      "answerIndex": 1
+    }
+  }
+]
