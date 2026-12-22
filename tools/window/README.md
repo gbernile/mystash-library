@@ -9,7 +9,7 @@ npm test
 npm run build              # writes window.json and verdicts.json here; a first run fetches the judge (11 GB) and takes hours
 ```
 
-1. Reads the feeds in `feeds.ts`: sections of BBC News, The Conversation, NPR and Smithsonian Magazine, plus some forty magazines, universities, and science and arts sites. No health or politics sections, and nothing behind a paywall.
+1. Reads the feeds in `feeds.ts`: sections of BBC News, The Conversation, NPR and Smithsonian Magazine, plus some forty magazines, universities, and science and arts sites. No health or politics sections, and no sites known to sit behind a paywall.
 2. Drops stories with sensitive words (`app/src/matcher/match.ts`, plus `neverMatch` in `catalog.json`).
 3. Finds pairs that may fit: compares each story with every idea in `catalog.json` whose `echoEnabled` is exactly `true`
    (all-MiniLM-L6-v2), and takes up to three stories per idea.

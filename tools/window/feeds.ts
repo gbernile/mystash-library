@@ -20,7 +20,7 @@ const CONVERSATION: Record<string, string[]> = {
 };
 /**
  * Magazines, universities, science and arts sites, and public radio, each read with its own recent stories before
- * it was added. Left out: sites behind a paywall, and those with much crime, party politics or advertising.
+ * it was added. Left out: sites known for a paywall, and those with much crime, party politics or advertising.
  */
 const OTHERS: Feed[] = [
   // Ideas, mind and society
