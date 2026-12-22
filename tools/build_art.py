@@ -158,6 +158,29 @@ PROVISIONAL = {
     'economy-machinery-manufactures': (13180, F, (.75, .5), 'The Factory Village', 'Julian Alden Weir', '1897'),
     'thrift-smiles': (437656, F, (.45, .5), 'The Gardener', 'Georges Seurat', '1882–83'),
     'art-of-writing': (10828, F, (.45, .5), 'The Writing Master', 'Thomas Eakins', '1882'),
+    # Wave 2, second batch
+    'light-of-asia': (75274, (.03, .03, .97, .85), (.5, .3), 'Shakyamuni Buddha', 'Unidentified artist', 'mid-1600s'),
+    'sayings-of-mencius': (45636, (.165, .04, .84, .98), (.5, .75), 'Woods and Valleys of Mount Yu', 'Ni Zan', '1372'),
+    'city-of-god': (436575, F, (.6, .4), 'View of Toledo', 'El Greco', 'about 1599–1600'),
+    'ethics-spinoza': (437980, F, (.5, .4), 'Cypresses', 'Vincent van Gogh', '1889'),
+    'critique-pure-reason': (438490, (.03, .03, .97, .97), (.5, .4), 'Interior of the Oude Kerk, Delft', 'Emanuel de Witte', 'probably 1650'),
+    'thus-spake-zarathustra': (12786, (.04, .05, .96, .72), (.62, .5), 'Winter Sunrise, Monadnock', 'Abbott Handerson Thayer', '1917'),
+    'gospel-of-buddha': (38965, (.2, .06, .85, .87), (.5, .3), 'Standing Buddha', 'Unidentified artist', 'late 500s to early 600s'),
+    'gitanjali': (37874, (.268, .29, .738, .77), (.5, .5), 'Page from an Indian manuscript', 'Unidentified artist', 'about 1760'),
+    'wisdom-of-life-schopenhauer': (435991, F, (.5, .3), 'A Woman Reading', 'Camille Corot', '1869 and 1870'),
+    # The sitter was enslaved, like Epictetus, and later freed
+    'discourses-epictetus': (437869, F, (.5, .3), 'Juan de Pareja', 'Diego Velázquez', '1650'),
+    # Peter's lie to save himself: Kant's own test case for duty
+    'fundamental-principles-morals': (437986, F, (.6, .5), 'The Denial of Saint Peter', 'Caravaggio', '1610'),
+    'imitation-of-christ': (459087, F, (.5, .35), 'Christ Carrying the Cross', 'El Greco', 'about 1577–87'),
+    'diamond-sutra-beal': (40516, F, (.45, .5), 'Reading a Sutra by Moonlight', 'Unidentified artist', 'about 1332'),
+    'advancement-of-learning': (436253, F, (.6, .4), 'Lucas van Uffel', 'Anthony van Dyck', 'about 1622'),
+    'beyond-good-and-evil': (436905, F, (.5, .55), 'The Meeting', 'Pietro Longhi', '1746'),
+    'will-to-believe': (11127, F, (.45, .5), 'Moonlight, Wood Island Light', 'Winslow Homer', '1894'),
+    'iliad': (226955, (.04, .06, .96, .94), (.5, .5), 'Agamemnon Musters the Greek Troops at Aulis', 'Willem de Kempeneer', '1535–48'),
+    'ramayana-griffith': (37947, (.03, .05, .97, .95), (.65, .5), 'Scene from the Siege of Lanka', 'Manaku', 'about 1725'),
+    'bushido-nitobe': (53195, (.13, .16, .88, .82), (.5, .5), 'Battle at Rokuhara', 'Unidentified artist', 'early 1300s'),
+    'japanese-fairy-tales': (45361, (.03, .02, .94, .98), (.5, .5), 'The Tale of the Bamboo Cutter', 'Unidentified artist', 'late 1600s'),
 }
 
 
