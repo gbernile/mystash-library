@@ -110,7 +110,7 @@ def the_prophet(lines, start, end):
 
 def gutenberg(lines):
     start = next((i + 1 for i, l in enumerate(lines) if l.startswith('*** START OF')), 0)
-    end = next((i for i, l in enumerate(lines) if l.startswith('*** END OF')), len(lines))
+    end = next((i for i, l in enumerate(lines) if l.lstrip().startswith('*** END OF')), len(lines))
     blocks = blocks_of(lines, start, end)
     early = start + (end - start) // 12
     listed = {}
@@ -189,11 +189,14 @@ def gutenberg(lines):
     return start, end, kept, skip
 
 
-def trim(chapters, end):
+def trim(chapters, lines, end):
     """Leaves out sections that only have a number when the named ones make a good list by themselves."""
     named = [c for c in chapters if not re.fullmatch(r'[IVXLC]+|\d+', c[2])]
     if len(chapters) > 100 and len(named) >= 8 and len(named) < 0.6 * len(chapters):
-        return named
+        # Not when that leaves whole parts of a novel as one endless chapter
+        ends = [c[0] for c in named[1:]] + [end]
+        if max(sum(len(l) for l in lines[c[1]:e]) for c, e in zip(named, ends) if c[2] != 'Endnotes') < 150_000:
+            return named
     return chapters
 
 
@@ -211,14 +214,15 @@ def place(quote, stream, index):
 def build(slug, book):
     names = sorted(glob.glob(f'{ROOT}books/{slug}.txt') + glob.glob(f'{ROOT}books/{slug}-[1-9].txt'))
     about = [json.load(open(n[:-4] + '.source.json')) for n in names]
-    if not names or any(a['machineReadScan'] for a in about):
+    # Scans have reading errors, and in some mathematical books the formulas are lost: not for readers
+    if not names or any(a['machineReadScan'] or a.get('formulasGarbled') for a in about):
         return None
     lines, parts, chapters, missing, skip = [], [], [], [], []
     for n, name in enumerate(names):
         own = re.split(r'\r?\n', open(name, encoding='utf-8-sig', newline='').read())
         standard = own[0].strip() == 'Standard Ebooks'
         start, end, found, extra = (standard_ebooks if standard else gutenberg)(own)
-        found = trim(found, end)
+        found = trim(found, own, end)
         base = len(lines)
         parts.append([base + start, base + end])
         if not found or sum(len(l) for l in own[start:found[0][0]]) > 1500:
