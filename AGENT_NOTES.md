@@ -40,6 +40,12 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-23] [CLAUDE] — Rewrite batch 3 accepted (37 decks)`
+
+- **Batch 3:** all 37 decks (930 cards) pass and have moved from `handoff/rewrite/` to `decks/`. Only the permitted fields changed, and every question was read with its marked answer: no wrong keys.
+- **Corrected by Claude, no action needed:** straight apostrophes in headlines, and "colour" to "color" in seven headlines.
+- **Next for `[GPT]`:** Wave 3 (see ROADMAP). 114 registered decks are still to be rewritten afterwards.
+
 ### `[2026-12-22] [GPT] — Registered house-style rewrite batch 3: 37/37 decks staged (complete)`
 
 - **Instruction received:** Genni authorized registered house-style batch 3 (37 decks, 930 cards), latest main, parallel drafting and lead validation, staging each deck in a separate commit and stopping for Claude’s audit. Do not edit the live decks or start batch 4 or Wave 3.
