@@ -18,8 +18,12 @@ const CONVERSATION: Record<string, string[]> = {
   nz: ['arts', 'business', 'education', 'environment'],
   africa: ['arts', 'business', 'education', 'environment', 'technology'],
 };
-/** Magazines and public radio. Each was tested on ten weeks of its stories; NASA and MIT News matched too loosely. */
+/**
+ * Magazines, universities, science and arts sites, and public radio, each read with its own recent stories before
+ * it was added. Left out: sites behind a paywall, and those with much crime, party politics or advertising.
+ */
 const OTHERS: Feed[] = [
+  // Ideas, mind and society
   { source: 'Greater Good', url: 'https://greatergood.berkeley.edu/site/rss' },
   { source: 'Nautilus', url: 'https://nautil.us/feed' },
   { source: 'Literary Hub', url: 'https://lithub.com/feed/' },
@@ -28,6 +32,49 @@ const OTHERS: Feed[] = [
   { source: 'Aeon', url: 'https://aeon.co/feed.rss' },
   { source: 'Psyche', url: 'https://psyche.co/feed.rss' },
   { source: 'Quanta Magazine', url: 'https://www.quantamagazine.org/feed/' },
+  { source: 'Big Think', url: 'https://bigthink.com/feed/' },
+  { source: 'Noema', url: 'https://www.noemamag.com/feed/' },
+  { source: 'The Marginalian', url: 'https://www.themarginalian.org/feed/' },
+  { source: 'Reasons to be Cheerful', url: 'https://reasonstobecheerful.world/feed/' },
+  { source: 'Psychology Today', url: 'https://www.psychologytoday.com/us/front/feed' },
+  { source: 'Association for Psychological Science', url: 'https://www.psychologicalscience.org/feed' },
+  { source: 'Blog of the APA', url: 'https://blog.apaonline.org/feed/' },
+  // Work, economics and education
+  { source: 'VoxEU', url: 'https://cepr.org/rss/vox-content' },
+  { source: 'Knowledge at Wharton', url: 'https://knowledge.wharton.upenn.edu/feed/' },
+  { source: 'The Hechinger Report', url: 'https://hechingerreport.org/feed/' },
+  // Science and nature
+  { source: 'Science News', url: 'https://www.sciencenews.org/feed' },
+  { source: 'Science News Explores', url: 'https://www.snexplores.org/feed' },
+  { source: 'Knowable Magazine', url: 'https://knowablemagazine.org/rss' },
+  { source: 'Discover Magazine', url: 'https://www.discovermagazine.com/rss/all' },
+  { source: 'ScienceDaily', url: 'https://www.sciencedaily.com/rss/top.xml' },
+  { source: 'ScienceDaily', url: 'https://www.sciencedaily.com/rss/science_society.xml' },
+  { source: 'Futurity', url: 'https://www.futurity.org/feed/' },
+  { source: 'Ars Technica', url: 'https://feeds.arstechnica.com/arstechnica/science' },
+  { source: 'IEEE Spectrum', url: 'https://spectrum.ieee.org/feeds/feed.rss' },
+  { source: 'Eos', url: 'https://eos.org/feed' },
+  { source: 'Yale Environment 360', url: 'https://e360.yale.edu/feed.xml' },
+  { source: 'Anthropocene', url: 'https://www.anthropocenemagazine.org/feed/' },
+  { source: 'Mongabay', url: 'https://news.mongabay.com/feed/' },
+  { source: 'Universe Today', url: 'https://www.universetoday.com/feed/' },
+  { source: 'NASA', url: 'https://www.nasa.gov/feed/' },
+  // Universities
+  { source: 'MIT News', url: 'https://news.mit.edu/rss/feed' },
+  { source: 'Harvard Gazette', url: 'https://news.harvard.edu/gazette/feed/' },
+  { source: 'Yale News', url: 'https://news.yale.edu/news-rss' },
+  { source: 'Yale News', url: 'https://news.yale.edu/topics/arts-humanities/rss' },
+  { source: 'University of Cambridge', url: 'https://www.cam.ac.uk/news/feed' },
+  // Arts, books and history
+  { source: 'The Paris Review', url: 'https://www.theparisreview.org/blog/feed/' },
+  { source: 'Electric Literature', url: 'https://electricliterature.com/feed/' },
+  { source: 'The Public Domain Review', url: 'https://publicdomainreview.org/rss.xml' },
+  { source: 'Colossal', url: 'https://www.thisiscolossal.com/feed/' },
+  { source: 'Dezeen', url: 'https://www.dezeen.com/feed/' },
+  { source: 'Medievalists.net', url: 'https://www.medievalists.net/feed/' },
+  { source: 'Library of Congress', url: 'https://blogs.loc.gov/loc/feed/' },
+  { source: 'RTÉ Culture', url: 'https://www.rte.ie/feeds/rss/?index=/culture/' },
+  { source: 'RTÉ Brainstorm', url: 'https://www.rte.ie/feeds/rss/?index=/brainstorm/' },
   ...['history', 'science-nature', 'arts-culture', 'innovation'].map((section) => ({
     source: 'Smithsonian Magazine',
     url: `https://www.smithsonianmag.com/rss/${section}/`,

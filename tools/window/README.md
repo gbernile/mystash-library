@@ -9,7 +9,7 @@ npm test
 npm run build              # writes window.json and verdicts.json here; a first run fetches the judge (11 GB) and takes hours
 ```
 
-1. Reads the feeds in `feeds.ts`: sections of BBC News, The Conversation, NPR and Smithsonian Magazine, plus eight magazines. No health or politics sections.
+1. Reads the feeds in `feeds.ts`: sections of BBC News, The Conversation, NPR and Smithsonian Magazine, plus some forty magazines, universities, and science and arts sites. No health or politics sections, and nothing behind a paywall.
 2. Drops stories with sensitive words (`app/src/matcher/match.ts`, plus `neverMatch` in `catalog.json`).
 3. Finds pairs that may fit: compares each story with every idea in `catalog.json` whose `echoEnabled` is exactly `true`
    (all-MiniLM-L6-v2), and takes up to three stories per idea.
@@ -26,6 +26,9 @@ Measured on 13 to 27 October 2026, a fortnight not used for choosing any setting
 reading, without knowing which method chose each pair: against the earlier, smaller judge, the share of loose pairs fell from
 26% to 12%, and ideas with a story rose from 52 to 57. Of 13 headlines about party politics in a test set of 377 the judge left
 out all 13, and with them 9 harmless ones. `FITS` = 0.5 instead of 0.1 would leave 5% loose pairs and 48 ideas.
+
+On 22 December 2026, with a sixth of the ideas, going from 12 sources to 49 raised ideas with a story from 37 to 69, with about
+the same share of loose pairs (13% and 14%). The Conversation's share of the pairs fell from 69% to 31%.
 
 Only titles, sources, links and dates are published, never a story's text. When the file is more than three days old the app
 closes the window. GitHub pauses scheduled jobs in a repository with no activity for 60 days; the Actions page turns them back on.
