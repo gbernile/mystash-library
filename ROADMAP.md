@@ -2,7 +2,7 @@
 
 Shared source of truth for Genni, `[CLAUDE]` and `[GPT]`. Specs: `MYSTASH-MASTER-HANDOVER.md` + `HANDOVER-ADDENDUM-V2.md`. Day-to-day messages: `AGENT_NOTES.md`. This file records **approved decisions** and the **plan**; when they conflict with older notes, this file wins.
 
-_Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progress)_
+_Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progress)_
 
 ---
 
@@ -45,11 +45,11 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 | Item | State |
 |---|---|
 | Repo + GitHub Pages privacy policy | Live |
-| Catalog | 131 books, 3,489 cards (all of Wave 1 plus Wave 2 #112–131), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
+| Catalog | 149 books, 3,953 cards (all of Wave 1 plus Wave 2 #112–151, except #150 and #151), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
-| Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–131 done; next is #132–151 |
-| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 104 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
+| Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–149 done; next are #150 and #151 (drafted from the approved Gutenberg texts), then #152–171 |
+| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 122 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
