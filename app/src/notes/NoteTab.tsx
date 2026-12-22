@@ -16,6 +16,10 @@ import { canDictate, useDictation } from './dictation';
 import { asText, deliver, EMPTY, FACES, LONGEST, screenName, type Face, type Outbox } from './outbox';
 
 const KEY = 'mystash.notes.v1';
+/** Fits in the margin that every screen leaves beside its words. */
+const SLIM = 22;
+/** On a wide browser window the tab hangs outside the phone-wide column. */
+const WIDE = 34;
 type Here = { screen: string; place: string };
 type Step = 'writing' | 'sending' | 'sent' | 'waiting';
 
@@ -34,6 +38,8 @@ export function NoteTab() {
   const [copied, setCopied] = useState<string | null>(null);
   const dictation = useDictation(setText);
   const { pause } = useNarrator();
+  const outside = window.width >= width + 2 * WIDE;
+  const tabWidth = outside ? WIDE : SLIM;
   const ready = !!face || !!text.trim();
 
   const keep = (next: Outbox) => {
@@ -98,8 +104,8 @@ export function NoteTab() {
     <>
       <View pointerEvents="box-none" style={styles.edge}>
         <View pointerEvents="box-none" style={{ width, flex: 1 }}>
-          <Pressable accessibilityRole="button" accessibilityLabel="Leave a note about this screen" onPress={open} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.tab, pressed && { opacity: 0.7 }]}>
-            <Icon name="note" size={22} color={colors.ink} />
+          <Pressable accessibilityRole="button" accessibilityLabel="Leave a note about this screen" onPress={open} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.tab, { width: tabWidth }, outside && styles.outside, pressed && { opacity: 0.7 }]}>
+            <Icon name="note" size={outside ? 22 : 18} color={colors.ink} />
             <View style={styles.sideways}>
               <Text style={styles.tabText}>Note</Text>
             </View>
@@ -225,19 +231,19 @@ const styles = StyleSheet.create({
   tab: {
     position: 'absolute',
     right: 0,
-    top: '52%',
-    width: 32,
+    // Clear of the arrows, buttons and words of every screen that doesn't scroll
+    top: '60%',
     height: 92,
     gap: 4,
     alignItems: 'center',
     justifyContent: 'center',
-    borderTopLeftRadius: 12,
-    borderBottomLeftRadius: 12,
+    borderTopLeftRadius: 10,
+    borderBottomLeftRadius: 10,
     backgroundColor: colors.amber,
     boxShadow: '0 0 10px rgba(8,5,4,0.6)',
   },
-  sideways: { width: 32, height: 44, alignItems: 'center', justifyContent: 'center' },
-  // Reads up the edge, so the tab stays clear of the text beside it
+  outside: { right: -WIDE, borderTopLeftRadius: 0, borderBottomLeftRadius: 0, borderTopRightRadius: 12, borderBottomRightRadius: 12 },
+  sideways: { width: SLIM, height: 44, alignItems: 'center', justifyContent: 'center' },
   tabText: { width: 44, fontFamily: fonts.text, fontSize: 16, lineHeight: 20, color: colors.ink, textAlign: 'center', transform: [{ rotate: '-90deg' }] },
   over: { flex: 1, justifyContent: 'flex-end', alignItems: 'center', backgroundColor: 'rgba(8,5,4,0.6)' },
   sheet: { backgroundColor: PAPER, borderTopLeftRadius: 18, borderTopRightRadius: 18 },
