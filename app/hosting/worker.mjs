@@ -1,4 +1,5 @@
-// The museum's website is only files. This runs for one address, /api/notes, and nothing else.
+// The museum's website is only files. This runs for one address, /notes, and nothing else.
+// Not under /api/: on every continuami.com address, that belongs to another service.
 import { DurableObject } from 'cloudflare:workers';
 
 import { answerNotes } from './notes.mjs';
@@ -35,7 +36,7 @@ export class NoteBox extends DurableObject {
 
 export default {
   fetch(request, env) {
-    if (new URL(request.url).pathname !== '/api/notes') return env.ASSETS.fetch(request);
+    if (new URL(request.url).pathname !== '/notes') return env.ASSETS.fetch(request);
     return answerNotes(request, env.NOTES.get(env.NOTES.idFromName('notes')));
   },
 };
