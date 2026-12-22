@@ -40,6 +40,289 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 2 #150–191: 41 decks, 1,110 cards; batch complete except documented source exclusion for audit`
+
+- **Instruction received:** Genni authorized the eight-deck citation/takeaway cleanup, newly cleared #150–151 and expanded Wave 2 ranks 41–80 / overall #152–191, with one book per subagent, lead validation of all cards, one commit per completed deck, full source bundles except specified exclusions, approved edition-year flexibility, and the 1945 contributor cutoff. On resumption Genni expressly cleared #166 restricted tales and instructed us to exclude separable later contributions rather than skip otherwise eligible collections. Do not edit catalog.json, ROADMAP.md, art/, app/, or books/reader/. Stop after complete decks and document outstanding work if capacity runs out.
+
+- **Status:** Part 1 complete; **41 completed decks, 1,110 cards (Echo 493 on/617 off)** committed separately to main. #166 completed under the revised scope; #188 skipped due to unmarked later contributors; 0 queue entries remain unfinished. Claude still owns registration; on registration the projected catalog is **190 books, 5,063 cards**.
+- **Lead checks:** **1,110/1,110 sourceQuotes found by exact search** in their cited edition. Each committed deck received lead review of the headline, insight, takeaway, actual passage, source citation and anchor, all three quiz options and semantic answer key, keywords and Echo choice. Schema v3 (all 15 fields), count matches queue, IDs sequential, plausible options and balanced answer positions, deepDive and insight lengths checked. Full deepDive text was reviewed selectively for sensitive or complex passages; not claiming every sentence of every deepDive was independently researched. Exact-text search on every new quote against the downloaded source (text and HTML where applicable; dual PDF/TeX for #185–186; HTML only for #191); only permitted whitespace, typographic dash, typesetting and editorial/footnote-marker normalization. Related ideas compared by similarity screen and editorial reading; revised overlaps before commit. No duplicate IDs or case-folded headlines against the 3,953 existing cards plus completed new decks. Remote Git blob SHAs checked against the exact completed files.
+- **Editorial safeguards:** Speakers/fictional narrators identified as such; religious traditions presented descriptively and disputed political views attributed; Echo disabled for tragedy, health, violence, war, slavery/dispossession and disputed politics. No operational warfare guidance or violent advice. Bushido excludes suicide chapter; Eastman explicitly Dakota perspective; Dayrell/Ozaki contextualized as collectors/retellers. Decameron avoids sexual content. Native Life and Conjure Woman avoid slurs and dialect mockery. No catalog/ROADMAP/app/art/reader edits by GPT; concurrent repository updates were preserved.
+
+#### Part 1 — small fixes (one commit)
+[53926c4](https://github.com/gbernile/mystash-library/commit/53926c4440b53bc751bfa52d96e886d3170ab4b3) — only the authorized fields in eight decks; 73 sourceCitation and 78 takeaway changes. Takeaway opening words now max 5 occurrences per affected deck.
+- `critique-pure-reason` / `sourceCitation` (17): 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 013, 015, 016, 017, 020, 021.
+- `diamond-sutra-beal` / `takeaway` (16): 001, 002, 003, 005, 006, 008, 009, 010, 011, 013, 016, 018, 019, 020, 021, 024.
+- `gitanjali` / `sourceCitation` (25): 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- `gospel-of-buddha` / `sourceCitation` (6): 001, 010, 011, 012, 019, 024.
+- `iliad` / `takeaway` (24): 001, 002, 003, 004, 006, 007, 008, 009, 011, 013, 014, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028.
+- `imitation-of-christ` / `takeaway` (15): 001, 002, 004, 005, 007, 008, 010, 011, 012, 013, 015, 020, 022, 023, 025.
+- `thus-spake-zarathustra` / `takeaway` (23): 001, 002, 003, 004, 006, 007, 008, 009, 010, 011, 012, 013, 015, 017, 018, 019, 020, 021, 022, 023, 024, 026, 028.
+- `wisdom-of-life-schopenhauer` / `sourceCitation` (25): 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **SourceUrl-only follow-up:** [143c1e7](https://github.com/gbernile/mystash-library/commit/143c1e750b8bc61fcb867b7251f52055d0cef291) adds section anchors in all 25 Eastman and all 25 Dayrell cards (50 changes, no other field changed). Each quote checked within its anchored chapter or story; one necessary corrective commit in addition to the one-per-deck initial commits.
+
+#### Completed decks — catalog metadata (not yet registered)
+- **#150 — Bushido: The Soul of Japan** — id: `bushido-nitobe`; title: Bushido: The Soul of Japan; author: Inazo Nitobe; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 12/13; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/bushido-nitobe.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/12096/pg12096-images.html
+  - Edition: 1908; —; original English; 25/25 exact-search quote checks. 1908 revised edition approved; excludes the chapter on suicide and presents Nitobe’s particular historical account.
+  - Book commit: [fb9dd01](https://github.com/gbernile/mystash-library/commit/fb9dd01a9e45aa5127ffc272062e25d8a5ec9a08); verified deck blob `2b87bd50f83c9522f6200a1687d4e3f0ba073216`.
+  - Echo disabled IDs: 002, 003, 004, 005, 006, 012, 015, 016, 017, 021, 022, 023, 025.
+- **#151 — Japanese Fairy Tales** — id: `japanese-fairy-tales`; title: Japanese Fairy Tales; author: Yei Theodora Ozaki; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 12/13; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/japanese-fairy-tales.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/4018/pg4018-images.html
+  - Edition: 1908; Ozaki's English retellings; 25/25 exact-search quote checks. 1908 preface printing approved.
+  - Book commit: [67e2db1](https://github.com/gbernile/mystash-library/commit/67e2db117b2b615ab07211f2164d3050231c5f42); verified deck blob `f9a36a60e7bbfc0282ea4084ec5b95cb83ffbbdf`.
+  - Echo disabled IDs: 003, 005, 006, 009, 011, 014, 017, 019, 020, 022, 023, 024, 025.
+- **#152 — The Shah Nameh (Atkinson abridgment)** — id: `shah-nameh-atkinson`; title: The Shah Nameh (Atkinson abridgment); author: Ferdowsi; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 6/19; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/shah-nameh-atkinson.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/10315/pg10315-images.html
+  - Edition: 1832 Atkinson abridgment; 1909 revised anthology; James Atkinson (1852); contributor Richard Gottheil (1936), anthology; 25/25 exact-search quote checks. Atkinson 1832 abridgment; Persian Literature revised anthology title page 1909, not queue 1900. Only Shah Nameh section; complete anthology withheld as requested.
+  - Book commit: [cfa7d75](https://github.com/gbernile/mystash-library/commit/cfa7d75200fcecc0bcd2edeb09189a284571a6f9); verified deck blob `4261e7cd896047c64074a85c46993633a390a2a2`.
+  - Echo disabled IDs: 002, 005, 006, 007, 008, 009, 010, 011, 012, 014, 015, 016, 017, 019, 020, 021, 022, 023, 024.
+  - Missing source bundle: `books/shah-nameh-atkinson.txt`, `books/shah-nameh-atkinson.source.json`.
+- **#153 — The Thousand and One Nights (Lane, Volume I)** — id: `arabian-nights-lane-vol-1`; title: The Thousand and One Nights (Lane, Volume I); author: Traditional anonymous storytellers; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 15/15; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/arabian-nights-lane-vol-1.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/34206/pg34206-images.html
+  - Edition: 1838–40 translation; 1912 reprint of 1859 edition; Edward William Lane (1876); Edward Stanley Poole (1867), editor; Stanley Lane-Poole (1931), preface; 30/30 exact-search quote checks.
+  - Book commit: [4f39d88](https://github.com/gbernile/mystash-library/commit/4f39d88ff23cf985a282eb3d50a989db409cbae7); verified deck blob `6ffe38f5892bdc45d7ba728b2c81026e3575ab8a`.
+  - Echo disabled IDs: 001, 002, 003, 004, 006, 011, 012, 017, 018, 019, 022, 024, 025, 026, 030.
+- **#154 — The Divine Comedy** — id: `divine-comedy`; title: The Divine Comedy; author: Dante Alighieri; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 6/24; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/divine-comedy.json
+  - bookUrl: https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow/text/single-page
+  - Edition: 1867; Henry Wadsworth Longfellow (1882); 30/30 exact-search quote checks.
+  - Book commit: [400aaa0](https://github.com/gbernile/mystash-library/commit/400aaa01cf78078e76cca6e6901a505c72b2d995); verified deck blob `42a83f704c6c98e1f3313baa4fd03a3a0de73556`.
+  - Echo disabled IDs: 001, 002, 004, 005, 006, 007, 008, 009, 010, 014, 015, 016, 017, 018, 020, 021, 023, 024, 025, 026, 027, 028, 029, 030.
+- **#155 — Don Quixote** — id: `don-quixote`; title: Don Quixote; author: Miguel de Cervantes; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 21/9; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/don-quixote.json
+  - bookUrl: https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby/text/single-page
+  - Edition: 1885; John Ormsby (1895); 30/30 exact-search quote checks.
+  - Book commit: [7aba870](https://github.com/gbernile/mystash-library/commit/7aba870869b6292e9c65be5fed655a4fbf1d9458); verified deck blob `9e28c995c92e840b8a5a753a4a1380ba51fe388b`.
+  - Echo disabled IDs: 001, 005, 008, 010, 020, 021, 024, 026, 027.
+- **#156 — Hamlet** — id: `hamlet`; title: Hamlet; author: William Shakespeare; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 9/16; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/hamlet.json
+  - bookUrl: https://standardebooks.org/ebooks/william-shakespeare/hamlet/text/single-page
+  - Edition: 1600 (Standard Ebooks colophon; historical combined Quarto/Folio text); original text; 25/25 exact-search quote checks. SE colophon 1600; historical combined Quarto/Folio text, not a claim that the first Quarto appeared then (queue 1603–04).
+  - Book commit: [ae0bb18](https://github.com/gbernile/mystash-library/commit/ae0bb18c3e111d482a2fdca4b30e8018c8561113); verified deck blob `7f9bb3dfbed9b49bd47d0c1ee9e5befb88c2f752`.
+  - Echo disabled IDs: 001, 002, 003, 004, 006, 007, 008, 010, 014, 015, 019, 021, 022, 023, 024, 025.
+- **#157 — Faust, Part I** — id: `faust-part-one`; title: Faust, Part I; author: Johann Wolfgang von Goethe; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 14/11; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/faust-part-one.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/14591/pg14591-images.html
+  - Edition: 1870; Bayard Taylor (1878); 25/25 exact-search quote checks. Bayard Taylor 1870 translation; downloaded reprint has no separate printing date established; author’s dedication and Part I text only.
+  - Book commit: [45e3ad8](https://github.com/gbernile/mystash-library/commit/45e3ad822234fdb9615f0f5ef9cd0c9068c64a10); verified deck blob `dabed1444bceb164bd6453d9b352912c4f06c325`.
+  - Echo disabled IDs: 001, 004, 005, 007, 010, 017, 019, 021, 023, 024, 025.
+- **#158 — War and Peace** — id: `war-and-peace`; title: War and Peace; author: Leo Tolstoy; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 20/10; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/war-and-peace.json
+  - bookUrl: https://standardebooks.org/ebooks/leo-tolstoy/war-and-peace/louise-maude_aylmer-maude/text/single-page
+  - Edition: 1922; Louise Maude (1939); Aylmer Maude (1938); 30/30 exact-search quote checks. SE colophon dates Maude translation 1922; queue 1922–23.
+  - Book commit: [e983c32](https://github.com/gbernile/mystash-library/commit/e983c328cf1f088faeaf01577b2c032121284e9b); verified deck blob `1b948b3c2b7fbba49c72635fe9f9b91e152d4b66`.
+  - Echo disabled IDs: 007, 010, 017, 018, 019, 020, 022, 023, 024, 029.
+- **#159 — Wuthering Heights** — id: `wuthering-heights`; title: Wuthering Heights; author: Emily Brontë; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 10/15; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/wuthering-heights.json
+  - bookUrl: https://standardebooks.org/ebooks/emily-bronte/wuthering-heights/text/single-page
+  - Edition: 1847; original text; 25/25 exact-search quote checks.
+  - Book commit: [2743e7c](https://github.com/gbernile/mystash-library/commit/2743e7c7d1ea499fbd276e584b2e731e5f8546de); verified deck blob `39274abdc7aa28d2b76d22273129181082b58aa1`.
+  - Echo disabled IDs: 002, 004, 006, 007, 008, 009, 010, 011, 012, 013, 014, 016, 020, 021, 024.
+- **#160 — Moby Dick** — id: `moby-dick`; title: Moby Dick; author: Herman Melville; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 17/13; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/moby-dick.json
+  - bookUrl: https://standardebooks.org/ebooks/herman-melville/moby-dick/text/single-page
+  - Edition: 1851; original text; 30/30 exact-search quote checks.
+  - Book commit: [5e7e1ea](https://github.com/gbernile/mystash-library/commit/5e7e1ead41344bf193011ede69af1e3538d6c80d); verified deck blob `f57dc04e329ef28126326cbbad654246785926eb`.
+  - Echo disabled IDs: 005, 009, 011, 012, 013, 014, 015, 021, 025, 026, 027, 028, 030.
+- **#161 — The Soul of the Indian: An Interpretation** — id: `soul-of-the-indian`; title: The Soul of the Indian: An Interpretation; author: Charles A. Eastman; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 3/22; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/soul-of-the-indian.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/340/pg340-images.html
+  - Edition: 1911; original text; 25/25 exact-search quote checks.
+  - Book commit: [226be14](https://github.com/gbernile/mystash-library/commit/226be14a8c718e9e12bb05803d84efbf51d813e6); verified deck blob `5b55aca5d99986d135f246372e9dd7b2f42f0852`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 008, 009, 010, 011, 012, 013, 014, 015, 016, 018, 019, 021, 022, 023, 024, 025.
+- **#162 — Native Life in South Africa** — id: `native-life-south-africa`; title: Native Life in South Africa; author: Sol T. Plaatje; category: History; cardCount: 30; schemaVersion: 3; Echo on/off: 3/27; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/native-life-south-africa.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1452/pg1452-images.html
+  - Edition: 1916; original text; 30/30 exact-search quote checks. Fourth edition title page has no separate printing year; original publication 1916. Plaatje chapters I–XVII only; complete Gutenberg source withheld due to modern ancillary material (1998 Alan R. Light foreword and Neil Parsons introduction/preparer material). Claude may prepare original-work-only trimmed source.
+  - Book commit: [c793cf8](https://github.com/gbernile/mystash-library/commit/c793cf8346d47ed0e956add8dd5d592d6a770c85); verified deck blob `4a7d28a91e79b3e87c99b5aa0d0caa3d7730a301`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 010, 011, 012, 013, 014, 015, 017, 018, 019, 020, 021, 022, 023, 024, 026, 027, 028, 029, 030.
+  - Missing source bundle: `books/native-life-south-africa.txt`, `books/native-life-south-africa.source.json`.
+- **#163 — The Conjure Woman** — id: `conjure-woman`; title: The Conjure Woman; author: Charles W. Chesnutt; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 6/19; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/conjure-woman.json
+  - bookUrl: https://standardebooks.org/ebooks/charles-w-chesnutt/the-conjure-woman/text/single-page
+  - Edition: 1899; original text; 25/25 exact-search quote checks. Use only original 1899 seven tales, not the supplementary Other Julius Tales included in SE text.
+  - Book commit: [32b5585](https://github.com/gbernile/mystash-library/commit/32b5585b311dc0db2b6a5c697a27db7686702eb2); verified deck blob `27649c4116831f02a78cf3636971f7d5e8f7b4d5`.
+  - Echo disabled IDs: 001, 004, 005, 006, 007, 008, 009, 011, 012, 013, 014, 016, 017, 019, 020, 021, 022, 023, 025.
+- **#164 — Strange Case of Dr Jekyll and Mr Hyde** — id: `jekyll-and-hyde`; title: Strange Case of Dr Jekyll and Mr Hyde; author: Robert Louis Stevenson; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 8/17; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/jekyll-and-hyde.json
+  - bookUrl: https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde/text/single-page
+  - Edition: 1886; original text; 25/25 exact-search quote checks.
+  - Book commit: [56dedbf](https://github.com/gbernile/mystash-library/commit/56dedbfc610cd6fa7985af466ec976e55363456d); verified deck blob `e371621708ff49121849e977c0d3552ce36fdd7b`.
+  - Echo disabled IDs: 005, 007, 008, 010, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#165 — Folk Stories from Southern Nigeria, West Africa** — id: `folk-stories-southern-nigeria`; title: Folk Stories from Southern Nigeria, West Africa; author: Elphinstone Dayrell; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 5/20; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/folk-stories-southern-nigeria.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/34655/pg34655-images.html
+  - Edition: 1910; Dayrell's English retellings; 25/25 exact-search quote checks.
+  - Book commit: [72fc41b](https://github.com/gbernile/mystash-library/commit/72fc41b22ece396b61d0ae4b85bf24f992b5a96c); verified deck blob `6519d3c47a1a04c47066a132c0e8ac7dbb75042a`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 008, 010, 012, 013, 014, 015, 017, 018, 019, 021, 022, 023, 024, 025.
+- **#166 — Indian Fairy Tales** — id: `indian-fairy-tales`; title: Indian Fairy Tales; author: Joseph Jacobs; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 14/11; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/indian-fairy-tales.json
+  - bookUrl: https://standardebooks.org/ebooks/joseph-jacobs/indian-fairy-tales/text/single-page
+  - Edition: 1892; Jacobs's English retellings; 25/25 exact-search quote checks. 1892 Jacobs collection (Standard Ebooks); omitted The Demon with the Matted Hair and The Pigeon and the Crow (W. H. D. Rouse, d. 1950), and Princess Labam, Loving Laili, and The Boy with Moon on Forehead (Maive Stokes, d. 1961), including quotations and summaries. Full source intentionally withheld; Claude to add trimmed version.
+  - Book commit: [3adfbb8](https://github.com/gbernile/mystash-library/commit/3adfbb8324ed58ea4faf68faf1e34531f2f50882); verified deck blob `755af2719ba43a484d128c1628dccfe8f5c91818`.
+  - Echo disabled IDs: 001, 002, 004, 005, 007, 008, 010, 015, 020, 022, 025.
+  - Missing source bundle: `books/indian-fairy-tales.txt`, `books/indian-fairy-tales.source.json`.
+- **#167 — The Decameron** — id: `decameron`; title: The Decameron; author: Giovanni Boccaccio; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 20/10; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/decameron.json
+  - bookUrl: https://standardebooks.org/ebooks/giovanni-boccaccio/the-decameron/john-payne/text/single-page
+  - Edition: 1886; John Payne (1916); 30/30 exact-search quote checks.
+  - Book commit: [6e3354b](https://github.com/gbernile/mystash-library/commit/6e3354b07d37dbe0af00bb1f6d7c13ab51fe520f); verified deck blob `094c6cadf3caf31188667066d8feb3ace3e4900f`.
+  - Echo disabled IDs: 002, 003, 007, 012, 016, 023, 024, 025, 027, 029.
+- **#168 — Rubáiyát of Omar Khayyám** — id: `rubaiyat`; title: Rubáiyát of Omar Khayyám; author: Omar Khayyám; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 5/20; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/rubaiyat.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/246/pg246-images.html
+  - Edition: 1859–89 historical editions; Edward FitzGerald (1883); 25/25 exact-search quote checks. First edition 1859 quatrain I; remaining 24 from fifth edition 1889. Each citation identifies edition/quatrain. All whole quatrains.
+  - Book commit: [a371f64](https://github.com/gbernile/mystash-library/commit/a371f64a88040e0e02e19f079afe02bf6bcfb8f8); verified deck blob `165cb37d2a6f50dc5d16250d035050e010ace3d0`.
+  - Echo disabled IDs: 003, 004, 005, 007, 008, 009, 010, 011, 012, 013, 014, 015, 017, 018, 019, 020, 022, 023, 024, 025.
+- **#169 — Candide** — id: `candide`; title: Candide; author: Voltaire; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 13/12; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/candide.json
+  - bookUrl: https://standardebooks.org/ebooks/voltaire/candide/the-modern-library/text/single-page
+  - Edition: 1918; Anonymous historical translation, credited to The Modern Library; 25/25 exact-search quote checks.
+  - Book commit: [ff82e2e](https://github.com/gbernile/mystash-library/commit/ff82e2ebd14a3c479bd3157f282dc82a988decf8); verified deck blob `7e371d6074528af3fa60dc97748880f9ef1bb435`.
+  - Echo disabled IDs: 003, 004, 005, 006, 008, 012, 013, 014, 015, 017, 018, 024.
+- **#170 — Gulliver's Travels** — id: `gullivers-travels`; title: Gulliver's Travels; author: Jonathan Swift; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 22/8; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/gullivers-travels.json
+  - bookUrl: https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels/text/single-page
+  - Edition: 1727; original text; 30/30 exact-search quote checks. SE colophon dates work 1727 (queue 1726).
+  - Book commit: [cbc6305](https://github.com/gbernile/mystash-library/commit/cbc6305748dc3b217cd0823cb9ac80aefa1982da); verified deck blob `a7dc77818dd303aedff04343cb592563d50c5dc2`.
+  - Echo disabled IDs: 002, 004, 006, 008, 015, 016, 021, 028.
+- **#171 — Frankenstein** — id: `frankenstein`; title: Frankenstein; author: Mary Shelley; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 16/14; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/frankenstein.json
+  - bookUrl: https://standardebooks.org/ebooks/mary-shelley/frankenstein/text/single-page
+  - Edition: 1831 revised edition (originally published 1818; Standard Ebooks transcription based on 1831 edition); original text; 30/30 exact-search quote checks. 1818 original; SE transcription expressly based on revised 1831 edition.
+  - Book commit: [097b802](https://github.com/gbernile/mystash-library/commit/097b802b5dce35e356a0aa6dfff86c7abd075b9b); verified deck blob `f84486064c637d0b8fa62733560750c7aba0407b`.
+  - Echo disabled IDs: 004, 009, 010, 012, 013, 015, 016, 017, 018, 021, 026, 028, 029, 030.
+- **#172 — Pride and Prejudice** — id: `pride-and-prejudice`; title: Pride and Prejudice; author: Jane Austen; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 17/8; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/pride-and-prejudice.json
+  - bookUrl: https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/text/single-page
+  - Edition: 1813; original text; 25/25 exact-search quote checks.
+  - Book commit: [e6c67d3](https://github.com/gbernile/mystash-library/commit/e6c67d39cc7a704a64086732bcccf7ca99d68e44); verified deck blob `8a99cb5e5b441d0473f7721372a7cc6302240402`.
+  - Echo disabled IDs: 005, 006, 010, 011, 012, 017, 018, 022.
+- **#173 — Middlemarch** — id: `middlemarch`; title: Middlemarch; author: George Eliot; category: Literature; cardCount: 30; schemaVersion: 3; Echo on/off: 18/12; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/middlemarch.json
+  - bookUrl: https://standardebooks.org/ebooks/george-eliot/middlemarch/text/single-page
+  - Edition: 1871–72; original text; 30/30 exact-search quote checks.
+  - Book commit: [44e89b5](https://github.com/gbernile/mystash-library/commit/44e89b5b1a8e9c2aefaa241130131c2e9e580dbe); verified deck blob `0289f3bcef46fc331c83a30489e54c9cb8df35aa`.
+  - Echo disabled IDs: 011, 012, 013, 018, 020, 021, 022, 024, 026, 027, 028, 030.
+- **#174 — Silas Marner** — id: `silas-marner`; title: Silas Marner; author: George Eliot; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 14/11; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/silas-marner.json
+  - bookUrl: https://standardebooks.org/ebooks/george-eliot/silas-marner/text/single-page
+  - Edition: 1861; original text; 25/25 exact-search quote checks.
+  - Book commit: [b824a5c](https://github.com/gbernile/mystash-library/commit/b824a5cd6283176730bcd6b66865d1d959faf9a3); verified deck blob `91c260ae86e4a447bd72c1c4021b3a7fffe9bb7e`.
+  - Echo disabled IDs: 002, 003, 009, 010, 011, 012, 014, 021, 022, 024, 025.
+- **#175 — Considerations on Representative Government** — id: `representative-government`; title: Considerations on Representative Government; author: John Stuart Mill; category: Strategy; cardCount: 30; schemaVersion: 3; Echo on/off: 0/30; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/representative-government.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/5669/pg5669-images.html
+  - Edition: 1861; original text; 30/30 exact-search quote checks.
+  - Book commit: [4bc3fbd](https://github.com/gbernile/mystash-library/commit/4bc3fbdd232d7177dc4ffc9d90576a88da890e98); verified deck blob `ca7fa212fd7234ed07f4023110835c15034b33b5`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029, 030.
+- **#176 — On Heroes, Hero-Worship, & the Heroic in History** — id: `heroes-hero-worship`; title: On Heroes, Hero-Worship, & the Heroic in History; author: Thomas Carlyle; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 12/13; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/heroes-hero-worship.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1091/pg1091-images.html
+  - Edition: 1841 (undated Sterling Edition); original text; 25/25 exact-search quote checks.
+  - Book commit: [c649eb8](https://github.com/gbernile/mystash-library/commit/c649eb8309a600e29754cc5b343226dd9372bbf8); verified deck blob `3b76085aadba7d4f97be2e95c3e1b91c56024d42`.
+  - Echo disabled IDs: 001, 002, 003, 005, 012, 013, 014, 015, 018, 022, 023, 024, 025.
+- **#177 — Civil Disobedience** — id: `civil-disobedience`; title: Civil Disobedience; author: Henry David Thoreau; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/civil-disobedience.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/71/pg71-images.html
+  - Edition: 1849; original text; 25/25 exact-search quote checks.
+  - Book commit: [5c156c4](https://github.com/gbernile/mystash-library/commit/5c156c489efdbaf2ed567197377f616b6b876a54); verified deck blob `e4cc4b22d9085fdc1074fff3f4f5df19966b5e65`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#178 — Anarchism and Other Essays** — id: `anarchism-and-other-essays`; title: Anarchism and Other Essays; author: Emma Goldman; category: Strategy; cardCount: 30; schemaVersion: 3; Echo on/off: 7/23; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/anarchism-and-other-essays.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2162/pg2162-images.html
+  - Edition: 1910; original text; 30/30 exact-search quote checks. Goldman essays only; omitted Havel biographical sketch, preface, political violence and trafficking essays, and passages justifying violence; complete source withheld as instructed.
+  - Book commit: [2ba30cb](https://github.com/gbernile/mystash-library/commit/2ba30cbe0c089d0566d1b301464664fbb3773c35); verified deck blob `b3b777788194c3baa045d98cb8aa2fc62f188992`.
+  - Echo disabled IDs: 001, 002, 003, 006, 007, 008, 009, 010, 011, 013, 014, 017, 018, 019, 020, 021, 022, 024, 025, 026, 027, 028, 030.
+  - Missing source bundle: `books/anarchism-and-other-essays.txt`, `books/anarchism-and-other-essays.source.json`.
+- **#179 — The Influence of Sea Power upon History, 1660–1783** — id: `influence-of-sea-power`; title: The Influence of Sea Power upon History, 1660–1783; author: Alfred Thayer Mahan; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 5/20; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/influence-of-sea-power.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/13529/pg13529-images.html
+  - Edition: 1890 (Twelfth Edition; 1918 copyright); original text; 25/25 exact-search quote checks. Twelfth edition, 1890 title page; 1918 copyright notice in printing. No tactics.
+  - Book commit: [e02d136](https://github.com/gbernile/mystash-library/commit/e02d136120d0184b812d82e87f0368511fd9a5de); verified deck blob `97e9fd8a71d1e5dbe997a4d4980c6a1d7cca0b99`.
+  - Echo disabled IDs: 001, 002, 006, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#180 — Common Sense** — id: `common-sense-paine`; title: Common Sense; author: Thomas Paine; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/common-sense-paine.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/3755/pg3755-images.html
+  - Edition: 1776; original text; 25/25 exact-search quote checks. Original text 1776, Conway edition 1894–96.
+  - Book commit: [2caffa8](https://github.com/gbernile/mystash-library/commit/2caffa8e6d7f4703c1ec65e07b2b59c019ebc8c6); verified deck blob `667b0f4ad2d1c413979c217b0fcde41061b4772e`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#181 — Rights of Man** — id: `rights-of-man`; title: Rights of Man; author: Thomas Paine; category: Strategy; cardCount: 30; schemaVersion: 3; Echo on/off: 4/26; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/rights-of-man.json
+  - bookUrl: https://standardebooks.org/ebooks/thomas-paine/the-rights-of-man/text/single-page
+  - Edition: 1791–92; original text; 30/30 exact-search quote checks.
+  - Book commit: [bff5437](https://github.com/gbernile/mystash-library/commit/bff54373b32ca1e8921f272475e7786fa0f5c9e4); verified deck blob `6ed505d877c2b99d3d5e43268ba94d3512b5f0a4`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 008, 010, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 026, 027, 028, 029, 030.
+- **#182 — The Subjection of Women** — id: `subjection-of-women`; title: The Subjection of Women; author: John Stuart Mill; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 6/19; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/subjection-of-women.json
+  - bookUrl: https://standardebooks.org/ebooks/john-stuart-mill/the-subjection-of-women/text/single-page
+  - Edition: 1869; original text; 25/25 exact-search quote checks.
+  - Book commit: [4effe0d](https://github.com/gbernile/mystash-library/commit/4effe0da27e2460affa10455c9d24a8f46f468d0); verified deck blob `830c7ebfce14e7c12e8bcf6cba47c4a5d0e8521c`.
+  - Echo disabled IDs: 001, 002, 003, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 018, 021, 022, 023, 025.
+- **#183 — Utopia** — id: `utopia-more`; title: Utopia; author: Thomas More; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 11/14; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/utopia-more.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2130/pg2130-images.html
+  - Edition: 1684; Gilbert Burnet (1715); editor Henry Morley (1894); 25/25 exact-search quote checks.
+  - Book commit: [488d862](https://github.com/gbernile/mystash-library/commit/488d862f9642bcd3b2574d9b77b5f674f4d15fc9); verified deck blob `53caf912a3ec39ba769a6850cb101349fb6cbc86`.
+  - Echo disabled IDs: 002, 005, 006, 007, 012, 014, 016, 017, 018, 021, 022, 023, 024, 025.
+- **#184 — A Vindication of the Rights of Men** — id: `vindication-rights-of-men`; title: A Vindication of the Rights of Men; author: Mary Wollstonecraft; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 5/20; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/vindication-rights-of-men.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/62757/pg62757-images.html
+  - Edition: Second Edition, 1790; original text; 25/25 exact-search quote checks. Printed page markers omitted from HTML quote verification.
+  - Book commit: [d837bf2](https://github.com/gbernile/mystash-library/commit/d837bf2ec9dd5557a482d05824a9a431044f7f57); verified deck blob `f045b2edb74893ff1ddccd7be9f17d16ea13d193`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 007, 008, 009, 011, 013, 015, 016, 017, 018, 019, 020, 021, 022, 024, 025.
+- **#185 — An Investigation of the Laws of Thought** — id: `laws-of-thought`; title: An Investigation of the Laws of Thought; author: George Boole; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 29/1; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/laws-of-thought.json
+  - bookUrl: https://www.gutenberg.org/ebooks/15114
+  - Edition: 1854; original text; 30/30 exact-search quote checks. 1854; all 30 plain prose quotes individually verified by lead against both PDF and TeX, normalizing only typography, line wraps, and typesetting.
+  - Book commit: [1bc64d3](https://github.com/gbernile/mystash-library/commit/1bc64d35f69cca1aceccc9c70f1a4c5b4d2f33c3); verified deck blob `08911c48702616e351b2c0992900a138af93a2df`.
+  - Echo disabled IDs: 028.
+  - Missing source bundle: `books/laws-of-thought.txt`, `books/laws-of-thought.source.json`.
+- **#186 — A Short Account of the History of Mathematics** — id: `history-of-mathematics-ball`; title: A Short Account of the History of Mathematics; author: W. W. Rouse Ball; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 22/3; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/history-of-mathematics-ball.json
+  - bookUrl: https://www.gutenberg.org/ebooks/31246
+  - Edition: 1888; historical 4th ed. 1908; original text; 25/25 exact-search quote checks. 1908 fourth edition (the 1960 Dover title page identifies an unabridged and unaltered reproduction); plain prose quotes checked against PDF and TeX, no formulas.
+  - Book commit: [7f104bc](https://github.com/gbernile/mystash-library/commit/7f104bc6e96be3aa6578b6f167bfbb9a5c0bf175); verified deck blob `aadb2764e33009f7b448023eb3d1e22cde47a368`.
+  - Echo disabled IDs: 004, 008, 011.
+  - Missing source bundle: `books/history-of-mathematics-ball.txt`, `books/history-of-mathematics-ball.source.json`.
+- **#187 — Opticks** — id: `opticks-newton`; title: Opticks; author: Isaac Newton; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 27/3; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/opticks-newton.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/33504/pg33504-images.html
+  - Edition: 1730 (fourth edition; first published 1704); original text; 30/30 exact-search quote checks. 1730 fourth edition title page rather than 1704 first edition in queue.
+  - Book commit: [d0dd94c](https://github.com/gbernile/mystash-library/commit/d0dd94c6c45b34362467e53b9db99c5537d5467d); verified deck blob `aff2cf5057377a37cfd0d8afd9e09e85d714cb41`.
+  - Echo disabled IDs: 025, 029, 030.
+- **#189 — The Genuine Works of Hippocrates, Volume I** — id: `genuine-works-hippocrates-vol-1`; title: The Genuine Works of Hippocrates, Volume I; author: Hippocrates and ancient corpus; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/genuine-works-hippocrates-vol-1.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/72583/pg72583-images.html
+  - Edition: 1849 translation; 1886 reprint; Francis Adams (1861); 25/25 exact-search quote checks.
+  - Book commit: [db0f422](https://github.com/gbernile/mystash-library/commit/db0f422ba7b6872a81ec3dcfa0d561fd5301bc16); verified deck blob `4c371a23878b38bbaabe6c4ad150a7ad1bdc356f`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#190 — A Preliminary Discourse on the Study of Natural Philosophy** — id: `preliminary-discourse-natural-philosophy`; title: A Preliminary Discourse on the Study of Natural Philosophy; author: John F. W. Herschel; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 30/0; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/preliminary-discourse-natural-philosophy.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/54897/pg54897-images.html
+  - Edition: 1851 new edition (original 1830); original text; 30/30 exact-search quote checks. 1851 new edition title page rather than 1830 first edition in queue.
+  - Book commit: [7b8bc8d](https://github.com/gbernile/mystash-library/commit/7b8bc8dc2f898cb80f3b2767dc43a7e41ca12491); verified deck blob `6dbd8a74611608af3e82f788188488a8ea9647b1`.
+  - Echo disabled IDs: none.
+- **#191 — The Mathematical Principles of Natural Philosophy** — id: `principia-newton`; title: The Mathematical Principles of Natural Philosophy; author: Isaac Newton; category: Science; cardCount: 30; schemaVersion: 3; Echo on/off: 29/1; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principia-newton.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/76404/pg76404-images.html
+  - Edition: 1729; 1846 historical reprint; Andrew Motte (1734); exclude N. W. Chittenden's introduction; 30/30 exact-search quote checks. Motte translation, 1846 reprint; translator body only, no Chittenden introduction; HTML exact search, no formulas.
+  - Book commit: [1050342](https://github.com/gbernile/mystash-library/commit/105034281d6be14eba0422105e59f7331bda82d9); verified deck blob `d976656b7ab2282ef55145a6e69dd54a1c825d88`.
+  - Echo disabled IDs: 030.
+  - Missing source bundle: `books/principia-newton.txt`, `books/principia-newton.source.json`.
+
+#### Skipped, missing, uncertainty and next work
+- **#188 The Evolution of Modern Medicine — skipped.** PG #1566 preface states that dates and references were supplied and important corrections made by W. W. Francis ([d. 1959](https://archivalcollections.library.mcgill.ca/index.php/francis-w-w-william-willoughby-1878-1959)), Charles Singer ([d. 1960](https://history.rcp.ac.uk/inspiring-physicians/charles-joseph-singer)), E. C. Streeter ([d. 1947](https://onlineexhibits.library.yale.edu/s/founders-of-the-medical-historical-library/page/edward-clark-streeter)) and others. Unlike a separately attributed story or preface, corrections and added information are not marked in the work itself. Cannot reliably identify the unaffected portion of the approved edition. No deck or text committed, no substitution. Claude can resolve the edition/rights question before any further drafting.
+- **Withheld source bundles:** #152 full anthology excluded per Genni; #162 modern ancillary material; #166 five expressly excluded tales; #178 Havel biography and other out-of-scope material. #185–186 (PDF and TeX only) and #191 (HTML only) reserved for Claude’s trimmed/reader texts per instruction. See individual rows for actual completed bundles. No source was shortened or rewritten.
+- **Edition differences:** documented in per-book rows. No translator substitution. Every exact search reported applies to the actual downloaded edition.
+- **Unfinished (not skipped, not committed):** None. All approved queue ranks through #191 are addressed, except the documented #188 source exclusion. No Wave 3 work.
+
+---
+
 ### `[2026-12-22] [CLAUDE] — Audited the fixes and Wave 2 batch #132–151: all 18 decks pass`
 
 - **Fixes (44fac80):** pass. Only `sourceQuote` (31), `echoEnabled` (73) and `takeaway` (110) changed.
