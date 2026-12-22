@@ -1,6 +1,6 @@
 import { Image } from 'expo-image';
-import type { ReactNode } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useState, type ReactNode } from 'react';
+import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
@@ -11,6 +11,8 @@ import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
 import { useNav } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
+import { askToRemind, canRemind } from '../reminder/device';
+import { nextHour } from '../reminder/plan';
 import { ROOM_NAMES, roomLook } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
 
@@ -23,11 +25,23 @@ function Row({ label, value, onPress, minHeight, first }: { label: string; value
   );
 }
 
+const clock = (hour: number) => new Date(2000, 0, 1, hour).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+
 /** The front desk: settings live on its panel, and the objects on top work too. */
 export function DeskScreen() {
   const nav = useNav();
   const { width, height } = useStage();
-  const { settings, toggleSetting, streak } = useProgress();
+  const { settings, toggleSetting, setReminder } = useProgress();
+  const [blocked, setBlocked] = useState(false);
+  const changeReminder = async () => {
+    if (!canRemind) return;
+    const hour = nextHour(settings.reminder);
+    const allowed = hour === null || (await askToRemind().catch(() => false));
+    // Once refused, a phone doesn't ask again: only its own settings can change that
+    if (!allowed && blocked) Linking.openSettings().catch(() => {});
+    setBlocked(!allowed);
+    setReminder(allowed ? hour : null);
+  };
   const minHeight = width * 0.114;
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
@@ -44,7 +58,13 @@ export function DeskScreen() {
           style={{ position: 'absolute', left: '66%', width: '24%', top: width * 0.68, height: width * 0.32 }}
         />
         <View style={{ position: 'absolute', left: '14%', right: '14%', top: width * 1.208 }}>
-          <Row first minHeight={minHeight} label="Visitors’ book" value={`${streak} ${streak === 1 ? 'day' : 'days'}`} onPress={() => nav.navigate('Book')} />
+          <Row
+            first
+            minHeight={minHeight}
+            label="Daily reminder"
+            value={!canRemind ? 'In the phone app' : blocked ? 'Allow in Settings' : settings.reminder === null ? 'Off' : clock(settings.reminder)}
+            onPress={changeReminder}
+          />
           <Row minHeight={minHeight} label="News in the window" value={settings.window ? 'On' : 'Off'} onPress={() => toggleSetting('window')} />
           <Row minHeight={minHeight} label="Reading size" value={settings.largeText ? 'Large' : 'Medium'} onPress={() => toggleSetting('largeText')} />
           <Row minHeight={minHeight} label="About the museum" onPress={() => nav.navigate('About')} />
@@ -130,7 +150,7 @@ const ABOUT = [
   ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any card to read them.'],
   ['The pictures', 'All in the public domain, from The Metropolitan Museum of Art’s open collection.'],
   ['The window', 'News is matched to ideas by keywords, automatically. When nothing fits, the window stays dark. The stories you see for now are samples.'],
-  ['Opening later', 'A daily reminder, an audio guide, and a guide who answers questions using your own AI.'],
+  ['Opening later', 'An audio guide, and a guide who answers questions using your own AI.'],
   ['The lecture hall', 'Talks by living speakers on the ideas you’ve read.'],
   ['Become a museum contributor', 'Send in an idea of your own. The best ones get hung, with your name on the label.'],
 ] as const;

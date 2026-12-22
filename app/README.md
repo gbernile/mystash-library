@@ -21,6 +21,7 @@ npm run web:preview    # self-contained web build in dist/
 | `src/progress/` | Read, kept, streak, quizzes and settings, saved on the device and keyed by card ID |
 | `src/today/` | Chooses the day's three works |
 | `src/navigation/` | Screens, and the web address for each one |
+| `src/reminder` | The daily notification: which books it names, and the phone's own list |
 | `src/rooms.ts` | The rooms: walls and place on the floor plan |
 
 `catalog.json` can switch features off for everyone with a `features` object, for example `"features": { "window": false }`.

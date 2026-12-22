@@ -12,7 +12,8 @@ export type Saved = {
   quizzes: Record<string, boolean>;
   /** Today's three works, fixed once chosen. */
   tour: { day: string; ids: string[] } | null;
-  settings: { window: boolean; largeText: boolean };
+  /** `reminder` is the hour of the daily notification, or null for none. */
+  settings: { window: boolean; largeText: boolean; reminder: number | null };
 };
 
 const EMPTY: Saved = {
@@ -21,7 +22,7 @@ const EMPTY: Saved = {
   days: [],
   quizzes: {},
   tour: null,
-  settings: { window: true, largeText: false },
+  settings: { window: true, largeText: false, reminder: null },
 };
 const KEY = 'mystash.progress.v1';
 
@@ -34,7 +35,8 @@ type Progress = Saved & {
   toggleKept: (id: string, headline: string) => void;
   answerQuiz: (id: string, correct: boolean) => void;
   setTour: (ids: string[]) => void;
-  toggleSetting: (name: keyof Saved['settings']) => void;
+  toggleSetting: (name: 'window' | 'largeText') => void;
+  setReminder: (hour: number | null) => void;
 };
 
 const ProgressContext = createContext<Progress | null>(null);
@@ -78,8 +80,12 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const setTour = useCallback((ids: string[]) => {
     setSaved((s) => ({ ...s, tour: { day: today(), ids } }));
   }, []);
-  const toggleSetting = useCallback((name: keyof Saved['settings']) => {
+  const toggleSetting = useCallback((name: 'window' | 'largeText') => {
     setSaved((s) => ({ ...s, settings: { ...s.settings, [name]: !s.settings[name] } }));
+  }, []);
+
+  const setReminder = useCallback((reminder: number | null) => {
+    setSaved((s) => ({ ...s, settings: { ...s.settings, reminder } }));
   }, []);
 
   const value = useMemo(() => {
@@ -96,8 +102,9 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       answerQuiz,
       setTour,
       toggleSetting,
+      setReminder,
     };
-  }, [saved, ready, markRead, toggleKept, answerQuiz, setTour, toggleSetting]);
+  }, [saved, ready, markRead, toggleKept, answerQuiz, setTour, toggleSetting, setReminder]);
 
   return <ProgressContext value={value}>{children}</ProgressContext>;
 }
