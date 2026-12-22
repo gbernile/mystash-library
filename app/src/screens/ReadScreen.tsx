@@ -117,7 +117,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
           </View>
         )}
         {page.opens ? <Title style={styles.chapter}>{chapter}</Title> : <Small>{chapter}</Small>}
-        {blocksOf(text, page).map((block) => {
+        {blocksOf(text, page, passage).map((block) => {
           const here = passage !== undefined && block.from <= passage && block.to > passage;
           const ideas = cards.filter((c) => {
             const line = index.places[c.id];
