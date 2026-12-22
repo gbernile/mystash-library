@@ -8,12 +8,12 @@ on:
 permissions:
   contents: write
 
-concurrency: window
+concurrency: window-${{ github.ref }}
 
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,8 +21,8 @@ jobs:
           node-version: 24
       - uses: actions/cache@v4
         with:
-          path: tools/window/model
-          key: all-MiniLM-L6-v2+gemma-4-E4B-Q4_K_M
+          path: tools/window/model/onnx
+          key: all-MiniLM-L6-v2
       - run: npm ci && npm test && ./get-model.sh
         working-directory: tools/window
         env:
@@ -32,7 +32,9 @@ jobs:
           mkdir "$RUNNER_TEMP/window"
           if git fetch --depth 1 origin window; then git archive FETCH_HEAD | tar x -C "$RUNNER_TEMP/window"; fi
           node tools/window/build.ts "$RUNNER_TEMP/window"
+      # A run started by hand on another branch only tries things out
       - name: Publish to the window branch, as its only commit
+        if: github.ref == 'refs/heads/main'
         run: |
           git switch --orphan publish
           cp "$RUNNER_TEMP"/window/*.json .
