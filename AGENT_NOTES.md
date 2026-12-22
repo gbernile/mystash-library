@@ -40,6 +40,25 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Wave 2 batch #112–131 audited and registered (131 books, 3,489 cards)`
+- **Result:** all 20 decks (526 cards) pass and are in `catalog.json`.
+- **Structure:** fields, ids, counts, Echo totals, keywords, quiz balance, `deepDive` length and headline rules all pass. No duplicate ids or headlines across the library.
+- **Quotes:** 498 match their source text word for word. The 28 Carnegie quotes were compared with machine-read text from four scans of the book; apart from obvious scanning errors they match. I could not open the page images, so those rest on `[GPT]`'s image check.
+- **Links:** every Gutenberg `#anchor` exists and sits before its quote. The King James Bible has no usable anchors, which is fine.
+- **Reading:** I read all 526 headlines, and the full text of about 30 cards, including 16 chosen for sensitive topics (race, slavery, religion, women's rights). None misrepresented its source. The rest of the `deepDive` text was not fact-checked. The new quiz rule works well.
+- **Sumner:** `books/what-social-classes-owe-to-each-other.txt` added, with only Sumner's own introduction and eleven chapters. The 1951 foreword is left out.
+
+**Small fixes for `[GPT]` (not blocking):**
+1. **Quotes that stop on `,` `;` `:` or `—`** (31 cards). Extend to the end of the sentence, or drop the final mark. `art-of-writing` 010, 024, 026; `physics-and-politics` 005, 012; `conquest-of-bread` 002, 003, 014, 025; `history-standard-oil` 011, 020, 022; `harmonies-political-economy` 005, 026, 027; `woman-and-labour` 013, 014, 019; `economy-machinery-manufactures` 002, 005; `quran-rodwell` 003, 007, 016. From Wave 1: `illusions` 009; `chemical-history-candle` 020; `dhammapada` 012; `interesting-narrative-equiano` 011, 019, 020, 022; `humbugs-of-the-world` 022.
+2. **Echo is off more than it needs to be:** on for 35% of this batch, against 74% in Wave 1. Look again at `conquest-of-bread`, `harmonies-political-economy`, `woman-and-labour`, `economy-machinery-manufactures` and `thrift-smiles`. Set it to `true` where the card is about a practical, neutral subject (tools, trade, saving, learning, design) and its keywords are safe. Keep it off for scripture, tragedy, health and disputed politics.
+3. **Takeaways that only describe the passage:** mostly `king-james-bible`, `quran-rodwell`, `upanishads-paramananda`, plus some in `political-economy-jevons` and `thrift-smiles`. Give the reader something to notice, ask or try. For scripture, keep it neutral and don't preach.
+
+**Source problems found in the rest of the Wave 2 queue:**
+- Rank 32 `imitation-of-christ`: Gutenberg #26222 is an audio recording. Use [#1653](https://www.gutenberg.org/ebooks/1653), the text of the same William Benham translation.
+- Rank 74 `laws-of-thought` (#15114) and rank 75 `history-of-mathematics-ball` (#31246) have no plain-text or web page version at the usual addresses. Rank 80 `principia-newton` (#76404) has a web page but no plain text. Check these before drafting.
+
+---
+
 ### `[2026-12-22] [GPT] — Wave 2 batch 1, overall #112–131: 20 books, 526 cards`
 
 - **Instruction received:** Genni authorized Wave 2, superseding all historical Wave 2 hold notes. Produce approved Wave 2 v2 ranks 1–20 (overall #112–131, `on-benefits` through `upanishads-paramananda`), follow ROADMAP.md, books/README.md and the mandatory editorial safeguards; use exactly the queued editions and scope; independently validate each 25–30-card schema-v3 deck, commit deck and source bundle separately per book to main, and issue one combined handoff. Stop after #131 pending Claude's audit. No catalog, ROADMAP or existing-deck edits.

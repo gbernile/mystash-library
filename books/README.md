@@ -9,6 +9,6 @@ The full text behind each deck, so quotes can be checked without internet access
 
 - Commit a new deck and its source text together, using the edition the cards cite.
 - Prefer Standard Ebooks. Its own contributions are CC0; keep the Uncopyright section.
-- For Project Gutenberg, commit the plain-text file exactly as downloaded. Never remove its header or license.
+- For Project Gutenberg, commit the plain-text file exactly as downloaded. Never remove its header or license. One exception: `what-social-classes-owe-to-each-other.txt` holds only Sumner's own 1883 text, because the Gutenberg file also contains a 1951 foreword. All Gutenberg wording was removed from it.
 - For scanned books, use the Internet Archive's text of the same edition and set `machineReadScan` to `true`. These files contain scanning errors, so don't show them to readers or copy quotes from them without checking the page image.
 - Don't store modern reprints, introductions or notes that may still be in copyright.
