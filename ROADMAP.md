@@ -59,8 +59,8 @@ _Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progres
 
 1. **Web prototype** (Expo, browser + Expo Go): card reader, bundled starter deck, catalog sync, Go Deeper sheets, sample Echo, theme.
 2. **Full v1 features:** live RSS Echo with safeguards, "Ask the guide" through the reader's own AI app, audio, quizzes, streaks, reminders.
-3. **Web test-launch** on GitHub Pages.
-   - After the freeze: try on real phones how ChatGPT, Claude and Gemini receive shared text. A link back into the museum can be added once the app has web links.
+3. **Web test-launch:** a test version is online at `https://museum.continuami.com` since 22 December 2026.
+   - After the freeze: try on real phones how ChatGPT, Claude and Gemini receive shared text. The message links back to its idea in the museum.
    - News matching: built 2026-12-22 (by meaning, on GitHub). Before release, re-read a week of matches and consider more calm feeds.
    - If the app is ever sold or shows ads: Project Gutenberg's licence then asks for a royalty or for its name and pages to be taken out of the texts. Check it first.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
@@ -72,6 +72,11 @@ _Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progres
 ## 4. Future features (after v1)
 
 - **Full books in the app** (G chose this first, 2026-12-22): built. Each idea opens the book at its passage. The three scanned works are not shown, only linked.
+- **A full AI guide inside the museum** (G agreed 2026-12-22; starts after the prototype freeze): a conversation in the app that also walks the visitor from room to room. The visitor signs in with their own AI account and their own plan pays. No pasted keys, nothing for G to pay. "Ask the guide" stays for everyone else. Built so that each company is one small add-on. As of 22 December 2026:
+  - ChatGPT, first: Plus and Pro plans [work in other apps](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites). [Open to open-source and local apps](https://developers.openai.com/siwc/token-sharing-open-source); others apply. To settle first, with a small trial: an open-source licence for the code or an application, whether phone and web apps count, and Europe.
+  - OpenRouter, second: any visitor can [connect an account](https://openrouter.ai/docs/guides/overview/auth/oauth) and pay from their own credit. It reaches many companies' models. To check: phones, and what the app stores say.
+  - Gemini: only a trial for Google AI Ultra and seven named coding apps, until 9 January 2027. Look again after that.
+  - Claude: "Sign in with Claude" only identifies the person; it doesn't lend their plan. Claude users have the museum plugin instead.
 - **Match my content:** user shares text/link (free, on-device matcher) or audio/video (needs AI; no way without keys chosen yet) → app suggests matching cards. Share-sheet entry ("Share to MyStash").
 - **Community cards:** in-app submission (form/email, no server) → Genni curates → `[GPT]` formats → ships in updates with `contributor` credit. Curated-only publishing avoids live-UGC moderation rules.
 - **Contests:** e.g. "Card of the Month"; official rules name the developer as sponsor (Apple guideline 5.3).
