@@ -49,7 +49,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
 | Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–131 done; next is #132–151 |
-| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 84 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
+| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 104 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
 ---
