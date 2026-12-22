@@ -10,22 +10,36 @@ export const STORY_OPENER = 'What does this idea help me see in this story?';
 /** Sends the reader's AI to look for a story itself. Offered only at the window, which grave ideas don't have. */
 export const NEWS_OPENER = 'Find a story in this week’s news that this idea helps explain';
 
-type Subject = { card: Card; book: Book; story?: Pick<Story, 'title' | 'source' | 'url' | 'sample'>; webUrl?: string };
+/** For visitors whose AI has the museum plugin, and so can look beyond this one idea. */
+const MUSEUM_OPENERS = ['Which ideas in the museum disagree with this one?', 'Plan a short museum visit that starts here', 'Where else in the museum does this idea turn up?'];
+export const MUSEUM_NEWS_OPENER = 'Pair three ideas from the museum with this week’s news';
+
+/** Ways to begin, by where the visitor is and whether their AI has the museum plugin. At the window, the first is already filled in. */
+export function openersFor({ atWindow, story, plugin }: { atWindow?: boolean; story?: boolean; plugin: boolean }): string[] {
+  if (!atWindow) return plugin ? MUSEUM_OPENERS : OPENERS;
+  return [...(story ? [STORY_OPENER] : []), NEWS_OPENER, ...(plugin ? [MUSEUM_NEWS_OPENER] : [])];
+}
+
+type Subject = { card: Card; book: Book; story?: Pick<Story, 'title' | 'source' | 'url' | 'sample'>; webUrl?: string; plugin?: boolean };
 
 /** Everything an AI app needs to answer, in one message the reader can also read and change. */
-export function messageFor(question: string, { card, book, story: inView, webUrl }: Subject): string {
-  const findStory = question.includes(NEWS_OPENER);
+export function messageFor(question: string, { card, book, story: inView, webUrl, plugin }: Subject): string {
+  const findStory = question.includes(NEWS_OPENER) || question.includes(MUSEUM_NEWS_OPENER);
   const story = findStory ? undefined : inView;
+  const link = webUrl?.startsWith('https://') && `${webUrl.replace(/[#/]*$/, '')}/#${hashFor({ name: 'Idea', params: { id: card.id, walk: 'book' } })}`;
   return [
     question.trim(),
     `I’m reading about an idea from ${book.title}, by ${book.author}.`,
     `The idea: ${card.headline}\n${card.insight}\n${card.takeaway}`,
     `The original words (${card.sourceCitation}): “${card.sourceQuote}”`,
-    webUrl?.startsWith('https://') && `This idea in the museum: ${webUrl.replace(/[#/]*$/, '')}/#${hashFor({ name: 'Idea', params: { id: card.id, walk: 'book' } })}`,
+    link && `This idea in the museum: ${link}`,
+    plugin
+      ? `Use the Museum of Human Ideas, which I’ve added to you as a plugin or connector. This idea’s ID there is ${card.id}. Link every idea and room you mention, with the links the museum gives you. If you can’t reach the museum, tell me, and don’t guess what it holds.`
+      : link && 'If you mention the museum, use only that link. Don’t guess others.',
     story && `${story.sample ? 'An invented news story' : 'A story in the news today'}: “${story.title}”${story.sample ? '' : ` (${story.source})`}${story.url ? `\n${story.url}` : ''}`,
     findStory &&
       'Search the web for a real story from the past seven days, from a trusted news source, and give its headline, source, date and link. Choose a calm subject such as science, work, technology, nature or the arts, not a death, a disaster, a war, a crime or party politics. If you can’t search the web, or nothing fits well, say so and don’t invent a story. Say where the comparison breaks down.',
-    `Please answer in plain, modern English, in about 120 words. ${findStory ? 'From the book, quote' : 'Quote'} only the words above, and say when you aren’t sure or when scholars disagree.${
+    `Please answer in plain, modern English, in about ${plugin ? 200 : 120} words. ${findStory ? 'From the book, quote' : 'Quote'} only the words above${plugin ? ' or quotations the museum gives you' : ''}, and say when you aren’t sure or when scholars disagree.${
       story ? ' You may only know the headline, so don’t guess at details, and say where the comparison breaks down.' : ''
     }`,
   ]
