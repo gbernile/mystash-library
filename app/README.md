@@ -51,13 +51,12 @@ top of the repository, copied in by the build. A change to that file alone doesn
 
 ### Testers' notes
 
-Limits: 60 notes a day from one address (counted in memory, never stored) and 2,000 a day in all.
-
-
 The note tab on every screen sends a tester's note to `/notes` (`hosting/worker.mjs`, `hosting/notes.mjs`). Notes are kept in a private
 Durable Object at Cloudflare, not in this repository, because the repository is public. Reading and deleting them takes a key; only its SHA-256
 fingerprint is in the code. To change the key, replace `KEY_SHA256`. When testing ends: read the notes, delete them, and set
 `"features": { "notes": false }` in `catalog.json`.
+
+Limits: 60 notes a day from one address (counted in memory, never stored) and 2,000 a day in all.
 
 To try it on a computer: `npm run web:host && npx wrangler@4 dev`.
 
