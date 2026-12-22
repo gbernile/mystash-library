@@ -3,10 +3,12 @@ import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
 import { Client, StreamableHTTPClientTransport } from '@modelcontextprotocol/client';
+import { createMcpHandler } from '@modelcontextprotocol/server';
 
 import { hashFor, placeFor } from '../../app/src/navigation/hash.ts';
 import { library } from '../src/generated/library.js';
 import { linksTo } from '../src/links.ts';
+import { museumServer } from '../src/museum.ts';
 import { search, shortlist, varied } from '../src/search.ts';
 import { rootsOf } from '../src/words.ts';
 import worker from '../src/worker.ts';
@@ -23,9 +25,9 @@ const env = {
 };
 const ask = (request: Request) => worker.fetch(request, env);
 
-async function connect() {
+async function connect(answer = ask) {
   const client = new Client({ name: 'test', version: '1' });
-  await client.connect(new StreamableHTTPClientTransport(new URL('https://plugin.test/mcp'), { fetch: (url, init) => ask(new Request(url, init)) }));
+  await client.connect(new StreamableHTTPClientTransport(new URL('https://plugin.test/mcp'), { fetch: (url, init) => answer(new Request(url, init)) }));
   return client;
 }
 
@@ -91,6 +93,26 @@ test('a reader’s AI can search, open an idea, plan a visit and see the rooms',
   const { answer: all } = await call(client, 'list_books', {});
   const listed = all.rooms.flatMap((room) => room.parts.flatMap((part: { books: string[] }) => part.books));
   assert.equal(listed.length, library.books.length);
+});
+
+test('answers link into the museum once it has a web address', async () => {
+  const at = (webUrl?: string) => {
+    const handler = createMcpHandler(() => museumServer({ library: { ...library, webUrl }, loadDeck: async () => [] }));
+    return connect((request) => handler.fetch(request));
+  };
+  const client = await at('https://museum.test');
+  assert.match(client.getInstructions()!, /museum_url/);
+  const { answer: visit } = await call(client, 'plan_visit', { theme: 'patience waiting' });
+  for (const stop of visit.shortlist) {
+    assert.equal(stop.museum_url, `https://museum.test/#idea-${stop.id}`);
+    assert.equal(stop.room_url, `https://museum.test/#room-${stop.room.toLowerCase()}`);
+  }
+  const { answer: all } = await call(client, 'list_books', {});
+  assert.ok(all.rooms.every((room) => room.museum_url.startsWith('https://museum.test/#room-')));
+
+  const without = await at(undefined);
+  assert.doesNotMatch(without.getInstructions()!, /museum_url/);
+  assert.ok((await call(without, 'search_ideas', { query: 'patience' })).answer.ideas.every((idea) => !idea.museum_url && !idea.room_url));
 });
 
 test('every idea in the index can be opened', async () => {
