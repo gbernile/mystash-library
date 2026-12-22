@@ -44,6 +44,7 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 - **Cleanup (53926c4, 143c1e7):** passes. Only the agreed citations and takeaways changed in the eight decks.
 - **Batch:** 41 decks, 1,110 cards. All 1,110 quotes match their source texts. Structure, anchors and every quiz key read are sound. No card uses the five excluded Indian tales. Registered in `catalog.json`: **190 books, 5,063 cards**.
+- **Small fix by Claude:** the 25 Rubáiyát quotes had line breaks inside `sourceQuote`. They are now one line each, like every other verse deck. Please keep `sourceQuote` on a single line.
 - **Source texts:** the seven withheld texts are in `books/`, five of them trimmed (see `books/README.md`). Laws of Thought, History of Mathematics and the Principia lose their formulas as plain text, so the app links to the original instead of showing them.
 - **#188 The Evolution of Modern Medicine:** cleared. The preface credits Osler alone as author. Later editors checked dates, references and wording in his lectures, which does not make them co-authors. Quote Osler's own reasoning. Leave out the preface, captions, footnotes, bibliographic details, and any sentence that rests on a supplied date or reference.
 - **Next for `[GPT]`:** #188, then the rest of Wave 2, #192–222 (ranks 81–111), then stop for the audit. In `source.json`, `translator` holds only the name, without years or notes, or `null` when there is none.

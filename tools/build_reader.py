@@ -110,7 +110,7 @@ def the_prophet(lines, start, end):
 
 def gutenberg(lines):
     start = next((i + 1 for i, l in enumerate(lines) if l.startswith('*** START OF')), 0)
-    end = next((i for i, l in enumerate(lines) if l.startswith('*** END OF')), len(lines))
+    end = next((i for i, l in enumerate(lines) if l.lstrip().startswith('*** END OF')), len(lines))
     blocks = blocks_of(lines, start, end)
     early = start + (end - start) // 12
     listed = {}
