@@ -20,6 +20,7 @@ const short = z.object({
   author: z.string(),
   room: z.string(),
   museum_url: z.string().optional().describe('Opens this idea in the museum'),
+  room_url: z.string().optional().describe('Opens the room this idea hangs in'),
 });
 
 const problem = (text: string): ToolErrorResult => ({ isError: true, content: [{ type: 'text' as const, text }] });
@@ -39,12 +40,13 @@ export function museumServer({ library, loadDeck }: Museum): McpServer {
     author: book.author,
     room: book.room,
     museum_url: links.idea(idea.id),
+    room_url: links.room(book.room),
   });
 
   const server = new McpServer(
     { name: 'museum-of-human-ideas', title: 'Museum of Human Ideas', version: '1.0.0' },
     {
-      instructions: `The Museum of Human Ideas holds ${count}, all in the public domain, arranged in rooms: ${roomNames.join(', ')}. Each idea has a short explanation, something to try, and a word-for-word quotation with its source. The explanations are the museum’s own; only the quotation is the author’s words.`,
+      instructions: `The Museum of Human Ideas holds ${count}, all in the public domain, arranged in rooms: ${roomNames.join(', ')}. Each idea has a short explanation, something to try, and a word-for-word quotation with its source. The explanations are the museum’s own; only the quotation is the author’s words.${library.webUrl ? ' Results carry links into the museum: museum_url opens the idea or room itself, and room_url the room an idea hangs in. Readers like to go and look, so link each idea and room you mention.' : ''}`,
     },
   );
 

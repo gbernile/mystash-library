@@ -9,6 +9,7 @@ npm run typecheck
 npm test
 npm run snapshot       # refresh the library copy that ships inside the app
 npm run web:preview    # self-contained web build in dist/
+npm run web:host       # the same, with the settings for its public address
 ```
 
 ## Where things live
@@ -34,6 +35,12 @@ npm run web:preview    # self-contained web build in dist/
 - `neverMatch`: more word beginnings that keep a story out of the window
 
 Set `EXPO_PUBLIC_LIBRARY_BASE` to read the library from somewhere other than the `main` branch.
+
+## The public web version
+
+Cloudflare builds and hosts it for free, from `main`, as the project `museum-web` (`wrangler.jsonc`). Root directory: `app`. Build command:
+`npm run web:host`. Deploy command: `npx wrangler@4 deploy`. Watch paths: `app/*`, `art/*`, `books/*`, `decks/*`, `catalog.json`.
+While it is a test version, `hosting/_headers` keeps it out of search engines.
 
 ## Pictures
 

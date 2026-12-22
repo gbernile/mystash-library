@@ -48,7 +48,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test 'tests/*.test.ts'",
     "snapshot": "node scripts/snapshot.mjs",
-    "web:preview": "node scripts/web-preview.mjs"
+    "web:preview": "node scripts/web-preview.mjs",
+    "web:host": "npm run web:preview && node -e \"fs.copyFileSync('hosting/_headers', 'dist/_headers')\""
   },
   "private": true
 }
