@@ -20,6 +20,8 @@ export const DEFAULT_FEATURES = {
   guide: true,
   /** Whole books, opened from their ideas. */
   fullText: true,
+  /** The lecture hall: one TED or YouTube talk for each book. */
+  hall: true,
   /** The testers' note tab. Switch it off at launch. */
   notes: true,
 };

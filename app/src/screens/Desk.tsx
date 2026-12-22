@@ -146,7 +146,7 @@ const ABOUT = [
   ],
   ['The audio guide', 'Reads any idea aloud. Choose “Hands-free” to hear one after another.'],
   ['The AI guide', 'Takes your question to the AI app you already use, together with the idea and its original words. Ask on any idea, or at the reception. The museum never sees that conversation. Add the free museum plugin to your AI, and it can look through every room and link you to what it finds. The plugin sees only what your AI searches for, and stores nothing. What an AI says can be wrong.'],
-  ['The lecture hall', 'Talks by living speakers on the ideas you’ve read.'],
+  ['The lecture hall', 'One talk for each book, chosen by the museum from TED, TED-Ed, After Skool, universities and other museums. It plays in their own player, and only when you press play.'],
   ['Become a museum contributor', 'Send in an idea of your own. The best are hung, with your name on the label.'],
 ] as const;
 

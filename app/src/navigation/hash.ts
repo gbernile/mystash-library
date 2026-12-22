@@ -6,6 +6,7 @@ const slug = (room: string) => room.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 const PLAIN = {
   plan: 'Plan',
+  hall: 'Hall',
   collection: 'Collection',
   reception: 'Reception',
   topics: 'Topics',
@@ -40,6 +41,10 @@ export function hashFor(place: { name: string; params?: unknown }): string {
       return `contents-${p.bookId}`;
     case 'Edition':
       return `edition-${p.bookId}`;
+    case 'HallTopic':
+      return `hall-${slug(p.room ?? '')}`;
+    case 'Talk':
+      return `talk-${p.bookId}`;
     case 'Window':
       return `window-${p.id}`;
     default:
@@ -56,6 +61,8 @@ export function placeFor(hash: string, rooms: string[]): Place {
   const room = rooms.find((r) => slug(r) === rest);
   if (kind === 'room' && room) return { name: 'Room', params: { room } };
   if (kind === 'works' && room) return { name: 'Works', params: { room } };
+  if (kind === 'hall' && room) return { name: 'HallTopic', params: { room } };
+  if (kind === 'talk') return { name: 'Talk', params: { bookId: rest } };
   if (kind === 'ideas') return { name: 'Ideas', params: { bookId: rest } };
   if (kind === 'idea') return { name: 'Idea', params: { id: rest, walk: 'book' } };
   // Addresses from before December 2026

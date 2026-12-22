@@ -1,18 +1,21 @@
 import { LIBRARY_BASE } from '../config';
 import bundledArt from './bundled/art.json';
 import bundledCatalog from './bundled/catalog.json';
+import bundledTalks from './bundled/talks.json';
 import { builtInDeck, builtInPainting } from './builtIn';
 import { readCached, writeCached } from './deviceCache';
 import { isVersion } from './isVersion';
 import { inSections } from './sections';
+import { talksIn, type Talk } from './talks';
 import { typeset } from './typography';
 import type { ArtManifest, Book, Card, Catalog } from './types';
 
-export type Shelf = { catalog: Catalog; art: ArtManifest };
+export type Shelf = { catalog: Catalog; art: ArtManifest; talks: Map<string, Talk> };
 
 export const bundledShelf: Shelf = {
   catalog: bundledCatalog as Catalog,
   art: bundledArt as unknown as ArtManifest,
+  talks: talksIn(bundledTalks),
 };
 
 const builtInVersions = new Map(bundledShelf.catalog.books.map((b) => [b.id, b.deckVersion]));
@@ -28,12 +31,23 @@ async function download(url: string, options?: RequestInit): Promise<string> {
 
 const isCatalog = (x: Catalog) => Array.isArray(x?.books) && x.books.every((b) => b.id && b.deckUrl && b.category);
 
-function parseShelf(catalogText: string | null, artText: string | null): Shelf | null {
+/** The hall can do with the talks the app came with, so a list that is missing or damaged holds nothing else up. */
+function parseTalks(text: string | null) {
+  try {
+    const talks = talksIn(text && JSON.parse(text));
+    if (talks.size) return talks;
+  } catch {
+    // Fall through
+  }
+  return bundledShelf.talks;
+}
+
+function parseShelf(catalogText: string | null, artText: string | null, talksText: string | null): Shelf | null {
   try {
     if (!catalogText || !artText) return null;
     const catalog = JSON.parse(catalogText) as Catalog;
     const art = JSON.parse(artText) as ArtManifest;
-    return isCatalog(catalog) && art.works ? { catalog, art } : null;
+    return isCatalog(catalog) && art.works ? { catalog, art, talks: parseTalks(talksText) } : null;
   } catch {
     return null;
   }
@@ -41,29 +55,32 @@ function parseShelf(catalogText: string | null, artText: string | null): Shelf |
 
 /** The newest copy saved on this device, unless an update of the app brought a newer one. */
 export async function savedShelf(): Promise<Shelf | null> {
-  const [catalog, art] = await Promise.all([readCached('catalog.json'), readCached('art.json')]);
-  const shelf = parseShelf(catalog, art);
+  const [catalog, art, talks] = await Promise.all([readCached('catalog.json'), readCached('art.json'), readCached('talks.json')]);
+  const shelf = parseShelf(catalog, art, talks);
   return shelf && shelf.catalog.updatedAt >= bundledShelf.catalog.updatedAt ? shelf : null;
 }
 
 export async function latestShelf(): Promise<Shelf | null> {
-  const [catalog, art] = await Promise.all([
+  const [catalog, art, talks] = await Promise.all([
     download(`${LIBRARY_BASE}/catalog.json`, FRESH),
     download(`${LIBRARY_BASE}/art/art.json`, FRESH),
+    download(`${LIBRARY_BASE}/talks.json`, FRESH).catch(() => null),
   ]);
-  const shelf = parseShelf(catalog, art);
+  const shelf = parseShelf(catalog, art, talks);
   if (shelf) {
     writeCached('catalog.json', catalog);
     writeCached('art.json', art);
+    if (talks) writeCached('talks.json', talks);
   }
   return shelf;
 }
 
-export function toBooks({ catalog, art }: Shelf): Book[] {
+export function toBooks({ catalog, art, talks }: Shelf): Book[] {
   return inSections(catalog).map((book) => ({
     ...book,
     shortTitle: (book.title.split(/[:;(]/)[0] ?? book.title).trim(),
     art: art.works[book.id],
+    talk: talks.get(book.id),
   }));
 }
 

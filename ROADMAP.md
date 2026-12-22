@@ -94,6 +94,7 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
   - OpenRouter, second: any visitor can [connect an account](https://openrouter.ai/docs/guides/overview/auth/oauth) and pay from their own credit. It reaches many companies' models. To check: phones, and what the app stores say.
   - Gemini: only a trial for Google AI Ultra and seven named coding apps, until 9 January 2027. Look again after that.
   - Claude: "Sign in with Claude" only identifies the person; it doesn't lend their plan. Claude users have the museum plugin instead.
+- **Lecture hall (built before the freeze, 2026-12-22):** one TED or YouTube talk for each book, 333 at launch, never the same talk twice (`talks.json`; rules in `app/README.md`). Each new batch of books needs its talks before it is registered.
 - **Match my content:** user shares text/link (free, on-device matcher) or audio/video (needs AI; no way without keys chosen yet) → app suggests matching cards. Share-sheet entry ("Share to MyStash").
 - **Community cards:** in-app submission (form/email, no server) → Genni curates → `[GPT]` formats → ships in updates with `contributor` credit. Curated-only publishing avoids live-UGC moderation rules.
 - **Contests:** e.g. "Card of the Month"; official rules name the developer as sponsor (Apple guideline 5.3).

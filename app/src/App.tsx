@@ -21,6 +21,7 @@ import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
 import { GuideScreen } from './screens/GuideScreen';
+import { HallScreen, HallTopicScreen, TalkScreen } from './screens/HallScreens';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
 import { ListenScreen } from './screens/ListenScreen';
@@ -98,6 +99,13 @@ function Museum() {
         <Stack.Screen name="Contents" component={ContentsScreen} />
         <Stack.Screen name="Edition" component={EditionScreen} />
         <Stack.Screen name="Window" component={WindowScreen} />
+        {features.hall && (
+          <>
+            <Stack.Screen name="Hall" component={HallScreen} />
+            <Stack.Screen name="HallTopic" component={HallTopicScreen} />
+            <Stack.Screen name="Talk" component={TalkScreen} />
+          </>
+        )}
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
         {features.guide && <Stack.Screen name="Guide" component={GuideScreen} />}

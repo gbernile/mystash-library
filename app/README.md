@@ -7,7 +7,7 @@ npm install
 npm start              # scan the code with Expo Go, or press w for the browser
 npm run typecheck
 npm test
-npm run snapshot       # after any change to catalog.json, decks/ or art/: refresh deck versions and the catalogue inside the app
+npm run snapshot       # after any change to catalog.json, talks.json, decks/ or art/: refresh deck versions and the catalogue inside the app
 npm run web:preview    # web build in dist/, with one file per book
 npm run web:host       # the same, with the settings for its public address
 ```
@@ -69,3 +69,16 @@ are provisional.
 ## Not tried on a phone yet
 
 Reminders, vibration, the audio guide's voice, live news and the AI guide with a real key.
+
+## Lecture hall
+
+`talks.json` in the repo root names one talk for each registered book: a TED talk (`ted`, the last part of its address) or a YouTube
+video (`youtube`, its 11 characters), the number of the idea it is closest to (`idea`) and one line in the museum's own words (`why`).
+The app plays it in TED's or YouTube's own player (`components/Player.web.tsx`), and loads nothing from them until the visitor presses play.
+
+- Every registered book needs a talk, and no talk is used twice. `tools/check_library.py` checks both.
+- Before adding a YouTube video, check that it may be embedded: `https://www.youtube.com/oembed?format=json&url=<its address>` must answer.
+- YouTube's rules: nothing may cover the player, and it must be at least 200 points high and wide. TED's: use its own player, with credit and a link.
+- The players' two hosts are allowed by `frame-src` in `hosting/_headers`.
+- On phones the talk opens at TED or YouTube for now (`components/Player.tsx`). A player inside the app needs `react-native-webview`, to be added with the phone build.
+- To take a talk down, replace it. To close the hall, set `features.hall` to false in `catalog.json`.

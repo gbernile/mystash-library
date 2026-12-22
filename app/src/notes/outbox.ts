@@ -63,6 +63,8 @@ const NAMES: Record<string, string> = {
   Read: 'Reading the book',
   Contents: 'Book’s chapters',
   Edition: 'About this edition',
+  Hall: 'Lecture hall',
+  HallTopic: 'Lecture hall',
   Collection: 'Kept ideas',
   Desk: 'Settings',
   Guide: 'AI guide',

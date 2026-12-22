@@ -1,3 +1,5 @@
+import type { Talk } from './talks';
+
 export type Quiz = { question: string; options: string[]; answerIndex: number };
 
 /** Schema v3 card. Unknown extra fields are allowed and ignored. */
@@ -63,4 +65,4 @@ export type Artwork = {
 
 export type ArtManifest = { schemaVersion: number; works: Record<string, Artwork> };
 
-export type Book = CatalogBook & { shortTitle: string; art?: Artwork };
+export type Book = CatalogBook & { shortTitle: string; art?: Artwork; talk?: Talk };

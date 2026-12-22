@@ -1,4 +1,4 @@
-"""Checks that catalog.json, decks/, art/ and books/reader/ fit together, before a change reaches readers.
+"""Checks that catalog.json, talks.json, decks/, art/ and books/reader/ fit together, before a change reaches readers.
 The website, the phone apps and the plugin all read these files from `main`, so a mistake here is public at once.
 
 Run: python3 tools/check_library.py          (exits with 1 when something is wrong)
@@ -100,6 +100,34 @@ def check_reader(book, deck_ids):
         notes.append(f"{book['id']}: {len(missing)} ideas have no passage in the book")
 
 
+def check_talks(books):
+    """The lecture hall: one talk for every book, and never the same talk twice."""
+    talks = read('talks.json').get('talks', {})
+    counts = {book.get('id'): book.get('cardCount') for book in books}
+    seen = {}
+    for bid in counts:
+        if bid not in talks:
+            problems.append(f'{bid}: has no talk in talks.json (one for each book)')
+    for bid, talk in talks.items():
+        wrong = lambda what: problems.append(f'talks.json, {bid}: {what}')
+        if bid not in counts:
+            wrong('no such book in catalog.json')
+            continue
+        ted, youtube = talk.get('ted'), talk.get('youtube')
+        if bool(ted) == bool(youtube) or not re.fullmatch(r'[a-z0-9_]+' if ted else r'[\w-]{11}', ted or youtube or ''):
+            wrong('needs either the name of a TED talk or the 11 characters of a YouTube video')
+        where = seen.setdefault(ted or youtube, bid)
+        if where != bid:
+            wrong(f'is the same talk as for {where}')
+        for key in ('title', 'channel', 'why'):
+            text = talk.get(key)
+            if not isinstance(text, str) or not text.strip() or text != text.strip() or STRAY.search(text) or '"' in text or "'" in text:
+                wrong(f'{key} is missing, or has stray spaces, markup or straight quotation marks')
+        if type(talk.get('idea')) is not int or not 1 <= talk['idea'] <= (counts[bid] or 0):
+            wrong('idea should be the number of one of the book\'s ideas')
+    return len(talks)
+
+
 def house_style(decks):
     """How far the registered ideas are from the house style in ROADMAP.md. A count to watch, never a failure."""
     OWN = ('headline', 'insight', 'takeaway', 'deepDive', 'bridgePrompt')
@@ -199,12 +227,13 @@ def main():
         except ValueError as error:
             problems.append(f'decks/{name}: is not valid JSON ({error})')
 
+    talks = check_talks(books)
     for note in notes:
         print('Note:', note)
     print(house_style(decks))
     for problem in problems:
         print('PROBLEM:', problem)
-    print(f'{len(seen_books)} books and {len(seen_cards)} ideas checked, {waiting} decks waiting to be registered: {len(problems)} problems, {len(notes)} notes')
+    print(f'{len(seen_books)} books and {len(seen_cards)} ideas checked, {talks} talks, {waiting} decks waiting to be registered: {len(problems)} problems, {len(notes)} notes')
     sys.exit(1 if problems else 0)
 
 

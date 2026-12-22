@@ -5,6 +5,7 @@ import { test } from 'node:test';
 
 import { bestVoice, partsOf, placeOf, scriptFor, sentences } from '../src/audio/script.ts';
 import { nextSpeed, rateFor } from '../src/audio/speed.ts';
+import { ideaOf, pageOfTalk, playerOf, talksIn } from '../src/content/talks.ts';
 import { inSections } from '../src/content/sections.ts';
 import { isSensitive, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
@@ -435,4 +436,21 @@ test('one sender can’t use up everybody’s notes, and addresses aren’t kept
   assert.ok(most.sender < most.all / 10);
   assert.equal(sender, '1.2.3.4');
   assert.ok(!JSON.stringify(notes).includes('1.2.3.4'));
+});
+
+test('a talk needs a plain name at TED or YouTube, and says which idea it goes with', () => {
+  const talk = { title: 'A', channel: 'TED', why: 'Because.', idea: 7 };
+  const talks = talksIn({ talks: { a: { ...talk, ted: 'someone_a_talk' }, b: { ...talk, youtube: 'abc-DEF_123' }, c: talk, d: { ...talk, ted: '../x' }, e: { ...talk, youtube: 'abc"onload' }, f: null } });
+  assert.deepEqual([...talks.keys()], ['a', 'b']);
+  assert.equal(playerOf(talks.get('a')!), 'https://embed.ted.com/talks/someone_a_talk');
+  assert.match(playerOf(talks.get('b')!), /^https:\/\/www\.youtube-nocookie\.com\/embed\/abc-DEF_123\?/);
+  assert.equal(pageOfTalk(talks.get('b')!), 'https://www.youtube.com/watch?v=abc-DEF_123');
+  assert.equal(ideaOf('the-prince', talks.get('a')!), 'the-prince-007');
+  for (const damaged of [null, [], {}, { talks: 3 }, 'x']) assert.equal(talksIn(damaged).size, 0);
+});
+
+test('the lecture hall and its talks have addresses of their own', () => {
+  const rooms = ['Philosophy'];
+  for (const hash of ['hall', 'hall-philosophy', 'talk-the-prince']) assert.equal(hashFor(placeFor(hash, rooms)), hash);
+  assert.equal(placeFor('hall-nowhere', rooms).name, 'Entrance');
 });

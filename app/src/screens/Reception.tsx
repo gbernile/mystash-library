@@ -124,17 +124,23 @@ export function ReceptionScreen() {
               <Text style={styles.hand}>{read.length === 1 ? 'idea read' : 'ideas read'}</Text>
             </View>
           </Pressable>
-          <Pressable accessibilityRole="button" accessibilityLabel="Open the visitors’ book" onPress={() => nav.navigate('Book')} style={[features.guide ? place(0.18, 1.6725, 0.645, 0.25) : place(0.18, 1.595, 0.645, 0.335), styles.panel]}>
+          <Pressable accessibilityRole="button" accessibilityLabel="Open the visitors’ book" onPress={() => nav.navigate('Book')} style={[features.guide || features.hall ? place(0.18, 1.6725, 0.645, 0.25) : place(0.18, 1.595, 0.645, 0.335), styles.panel]}>
             <View style={styles.panelHead}>
-              <Text style={styles.panelTitle}>Visitors’ book</Text>
+              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Visitors’ book</Text>
               <Icon name="next" size={20} />
             </View>
             <Week tone="wood" />
           </Pressable>
           {features.guide && (
-            <Pressable accessibilityRole="button" accessibilityLabel="AI guide: ask a question" onPress={() => nav.navigate('Guide')} style={[place(0.18, 1.5575, 0.645, 0.115), styles.guide]}>
-              <Text style={styles.panelTitle}>AI guide</Text>
+            <Pressable accessibilityRole="button" accessibilityLabel="AI guide: ask a question" onPress={() => nav.navigate('Guide')} style={[place(0.18, 1.5575, features.hall ? 0.27 : 0.645, 0.115), styles.guide]}>
+              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>AI guide</Text>
               <Icon name="next" size={20} />
+            </Pressable>
+          )}
+          {features.hall && (
+            <Pressable accessibilityRole="button" accessibilityLabel="Lecture hall: tonight’s talks" onPress={() => nav.navigate('Hall')} style={[features.guide ? place(0.49, 1.5575, 0.335, 0.115) : place(0.18, 1.5575, 0.645, 0.115), styles.guide]}>
+              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Lecture hall</Text>
+              <Icon name="next" size={Math.min(20, width * 0.05)} />
             </Pressable>
           )}
           <Pressable accessibilityLabel="Bell: ask the AI guide" onPress={() => nav.navigate(features.guide ? 'Guide' : 'Desk')} style={place(0.09, 1.31, 0.13, 0.13)} />
@@ -153,10 +159,10 @@ export function ReceptionScreen() {
       >
         {stuck && <Small style={styles.stuck}>Today’s ideas need a connection. Try again when you’re online.</Small>}
         <View style={styles.links}>
-          <Go quiet label="Floor plan" style={styles.link} onPress={() => nav.navigate('Plan')} />
-          <Go quiet label="Audio guide" style={styles.link} onPress={listen} />
-          <Go quiet label="Collection" style={styles.link} onPress={() => nav.navigate('Collection')} />
-          <Go quiet label="Settings" style={styles.link} onPress={() => nav.navigate('Desk')} />
+          <Go quiet label="Floor plan" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Plan')} />
+          <Go quiet label="Audio guide" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={listen} />
+          <Go quiet label="Collection" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Collection')} />
+          <Go quiet label="Settings" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Desk')} />
         </View>
       </LinearGradient>
     </Stage>
@@ -174,6 +180,5 @@ const styles = StyleSheet.create({
   panelTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 32, color: colors.ivory },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 34, paddingHorizontal: 20 },
   links: { flexDirection: 'row', justifyContent: 'space-between' },
-  link: { fontSize: 15 },
   stuck: { textAlign: 'center', marginBottom: 4 },
 });

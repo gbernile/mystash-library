@@ -66,6 +66,7 @@ const compact = (file) => JSON.stringify(JSON.parse(readFileSync(file, 'utf8')))
 const library = join(dist, 'library');
 mkdirSync(library);
 cpSync(join(root, 'catalog.json'), join(library, 'catalog.json'));
+cpSync(join(root, 'talks.json'), join(library, 'talks.json'));
 mkdirSync(join(library, 'decks'));
 for (const { id } of books) writeFileSync(join(library, 'decks', `${id}.json`), compact(join(root, 'decks', `${id}.json`)));
 cpSync(join(root, 'art'), join(library, 'art'), { recursive: true });

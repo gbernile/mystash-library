@@ -18,6 +18,9 @@ export type Routes = {
   Contents: { bookId: string };
   Edition: { bookId: string };
   Window: { id: string };
+  Hall: undefined;
+  HallTopic: { room: string };
+  Talk: { bookId: string };
   Collection: undefined;
   Desk: undefined;
   Guide: undefined;
