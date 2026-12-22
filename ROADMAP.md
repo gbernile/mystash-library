@@ -9,7 +9,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 ## 1. Approved decisions
 
 ### Content & schema
-- **Schema v3** on every card: `id, book, author, category, headline, insight, takeaway, sourceQuote, sourceCitation, sourceUrl, deepDive, keywords, bridgePrompt, echoEnabled, quiz`. Catalog entries carry `bookUrl`. History books also carry `section`: `The great histories` or `Lives` (order set in the catalog's `sections`). `catalog.json` uses `schemaVersion: 3`.
+- **Schema v3** on every card: `id, book, author, category, headline, insight, takeaway, sourceQuote, sourceCitation, sourceUrl, deepDive, keywords, bridgePrompt, echoEnabled, quiz`. Catalog entries carry `bookUrl`. Every catalog entry also carries `section`: the named part of its room, one of those listed for its category in the catalog's top-level `sections` (approved 2026-12-22). `catalog.json` uses `schemaVersion: 3`.
 - **Verbatim quotes only**, copied from the named public-domain translation (Standard Ebooks preferred, otherwise Project Gutenberg). Keep Gutenberg credit/license wording wherever Gutenberg files are used.
 - **Source texts:** every deck's source text is stored in `books/` with its source and license (rules in `books/README.md`). New decks and their texts are committed together.
 - **Headlines:** 3–8 words (10 at most), sentence case, plain and concrete, one clear idea that makes someone want to tap. True to the card, neutral on politics and religion, no clickbait, no final full stop, no duplicates across the library.

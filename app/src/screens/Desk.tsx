@@ -177,13 +177,15 @@ function TourQuestion({ id }: { id: string }) {
   ) : null;
 }
 
+/** After the third work: one question on each, before the farewell. */
 export function QuizScreen() {
   const nav = useNav();
-  const { tour } = useProgress();
+  const { tour, quizzes } = useProgress();
+  const answered = tour?.ids.some((id) => id in quizzes);
   return (
     <DimPage title="What stayed with you?">
       {tour?.ids.map((id) => <TourQuestion key={id} id={id} />)}
-      <Go quiet label="Sign the visitors’ book" onPress={() => nav.navigate('Book')} />
+      <Go label={answered ? 'Finish for today' : 'Skip the quiz'} onPress={() => nav.navigate('Closing')} />
     </DimPage>
   );
 }

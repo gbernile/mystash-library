@@ -56,7 +56,7 @@ export function IdeaScreen({ route }: StaticScreenProps<Routes['Idea']>) {
   const go = (step: number) => {
     const next = ids[at + step];
     if (next) nav.setParams({ id: next });
-    else if (step > 0 && walk === 'today') nav.navigate('Closing');
+    else if (step > 0 && walk === 'today') nav.navigate('Quiz');
   };
   return <Reader key={id} card={card} book={book} walk={walk} at={at} count={ids.length} go={go} />;
 }
