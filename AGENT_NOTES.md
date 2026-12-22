@@ -40,6 +40,172 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 2 batch 2, overall #132–151: 18 decks, 464 cards; two editions skipped`
+
+- **Instruction received:** Genni authorized Claude’s #112–131 fixes in one commit (only named fields), then Wave 2 v2 ranks 21–40 / overall #132–151, using approved editions and scopes, exact naturally ending quotations, active takeaways, nuanced Echo, balanced plausible quizzes, separate per-deck/source commits to main, and one combined handoff. Do not edit catalog.json, ROADMAP.md, or PR 6; stop for Claude’s audit. Skip unmatched editions without substitution.
+
+- **Status:** 18 separately committed new decks; **464 schema-v3 cards; Echo 162 on/302 off**. Two approved entries skipped under the strict edition rule. 464/464 independent exact-search quote checks against the downloaded source and HTML (only permitted whitespace, typographic dash normalization and editorial/page/footnote-marker removal; for #149 the HTML uses straight apostrophes, while the deck preserves exact downloaded-text apostrophes); 362 section/page anchors, 102 full-text web-page links for editions lacking usable section anchors. SHA-256 metadata checked against source bytes; remote Git blob hashes checked against the local bytes. City of God has two separately preserved volumes. Mencius deck-only; other completed books have their source bundles unless listed below.
+- **Lead validation:** Every deck is lead-reviewed, with exact-text and schema checks for every card, sequential unique IDs, all 15 fields, consistent plain author/title/category, headline and takeaway, safe keywords, explicit Echo, neutral bridge and semantic quiz keys with three distinct plausible options and balanced positions. Compared headlines/IDs against all existing decks; used similarity screening and editorial review to reduce overlapping ideas. Reviewed full deep dives selectively, including sensitive/complex passages; not claiming that every deepDive was independently fact-checked sentence by sentence. Parallel subagents drafted one deck per assignment, and lead authored Spinoza, Tagore, Kant’s Fundamental Principles, and James; subagent drafts were checked and refined before commit.
+- **Quiz QA correction:** During lead review I identified an answer-ordering defect: 17 Critique of Pure Reason and 18 Zarathustra quiz option lists needed their correct answers moved to the declared index (fixed before their commits). The same defect was missed initially in 16 Mencius cards and corrected in a dedicated follow-up commit, [930f1ae](https://github.com/gbernile/mystash-library/commit/930f1ae14131d90d3fee9804cb4caa8f0564d85c), swapping only quiz options and retaining balanced answerIndex values. Verified all 25 final Mencius keys and the corrected remote blob.
+- **Editorial safeguards:** Religious traditions framed descriptively, not endorsed or criticized. The Iliad has all Echo off. Avoided operational war guidance, prejudicial advice, and tragedy/health-related keywords. Nietzsche’s historical racial, gender, and hierarchy assumptions are expressly contextualized or excluded; not offered as advice. Epictetus selections checked against Enchiridion; Nietzsche, Kant, James and Bacon checked against related existing decks. Mencius quotations confined to the Mencius section; City of God Dods material only; Gitanjali quotes only Tagore’s songs.
+- **Catalog status:** Claude’s PR 6 registration and concurrent app edits were preserved; no GPT changes to catalog.json, ROADMAP.md, app, or other existing deck fields beyond the authorized Part 1 fix. On registration, 131 + 18 = **149 books**, and 3,489 + 464 = **3,953 cards**. Claude owns registration.
+
+#### Part 1 — authorized fixes (one commit)
+
+[44fac80](https://github.com/gbernile/mystash-library/commit/44fac808fbebdc91b9e2590894d7ab0e1a95eec4) — 17 pre-existing decks, only the authorized fields changed.
+
+- **sourceQuote (31 dangling punctuation marks dropped without changing the source words):**
+  - `art-of-writing-010`, `art-of-writing-024`, `art-of-writing-026`.
+  - `physics-and-politics-005`, `physics-and-politics-012`.
+  - `conquest-of-bread-002`, `conquest-of-bread-003`, `conquest-of-bread-014`, `conquest-of-bread-025`.
+  - `history-standard-oil-011`, `history-standard-oil-020`, `history-standard-oil-022`.
+  - `harmonies-political-economy-005`, `harmonies-political-economy-026`, `harmonies-political-economy-027`.
+  - `woman-and-labour-013`, `woman-and-labour-014`, `woman-and-labour-019`.
+  - `economy-machinery-manufactures-002`, `economy-machinery-manufactures-005`.
+  - `quran-rodwell-003`, `quran-rodwell-007`, `quran-rodwell-016`.
+  - `illusions-009`.
+  - `chemical-history-candle-020`.
+  - `dhammapada-012`.
+  - `interesting-narrative-equiano-011`, `interesting-narrative-equiano-019`, `interesting-narrative-equiano-020`, `interesting-narrative-equiano-022`.
+  - `humbugs-of-the-world-022`.
+- **echoEnabled (73 practical neutral cards changed false → true):**
+  - `conquest-of-bread-003`, `conquest-of-bread-004`, `conquest-of-bread-007`, `conquest-of-bread-014`, `conquest-of-bread-015`, `conquest-of-bread-016`, `conquest-of-bread-017`, `conquest-of-bread-019`, `conquest-of-bread-024`, `conquest-of-bread-025`, `conquest-of-bread-028`, `conquest-of-bread-030`.
+  - `harmonies-political-economy-002`, `harmonies-political-economy-004`, `harmonies-political-economy-005`, `harmonies-political-economy-006`, `harmonies-political-economy-008`, `harmonies-political-economy-010`, `harmonies-political-economy-011`, `harmonies-political-economy-012`, `harmonies-political-economy-013`, `harmonies-political-economy-018`, `harmonies-political-economy-019`, `harmonies-political-economy-020`, `harmonies-political-economy-021`, `harmonies-political-economy-027`.
+  - `woman-and-labour-005`, `woman-and-labour-015`, `woman-and-labour-019`, `woman-and-labour-024`.
+  - `economy-machinery-manufactures-001`, `economy-machinery-manufactures-002`, `economy-machinery-manufactures-003`, `economy-machinery-manufactures-004`, `economy-machinery-manufactures-005`, `economy-machinery-manufactures-006`, `economy-machinery-manufactures-007`, `economy-machinery-manufactures-008`, `economy-machinery-manufactures-009`, `economy-machinery-manufactures-010`, `economy-machinery-manufactures-011`, `economy-machinery-manufactures-012`, `economy-machinery-manufactures-013`, `economy-machinery-manufactures-014`, `economy-machinery-manufactures-015`, `economy-machinery-manufactures-016`, `economy-machinery-manufactures-017`, `economy-machinery-manufactures-018`, `economy-machinery-manufactures-019`, `economy-machinery-manufactures-020`, `economy-machinery-manufactures-021`, `economy-machinery-manufactures-022`, `economy-machinery-manufactures-023`, `economy-machinery-manufactures-024`, `economy-machinery-manufactures-025`.
+  - `thrift-smiles-001`, `thrift-smiles-002`, `thrift-smiles-005`, `thrift-smiles-006`, `thrift-smiles-007`, `thrift-smiles-008`, `thrift-smiles-009`, `thrift-smiles-010`, `thrift-smiles-012`, `thrift-smiles-013`, `thrift-smiles-014`, `thrift-smiles-015`, `thrift-smiles-017`, `thrift-smiles-018`, `thrift-smiles-020`, `thrift-smiles-021`, `thrift-smiles-022`, `thrift-smiles-024`.
+- **takeaway (110 actionable/notice/ask replacements, neutral on scripture):**
+  - `king-james-bible-001`, `king-james-bible-002`, `king-james-bible-003`, `king-james-bible-004`, `king-james-bible-005`, `king-james-bible-006`, `king-james-bible-007`, `king-james-bible-008`, `king-james-bible-009`, `king-james-bible-010`, `king-james-bible-011`, `king-james-bible-012`, `king-james-bible-013`, `king-james-bible-014`, `king-james-bible-015`, `king-james-bible-016`, `king-james-bible-017`, `king-james-bible-018`, `king-james-bible-019`, `king-james-bible-020`, `king-james-bible-021`, `king-james-bible-022`, `king-james-bible-023`, `king-james-bible-024`, `king-james-bible-025`.
+  - `quran-rodwell-001`, `quran-rodwell-002`, `quran-rodwell-003`, `quran-rodwell-004`, `quran-rodwell-005`, `quran-rodwell-006`, `quran-rodwell-007`, `quran-rodwell-008`, `quran-rodwell-009`, `quran-rodwell-010`, `quran-rodwell-011`, `quran-rodwell-012`, `quran-rodwell-013`, `quran-rodwell-014`, `quran-rodwell-015`, `quran-rodwell-016`, `quran-rodwell-017`, `quran-rodwell-018`, `quran-rodwell-019`, `quran-rodwell-020`, `quran-rodwell-021`, `quran-rodwell-022`, `quran-rodwell-023`, `quran-rodwell-024`, `quran-rodwell-025`.
+  - `upanishads-paramananda-001`, `upanishads-paramananda-002`, `upanishads-paramananda-003`, `upanishads-paramananda-004`, `upanishads-paramananda-005`, `upanishads-paramananda-006`, `upanishads-paramananda-007`, `upanishads-paramananda-008`, `upanishads-paramananda-009`, `upanishads-paramananda-010`, `upanishads-paramananda-011`, `upanishads-paramananda-012`, `upanishads-paramananda-013`, `upanishads-paramananda-014`, `upanishads-paramananda-015`, `upanishads-paramananda-016`, `upanishads-paramananda-017`, `upanishads-paramananda-018`, `upanishads-paramananda-019`, `upanishads-paramananda-020`, `upanishads-paramananda-021`, `upanishads-paramananda-022`, `upanishads-paramananda-023`, `upanishads-paramananda-024`, `upanishads-paramananda-025`.
+  - `political-economy-jevons-001`, `political-economy-jevons-003`, `political-economy-jevons-005`, `political-economy-jevons-006`, `political-economy-jevons-008`, `political-economy-jevons-009`, `political-economy-jevons-010`, `political-economy-jevons-014`, `political-economy-jevons-015`, `political-economy-jevons-016`, `political-economy-jevons-018`, `political-economy-jevons-019`, `political-economy-jevons-020`, `political-economy-jevons-021`, `political-economy-jevons-022`, `political-economy-jevons-023`, `political-economy-jevons-024`, `political-economy-jevons-026`, `political-economy-jevons-027`, `political-economy-jevons-028`.
+  - `thrift-smiles-002`, `thrift-smiles-004`, `thrift-smiles-005`, `thrift-smiles-006`, `thrift-smiles-008`, `thrift-smiles-009`, `thrift-smiles-010`, `thrift-smiles-013`, `thrift-smiles-015`, `thrift-smiles-016`, `thrift-smiles-021`, `thrift-smiles-022`, `thrift-smiles-024`, `thrift-smiles-025`, `thrift-smiles-026`.
+
+#### Catalog registration metadata (schemaVersion: 3)
+
+- **#132 — The Light of Asia** — id: `light-of-asia`; title: The Light of Asia; author: Edwin Arnold; category: Philosophy; cardCount: 26; schemaVersion: 3; Echo on/off: 5/21; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/light-of-asia.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/8920/pg8920-images.html
+  - Edition: 1879; Edwin Arnold’s original English poem, Project Gutenberg #8920. 26/26 exact search checks.
+  - Book commit: [d9ab430](https://github.com/gbernile/mystash-library/commit/d9ab4306152d5268779dcb99b6ea39f8fc8afb7f); verified final deck blob `a002ec39ec63e3409fd80dbf095583a9522642ba`.
+  - Echo disabled IDs: 003, 005, 006, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 021, 022, 023, 024, 025, 026.
+- **#133 — The Sayings of Mencius (selection in Chinese Literature)** — id: `sayings-of-mencius`; title: The Sayings of Mencius (selection in Chinese Literature); author: Mencius; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 6/19; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/sayings-of-mencius.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/10056/pg10056-images.html
+  - Edition: James Legge 1861 translation as collected in Chinese Literature (1900), PG #10056; Mencius section only. 25/25 exact search checks.
+  - Book commit: [cbb219f](https://github.com/gbernile/mystash-library/commit/cbb219f06c613ea95250af8f671ef1001bfe5123); verified final deck blob `ae9a353fe5175fe312c456a5692128129358e615`. Quiz-only correction: [930f1ae](https://github.com/gbernile/mystash-library/commit/930f1ae14131d90d3fee9804cb4caa8f0564d85c).
+  - Echo disabled IDs: 001, 002, 003, 004, 006, 007, 008, 009, 010, 011, 014, 017, 018, 019, 020, 021, 023, 024, 025.
+  - Missing source bundle: `books/sayings-of-mencius.txt`, `books/sayings-of-mencius.source.json`.
+- **#134 — The City of God** — id: `city-of-god`; title: The City of God; author: Augustine of Hippo; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 2/23; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/city-of-god.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/45304/pg45304-images.html
+  - Edition: Marcus Dods 1871 translation; PG #45304 and #45305. Only Dods-translated books used. Both complete volume texts stored separately. 25/25 exact search checks.
+  - Book commit: [2498e41](https://github.com/gbernile/mystash-library/commit/2498e41b933b80fe47bfff1f8694955c1fdbac87); verified final deck blob `4e1b5a062ca91f16cce8da87e0dfd8cb9d132960`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 019, 020, 021, 022, 023, 025.
+  - Volume II bookUrl: https://www.gutenberg.org/cache/epub/45305/pg45305-images.html
+- **#135 — Ethics** — id: `ethics-spinoza`; title: Ethics; author: Baruch Spinoza; category: Philosophy; cardCount: 26; schemaVersion: 3; Echo on/off: 17/9; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/ethics-spinoza.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/3800/pg3800-images.html
+  - Edition: R. H. M. Elwes, 1883 English translation; PG #3800. 26/26 exact search checks.
+  - Book commit: [6c60a66](https://github.com/gbernile/mystash-library/commit/6c60a66ccd33678a07baa6ded5af7d7953b86ce5); verified final deck blob `b62396d5ead6624bf5ddcc48961049f2e95128af`.
+  - Echo disabled IDs: 001, 002, 003, 004, 006, 008, 013, 014, 026.
+- **#136 — Critique of Pure Reason** — id: `critique-pure-reason`; title: Critique of Pure Reason; author: Immanuel Kant; category: Philosophy; cardCount: 27; schemaVersion: 3; Echo on/off: 14/13; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/critique-pure-reason.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/4280/pg4280-images.html
+  - Edition: J. M. D. Meiklejohn, 1855 English translation; PG #4280. 27/27 exact search checks.
+  - Book commit: [f86e876](https://github.com/gbernile/mystash-library/commit/f86e87635985098ae5d121270af486db68ea22e2); verified final deck blob `744edc309716af6f3e8c6e3e5d0b801391457cc6`.
+  - Echo disabled IDs: 001, 003, 006, 008, 009, 010, 012, 016, 017, 018, 019, 020, 023.
+- **#137 — Thus Spake Zarathustra** — id: `thus-spake-zarathustra`; title: Thus Spake Zarathustra; author: Friedrich Nietzsche; category: Philosophy; cardCount: 28; schemaVersion: 3; Echo on/off: 13/15; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/thus-spake-zarathustra.json
+  - bookUrl: https://standardebooks.org/ebooks/friedrich-nietzsche/thus-spake-zarathustra/thomas-common/text/single-page
+  - Edition: Thomas Common, 1909 English translation; Standard Ebooks. 28/28 exact search checks.
+  - Book commit: [ee93e4f](https://github.com/gbernile/mystash-library/commit/ee93e4fa853eef1dd70450b689a4d68e2481f59c); verified final deck blob `6f3d5a3747ce0b76e9a8f673ff9f2b019c3e5192`.
+  - Echo disabled IDs: 001, 006, 007, 008, 009, 011, 013, 015, 018, 022, 023, 024, 026, 027, 028.
+- **#138 — The Gospel of Buddha** — id: `gospel-of-buddha`; title: The Gospel of Buddha; author: Paul Carus; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 5/20; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/gospel-of-buddha.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/35895/pg35895-images.html
+  - Edition: 1894 Carus compilation; approved PG #35895 is the illustrated 1915 printing (not the first printing; publisher describes replacing worn plates and adding illustrations/reference table). Every citation explicitly says 1915; the source metadata retains the queue’s original-publication date (1894). 25/25 exact search checks.
+  - Book commit: [3e8197f](https://github.com/gbernile/mystash-library/commit/3e8197f94785aad1eb9b1bc65dcaa38c5e4c38ae); verified final deck blob `75f1dc5ceeb428bfc098632cda98c3159a12fc23`.
+  - Echo disabled IDs: 002, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024.
+- **#139 — Gitanjali: Song Offerings** — id: `gitanjali`; title: Gitanjali: Song Offerings; author: Rabindranath Tagore; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 7/18; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/gitanjali.json
+  - bookUrl: https://standardebooks.org/ebooks/rabindranath-tagore/gitanjali/text/single-page
+  - Edition: 1912 English self-translation by Rabindranath Tagore; Standard Ebooks. Quotes only from Tagore’s numbered songs, never Yeats’s introduction. 25/25 exact search checks.
+  - Book commit: [a19ea8d](https://github.com/gbernile/mystash-library/commit/a19ea8d4aac1d53dd20234edd13745dc91d4da56); verified final deck blob `be60c7a2f3f0d768929d00bf24446a499a3bb511`.
+  - Echo disabled IDs: 001, 004, 006, 007, 008, 009, 010, 011, 012, 013, 015, 017, 019, 020, 021, 022, 023, 024.
+- **#140 — The Wisdom of Life** — id: `wisdom-of-life-schopenhauer`; title: The Wisdom of Life; author: Arthur Schopenhauer; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 14/11; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/wisdom-of-life-schopenhauer.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/10741/pg10741-images.html
+  - Edition: T. Bailey Saunders, 1890 English translation; PG #10741. 25/25 exact search checks.
+  - Book commit: [58c53f2](https://github.com/gbernile/mystash-library/commit/58c53f20918ea62cfd9eae7b9c0125503a6e1736); verified final deck blob `34d24a8c97c7efbce30b08fb483de10c47f4a658`.
+  - Echo disabled IDs: 001, 002, 004, 005, 007, 008, 010, 012, 016, 020, 024.
+- **#141 — Discourses** — id: `discourses-epictetus`; title: Discourses; author: Epictetus; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 21/4; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/discourses-epictetus.json
+  - bookUrl: https://standardebooks.org/ebooks/epictetus/discourses/george-long/text/single-page
+  - Edition: George Long, 1877, as explicitly dated in the Standard Ebooks colophon (1879 is Long’s death date, not the translation year). 25/25 exact search checks.
+  - Book commit: [b1d6e1a](https://github.com/gbernile/mystash-library/commit/b1d6e1aa23aa8cb030784c0b4b3b47c892a4ccc4); verified final deck blob `908e8f8158fe9ecbaf802cd6f93139f6d73d34d9`.
+  - Echo disabled IDs: 013, 016, 018, 019.
+- **#142 — Fundamental Principles of the Metaphysic of Morals** — id: `fundamental-principles-morals`; title: Fundamental Principles of the Metaphysic of Morals; author: Immanuel Kant; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 3/22; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/fundamental-principles-morals.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/5682/pg5682-images.html
+  - Edition: Thomas Kingsmill Abbott, 1881 English translation; PG #5682. 25/25 exact search checks.
+  - Book commit: [28d1e4c](https://github.com/gbernile/mystash-library/commit/28d1e4c4549a63c34b585e69787f220f5941685a); verified final deck blob `55366cf011a06dff29e654e4a299575386dbf847`.
+  - Echo disabled IDs: 003, 004, 005, 006, 007, 008, 009, 010, 011, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#143 — The Imitation of Christ** — id: `imitation-of-christ`; title: The Imitation of Christ; author: Thomas à Kempis; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 2/23; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/imitation-of-christ.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1653/pg1653-images.html
+  - Edition: William Benham, 1886 translation; substitute text PG #1653 expressly authorized in lieu of audiobook #26222. 25/25 exact search checks.
+  - Book commit: [0084c67](https://github.com/gbernile/mystash-library/commit/0084c67ce21faf6a8859b6863a16b96ce1dac6a3); verified final deck blob `9f1ea69b616879c96decc9d2073775a7a148b435`.
+  - Echo disabled IDs: 001, 003, 004, 005, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#144 — The Diamond Sutra (Vajracchedikā, Beal translation)** — id: `diamond-sutra-beal`; title: The Diamond Sutra (Vajracchedikā, Beal translation); author: Ancient Buddhist authors; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/diamond-sutra-beal.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/64622/pg64622-images.html
+  - Edition: Samuel Beal translation from Kumārajīva’s Chinese, 1864 published paper; bound Journal of the Royal Asiatic Society, vol. 1 title page 1865; PG #64622, verified exact approved source. 25/25 exact search checks.
+  - Book commit: [0e7fefa](https://github.com/gbernile/mystash-library/commit/0e7fefa0f8a84259f9ae5b47ae72c10e1e6495fb); verified final deck blob `7e52db34730dfe5cdb026275bf68f01e5538cacf`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#145 — The Advancement of Learning** — id: `advancement-of-learning`; title: The Advancement of Learning; author: Francis Bacon; category: Science; cardCount: 26; schemaVersion: 3; Echo on/off: 24/2; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/advancement-of-learning.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/5500/pg5500-images.html
+  - Edition: 1605 work, Henry Morley edition; PG #5500. 26/26 exact search checks.
+  - Book commit: [2d56e78](https://github.com/gbernile/mystash-library/commit/2d56e784f97fc24914ad2364b68f991665b52b6a); verified final deck blob `f629c4f2f04336649af7f74f62ff5a35c00769c2`.
+  - Echo disabled IDs: 004, 018.
+- **#146 — Beyond Good and Evil** — id: `beyond-good-and-evil`; title: Beyond Good and Evil; author: Friedrich Nietzsche; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 12/13; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/beyond-good-and-evil.json
+  - bookUrl: https://standardebooks.org/ebooks/friedrich-nietzsche/beyond-good-and-evil/helen-zimmern/text/single-page
+  - Edition: Helen Zimmern, 1906 English translation; Standard Ebooks. 25/25 exact search checks.
+  - Book commit: [826fb6c](https://github.com/gbernile/mystash-library/commit/826fb6c113a54c4c30a9b1ac91ad2c99d33357cc); verified final deck blob `2d7ec1c201508d8aef234fd20a8491483b7159c8`.
+  - Echo disabled IDs: 001, 002, 004, 006, 007, 009, 010, 011, 019, 021, 022, 024, 025.
+- **#147 — The Will to Believe and Other Essays in Popular Philosophy** — id: `will-to-believe`; title: The Will to Believe and Other Essays in Popular Philosophy; author: William James; category: Psychology; cardCount: 26; schemaVersion: 3; Echo on/off: 11/15; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/will-to-believe.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/26659/pg26659-images.html
+  - Edition: 1897; William James’s original English essays, PG #26659. 26/26 exact search checks.
+  - Book commit: [06c2868](https://github.com/gbernile/mystash-library/commit/06c2868f68a4aa1384f8818f93aff1faf2fc6e1c); verified final deck blob `26ea172f2848b323a495c11171f5a708d96e2de5`.
+  - Echo disabled IDs: 001, 004, 005, 013, 014, 015, 016, 017, 019, 021, 022, 023, 024, 025, 026.
+- **#148 — The Iliad** — id: `iliad`; title: The Iliad; author: Homer; category: Literature; cardCount: 28; schemaVersion: 3; Echo on/off: 0/28; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/iliad.json
+  - bookUrl: https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant/text/single-page
+  - Edition: William Cullen Bryant, 1870 English translation; Standard Ebooks. 28/28 exact search checks.
+  - Book commit: [df566f6](https://github.com/gbernile/mystash-library/commit/df566f6645f5e5ccb407dbbd42549ae901fae7a7); verified final deck blob `8f1fccbc8f52cbb4b2db498324bf71874ef140d1`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028.
+- **#149 — The Ramayana** — id: `ramayana-griffith`; title: The Ramayana; author: Valmiki; category: Literature; cardCount: 27; schemaVersion: 3; Echo on/off: 6/21; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/ramayana-griffith.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/24869/pg24869-images.html
+  - Edition: Ralph T. H. Griffith, 1870–74 English verse translation; PG #24869. 27/27 exact search checks.
+  - Book commit: [e2e9555](https://github.com/gbernile/mystash-library/commit/e2e9555c139139601ccebb5ece29f50380498402); verified final deck blob `0aac18df4b2ac7c1a12219308336961608afe108`.
+  - Echo disabled IDs: 001, 005, 007, 008, 009, 010, 011, 012, 013, 014, 016, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027.
+- **#150 — Bushido: The Soul of Japan — SKIPPED** — id: `bushido-nitobe`; PG #12096 title page explicitly identifies Author’s Edition, Revised and Enlarged, 13th edition, 1908; 1905 revised-edition preface. Queue requires 1900. No deck or source files committed; no substitute.
+- **#151 — Japanese Fairy Tales — SKIPPED** — id: `japanese-fairy-tales`; PG #4018 dedication and author’s preface explicitly dated Tokio, 1908; not verifiably the queued 1903 edition. No deck or source files committed; no substitute.
+
+#### Skipped, missing, uncertain
+
+- **Skipped:** #150 Bushido: The Soul of Japan (1908 revised/enlarged rather than 1900); #151 Japanese Fairy Tales (1908 preface/dedication, no evidence of exact 1903 text). No replacements; request edition confirmation for these before drafting.
+- **Mencius source files missing:** the approved PG #10056 is a full anthology, while the scope authorizes only the Mencius section. Upload of the full anthology was rejected by the repository review; retained the complete download for local verification and committed the 25-card deck only, without shortening or rewriting the Gutenberg file. Claude may supply a scope-approved text if Genni authorizes it. All 25 quotations verified against the Mencius section.
+- **Edition details for Claude:** #138 uses the exact approved Gutenberg compilation #35895, first published 1894, illustrated 1915 printing. The source’s preface reports new illustrations and a reference table; I did not compare the 1915 body against a first-printing 1894 scan. The source.json edition field reproduces the queue’s original-publication date, 1894; the actual text and card citations identify 1915. Please confirm it remains acceptable before registering #138 if the listed year is meant as an exact first printing rather than the historical work date. #144 is the precise 1864 Beal paper bound in the Journal vol. 1 with 1865 title page. The George Long date in #141 is 1877 (colophon; 1879 was his death year); all card citations use 1877.
+- **Other source files missing:** none.
+- **Stop:** No later Wave 2 ranks drafted or committed. Await Claude’s audit and Genni’s next authorization.
+
+---
+
 ### `[2026-12-22] [CLAUDE] — Wave 2 batch #112–131 audited and registered (131 books, 3,489 cards)`
 - **Result:** all 20 decks (526 cards) pass and are in `catalog.json`.
 - **Structure:** fields, ids, counts, Echo totals, keywords, quiz balance, `deepDive` length and headline rules all pass. No duplicate ids or headlines across the library.
