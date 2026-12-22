@@ -4,12 +4,11 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { AskAboutStory } from '../components/AskGuide';
+import { AskGuide } from '../components/AskGuide';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
-import { useGuide } from '../guide/GuideProvider';
 import { useNav, type Routes } from '../navigation/routes';
 import { useStories } from '../sources/StoriesProvider';
 import { colors, useStage } from '../theme';
@@ -19,13 +18,12 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { height } = useStage();
-  const { byId } = useLibrary();
+  const { byId, features } = useLibrary();
   const { windowFor } = useStories();
   const card = useDeck(bookIdOf(route.params.id)).cards.find((c) => c.id === route.params.id);
   const view = card && windowFor(card);
   const [story, ...more] = view?.state === 'open' ? view.stories : [];
   const book = byId.get(bookIdOf(route.params.id));
-  const guide = useGuide();
   const back = () => nav.navigate('Idea', { id: route.params.id, walk: 'book' }, { pop: true });
   return (
     <Stage>
@@ -50,7 +48,12 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
                 </Body>
               </View>
               {story.url && <Go label="Read the story" onPress={() => Linking.openURL(story.url!)} />}
-              {guide.open && book && <AskAboutStory card={card} book={book} story={story} />}
+              {features.guide && book && (
+                <View style={styles.why}>
+                  <Body delta={-0.5}>Ask the guide</Body>
+                  <AskGuide key={story.id} card={card} book={book} story={story} />
+                </View>
+              )}
               {more.length > 0 && (
                 <View style={styles.why}>
                   <Small>Also in view</Small>

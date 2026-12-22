@@ -5,9 +5,11 @@ import { test } from 'node:test';
 import { bestVoice, scriptFor, sentences } from '../src/audio/script.ts';
 import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score } from '../src/matcher/match.ts';
-import { explain, modelFor, PROVIDER_IDS, PROVIDERS } from '../src/guide/providers.ts';
+import type { Book, Card } from '../src/content/types.ts';
+import { messageFor } from '../src/guide/question.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
+import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
 import { nextHour, planReminders } from '../src/reminder/plan.ts';
 import { FEEDS, parseFeed } from '../src/sources/feeds.ts';
 import { chooseBooks, chooseCard, chooseSpares } from '../src/today/chooseTour.ts';
@@ -112,33 +114,25 @@ test('the audio guide picks an English voice, and only when one stands out', () 
   assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US')]), undefined);
 });
 
-test('each AI service gets its key in a header, never in the address, and its answer is read', () => {
-  const question = { system: 'S', turns: [{ role: 'user' as const, text: 'Q' }] };
-  const replies = {
-    gemini: { candidates: [{ content: { parts: [{ text: 'hidden', thought: true }, { text: 'Hello' }] } }] },
-    openai: { output: [{ type: 'reasoning' }, { type: 'message', content: [{ type: 'output_text', text: 'Hello' }] }] },
-    anthropic: { stop_reason: 'end_turn', content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: 'Hello' }] },
-  };
-  for (const id of PROVIDER_IDS) {
-    const { url, headers, body } = PROVIDERS[id].request('SECRET', modelFor(id), question);
-    assert.ok(url.startsWith('https://') && !url.includes('SECRET') && !JSON.stringify(body).includes('SECRET'), id);
-    assert.ok(JSON.stringify(headers).includes('SECRET'), id);
-    assert.equal(PROVIDERS[id].read(replies[id]), 'Hello', id);
-    assert.equal(PROVIDERS[id].read({}), '', id);
-  }
-  assert.equal(PROVIDERS.anthropic.read({ stop_reason: 'refusal', content: [{ type: 'text', text: 'x' }] }), '');
+test('links from outside keep opening the museum in the same places', () => {
+  // The plugin for AI apps builds these addresses itself
+  const rooms = ['Philosophy'];
+  assert.deepEqual(placeFor('#idea-walden-001', rooms), { name: 'Idea', params: { id: 'walden-001', walk: 'book' } });
+  assert.deepEqual(placeFor('#ideas-walden', rooms), { name: 'Ideas', params: { bookId: 'walden' } });
+  assert.deepEqual(placeFor('#room-philosophy', rooms), { name: 'Room', params: { room: 'Philosophy' } });
 });
 
-test('the catalogue can name a newer AI model, but nothing else', () => {
-  assert.equal(modelFor('gemini', { gemini: 'gemini-5-flash' }), 'gemini-5-flash');
-  for (const bad of ['../../other', 'a b', '', 7, null]) assert.equal(modelFor('gemini', { gemini: bad }), PROVIDERS.gemini.model);
-});
-
-test('AI errors say what to do', () => {
-  assert.match(explain(400, '{"error":{"message":"API key not valid. Please pass a valid API key."}}'), /key wasn’t accepted/);
-  assert.match(explain(400, '{"error":{"message":"Your credit balance is too low"}}'), /no credit/);
-  assert.match(explain(429, '{"error":{"code":"insufficient_quota"}}'), /no credit/);
-  assert.match(explain(429, ''), /limit/);
+test('a question for an AI app carries the idea, its original words and the story', () => {
+  const idea = { headline: 'H1', insight: 'I1', takeaway: 'T1', sourceQuote: 'Q1', sourceCitation: 'C1' } as Card;
+  const book = { title: 'Walden', author: 'Thoreau' } as Book;
+  const plain = messageFor(' Why? ', { card: idea, book });
+  assert.ok(plain.startsWith('Why?\n\n'));
+  for (const part of ['Walden', 'Thoreau', 'H1', 'I1', 'T1', '“Q1”', 'C1']) assert.ok(plain.includes(part), part);
+  assert.ok(!/news|undefined|museum/.test(plain));
+  assert.ok(messageFor('Why?', { card: { ...idea, id: 'walden-001' }, book, webUrl: 'https://example.com/museum/' }).includes('https://example.com/museum/#idea-walden-001'));
+  const real = messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'BBC', url: 'https://example.com/1' } });
+  for (const part of ['in the news today', 'S1', 'BBC', 'https://example.com/1']) assert.ok(real.includes(part), part);
+  assert.match(messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'Test', sample: true } }), /An invented news story/);
 });
 
 const catalog = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));
@@ -193,7 +187,9 @@ test('web addresses lead back to the same place', () => {
     { name: 'Idea', params: { id: 'walden-001', walk: 'today' } },
     { name: 'Window', params: { id: 'art-of-war-012' } },
     { name: 'Listen', params: { id: 'walden-001', walk: 'today' } },
-    { name: 'Guide', params: undefined },
+    { name: 'Read', params: { bookId: 'walden' } },
+    { name: 'Read', params: { bookId: 'walden', card: 'walden-001' } },
+    { name: 'Contents', params: { bookId: 'walden' } },
     { name: 'Plan', params: undefined },
     { name: 'Reception', params: undefined },
     { name: 'Topics', params: undefined },
@@ -248,4 +244,40 @@ test('daily reminders name the books on show that day, and leave out days alread
 
 test('the reminder setting goes round its hours and back to off', () => {
   assert.deepEqual([null, 9, 13, 19].map(nextHour), [9, 13, 19, null]);
+});
+
+test('a page of a book keeps verse, tables and italics, and drops what only print needs', () => {
+  const lines = ['CHAPTER I', '', 'It is a truth', 'known to _all_ of us, and to every one of our kind neighbours.', '', '    Hail to thee,', '      blithe spirit!', '', '[Illustration: A lark]', '', '* * * * *', '', 'One      2', 'Two      3', '', '[Pg 12]', 'The end.'];
+  const blocks = blocksIn(lines, 2, lines.length);
+  assert.deepEqual(blocks.map((b) => b.kind), ['prose', 'verse', 'break', 'table', 'prose']);
+  assert.equal(blocks[0]!.text, 'It is a truth known to _all_ of us, and to every one of our kind neighbours.');
+  assert.equal(blocks[1]!.text, 'Hail to thee,\n\u2003blithe spirit!');
+  assert.equal(blocks[4]!.text, 'The end.');
+  assert.deepEqual(runsOf('to _all_ of us').map((r) => [r.text, r.italic]), [['to ', false], ['all', true], [' of us', false]]);
+});
+
+test('every book opens at the passage of every idea, and shows its licence', () => {
+  const root = new URL('../../', import.meta.url);
+  const words = (text: string) => text.normalize('NFKD').replace(/[\u0300-\u036f’'‘_]/g, '').toLowerCase().match(/[a-z0-9]+/g) ?? [];
+  const books = JSON.parse(readFileSync(new URL('catalog.json', root), 'utf8')).books.filter((b: { fullText?: boolean }) => b.fullText);
+  assert.ok(books.length > 100);
+  for (const { id } of books) {
+    const index = JSON.parse(readFileSync(new URL(`books/reader/${id}.json`, root), 'utf8')) as BookIndex;
+    const text = openText(index, index.files.map((file) => readFileSync(new URL(`books/${file}`, root), 'utf8')));
+    assert.ok(text, id);
+    const { pages } = text;
+    pages.forEach((page, i) => assert.ok(page.to > page.from && (!i || page.from >= pages[i - 1]!.to), `${id} page ${i}`));
+    for (const card of JSON.parse(readFileSync(new URL(`decks/${id}.json`, root), 'utf8'))) {
+      const line = index.places[card.id]!;
+      const page = pages[pageOf(pages, line)]!;
+      const at: Block | undefined = blocksOf(text, page).find((b) => b.from <= line && b.to > line);
+      assert.ok(at, `${card.id} is not on its page`);
+      const quote = new Set(words(card.sourceQuote));
+      assert.ok(words(at.text).filter((w) => quote.has(w)).length >= 3, `${card.id} opens at another passage`);
+    }
+    if (index.edition === 'Public domain') continue;
+    const licence = licenceOf(text).map((b) => b.text).join(' ');
+    assert.equal(!!noticeOf(text), index.edition === 'Project Gutenberg', id);
+    assert.match(licence, index.edition === 'Project Gutenberg' ? /for the use of anyone anywhere.*START: FULL LICENSE/is : /Uncopyright/, id);
+  }
 });

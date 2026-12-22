@@ -6,6 +6,7 @@ const paths = {
   back: 'M15 5l-7 7 7 7',
   next: 'M9 5l7 7-7 7',
   plan: 'M4 4h16v16H4zM4 11h5M12 11h1.5M13.5 4v7M13.5 15v5M13.5 14h6.5',
+  contents: 'M5 7h14M5 12h14M5 17h9',
   keep: 'M7 4h10v16l-5-4-5 4z',
   play: 'M8 5l11 7-11 7z',
   pause: 'M8.5 5v14M15.5 5v14',

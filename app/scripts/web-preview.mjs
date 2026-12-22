@@ -1,6 +1,6 @@
 // Builds a self-contained web version in dist/: the app plus its own copy of the library, with
 // only relative addresses, so it can be hosted in any folder. Run: npm run web:preview
-// Decks are packed into one file per room to stay under hosting limits on the number of files.
+// Decks are packed into one file per room, and the books' lists of chapters into one file, to stay under hosting limits on the number of files.
 import { execSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { cpSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
@@ -42,6 +42,12 @@ const unpack = `<script>
         const packs = {};
         const load = window.fetch.bind(window);
         window.fetch = async (url, options) => {
+          const book = /library\\/books\\/reader\\/(.+)\\.json$/.exec(String(url))?.[1];
+          if (book) {
+            packs.reader ??= load('./library/reader.json').then((r) => r.json());
+            packs.reader.catch(() => delete packs.reader);
+            return new Response(JSON.stringify((await packs.reader)[book]));
+          }
           const id = /library\\/decks\\/(.+)\\.json$/.exec(String(url))?.[1];
           if (!(id in packOf)) return load(url, options);
           const n = packOf[id];
@@ -72,3 +78,13 @@ rooms.forEach((room, n) => {
   writeFileSync(join(library, `decks-${n}.json`), JSON.stringify(Object.fromEntries(decks)));
 });
 cpSync(join(root, 'art'), join(library, 'art'), { recursive: true });
+
+// Whole books, for the ones the app can open
+mkdirSync(join(library, 'books'));
+const indexes = {};
+for (const { id } of books.filter((b) => b.fullText)) {
+  const index = JSON.parse(readFileSync(join(root, 'books/reader', `${id}.json`), 'utf8'));
+  indexes[id] = index;
+  for (const file of index.files) cpSync(join(root, 'books', file), join(library, 'books', file));
+}
+writeFileSync(join(library, 'reader.json'), JSON.stringify(indexes));

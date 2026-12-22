@@ -6,7 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Artwork } from '../components/Artwork';
 import { Icon } from '../components/Icon';
-import { BackButton, Body, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
+import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { useDeck } from '../content/useDeck';
@@ -16,13 +16,14 @@ import { roomLook } from '../rooms';
 import { colors, fonts } from '../theme';
 import { useOpenBook } from '../today/openBook';
 
-function ListPage<T extends { id: string }>({
+export function ListPage<T extends { id: string }>({
   category,
   title,
   note,
   data,
   renderItem,
   empty,
+  action,
 }: {
   category: string;
   title: string;
@@ -30,6 +31,8 @@ function ListPage<T extends { id: string }>({
   data: T[];
   renderItem: ListRenderItem<T>;
   empty?: ReactElement;
+  /** A link under the title. */
+  action?: ReactElement;
 }) {
   const insets = useSafeAreaInsets();
   return (
@@ -44,6 +47,7 @@ function ListPage<T extends { id: string }>({
           <View style={{ marginBottom: 22 }}>
             <Title>{title}</Title>
             {note ? <Small style={{ marginTop: 8 }}>{note}</Small> : null}
+            {action}
           </View>
         }
         contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}
@@ -84,8 +88,8 @@ export function WorksScreen({ route }: StaticScreenProps<Routes['Works']>) {
 /** Every idea in one book. */
 export function IdeasScreen({ route }: StaticScreenProps<Routes['Ideas']>) {
   const nav = useNav();
-  const { byId } = useLibrary();
-  const { readIds } = useProgress();
+  const { byId, features } = useLibrary();
+  const { readIds, bookmarks } = useProgress();
   const book = byId.get(route.params.bookId);
   const { cards, loading } = useDeck(route.params.bookId);
   const row: ListRenderItem<Card> = ({ item, index }) => (
@@ -104,6 +108,11 @@ export function IdeasScreen({ route }: StaticScreenProps<Routes['Ideas']>) {
       note={book && `${book.author}. ${book.cardCount} ideas`}
       data={cards}
       renderItem={row}
+      action={
+        book?.fullText && features.fullText ? (
+          <Go label={book.id in bookmarks ? 'Go on reading the book' : 'Read the whole book'} onPress={() => nav.navigate('Read', { bookId: book.id })} />
+        ) : undefined
+      }
       empty={<Body>{loading ? 'Opening the book…' : 'This book needs a connection the first time you open it.'}</Body>}
     />
   );
