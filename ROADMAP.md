@@ -15,7 +15,8 @@ _Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progres
 - **Headlines:** 3–8 words (10 at most), sentence case, plain and concrete, one clear idea that makes someone want to tap. True to the card, neutral on politics and religion, no clickbait, no final full stop, no duplicates across the library.
 - **Quote clean-up:** keep the author's words and punctuation, but leave out things that only belong to the source file: `_italic_` underscores, footnote markers, section or page numbers in brackets, and editors' inserted citations. Write dashes as `—`, not `--`.
 - **`sourceCitation` is shown to readers:** work, chapter or section, translator, year, source (e.g. `Project Gutenberg #1227`). No notes about files or checking.
-- **Copyright screen:** first published in 1930 or earlier (US) **and** author + translator died in 1945 or earlier (EU/Spain).
+- **Copyright screen:** first published in 1930 or earlier (US) **and** author + translator died in 1945 or earlier (EU/Spain). Four approved exceptions in Wave 3 unlock on 1 January 2027 (see the next line).
+- **January hold:** *The Economic Consequences of the Peace* (#251), *A Short History of the World* (#312), *The Time Machine* (#323) and *Crime and Punishment* (#332) have an author or translator who died in 1946. No deck, quote or book text for them is produced or committed before 1 January 2027: this repo is public, so a commit counts as publishing. They are made last in Wave 3.
 - **Keywords:** lowercase; mostly single words; short phrases up to 3 words allowed when a concept needs it. Avoid tragedy-adjacent terms. Prefer specific over generic words.
 - **bridgePrompts:** evergreen, neutral, never take political sides.
 - **Ideological balance:** no one-sided shelf. Capitalist classics are paired with counterweights (e.g. Smith ↔ Marx), same for politics and religion. Cards present ideas fairly without endorsing them.
@@ -48,6 +49,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progres
 | Catalog | 149 books, 3,953 cards (all of Wave 1 plus Wave 2 #112–151, except #150 and #151), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
+| Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). Production starts only after Wave 2 is finished |
 | Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–149 done; next are #150 and #151 (drafted from the approved Gutenberg texts), then #152–171 |
 | Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 122 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
