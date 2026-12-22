@@ -65,7 +65,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progres
    - If the app is ever sold or shows ads: Project Gutenberg's licence then asks for a royalty or for its name and pages to be taken out of the texts. Check it first.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
 5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.
-6. **Museum plugin** for the reader's own Claude or ChatGPT (`plugin/`): built. It costs nothing to run on Cloudflare's free plan, and the reader's own plan pays for the AI. It waits for G to put it online and submit it to the directories (`plugin/README.md`, `plugin/LISTING.md`). Its links into the museum appear once `catalog.json` has `webUrl`.
+6. **Museum plugin** for the reader's own Claude or ChatGPT (`plugin/`): online since 22 December 2026 at `https://museum-ai.continuami.com/mcp`. It costs nothing to run on Cloudflare's free plan, and the reader's own plan pays for the AI. At launch, G submits it to the directories (`plugin/LISTING.md`). Its links into the museum appear once `catalog.json` has `webUrl`.
 
 ---
 
