@@ -12,6 +12,13 @@ Texts from Standard Ebooks need the lines of each stanza kept together, with a b
 
 - Commit a new deck and its source text together, using the edition the cards cite.
 - Prefer Standard Ebooks. Its own contributions are CC0; keep the Uncopyright section.
-- For Project Gutenberg, commit the plain-text file exactly as downloaded. Never remove its header or license. Two exceptions, with all Gutenberg wording removed: `what-social-classes-owe-to-each-other.txt` holds only Sumner's own 1883 text, because the Gutenberg file also contains a 1951 foreword; `sayings-of-mencius.txt` holds only the Mencius selection from a larger anthology.
+- For Project Gutenberg, commit the plain-text file exactly as downloaded. Never remove its header or license. The files below are the exceptions: they hold only the approved part, with all Gutenberg wording removed.
+  - `what-social-classes-owe-to-each-other.txt`: without a 1951 foreword.
+  - `sayings-of-mencius.txt` and `shah-nameh-atkinson.txt`: only this work, from a larger anthology.
+  - `native-life-south-africa.txt`: without a 1998 foreword and a modern introduction.
+  - `anarchism-and-other-essays.txt`: without the biographical sketch by Hippolyte Havel (died 1950).
+  - `indian-fairy-tales.txt` (from Standard Ebooks): without five tales by W. H. D. Rouse (died 1950) and Maive Stokes (died 1961).
+  - `principia-newton.txt`: made from the web page, without the American introduction and the life of Newton.
+- When a book's formulas are lost in the text, set `formulasGarbled` to `true` in its `.source.json`. The app then links to the original instead of showing the text (`laws-of-thought`, `history-of-mathematics-ball`, `principia-newton`).
 - For scanned books, use the Internet Archive's text of the same edition and set `machineReadScan` to `true`. These files contain scanning errors, so don't show them to readers or copy quotes from them without checking the page image.
 - Don't store modern reprints, introductions or notes that may still be in copyright.
