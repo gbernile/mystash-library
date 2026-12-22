@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { useNarrator } from '../audio/NarratorProvider';
 import { Icon } from '../components/Icon';
 import { useLibrary } from '../content/LibraryProvider';
 import { copy } from '../guide/handOver';
@@ -11,7 +12,8 @@ import { hashFor } from '../navigation/hash';
 import { navigationRef } from '../navigation/routes';
 import { colors, fonts, useStage } from '../theme';
 import { deviceName, notesUrl } from './device';
-import { asText, deliver, EMPTY, FACES, screenName, type Face, type Outbox } from './outbox';
+import { canDictate, useDictation } from './dictation';
+import { asText, deliver, EMPTY, FACES, LONGEST, screenName, type Face, type Outbox } from './outbox';
 
 const KEY = 'mystash.notes.v1';
 type Here = { screen: string; place: string };
@@ -30,6 +32,8 @@ export function NoteTab() {
   const [text, setText] = useState('');
   const [who, setWho] = useState('');
   const [copied, setCopied] = useState<string | null>(null);
+  const dictation = useDictation(setText);
+  const { pause } = useNarrator();
   const ready = !!face || !!text.trim();
 
   const keep = (next: Outbox) => {
@@ -63,6 +67,7 @@ export function NoteTab() {
     const route = navigationRef.getCurrentRoute();
     if (!route) return;
     tick();
+    pause(); // The audio guide shouldn't talk over the tester
     setStep('writing');
     setCopied(null);
     setHere({ screen: screenName(route, (id) => byId.get(id)?.title), place: hashFor(route) || 'entrance' });
@@ -70,6 +75,7 @@ export function NoteTab() {
   const submit = async () => {
     if (!ready || !here || step === 'sending') return;
     tick();
+    dictation.stop();
     const now = new Date();
     const id = `${now.getTime().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
     keep({ who: who.trim(), waiting: [...outbox.current.waiting, { id, written: now.toISOString(), ...here, face, text: text.trim() }] });
@@ -78,14 +84,25 @@ export function NoteTab() {
     setText('');
     setStep((await send()) ? 'sent' : 'waiting');
   };
-  const close = () => setHere(null);
+  const close = () => {
+    dictation.stop();
+    setHere(null);
+  };
+  const speak = () => {
+    tick();
+    if (dictation.listening) dictation.stop();
+    else dictation.start(text);
+  };
 
   return (
     <>
       <View pointerEvents="box-none" style={styles.edge}>
         <View pointerEvents="box-none" style={{ width, flex: 1 }}>
-          <Pressable accessibilityRole="button" accessibilityLabel="Leave a note about this screen" onPress={open} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.tab, pressed && { opacity: 1 }]}>
-            <Icon name="note" size={18} />
+          <Pressable accessibilityRole="button" accessibilityLabel="Leave a note about this screen" onPress={open} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.tab, pressed && { opacity: 0.7 }]}>
+            <Icon name="note" size={22} color={colors.ink} />
+            <View style={styles.sideways}>
+              <Text style={styles.tabText}>Note</Text>
+            </View>
           </Pressable>
         </View>
       </View>
@@ -121,11 +138,25 @@ export function NoteTab() {
                     placeholder="What you liked, what was unclear, what you would change"
                     placeholderTextColor={colors.inkSoft}
                     value={text}
-                    onChangeText={setText}
+                    onChangeText={(typed) => {
+                      dictation.stop();
+                      setText(typed);
+                    }}
                     multiline
-                    maxLength={3000}
+                    maxLength={LONGEST}
                     style={[styles.input, { minHeight: 104 }]}
                   />
+                  {canDictate && (
+                    <Pressable accessibilityRole="button" onPress={speak} style={[styles.speak, dictation.listening && styles.hearing]}>
+                      <Icon name="mic" size={22} color={dictation.listening ? colors.ivory : colors.ink} />
+                      <Text style={[styles.buttonText, dictation.listening && { color: colors.ivory }]}>{dictation.listening ? 'Listening. Tap to stop' : 'Say it instead'}</Text>
+                    </Pressable>
+                  )}
+                  {dictation.problem && (
+                    <Text accessibilityLiveRegion="polite" style={[styles.small, { color: colors.stamp }]}>
+                      {dictation.problem}
+                    </Text>
+                  )}
                   <TextInput
                     accessibilityLabel="Your name"
                     placeholder="Your name, if you like"
@@ -138,6 +169,7 @@ export function NoteTab() {
                   <Text style={styles.small}>
                     Sends your note, the time, this screen, your screen size, the kind of browser or phone, and your name if you give it. Only the museum’s makers read it. It is
                     deleted when testing ends, or sooner if you ask whoever invited you.
+                    {canDictate && ' If you speak, your browser turns it into text, often with its maker’s online service. We get only the text.'}
                   </Text>
                   <View style={styles.ways}>
                     <Button label="Cancel" onPress={close} />
@@ -194,18 +226,19 @@ const styles = StyleSheet.create({
     position: 'absolute',
     right: 0,
     top: '52%',
-    width: 28,
-    height: 56,
+    width: 32,
+    height: 92,
+    gap: 4,
     alignItems: 'center',
     justifyContent: 'center',
     borderTopLeftRadius: 12,
     borderBottomLeftRadius: 12,
-    borderWidth: 1,
-    borderRightWidth: 0,
-    borderColor: colors.line,
-    backgroundColor: 'rgba(8,5,4,0.85)',
-    opacity: 0.6,
+    backgroundColor: colors.amber,
+    boxShadow: '0 0 10px rgba(8,5,4,0.6)',
   },
+  sideways: { width: 32, height: 44, alignItems: 'center', justifyContent: 'center' },
+  // Reads up the edge, so the tab stays clear of the text beside it
+  tabText: { width: 44, fontFamily: fonts.text, fontSize: 16, lineHeight: 20, color: colors.ink, textAlign: 'center', transform: [{ rotate: '-90deg' }] },
   over: { flex: 1, justifyContent: 'flex-end', alignItems: 'center', backgroundColor: 'rgba(8,5,4,0.6)' },
   sheet: { backgroundColor: PAPER, borderTopLeftRadius: 18, borderTopRightRadius: 18 },
   title: { fontFamily: fonts.display, fontSize: 28, lineHeight: 32, color: colors.ink },
@@ -227,6 +260,8 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     textAlignVertical: 'top',
   },
+  speak: { minHeight: 48, flexDirection: 'row', gap: 8, alignItems: 'center', justifyContent: 'center', borderRadius: 24, borderWidth: 1.5, borderColor: colors.ink },
+  hearing: { backgroundColor: colors.stamp, borderColor: colors.stamp },
   ways: { flexDirection: 'row', justifyContent: 'space-between', gap: 12 },
   button: { minHeight: 48, paddingHorizontal: 20, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
   buttonText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.ink },

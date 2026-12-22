@@ -10,7 +10,7 @@ import { findStories, isSensitive, score, storiesFor } from '../src/matcher/matc
 import type { Book, Card } from '../src/content/types.ts';
 import { messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
-import { asText, deliver, screenName, type Note } from '../src/notes/outbox.ts';
+import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
 import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
@@ -385,4 +385,11 @@ test('only the promised fields of a note are kept, and only with the key can the
   assert.equal(await ask(), 401);
   assert.equal(await ask({ headers: { authorization: 'Bearer guess' } }), 401);
   assert.equal(await ask({ method: 'DELETE' }), 401);
+});
+
+test('spoken words follow what is already written', () => {
+  assert.equal(withSpeech('', ['I like', ' the rooms']), 'I like the rooms');
+  assert.equal(withSpeech('First. ', [' then this']), 'First. then this');
+  assert.equal(withSpeech('Kept', []), 'Kept');
+  assert.equal(withSpeech('', ['x'.repeat(5000)]).length, 3000);
 });

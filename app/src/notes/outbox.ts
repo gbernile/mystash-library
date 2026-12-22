@@ -33,6 +33,12 @@ export async function deliver(outbox: Outbox, url: string, device: string): Prom
   return waiting;
 }
 
+export const LONGEST = 3000;
+
+/** The words already in the box, then the ones just spoken. */
+export const withSpeech = (before: string, spoken: string[]) =>
+  [before.trimEnd(), spoken.map((part) => part.trim()).filter(Boolean).join(' ')].filter(Boolean).join(' ').slice(0, LONGEST);
+
 /** The notes as plain text, to hand over another way. */
 export function asText({ who, waiting }: Outbox) {
   const face = (note: Note) => FACES.find(([key]) => key === note.face)?.[2];
