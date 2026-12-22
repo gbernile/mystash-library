@@ -8,6 +8,8 @@ const PLAIN = {
   plan: 'Plan',
   hall: 'Hall',
   debates: 'Debates',
+  wall: 'Wall',
+  contribute: 'Contribute',
   collection: 'Collection',
   reception: 'Reception',
   topics: 'Topics',
@@ -49,6 +51,8 @@ export function hashFor(place: { name: string; params?: unknown }): string {
       return `talk-${p.bookId}`;
     case 'Debate':
       return `debate-${p.id}`;
+    case 'VisitorIdea':
+      return `${p.id}`;
     case 'Window':
       return `window-${p.id}`;
     default:
@@ -68,6 +72,7 @@ export function placeFor(hash: string, rooms: string[]): Place {
   if (kind === 'hall' && room) return { name: 'HallTopic', params: { room } };
   if (kind === 'talk') return { name: 'Talk', params: { bookId: rest } };
   if (kind === 'debate') return { name: 'Debate', params: { id: rest } };
+  if (kind === 'visitor') return { name: 'VisitorIdea', params: { id: text } };
   if (kind === 'ideas') return { name: 'Ideas', params: { bookId: rest } };
   if (kind === 'idea') return { name: 'Idea', params: { id: rest, walk: 'book' } };
   // Addresses from before December 2026

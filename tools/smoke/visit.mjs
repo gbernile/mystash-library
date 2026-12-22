@@ -64,6 +64,8 @@ try {
   await shows(`the idea ${card.id}`, card.headline);
   await page.goto(`${home}#ideas-${book.id}`);
   await shows(`the list of ideas from ${book.title}`, second.headline);
+  await page.goto(`${home}#contribute`);
+  await shows('the page for contributors', 'Send my idea');
   await page.goto(`${home}#desk`);
   await shows('the front desk', 'News in the window');
 } finally {

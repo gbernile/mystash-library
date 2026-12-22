@@ -1,6 +1,7 @@
 import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 
 import { DEFAULT_FEATURES, type Features } from '../config';
+import { withPictures, type VisitorIdea } from './contributions';
 import { bookIdOf, bundledShelf, latestShelf, loadDeck, savedShelf, toBooks } from './library';
 import type { Debate } from './talks';
 import type { Book, Card, Catalog } from './types';
@@ -11,6 +12,8 @@ type Library = {
   rooms: Map<string, Book[]>;
   /** The recorded debates, each with those of its ideas that hang here. */
   debates: Debate[];
+  /** Ideas by visitors that the museum chose, the newest first. */
+  visitorIdeas: VisitorIdea[];
   features: Features;
   catalog: Catalog;
   getDeck: (bookId: string) => Promise<Card[]>;
@@ -75,9 +78,11 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
     [byId],
   );
 
+  const visitorIdeas = useMemo(() => withPictures(shelf.visitorIdeas, shelf.art), [shelf]);
+
   const value = useMemo(
-    () => ({ books, byId, rooms, debates, features: readFeatures(shelf.catalog), catalog: shelf.catalog, getDeck }),
-    [books, byId, rooms, debates, shelf, getDeck],
+    () => ({ books, byId, rooms, debates, visitorIdeas, features: readFeatures(shelf.catalog), catalog: shelf.catalog, getDeck }),
+    [books, byId, rooms, debates, visitorIdeas, shelf, getDeck],
   );
   return <LibraryContext value={value}>{children}</LibraryContext>;
 }

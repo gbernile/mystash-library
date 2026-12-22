@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { Linking, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 
 import { Artwork } from '../components/Artwork';
+import { Care } from '../components/Care';
 import { PluginChoice } from '../components/HandOver';
 import { Body, DimPage, Fold, Go, Small, Title } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
@@ -139,12 +140,7 @@ export function MatchScreen() {
             {note && <Small style={{ color: colors.amber }}>{note}</Small>}
             {outcome && (
               <Animated.View entering={FadeIn.duration(350)} style={{ marginTop: 10 }}>
-                {outcome.careful && (
-                  <View style={styles.care}>
-                    <Body>If any of this is about you, please talk to someone now. You don’t have to face it alone.</Body>
-                    <Go label="Find free help in your country" onPress={() => Linking.openURL('https://findahelpline.com')} />
-                  </View>
-                )}
+                {outcome.careful && <Care />}
                 {outcome.from && <Small style={{ marginBottom: 14 }}>From “{outcome.from}”</Small>}
                 {close.length > 0 && <Title style={styles.sub}>Close to your text</Title>}
                 {close.map((match) => (
@@ -203,5 +199,4 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', gap: 16, marginBottom: 20 },
   thumb: { width: 92, height: 72 },
   name: { fontFamily: fonts.display, fontSize: 23, lineHeight: 26, color: colors.ivory, marginBottom: 3 },
-  care: { borderWidth: 1, borderColor: colors.amber, padding: 16, marginBottom: 18, gap: 6 },
 });

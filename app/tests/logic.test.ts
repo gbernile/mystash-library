@@ -14,7 +14,10 @@ import { inSections } from '../src/content/sections.ts';
 import { isSensitive, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card, Catalog } from '../src/content/types.ts';
 import { deskMessageFor, deskNewsOpener, messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
+import { answerContribute, cleanIdea, ROOMS } from '../hosting/contribute.mjs';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
+import { visitorIdeasIn } from '../src/content/contributions.ts';
+import { BLANK, LONGEST, missing, newCodes } from '../src/contribute/draft.ts';
 import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { curly } from '../src/content/typography.ts';
@@ -503,4 +506,50 @@ test('every idea was read again after its words last changed', () => {
     assert.equal(read[id], versionOf(cards), `${id} changed: run npm run snapshot`);
     assert.equal(statSync(new URL(`match/ideas/${id}.bin`, root)).size, cards.length * DEPTH, id);
   }
+});
+
+test('an idea is whole before it is sent, and the letter box keeps only what was promised', async () => {
+  const draft = { ...BLANK, headline: 'Ask before you help', insight: 'x'.repeat(80), room: 'Psychology', name: 'Ann' };
+  assert.equal(missing(draft, true), null);
+  assert.ok(missing(draft, false));
+  for (const field of ['headline', 'insight', 'room', 'name'] as const) assert.ok(missing({ ...draft, [field]: '' }, true), field);
+
+  const codes = newCodes();
+  assert.notEqual(codes.ref, codes.key);
+  const body = { ...draft, ...codes, agreed: true, email: 'ann@example.org' };
+  const kept = cleanIdea(body)!;
+  assert.deepEqual(Object.keys(kept.idea).sort(), Object.keys(BLANK).sort());
+  assert.ok(!JSON.stringify(kept).includes('example.org'));
+  assert.equal(cleanIdea({ ...body, insight: 'x'.repeat(5000) })!.idea.insight.length, LONGEST.insight);
+  for (const wrong of [{ agreed: false }, { agreed: 'true' }, { name: '' }, { room: 'Kitchen' }, { ref: 'short' }, { key: undefined }]) assert.equal(cleanIdea({ ...body, ...wrong }), null, JSON.stringify(wrong));
+  for (const nonsense of [null, undefined, 3, []]) assert.equal(cleanIdea(nonsense), null);
+  assert.deepEqual([...new Set(catalog.books.map((b: { category: string }) => b.category))].sort(), [...ROOMS].sort());
+});
+
+test('ideas come only from the museum’s page, and only the key or their own code opens them', async () => {
+  let taken: unknown[] = [];
+  const box = { addIdea: () => true, withdraw: (...codes: unknown[]) => void (taken = codes), listIdeas: () => ['secret'], hang: () => 1, removeIdeas: () => 1 };
+  const codes = newCodes();
+  const body = JSON.stringify({ headline: 'A', insight: 'B', room: 'History', name: 'C', agreed: true, ...codes });
+  const ask = async (init?: RequestInit, query = '') => (await answerContribute(new Request(`https://museum.test/contribute${query}`, init), box)).status;
+  const headers = { origin: 'https://museum.test' };
+  assert.equal(await ask({ method: 'POST', body, headers }), 200);
+  assert.equal(await ask({ method: 'POST', body }), 403);
+  assert.equal(await ask({ method: 'POST', body: '{', headers }), 400);
+  assert.equal(await ask({ method: 'POST', body: 'x'.repeat(30_000), headers }), 413);
+  assert.equal(await ask({ method: 'DELETE', body, headers }), 200);
+  assert.deepEqual(taken, [codes.ref, codes.key]);
+  assert.equal(await ask({ method: 'DELETE', body }), 403);
+  assert.equal(await ask({ method: 'DELETE', body: '{}', headers }), 400);
+  for (const method of ['GET', 'PUT', 'DELETE']) {
+    assert.equal(await ask({ method, headers }, '?n=1'), 401, method);
+    assert.equal(await ask({ method, headers: { authorization: 'Bearer guess' } }, '?n=1'), 401, method);
+  }
+});
+
+test('the visitors’ wall shows whole ideas only, the newest first', () => {
+  const idea = { id: 'visitor-001', ref: 'a', headline: 'H', insight: 'I', room: 'History', name: 'N' };
+  assert.deepEqual(visitorIdeasIn({ ideas: [idea, { ...idea, id: 'visitor-002' }, { ...idea, id: '../x' }, { ...idea, name: '' }, null] }).map(({ id }) => id), ['visitor-002', 'visitor-001']);
+  for (const damaged of [null, {}, { ideas: 3 }]) assert.deepEqual(visitorIdeasIn(damaged), []);
+  for (const hash of ['wall', 'contribute', 'visitor-001', 'visitors']) assert.equal(hashFor(placeFor(hash, [])), hash);
 });

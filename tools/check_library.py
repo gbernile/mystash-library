@@ -1,4 +1,4 @@
-"""Checks that catalog.json, talks.json, decks/, art/ and books/reader/ fit together, before a change reaches readers.
+"""Checks that catalog.json, talks.json, contributions.json, decks/, art/ and books/reader/ fit together, before a change reaches readers.
 The website, the phone apps and the plugin all read these files from `main`, so a mistake here is public at once.
 
 Run: python3 tools/check_library.py          (exits with 1 when something is wrong)
@@ -159,6 +159,34 @@ def check_debates(card_ids, rooms):
     return len(debates)
 
 
+def check_contributions(book_ids, rooms):
+    """The visitors' wall: every idea has a room, a name for its label and a picture."""
+    ideas = read('contributions.json').get('ideas', [])
+    art = read('art/art.json').get('works', {})
+    seen = set()
+    for i, idea in enumerate(ideas):
+        vid = idea.get('id') or f'number {i + 1}'
+        wrong = lambda what: problems.append(f'contributions.json, {vid}: {what}')
+        if not re.fullmatch(r'visitor-\d{3,}', vid) or vid in seen:
+            wrong('its id should be visitor- and a number of its own')
+        seen.add(vid)
+        if not re.fullmatch(r'[a-z0-9]{16,40}', idea.get('ref') or ''):
+            wrong('ref should be the code the idea came with')
+        if 'key' in idea:
+            wrong('key is the author\'s secret and must not be here')
+        for key in ('headline', 'insight', 'name') + tuple(k for k in ('takeaway', 'spark') if k in idea):
+            text = idea.get(key)
+            if not isinstance(text, str) or not text.strip() or text != text.strip() or STRAY.search(text) or '"' in text or "'" in text:
+                wrong(f'{key} is missing, or has stray spaces, markup or straight quotation marks')
+        if idea.get('room') not in rooms:
+            wrong('room should be one of the topics')
+        if 'book' in idea and idea['book'] not in book_ids:
+            wrong(f'{idea["book"]} is not a registered book')
+        if vid not in art or not all(os.path.exists(f'{ROOT}art/{vid}{size}.jpg') for size in ('', '-s')):
+            wrong('has no picture in art/ (tools/build_art.py)')
+    return len(ideas)
+
+
 def house_style(decks):
     """How far the registered ideas are from the house style in ROADMAP.md. A count to watch, never a failure."""
     OWN = ('headline', 'insight', 'takeaway', 'deepDive', 'bridgePrompt')
@@ -260,12 +288,13 @@ def main():
 
     talks = check_talks(books)
     debates = check_debates(seen_cards, {book.get('category') for book in books})
+    visitors = check_contributions({book.get('id') for book in books}, {book.get('category') for book in books})
     for note in notes:
         print('Note:', note)
     print(house_style(decks))
     for problem in problems:
         print('PROBLEM:', problem)
-    print(f'{len(seen_books)} books and {len(seen_cards)} ideas checked, {talks} talks, {debates} debates, {waiting} decks waiting to be registered: {len(problems)} problems, {len(notes)} notes')
+    print(f'{len(seen_books)} books and {len(seen_cards)} ideas checked, {talks} talks, {debates} debates, {visitors} ideas by visitors, {waiting} decks waiting to be registered: {len(problems)} problems, {len(notes)} notes')
     sys.exit(1 if problems else 0)
 
 

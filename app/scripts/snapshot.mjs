@@ -1,7 +1,7 @@
 // Refreshes the copy of the library that ships inside the app, so the first launch works offline:
-// the catalogue, the list of paintings and the list of talks. The phone app also packs decks/ and the small paintings itself (src/content/builtIn.ts).
+// the catalogue and the lists of paintings, talks and visitors' ideas. The phone app also packs decks/ and the small paintings itself (src/content/builtIn.ts).
 // First it dates catalog.json and gives every book the version of its deck, so installed apps know which decks to download again.
-// Run after any change to catalog.json, talks.json, decks/ or art/: npm run snapshot
+// Run after any change to catalog.json, talks.json, contributions.json, decks/ or art/: npm run snapshot
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -25,7 +25,7 @@ writeFileSync(root + 'catalog.json', JSON.stringify(catalog, null, 2) + '\n');
 mkdirSync(out, { recursive: true });
 writeFileSync(out + 'catalog.json', JSON.stringify(catalog));
 writeFileSync(out + 'art.json', JSON.stringify(read('art/art.json')));
-writeFileSync(out + 'talks.json', JSON.stringify(read('talks.json')));
+for (const list of ['talks.json', 'contributions.json']) writeFileSync(out + list, JSON.stringify(read(list)));
 
 // Ideas whose words changed are read again for "Match my content", about a second for each book
 console.log(`Match my content: ${await prepareIdeas()} books read again`);

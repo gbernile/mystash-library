@@ -20,13 +20,15 @@ const DOORS: [number, number, number, number][] = [
   [47, 341, 36, 14], [156, 341, 36, 14], [265, 341, 36, 14], [123, 412, 14, 36], [211, 412, 14, 36],
 ];
 
+/** The visitors' wall is an annex beside the entrance. */
+const ANNEX_DOOR: typeof DOORS = [[211, 519, 15, 28]];
 const HALL_DOORS: typeof DOORS = [[86, 0, 36, 7], [226, 0, 36, 7]];
 
 export function PlanScreen() {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { width, height } = useStage();
-  const { rooms, features, byId, debates } = useLibrary();
+  const { rooms, features, byId, debates, visitorIdeas } = useLibrary();
   const wing = features.hall ? WING : 0;
   const talks = [...byId.values()].filter((book) => book.talk).length;
   const { readPerBook } = useProgress();
@@ -56,6 +58,7 @@ export function PlanScreen() {
           {wing > 0 && <View style={[box(34, 8 - wing, 280, wing), styles.walls, { borderTopLeftRadius: 90 * scale, borderTopRightRadius: 90 * scale }]} />}
           <View style={[box(0, 0, 348, 512), styles.walls]} />
           <View style={[box(130, 511, 88, 49), styles.walls]} />
+          {features.contributors && <View style={[box(218, 504, 130, 56), styles.walls]} />}
           {Object.entries(ROOMS).map(([name, look]) => {
             const books = rooms.get(name) ?? [];
             const seen = books.filter((b) => readPerBook.get(b.id)).length;
@@ -92,7 +95,17 @@ export function PlanScreen() {
               <Text style={[styles.count, { fontSize: 13 * scale, lineHeight: 18 * scale }]}>{talks} talks{debates.length ? `, ${debates.length} debates` : ''}</Text>
             </Pressable>
           )}
-          {(wing ? [...DOORS, ...HALL_DOORS] : DOORS).map((d, i) => (
+          {features.contributors && (
+            <Pressable accessibilityRole="button" accessibilityLabel="Visitors’ wall: ideas by visitors" onPress={() => nav.navigate('Wall')} style={[box(225, 512, 116, 41), styles.room, styles.hall]}>
+              <Text style={[styles.name, { fontSize: 19 * scale, lineHeight: 22 * scale }]}>Visitors’ wall</Text>
+              {visitorIdeas.length > 0 && (
+                <Text style={[styles.count, { fontSize: 12 * scale, lineHeight: 15 * scale }]}>
+                  {visitorIdeas.length} {visitorIdeas.length === 1 ? 'idea' : 'ideas'}
+                </Text>
+              )}
+            </Pressable>
+          )}
+          {[...DOORS, ...(wing ? HALL_DOORS : []), ...(features.contributors ? ANNEX_DOOR : [])].map((d, i) => (
             <View key={i} style={[box(...d), styles.hall]} />
           ))}
           <Pressable accessibilityRole="button" accessibilityLabel="Today’s special, three ideas" onPress={openTour} style={[box(137, 355, 74, 205), styles.room, styles.hall]}>

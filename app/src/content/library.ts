@@ -1,7 +1,9 @@
 import { LIBRARY_BASE } from '../config';
 import bundledArt from './bundled/art.json';
 import bundledCatalog from './bundled/catalog.json';
+import bundledContributions from './bundled/contributions.json';
 import bundledTalks from './bundled/talks.json';
+import { visitorIdeasIn, type VisitorIdea } from './contributions';
 import { builtInDeck, builtInPainting } from './builtIn';
 import { readCached, writeCached } from './deviceCache';
 import { isVersion } from './isVersion';
@@ -10,12 +12,13 @@ import { debatesIn, talksIn, type Debate, type Talk } from './talks';
 import { typeset } from './typography';
 import type { ArtManifest, Book, Card, Catalog } from './types';
 
-export type Shelf = { catalog: Catalog; art: ArtManifest; talks: Map<string, Talk>; debates: Debate[] };
+export type Shelf = { catalog: Catalog; art: ArtManifest; talks: Map<string, Talk>; debates: Debate[]; visitorIdeas: VisitorIdea[] };
 
 export const bundledShelf: Shelf = {
   catalog: bundledCatalog as Catalog,
   art: bundledArt as unknown as ArtManifest,
   ...hallIn(bundledTalks),
+  visitorIdeas: visitorIdeasIn(bundledContributions),
 };
 
 const builtInVersions = new Map(bundledShelf.catalog.books.map((b) => [b.id, b.deckVersion]));
@@ -46,12 +49,21 @@ function parseHall(text: string | null) {
   return { talks: bundledShelf.talks, debates: bundledShelf.debates };
 }
 
-function parseShelf(catalogText: string | null, artText: string | null, talksText: string | null): Shelf | null {
+/** Null when the list is missing or damaged. An empty one is fine: ideas can be taken down. */
+function parseWall(text: string | null) {
+  try {
+    return text ? visitorIdeasIn(JSON.parse(text)) : null;
+  } catch {
+    return null;
+  }
+}
+
+function parseShelf(catalogText: string | null, artText: string | null, talksText: string | null, wallText: string | null): Shelf | null {
   try {
     if (!catalogText || !artText) return null;
     const catalog = JSON.parse(catalogText) as Catalog;
     const art = JSON.parse(artText) as ArtManifest;
-    return isCatalog(catalog) && art.works ? { catalog, art, ...parseHall(talksText) } : null;
+    return isCatalog(catalog) && art.works ? { catalog, art, ...parseHall(talksText), visitorIdeas: parseWall(wallText) ?? bundledShelf.visitorIdeas } : null;
   } catch {
     return null;
   }
@@ -59,22 +71,24 @@ function parseShelf(catalogText: string | null, artText: string | null, talksTex
 
 /** The newest copy saved on this device, unless an update of the app brought a newer one. */
 export async function savedShelf(): Promise<Shelf | null> {
-  const [catalog, art, talks] = await Promise.all([readCached('catalog.json'), readCached('art.json'), readCached('talks.json')]);
-  const shelf = parseShelf(catalog, art, talks);
+  const [catalog, art, talks, wall] = await Promise.all(['catalog.json', 'art.json', 'talks.json', 'contributions.json'].map(readCached));
+  const shelf = parseShelf(catalog!, art!, talks!, wall!);
   return shelf && shelf.catalog.updatedAt >= bundledShelf.catalog.updatedAt ? shelf : null;
 }
 
 export async function latestShelf(): Promise<Shelf | null> {
-  const [catalog, art, talks] = await Promise.all([
+  const [catalog, art, talks, wall] = await Promise.all([
     download(`${LIBRARY_BASE}/catalog.json`, FRESH),
     download(`${LIBRARY_BASE}/art/art.json`, FRESH),
     download(`${LIBRARY_BASE}/talks.json`, FRESH).catch(() => null),
+    download(`${LIBRARY_BASE}/contributions.json`, FRESH).catch(() => null),
   ]);
-  const shelf = parseShelf(catalog, art, talks);
+  const shelf = parseShelf(catalog, art, talks, wall);
   if (shelf) {
     writeCached('catalog.json', catalog);
     writeCached('art.json', art);
     if (talks) writeCached('talks.json', talks);
+    if (wall) writeCached('contributions.json', wall);
   }
   return shelf;
 }

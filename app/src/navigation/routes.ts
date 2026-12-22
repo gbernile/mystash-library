@@ -23,6 +23,10 @@ export type Routes = {
   Talk: { bookId: string };
   Debates: undefined;
   Debate: { id: string };
+  /** The visitors' wall, with the ideas the museum chose. */
+  Wall: undefined;
+  VisitorIdea: { id: string };
+  Contribute: undefined;
   Collection: undefined;
   Desk: undefined;
   Guide: undefined;
