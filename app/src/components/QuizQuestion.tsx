@@ -8,11 +8,14 @@ import { colors } from '../theme';
 import { Body } from './ui';
 
 export function QuizQuestion({ card }: { card: Card }) {
-  const { answerQuiz } = useProgress();
+  const { answerQuiz, quizzes } = useProgress();
   const [picked, setPicked] = useState<number | null>(null);
   const { quiz } = card;
   if (!quiz) return null;
-  const answered = picked !== null;
+  // Only whether it was right is saved, not the option, which may have moved since
+  const before = quizzes[card.id];
+  const answered = picked !== null || before !== undefined;
+  const correct = picked !== null ? picked === quiz.answerIndex : before;
   return (
     <View>
       <Body style={{ marginBottom: 10 }}>{quiz.question}</Body>
@@ -22,7 +25,7 @@ export function QuizQuestion({ card }: { card: Card }) {
           <Pressable
             key={i}
             accessibilityRole="button"
-            accessibilityState={{ selected: picked === i, disabled: answered }}
+            accessibilityState={{ selected: picked === i || (!!before && right), disabled: answered }}
             disabled={answered}
             onPress={() => {
               setPicked(i);
@@ -33,7 +36,7 @@ export function QuizQuestion({ card }: { card: Card }) {
           >
             <Body delta={-1} style={answered && (right ? { color: '#F0BE84' } : { color: '#9A8D7D' })}>
               {option}
-              {answered && right ? (picked === i ? '  Right.' : '  This was the answer.') : ''}
+              {answered && right ? (correct ? ' (correct)' : ' (the answer was this one)') : ''}
             </Body>
           </Pressable>
         );

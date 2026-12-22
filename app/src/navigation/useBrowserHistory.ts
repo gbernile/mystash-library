@@ -3,6 +3,7 @@ import { Platform } from 'react-native';
 
 import { hashFor, placeFor } from './hash';
 import { navigationRef } from './routes';
+import { walkState, withWalk } from './walkState';
 
 const onWeb = Platform.OS === 'web';
 
@@ -22,12 +23,12 @@ export function useBrowserHistory(rooms: string[]) {
     const before = last.current;
     last.current = { key: route.key, depth: state.index };
     if (window.location.hash.slice(1) === hash) return;
-    if (!before || before.key === route.key) window.history.replaceState(null, '', `#${hash}`);
+    if (!before || before.key === route.key) window.history.replaceState(walkState(route), '', `#${hash}`);
     else if (state.index < before.depth) {
       goingBack.current = true;
       window.history.go(state.index - before.depth);
     }
-    else window.location.hash = hash;
+    else window.history.pushState(walkState(route), '', `#${hash}`);
   }, []);
 
   useEffect(() => {
@@ -40,7 +41,7 @@ export function useBrowserHistory(rooms: string[]) {
       if (goingBack.current && here) {
         // The screen returned to may show something else by now, such as another chapter
         goingBack.current = false;
-        window.history.replaceState(null, '', `#${hashFor(here)}`);
+        window.history.replaceState(walkState(here), '', `#${hashFor(here)}`);
         return;
       }
       const hash = window.location.hash.slice(1);
@@ -48,7 +49,7 @@ export function useBrowserHistory(rooms: string[]) {
       if (at === state.index) return;
       if (at >= 0) navigationRef.dispatch({ type: 'POP', payload: { count: state.index - at } });
       else {
-        const { name, params } = placeFor(hash, rooms);
+        const { name, params } = withWalk(placeFor(hash, rooms), window.history.state);
         navigationRef.dispatch({ type: 'PUSH', payload: { name, params } });
       }
     };
@@ -62,7 +63,7 @@ export function useBrowserHistory(rooms: string[]) {
 /** Opens on the place named in the address, with the reception behind it. */
 export function initialState(rooms: string[]) {
   if (!onWeb) return undefined;
-  const place = placeFor(window.location.hash, rooms);
+  const place = withWalk(placeFor(window.location.hash, rooms), window.history.state);
   if (place.name === 'Entrance') return undefined;
   if (place.name === 'Reception') return { index: 0, routes: [place] };
   return { index: 1, routes: [{ name: 'Reception' }, place] };

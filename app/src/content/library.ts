@@ -1,9 +1,11 @@
-import { LIBRARY_BASE, LIBRARY_ORIGIN } from '../config';
+import { LIBRARY_BASE } from '../config';
 import bundledArt from './bundled/art.json';
 import bundledCatalog from './bundled/catalog.json';
 import { builtInDeck, builtInPainting } from './builtIn';
 import { readCached, writeCached } from './deviceCache';
+import { isVersion } from './isVersion';
 import { inSections } from './sections';
+import { typeset } from './typography';
 import type { ArtManifest, Book, Card, Catalog } from './types';
 
 export type Shelf = { catalog: Catalog; art: ArtManifest };
@@ -77,17 +79,24 @@ function parseDeck(text: string | null): Card[] | null {
 
 /** The deck the app came with, unless the library has a newer one. `complete` is false when that one can't be fetched yet. */
 export async function loadDeck(book: Book): Promise<{ cards: Card[]; complete: boolean }> {
+  const { cards, complete } = await findDeck(book);
+  return { cards: cards.map(typeset), complete };
+}
+
+async function findDeck(book: Book): Promise<{ cards: Card[]; complete: boolean }> {
   const builtIn = builtInDeck(book.id);
   if (builtIn && book.deckVersion === builtInVersions.get(book.id)) return { cards: builtIn, complete: true };
   const path = `decks/${book.id}@${book.deckVersion}.json`;
   const saved = parseDeck(await readCached(path));
   if (saved) return { cards: saved, complete: true };
   try {
-    const text = await download(book.deckUrl.replace(LIBRARY_ORIGIN, LIBRARY_BASE));
+    const text = await download(`${LIBRARY_BASE}/decks/${book.id}.json`);
     const cards = parseDeck(text);
     if (cards) {
-      writeCached(path, text);
-      return { cards, complete: true };
+      // The last version will do for now, but it isn't kept as the new one
+      const complete = await isVersion(text, book.deckVersion);
+      if (complete) writeCached(path, text);
+      return { cards, complete };
     }
   } catch {
     // Offline: fall through to what the app shipped with.

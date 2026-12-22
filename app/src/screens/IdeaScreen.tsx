@@ -13,6 +13,7 @@ import { Artwork } from '../components/Artwork';
 import { AskGuide } from '../components/AskGuide';
 import { Deeper, Idea } from '../components/CardText';
 import { Icon } from '../components/Icon';
+import { MissingIdea } from '../components/NotHere';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, Fold, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
@@ -27,20 +28,13 @@ import { colors, fonts, useStage } from '../theme';
 
 export function IdeaScreen({ route }: StaticScreenProps<Routes['Idea']>) {
   const nav = useNav();
-  const { id, walk } = route.params;
-  const { ids, at, card, book, loading } = useWalk(id, walk);
+  const { id } = route.params;
+  const { ids, at, card, book, loading, offline, walk } = useWalk(id, route.params.walk);
 
   if (!card || !book) {
+    if (!loading) return <MissingIdea offline={offline} />;
     return (
       <Stage style={{ justifyContent: 'center', padding: 28 }}>
-        {!loading && (
-          <>
-            <Title>{book ? 'This room is still locked' : 'This work has moved'}</Title>
-            <Body style={{ marginTop: 14 }}>
-              {book ? 'A book needs a connection the first time you open it.' : 'We couldn’t find this idea in the museum.'}
-            </Body>
-          </>
-        )}
         <TopBar>
           <BackButton />
         </TopBar>
@@ -95,8 +89,8 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
     opacity: 1 - Math.min(0.6, Math.abs(slide.value) / width),
   }));
 
-  const where = walk === 'today' ? `Work ${at + 1} of ${count}` : walk === 'kept' ? `${at + 1} of ${count} kept` : `Idea ${at + 1} of ${count}`;
-  const nextLabel = walk === 'today' ? (at < count - 1 ? 'Next work' : 'Finish for today') : 'Next idea';
+  const where = walk === 'today' ? `Idea ${at + 1} of today’s ${count}` : walk === 'kept' ? `${at + 1} of ${count} kept` : `Idea ${at + 1} of ${count}`;
+  const nextLabel = walk === 'today' && at === count - 1 ? 'Finish for today' : 'Next idea';
   const pictureHeight = Math.max(330, height * 0.56);
 
   return (
@@ -258,7 +252,7 @@ function WindowPane({ card }: { card: Card }) {
       <View style={{ flex: 1 }}>
         <Text style={styles.paneTitle}>{open ? 'Look out of the window' : 'The window is dark'}</Text>
         <Small>
-          {open ? 'Something in the news fits this idea.' : 'Nothing in the news truly fits this idea, so we left it that way.'}
+          {open ? 'Something in the news fits this idea.' : 'Nothing in the news fits this idea, so the window stays dark.'}
         </Small>
         {!open && leads && <Small style={{ color: colors.amber }}>Ask your AI to look further</Small>}
       </View>

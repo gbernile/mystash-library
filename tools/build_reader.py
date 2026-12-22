@@ -14,6 +14,9 @@ NUMBER = r'(?:[IVXLC]+|\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN|ELEV
 NAMED = re.compile(rf'^(?:THE )?(?:CHAPTER|CHAP\.?|BOOK|PART|SECTION|SECT\.?|ESSAY|LETTER|LECTURE|CANTO|ACT|SCENE|VOLUME|DISCOURSE|STORY|DIALOGUE|TREATISE|SERMON|ADVENTURE|SURA\d?|NO\.)\s+{NUMBER}(?!\w)|^LIFE OF\b|^(?:(?:THE )?(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+(?:BOOK|PART|ESSAY|LECTURE|DISCOURSE|TREATISE|DIALOGUE))\b|^(?:PREFACE|INTRODUCTION|INTRODUCTORY|PROLOGUE|EPILOGUE|CONCLUSION|APPENDIX|FOREWORD|DEDICATION|FOOTNOTES|NOTES|ENDNOTES|INDEX|GLOSSARY|AFTERWORD|POSTSCRIPT)\b', re.I)
 NUMERAL = re.compile(r'^(?:[IVXLC]+|\d{1,3})\.?(?:\s+\S.*)?$')
 ROMAN = re.compile(r'(?=.)(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})|C{1,3}(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})')
+# Printed around the book, not part of it: the publisher's lists of other books, and who set the type
+PUBLISHER = re.compile(r'^(?:Works Published by|The Citizen.s Library|The Macmillan Company|Advertisements$|The Library of Liberal Arts|Selected Bibliography$)', re.I)
+PRINTER = re.compile(r'\bPrinted by\b|Electrotyping|University Press \d{4}$', re.I)
 BACK = re.compile(r'^(?:Endnotes|Colophon|Uncopyright)$')
 
 
@@ -119,6 +122,8 @@ def gutenberg(lines):
         key = ' '.join(words(text))
         if 2 < len(key) < 120:
             listed.setdefault(key, i)
+    # In an index at the back, C, I, L, V and X are letters
+    alphabet = next((i for i, j, text, _ in blocks if i > (start + end) // 2 and re.fullmatch(r'[_*=]*A[_*=.]*', text)), end)
     heads = []
     for i, j, text, blank in blocks:
         plain = re.sub(r'[_*=]|\[\w{1,3}\]', '', text).strip()
@@ -127,6 +132,8 @@ def gutenberg(lines):
         first = re.sub(r'[_*=]', '', lines[i]).strip()
         letters = [c for c in plain if c.isalpha()]
         capitals = len(letters) > 2 and sum(c.isupper() for c in letters) > 0.9 * len(letters)
+        # A short number standing alone, such as IV, is as good a heading as a longer one, such as III
+        capitals = capitals or i < alphabet and bool(ROMAN.fullmatch(plain.rstrip('.')))
         key = ' '.join(words(plain))
         in_contents = key in listed and listed[key] < i or ' '.join(words(first)) in listed and listed[' '.join(words(first))] < i and j - i <= 3
         score = 2 * bool(NAMED.match(first)) + (blank >= 3) + (blank >= 2) + capitals + 2 * in_contents + bool(NUMERAL.match(first))
@@ -175,18 +182,26 @@ def gutenberg(lines):
             if at < len(blocks):
                 i, j, text, _ = blocks[at]
                 plain = re.sub(r'[_*=]', '', text)
-                if j - i <= 3 and len(plain) < 140 and plain[0].isupper() and (plain.isupper() or not re.search(r'[a-z,;][.,;:!?”"’]?$', plain) or words(plain) and ' '.join(words(plain)) in listed):
+                if j - i <= 3 and len(plain) < 140 and plain[0].isupper() and (plain.isupper() or not re.search(r'[a-z,;][.,;:!?”"’]?$', plain) or words(plain) and ' '.join(words(plain)) in listed) and (plain.isupper() or not NUMERAL.match(names[0]) or len(words(plain)) <= 8 or not re.search(r'[.!?]["”’)]*$', plain)):
                     names = names + [text]; c[1] = j
-        title = ': '.join(tidy(x) for x in names if tidy(x))
+        names = list(dict.fromkeys(tidy(x) for x in names if tidy(x)))
+        # Above the heading, the last line of a list of contents (it ends in a page number) or the printer's name
+        names = [x for k, x in enumerate(names) if k == len(names) - 1 or not PRINTER.search(x) and not re.search(r'[a-z] \d{2,3}$', x)]
+        title = ': '.join(names)
+        if not kept and PRINTER.search(title):
+            title = 'Opening pages'
         if not title or re.match(r'(?:Table of )?Contents\b|List of|Illustrations', title, re.I):
             continue
         # The same name again, straight after: a title page, or the top of a printed page
-        if kept and (' '.join(words(title)) in ' '.join(words(kept[-1][2])) and size(kept[-1][1], c[0]) < 4500 or kept[-1][2] == title and not NUMERAL.match(title)):
+        if kept and (f" {' '.join(words(title))} " in f" {' '.join(words(kept[-1][2]))} " and size(kept[-1][1], c[0]) < 4500 or kept[-1][2] == title and not NUMERAL.match(title)):
             continue
         if re.match(r'Etext Editor', title):
             continue
+        if PUBLISHER.match(title):
+            skip.append([c[0], after])
+            continue
         kept.append([c[0], c[1], title])
-    return start, end, kept, skip
+    return start, end, kept, sorted(skip)
 
 
 def trim(chapters, lines, end):

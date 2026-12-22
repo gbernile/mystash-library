@@ -47,8 +47,9 @@ export function HandOver({ openers, filled, messageFor }: { openers: string[]; f
   // A ready-made question may only make sense for the other choice. The reader's own words stay.
   if (offered.join() !== openers.join()) {
     setOffered(openers);
-    setNote(null);
-    if (!question || (offered.includes(question) && !openers.includes(question))) setQuestion(first);
+    const gone = offered.includes(question) && !openers.includes(question);
+    if (!question || gone) setQuestion(first);
+    setNote(gone && !first ? 'That question was for the other choice. Pick a new one.' : null);
   }
   const ready = !!question.trim();
 
@@ -57,7 +58,7 @@ export function HandOver({ openers, filled, messageFor }: { openers: string[]; f
     setNote(null);
   };
   const handOver = async (how: 'share' | 'copy') => {
-    if (!ready) return;
+    if (!ready) return setNote(openers.length > 1 ? 'Pick a question or write your own first.' : 'Write a question first.');
     tick();
     const message = messageFor(question);
     try {

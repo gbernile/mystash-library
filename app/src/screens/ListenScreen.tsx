@@ -10,7 +10,8 @@ import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
 import { FollowedPage } from '../components/FollowedPage';
 import { Icon } from '../components/Icon';
-import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
+import { MissingIdea } from '../components/NotHere';
+import { BackButton, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { useWalk } from '../content/useWalk';
 import { tick } from '../haptics';
 import { useNav, type Routes } from '../navigation/routes';
@@ -26,8 +27,8 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { height } = useStage();
-  const { id, walk } = route.params;
-  const { ids, at, card, book, loading } = useWalk(id, walk);
+  const { id } = route.params;
+  const { ids, at, card, book, loading, offline, walk } = useWalk(id, route.params.walk);
   const { markRead, settings, toggleSetting } = useProgress();
   const { line, silent, play, pause, changeSpeed, goDeeper, chime } = useNarrator();
   /** What the listener asked for. It stays true in the breath between two ideas. */
@@ -90,9 +91,9 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
   }, [stuck]);
 
   if (!card || !book) {
+    if (!loading) return <MissingIdea offline={offline} />;
     return (
       <Stage style={{ justifyContent: 'center', padding: 28 }}>
-        {!loading && <Body>The audio guide can’t find this idea. It may need a connection.</Body>}
         <TopBar>
           <BackButton />
         </TopBar>
@@ -108,7 +109,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
     setEnded(false);
     setOn(!on);
   };
-  const where = walk === 'today' ? `Work ${at + 1} of ${ids.length}` : `Idea ${at + 1} of ${ids.length}`;
+  const where = walk === 'today' ? `Idea ${at + 1} of today’s ${ids.length}` : `Idea ${at + 1} of ${ids.length}`;
 
   return (
     <Stage>
@@ -151,7 +152,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
           </Pressable>
         </View>
         {stuck && <Small style={styles.note}>The voice didn’t start. Tap play to try again, or check that your device has an English voice.</Small>}
-        {ended && <Small style={styles.note}>{walk === 'today' ? 'Those were today’s three works.' : 'That was the last one.'}</Small>}
+        {ended && <Small style={styles.note}>{walk === 'today' ? 'Those were today’s three ideas.' : 'That was the last one.'}</Small>}
         <View style={styles.ends}>
           <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} hitSlop={8} style={styles.speed}>
             <Text style={styles.speedText}>{settings.speed}x</Text>
@@ -159,7 +160,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
           <Pressable
             accessibilityRole="switch"
             accessibilityState={{ checked: settings.deeper }}
-            accessibilityLabel="Read Go deeper too"
+            accessibilityLabel="Also read “Go deeper”"
             onPress={() => {
               toggleSetting('deeper');
               goDeeper(!settings.deeper);

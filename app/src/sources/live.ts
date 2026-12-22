@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import { WINDOW_URL } from '../config';
 import { parseNews } from './news';
-import type { News } from './types';
+import { NO_NEWS, type News } from './types';
 
 const KEY = 'mystash.window.v1';
 /** The list changes four times a day. */
@@ -32,5 +32,5 @@ export async function loadNews(): Promise<News> {
   } finally {
     clearTimeout(timer);
   }
-  return saved ?? { stories: [], matches: {} };
+  return saved ?? NO_NEWS;
 }
