@@ -40,6 +40,122 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 1 batch C #98–111: 14 books, 350 cards`
+
+- **Instruction received:** Genni authorized unattended completion of all Wave 1 books #58–111 from approved v3.2, batches A/B/C, no Claude audit pause between them, no questions, parallel subagent drafts and lead validation/individual commits; do not edit catalog.json, ROADMAP.md, or #38–57 source texts; do not start Wave 2.
+- **Status:** 14 separately committed decks, 350 cards, 233 Echo on/117 off, **350 exact-search quote checks** with whitespace normalization only (case, spelling and punctuation preserved). Lead individually verified each deck's official cited edition and section, schema v3, sequential IDs, explicit Echo booleans, keyword safety, distinct balanced quiz options, insight/deepDive lengths, neutral historical/literary tone and near-duplicate ideas against preceding decks. All drafts by parallel GPT subagents, with lead refinements and independent revalidation.
+- **Source-file exception:** The workspace disconnected during the previous batch and its restart/reconnection explicitly failed. The original C source texts had been downloaded and staged as unreferenced blobs before the outage; original byte files and SHA log could not be recovered. This exception is limited to the full-source bundle; the decks were recovered or redrafted and checked from exact-edition sources. The GitHub connector and official source retrieval remained available, so each deck was checked against the exact approved edition's current official PG plain-text rendering (or publisher SE XHTML chapters) and, where available, a same-edition archived text. As permitted, commit verified decks without the missing full texts; no reconstructed/truncated, substituted, or misleading metadata files were committed. Each missing text and .source.json is listed below. These are online exact checks, not searches of local committed C text files.
+- **Lead refinements:** Freud 018 replaced the external-sound example overlapping Sully's Illusions with Freud's classification by intelligibility (exact same cited edition, verified anew); Selborne 006 refocused the fleeting encounter on documenting unresolved identification rather than repeating 022's movement-based identification principle. Odyssey 024 emphasizes literary spatial imagery rather than applying a dream interpretation method; Prince 009 Echo disabled conservatively for historical military schooling/gender context; Tyndall 020 replaced the glacial traces idea overlapping Buckley’s Fairy-Land of Science 013 with the 1859 measurements comparing winter and summer glacier motion (same PG edition, 25/25 quotes rechecked), and 004/009 keywords simplified. Freud and Kybalion are historical accounts of conjectures, not clinical or metaphysical advice.
+- **Physical deck totals before Claude registration:** 57 earlier Wave 1 books/1,606 cards; A +20/504; B +20/503; C +14/350 → **111 books, 2963 cards**. This run: 54 books, 1357 new cards; 39 complete text bundles from A/B. The three prior Claude corrections were made and recorded in batch A. Catalog and ROADMAP remain Claude-owned.
+
+#### Catalog registration metadata (schemaVersion: 3)
+
+- **#98 — The Sidereal Messenger of Galileo Galilei** — id: `sidereal-messenger`; title: The Sidereal Messenger of Galileo Galilei; author: Galileo Galilei (d. 1642); category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 25/0; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/sidereal-messenger.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/46036/pg46036.txt
+  - Edition: 1880. Official PG #46036, main Galileo section; exact whitespace-normalized search.
+  - Book commit: [1d59f6f](https://github.com/gbernile/mystash-library/commit/1d59f6feacd676e6ca5e0f241e4df2e39ff0c1be); verified deck blob `c3f6e3fc8aa836ac47dbb4e55d49eb3052267605`; exact search: 25/25.
+  - Missing source bundle: `books/sidereal-messenger.txt` and `books/sidereal-messenger.source.json`.
+  - Echo disabled IDs: none.
+- **#99 — Bhagavad Gita (The Song Celestial)** — id: `bhagavad-gita`; title: Bhagavad Gita (The Song Celestial); author: Anonymous ancient Sanskrit text, traditionally attributed to Vyasa; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 2/23; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/bhagavad-gita.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2388/pg2388.txt
+  - Edition: 1885 translation; 1900 edition. Official PG #2388, Arnold translation; exact whitespace-normalized search.
+  - Book commit: [91f6ad2](https://github.com/gbernile/mystash-library/commit/91f6ad2aaf24a8abcff9a6fe1d158b237c741aa8); verified deck blob `d6ce7aff9e0cf5d836285e5f2e2d5bf807819588`; exact search: 25/25.
+  - Missing source bundle: `books/bhagavad-gita.txt` and `books/bhagavad-gita.source.json`.
+  - Echo disabled IDs: 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 025.
+- **#100 — Apology** — id: `apology`; title: Apology; author: Plato; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 7/18; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/apology.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1656/pg1656.txt
+  - Edition: 1871 translation; PG transcription (imprint unspecified). Official PG #1656, Jowett dialogue only; exact whitespace-normalized search.
+  - Book commit: [710ddcf](https://github.com/gbernile/mystash-library/commit/710ddcf1255e90994a31830c4d30eeb7410d05bb); verified deck blob `4c7085f5c8e22671570b31a4814026a8902c00a1`; exact search: 25/25.
+  - Missing source bundle: `books/apology.txt` and `books/apology.source.json`.
+  - Echo disabled IDs: 001, 002, 003, 007, 008, 012, 013, 014, 015, 016, 017, 018, 020, 021, 022, 023, 024, 025.
+- **#101 — The Odyssey** — id: `the-odyssey`; title: The Odyssey; author: Homer; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 15/10; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-odyssey.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1727/pg1727.txt
+  - Edition: 1900 Butler translation. Exact normalized search in approved current Project Gutenberg No. 1727 plain-text rendering.
+  - Book commit: [00cc195](https://github.com/gbernile/mystash-library/commit/00cc195dcfe603a7796743d0dea211bcc39bad13); verified deck blob `f91a61b2f6a61c7a654349402d0c34dea1581920`; exact search: 25/25.
+  - Missing source bundle: `books/the-odyssey.txt` and `books/the-odyssey.source.json`.
+  - Echo disabled IDs: 003, 005, 009, 013, 014, 016, 017, 019, 022, 024.
+- **#102 — Science & Education: Essays** — id: `science-and-education`; title: Science & Education: Essays; author: Thomas Henry Huxley; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 21/4; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/science-and-education.json
+  - bookUrl: https://www.gutenberg.org/files/7150/7150.txt
+  - Edition: 1893. Official PG #7150 legacy plain-text URL; exact whitespace-normalized search.
+  - Book commit: [a236da4](https://github.com/gbernile/mystash-library/commit/a236da43d83af9d200d980294f9ee0bc41fe434e); verified deck blob `07a6cda203d9afd8c1b8475ffb8b60e4a3248a85`; exact search: 25/25.
+  - Missing source bundle: `books/science-and-education.txt` and `books/science-and-education.source.json`.
+  - Echo disabled IDs: 015, 016, 017, 024.
+- **#103 — Twenty Years at Hull House** — id: `twenty-years-hull-house`; title: Twenty Years at Hull House; author: Jane Addams; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/twenty-years-hull-house.json
+  - bookUrl: https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/single-page
+  - Edition: 1910. Official Standard Ebooks publisher XHTML chapter source; exact whitespace-normalized search.
+  - Book commit: [6459960](https://github.com/gbernile/mystash-library/commit/6459960188db69a0ac59c16eef70d02afaaf0802); verified deck blob `e6c8f00c4de804f434dba820a90632cd2fd8740c`; exact search: 25/25.
+  - Missing source bundle: `books/twenty-years-hull-house.txt` and `books/twenty-years-hull-house.source.json`.
+  - Echo disabled IDs: 013, 016.
+- **#104 — Poetics** — id: `poetics`; title: Poetics; author: Aristotle; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 24/1; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/poetics.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1974/pg1974.txt
+  - Edition: 1895 Butcher translation. Exact normalized search in approved current Project Gutenberg No. 1974 plain-text rendering.
+  - Book commit: [fe35979](https://github.com/gbernile/mystash-library/commit/fe359795699066523ac102bd98764614a4c853f5); verified deck blob `3ad92633f4201dca2234811622ce95da9008214a`; exact search: 25/25.
+  - Missing source bundle: `books/poetics.txt` and `books/poetics.source.json`.
+  - Echo disabled IDs: 019.
+- **#105 — The Natural History of Selborne** — id: `natural-history-selborne`; title: The Natural History of Selborne; author: Gilbert White; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 25/0; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/natural-history-selborne.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1408/pg1408.txt
+  - Edition: 1789. Exact normalized search in approved current Project Gutenberg No. 1408 plain-text rendering.
+  - Book commit: [da09296](https://github.com/gbernile/mystash-library/commit/da09296f91af2f704e10961c32388e5c7cf2f503); verified deck blob `1325ed7be736462507cbb312634fdd802399b86b`; exact search: 25/25.
+  - Missing source bundle: `books/natural-history-selborne.txt` and `books/natural-history-selborne.source.json`.
+  - Echo disabled IDs: none.
+- **#106 — My Life in China and America** — id: `my-life-china-america`; title: My Life in China and America; author: Yung Wing; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/my-life-china-america.json
+  - bookUrl: https://standardebooks.org/ebooks/yung-wing/my-life-in-china-and-america/text/single-page
+  - Edition: 1909. Exact normalized search in official Standard Ebooks publisher XHTML chapter source.
+  - Book commit: [2b986fd](https://github.com/gbernile/mystash-library/commit/2b986fd169cdee93947efae8685f15e184f60c5f); verified deck blob `a408dd11f7d77ae11e99295a0f46f8d02a5cfb8c`; exact search: 25/25.
+  - Missing source bundle: `books/my-life-china-america.txt` and `books/my-life-china-america.source.json`.
+  - Echo disabled IDs: 011, 023.
+- **#107 — Dream Psychology: Psychoanalysis for Beginners** — id: `dream-psychology`; title: Dream Psychology: Psychoanalysis for Beginners; author: Sigmund Freud; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/dream-psychology.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/15489/pg15489.txt
+  - Edition: 1920. Exact normalized search in approved current Project Gutenberg No. 15489 plain-text rendering.
+  - Book commit: [cde5201](https://github.com/gbernile/mystash-library/commit/cde5201e091596b0d216f420ce4aa135dabaf1fa); verified deck blob `65164f988bb9f322360fce7756e27de318608d17`; exact search: 25/25.
+  - Missing source bundle: `books/dream-psychology.txt` and `books/dream-psychology.source.json`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#108 — Zhuangzi (Chuang Tzu: Mystic, Moralist, and Social Reformer)** — id: `zhuangzi`; title: Zhuangzi (Chuang Tzu: Mystic, Moralist, and Social Reformer); author: Zhuangzi (traditional, c. 4th century BCE and later compilers); category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 15/10; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/zhuangzi.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/59709/pg59709.txt
+  - Edition: 1889 Giles translation. Exact normalized search in approved current Project Gutenberg No. 59709 plain-text rendering.
+  - Book commit: [0941a53](https://github.com/gbernile/mystash-library/commit/0941a53d420a0b6d61fcdc4bf8fa17f623dd11d1); verified deck blob `b7998a0b9328ce70b336b08fdc528351cdd7cf4e`; exact search: 25/25.
+  - Missing source bundle: `books/zhuangzi.txt` and `books/zhuangzi.source.json`.
+  - Echo disabled IDs: 007, 008, 009, 010, 012, 013, 014, 017, 019, 023.
+- **#109 — A Narrative of the Life and Travels of Mrs. Nancy Prince** — id: `narrative-nancy-prince`; title: A Narrative of the Life and Travels of Mrs. Nancy Prince; author: Nancy Prince; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 13/12; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/narrative-nancy-prince.json
+  - bookUrl: https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/text/single-page
+  - Edition: 1850. Exact normalized search in official Standard Ebooks publisher XHTML chapter source.
+  - Book commit: [6ef9747](https://github.com/gbernile/mystash-library/commit/6ef9747233f87018a6cb1f3c4642bec69f8241c4); verified deck blob `1c01b45111afbc02feecab0c6d1d5a752bc10652`; exact search: 25/25.
+  - Missing source bundle: `books/narrative-nancy-prince.txt` and `books/narrative-nancy-prince.source.json`.
+  - Echo disabled IDs: 001, 002, 009, 011, 015, 016, 017, 018, 019, 021, 023, 024.
+- **#110 — The Forms of Water in Clouds and Rivers, Ice and Glaciers** — id: `forms-of-water`; title: The Forms of Water in Clouds and Rivers, Ice and Glaciers; author: John Tyndall; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 25/0; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/forms-of-water.json
+  - bookUrl: https://www.gutenberg.org/files/63803/63803-0.txt
+  - Edition: 1872 copyright; 1899 printing. Exact normalized search in approved current Project Gutenberg No. 63803 plain-text rendering.
+  - Book commit: [f891a34](https://github.com/gbernile/mystash-library/commit/f891a34d250a4a8a41ff4c15907c866ce9c9250a); verified deck blob `a39657449dbd9ff678b4de703149c3c656db0a65`; exact search: 25/25.
+  - Missing source bundle: `books/forms-of-water.txt` and `books/forms-of-water.source.json`.
+  - Echo disabled IDs: none.
+- **#111 — The Kybalion** — id: `the-kybalion`; title: The Kybalion; author: Three Initiates; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 15/10; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-kybalion.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/14209/pg14209.txt
+  - Edition: 1908 first publication; PG text headed 1912. Exact normalized search in approved current Project Gutenberg No. 14209 plain-text rendering.
+  - Book commit: [03439d1](https://github.com/gbernile/mystash-library/commit/03439d1ca27fcaf96cead918f4ebcfa75b009de7); verified deck blob `ea15d1a1a38772855fcbddf2cd6370bdeeeb0525`; exact search: 25/25.
+  - Missing source bundle: `books/the-kybalion.txt` and `books/the-kybalion.source.json`.
+  - Echo disabled IDs: 006, 008, 010, 011, 013, 016, 018, 019, 022, 025.
+
+#### Outstanding work / handoff to [CLAUDE]
+
+- No books skipped, no source editions substituted, no Wave 2 changes. All 54 authorized decks #58–111 are now committed, with 1,357 new cards/quote checks (A 504 + B 503 + C 350). All 111 deck files present on main; 2,963 card IDs unique across all decks. Claude’s existing catalog still lists 37 books/1,090 cards pending independent audit and registration. C full texts and metadata remain outstanding for all 14 listed books; #70 Eddington additionally remains PDF-only as described in A. Restore exact Gutenberg downloaded bytes (with license/header) or faithful full approved SE text including Uncopyright, create verified source metadata, and re-run local exact search. No #38–57 source text changes by GPT.
+- Please independently verify word-for-word every sourceQuote and audit/register #38–111 in catalog.json; update ROADMAP.md to the actual total upon registration. Do not start Wave 2 until Genni gives fresh authorization.
+
+---
+
 ### `[2026-12-22] [GPT] — Wave 1 batch B #78–97: 20 books, 503 cards`
 
 - **Instruction received:** Genni authorized unattended completion of Wave 1 #58–111 in batches A, B and C without waiting for Claude between batches; parallel subagents each draft their own deck; lead verifies every deck, exact-edition quotes, schema, IDs, Echo, balanced quiz, keywords, tone and near-duplicates; separately commit each finished book with exact source and metadata. No changes to catalog.json, ROADMAP.md, Wave 2, or #38–57 source texts.
