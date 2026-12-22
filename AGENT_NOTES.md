@@ -40,6 +40,177 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 1 batch B #78–97: 20 books, 503 cards`
+
+- **Instruction received:** Genni authorized unattended completion of Wave 1 #58–111 in batches A, B and C without waiting for Claude between batches; parallel subagents each draft their own deck; lead verifies every deck, exact-edition quotes, schema, IDs, Echo, balanced quiz, keywords, tone and near-duplicates; separately commit each finished book with exact source and metadata. No changes to catalog.json, ROADMAP.md, Wave 2, or #38–57 source texts.
+- **Status:** 20 separately committed decks, 503 cards, 312 Echo on/191 off, 20 complete source-text bundles, **503 exact-search quote checks** (whitespace normalization only; spelling, case, and punctuation preserved). Lead validated all schema, sequential IDs, insight/deepDive lengths, quiz choices and positions, source scope, and cross-deck ideas. All decks drafted by parallel GPT subagents and lead-reviewed. Workspace disconnected after 16 commits; four recovered from original staged source blobs by the agents, revalidated independently by the lead and committed through GitHub. All 60 book paths verified by read-back at their commits. Illusions source metadata recalculated from unchanged original Gutenberg bytes; Mill source metadata recreated byte-identically.
+- **Physical deck totals before Claude registration:** 57 earlier Wave 1 decks, 1,606 cards; 40 new decks from A+B totaling 1,007 cards → 97 books, 2,613 cards. Claude retains registration and ROADMAP updates.
+
+#### Catalog registration metadata (schemaVersion: 3)
+
+- **#78 — Leviathan** — id: `leviathan`; title: Leviathan; author: Thomas Hobbes; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 16/9; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/leviathan.json
+  - bookUrl: https://standardebooks.org/ebooks/thomas-hobbes/leviathan/text/single-page
+  - Edition: 1651; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [42d9595](https://github.com/gbernile/mystash-library/commit/42d9595e9660b71dfdc5508ecb730a2166680d91); verified deck blob `6ee9708537ffad1e6faf2e87d9dc1675d1ece71d`; exact search: 25/25.
+  - Local source: `books/leviathan.txt` and `books/leviathan.source.json`; verified source blob `2219fd5adf07ea958c3964dab261d25ac05d96ca`; metadata blob `b6eb3dc138c2b868c553f5de7ba3be22cb7811ff`.
+  - Echo disabled IDs: 005, 014, 017, 018, 019, 021, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 005, 008, 015, 018, 019, 024. No wording altered.
+- **#79 — Two Treatises of Government** — id: `two-treatises-government`; title: Two Treatises of Government; author: John Locke; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 3/22; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/two-treatises-government.json
+  - bookUrl: https://standardebooks.org/ebooks/john-locke/two-treatises-of-government/text/single-page
+  - Edition: 1689; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [9863311](https://github.com/gbernile/mystash-library/commit/986331120cfdba3728b8c7ee6a087ad28d71f9a7); verified deck blob `965be81a6c75e013a7f6f89c0a43f20d1d1cbfc4`; exact search: 25/25.
+  - Local source: `books/two-treatises-government.txt` and `books/two-treatises-government.source.json`; verified source blob `b99cc6f5b704c3b65917a04e94ef32b7220b2f21`; metadata blob `eb8aa7b30c85e3ae45e48f68e7e8dc702299836c`.
+  - Echo disabled IDs: 002, 003, 004, 005, 006, 007, 008, 009, 010, 012, 013, 014, 015, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 006, 007, 008, 011, 016, 018, 021. No wording altered.
+- **#80 — The English Constitution** — id: `english-constitution`; title: The English Constitution; author: Walter Bagehot; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 3/22; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/english-constitution.json
+  - bookUrl: https://standardebooks.org/ebooks/walter-bagehot/the-english-constitution/text/single-page
+  - Edition: 1867; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [6da0e18](https://github.com/gbernile/mystash-library/commit/6da0e1851e31ae357f9869bcae93f5559def969e); verified deck blob `bdf03cdbd6c592cdf06cbfb00d46e87ae1aaa082`; exact search: 25/25.
+  - Local source: `books/english-constitution.txt` and `books/english-constitution.source.json`; verified source blob `23312ac935286a7eccd5de8f02fd94c8b60662ab`; metadata blob `97ae56a15847a48fc85d32956922aad2fe8ffb68`.
+  - Echo disabled IDs: 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 023, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 003, 004, 016, 017, 019, 024. No wording altered.
+- **#81 — Some Thoughts Concerning Education** — id: `some-thoughts-concerning-education`; title: Some Thoughts Concerning Education; author: John Locke; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 25/0; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/some-thoughts-concerning-education.json
+  - bookUrl: https://standardebooks.org/ebooks/john-locke/some-thoughts-concerning-education/text/single-page
+  - Edition: 1693; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [9897b74](https://github.com/gbernile/mystash-library/commit/9897b74c992831162eb2d33bba2929b709c0ee57); verified deck blob `eaece8f6832496c4e272b60c494b46d19d63a456`; exact search: 25/25.
+  - Local source: `books/some-thoughts-concerning-education.txt` and `books/some-thoughts-concerning-education.source.json`; verified source blob `31e1d006616c7eca1c938a509b9090e0f6c742e2`; metadata blob `30ed7feee77da33c4b67bea26e634420bf868afc`.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 007, 011, 013, 019, 022. No wording altered.
+- **#82 — The Principles of Scientific Management** — id: `principles-scientific-management`; title: The Principles of Scientific Management; author: Frederick Winslow Taylor; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 20/5; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principles-scientific-management.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/6435/pg6435.txt
+  - Edition: 1911; Project Gutenberg eBook #6435, unmodified UTF-8 plain text.
+  - Book commit: [cf20dd0](https://github.com/gbernile/mystash-library/commit/cf20dd0c6155a8e353dd5a5afb86ed99c3a75b78); verified deck blob `b053815a74d6bf3e95d770029aa292a67df06cdc`; exact search: 25/25.
+  - Local source: `books/principles-scientific-management.txt` and `books/principles-scientific-management.source.json`; verified source blob `c236af3e1c295a8e63e410a71c9e2f612270ea31`; metadata blob `5af49a98ee5b2017d5bff2fc0914dfb07658f519`.
+  - Echo disabled IDs: 003, 004, 009, 017, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 012, 013, 015, 024. No wording altered.
+- **#83 — The Condition of the Working Class in England** — id: `condition-working-class`; title: The Condition of the Working Class in England; author: Friedrich Engels; category: Economics; cardCount: 26; schemaVersion: 3; Echo on/off: 9/17; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/condition-working-class.json
+  - bookUrl: https://standardebooks.org/ebooks/friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky/text/single-page
+  - Edition: 1887; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [ac3c530](https://github.com/gbernile/mystash-library/commit/ac3c5306f7a7670c9d6d2773ee18647e6bdd679c); verified deck blob `a3c54fafd2104e796114f9a7060ddae97eff9492`; exact search: 26/26.
+  - Local source: `books/condition-working-class.txt` and `books/condition-working-class.source.json`; verified source blob `1324c7da3e80437b8ea362d7fa5cda24a0c520ab`; metadata blob `8bc455bb37fb774d9dd41f225a62c30a5b438242`.
+  - Echo disabled IDs: 001, 002, 008, 010, 011, 014, 015, 016, 018, 019, 020, 021, 022, 023, 024, 025, 026.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 007, 016. No wording altered.
+- **#84 — The Happy Prince and Other Tales** — id: `happy-prince`; title: The Happy Prince and Other Tales; author: Oscar Wilde; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 18/7; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/happy-prince.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/902/pg902.txt
+  - Edition: 1888 first edition; David Nutt seventh impression 1910; Project Gutenberg eBook #902, unmodified UTF-8 plain text.
+  - Book commit: [46cddd9](https://github.com/gbernile/mystash-library/commit/46cddd9adfe54b80206c0930d478e14ab566e988); verified deck blob `6d8dbecee4cfed1d99c41877083f1090b95dee41`; exact search: 25/25.
+  - Local source: `books/happy-prince.txt` and `books/happy-prince.source.json`; verified source blob `ac39e86f1758b81680594963ef7a34f5ef927014`; metadata blob `42d2bae559e61d42cc36323064c03336ce7a4e9d`.
+  - Echo disabled IDs: 002, 003, 004, 005, 008, 009, 010.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 003, 008, 009, 011, 012, 019, 020, 023, 024. No wording altered.
+- **#85 — Six Lectures on Light** — id: `six-lectures-light`; title: Six Lectures on Light; author: John Tyndall; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 25/0; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/six-lectures-light.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/14000/pg14000.txt
+  - Edition: 1873 original publication; Longmans, Green and Co. sixth impression 1906; Project Gutenberg eBook #14000, unmodified UTF-8 plain text.
+  - Book commit: [84e9c87](https://github.com/gbernile/mystash-library/commit/84e9c8700b8964c0f180e413d5872c18520c8a22); verified deck blob `0ae664d3c355d6cbb84dbbe344164946b9e46bc0`; exact search: 25/25.
+  - Local source: `books/six-lectures-light.txt` and `books/six-lectures-light.source.json`; verified source blob `e64ca4847698afc9f5fa604ae167c51e890688e9`; metadata blob `39dff6cafc84587da48bc8be015299dbeaf31a91`.
+- **#86 — Utilitarianism** — id: `utilitarianism`; title: Utilitarianism; author: John Stuart Mill; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/utilitarianism.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/11224/pg11224.txt
+  - Edition: 1863 first book publication; Longmans, Green, and Co. seventh edition 1879; Project Gutenberg eBook #11224, unmodified UTF-8 plain text.
+  - Book commit: [5e33371](https://github.com/gbernile/mystash-library/commit/5e333712e3893f6c5b496d4acc254d1ede2aa0ff); verified deck blob `d4d52460d5420d595c4d79f30791d74e88be68af`; exact search: 25/25.
+  - Local source: `books/utilitarianism.txt` and `books/utilitarianism.source.json`; verified source blob `5d5286dc814ce0ec65019870642bd29034ee6ef7`; metadata blob `05db81c3902bccce69781630861f0b910f45dc6c`.
+  - Echo disabled IDs: 007, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 003, 005, 010, 011, 018, 025. No wording altered.
+- **#87 — Wonderful Adventures of Mrs. Seacole in Many Lands** — id: `wonderful-adventures-mary-seacole`; title: Wonderful Adventures of Mrs. Seacole in Many Lands; author: Mary Seacole; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 13/12; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/wonderful-adventures-mary-seacole.json
+  - bookUrl: https://standardebooks.org/ebooks/mary-seacole/wonderful-adventures-of-mrs-seacole-in-many-lands/text/single-page
+  - Edition: 1857; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [e0aad50](https://github.com/gbernile/mystash-library/commit/e0aad5043363b8a9b99e9baa351a550341574ce2); verified deck blob `e3e34fbfc162b42d7b712664cd8052583bf3a260`; exact search: 25/25.
+  - Local source: `books/wonderful-adventures-mary-seacole.txt` and `books/wonderful-adventures-mary-seacole.source.json`; verified source blob `3740295633789456a93e5f675de68711409a73c2`; metadata blob `4e7a71e9105c8782276e2c2bd9d2356cf1d4e064`.
+  - Echo disabled IDs: 002, 004, 011, 012, 015, 017, 018, 019, 020, 021, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 006, 011, 017, 018, 025. No wording altered.
+- **#88 — Illusions: A Psychological Study** — id: `illusions`; title: Illusions: A Psychological Study; author: James Sully; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 21/4; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/illusions.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/17815/pg17815.txt
+  - Edition: 1881 first publication; Kegan Paul, Trench & Co., third edition 1887; Project Gutenberg eBook #17815, unmodified UTF-8 plain text.
+  - Book commit: [f497450](https://github.com/gbernile/mystash-library/commit/f4974502c4334c417ceaf02b004bd0891b5080b0); verified deck blob `2445e3464842e59b44a4c9ab7b3b4c5d09ff0239`; exact search: 25/25.
+  - Local source: `books/illusions.txt` and `books/illusions.source.json`; verified source blob `ca8dfb5089ac344529729e658f2dab6538fa79de`; metadata blob `b2547416d57e59beb7edc6286e3d57c93e09c000`.
+  - Echo disabled IDs: 013, 014, 015, 019.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 001, 006, 012. No wording altered.
+- **#89 — Progress and Poverty** — id: `progress-and-poverty`; title: Progress and Poverty; author: Henry George; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 11/14; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/progress-and-poverty.json
+  - bookUrl: https://standardebooks.org/ebooks/henry-george/progress-and-poverty/text/single-page
+  - Edition: 1879; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [fc68515](https://github.com/gbernile/mystash-library/commit/fc68515485a4ebae1c6471ddd888d2ca709c7c17); verified deck blob `e1cbeafed2f98685368dcaa38ae318e4fa503123`; exact search: 25/25.
+  - Local source: `books/progress-and-poverty.txt` and `books/progress-and-poverty.source.json`; verified source blob `a081be3f788badba1bb354cf404771e60223346a`; metadata blob `bcdf6ac9a9a75dfe93f6bfcbf4de4003a842270e`.
+  - Echo disabled IDs: 001, 009, 010, 011, 014, 015, 016, 017, 019, 020, 021, 022, 023, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 008, 011, 015, 020, 021, 023. No wording altered.
+- **#90 — On the Principles of Political Economy and Taxation** — id: `principles-political-economy-taxation`; title: On the Principles of Political Economy and Taxation; author: David Ricardo; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 11/14; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principles-political-economy-taxation.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/33310/pg33310.txt
+  - Edition: 1817; Project Gutenberg eBook #33310, unmodified UTF-8 plain text.
+  - Book commit: [c6ae3b4](https://github.com/gbernile/mystash-library/commit/c6ae3b4abec3a0bc2b8c6ef75a9f3a8991cddd7d); verified deck blob `a90d0303e33d5ebc011ccccf46521c8ed5f279a7`; exact search: 25/25.
+  - Local source: `books/principles-political-economy-taxation.txt` and `books/principles-political-economy-taxation.source.json`; verified source blob `90f08fff3054415713253a0f5aeed5b48c58713b`; metadata blob `de547b97ed544679f7fd1b4689b7e920a1ee764b`.
+  - Echo disabled IDs: 005, 006, 007, 008, 009, 012, 013, 014, 016, 019, 020, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 003, 005, 010, 013, 019. No wording altered.
+- **#91 — An Essay on the Principle of Population** — id: `principle-of-population`; title: An Essay on the Principle of Population; author: Thomas Robert Malthus; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 14/11; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principle-of-population.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/4239/pg4239.txt
+  - Edition: 1798; Project Gutenberg eBook #4239, unmodified UTF-8 plain text.
+  - Book commit: [c8701b4](https://github.com/gbernile/mystash-library/commit/c8701b4785b86b3325089178558bdc5416fe4d6a); verified deck blob `c6674ef5c5ed0714859d174fcfd3de49447ff871`; exact search: 25/25.
+  - Local source: `books/principle-of-population.txt` and `books/principle-of-population.source.json`; verified source blob `ac482f45abf051703df7a7b598f3a5e07424c621`; metadata blob `4dca57f2924ded394437c37d38a85872887f9535`.
+  - Echo disabled IDs: 005, 006, 007, 008, 009, 010, 011, 012, 013, 015, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 004, 006, 012, 016. No wording altered.
+- **#92 — Principles of Political Economy (abridged edition)** — id: `political-economy-mill`; title: Principles of Political Economy (abridged edition); author: John Stuart Mill; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 12/13; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/political-economy-mill.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/30107/pg30107.txt
+  - Edition: 1884 abridgment; D. Appleton and Company printing 1885; Project Gutenberg eBook #30107, unmodified UTF-8 plain text.
+  - Book commit: [08d2735](https://github.com/gbernile/mystash-library/commit/08d27355e1be7d3a206b9426851048853ec9cdb1); verified deck blob `2b0ede0a3f5f5e78eb4bec9af99df67ff8c986e7`; exact search: 25/25.
+  - Local source: `books/political-economy-mill.txt` and `books/political-economy-mill.source.json`; verified source blob `bac06cb74e53b61c066ca545828bdcbe0b77f062`; metadata blob `f573f1f1da5a5f2eba12d309aca2e5b5d85131a7`.
+  - Echo disabled IDs: 008, 010, 011, 014, 015, 016, 019, 020, 021, 022, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 005, 008, 014, 017. No wording altered.
+- **#93 — The Importance of Being Earnest** — id: `importance-of-being-earnest`; title: The Importance of Being Earnest; author: Oscar Wilde; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 19/6; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/importance-of-being-earnest.json
+  - bookUrl: https://standardebooks.org/ebooks/oscar-wilde/the-importance-of-being-earnest/text/single-page
+  - Edition: 1895; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [abd7a58](https://github.com/gbernile/mystash-library/commit/abd7a58c690581ae6af25967a79adc84b62a9471); verified deck blob `9211ea239e579df4f5ee7d9641067922f13724f9`; exact search: 25/25.
+  - Local source: `books/importance-of-being-earnest.txt` and `books/importance-of-being-earnest.source.json`; verified source blob `668e53ea7311197467f3244fe6f91302f2db8c43`; metadata blob `c5ccb2c4e4439e1484ec87514966d80bd52bd098`.
+  - Echo disabled IDs: 002, 006, 011, 012, 022, 024.
+- **#94 — The Expression of the Emotions in Man and Animals** — id: `expression-of-emotions`; title: The Expression of the Emotions in Man and Animals; author: Charles Darwin; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 20/5; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/expression-of-emotions.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1227/pg1227.txt
+  - Edition: 1872 first publication; D. Appleton and Company 1899 printing; Project Gutenberg eBook #1227, unmodified UTF-8 plain text.
+  - Book commit: [d9b637d](https://github.com/gbernile/mystash-library/commit/d9b637d0641d2c9e89a68c505739f985676829d3); verified deck blob `aea554bbf068171589e900ac37dae25daa268b8c`; exact search: 25/25.
+  - Local source: `books/expression-of-emotions.txt` and `books/expression-of-emotions.source.json`; verified source blob `485e461567a38c3f3c988ac26d994190fe3a7c57`; metadata blob `fbeea8ee25df9411137b303f788fb504785e6d95`.
+  - Echo disabled IDs: 009, 017, 018, 021, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 015. No wording altered.
+- **#95 — Epicurus: Life, Letters and Principal Doctrines (Book X)** — id: `epicurus`; title: Epicurus: Life, Letters and Principal Doctrines (Book X); author: Diogenes Laertius (3rd century CE; includes Epicurus, d. 270 BCE); category: Philosophy; cardCount: 27; schemaVersion: 3; Echo on/off: 21/6; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/epicurus.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/57342/pg57342.txt
+  - Edition: 1853 Yonge translation; G. Bell and Sons 1915 reprint; Book X deck scope; Project Gutenberg eBook #57342, unmodified UTF-8 plain text.
+  - Book commit: [1317782](https://github.com/gbernile/mystash-library/commit/1317782ca027c5cf9ad38dda50a9bccb5945a21e); verified deck blob `8fbdc828828fb028355ee22fca756adb08019785`; exact search: 27/27.
+  - Local source: `books/epicurus.txt` and `books/epicurus.source.json`; verified source blob `b0585051dce79595e62f44c88f34b49dbe88a0ef`; metadata blob `7d02088a595f94a628b5f4b009f04c749fb53d6b`.
+  - Echo disabled IDs: 002, 017, 018, 021, 023, 027.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 001, 003, 017, 020, 022, 024, 025, 026. No wording altered.
+- **#96 — The Interesting Narrative of the Life of Olaudah Equiano** — id: `interesting-narrative-equiano`; title: The Interesting Narrative of the Life of Olaudah Equiano; author: Olaudah Equiano; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 10/15; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/interesting-narrative-equiano.json
+  - bookUrl: https://standardebooks.org/ebooks/olaudah-equiano/the-interesting-narrative-of-the-life-of-olaudah-equiano/text/single-page
+  - Edition: 1789; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [501c1b4](https://github.com/gbernile/mystash-library/commit/501c1b4636a96dcb20b6166d875ec053ea2b2b3e); verified deck blob `7793d58ee014b159d35f4cc765a7fb5392df21b8`; exact search: 25/25.
+  - Local source: `books/interesting-narrative-equiano.txt` and `books/interesting-narrative-equiano.source.json`; verified source blob `a8158dd293f0f0d966ff09054591405421299742`; metadata blob `21908c5b46b3c156c4fc8bee4f6f9385723133b1`.
+  - Echo disabled IDs: 005, 007, 008, 009, 010, 011, 012, 013, 015, 017, 019, 021, 022, 023, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, continuous argument, or regex counting initials as sentences): 004, 005, 006, 010, 011, 012, 014, 015, 019, 021, 025. No wording altered.
+- **#97 — Short Fiction** — id: `short-fiction-o-henry`; title: Short Fiction; author: O. Henry (William Sydney Porter, d. 1910); category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 18/7; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/short-fiction-o-henry.json
+  - bookUrl: https://standardebooks.org/ebooks/o-henry/short-fiction/text/single-page
+  - Edition: 1895–1910; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [02a3f6f](https://github.com/gbernile/mystash-library/commit/02a3f6fc12d41f5b545b6157424284631e56bf74); verified deck blob `350fc68f3e52ac6b2ee058e95520c450ca6c54db`; exact search: 25/25.
+  - Local source: `books/short-fiction-o-henry.txt` and `books/short-fiction-o-henry.source.json`; verified source blob `02ae5d3cf2ef4e8622de2a75c56666c184ed3c4b`; metadata blob `79a25e912db6070dc936f2806c44bd11037f400d`.
+  - Echo disabled IDs: 003, 004, 011, 012, 021, 022, 024.
+
+#### Verification / exceptions / next steps
+
+- Engels cites later authorial prefaces included in the approved 1887 Kelley translation as presented by SE. Mill #92 quotes 25/25 verified in unindented, original authorial paragraphs, no bracketed editorial additions or rewritten chapter. Replaced 016 and 020 with distinct concepts. Darwin #94 card 008 explicitly attributes the quotation to Mr. Litchfield as quoted by Darwin. Epicurus #95 all 27 quotes independently verified in Book X only. Illusions #88 cards 006 and 019 replaced to avoid overlap with Faraday/Maimonides/James; timed-waking debate is Echo off. Equiano #96 card 022 Echo off due racial context. O. Henry #97 uses 25 separate story anchors; 006 retains apparent typo “A red-haired girl an the stool” as in the stored source, not a modernization. The full O. Henry source is stored, not abridged.
+- Gutenberg plaintext stored byte-for-byte, header/license intact. SE plaintext derived from complete single-page body, note-reference links removed only, headings, note contents, colophon and Uncopyright retained. SHA-256 in metadata. No modernized spelling or paraphrase in quotes.
+- Missing Batch B source texts: none. Skipped books: none. Batch A's Eddington source text remains the single disclosed exception (official PDF verified).
+- Claude: audit and register all listed decks; no edits to catalog.json or ROADMAP.md by GPT. Genni authorized continuing immediately into Batch C #98–111 without waiting. Wave 2 remains frozen.
+
 ### `[2026-12-22] [GPT] — Wave 1 batch A #58–77: 20 books, 504 cards`
 
 - **Instruction received:** Genni authorized unattended completion of the remaining Wave 1 approved v3.2 queue, #58–111, in batches A (#58–77), B (#78–97), C (#98–111), overriding the prior wait-for-audit rule; parallel GPT subagents draft separate decks, lead checks source, schema, IDs, tone, near-duplicates and commits each book with unabridged exact-edition source and metadata; one combined handoff per batch, no questions and no Wave 2. First apply the three prior Claude corrections. Do not edit catalog.json, ROADMAP.md, or add source texts for #38–57.
