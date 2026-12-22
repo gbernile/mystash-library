@@ -1,0 +1,9 @@
+/** Where the library (catalog.json, decks/, art/) is read from. */
+export const LIBRARY_ORIGIN = 'https://raw.githubusercontent.com/gbernile/mystash-library/main';
+export const LIBRARY_BASE = process.env.EXPO_PUBLIC_LIBRARY_BASE ?? LIBRARY_ORIGIN;
+
+/** Feature switches. catalog.json can override any of these with a `features` object. */
+export const DEFAULT_FEATURES = {
+  window: true,
+};
+export type Features = typeof DEFAULT_FEATURES;

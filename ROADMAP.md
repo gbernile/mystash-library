@@ -46,7 +46,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
 | Next for `[GPT]` | Wave 2, on hold until Genni's go-ahead |
-| Expo app | Not started — begins after Claude usage reset |
+| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 84 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
 ---

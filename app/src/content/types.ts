@@ -1,0 +1,53 @@
+export type Quiz = { question: string; options: string[]; answerIndex: number };
+
+/** Schema v3 card. Unknown extra fields are allowed and ignored. */
+export type Card = {
+  id: string;
+  book: string;
+  author: string;
+  category: string;
+  headline: string;
+  insight: string;
+  takeaway: string;
+  sourceQuote: string;
+  sourceCitation: string;
+  sourceUrl?: string;
+  deepDive: string;
+  keywords: string[];
+  bridgePrompt: string;
+  /** The window only ever opens when this is exactly `true`. */
+  echoEnabled?: unknown;
+  quiz?: Quiz;
+};
+
+export type CatalogBook = {
+  id: string;
+  title: string;
+  author: string;
+  category: string;
+  cardCount: number;
+  deckUrl: string;
+  bookUrl?: string;
+};
+
+export type Catalog = {
+  schemaVersion: number;
+  updatedAt: string;
+  books: CatalogBook[];
+  features?: Record<string, unknown>;
+};
+
+export type Artwork = {
+  title: string;
+  artist: string;
+  date: string;
+  source: string;
+  /** Width divided by height. */
+  ratio: number;
+  /** The part to show when the picture is cropped, as percentages from the left and top. */
+  focus: [number, number];
+};
+
+export type ArtManifest = { schemaVersion: number; works: Record<string, Artwork> };
+
+export type Book = CatalogBook & { shortTitle: string; art?: Artwork };

@@ -1,0 +1,194 @@
+#!/usr/bin/env python3
+"""Builds art/<book-id>.jpg, art/<book-id>-s.jpg and art/art.json.
+
+One public-domain work from The Met's Open Access collection per book.
+Usage: python3 tools/build_art.py [book-id ...]   (needs Pillow; downloads originals to ~/.cache/met)
+
+Each row: book id -> Met object ID, crop (left, top, right, bottom as fractions),
+centre of interest inside the crop (x, y), title, artist, date.
+"""
+import json, sys, urllib.request
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+from PIL import Image
+
+Image.MAX_IMAGE_PIXELS = None
+ROOT = Path(__file__).resolve().parent.parent
+CACHE = Path.home() / '.cache' / 'met'
+F = (.02, .02, .98, .98)
+# The card shows the work in a box about this wide for its height
+HERO = .83
+
+# Chosen with G's approved walk-through. `focus` here is already a CSS-style position.
+APPROVED = {
+    'meditations': (438417, F, (14, 50), 'Two Men Contemplating the Moon', 'Caspar David Friedrich', 'about 1825–30'),
+    'enchiridion': (436105, (0.01, 0.02, 0.99, 0.98), (56, 50), 'The Death of Socrates', 'Jacques Louis David', '1787'),
+    'walden': (11311, (0.02, 0.03, 0.98, 0.97), (30, 50), 'Lake George', 'John Frederick Kensett', '1869'),
+    'shortness-of-life': (436839, (0.02, 0.015, 0.98, 0.985), (70, 22), 'The Penitent Magdalen', 'Georges de La Tour', 'about 1640'),
+    'tao-te-ching': (40086, (0.185, 0.12, 0.885, 0.88), (40, 50), 'Scholar Viewing a Waterfall', 'Ma Yuan', 'early 1200s'),
+    'analects': (39667, (0.085, 0.04, 0.91, 0.97), (50, 85), 'The Scholar Fu Sheng Transmitting the Book of Documents', 'Du Jin', '15th to 16th century'),
+    'art-of-war': (45182, (0.03, 0.07, 0.97, 0.93), (50, 50), 'The Battle of Yashima', 'Tosa School', '17th century'),
+    'the-prince': (435802, F, (50, 10), 'Portrait of a Young Man', 'Bronzino', '1530s'),
+    'the-new-state': (11140, F, (48, 50), 'Snap the Whip', 'Winslow Homer', '1872'),
+    'discourses-on-livy': (437244, (0.01, 0.015, 0.99, 0.985), (42, 50), 'Ancient Rome', 'Giovanni Paolo Panini', '1757'),
+    'federalist-papers': (11417, F, (48, 50), 'Washington Crossing the Delaware', 'Emanuel Leutze', '1851'),
+    'democracy-in-america': (10159, F, (62, 50), 'Fur Traders Descending the Missouri', 'George Caleb Bingham', '1845'),
+    'newer-ideals-of-peace': (11145, F, (53, 50), 'The Veteran in a New Field', 'Winslow Homer', '1865'),
+    'self-reliance': (10497, F, (12, 50), 'The Oxbow', 'Thomas Cole', '1836'),
+    'how-to-live-24-hours': (437881, F, (40, 30), 'Young Woman with a Water Pitcher', 'Johannes Vermeer', 'about 1662'),
+    'autobiography-benjamin-franklin': (436236, (0.285, 0.245, 0.715, 0.7), (50, 30), 'Benjamin Franklin', 'Joseph Siffred Duplessis', '1778'),
+    'talks-to-teachers': (435888, F, (62, 40), 'Soap Bubbles', 'Jean Siméon Chardin', 'about 1733–34'),
+    'wealth-of-nations': (459052, F, (50, 40), 'A Goldsmith in his Shop', 'Petrus Christus', '1449'),
+    'capital-volume-1': (436095, F, (35, 50), 'The Third-Class Carriage', 'Honoré Daumier', 'about 1862–64'),
+    'extraordinary-popular-delusions': (436838, F, (42, 50), 'The Fortune-Teller', 'Georges de La Tour', 'probably 1630s'),
+    'aesops-fables': (438822, F, (48, 60), 'The Repast of the Lion', 'Henri Rousseau', 'about 1907'),
+    'essays-bacon': (435904, F, (60, 50), 'Still Life with a Skull and a Writing Quill', 'Pieter Claesz', '1628'),
+    'south': (10207, F, (50, 50), 'An Arctic Summer: Boring Through the Pack in Melville Bay', 'William Bradford', '1871'),
+    'history-peloponnesian-war': (10482, F, (50, 50), 'The Parthenon', 'Frederic Edwin Church', '1871'),
+    'origin-of-species': (11052, (0.03, 0.02, 0.97, 0.98), (50, 50), 'Hummingbird and Passionflowers', 'Martin Johnson Heade', 'about 1875–85'),
+    'mutual-aid': (435809, F, (78, 60), 'The Harvesters', 'Pieter Bruegel the Elder', '1565'),
+    'chemical-history-candle': (436209, (0.05, 0.2, 0.95, 0.98), (45, 40), 'An Evening School', 'Gerrit Dou', 'about 1655–57'),
+}
+
+# Provisional pairings by Claude, 2026-12-22, waiting for G's review.
+PROVISIONAL = {
+    'confessions-augustine': (471903, F, (.5, .5), 'Scenes from the Life of Saint Augustine of Hippo', 'Master of Saint Augustine', 'about 1490'),
+    'age-of-reason': (437326, (.04, .07, .945, .93), (.8, .5), 'Blind Orion Searching for the Rising Sun', 'Nicolas Poussin', '1658'),
+    'on-liberty': (436947, F, (.5, .4), 'Boating', 'Édouard Manet', '1874'),
+    'nicomachean-ethics': (437394, F, (.5, .4), 'Aristotle with a Bust of Homer', 'Rembrandt', '1653'),
+    'discourse-on-method': (437530, F, (.5, .3), 'Portrait of a Man, Possibly an Architect or Geographer', 'Peter Paul Rubens', '1597'),
+    'friendship-and-old-age': (10813, F, (.5, .5), 'The Chess Players', 'Thomas Eakins', '1876'),
+    'enquiry-human-understanding': (435868, F, (.5, .5), 'The Card Players', 'Paul Cézanne', '1890–92'),
+    'confessions-al-ghazzali': (436482, F, (.6, .75), 'Prayer in the Mosque', 'Jean-Léon Gérôme', 'by 1874'),
+    'guide-for-the-perplexed': (436418, F, (.7, .5), 'Jerusalem from the Mount of Olives', 'Charles-Théodore Frère', 'by 1880'),
+    'consolation-of-philosophy': (436485, F, (.5, .5), 'Vanitas Still Life', 'Jacques de Gheyn II', '1603'),
+    'the-republic': (437470, F, (.5, .6), 'The Mouth of a Cave', 'Hubert Robert', '1784'),
+    'vindication-rights-of-woman': (437903, F, (.5, .4), 'Marie Joséphine Charlotte du Val d’Ognes', 'Marie Denise Villers', '1801'),
+    'the-kural': (37864, (.13, .16, .87, .83), (.7, .5), 'Page from an Indian manuscript', 'Unidentified artist', '1680–90'),
+    'dhammapada': (42163, (0, 0, 1, .95), (.5, .4), 'Buddha, probably Amitabha', 'Unidentified artist', 'early 600s'),
+    'utilitarianism': (437658, F, (.4, .5), 'Study for “A Sunday on La Grande Jatte”', 'Georges Seurat', '1884'),
+    'epicurus': (436965, F, (.55, .5), 'The Monet Family in Their Garden at Argenteuil', 'Édouard Manet', '1874'),
+    'bhagavad-gita': (37846, (.06, .08, .94, .92), (.65, .6), 'Page from an Indian manuscript', 'Sa Nana', 'about 1520–30'),
+    'apology': (436260, F, (.5, .35), 'Study Head of an Old Man with a White Beard', 'Anthony van Dyck', 'about 1617–20'),
+    'zhuangzi': (40393, (.28, .12, .97, .9), (.32, .5), 'The Pleasures of Fishes', 'Zhou Dongqing', '1291'),
+    'the-kybalion': (437153, F, (.5, .3), 'Oedipus and the Sphinx', 'Gustave Moreau', '1864'),
+    'communist-manifesto': (438820, F, (.42, .5), 'Young Ladies of the Village', 'Gustave Courbet', '1851–52'),
+    'man-versus-the-state': (11132, (.045, .07, .955, .94), (.36, .5), 'The Pioneer', 'Winslow Homer', '1900'),
+    'on-war': (437052, F, (.6, .5), '1807, Friedland', 'Ernest Meissonier', 'about 1861–75'),
+    'humbugs-of-the-world': (437654, F, (.55, .5), 'Circus Sideshow', 'Georges Seurat', '1887–88'),
+    'cyropaedia': (452111, (.1, .07, .8, .82), (.5, .5), 'The Feast of Sada, from the Shahnama of Shah Tahmasp', 'Sultan Muhammad', 'about 1525'),
+    'politics': (437468, F, (.45, .5), 'The Portico of a Country Mansion', 'Hubert Robert', '1773'),
+    'reflections-revolution-france': (438099, F, (.5, .5), 'The Public Viewing David’s “Coronation” at the Louvre', 'Louis Léopold Boilly', '1810'),
+    'leviathan': (437854, F, (.36, .5), 'Whalers', 'Joseph Mallord William Turner', 'about 1845'),
+    'two-treatises-government': (437549, F, (.5, .5), 'Wheat Fields', 'Jacob van Ruisdael', 'about 1670'),
+    'english-constitution': (435922, F, (.55, .5), 'Salisbury Cathedral from the Bishop’s Grounds', 'John Constable', 'about 1825'),
+    'as-a-man-thinketh': (437378, F, (.5, .35), 'Bouquet in a Chinese Vase', 'Odilon Redon', 'about 1912–14'),
+    'self-help': (10819, F, (.52, .5), 'The Champion Single Sculls (Max Schmitt in a Single Scull)', 'Thomas Eakins', '1871'),
+    'mind-in-the-making': (10827, F, (.5, .15), 'The Thinker: Portrait of Louis N. Kenton', 'Thomas Eakins', '1900'),
+    'psychology-briefer-course': (436009, F, (.5, .5), 'A Brook in a Clearing', 'Gustave Courbet', 'probably 1862'),
+    'varieties-religious-experience': (435621, F, (.62, .4), 'Joan of Arc', 'Jules Bastien-Lepage', '1879'),
+    'some-thoughts-concerning-education': (436545, F, (.5, .4), 'Manuel Osorio Manrique de Zuñiga', 'Francisco de Goya', '1787–88'),
+    'illusions': (10993, F, (.5, .4), 'The Artist’s Letter Rack', 'William Michael Harnett', '1879'),
+    'dream-psychology': (435683, F, (.5, .5), 'Island of the Dead', 'Arnold Böcklin', '1880'),
+    'economic-sophisms': (437310, F, (.5, .5), 'The Boulevard Montmartre on a Winter Morning', 'Camille Pissarro', '1897'),
+    'what-is-property': (437097, F, (.5, .5), 'Haystacks: Autumn', 'Jean-François Millet', 'about 1874'),
+    'art-of-money-getting': (436722, F, (.5, .35), 'Man Weighing Gold', 'Adriaen Isenbrant', 'about 1515–20'),
+    'theory-leisure-class': (438887, F, (.4, .5), 'In Full Sunlight', 'James Tissot', 'about 1881'),
+    'theory-moral-sentiments': (436579, F, (.5, .5), 'Broken Eggs', 'Jean-Baptiste Greuze', '1756'),
+    'unto-this-last': (437853, F, (.55, .5), 'Venice, from the Porch of Madonna della Salute', 'Joseph Mallord William Turner', 'about 1835'),
+    'lombard-street': (10994, F, (.45, .5), 'The Banker’s Table', 'William Michael Harnett', '1877'),
+    'principles-scientific-management': (436118, F, (.3, .5), 'The Forge', 'Léonard Defrance', '1700s'),
+    'condition-working-class': (436091, F, (.5, .4), 'The Laundress', 'Honoré Daumier', '1860s'),
+    'progress-and-poverty': (10154, F, (.6, .5), 'The Rocky Mountains, Lander’s Peak', 'Albert Bierstadt', '1863'),
+    'principles-political-economy-taxation': (11395, F, (.6, .5), 'The Golden State Entering New York Harbor', 'Fitz Henry Lane', '1854'),
+    'principle-of-population': (679844, (.02, .02, .97, .95), (.35, .5), 'Fish Market', 'Joachim Beuckelaer', '1568'),
+    'political-economy-mill': (11259, F, (.55, .5), 'Corn Husking at Nantucket', 'Eastman Johnson', 'about 1875'),
+    'the-prophet': (435907, F, (.5, .5), 'Sunrise', 'Claude Lorrain', 'possibly 1646–47'),
+    'flatland': (13889, (.03, .03, .97, .97), (.5, .5), 'Star of Bethlehem Quilt', 'Unidentified maker', 'about 1845'),
+    'a-christmas-carol': (11258, F, (.5, .7), 'Christmas-Time, The Blodgett Family', 'Eastman Johnson', '1864'),
+    'book-of-tea': (39664, (.02, .04, .98, .96), (.5, .5), 'Irises at Yatsuhashi (Eight Bridges)', 'Ogata Kōrin', 'after 1709'),
+    'devils-dictionary': (436622, F, (.5, .3), 'Merrymakers at Shrovetide', 'Frans Hals', 'about 1616–17'),
+    'essays-montaigne': (437158, F, (.45, .3), 'Portrait of a Man', 'Moretto da Brescia', 'about 1520–25'),
+    'a-confession': (436533, F, (.5, .5), 'Shoes', 'Vincent van Gogh', '1888'),
+    'happy-prince': (54613, F, (.5, .5), 'Swallows by a Waterfall', 'Kawanabe Kyōsai', 'about 1887'),
+    'importance-of-being-earnest': (438098, F, (.45, .3), 'Tea', 'James Tissot', '1872'),
+    'short-fiction-o-henry': (10471, F, (.5, .5), 'Alice Gerson in Prospect Park', 'William Merritt Chase', '1886'),
+    'the-odyssey': (435908, F, (.55, .5), 'The Trojan Women Setting Fire to Their Fleet', 'Claude Lorrain', 'about 1643'),
+    'poetics': (437926, F, (.5, .5), 'Mezzetin', 'Antoine Watteau', 'about 1718–20'),
+    'narrative-frederick-douglass': (282066, (.235, .2, .775, .755), (.5, .4), 'Frederick Douglass', 'Unidentified photographer', 'about 1855'),
+    'plutarch-lives': (437788, (.02, .17, .98, .97), (.5, .4), 'The Triumph of Marius', 'Giovanni Battista Tiepolo', '1729'),
+    'up-from-slavery': (11116, F, (.5, .5), 'Dressing for the Carnival', 'Winslow Homer', '1877'),
+    'personal-memoirs-grant': (11133, F, (.75, .5), 'Prisoners from the Front', 'Winslow Homer', '1866'),
+    'histories-herodotus': (10480, F, (.3, .5), 'The Aegean Sea', 'Frederic Edwin Church', 'about 1877'),
+    'lives-of-the-caesars': (248851, (.05, .08, .95, .9), (.5, .35), 'Portrait bust of the emperor Gaius, known as Caligula', 'Roman sculptor', '37–41 CE'),
+    'wonderful-adventures-mary-seacole': (11131, F, (.6, .4), 'Palm Tree, Nassau', 'Winslow Homer', '1898'),
+    'interesting-narrative-equiano': (11122, F, (.5, .5), 'The Gulf Stream', 'Winslow Homer', '1899'),
+    'twenty-years-hull-house': (436526, F, (.68, .5), 'First Steps, after Millet', 'Vincent van Gogh', '1890'),
+    'my-life-china-america': (14265, F, (.5, .5), 'Canton Waterfront (The Hongs at Canton)', 'Unidentified artist', '1847–56'),
+    'narrative-nancy-prince': (11396, F, (.4, .5), 'Stage Fort across Gloucester Harbor', 'Fitz Henry Lane', '1862'),
+    'voyage-of-beagle': (10481, F, (.72, .5), 'Heart of the Andes', 'Frederic Edwin Church', '1859'),
+    'science-and-hypothesis': (10062, F, (.5, .7), 'In the Laboratory', 'Henry Alexander', 'about 1885–87'),
+    'fairy-land-of-science': (48982, (.03, .06, .97, .94), (.4, .5), 'Morning Glories', 'Suzuki Kiitsu', 'early 1800s'),
+    'space-time-gravitation': (266895, F, (.5, .5), 'The Lyra Nebula', 'Paul and Prosper Henry', 'about 1885'),
+    'six-lectures-light': (10946, F, (.5, .5), 'A Gorge in the Mountains (Kauterskill Clove)', 'Sanford Robinson Gifford', '1862'),
+    'expression-of-emotions': (236688, F, (.5, .4), 'A Hypocrite and a Slanderer', 'Franz Xaver Messerschmidt', 'about 1770–83'),
+    'sidereal-messenger': (263167, (.04, .05, .94, .95), (.45, .5), 'The Moon', 'John Adams Whipple and James Wallace Black', '1857–60'),
+    'science-and-education': (436840, (.1, .07, .92, .93), (.5, .4), 'Self-Portrait with Two Pupils', 'Adélaïde Labille-Guiard', '1785'),
+    'natural-history-selborne': (435923, F, (.55, .5), 'Stoke-by-Nayland', 'John Constable', 'about 1810–11'),
+    'forms-of-water': (11130, F, (.35, .5), 'Northeaster', 'Winslow Homer', '1895'),
+}
+
+
+def original(object_id):
+    path = CACHE / f'{object_id}.jpg'
+    if not path.exists():
+        CACHE.mkdir(parents=True, exist_ok=True)
+        url = f'https://storage.googleapis.com/gcs-public-data--met/{object_id}/0.jpg'
+        with urllib.request.urlopen(url) as r:
+            path.write_bytes(r.read())
+    return path
+
+
+def position(centre, size, box):
+    """Turns a centre of interest into the CSS-style position (percent) that shows it."""
+    slack = size - box
+    if slack <= 0:
+        return 50
+    return round(100 * min(1, max(0, (centre * size - box / 2) / slack)))
+
+
+def build(item):
+    book, (object_id, crop, focus, title, artist, date), approved = item
+    im = Image.open(original(object_id))
+    im.draft('RGB', (2600, 2600))
+    im = im.convert('RGB')
+    w, h = im.size
+    im = im.crop((int(crop[0] * w), int(crop[1] * h), int(crop[2] * w), int(crop[3] * h)))
+    ratio = im.width / im.height
+    # The card fills a tall box, so size by height: about 1,000 px is enough for a phone
+    for suffix, height, quality in (('', 1000, 80), ('-s', None, 78)):
+        width = 520 if height is None else round(height * max(ratio, HERO))
+        width = min(width, im.width)
+        im.resize((width, round(width / ratio)), Image.LANCZOS).save(
+            ROOT / 'art' / f'{book}{suffix}.jpg', quality=quality, progressive=True)
+    if not approved:
+        if ratio > HERO:
+            focus = (position(focus[0], ratio, HERO), 50)
+        else:
+            focus = (50, position(focus[1], 1 / ratio, 1 / HERO))
+    return book, {'title': title, 'artist': artist, 'date': date, 'source': 'The Metropolitan Museum of Art, New York',
+                  'objectId': object_id, 'ratio': round(ratio, 3), 'focus': list(focus), 'approved': approved}
+
+
+if __name__ == '__main__':
+    only = set(sys.argv[1:])
+    todo = [(b, v, True) for b, v in APPROVED.items()] + [(b, v, False) for b, v in PROVISIONAL.items()]
+    todo = [t for t in todo if not only or t[0] in only]
+    manifest = ROOT / 'art' / 'art.json'
+    works = json.loads(manifest.read_text())['works'] if manifest.exists() else {}
+    with ProcessPoolExecutor() as pool:
+        works.update(pool.map(build, todo))
+    books = [b['id'] for b in json.loads((ROOT / 'catalog.json').read_text())['books']]
+    print('no work yet:', [b for b in books if b not in works])
+    manifest.write_text(json.dumps({'schemaVersion': 1, 'works': {b: works[b] for b in books if b in works}},
+                                   ensure_ascii=False, indent=1) + '\n')

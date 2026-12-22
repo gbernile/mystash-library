@@ -1,0 +1,56 @@
+import { useCallback, useEffect, useRef } from 'react';
+import { Platform } from 'react-native';
+
+import { hashFor, placeFor } from './hash';
+import { navigationRef } from './routes';
+
+const onWeb = Platform.OS === 'web';
+
+/** Keeps the browser's address and back button in step with the app. Does nothing on a phone. */
+export function useBrowserHistory(rooms: string[]) {
+  const last = useRef<{ key: string; depth: number } | null>(null);
+
+  const onStateChange = useCallback(() => {
+    if (!onWeb || !navigationRef.isReady()) return;
+    const state = navigationRef.getRootState();
+    const route = state?.routes[state.index];
+    if (!state || !route) return;
+    const hash = hashFor(route);
+    const before = last.current;
+    last.current = { key: route.key, depth: state.index };
+    if (window.location.hash.slice(1) === hash) return;
+    if (!before || before.key === route.key) window.history.replaceState(null, '', `#${hash}`);
+    else if (state.index < before.depth) window.history.go(state.index - before.depth);
+    else window.location.hash = hash;
+  }, []);
+
+  useEffect(() => {
+    if (!onWeb) return;
+    const onHash = () => {
+      if (!navigationRef.isReady()) return;
+      const state = navigationRef.getRootState();
+      if (!state) return;
+      const hash = window.location.hash.slice(1);
+      const at = state.routes.map((r) => hashFor(r)).lastIndexOf(hash, state.index);
+      if (at === state.index) return;
+      if (at >= 0) navigationRef.dispatch({ type: 'POP', payload: { count: state.index - at } });
+      else {
+        const { name, params } = placeFor(hash, rooms);
+        navigationRef.dispatch({ type: 'PUSH', payload: { name, params } });
+      }
+    };
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, [rooms]);
+
+  return onStateChange;
+}
+
+/** Opens on the place named in the address, with the floor plan behind it. */
+export function initialState(rooms: string[]) {
+  if (!onWeb) return undefined;
+  const place = placeFor(window.location.hash, rooms);
+  if (place.name === 'Entrance') return undefined;
+  if (place.name === 'Plan') return { index: 0, routes: [place] };
+  return { index: 1, routes: [{ name: 'Plan' }, place] };
+}

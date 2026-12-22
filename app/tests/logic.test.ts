@@ -1,0 +1,101 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+
+import { findStory, isSensitive, score } from '../src/matcher/match.ts';
+import { hashFor, placeFor } from '../src/navigation/hash.ts';
+import { streakFrom } from '../src/progress/days.ts';
+import { chooseBooks, chooseCard } from '../src/today/chooseTour.ts';
+
+const story = (title: string, summary = '') => ({ id: title, title, summary, source: 'Test' });
+const card = (keywords: string[], echoEnabled: unknown = true) => ({ keywords, echoEnabled });
+
+test('the window only opens when echoEnabled is exactly true', () => {
+  const stories = [story('Trust and patience in business')];
+  assert.ok(findStory(card(['trust', 'patience']), stories));
+  for (const flag of [false, undefined, null, 'true', 1]) {
+    assert.equal(findStory({ keywords: ['trust', 'patience'], echoEnabled: flag }, stories), null);
+  }
+});
+
+test('one matching word is not enough; two words or one phrase are', () => {
+  assert.equal(findStory(card(['trust', 'geometry']), [story('Trust in banks grows')]), null);
+  assert.ok(findStory(card(['trust', 'bank']), [story('Trust in banks grows')]));
+  assert.ok(findStory(card(['climate change']), [story('Towns prepare for climate change')]));
+});
+
+test('keywords match whole words and simple plurals, and repeats count once', () => {
+  assert.equal(score(['art'], 'The party started'), 0);
+  assert.equal(score(['habits', 'habit'], 'A habit worth keeping'), 1);
+  assert.equal(score(['economies'], 'A small economy'), 1);
+});
+
+test('sensitive stories are never used, and look-alike words are fine', () => {
+  for (const title of ['Three killed in crash', 'War enters second year', 'Deaths rise after floods', 'Town mourns its mayor']) {
+    assert.ok(isSensitive(story(title)), title);
+  }
+  for (const title of ['Warm weather wins award', 'Executives miss a deadline', 'A new diet for software']) {
+    assert.equal(isSensitive(story(title)), false, title);
+  }
+});
+
+test('the best-scoring story wins', () => {
+  const best = findStory(card(['trust', 'patience', 'planning']), [story('Trust and patience'), story('Trust, patience and planning')]);
+  assert.equal(best?.title, 'Trust, patience and planning');
+});
+
+const catalog = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));
+
+test('today has three books from three rooms, the same for the whole day', () => {
+  for (let day = 1; day <= 28; day++) {
+    const key = `2027-02-${String(day).padStart(2, '0')}`;
+    const books = chooseBooks(catalog.books, new Map(), key);
+    assert.equal(new Set(books.map((b) => b.category)).size, 3);
+    assert.deepEqual(chooseBooks(catalog.books, new Map(), key), books);
+  }
+});
+
+test('finished books are skipped', () => {
+  const [first] = chooseBooks(catalog.books, new Map(), '2027-01-01');
+  const next = chooseBooks(catalog.books, new Map([[first!.id, first!.cardCount]]), '2027-01-01');
+  assert.ok(!next.some((b) => b.id === first!.id));
+});
+
+test('today prefers unread ideas, and among those one with a story', () => {
+  const cards = ['a', 'b', 'c'].map((id) => ({ id })) as never[];
+  const day = '2027-01-01';
+  assert.equal(chooseCard(cards, new Set(['a', 'c']), () => false, day)?.id, 'b');
+  for (const id of ['b', 'c']) assert.equal(chooseCard(cards, new Set(['a']), (c) => c.id === id, day)?.id, id);
+  assert.ok(chooseCard(cards, new Set(['a', 'b', 'c']), () => false, day));
+});
+
+test('streaks survive until the end of the next day', () => {
+  const now = new Date(2026, 11, 22, 9);
+  assert.equal(streakFrom(['2026-12-20', '2026-12-21', '2026-12-22'], now), 3);
+  assert.equal(streakFrom(['2026-12-20', '2026-12-21'], now), 2);
+  assert.equal(streakFrom(['2026-12-20'], now), 0);
+});
+
+test('web addresses lead back to the same place', () => {
+  const rooms = ['Philosophy', 'Science'];
+  for (const place of [
+    { name: 'Room', params: { room: 'Science' } },
+    { name: 'Idea', params: { id: 'walden-001', walk: 'book' } },
+    { name: 'Idea', params: { id: 'walden-001', walk: 'today' } },
+    { name: 'Window', params: { id: 'art-of-war-012' } },
+    { name: 'Plan', params: undefined },
+  ]) {
+    assert.deepEqual(placeFor(`#${hashFor(place)}`, rooms), place);
+  }
+  assert.equal(placeFor('#nonsense', rooms).name, 'Entrance');
+});
+
+test('every book in the catalogue has a picture and its cards belong to it', () => {
+  const art = JSON.parse(readFileSync(new URL('../../art/art.json', import.meta.url), 'utf8'));
+  for (const book of catalog.books) {
+    assert.ok(art.works[book.id], book.id);
+    const deck = JSON.parse(readFileSync(new URL(`../../decks/${book.id}.json`, import.meta.url), 'utf8'));
+    assert.equal(deck.length, book.cardCount, book.id);
+    assert.ok(deck.every((c: { id: string }) => c.id.replace(/-\d+$/, '') === book.id), book.id);
+  }
+});
