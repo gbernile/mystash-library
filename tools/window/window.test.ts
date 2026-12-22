@@ -3,7 +3,7 @@ import { test } from 'node:test';
 
 import { tokenizer } from './embed.ts';
 import { FEEDS, parseFeed } from './feeds.ts';
-import { closeness, isWelcome, publish, type IdeaCard } from './pair.ts';
+import { candidates, closeness, finalScore, isWelcome, publish, CLOSE_ENOUGH, type IdeaCard } from './pair.ts';
 
 const RSS = `<rss><channel><title>BBC News</title><item>
   <title><![CDATA[Bakers &amp; makers: it's back]]></title><description><![CDATA[A <b>small</b> revival.]]></description>
@@ -54,7 +54,7 @@ const row = (...scores: number[]) => Float32Array.from(scores);
 
 test('only close pairs are published, best first, three at most, without summaries', () => {
   const stories = ['a', 'b', 'c', 'd', 'e'].map((id) => story(id));
-  const list = publish([idea('x-1'), idea('x-2'), idea('x-3', 'true')], stories, [row(0.5, 0.6, 0.45, 0.44, 0.1), row(0.4, 0, 0, 0, 0), row(0.9, 0, 0, 0, 0)], null, [], now);
+  const list = publish([idea('x-1'), idea('x-2'), idea('x-3', 'true')], stories, [row(0.5, 0.6, 0.45, 0.44, 0.1), row(0.39, 0, 0, 0, 0), row(0.9, 0, 0, 0, 0)], null, [], now);
   assert.deepEqual(list.matches, { 'x-1': ['b', 'a', 'c'] });
   assert.deepEqual(list.stories.map((s) => s.id), ['a', 'b', 'c']);
   assert.ok(!JSON.stringify(list).includes('Secret'));
@@ -76,6 +76,18 @@ test('a story that is a little close to everything loses part of its head start'
   const v = (...x: number[]) => [Float32Array.from(x), Float32Array.from(x)];
   const [first] = closeness([v(1, 0, 0.5), v(0, 1, 0.5)], [v(0.5, 0, 0), v(0, 0, 1)]);
   assert.ok(first![0]! > first![1]!);
+});
+
+test('the closest two stories of each idea are judged, closest first', () => {
+  const pairs = candidates([row(0.5, 0.37, 0.41), row(0.2, 0.3, 0.45)]);
+  assert.deepEqual(pairs.map(({ card, story }) => [card, story]), [[0, 0], [1, 2], [0, 2]]);
+});
+
+test('a yes lets a pair in, a no keeps it out, and without a verdict it must be closer', () => {
+  const passes = (closeness: number, verdict?: number) => finalScore(closeness, verdict) >= CLOSE_ENOUGH;
+  assert.ok(passes(0.37, 5));
+  assert.ok(!passes(0.44, -6));
+  assert.ok(passes(0.44) && !passes(0.42));
 });
 
 test('programme pages and sensitive stories are not welcome', () => {

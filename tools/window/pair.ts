@@ -2,10 +2,16 @@ import { isSensitive } from '../../app/src/matcher/match.ts';
 import { MAX_AGE, type FeedStory } from './feeds.ts';
 
 /**
- * How close an idea and a story must be. Chosen by reading pairs from ten separate weeks of stories:
- * above it about five in six made sense, and a stricter limit helped little. From 0.40 down it is about half.
+ * Two steps decide a match. `closeness` finds pairs that may fit, and the judge reads those pairs. The final
+ * score adds a little for its yes and takes a little away for its no. The limits come from reading pairs
+ * from ten weeks of stories; see README.md.
  */
-export const CLOSE_ENOUGH = 0.43;
+export const CLOSE_ENOUGH = 0.4;
+const WORTH_JUDGING = 0.36;
+const JUDGED_PER_CARD = 2;
+const WEIGHT = 0.01;
+/** A pair the judge had no time for counts as a mild no, so it must be closer. */
+const NOT_JUDGED = -3;
 const PER_CARD = 3;
 
 export type Published = {
@@ -52,10 +58,28 @@ export function closeness(cards: Float32Array[][], stories: Float32Array[][]): F
   return raw.map((row, c) => row.map((x, s) => x - (perCard[c]! - all) / 2 - (perStory[s]! - all) / 2));
 }
 
+export type Candidate = { card: number; story: number; closeness: number };
+
+/** The pairs worth reading, closest first. */
+export function candidates(scores: Float32Array[]): Candidate[] {
+  return scores
+    .flatMap((row, card) =>
+      [...row]
+        .map((closeness, story) => ({ card, story, closeness }))
+        .filter((pair) => pair.closeness >= WORTH_JUDGING)
+        .sort((a, b) => b.closeness - a.closeness)
+        .slice(0, JUDGED_PER_CARD),
+    )
+    .sort((a, b) => b.closeness - a.closeness);
+}
+
+export const finalScore = (closeness: number, verdict = NOT_JUDGED) => closeness + WEIGHT * verdict;
+
 /** The new list: today's pairs, plus earlier ones whose story is still recent. */
 export function publish(
   cards: IdeaCard[],
   stories: FeedStory[],
+  /** Scores by card (row) and story, 0 for pairs that were not worth judging. */
   scores: Float32Array[],
   earlier: Published | null,
   never: string[] = [],
