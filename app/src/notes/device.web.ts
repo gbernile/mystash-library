@@ -1,4 +1,4 @@
-export const notesUrl = (_webUrl?: string): string | undefined => '/api/notes';
+export const notesUrl = (_webUrl?: string): string | undefined => '/notes';
 
 /** Only the kind of browser and computer, never its full description. */
 export function deviceName() {

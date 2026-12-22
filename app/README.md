@@ -45,7 +45,7 @@ While it is a test version, `hosting/_headers` keeps it out of search engines.
 
 ### Testers' notes
 
-The note tab on every screen sends a tester's note to `/api/notes` (`hosting/worker.mjs`, `hosting/notes.mjs`). Notes are kept in a private
+The note tab on every screen sends a tester's note to `/notes` (`hosting/worker.mjs`, `hosting/notes.mjs`). Notes are kept in a private
 Durable Object at Cloudflare, not in this repository, because the repository is public. Reading and deleting them takes a key; only its SHA-256
 fingerprint is in the code. To change the key, replace `KEY_SHA256`. When testing ends: read the notes, delete them, and set
 `"features": { "notes": false }` in `catalog.json`.

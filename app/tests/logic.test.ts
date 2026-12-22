@@ -358,7 +358,7 @@ test('a note is kept until the museum clearly says it arrived', async (t) => {
     sizes.push(JSON.parse(init.body).notes.length);
     return answers[sizes.length - 1]!;
   });
-  const left = await deliver({ who: '', waiting }, '/api/notes', 'Test');
+  const left = await deliver({ who: '', waiting }, '/notes', 'Test');
   assert.deepEqual([left.length, left[0]!.id], [25, 'n20']);
   assert.deepEqual(sizes, [20, 20]);
 });
@@ -379,7 +379,7 @@ test('only the promised fields of a note are kept, and only with the key can the
   assert.equal(kept!.text.length, 3000);
 
   const box = { add: () => true, list: () => ['secret'], remove: () => 1 };
-  const ask = async (init?: RequestInit) => (await answerNotes(new Request('https://museum.test/api/notes', init), box)).status;
+  const ask = async (init?: RequestInit) => (await answerNotes(new Request('https://museum.test/notes', init), box)).status;
   assert.equal(await ask({ method: 'POST', body: JSON.stringify(sent) }), 200);
   assert.equal(await ask({ method: 'POST', body: JSON.stringify(sent), headers: { origin: 'https://elsewhere.test' } }), 403);
   assert.equal(await ask(), 401);
