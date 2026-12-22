@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 
+import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { canShare, copy, share } from '../guide/handOver';
 import { messageFor, OPENERS, STORY_OPENER } from '../guide/question';
@@ -11,6 +12,7 @@ import { Body, Go, Small } from './ui';
 
 /** Hands a question about an idea, or about an idea and a news story, to the reader's own AI app. */
 export function AskGuide({ card, book, story }: { card: Card; book: Book; story?: Story }) {
+  const { webUrl } = useLibrary().catalog;
   const openers = story ? [STORY_OPENER] : OPENERS;
   const [question, setQuestion] = useState(story ? STORY_OPENER : '');
   const [note, setNote] = useState<string | null>(null);
@@ -23,7 +25,7 @@ export function AskGuide({ card, book, story }: { card: Card; book: Book; story?
   const handOver = async (how: 'share' | 'copy') => {
     if (!ready) return;
     tick();
-    const message = messageFor(question, { card, book, story });
+    const message = messageFor(question, { card, book, story, webUrl });
     try {
       if (how === 'share') await share(message);
       else setNote((await copy(message)) ? 'Copied. Paste it into your AI app.' : 'It couldn’t be copied here.');

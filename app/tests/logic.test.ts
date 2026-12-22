@@ -114,13 +114,22 @@ test('the audio guide picks an English voice, and only when one stands out', () 
   assert.equal(bestVoice([voice('Elsa', 'it-IT', 'Enhanced'), voice('Sam', 'en-US')]), undefined);
 });
 
+test('links from outside keep opening the museum in the same places', () => {
+  // The plugin for AI apps builds these addresses itself
+  const rooms = ['Philosophy'];
+  assert.deepEqual(placeFor('#idea-walden-001', rooms), { name: 'Idea', params: { id: 'walden-001', walk: 'book' } });
+  assert.deepEqual(placeFor('#ideas-walden', rooms), { name: 'Ideas', params: { bookId: 'walden' } });
+  assert.deepEqual(placeFor('#room-philosophy', rooms), { name: 'Room', params: { room: 'Philosophy' } });
+});
+
 test('a question for an AI app carries the idea, its original words and the story', () => {
   const idea = { headline: 'H1', insight: 'I1', takeaway: 'T1', sourceQuote: 'Q1', sourceCitation: 'C1' } as Card;
   const book = { title: 'Walden', author: 'Thoreau' } as Book;
   const plain = messageFor(' Why? ', { card: idea, book });
   assert.ok(plain.startsWith('Why?\n\n'));
   for (const part of ['Walden', 'Thoreau', 'H1', 'I1', 'T1', '“Q1”', 'C1']) assert.ok(plain.includes(part), part);
-  assert.ok(!/news|undefined/.test(plain));
+  assert.ok(!/news|undefined|museum/.test(plain));
+  assert.ok(messageFor('Why?', { card: { ...idea, id: 'walden-001' }, book, webUrl: 'https://example.com/museum/' }).includes('https://example.com/museum/#idea-walden-001'));
   const real = messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'BBC', url: 'https://example.com/1' } });
   for (const part of ['in the news today', 'S1', 'BBC', 'https://example.com/1']) assert.ok(real.includes(part), part);
   assert.match(messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'Test', sample: true } }), /An invented news story/);

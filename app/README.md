@@ -31,6 +31,7 @@ npm run web:preview    # self-contained web build in dist/
 `catalog.json` can switch features off for everyone with a `features` object, for example `"features": { "window": false, "guide": false }`. It can also carry, without an app update:
 
 - `feeds`: a new list of `{ source, url }`, if a news feed closes
+- `webUrl`: the museum's public web address, once it has one. Questions handed to an AI app then link back to their idea
 - `neverMatch`: more word beginnings that keep a story out of the window
 
 Set `EXPO_PUBLIC_LIBRARY_BASE` to read the library from somewhere other than the `main` branch.
