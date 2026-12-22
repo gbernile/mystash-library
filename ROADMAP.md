@@ -25,7 +25,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 
 ### Live World Echo
 - Echo runs **only** when `card.echoEnabled === true`. Missing/false/non-boolean = off.
-- Safeguards: tragedy-topic blocklist; require 2+ keyword hits or a phrase hit; calmer feeds (business, science, tech, education); "Matched automatically" label; user switch to turn Echo off; show only title + source + link, never article text.
+- Safeguards: tragedy-topic blocklist; stories are paired with ideas by meaning, not by shared keywords, in a scheduled GitHub job (`tools/window/README.md`); calmer feeds (business, science, tech, education, arts); "Matched automatically" label; user switch to turn Echo off; show only title + source + link, never article text.
 - The museum never pays for AI answers (G, 2026-12-22). "Ask the guide" hands the question to the reader's own AI app; answers appear there, not in the museum. No API keys: Google's and Anthropic's API terms say "not for consumer use".
 
 ### App architecture
@@ -35,7 +35,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 - Progress keyed by card ID, so deck updates never reset streaks or duplicate cards.
 - App tolerates unknown fields (future-proof); feature switches can live in `catalog.json`.
 - At scale, serve repo files via jsDelivr CDN; full book texts may move to a separate repo.
-- Web build can't read RSS (browser CORS): web testers see sample stories; live Echo is tested in the phone app (Expo Go → TestFlight / Play closed test).
+- Phones and the web build read the same published list of real stories (`window` branch). A web preview that blocks other sites shows sample stories.
 - Design: Warm Editorial Sanctuary theme, Today's 3-Minute Stash, Hands-Free Commute Audio, Go Deeper sheets (Idea Deep Dive with "Read original" links; Echo Deep Dive with up to 3 related stories + Read/Watch links).
 
 ---
@@ -61,7 +61,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 2. **Full v1 features:** live RSS Echo with safeguards, "Ask the guide" through the reader's own AI app, audio, quizzes, streaks, reminders.
 3. **Web test-launch** on GitHub Pages.
    - After the freeze: try on real phones how ChatGPT, Claude and Gemini receive shared text. A link back into the museum can be added once the app has web links.
-   - Before release: improve how often news fits an idea. On 2026-12-22 real headlines matched about 1 idea in 100, some loosely (G: important). Options: more feeds, better keywords in the decks, or a smarter matcher.
+   - News matching: built 2026-12-22 (by meaning, on GitHub). Before release, re-read a week of matches and consider more calm feeds.
    - If the app is ever sold or shows ads: Project Gutenberg's licence then asks for a royalty or for its name and pages to be taken out of the texts. Check it first.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
 5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.

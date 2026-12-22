@@ -4,14 +4,14 @@ import { test } from 'node:test';
 
 import { bestVoice, scriptFor, sentences } from '../src/audio/script.ts';
 import { inSections } from '../src/content/sections.ts';
-import { findStories, isSensitive, score } from '../src/matcher/match.ts';
+import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
 import { messageFor } from '../src/guide/question.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
 import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
 import { nextHour, planReminders } from '../src/reminder/plan.ts';
-import { FEEDS, parseFeed } from '../src/sources/feeds.ts';
+import { parseNews } from '../src/sources/news.ts';
 import { chooseBooks, chooseCard, chooseSpares } from '../src/today/chooseTour.ts';
 
 const story = (title: string, summary = '') => ({ id: title, title, summary, source: 'Test' });
@@ -69,33 +69,25 @@ test('the best stories come first, three at most', () => {
   assert.equal(found[0], 'Trust, patience and planning');
 });
 
-const RSS = `<rss><channel><title>BBC News</title><item>
-  <title><![CDATA[Bakers &amp; makers: it's back]]></title><description><![CDATA[A <b>small</b> revival.]]></description>
-  <link>https://www.bbc.co.uk/news/articles/a?x=1&amp;y=2</link><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item>
-  <item><title>Old</title><link>https://www.bbc.co.uk/old</link><pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate></item>
-  <item><title>Unsafe</title><link>javascript:alert(1)</link><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>`;
-const ATOM = `<feed xml:lang="en"><title>The Conversation</title><link rel="self" href="https://theconversation.com/feed"/><entry>
-  <published>2026-12-21T14:25:52Z</published><updated>2026-12-21T14:25:52Z</updated>
-  <link rel="alternate" type="text/html" href="https://theconversation.com/letters-1"/><title>Why we still write letters</title>
-  <content type="html">&lt;figure&gt;&lt;figcaption&gt;A photo&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Letters &amp;amp; patience.&lt;/p&gt;</content></entry></feed>`;
+const list = (over = {}) =>
+  JSON.stringify({ updatedAt: '2026-12-22T06:00:00Z', stories: [{ id: 'a', title: 'A', source: 'Test', url: 'https://a.test/' }, { id: 'b', title: 'B', source: 'Test', url: 'https://b.test/' }], matches: { 'x-001': ['b', 'gone', 'a'] }, ...over });
+const now = Date.parse('2026-12-22T12:00:00Z');
 
-test('news feeds of both kinds are read, without old stories or unsafe links', () => {
-  const now = Date.parse('2026-12-22T12:00:00Z');
-  assert.deepEqual(parseFeed(RSS, 'BBC News', now), [
-    {
-      id: 'https://www.bbc.co.uk/news/articles/a?x=1&y=2',
-      title: "Bakers & makers: it's back",
-      summary: 'A small revival.',
-      source: 'BBC News',
-      url: 'https://www.bbc.co.uk/news/articles/a?x=1&y=2',
-    },
-  ]);
-  const [letter] = parseFeed(ATOM, 'The Conversation', now);
-  assert.equal(letter?.url, 'https://theconversation.com/letters-1');
-  assert.equal(letter?.title, 'Why we still write letters');
-  assert.equal(letter?.summary, 'Letters & patience.');
-  assert.deepEqual(parseFeed('<html>Not a feed</html>', 'x', now), []);
-  assert.ok(FEEDS.every((f) => f.url.startsWith('https://')));
+test('published pairs are followed in order, and only for cards that allow it', () => {
+  const news = parseNews(list(), now)!;
+  const idea = (id: string, echoEnabled: unknown = true) => ({ id, keywords: ['a', 'b'], echoEnabled });
+  assert.deepEqual(storiesFor(idea('x-001'), news).map((s) => s.id), ['b', 'a']);
+  assert.deepEqual(storiesFor(idea('x-001', 'true'), news), []);
+  assert.deepEqual(storiesFor(idea('x-002'), news), []);
+  assert.deepEqual(storiesFor(idea('constructor'), news), []);
+});
+
+test('a damaged or old list closes the window, and unsafe links are dropped', () => {
+  assert.equal(parseNews('', now), null);
+  assert.equal(parseNews('[]', now), null);
+  assert.equal(parseNews(list(), now + 4 * 24 * 60 * 60 * 1000), null);
+  const unsafe = parseNews(list({ stories: [{ id: 'a', title: 'A', source: 'Test', url: 'javascript:alert(1)' }] }), now);
+  assert.deepEqual(unsafe?.stories, []);
 });
 
 test('the audio guide reads a card in sentences and leaves nothing out', () => {

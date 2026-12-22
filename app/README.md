@@ -17,8 +17,8 @@ npm run web:preview    # self-contained web build in dist/
 |---|---|
 | `src/content/` | Reads `catalog.json`, `decks/` and `art/` from this repo, keeps a copy on the phone, and falls back to the bundled catalogue and ten welcome cards when offline |
 | `src/reader/` | Whole books: fetches a text from `books/` and its list of chapters from `books/reader/`, keeps both on the phone, and lays them out in pages. See `books/README.md` |
-| `src/sources/` | News stories. The phone reads public RSS and Atom feeds (`feeds.ts`) at most twice a day; browsers can't, so the web version shows invented samples |
-| `src/matcher/` | Pairs a card with a story. Opens the window only when `echoEnabled === true`, needs two keyword hits or one phrase with the subject in the title, and skips sensitive news |
+| `src/sources/` | Today's news. The app downloads one small list, `window.json`, made four times a day by `tools/window` and kept on the `window` branch. A web page that can't reach it shows invented samples |
+| `src/matcher/` | Finds a card's stories in that list. Opens the window only when `echoEnabled === true`, and holds the words that mark sensitive news. Keyword matching is only for the samples |
 | `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free |
 | `src/guide/` | "Ask the guide": puts a question, the idea and its original words into one message, and hands it to the reader's own AI app through the share menu or by copying. No keys, no calls to AI services |
 | `src/haptics.ts` | Small vibrations |
@@ -30,7 +30,6 @@ npm run web:preview    # self-contained web build in dist/
 
 `catalog.json` can switch features off for everyone with a `features` object, for example `"features": { "window": false, "guide": false }`. It can also carry, without an app update:
 
-- `feeds`: a new list of `{ source, url }`, if a news feed closes
 - `webUrl`: the museum's public web address, once it has one. Questions handed to an AI app then link back to their idea
 - `neverMatch`: more word beginnings that keep a story out of the window
 

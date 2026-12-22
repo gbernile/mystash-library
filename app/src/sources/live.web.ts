@@ -1,6 +1,12 @@
-import type { Feed } from './feeds';
+import { WINDOW_URL } from '../config';
+import { parseNews } from './news';
 import { sampleStories } from './sampleStories';
-import type { Story } from './types';
+import type { News } from './types';
 
-/** Browsers aren't allowed to read other sites' feeds, so the web version shows invented stories, marked as samples. */
-export const loadStories = async (_feeds: Feed[]): Promise<Story[]> => sampleStories;
+/** Real news where the page may fetch it. A preview that blocks other sites shows invented stories, marked as samples. */
+export async function loadNews(): Promise<News> {
+  const news = await fetch(WINDOW_URL, { signal: AbortSignal.timeout(3000) })
+    .then(async (response) => (response.ok ? parseNews(await response.text()) : null))
+    .catch(() => null);
+  return news ?? { stories: sampleStories };
+}

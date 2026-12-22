@@ -1,0 +1,12 @@
+{
+  "name": "window",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.ts",
+    "test": "node --test '*.test.ts'"
+  },
+  "dependencies": {
+    "onnxruntime-node": "^1.22.0"
+  }
+}

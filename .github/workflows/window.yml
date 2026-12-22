@@ -1,0 +1,40 @@
+name: Window news
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: window
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/cache@v4
+        with:
+          path: tools/window/model
+          key: all-MiniLM-L6-v2
+      - run: npm ci && npm test && ./get-model.sh
+        working-directory: tools/window
+        env:
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+      - name: Pair today's stories with ideas
+        run: |
+          if git fetch --depth 1 origin window; then git show FETCH_HEAD:window.json > "$RUNNER_TEMP/window.json"; fi
+          node tools/window/build.ts "$RUNNER_TEMP/window.json"
+      - name: Publish to the window branch, as its only commit
+        run: |
+          git switch --orphan publish
+          cp "$RUNNER_TEMP/window.json" .
+          git add window.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Today's window"
+          git push --force origin publish:window

@@ -41,8 +41,6 @@ export type Catalog = {
   /** The parts of a room, in the order a visitor meets them. */
   sections?: Record<string, string[]>;
   features?: Record<string, unknown>;
-  /** Replaces the app's own list of news feeds. */
-  feeds?: { source: string; url: string }[];
   /** Where the museum can be visited on the web, once it is public. Shared questions then link back to their idea. */
   webUrl?: string;
   /** Extra words that keep a story out of the window, on top of the app's own list. */
