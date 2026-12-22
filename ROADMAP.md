@@ -26,7 +26,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progres
 
 ### Live World Echo
 - Echo runs **only** when `card.echoEnabled === true`. Missing/false/non-boolean = off.
-- Safeguards: tragedy-topic blocklist; stories are paired with ideas by meaning, not by shared keywords, in a scheduled GitHub job (`tools/window/README.md`); calmer feeds (business, science, tech, education, arts); "Matched automatically" label; user switch to turn Echo off; show only title + source + link, never article text.
+- Safeguards: tragedy-topic blocklist; stories are paired with ideas by meaning, not by shared keywords, and each pair is checked by a small language model, in a scheduled GitHub job (`tools/window/README.md`); calmer feeds (business, science, tech, education, arts); "Matched automatically" label; user switch to turn Echo off; show only title + source + link, never article text.
 - The museum never pays for AI answers (G, 2026-12-22). "Ask the guide" hands the question to the reader's own AI app; answers appear there, not in the museum. No API keys: Google's and Anthropic's API terms say "not for consumer use".
 
 ### App architecture
@@ -63,7 +63,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progres
 2. **Full v1 features:** live RSS Echo with safeguards, "Ask the guide" through the reader's own AI app, audio, quizzes, streaks, reminders.
 3. **Web test-launch:** a test version is online at `https://museum.continuami.com` since 22 December 2026.
    - After the freeze: try on real phones how ChatGPT, Claude and Gemini receive shared text. The message links back to its idea in the museum.
-   - News matching: built 2026-12-22 (by meaning, on GitHub). Before release, re-read a week of matches and consider more calm feeds.
+   - News matching: built 2026-12-22 (by meaning, on GitHub). More sources and a second check that rejects loose pairs added the same day, tested on ten weeks of stories.
    - If the app is ever sold or shows ads: Project Gutenberg's licence then asks for a royalty or for its name and pages to be taken out of the texts. Check it first.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
 5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.
