@@ -10,6 +10,7 @@ const paths = {
   keep: 'M7 4h10v16l-5-4-5 4z',
   play: 'M8 5l11 7-11 7z',
   pause: 'M8.5 5v14M15.5 5v14',
+  note: 'M5 5h14v11h-8l-4 4v-4H5zM8.5 9h7M8.5 12h4.5',
   sound: 'M4 10v4h3l5 4V6l-5 4zM15.5 9.5a3.6 3.6 0 0 1 0 5M18 7a7.2 7.2 0 0 1 0 10',
 };
 

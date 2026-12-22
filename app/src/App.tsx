@@ -12,10 +12,11 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { NarratorProvider } from './audio/NarratorProvider';
-import { LibraryProvider } from './content/LibraryProvider';
+import { LibraryProvider, useLibrary } from './content/LibraryProvider';
 import { forgetOldKeys } from './guide/forgetOldKeys';
 import { navigationRef, type Routes } from './navigation/routes';
 import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
+import { NoteTab } from './notes/NoteTab';
 import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
@@ -63,6 +64,7 @@ function Museum() {
     LibreCaslonText_400Regular_Italic,
   });
   const { ready } = useProgress();
+  const { features } = useLibrary();
   const open = ready && (fontsLoaded || !!fontError);
   const start = useMemo(() => initialState(ROOM_NAMES), []);
   const onStateChange = useBrowserHistory(ROOM_NAMES);
@@ -108,6 +110,7 @@ function Museum() {
         <Stack.Screen name="Quiz" component={QuizScreen} />
       </Stack.Navigator>
       <ReminderKeeper />
+      {features.notes && <NoteTab />}
     </NavigationContainer>
   );
 }

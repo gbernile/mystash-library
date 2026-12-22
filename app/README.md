@@ -27,6 +27,7 @@ npm run web:host       # the same, with the settings for its public address
 | `src/today/` | Chooses the day's three works, with a story in the window for at least one when it can |
 | `src/navigation/` | Screens, and the web address for each one |
 | `src/reminder` | The daily notification: which books it names, and the phone's own list |
+| `src/notes/` | The testers' note tab |
 | `src/rooms.ts` | The rooms: walls and place on the floor plan |
 
 `catalog.json` can switch features off for everyone with a `features` object, for example `"features": { "window": false, "guide": false }`. It can also carry, without an app update:
@@ -41,6 +42,15 @@ Set `EXPO_PUBLIC_LIBRARY_BASE` to read the library from somewhere other than the
 Cloudflare builds and hosts it for free, from `main`, as the project `museum-web` (`wrangler.jsonc`). Root directory: `app`. Build command:
 `npm run web:host`. Deploy command: `npx wrangler@4 deploy`. Watch paths: `app/*`, `art/*`, `books/*`, `decks/*`, `catalog.json`.
 While it is a test version, `hosting/_headers` keeps it out of search engines.
+
+### Testers' notes
+
+The note tab on every screen sends a tester's note to `/api/notes` (`hosting/worker.mjs`, `hosting/notes.mjs`). Notes are kept in a private
+Durable Object at Cloudflare, not in this repository, because the repository is public. Reading and deleting them takes a key; only its SHA-256
+fingerprint is in the code. To change the key, replace `KEY_SHA256`. When testing ends: read the notes, delete them, and set
+`"features": { "notes": false }` in `catalog.json`.
+
+To try it on a computer: `npm run web:host && npx wrangler@4 dev`.
 
 ## Pictures
 
