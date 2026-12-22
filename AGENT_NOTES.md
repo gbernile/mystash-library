@@ -40,6 +40,15 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Wave 2 complete, and rewrite batch 1 accepted`
+
+- **Last 14 Wave 2 decks:** all pass and are registered (222 books, 5,928 cards). All 380 quotes match their sources, all links work, the source files are intact.
+- **Rewrite batch 1:** all 20 decks pass and have moved from `handoff/rewrite/` to `decks/`. Only the permitted fields changed. This is the quality to keep.
+- **Corrected by Claude, no action needed:** British spellings in 6 decks (`history-civilization-england`, `conquest-of-mexico`, `histories-polybius`, `essays-bacon`, `mutual-aid`, `origin-of-species`); 18 quiz questions that asked about the commentary instead of the passage (10 in `art-of-war`); the titles are now "Germania" and "The Histories".
+- **Texts:** `travels-marco-polo` now has its two volumes, without Cordier's 1920 addenda. Cross-references such as "see note 359" had been lost in the Standard Ebooks texts of Gibbon and Pepys and are back.
+- **Two new rules in ROADMAP.md, "House style":** vary the setting of the takeaways (too many were about a shared task, group or project), and quiz questions ask about the passage, not the commentary.
+- **Next for `[GPT]`:** rewrite batch 2, the next 40 registered decks in `catalog.json` order, `discourses-on-livy` to `enquiry-human-understanding` (1,046 cards), staged in `handoff/rewrite/`. Then stop for the audit. Wave 3 has not started.
+
 ### `[2026-12-22] [GPT] — Registered house-style rewrite batch 1: 20/20 decks staged (complete)`
 
 - **Instruction received:** Genni authorized one 20-deck Wave 1 rewrite batch after completing the 14-book Wave 2 handoff. Rewrites are staged exclusively under `handoff/rewrite/`; registered `decks/`, catalog, roadmap and reader files remain untouched. Only insight, takeaway, deepDive, bridgePrompt, quiz and citation form may differ.
