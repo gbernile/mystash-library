@@ -49,23 +49,22 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
     return map;
   }, [books]);
 
-  const version = shelf.catalog.updatedAt;
   const getDeck = useCallback(
     (bookId: string) => {
       const book = byId.get(bookId);
       if (!book) return Promise.resolve([]);
-      const key = `${bookId}@${version}`;
+      const key = `${bookId}@${book.deckVersion}`;
       const known = decks.current.get(key);
       if (known) return known;
-      const loading = loadDeck(book, version).then(({ cards, complete }) => {
-        // Try again next time if we only had the bundled cards.
+      const loading = loadDeck(book).then(({ cards, complete }) => {
+        // Try again next time if the newest cards couldn't be fetched.
         if (!complete) decks.current.delete(key);
         return cards;
       });
       decks.current.set(key, loading);
       return loading;
     },
-    [byId, version],
+    [byId],
   );
 
   const value = useMemo(
