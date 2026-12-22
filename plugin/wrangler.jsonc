@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "museum-of-human-ideas",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "public", "binding": "ASSETS" },
+  // Nothing readers ask is logged
+  "observability": { "enabled": false },
+  // Keeps OPENAI_CHALLENGE, which is set on Cloudflare's website
+  "keep_vars": true
+}

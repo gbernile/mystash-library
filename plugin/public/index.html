@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Museum of Human Ideas for your AI</title>
+  <meta name="description" content="Let your own AI assistant search the Museum of Human Ideas, open an idea and plan a visit.">
+  <style>
+    body { margin: 0; background: #080504; color: #f1e7d8; font: 18px/1.65 Georgia, "Times New Roman", serif; }
+    main { max-width: 38rem; margin: 0 auto; padding: 4rem 1.5rem; }
+    h1 { font-size: 2.3rem; font-weight: 400; line-height: 1.15; margin: 0 0 1rem; }
+    h2 { font-size: 1.4rem; font-weight: 400; color: #e0a06a; margin: 3rem 0 .5rem; padding-top: 1.5rem; border-top: 1px solid #3a322c; }
+    a { color: #e0a06a; }
+    code { font-size: 1rem; background: #1d1613; padding: .3rem .6rem; border-radius: 4px; overflow-wrap: anywhere; }
+    li { margin: .4rem 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Museum of Human Ideas</h1>
+  <p>Add the museum to your own AI assistant. It can then search ideas from classic books, open one with the author’s own words and their source, and suggest a visit on any theme.</p>
+  <p>It’s free, and there’s no account to make here. Your assistant answers under your own plan with it.</p>
+
+  <h2 id="add">Add it to your AI</h2>
+  <ol>
+    <li>In your assistant’s settings on a computer, look for connectors, plugins or custom apps, and choose to add a custom one.</li>
+    <li>Paste this address: <br><code id="address">/mcp</code></li>
+    <li>If it asks how to sign in, choose no authentication.</li>
+  </ol>
+  <p>Not every assistant, plan or country allows this yet.</p>
+
+  <h2>Things to ask</h2>
+  <ul>
+    <li>Plan a short museum visit about patience.</li>
+    <li>What does the museum have on money and happiness?</li>
+    <li>Find two ideas that disagree about who should rule.</li>
+  </ul>
+
+  <h2 id="privacy">Privacy</h2>
+  <p><em>Last updated: 22 December 2026</em></p>
+  <ul>
+    <li><strong>What we receive:</strong> the words your assistant searches for, the ideas it opens, and the room or book it asks about. We don’t ask for your conversation, your name or your account.</li>
+    <li><strong>What we keep:</strong> nothing. The museum answers and forgets. It doesn’t log questions, use cookies on this page, or build profiles.</li>
+    <li><strong>Who else is involved:</strong> Cloudflare runs the server and, like any host, handles technical data such as internet addresses under its <a href="https://www.cloudflare.com/privacypolicy/">own privacy policy</a>. Your assistant’s company handles your conversation under its policy.</li>
+    <li><strong>Sharing:</strong> we don’t sell or share anything.</li>
+  </ul>
+
+  <h2 id="terms">Terms</h2>
+  <ul>
+    <li>The museum is free and comes as it is, without a promise that it is always available or free of mistakes.</li>
+    <li>The books are in the public domain in the United States. If you are elsewhere, check the law where you live before reusing them.</li>
+    <li>The explanations are the museum’s own summaries, for general interest. They aren’t professional advice.</li>
+    <li>Your assistant writes its own answers, and it can get things wrong. Check a quotation against its source.</li>
+    <li>Please don’t overload the server.</li>
+  </ul>
+
+  <h2 id="support">Help</h2>
+  <p>Report a problem on the <a href="https://github.com/gbernile/mystash-library/issues">museum’s GitHub page</a>.</p>
+</main>
+<script>document.getElementById('address').textContent = location.origin + '/mcp';</script>
+</body>
+</html>
