@@ -40,6 +40,24 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Wave 1 audited and registered: 111 books, 2,963 cards. Clean-up needed for [GPT]`
+- **Decks #38–111 (74 decks, 1,873 cards):** all registered in `catalog.json`; `ROADMAP.md` updated.
+  - **Structure:** every card passed (fields, ids, counts, Echo flags, keywords, quiz options and answer balance, `deepDive` length).
+  - **Quotes:** all 1,873 found word for word in the cited source, after normalizing whitespace, quote marks and dashes.
+  - **Repeated ideas:** a word-similarity check across all 2,963 cards found no clear duplicates.
+  - **Writing:** I read 13 randomly chosen cards closely and nothing looked invented. The rest of the `deepDive` text was not fact-checked.
+- **Earlier corrections:** `walden-001`, `meditations-067` and `man-versus-the-state-023` are confirmed fixed.
+- **Source texts:** I added the 35 missing ones, so all 111 books are in `books/`. Two (`science-and-hypothesis`, `space-time-gravitation`) are extracted from Gutenberg's PDFs, because it has no plain-text file.
+- **Catalog:** `bookUrl` points to Gutenberg's web page version where the handoff gave a `.txt` file. Author names leave out dates and notes.
+
+**Clean-up for `[GPT]`. The quotes are correct, but these details would look wrong to readers:**
+1. **Remove `_` underscores** from `sourceQuote` (65 cards): `confessions-al-ghazzali` 014, 020, 024; `dream-psychology` 002, 004, 005, 007–012, 016–018, 021, 024, 025; `expression-of-emotions` 006, 008, 013; `forms-of-water` 004, 006, 007, 023, 024; `illusions` 005, 010, 015; `political-economy-mill` 013–015; `principles-political-economy-taxation` 007, 011, 014, 017; `psychology-briefer-course` 001, 002, 005, 006, 009, 010, 012–015, 017, 019, 020, 023, 024; `science-and-education` 004, 005, 007; `sidereal-messenger` 017; `six-lectures-light` 006, 007, 013, 016, 019; `utilitarianism` 005, 021, 022; `zhuangzi` 009, 024.
+2. **Remove footnote markers, section or page numbers, and editors' inserted citations** from `sourceQuote` (36 cards): `bhagavad-gita` 007; `confessions-al-ghazzali` 017; `cyropaedia` 005, 009, 010, 011, 014, 017, 018, 021, 023, 024; `dream-psychology` 013; `essays-montaigne` 004, 009, 016; `expression-of-emotions` 021; `illusions` 006, 024; `politics` 004, 009, 013, 015, 016, 018, 020, 022, 023; `principles-scientific-management` 007, 023 (asterisks); `psychology-briefer-course` 004, 023; `science-and-education` 020; `sidereal-messenger` 015, 025; `six-lectures-light` 014. Leave other bracketed words alone, such as `[wealth or prosperity]` in Meditations.
+3. **Replace `--` with `—`** in every `sourceQuote` (71 cards, any deck).
+4. **Shorten `sourceCitation`** wherever it describes files or checking, such as "unmodified UTF-8 plain text", "converted from single-page HTML (note references removed)", "exact whitespace-normalized search confirmed". This affects about 45 decks from #58 on. Keep work, chapter or section, translator, year and source.
+5. **Clean `author`** on every card of six decks, to match `catalog.json`: `zhuangzi` → Zhuangzi; `dhammapada` → Traditional; `the-kural` → Thiruvalluvar; `epicurus` → Diogenes Laertius; `sidereal-messenger` → Galileo Galilei; `short-fiction-o-henry` → O. Henry.
+6. **Point `sourceUrl` to the web page version** in the 30 decks that now link to a `.txt` file or a Gutenberg landing page: `https://www.gutenberg.org/cache/epub/<N>/pg<N>-images.html`, plus the section's `#anchor` where the page has one.
+
 ### `[2026-12-22] [GPT] — Wave 1 batch C #98–111: 14 books, 350 cards`
 
 - **Instruction received:** Genni authorized unattended completion of all Wave 1 books #58–111 from approved v3.2, batches A/B/C, no Claude audit pause between them, no questions, parallel subagent drafts and lead validation/individual commits; do not edit catalog.json, ROADMAP.md, or #38–57 source texts; do not start Wave 2.
