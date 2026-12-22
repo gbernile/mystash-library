@@ -1,6 +1,6 @@
 # Getting listed
 
-Until the plugin is listed, a reader has to add it by its address, and not every plan allows that. `ADDRESS` below is the plugin's address on Cloudflare, without `/mcp`. Rules checked on 22 December 2026.
+Until the plugin is listed, a reader has to add it by its address, and not every plan allows that. Rules checked on 22 December 2026.
 
 ## Texts for both
 
@@ -9,10 +9,10 @@ Until the plugin is listed, a reader has to add it by its address, and not every
 | Name | Museum of Human Ideas |
 | Short (30 characters) | Classic ideas, with sources |
 | One line | Search ideas from classic books, read the author's own words, and plan a visit on any theme. |
-| Server | `ADDRESS/mcp`, no sign-in |
-| Website, instructions | `ADDRESS` |
-| Privacy | `ADDRESS/#privacy` |
-| Terms | `ADDRESS/#terms` |
+| Server | `https://museum-ai.continuami.com/mcp`, no sign-in |
+| Website, instructions | `https://museum-ai.continuami.com` |
+| Privacy | `https://museum-ai.continuami.com/#privacy` |
+| Terms | `https://museum-ai.continuami.com/#terms` |
 | Support | https://github.com/gbernile/mystash-library/issues |
 | Icon | `app/assets/icon.png` |
 | Data | Read-only. Our own public collection. No personal data, no sponsored content |

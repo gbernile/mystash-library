@@ -23,18 +23,18 @@ npm run dev          # http://localhost:8787/mcp
 - `src/links.ts` makes links that open an idea or a room. They follow `app/src/navigation/hash.ts`, and a test in each folder checks it. They appear once `catalog.json` has `webUrl`, the museum's public web address.
 - `public/index.html` is the plugin's own page, with its instructions, privacy notice and terms.
 
-## Putting it online (once, free)
+## Where it runs
 
-On Cloudflare's website:
+It has been online since 22 December 2026 at `https://museum-ai.continuami.com/mcp`, on G's free Cloudflare plan. This is how it was set up, on Cloudflare's website:
 
 1. **Workers & Pages > Create application > GitHub**, and choose `gbernile/mystash-library`.
 2. Name: `museum-of-human-ideas`, exactly. Root directory: `plugin`. Build command: `npm run build`. Deploy command: `npx wrangler deploy`. Then **Save and Deploy**.
 3. In its build settings, set the watch paths to `catalog.json`, `decks/*` and `plugin/*`.
-4. In its **Domains** tab, add a new subdomain of G's domain, such as `ai.example.com`. The domain's main address stays free for the web version of the museum.
+4. In its **Domains** tab, add the subdomain `museum-ai` of `continuami.com`. Don't use `continuami.app`: a redirect there sends every address to the main website.
 
-The plugin's address is that subdomain followed by `/mcp`. Submit that address to the directories, not the `workers.dev` one.
+Submit the `museum-ai` address to the directories, not the `workers.dev` one.
 
-After that, each change to those files on `main` updates the plugin.
+Each change to those files on `main` updates the plugin.
 
 The free plan allows 100,000 requests a day and about 10 ms of computing for each. Past that, requests fail until the next day. It never needs a paid Workers plan.
 
