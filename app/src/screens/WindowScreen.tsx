@@ -13,13 +13,13 @@ import { useNav, type Routes } from '../navigation/routes';
 import { useStories } from '../sources/StoriesProvider';
 import { colors, useStage } from '../theme';
 
-/** Live World Echo: up to three stories from the news that fit the idea. */
+/** Live World Echo: up to three stories from the news that fit the idea. When none does, the reader's own AI can look further. */
 export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { height } = useStage();
   const { byId, features } = useLibrary();
-  const { windowFor } = useStories();
+  const { ready, windowFor } = useStories();
   const card = useDeck(bookIdOf(route.params.id)).cards.find((c) => c.id === route.params.id);
   const view = card && windowFor(card);
   const [story, ...more] = view?.state === 'open' ? view.stories : [];
@@ -51,7 +51,7 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
               {features.guide && book && (
                 <View style={styles.why}>
                   <Body delta={-0.5}>Ask the guide</Body>
-                  <AskGuide key={story.id} card={card} book={book} story={story} />
+                  <AskGuide key={story.id} card={card} book={book} story={story} atWindow />
                 </View>
               )}
               {more.length > 0 && (
@@ -65,6 +65,18 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
                   ))}
                 </View>
               )}
+            </>
+          )}
+          {ready && view?.state === 'dark' && features.guide && card && book && (
+            <>
+              <Title style={styles.title}>Nothing here today</Title>
+              <Body delta={-0.5}>No story we follow truly fits this idea. If your AI app can search the web, it can look further.</Body>
+              <View style={styles.why}>
+                <Body delta={-0.5} style={{ color: colors.amber }}>
+                  {card.headline}
+                </Body>
+                <AskGuide card={card} book={book} atWindow />
+              </View>
             </>
           )}
           <Go label="Back to the painting" onPress={() => (nav.canGoBack() ? nav.goBack() : back())} />

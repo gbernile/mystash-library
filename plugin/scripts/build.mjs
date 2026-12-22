@@ -22,7 +22,7 @@ for (const { id, title, author, category, section } of catalog.books) {
   const cards = read(`decks/${id}.json`);
   const book = library.books.push({ id, title, author, room: category, section }) - 1;
   for (const card of cards) {
-    const idea = library.ideas.push({ id: card.id, headline: card.headline, takeaway: card.takeaway, book }) - 1;
+    const idea = library.ideas.push({ id: card.id, headline: card.headline, takeaway: card.takeaway, book, noNews: card.echoEnabled === true ? undefined : true }) - 1;
     const weights = new Map();
     const count = (text, weight) => rootsOf(text).forEach((word) => weights.set(word, (weights.get(word) ?? 0) + weight));
     count(card.headline, 4);

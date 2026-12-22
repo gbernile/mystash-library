@@ -4,17 +4,17 @@ import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { canShare, copy, share } from '../guide/handOver';
-import { messageFor, OPENERS, STORY_OPENER } from '../guide/question';
+import { messageFor, NEWS_OPENER, OPENERS, STORY_OPENER } from '../guide/question';
 import { tick } from '../haptics';
 import type { Story } from '../sources/types';
 import { colors, fonts } from '../theme';
 import { Body, Go, Small } from './ui';
 
-/** Hands a question about an idea, or about an idea and a news story, to the reader's own AI app. */
-export function AskGuide({ card, book, story }: { card: Card; book: Book; story?: Story }) {
+/** Hands a question about an idea to the reader's own AI app. At the window, the question is about the news. */
+export function AskGuide({ card, book, story, atWindow }: { card: Card; book: Book; story?: Story; atWindow?: boolean }) {
   const { webUrl } = useLibrary().catalog;
-  const openers = story ? [STORY_OPENER] : OPENERS;
-  const [question, setQuestion] = useState(story ? STORY_OPENER : '');
+  const openers = !atWindow ? OPENERS : story ? [STORY_OPENER, NEWS_OPENER] : [NEWS_OPENER];
+  const [question, setQuestion] = useState(atWindow ? openers[0]! : '');
   const [note, setNote] = useState<string | null>(null);
   const ready = !!question.trim();
 
@@ -37,7 +37,7 @@ export function AskGuide({ card, book, story }: { card: Card; book: Book; story?
   return (
     <View style={styles.box}>
       <Small>Pick a question or write your own. The museum adds the idea and its original words, and you take it to the AI app you already use.</Small>
-      {!story &&
+      {openers.length > 1 &&
         openers.map((opener) => (
           <Pressable key={opener} accessibilityRole="radio" accessibilityState={{ checked: opener === question }} onPress={() => change(opener)} style={styles.opener}>
             <Body delta={-0.5} style={opener === question && { color: colors.amber }}>

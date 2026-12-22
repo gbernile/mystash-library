@@ -21,9 +21,14 @@ const short = z.object({
   room: z.string(),
   museum_url: z.string().optional().describe('Opens this idea in the museum'),
   room_url: z.string().optional().describe('Opens the room this idea hangs in'),
+  keep_from_news: z.literal(true).optional().describe('This idea is about grave suffering. Don’t pair it with a news story'),
 });
 
 const problem = (text: string): ToolErrorResult => ({ isError: true, content: [{ type: 'text' as const, text }] });
+
+/** How to pair ideas with the news. The museum has no news itself: the reader's AI looks for it. */
+const NEWS_RULES =
+  'Search the web for real stories from the past seven days, from trusted news sources, and give each one’s headline, source, date and link. Choose calm subjects such as science, work, technology, nature or the arts, not deaths, disasters, wars, crimes or party politics. Leave out ideas marked keep_from_news. If you can’t search the web, or nothing fits well, say so and don’t invent a story. For each pair, say what the idea helps us see in the story and where the comparison breaks down.';
 
 /** The museum as a reader's own AI sees it. Everything here only reads the public collection. */
 export function museumServer({ library, loadDeck }: Museum): McpServer {
@@ -41,12 +46,13 @@ export function museumServer({ library, loadDeck }: Museum): McpServer {
     room: book.room,
     museum_url: links.idea(idea.id),
     room_url: links.room(book.room),
+    keep_from_news: idea.noNews,
   });
 
   const server = new McpServer(
     { name: 'museum-of-human-ideas', title: 'Museum of Human Ideas', version: '1.0.0' },
     {
-      instructions: `The Museum of Human Ideas holds ${count}, all in the public domain, arranged in rooms: ${roomNames.join(', ')}. Each idea has a short explanation, something to try, and a word-for-word quotation with its source. The explanations are the museum’s own; only the quotation is the author’s words.${library.webUrl ? ' Results carry links into the museum: museum_url opens the idea or room itself, and room_url the room an idea hangs in. Readers like to go and look, so link each idea and room you mention.' : ''}`,
+      instructions: `The Museum of Human Ideas holds ${count}, all in the public domain, arranged in rooms: ${roomNames.join(', ')}. Each idea has a short explanation, something to try, and a word-for-word quotation with its source. The explanations are the museum’s own; only the quotation is the author’s words.${library.webUrl ? ' Results carry links into the museum: museum_url opens the idea or room itself, and room_url the room an idea hangs in. Readers like to go and look, so link each idea and room you mention.' : ''} When a reader asks to connect ideas with the news: ${NEWS_RULES}`,
     },
   );
 
@@ -149,6 +155,26 @@ export function museumServer({ library, loadDeck }: Museum): McpServer {
             return { name, museum_url: links.room(name), parts: parts.filter((part) => part.books.length) };
           }),
       },
+    }),
+  );
+
+  server.registerPrompt(
+    'ideas_in_the_news',
+    {
+      title: 'Ideas in this week’s news',
+      description: 'Pairs ideas from the museum with real stories from this week’s news.',
+      argsSchema: z.object({ theme: z.string().trim().max(300).optional().describe('A theme, such as patience. Leave it empty for a surprise') }),
+    },
+    ({ theme }) => ({
+      messages: [
+        {
+          role: 'user' as const,
+          content: {
+            type: 'text' as const,
+            text: `Pair three ideas from the Museum of Human Ideas${theme ? ` about ${theme}` : ''} with this week’s news. ${NEWS_RULES} Open each idea before you write about it, quote one line of the original, and link the idea and its room in the museum. Keep it short, in plain, modern English.`,
+          },
+        },
+      ],
     }),
   );
 

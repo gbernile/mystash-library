@@ -115,6 +115,25 @@ test('answers link into the museum once it has a web address', async () => {
   assert.ok((await call(without, 'search_ideas', { query: 'patience' })).answer.ideas.every((idea) => !idea.museum_url && !idea.room_url));
 });
 
+test('a ready-made prompt pairs ideas with the news, and grave ideas are marked', async () => {
+  const client = await connect();
+  const { prompts } = await client.listPrompts();
+  assert.deepEqual(prompts.map((prompt) => prompt.name), ['ideas_in_the_news']);
+  const textFor = async (args: Record<string, string>) => {
+    const { content } = (await client.getPrompt({ name: 'ideas_in_the_news', arguments: args })).messages[0]!;
+    return content.type === 'text' ? content.text : '';
+  };
+  assert.match(await textFor({ theme: 'patience' }), /about patience with this week’s news/);
+  assert.match(await textFor({}), /Ideas with this week’s news/);
+
+  const flagged = (book: string) => JSON.parse(readFileSync(new URL(`../../decks/${book}.json`, import.meta.url), 'utf8')).filter((card: any) => card.echoEnabled !== true).map((card: any) => card.id);
+  const expected = library.books.flatMap((book) => flagged(book.id));
+  assert.ok(expected.length);
+  assert.deepEqual(library.ideas.filter((idea) => idea.noNews).map((idea) => idea.id), expected);
+  assert.equal((await call(client, 'open_idea', { id: expected[0] })).answer.keep_from_news, true);
+  assert.equal((await call(client, 'open_idea', { id: 'meditations-001' })).answer.keep_from_news, undefined);
+});
+
 test('every idea in the index can be opened', async () => {
   const decks = new Map<string, Set<string>>();
   for (const { id, book } of library.ideas) {
