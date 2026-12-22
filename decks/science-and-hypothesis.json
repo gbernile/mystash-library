@@ -5,12 +5,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Not all hypotheses have the same job",
-    "insight": "Poincaré distinguishes empirically verifiable hypotheses, aids to thought and assumptions that amount to definitions or conventions. Criticism must address the role actually being played by each assumption. A useful representation need not describe underlying reality literally, while an empirical assertion cannot escape testing merely because the theory that contains it is convenient.",
-    "takeaway": "List the assumptions in one explanation and classify each as a claim to test, an aid or a convention.",
+    "insight": "Not every assumption in a theory is a claim about what really happens. Poincaré distinguishes hypotheses that can be tested, ideas that help us picture something, and choices of definitions or conventions. Each has a different purpose, so each needs a different kind of scrutiny.",
+    "takeaway": "Identify which parts of a weather chart are measured readings and which are symbols used to display them.",
     "sourceQuote": "Instead of a summary condemnation we should examine with the utmost care the rôle of hypothesis; we shall then recognise not only that it is necessary, but that in most cases it is legitimate. We shall also see that there are several kinds of hypotheses; that some are verifiable, and when once confirmed by experiment become truths of great fertility; that others may be useful to us in fixing our ideas; and finally, that others are hypotheses only in appearance, and reduce to definitions or to conventions in disguise. The latter are to be met with especially in mathematics and in the sciences to which it is applied.",
-    "sourceCitation": "Science and Hypothesis, Author’s Preface, p. xvii (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Author’s Preface, p. xvii (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=19",
-    "deepDive": "The word hypothesis can name very different elements of reasoning. A physical hypothesis might predict an observable change under specified conditions, making it eligible for empirical scrutiny. An illustrative assumption might help someone visualise the arrangement of components in a model, without claiming that the illustration is literally present in the system. A convention might define the reference point used to express a particular measurement. Poincaré's classification encourages readers to state these differences before assessing how trustworthy an explanation is. Suppose a map identifies positions using northward coordinates, includes helpful icons and predicts how a river will change after heavy rainfall. The coordinate choice, symbols and prediction each require a different assessment. Coordinate conventions should be consistently specified; icons should communicate clearly; river predictions should be compared with relevant observations. Confusing these roles can produce either unjustified confidence in a model or misplaced objections to its convenient features. State exactly what an assumption is intended to accomplish.",
+    "deepDive": "The word hypothesis can name very different elements of reasoning. A physical hypothesis might predict a change that can be observed under certain conditions, making it eligible for testing. Another kind of assumption might help someone visualize the parts of a model without claiming that the system literally contains what the picture shows. A convention might define the reference point used to express a particular measurement. Poincaré’s classification helps readers separate those different roles before judging how much to trust an explanation.\n\nImagine a map that identifies locations using coordinates, includes helpful icons, and predicts how a river will change after heavy rainfall. The choice of coordinates, symbols, and prediction each require a different assessment. The coordinates must be clearly defined and the icons must communicate clearly. The prediction should be checked against observations of the river. Confusing the roles can lead to unjustified confidence in predictions or misplaced objections to useful symbols. State what each assumption is meant to do before deciding how it can be checked.",
     "keywords": [
       "hypotheses",
       "conventions",
@@ -18,14 +18,14 @@
       "verification",
       "definitions"
     ],
-    "bridgePrompt": "How can distinguishing different types of assumptions improve the assessment of an explanation?",
+    "bridgePrompt": "Why does it matter whether an assumption is a testable claim or a way of describing something?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Poincaré emphasise about hypotheses?",
+      "question": "What does Poincaré emphasize about hypotheses?",
       "options": [
-        "They can play empirically testable, representational or conventional roles.",
-        "They all assert independently measurable facts.",
-        "They should be classified only by their popularity."
+        "They include testable claims, aids to thought, and conventions",
+        "They are testable ideas that all claim to describe nature",
+        "They are conventions that all serve to fix our understanding"
       ],
       "answerIndex": 0
     }
@@ -36,12 +36,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "A short proof can cover infinitely many cases",
-    "insight": "Poincaré's account of reasoning by recurrence identifies a compact way to establish a proposition for an unbounded sequence of cases. Rather than verifying each individual integer, mathematical induction establishes a starting case and an applicable transition. A finitely written proof can then determine something about cases no human could ever enumerate individually.",
-    "takeaway": "For a numbered sequence of claims, examine whether a base case and a general step could prove them together.",
+    "insight": "Mathematical induction is a way of proving that something holds for infinitely many cases using a finite argument. Poincaré draws attention to how it works: establish a starting case, then prove that the result for any case guarantees the result for the next one.",
+    "takeaway": "Build a short row of dominoes to see how one starting event and a repeated connection produce a larger sequence.",
     "sourceQuote": "We see, then, that in reasoning by recurrence we confine ourselves to the enunciation of the minor of the first syllogism, and the general formula which contains as particular cases all the majors. This unending series of syllogisms is thus reduced to a phrase of a few lines.",
-    "sourceCitation": "Science and Hypothesis, I. On the Nature of Mathematical Reasoning, p. 13 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter I, On the Nature of Mathematical Reasoning, p. 13 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=37",
-    "deepDive": "Suppose a mathematician has established a proposition for the first positive integer and shown that, whenever it holds for one positive integer, it must hold for the next. The result extends to every positive integer by the principle of mathematical induction. This procedure is often presented as a straightforward proof technique, but Poincaré pauses to consider its philosophical significance. The written proof offers a compact guarantee of a succession of consequences whose individual derivations would never be completed. Not every pattern is suitable for the method. Evidence from many favourable examples cannot replace the general implication from one case to its successor, and establishing that implication alone does not demonstrate the necessary starting case. A learner can benefit from separating these logical obligations while investigating patterned problems. Test examples can suggest a proposition and identify possible boundaries, but a general proof explains why the property continues. The power lies in a rigorously established relationship between successive cases, not the sheer number examined.",
+    "deepDive": "Suppose a mathematician has established a result for the first positive integer. They show that whenever it holds for one positive integer, it must hold for the next. The result extends to every positive integer by the principle of mathematical induction. This procedure is often presented as a straightforward proof technique, but Poincaré pauses to consider its philosophical significance. The written proof offers a guarantee of infinitely many consequences that could never be completely listed one by one.\n\nNot every pattern fits this method. Many favorable examples cannot replace the proof that one case implies the next. And proving that step alone does not establish that the sequence has a valid starting case. Keeping these two parts separate helps learners work through problems involving patterns. A row of dominoes provides an image of the rule, not a proof of a mathematical claim. Examples can suggest what to prove and where there might be limits. The power lies in a rigorously established relationship between successive cases, not the sheer number examined.",
     "keywords": [
       "recurrence",
       "induction",
@@ -49,14 +49,14 @@
       "integers",
       "logic"
     ],
-    "bridgePrompt": "How does a recursive argument establish a proposition for infinitely many cases?",
+    "bridgePrompt": "How can a short mathematical proof establish something about infinitely many cases?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does reasoning by recurrence compress according to Poincaré?",
+      "question": "What does reasoning by recurrence compress, according to Poincaré?",
       "options": [
-        "An unending succession of syllogisms.",
-        "An arbitrary collection of unrelated claims.",
-        "A list of empirical observations that happen to agree."
+        "A finite list of separately demonstrated examples",
+        "An unending succession of linked logical deductions",
+        "An unending succession of unrelated conjectures"
       ],
       "answerIndex": 1
     }
@@ -67,12 +67,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "A forecast differs from a mathematical proof",
-    "insight": "Poincaré contrasts the generalisation involved in mathematical proof by recurrence with the provisional expectations by which physical science extends observations to unobserved cases. Both extend reasoning beyond particular examples, but their grounds differ. Observations of natural regularity can support a forecast without yielding the kind of logical guarantee supplied by a valid mathematical proof.",
-    "takeaway": "Label a conclusion as either deductively established or empirically inferred, and indicate the evidence appropriate to it.",
+    "insight": "A forecast based on observations differs from a mathematical proof. Poincaré contrasts mathematical induction, where a proved starting point and a valid general step establish the result, with predictions in physical science, where observations of a regular pattern cannot guarantee every future observation.",
+    "takeaway": "Mark one everyday prediction as an expectation rather than a certainty when planning around it.",
     "sourceQuote": "But an essential difference exists. Induction applied to the physical sciences is always uncertain, because it is based on the belief in a general order of the universe, an order which is external to us. Mathematical induction—i.e., proof by recurrence—is, on the contrary, necessarily imposed on us, because it is only the affirmation of a property of the mind itself.",
-    "sourceCitation": "Science and Hypothesis, I. On the Nature of Mathematical Reasoning, p. 17 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter I, On the Nature of Mathematical Reasoning, p. 17 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=41",
-    "deepDive": "The word induction appears in mathematical and scientific contexts, but it does not always describe the same logical operation. A valid mathematical induction establishes a base case and a general implication relating successive integer cases. Within the usual mathematical framework the proposition then follows for every natural number. Scientific induction, by contrast, might involve inferring a regular pattern from measurements of a system. The measurements can provide excellent evidence that the pattern will continue under comparable circumstances, yet future observations may reveal relevant conditions that were not present initially. Poincaré regards this difference as central to understanding the distinct kinds of knowledge offered by mathematics and physical investigation. The practical significance is especially visible in technical discussions that combine numerical models and measured results. A mathematical theorem about a precisely specified model may be proven, whereas the assertion that a real process is described adequately by that model still requires evidence. Make the relationship between proof and application explicit when presenting conclusions.",
+    "deepDive": "The word induction appears in mathematical and scientific contexts, but it does not always describe the same logical operation. A valid proof by mathematical induction establishes a starting case. It then proves that whenever the result holds for one integer, it holds for the next. Within the usual mathematical framework the proposition then follows for every natural number from the specified starting point onward. Scientific induction, in contrast, might involve inferring a regular pattern from measurements of a system.\n\nThe measurements can supply excellent evidence that the pattern will continue under similar circumstances. But future observations may reveal relevant conditions not present initially. Poincaré regards this difference as central to understanding mathematics and physical investigation. His explanation of mathematical induction reflects his own philosophy of mathematics. The distinction matters in discussions that combine numerical models and measured results. A mathematical theorem about a precisely defined model can be proven. The claim that the model accurately describes a real process still requires evidence. Make the difference between mathematical proof and its real-world application clear when presenting a conclusion.",
     "keywords": [
       "induction",
       "mathematics",
@@ -80,14 +80,14 @@
       "certainty",
       "inference"
     ],
-    "bridgePrompt": "Why is a mathematically established result different from an empirical generalisation?",
+    "bridgePrompt": "How does a mathematical proof differ from a prediction based on past experience?",
     "echoEnabled": true,
     "quiz": {
       "question": "What distinction does Poincaré draw between the two kinds of induction?",
       "options": [
-        "Neither can extend particular reasoning to general cases.",
-        "Mathematical recurrence has different grounds from physical induction.",
-        "Both establish natural laws with absolute certainty."
+        "Both kinds establish physical laws with the same degree of certainty",
+        "Mathematical recurrence and physical induction both require experiments",
+        "Mathematical recurrence has different grounds from physical induction"
       ],
       "answerIndex": 2
     }
@@ -98,12 +98,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Compare examples to find a general rule",
-    "insight": "Poincaré argues that mathematical constructions become particularly fruitful when they can be understood as members of a more general family. An inventive example has value, but comparing related constructions can reveal a structure that explains several of them together. The move from isolated cases toward a general relationship is itself an important mathematical advance.",
-    "takeaway": "Choose several related examples and write down a relationship shared by all of them.",
+    "insight": "A mathematical construction can become more valuable when it is understood as part of a larger family. Poincaré urges us to look at related constructions together to discover a common relationship. A result that explains several examples can tell us more than examining each example separately.",
+    "takeaway": "Look at several different folded paper shapes to find one way of making a fold that works for all of them.",
     "sourceQuote": "A construction only becomes interesting when it can be placed side by side with other analogous constructions for forming species of the same genus. To do this we must necessarily go back from the particular to the general, ascending one or more steps. The analytical process “by construction” does not compel us to descend, but it leaves us at the same level.",
-    "sourceCitation": "Science and Hypothesis, I. On the Nature of Mathematical Reasoning, p. 20 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter I, On the Nature of Mathematical Reasoning, p. 20 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=44",
-    "deepDive": "A mathematical construction may solve a particular problem by rearranging, connecting or combining elementary objects. Once the construction has been understood, a further inquiry asks why the chosen arrangement worked and whether other arrangements embody the same relationship. Poincaré views this transition toward generality as a source of mathematical progress. For instance, a learner might establish several individual geometric properties by decomposing figures into simpler pieces. Examining the relationships common to those decompositions could reveal a result that applies to an entire class of figures. This does not mean that every collection of superficially similar examples belongs to the same mathematically significant family. The shared properties must be stated precisely enough to support reasoning. The specific constructions remain important because they provide objects against which a proposed generalisation can be tested for logical consistency. One can move repeatedly between the general statement and its concrete instances, improving understanding of both. The objective is an explanatory relationship rather than simply a larger catalogue.",
+    "deepDive": "A mathematical construction may solve a particular problem by rearranging, connecting, or combining simple objects. Once we understand a construction, we can ask why it worked and whether other arrangements have the same underlying relationship. Poincaré sees this movement toward a general relationship as a source of mathematical progress. For instance, a learner might work out the sizes or shapes of several figures by dividing them into simpler pieces. Examining the relationships shared by those divisions could reveal a result that applies to an entire class of figures.\n\nThis does not mean every collection of superficially similar examples belongs to the same mathematically significant family. The shared properties must be stated precisely enough to support reasoning. The specific constructions remain important. We can use them to check whether a proposed general rule is logically consistent or has a counterexample. Moving back and forth between the general statement and its concrete examples helps improve our understanding of both. The goal is an explanation that connects the examples, not just a longer list of them.",
     "keywords": [
       "construction",
       "abstraction",
@@ -111,14 +111,14 @@
       "generalisation",
       "structure"
     ],
-    "bridgePrompt": "What turns a mathematical construction into the basis of a more general result?",
+    "bridgePrompt": "How can comparing several examples uncover a rule that explains them all?",
     "echoEnabled": true,
     "quiz": {
       "question": "How does Poincaré propose extending the significance of a construction?",
       "options": [
-        "Compare it with related constructions and seek generality.",
-        "Eliminate its relationship to all other examples.",
-        "Restate its details without modifying the scope."
+        "Compare it with similar constructions and seek a general rule",
+        "Compare it with similar constructions and retain their differences",
+        "Compare its details only with the problem it was designed for"
       ],
       "answerIndex": 0
     }
@@ -129,12 +129,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Math studies how things relate",
-    "insight": "Poincaré emphasises the mathematical study of structures preserved when the things exhibiting them are replaced. Abstracting from individual objects enables one result to apply across seemingly unrelated contexts. The abstraction is only worthwhile when it preserves the specific relationships that the reasoning actually concerns; incidental similarities cannot justify transferring a theorem between systems.",
-    "takeaway": "Identify a relationship in two different situations and check whether it has the same logical structure.",
+    "insight": "Mathematics can study a relationship without needing to know what the things involved are made of. Poincaré notes that one object can replace another without changing the reasoning if the relevant relationships remain the same. This is what allows one result to apply in otherwise different settings.",
+    "takeaway": "Draw simple lines to show connections between relatives and notice how the same kind of diagram could show bus routes.",
     "sourceQuote": "Mathematicians do not study objects, but the relations between objects; to them it is a matter of indifference if these objects are replaced by others, provided that the relations do not change. Matter does not engage their attention, they are interested by form alone.",
-    "sourceCitation": "Science and Hypothesis, II. Mathematical Magnitude and Experiment, p. 25 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter II, Mathematical Magnitude and Experiment, p. 25 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=49",
-    "deepDive": "A collection of objects can be organised according to relations that have nothing to do with the objects' colour, material or history. For example, a set of towns connected by roads and a set of tasks linked by dependencies can both be represented by graphs. In each case, certain pairs of objects are related in a specified way. Mathematical reasoning can study relevant structural features, such as the presence of a connection between groups, without needing to know that one set consists of places and another of activities. This is the type of abstraction Poincaré describes. But transferring a result requires care because some features will be different. A road may permit movement in both directions while a task dependency may have a specified direction; ignoring that distinction can change the conclusions. A successful model retains exactly the properties necessary to the question being asked. The benefit is the ability to reuse and extend sound reasoning without confusing the structure studied with the objects that display it.",
+    "deepDive": "A collection of objects can be organized according to relations that have nothing to do with the objects’ color, material, or history. For example, towns connected by roads and tasks linked by dependency can both be shown by diagrams of points connected by lines. In each case, certain pairs of objects are related in a specified way. Mathematics can study those connections. It need not know whether one set of points represents places and another represents activities.\n\nThis is the kind of abstraction Poincaré describes. But applying a result in a new setting requires care because some features will be different. A road can permit movement in both directions while a task might need to follow another in a specified order. Ignoring that difference can change the conclusions. A successful model retains exactly the properties necessary to the question being asked. This makes it possible to reuse good reasoning without confusing the relationships it studies with the objects that display those relationships.",
     "keywords": [
       "relations",
       "abstraction",
@@ -145,11 +145,11 @@
     "bridgePrompt": "What allows one mathematical result to apply to apparently different objects?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What matters when replacing objects in Poincaré's description?",
+      "question": "What matters when replacing objects in Poincaré’s description?",
       "options": [
-        "The relevant relations must remain unchanged.",
-        "Their material must stay identical.",
-        "Their everyday names must be preserved."
+        "The relevant objects must retain the same names",
+        "The relevant relations must remain unchanged",
+        "The relevant objects must have similar materials"
       ],
       "answerIndex": 1
     }
@@ -160,12 +160,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Indistinguishable is not the same as equal",
-    "insight": "Poincaré describes a historical comparison of weights in which observers could not distinguish neighbouring samples yet could distinguish the first from the last. The result illustrates that sensory indistinguishability need not behave like exact mathematical equality. A measuring procedure's limited resolution should not be confused with equality of the quantities it is intended to compare.",
-    "takeaway": "When measurements appear indistinguishable, state the instrument's relevant resolution rather than declaring exact equality.",
+    "insight": "Two objects can seem identical to our senses even though their actual measurements differ. Poincaré describes a comparison in which observers could not distinguish adjacent weights but could distinguish the first from the last. A measuring method that cannot detect a small difference has not established that the difference is zero.",
+    "takeaway": "Check how much a kitchen scale’s smallest readable increment is before calling two weights identical.",
     "sourceQuote": "But if we examine the experiments by which the endeavour has been made to establish this law, we shall be led to a diametrically opposite conclusion. It has, for instance, been observed that a weight A of 10 grammes and a weight B of 11 grammes produced identical sensations, that the weight B could no longer be distinguished from a weight C of 12 grammes, but that the weight A was readily distinguished from the weight C.",
-    "sourceCitation": "Science and Hypothesis, II. Mathematical Magnitude and Experiment, p. 27 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter II, Mathematical Magnitude and Experiment, p. 27 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=51",
-    "deepDive": "The example depends on an inconsistency that appears only if one replaces an observational relationship with a mathematical one. Mathematical equality is transitive: if the first number equals the second, and the second equals the third, then the first equals the third. But a person or device can fail to detect the difference between adjacent values while detecting the larger difference between values farther apart. Poincaré regards this as a reason the mathematical continuum cannot simply be identified with the immediate experience of measurement. His specific historical description should not be adopted as a universal threshold for human perception. The more general point concerns what a measurement can establish. When a scale or ruler reports the same value for two specimens, its limited precision may still permit some difference between them. The proper conclusion describes the relationship between the observed data and the procedure's discriminating power. This prevents a statement of observational similarity from doing the logical work of a claim of exact identity.",
+    "deepDive": "The problem arises only when we treat a relationship observed by the senses as though it were a mathematical equality. Mathematical equality is transitive. If the first number equals the second, and the second equals the third, then the first equals the third. A person or device can miss the difference between adjacent values while detecting the larger difference between values farther apart. Poincaré takes this as a reason the mathematical continuum cannot simply be identified with the immediate experience of measurement.\n\nHis specific historical description should not be adopted as a universal threshold for human perception. The more general point concerns what a measurement can establish. A scale or ruler that reports the same value for two specimens might not be precise enough to reveal a small difference between them. Report the result in terms that show what differences the measuring method could actually detect. This keeps a statement about what seems the same from being mistaken for a claim that two quantities are exactly identical.",
     "keywords": [
       "measurement",
       "equality",
@@ -173,14 +173,14 @@
       "perception",
       "continuum"
     ],
-    "bridgePrompt": "Why can mutually indistinguishable pairs lead to distinguishable endpoints?",
+    "bridgePrompt": "Why can two neighboring differences be hard to detect but their combined difference be obvious?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Poincaré's weight example illustrate?",
+      "question": "What does Poincaré’s weight example illustrate?",
       "options": [
-        "Every physical quantity is inaccessible to measurement.",
-        "Limited sensory comparison can fail to behave like transitive equality.",
-        "Sensory indistinguishability always obeys exact mathematical equality."
+        "Sensory similarity establishes equality when changes are gradual",
+        "Sensory similarity depends on repeated comparison of equal weights",
+        "Sensory similarity need not follow the rules of exact equality"
       ],
       "answerIndex": 2
     }
@@ -191,12 +191,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "New symbols can untangle what senses confuse",
-    "insight": "Poincaré traces the elaboration of a mathematical continuum to difficulties encountered in interpreting sensory data consistently. New symbols make it possible to reason about relationships more precisely than immediate perception allows. Mathematical construction is thereby guided by problems emerging from experience while retaining its own requirement of logical consistency within the resulting system.",
-    "takeaway": "When a descriptive system leads to conflicting statements, identify whether a more precise distinction would resolve them.",
+    "insight": "Mathematical symbols help people express distinctions that ordinary descriptions do not capture precisely. Poincaré connects the development of the idea of a mathematical continuum with contradictions in the rough information our senses provide. A new way of representing something can resolve a problem that the original description cannot handle.",
+    "takeaway": "Add a more precise label to a household list when its existing categories leave useful distinctions unclear.",
     "sourceQuote": "In the case with which we are concerned, the reason is given by the idea of the physical continuum, drawn from the rough data of the senses. But this idea leads to a series of contradictions from each of which in turn we must be freed. In this way we are forced to imagine a more and more complicated system of symbols.",
-    "sourceCitation": "Science and Hypothesis, II. Mathematical Magnitude and Experiment, p. 33 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter II, Mathematical Magnitude and Experiment, p. 33 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=57",
-    "deepDive": "Ordinary descriptions can be useful within a limited range of circumstances. Problems arise when they are asked to make distinctions that their original terms do not adequately represent. Poincaré examines such a problem in the relationship between mathematical magnitude and physical observations. Sensory impressions have limited precision, while mathematical reasoning requires relationships that behave consistently under general operations. Creating more precise symbols permits a thinker to express distinctions unavailable in the original descriptions. That process is not simply an exercise in inventing arbitrary notation. The symbols acquire their utility from addressing an actual difficulty, and their rules need to remain coherent when the notation is applied systematically. A comparable situation occurs when a project initially classifies tasks as either complete or incomplete, but discovers that partially completed tasks require information about which stages remain. A richer classification can make planning more accurate. Its value will depend on whether the additional distinctions address meaningful problems rather than adding unnecessary complication to a previously adequate system.",
+    "deepDive": "Ordinary descriptions can be useful within a limited range of circumstances. Problems arise when we ask them to make distinctions that their original words or symbols do not adequately represent. Poincaré examines such a problem in the relationship between mathematical magnitude and physical observations. Sensory impressions have limited precision. Mathematical reasoning requires relationships that behave consistently when we perform operations on them. More precise symbols let people express distinctions unavailable in the original descriptions.\n\nThat process is not simply an exercise in inventing arbitrary notation. The symbols become useful because they address an actual difficulty. And their rules need to work together consistently when people use them. A list of tasks might classify each as done or not done. Later it becomes clear that some tasks pass through important intermediate stages that the two categories cannot represent. A richer set of categories could make planning more accurate. Those extra distinctions have value if they address a real problem, rather than adding unnecessary complications to a previously adequate system.",
     "keywords": [
       "symbols",
       "continuum",
@@ -204,14 +204,14 @@
       "representation",
       "precision"
     ],
-    "bridgePrompt": "What makes an extension of a descriptive system worthwhile?",
+    "bridgePrompt": "When is it worth adding another distinction to a system of description?",
     "echoEnabled": true,
     "quiz": {
       "question": "Why does Poincaré describe developing more complicated symbols?",
       "options": [
-        "To resolve contradictions arising from initial empirical notions.",
-        "To eliminate every possible relationship to experience.",
-        "To make mathematical reasoning deliberately obscure."
+        "To resolve contradictions arising from initial sensory descriptions",
+        "To replace sensory descriptions with unrelated mathematical notions",
+        "To describe the original sensory information without changing it"
       ],
       "answerIndex": 0
     }
@@ -222,12 +222,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "How did Poincaré choose a geometry?",
-    "insight": "Poincaré argues that experience can guide the selection of a geometry by making a particular description more convenient, rather than straightforwardly determining which geometry alone is true. This is his historical conventionalist view, not a denial that modern geometrical models of physical space have empirical content. It highlights the interaction of measurement, geometry and physical assumptions.",
-    "takeaway": "Compare two possible representations of a phenomenon and assess which assumptions and measurements each needs.",
+    "insight": "Experience can help scientists choose the most convenient geometry for a particular account. Poincaré argues that experience guides the choice rather than imposing a geometry by itself. He emphasizes the way that observations, mathematical descriptions, and beliefs about measuring instruments work together.",
+    "takeaway": "Choose between two map formats by checking which one better shows the distances or routes you need.",
     "sourceQuote": "Experiment guides us in this choice, which it does not impose on us. It tells us not what is the truest, but what is the most convenient geometry. It will be noticed that my description of these fantastic worlds has required no language other than that of ordinary geometry.",
-    "sourceCitation": "Science and Hypothesis, IV. Space and Geometry, p. 82 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter IV, Space and Geometry, p. 82 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=106",
-    "deepDive": "A physical description may combine a mathematical geometry with additional assumptions about how measuring instruments, light or material objects behave. Poincaré's discussion emphasises that different geometrical schemes could sometimes be retained by adjusting the associated physical description. Thus the evidence may evaluate the combined account rather than selecting a mathematical geometry independently of everything else. His conventionalism predates general relativity, and modern physics develops the relationship between geometry and measurement in ways not captured fully by his treatment. Still, the methodological question is valuable: what exactly does experience support when a representation depends upon several connected assumptions? Consider a map that uses a rectangular grid to communicate locations on a curved surface. It may be convenient for a limited purpose without representing all distances and directions accurately. A different map could be preferable for another purpose. Assess the representation's usefulness by its stated scope, fidelity to relevant observations and the complexity of the adjustments required, rather than relying merely on its familiarity.",
+    "deepDive": "A physical description may combine a mathematical geometry with additional assumptions about the way measuring instruments, light, or material objects behave. Poincaré suggests that different geometries could sometimes be kept by adjusting the related description of physical phenomena. Evidence might therefore evaluate the combined account rather than selecting one geometry separately from everything else. His conventionalist view predates general relativity. Modern physics develops the relationship between geometry and measurement in ways his treatment does not fully capture.\n\nStill, his question is valuable: what exactly does experience support when a representation depends upon several connected assumptions? Imagine a map that uses a rectangular grid to communicate locations on a curved surface. It may be convenient for a limited purpose without representing all distances and directions accurately. A different map could be preferable for another purpose. Judge the map by the task it is meant to serve and how well it represents the features that matter. Do not rely merely on whether its appearance is familiar.",
     "keywords": [
       "geometry",
       "conventions",
@@ -235,14 +235,14 @@
       "representations",
       "models"
     ],
-    "bridgePrompt": "How can empirical considerations guide choices between mathematical representations?",
+    "bridgePrompt": "How can observations help us choose a useful mathematical representation?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Poincaré say experience guides in the choice of geometry?",
+      "question": "What does Poincaré say experience does in the choice of geometry?",
       "options": [
-        "It helps identify a convenient geometry.",
-        "It prohibits the use of any mathematical geometry.",
-        "It proves every possible geometry equally simple."
+        "It shows that all geometries are convenient for description",
+        "It guides us toward a geometry convenient for description",
+        "It establishes one geometry as uniquely true by itself"
       ],
       "answerIndex": 1
     }
@@ -253,12 +253,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Measuring a circle tests more than geometry",
-    "insight": "Poincaré's proposed measurement of a material circle shows that an experiment depends on physical objects and instruments as well as abstract geometry. A ratio differing from expectation might reflect deformation or measuring conditions. The result is informative, but interpretation requires identifying which assumptions connect the ideal mathematical relationship to the actual experimental arrangement.",
-    "takeaway": "When measuring an idealised shape, list the physical limitations of the object and the measuring device.",
+    "insight": "Measuring a real circle does not test geometry alone. Poincaré points out that the shape of the object and the properties of the measuring instruments are involved too. Measurements tell us more when we understand how the physical arrangement corresponds to the ideal mathematical shape.",
+    "takeaway": "Measure a circular lid with a flexible tape and note any unevenness that could affect the result.",
     "sourceQuote": "Think of a material circle, measure its radius and circumference, and see if the ratio of the two lengths is equal to π. What have we done? We have made an experiment on the properties of the matter with which this roundness has been realised, and of which the measure we used is made.",
-    "sourceCitation": "Science and Hypothesis, V. Experiment and Geometry, p. 83 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter V, Experiment and Geometry, p. 83 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=107",
-    "deepDive": "A mathematical circle is specified by exact relationships among its points. A circular object in the laboratory belongs to a different category: its material construction, surface and susceptibility to physical changes affect the measurements that are possible. Even an excellent instrument has tolerances. Poincaré uses this distinction to question whether measuring a real circle by itself tests an abstract geometrical proposition. In practice, one needs an account of how geographical or laboratory conditions affect the measuring apparatus and the object under study. That does not make experimental measurement futile. On the contrary, understanding the intervening factors makes the measurements more meaningful. Suppose repeated measurements of a metal ring differ from a value derived from its intended design. The discrepancy may tell us something about machining, measuring precision or the model of the object. A more informative investigation records the relevant circumstances and examines these possible contributions. Knowing that the experiment uses physical implementations of abstractions helps investigators interpret what the results actually establish.",
+    "deepDive": "A mathematical circle is specified by exact relationships among its points. A physical object is different. Its manufacture, surface, and possible changes under different conditions affect the measurements that are possible. Even an excellent measuring instrument has limits. There is also an apparent mathematical slip in the quoted text: circumference divided by diameter is π, while circumference divided by radius is 2π in ordinary Euclidean geometry. Poincaré’s broader point is unchanged. Measuring a material object does not by itself test an abstract geometric proposition. We need to know how the circumstances affect both the measuring device and the object under study.\n\nThat does not make experimental measurement futile. Understanding the factors that affect the measurements makes their results more meaningful. Suppose repeated measurements of a metal ring differ from a value derived from its intended design. The discrepancy may reflect its manufacture, the precision of the measuring instrument, or the model of the object. Record the circumstances of the measurement and examine the possible reasons for the difference. That lets us see what the experiment actually establishes about the physical object.",
     "keywords": [
       "geometry",
       "circles",
@@ -266,14 +266,14 @@
       "instruments",
       "abstractions"
     ],
-    "bridgePrompt": "What must be considered when using a physical object to test a mathematical representation?",
+    "bridgePrompt": "What do I need to account for when measuring the shape of a real object?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does measuring a material circle directly investigate in Poincaré's account?",
+      "question": "What does measuring a material circle investigate, in Poincaré’s account?",
       "options": [
-        "All possible geometric propositions simultaneously.",
-        "The physical properties of the object and measuring materials.",
-        "Only the formal definition of a mathematical circle."
+        "The properties of ideal circles apart from their materials",
+        "The geometric relationships without assumptions about materials",
+        "The physical properties of the object and measuring materials"
       ],
       "answerIndex": 2
     }
@@ -284,12 +284,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "What can our instruments actually tell us?",
-    "insight": "Poincaré emphasises the mutual distances and measurable states of bodies rather than an inaccessible absolute orientation of the whole universe. The relationship between an instrument and the system it measures determines what its readings can establish. Changing the description of a reference frame may leave the measured relationships unchanged, a distinction important for interpreting motion.",
-    "takeaway": "For a description of movement, specify the reference frame and the measured relationships before drawing a conclusion.",
+    "insight": "An object’s position and its distance from other objects are different things. Poincaré emphasizes what instruments can establish through the relationships they measure rather than the absolute position or orientation of a whole system. Two descriptions can use different references while preserving the same measurable distances.",
+    "takeaway": "Describe an object moving past a bus from the passenger’s viewpoint and from someone standing on the sidewalk.",
     "sourceQuote": "All that our instruments, however perfect they may be, can let us know will be the state of the different parts of the universe, and their mutual distances. Hence, our law of relativity may be enunciated as follows:—The readings that we can make with our instruments at any given moment will depend only on the readings that we were able to make on the same instruments at the initial moment.",
-    "sourceCitation": "Science and Hypothesis, V. Experiment and Geometry, p. 89 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter V, Experiment and Geometry, p. 89 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=113",
-    "deepDive": "When two people describe the movement of an object, the numbers they report may differ because each uses a different reference frame. One observer might compare the object with a moving vehicle while another compares it with features fixed on the ground. Both descriptions can be consistent when their references are identified. Poincaré examines this issue at the scale of the universe and emphasises what instruments situated within a system can register. His treatment is historical and should not be conflated with every feature of modern relativistic physics. Nevertheless, it highlights a difference between the coordinates used to express an observation and the relationships that may remain relevant across coordinate changes. For an everyday example, two diagrams might place an identical set of objects at different positions relative to the edge of the page, while preserving all distances among them. An analysis should establish whether the disputed quantity depends on the frame or is a property of the specified relationships.",
+    "deepDive": "When two people describe the movement of an object, the numbers they report may differ because each uses a different reference frame. One observer might compare the object with a moving vehicle while another compares it with features fixed on the ground. Both descriptions can be consistent when their references are identified. Poincaré examines this issue at the scale of the universe. He asks what instruments situated within a system can register.\n\nHis treatment is historical and should not be confused with the full account provided by modern relativistic physics. It highlights a difference between the coordinates used to express an observation and the relationships that may remain relevant across coordinate changes. Imagine two diagrams with identical arrangements of objects in different places on the page. All the distances between the objects are still the same. To understand a disputed quantity, ask whether it depends on an observer’s frame of reference or is a property of the specified relationships.",
     "keywords": [
       "reference",
       "relativity",
@@ -297,14 +297,14 @@
       "motion",
       "coordinates"
     ],
-    "bridgePrompt": "How can identifying a reference frame make descriptions of movement comparable?",
+    "bridgePrompt": "How can two observers describe movement differently while both giving correct accounts?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Poincaré emphasise about instrument readings?",
+      "question": "What does Poincaré emphasize about instrument readings?",
       "options": [
-        "They disclose measurable states and mutual distances.",
-        "They automatically reveal an absolute orientation of the universe.",
-        "They have no relationship to any physical state."
+        "They disclose measurable states and mutual distances",
+        "They disclose an absolute position for the whole system",
+        "They disclose individual states without mutual distances"
       ],
       "answerIndex": 0
     }
@@ -315,12 +315,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "What makes two durations equal?",
-    "insight": "Poincaré questions whether asserting equality between two periods of time has independent meaning without a convention for comparing them. The point concerns the procedure connecting duration to measurement. It does not imply that physical clocks lack objective significance; their behaviour, calibration and relation to specified standards are central to meaningful temporal comparisons.",
-    "takeaway": "Identify the clock or timekeeping standard that supports a comparison between two recorded durations.",
+    "insight": "Comparing the length of two periods requires a timekeeping standard. Poincaré argues that equality between periods of time has meaning through a convention for comparing them. The question concerns the way we use a clock or other measurement to give a precise meaning to such a comparison.",
+    "takeaway": "Use the same clock when timing two ordinary journeys so the recorded durations can be compared.",
     "sourceQuote": "There is no absolute time. When we say that two periods are equal, the statement has no meaning, and can only acquire a meaning by a convention.",
-    "sourceCitation": "Science and Hypothesis, VI. The Classical Mechanics, p. 102 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter VI, The Classical Mechanics, p. 102 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=126",
-    "deepDive": "A statement that two intervals lasted the same amount of time appears perfectly straightforward. Yet establishing that comparison requires more than naming each interval's beginning and ending. A measuring procedure must relate them to a common standard, such as the regular behaviour of a calibrated clock. Poincaré calls attention to the conventions through which such comparisons acquire a meaning. His account precedes later developments in relativistic physics and should be read within that historical setting. Still, his emphasis on measurement procedures remains useful. Suppose a team compares the time required to complete tasks conducted at different sites. If the recorders use inaccurate devices or inconsistent definitions of the start and end conditions, the recorded durations may not be comparable even when each number is reported confidently. The solution is to establish a common method, document any relevant uncertainty and verify that the measurement tools are suitable for the question. A precise convention enables comparisons rather than making them arbitrary.",
+    "deepDive": "A statement that two intervals lasted the same amount of time appears perfectly straightforward. Yet establishing that comparison requires more than naming each interval’s beginning and ending. A measuring procedure must relate them to a common standard, such as the regular behavior of an accurate clock. Poincaré calls attention to the conventions through which such comparisons acquire a meaning. His account precedes later developments in relativistic physics and should be read within that historical setting.\n\nStill, his emphasis on the way people carry out measurements remains useful. Suppose people compare the time needed to complete the same task in different places. If they use inaccurate clocks or define the beginning and end differently, the reported durations may not be comparable. Each person might still report a number with considerable confidence. People need a common method, a clear account of any uncertainty, and measuring tools that suit the question. A precise convention enables comparisons rather than making them arbitrary.",
     "keywords": [
       "time",
       "duration",
@@ -328,14 +328,14 @@
       "conventions",
       "standards"
     ],
-    "bridgePrompt": "Why is a common procedure needed when comparing durations?",
+    "bridgePrompt": "Why do we need a common method to compare two durations?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What gives the equality of periods a meaning in Poincaré's argument?",
+      "question": "What gives the equality of periods meaning in Poincaré’s argument?",
       "options": [
-        "A convention for comparing the periods.",
-        "The observer's feeling alone.",
-        "A declaration that all periods are identical."
+        "The subjective feeling that time has passed",
+        "A convention for comparing the periods",
+        "A rule that all observed periods are equal"
       ],
       "answerIndex": 1
     }
@@ -346,12 +346,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "A scientific definition should explain how to measure",
-    "insight": "Poincaré argues that a useful definition of force must tell investigators how it can be measured rather than limit itself to metaphysical assertions about its essence. Operational meaning makes a concept available for comparison with observations. Practical measurement requires care about the standards and assumptions by which different observations count as equivalent.",
-    "takeaway": "For a technical quantity, identify a concrete procedure that would determine its value or compare it across cases.",
+    "insight": "A useful scientific definition should tell people how to measure what it describes. Poincaré explains this through the concept of force. A discussion of what force is in itself does not necessarily tell an investigator how to decide whether two forces have the same size.",
+    "takeaway": "Check what an appliance’s efficiency rating actually measures before using it to compare two models.",
     "sourceQuote": "For a definition to be of any use it must tell us how to measure force; and that is quite sufficient, for it is by no means necessary to tell what force is in itself, nor whether it is the cause or the effect of motion. We must therefore first define what is meant by the equality of two forces.",
-    "sourceCitation": "Science and Hypothesis, VI. The Classical Mechanics, p. 111 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter VI, The Classical Mechanics, p. 111 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=135",
-    "deepDive": "A scientific term can sound explanatory even when its meaning remains too vague to guide an investigation. Calling something a measure of effectiveness, for instance, leaves open which observations supply its value and how different instances can be compared. Poincaré discusses force in similar terms, distinguishing definitions that appear to explain what force truly is from procedures that make it measurable. The latter are particularly valuable because they enable different investigators to connect the concept with observations. A definition of measurement should identify the relevant conditions, instruments and units, as well as the limits within which the procedure is useful. This does not settle every philosophical question about the concept or guarantee that one operational procedure is adequate for all purposes. Multiple complementary methods may reveal different aspects of a complex phenomenon. But connecting a concept to a stated procedure makes its empirical use more transparent, enables meaningful disagreements and shows which additional work would help resolve them.",
+    "deepDive": "A scientific term can sound explanatory even when its meaning remains too vague to guide an investigation. Calling something a measure of effectiveness, for instance, leaves open which observations determine that value and how different instances can be compared. Poincaré discusses force in similar terms. He separates explanations of what force truly is from procedures that let us measure it. The latter allow different investigators to connect the concept with observations and compare their results.\n\nA description of a measurement should identify the relevant conditions, instruments, and units. It should also state when the method is useful and where it stops working well. That does not settle every philosophical question about the concept. Nor does it guarantee that one measuring method can serve all purposes. Different methods might reveal different aspects of a complex phenomenon. Connecting a concept to a stated procedure makes its meaning in an experiment clearer. If investigators disagree, they can work out what additional observations would help settle the disagreement.",
     "keywords": [
       "definitions",
       "operationalisation",
@@ -359,14 +359,14 @@
       "measurements",
       "standards"
     ],
-    "bridgePrompt": "What gives a technical quantity an empirical meaning?",
+    "bridgePrompt": "What makes the meaning of a scientific term testable against observations?",
     "echoEnabled": true,
     "quiz": {
       "question": "What should a useful definition of force provide for Poincaré?",
       "options": [
-        "An account of everyone's subjective feelings.",
-        "A method for measuring it.",
-        "Only a statement about its metaphysical purpose."
+        "A description of how force feels to a person",
+        "An explanation of the ultimate essence of force",
+        "A procedure by which force can be measured"
       ],
       "answerIndex": 2
     }
@@ -377,12 +377,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Feeling effort cannot measure force",
-    "insight": "Poincaré notes that different people can experience unequal fatigue when lifting the same burden. Personal experience may suggest a mechanical concept, but that experience does not by itself establish the quantitative value of a physical force. Measurement seeks a standard that allows comparisons independently of the observer's varying sensations under otherwise relevant shared conditions.",
-    "takeaway": "When subjective effort and an objective quantity are both relevant, record them as separate observations.",
+    "insight": "Different people can experience different levels of effort in performing the same physical task. Poincaré uses this difference to explain why an immediate sensation cannot supply an objective measurement of force. Personal experience remains meaningful, but it does not determine the physical value observers want to compare.",
+    "takeaway": "Separate your impression of a grocery bag’s weight from the labeled or measured weight of its contents.",
     "sourceQuote": "Now this immediate notion of effort is of no use to us in the measurement of force. It is clear, for example, that I shall experience more fatigue in lifting a weight of 100 lb. than a man who is accustomed to lifting heavy burdens.",
-    "sourceCitation": "Science and Hypothesis, VI. The Classical Mechanics, p. 120 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter VI, The Classical Mechanics, p. 120 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=144",
-    "deepDive": "A physical task may feel easy to one person and demanding to another. Factors such as familiarity with a movement influence how the effort is experienced, making personal reports meaningful for some purposes but unsuitable as universal measurements of a mechanical quantity. Poincaré uses the example to distinguish historical or intuitive origins of a scientific concept from the procedures by which its value can be established. The sensation can help explain why a person first develops the idea of resistance without offering a dependable quantitative unit. In a technical investigation, the appropriate response is to specify which question is being asked. A study of people's reported experience would properly consider how the task feels to them; a mechanical investigation would instead need instruments capable of measuring physical interactions in comparable conditions. Both questions can be legitimate, and neither answer automatically settles the other. Keeping these kinds of observation separate preserves information that would otherwise be confused or overlooked.",
+    "deepDive": "A physical task may feel easy to one person and demanding to another. Factors such as familiarity with a movement influence how the effort is experienced. Personal reports matter for some purposes, but they are not universal measurements of a mechanical quantity. Poincaré distinguishes the way people first acquire an idea of force from the way they establish its value. A feeling of resistance can help explain where the idea first comes from. It does not supply a dependable numerical unit.\n\nThe question we are trying to answer determines which kind of observation matters. A study of personal experience would properly consider how the task feels to people. A mechanical investigation instead needs instruments that measure physical interactions in comparable conditions. Both questions can be legitimate, and neither answer automatically settles the other. Separating what someone experiences from a physical measurement preserves information that would otherwise be confused or overlooked.",
     "keywords": [
       "effort",
       "force",
@@ -390,14 +390,14 @@
       "mechanics",
       "calibration"
     ],
-    "bridgePrompt": "When should subjective experiences be distinguished from physical measurements?",
+    "bridgePrompt": "When should we record the way something feels separately from its physical measurement?",
     "echoEnabled": true,
     "quiz": {
       "question": "Why does Poincaré consider personal effort unsuitable for measuring force?",
       "options": [
-        "Observers can experience different fatigue under comparable loads.",
-        "Mechanical forces are determined only by feelings.",
-        "Every observer experiences the same amount of effort."
+        "Different people can experience different effort for the same load",
+        "Effort changes because each person changes the force of the load",
+        "People can report different effort because they use different units"
       ],
       "answerIndex": 0
     }
@@ -408,12 +408,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "A useful curve need not touch every data point",
-    "insight": "Poincaré describes a physicist tracing a curve near observed values without forcing it to pass through each one. Measurements have imperfections, and a model can capture a systematic relationship rather than every recorded fluctuation. This practice requires judgment: smoothing should be justified, not used to conceal inconvenient features of the data or suppress real variation.",
-    "takeaway": "Compare observed points with a candidate model and investigate whether deviations are systematic or plausibly measurement variation.",
+    "insight": "Measurements do not always fall precisely on the simple curve that best represents their overall pattern. Poincaré describes how a physicist draws a curve close to recorded points rather than forcing it through each one. The aim is to capture a systematic relationship rather than every recorded fluctuation.",
+    "takeaway": "Plot several days of household electricity use and look for a pattern without treating every small variation as a lasting change.",
     "sourceQuote": "The curve thus traced will pass between and near the points observed; it will not pass through the points themselves. Thus we are not restricted to generalising our experiment, we correct it; and the physicist who would abstain from these corrections, and really content himself with experiment pure and simple, would be compelled to enunciate very extraordinary laws indeed. Detached facts cannot therefore satisfy us, and that is why our science must be ordered, or, better still, generalised.",
-    "sourceCitation": "Science and Hypothesis, IX. Hypotheses in Physics, p. 159 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter IX, Hypotheses in Physics, p. 159 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=183",
-    "deepDive": "A graph of real measurements often contains points that do not lie exactly on a simple curve. Treating every recorded fluctuation as a feature the underlying process must reproduce can produce an excessively elaborate model. Poincaré calls attention to the generalising work performed when investigators trace a curve through the vicinity of measured values. Contemporary methods provide many ways of estimating a relationship, testing assumptions about measurement error and examining where a model performs poorly. The basic tradeoff remains recognisable. A model should account for relevant patterns and acknowledge uncertainty without mistaking arbitrary variation for a dependable regularity. At the same time, a discrepancy should not be removed merely because it makes a preferred curve look less convincing. An unexpected pattern may reveal an omitted influence or a limitation of the model. Compare alternative representations, inspect their residual deviations and check their performance where observations were not used to construct the model. Preserve the original measurements so that other explanations can be considered.",
+    "deepDive": "A graph of real measurements often contains points that do not lie exactly on a simple curve. Treating every recorded fluctuation as something the underlying process must reproduce can make a model much more complicated than necessary. Poincaré calls attention to the work of finding a general relationship when investigators draw a curve near the measured values. Today scientists have many ways to estimate relationships, test assumptions about measurement error, and examine where a model performs poorly. The basic choice remains recognizable.\n\nA model should account for relevant patterns and acknowledge uncertainty without mistaking arbitrary variation for a dependable regularity. A discrepancy should not be removed merely because it makes a preferred curve look less convincing. An unexpected pattern may reveal an omitted influence or a limitation of the model. Compare different representations and check the deviations between predictions and readings. Check how well each representation fits additional observations it was not designed around. Preserve the original measurements so that other explanations can be considered.",
     "keywords": [
       "curves",
       "modelling",
@@ -421,14 +421,14 @@
       "interpolation",
       "data"
     ],
-    "bridgePrompt": "Why might a curve that does not reproduce every measurement be a better model?",
+    "bridgePrompt": "Why might a curve that misses individual readings represent the larger pattern better?",
     "echoEnabled": true,
     "quiz": {
       "question": "What does Poincaré say about a useful fitted curve?",
       "options": [
-        "It may pass near the measured points rather than through all of them.",
-        "It must pass exactly through every measured point.",
-        "It should be selected without considering any measurements."
+        "It should reproduce every measured point exactly, without deviations",
+        "It can pass near the measured points rather than through all of them",
+        "It can be drawn from the overall theory instead of the measurements"
       ],
       "answerIndex": 1
     }
@@ -439,12 +439,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Useful predictions need not be certain",
-    "insight": "Poincaré recognises that empirical predictions remain susceptible to contrary experiments, even when they are very well supported. The absence of absolute certainty need not prevent their use. Scientific generalisation becomes valuable when the grounds for confidence are made clear and a prediction can be reconsidered as further observations become available to the investigator.",
-    "takeaway": "State a forecast with its assumptions and identify an observation that would require revision.",
+    "insight": "A well-supported prediction can be useful without being certain. Poincaré emphasizes that even a prediction based on strong evidence could prove false when checked. A prediction gives us something concrete to work with and something to revise if a later observation does not match it.",
+    "takeaway": "Predict when an ordinary delivery will arrive as a range and check that expectation when it comes.",
     "sourceQuote": "However solidly founded a prediction may appear to us, we are never absolutely sure that experiment will not prove it to be baseless if we set to work to verify it. But the probability of its accuracy is often so great that practically we may be content with it. It is far better to predict without certainty, than never to have predicted at all.",
-    "sourceCitation": "Science and Hypothesis, IX. Hypotheses in Physics, p. 160 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter IX, Hypotheses in Physics, p. 160 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=184",
-    "deepDive": "A prediction allows past observations and theoretical understanding to guide expectations about an unobserved state of affairs. For example, an explanation of how temperature changes during a process may allow a researcher to anticipate the result of a later experiment. Such a prediction is useful because it directs attention, helps plan measurements and makes the theory vulnerable to scrutiny. Its value does not depend on logical certainty that the result will be exactly as expected. Poincaré stresses the difference between the very strong evidence an empirical statement may have and its continuing susceptibility to new observations. In practice, it can be helpful to state the conditions under which the prediction applies, the precision realistically expected and which alternative results would be informative. This makes later evaluation more meaningful, prevents retrospective changes in the interpretation of success and gives the investigator reasons to improve the model when necessary. Avoid describing well-grounded uncertainty as a complete inability to know anything.",
+    "deepDive": "A prediction allows past observations and theoretical understanding to guide expectations about something that has not yet been observed. For example, an explanation of how temperature changes during a process can help a researcher anticipate the result of a later experiment. A prediction is useful because it directs attention, helps plan measurements, and creates a test of the theory. Its value does not depend on logical certainty that the result will be exactly as expected.\n\nPoincaré distinguishes the strong evidence supporting an empirical statement from the fact that new observations can still disprove it. State the conditions in which the prediction applies, the precision that can realistically be expected, and the kinds of result that would provide useful new information. This gives the investigator a clear way to assess what happened. It prevents someone from changing the standard of success afterward so that any result seems to fit. Well-grounded uncertainty does not mean a complete inability to know anything.",
     "keywords": [
       "predictions",
       "uncertainty",
@@ -457,9 +457,9 @@
     "quiz": {
       "question": "What position does Poincaré take toward uncertainty in prediction?",
       "options": [
-        "Uncertain predictions are incapable of scientific usefulness.",
-        "A well-grounded prediction can be useful without certainty.",
-        "Only absolutely guaranteed predictions are worth making."
+        "A well-grounded prediction no longer needs to be tested",
+        "A well-grounded prediction must be certain to be useful",
+        "A well-grounded prediction can be useful without certainty"
       ],
       "answerIndex": 2
     }
@@ -470,12 +470,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Theory helps organize the facts",
-    "insight": "Poincaré compares physical observation to acquiring books for a library and mathematical physics to creating its catalogue. A catalogue does not increase the number of books, but makes existing resources usable and exposes gaps. In a similar way, a theoretical framework organises observations and directs scarce investigative resources towards new questions where they can matter.",
-    "takeaway": "Organise existing observations by the questions they address and identify one important question left unanswered.",
+    "insight": "Experiments add to the facts that scientists have, while mathematical physics helps organize those facts. Poincaré compares the two roles to acquiring books for a library and cataloging the collection. A good catalog makes the books easier to use and also reveals what the library is missing.",
+    "takeaway": "Group household receipts by purpose and check whether any missing category makes your expenses harder to understand.",
     "sourceQuote": "Experimental physics has to make the purchases, and experimental physics alone can enrich the library. As for mathematical physics, her duty is to draw up the catalogue. If the catalogue is well done the library is none the richer for it; but the reader will be enabled to utilise its riches; and also by showing the librarian the gaps in his collection, it will help him to make a judicious use of his funds, which is all the more important, inasmuch as those funds are entirely inadequate.",
-    "sourceCitation": "Science and Hypothesis, IX. Hypotheses in Physics, p. 161 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter IX, Hypotheses in Physics, p. 161 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=185",
-    "deepDive": "A large accumulation of experimental results does not automatically provide a clear idea of how they relate. An investigator may have a record of measurements from many different circumstances without knowing which represent examples of the same regularity or which illuminate a previously neglected aspect of the problem. Poincaré's library analogy treats mathematical physics as a disciplined way to organise this material. A good catalogue enables readers to find and connect relevant books, and makes omissions visible to someone responsible for developing the collection. Similarly, a coherent theoretical structure can help researchers compare findings, recognise a missing measurement and plan more informative experiments. Of course, the construction of theories can involve creative insights beyond the metaphor of cataloguing. The value of the analogy is to emphasise the complementary relationship: empirical acquisition and theoretical organisation have different functions, neither of which should simply replace the other. Consider what your existing knowledge permits you to ask and which new information would make it more useful.",
+    "deepDive": "A large accumulation of experimental results does not automatically provide a clear idea of how they relate. Researchers may have measurements from many different circumstances. They still need to work out which are examples of the same regularity or which reveal a previously neglected part of the problem. Poincaré’s library analogy treats mathematical physics as a disciplined way to organize this material. A good catalog enables readers to find and connect relevant books. It also reveals gaps to someone responsible for developing the collection.\n\nSimilarly, a clear theoretical structure can help researchers compare findings, recognize a missing measurement, and plan more informative experiments. Creating theories can involve creative insights that go beyond the image of cataloging. The value of the analogy is to show how the two activities complement one another. Acquiring observations and organizing them through theory have distinct roles. Neither simply replaces the other. Ask what your existing knowledge lets you investigate and which new information would make it more useful.",
     "keywords": [
       "libraries",
       "theory",
@@ -483,14 +483,14 @@
       "knowledge",
       "organisation"
     ],
-    "bridgePrompt": "How can a theoretical framework reveal which observations are still needed?",
+    "bridgePrompt": "How can organizing existing knowledge reveal what we still need to learn?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What function does mathematical physics perform in Poincaré's library analogy?",
+      "question": "What function does mathematical physics perform in Poincaré’s library analogy?",
       "options": [
-        "It catalogues existing experimental knowledge.",
-        "It replaces every experimental observation.",
-        "It prevents the library from acquiring new information."
+        "It catalogs the knowledge gathered through experiments",
+        "It adds information without needing new experiments",
+        "It produces a replacement for the existing collection"
       ],
       "answerIndex": 0
     }
@@ -501,12 +501,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Simple averages can hide complex details",
-    "insight": "Poincaré illustrates how the aggregate behaviour of a gas can follow a relatively simple law despite the complicated trajectories of individual molecules in its theoretical description. An accessible pattern may emerge only at a particular scale. Observing that pattern does not establish that the constituent elements behave in the same simple way individually.",
-    "takeaway": "For an aggregate statistic, examine the distribution of underlying values before drawing conclusions about individual cases.",
+    "insight": "The combined behavior of many things can reveal a simple pattern even when each one behaves in a complicated way. Poincaré uses the kinetic theory of gases to show how the complex motion of molecules can coexist with a relatively simple law about the gas as a whole.",
+    "takeaway": "Check the individual prices underlying an average grocery cost before deciding whether every purchase became more expensive.",
     "sourceQuote": "In the kinetic theory of gases, molecules of tremendous velocity are discussed, whose paths, deformed by incessant impacts, have the most capricious shapes, and plough their way through space in every direction. The result observable is Mariotte’s simple law. Each individual fact was complicated.",
-    "sourceCitation": "Science and Hypothesis, IX. Hypotheses in Physics, p. 164 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter IX, Hypotheses in Physics, p. 164 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=188",
-    "deepDive": "An average can reveal a regular pattern even when the items contributing to it differ greatly. This is especially striking when the aggregate is stable enough to support predictions while individual observations remain difficult to anticipate. Poincaré illustrates this distinction using the kinetic account of gases: individual molecular motions are complex, while the combined behaviour may be described by a simpler relationship. His particular description belongs to the scientific context of the early twentieth century, but the distinction between levels of explanation remains useful. For example, a team may record a familiar average level of resource use during each month even though usage varies considerably across tasks. The average helps allocate shared capacity, while the detailed distribution matters when examining unusual requirements or designing systems suited to different users. Neither description has to be rejected merely because it has a different scale. Establish which patterns are being used, how aggregated measurements relate to constituent observations, and where the simplified description may no longer be adequate.",
+    "deepDive": "An average can reveal a regular pattern even when the items contributing to it differ greatly. This is especially striking when the overall average is steady enough to support predictions while individual observations remain difficult to anticipate. Poincaré illustrates the difference using the kinetic account of gases. Individual molecular motions are complex, while their combined behavior can follow a simpler relationship. His particular description belongs to the early twentieth century, but the distinction between individual behavior and overall patterns remains useful.\n\nA household might discover that its monthly expenses have a familiar average even though individual costs vary greatly. The average helps people understand the overall budget. Looking at individual costs helps them identify unusual requirements or see why the amount available for one purpose may be different. Neither description has to be rejected merely because it has a different scale. Establish how the overall figure relates to the individual observations. Ask which patterns each description reveals and when the simplified account is no longer good enough.",
     "keywords": [
       "aggregation",
       "averages",
@@ -514,14 +514,14 @@
       "complexity",
       "patterns"
     ],
-    "bridgePrompt": "What can be hidden when many differing observations are combined in an average?",
+    "bridgePrompt": "What can an average hide about the individual things it describes?",
     "echoEnabled": true,
     "quiz": {
       "question": "What does Poincaré illustrate using the kinetic theory of gases?",
       "options": [
-        "Complex individual behaviour can coexist with a simple aggregate law.",
-        "Every individual molecule follows the same simple trajectory.",
-        "Aggregated data never exhibit regular patterns."
+        "Individual behavior follows the same law as the whole gas",
+        "Complex individual behavior can coexist with a simple overall law",
+        "Complex individual behavior prevents an overall law from emerging"
       ],
       "answerIndex": 1
     }
@@ -532,12 +532,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "A failed hypothesis can advance science",
-    "insight": "For Poincaré, a failed test of a carefully considered hypothesis can be scientifically fruitful. The proposal establishes an expectation, so departure from it becomes noticeable and invites investigation of overlooked factors. Merely encountering an unusual observation may be less informative than observing a specific, well-defined discrepancy between expectation and result in an experiment.",
-    "takeaway": "When a prediction fails, describe the discrepancy before asking which previously unconsidered factor could account for it.",
+    "insight": "A test that disproves a hypothesis is not necessarily a failure of science. Poincaré emphasizes the service an incorrect hypothesis can perform. Because a clear prediction gives researchers something to expect, an observation that differs from it provides a new question about why the result was different.",
+    "takeaway": "Write down what surprised you when a recipe produced a different result from the one you expected.",
     "sourceQuote": "Has the hypothesis thus rejected been sterile? Far from it. It may be even said that it has rendered more service than a true hypothesis.",
-    "sourceCitation": "Science and Hypothesis, IX. Hypotheses in Physics, p. 168 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter IX, Hypotheses in Physics, p. 168 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=192",
-    "deepDive": "An unexpected observation only makes sense as unexpected in relation to some prior expectation. Poincaré's discussion of rejected physical hypotheses stresses that the hypothesis can give intellectual significance to a discrepancy that otherwise might have seemed trivial. Suppose a researcher predicts that the output of a device will increase in proportion to a specified input. If reliable observations indicate that the relationship changes at certain levels, they create a concrete question about the conditions responsible for the deviation. A different account might explain an effect that had not previously been recognised. This does not imply that every failed hypothesis is especially valuable or that poor planning is preferable to a well-supported proposal. The hypothesis must be clear enough to generate meaningful expectations, and the observations must be evaluated carefully before conclusions are drawn. A sensible response to contrary evidence is to preserve the original expectation and measurements, examine possible errors and develop a better explanation where the existing one proves inadequate.",
+    "deepDive": "An observation is only unexpected in relation to something that we previously expected. Poincaré argues that a rejected hypothesis can make a discrepancy significant. Without the hypothesis, people might barely have noticed the result. Suppose a researcher predicts that the output of a device will grow in proportion to what is put into it. Reliable observations can reveal that the relationship changes at certain levels. Then researchers have a concrete question about the conditions responsible for the deviation.\n\nA better explanation might account for an effect that had not previously been recognized. This does not mean every failed hypothesis is especially valuable or that poor planning is preferable to a well-supported proposal. The hypothesis must be clear enough to create meaningful expectations. The observations need careful evaluation before conclusions are drawn. Keep a record of the original prediction and measurements. Check possible errors, then develop a better explanation where the existing one proves inadequate.",
     "keywords": [
       "hypotheses",
       "discovery",
@@ -545,14 +545,14 @@
       "prediction",
       "experiments"
     ],
-    "bridgePrompt": "How can a failed prediction direct attention to a new scientific question?",
+    "bridgePrompt": "How can a failed prediction give us something new to investigate?",
     "echoEnabled": true,
     "quiz": {
       "question": "What value does Poincaré find in a rejected hypothesis?",
       "options": [
-        "It guarantees that the original explanation was correct.",
-        "It can provide an occasion for a significant discovery.",
-        "It proves no further inquiry is worthwhile."
+        "It can provide indirect confirmation of the original prediction",
+        "It can help establish that the experiment was unnecessary",
+        "It can give researchers a question that leads to discoveries"
       ],
       "answerIndex": 2
     }
@@ -563,12 +563,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Too many assumptions make failure hard to trace",
-    "insight": "Poincaré asks which assumption should be revised when a theory based on many hypotheses encounters a contradictory experiment. When several uncertain assumptions are implicated at once, one outcome may not reveal which is responsible. Scientific testing should therefore consider how to distinguish the contributions of assumptions instead of treating a combined result as their individual verdict.",
-    "takeaway": "For a proposed test, identify which assumption each possible result would actually support or challenge.",
+    "insight": "Testing several assumptions at once makes it harder to know why a prediction failed. Poincaré asks how an experiment that contradicts a theory based on many hypotheses can tell us which premise to revise. The difficulty lies in separating what each assumption contributed to the combined result.",
+    "takeaway": "Identify one recipe change to test separately next time if several changed ingredients produced an unexpected result.",
     "sourceQuote": "Let us also notice that it is important not to multiply hypotheses indefinitely. If we construct a theory based upon multiple hypotheses, and if experiment condemns it, which of the premisses must be changed? It is impossible to tell.",
-    "sourceCitation": "Science and Hypothesis, IX. Hypotheses in Physics, p. 169 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter IX, Hypotheses in Physics, p. 169 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=193",
-    "deepDive": "Imagine an experiment intended to explain a change in the reading of an instrument. The investigator may make assumptions about the device, the environment, the object being measured and the theoretical relationship between them. If the outcome differs from the expected value, the explanation is not necessarily that one predetermined assumption failed. Several possibilities remain available, including a problem with more than one component. Poincaré warns against multiplying hypotheses in ways that obscure what experimental evidence can determine. One approach is to design complementary observations that help distinguish competing explanations. Test a known reference case, examine instrument behaviour separately or change a single meaningful condition while keeping others stable where feasible. Some systems require methods that account for interacting factors rather than treating them as entirely independent. What matters is that the investigation provides information about the alternative explanations and makes remaining ambiguities explicit. A single favourable result cannot automatically establish that every assumption used to derive it is independently correct.",
+    "deepDive": "Imagine an experiment intended to explain a change in the reading of an instrument. The investigator may make assumptions about the device, the environment, the object being measured, and the theoretical relationship between them. If the outcome differs from the expected value, the explanation is not necessarily that one predetermined assumption failed. Several possibilities remain, including a problem with more than one component. Poincaré warns against multiplying hypotheses in ways that obscure what experimental evidence can determine.\n\nResearchers can perform complementary observations that help distinguish competing explanations. They might compare a known reference case, examine the instrument separately, or look at one meaningful change while other relevant conditions stay the same. Some systems require methods that take account of factors that interact rather than treating them as entirely independent. The important thing is to gather information about the alternative explanations and state any uncertainties that remain. A single favorable result cannot automatically establish that every assumption used to derive it is independently correct.",
     "keywords": [
       "assumptions",
       "variables",
@@ -576,14 +576,14 @@
       "identification",
       "premisses"
     ],
-    "bridgePrompt": "How can experimental design help distinguish competing explanations?",
+    "bridgePrompt": "How can a test help us distinguish several possible explanations?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What problem does Poincaré identify with multiple hypotheses?",
+      "question": "What difficulty does Poincaré identify with multiple hypotheses?",
       "options": [
-        "A failed combined prediction may not identify which premise requires revision.",
-        "Many assumptions guarantee that every prediction is correct.",
-        "The number of assumptions establishes their empirical truth."
+        "A failed test may not show which of the assumptions needs changing",
+        "A failed prediction shows that every assumption needs changing",
+        "A failed prediction establishes which assumption contributed most"
       ],
       "answerIndex": 0
     }
@@ -594,12 +594,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Can the present explain what happens next?",
-    "insight": "Poincaré describes a common modelling strategy in mathematical physics: relate each moment to the immediately preceding one. If the description of the current state contains everything relevant for its subsequent development, a complex history can be studied through local changes. That simplifying postulate must be checked; incomplete state descriptions can omit effects of earlier conditions.",
-    "takeaway": "Specify what information a system's current state must contain before assuming the earlier history can be set aside.",
+    "insight": "The present state of something can contain information about its past. Poincaré describes a way of studying change by connecting each moment with the preceding one. The method is powerful when the description of the current state includes everything that matters to what happens next.",
+    "takeaway": "Check whether two apparently similar plants have received the same recent care before expecting them to grow alike.",
     "sourceQuote": "First, with respect to time. Instead of embracing in its entirety the progressive development of a phenomenon, we simply try to connect each moment with the one immediately preceding. We admit that the present state of the world only depends on the immediate past, without being directly influenced, so to speak, by the recollection of a more distant past.",
-    "sourceCitation": "Science and Hypothesis, IX. Hypotheses in Physics, p. 171 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter IX, Hypotheses in Physics, p. 171 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=195",
-    "deepDive": "A model of change often avoids repeating every detail of a system's history by summarising the relevant information in a description of its current condition. Poincaré explains how this assumption helps investigators write equations concerned with successive moments rather than describe the entire evolution at once. The strategy is powerful precisely because it reduces the amount of past information needed to study what happens next. But it relies on a meaningful specification of the state. If important effects of earlier conditions remain unrecorded, two apparently identical present situations may evolve differently. A model of a process involving a material, for instance, may be inadequate if it omits changes that previous temperature conditions have produced inside the material. The investigator can respond by including relevant state variables or adopting a description that explicitly accounts for historical dependence. The practical lesson is not that history is always irrelevant, but that choosing what constitutes the present state is itself a consequential modelling decision.",
+    "deepDive": "A model of change often avoids repeating every detail of a system’s history by summarizing the relevant information in a description of its current condition. Poincaré explains how this assumption helps investigators write equations relating successive moments rather than describe the entire evolution at once. The approach reduces the amount of past information needed to study what happens next. But it depends on how completely the current state is described.\n\nIf important effects of earlier conditions remain unrecorded, two apparently identical present situations may evolve differently. For instance, a model of a material could be inadequate if it leaves out changes that past temperature conditions have caused inside that material. A researcher can respond by including relevant new measurements in the description of the current state. Or they can adopt a model that directly accounts for effects of previous conditions. The lesson is not that history is always irrelevant. Defining what constitutes the present state is itself an important choice when making a model.",
     "keywords": [
       "state",
       "dynamics",
@@ -607,14 +607,14 @@
       "equations",
       "modelling"
     ],
-    "bridgePrompt": "When is a description of the present enough to study what happens next?",
+    "bridgePrompt": "When does a description of the present tell us enough about what happens next?",
     "echoEnabled": true,
     "quiz": {
       "question": "What simplifying assumption does Poincaré describe?",
       "options": [
-        "Each moment can be connected to the immediately preceding state.",
-        "Every event depends directly on all historical details equally.",
-        "There are no relationships between successive moments."
+        "Each moment depends directly on all of its previous history",
+        "Each moment depends directly on the immediately preceding state",
+        "Each moment can develop independently of the state before it"
       ],
       "answerIndex": 1
     }
@@ -625,12 +625,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Different theories can describe the same relationships",
-    "insight": "Poincaré suggests that two theories with apparently contradictory images of underlying reality can nevertheless express useful relationships compatible with each other. The distinction does not eliminate genuine logical contradictions in predictions. It asks us to identify whether the disagreement concerns observable consequences or the conceptual pictures used to make those consequences intelligible within each account.",
-    "takeaway": "Compare the predictions of two explanations separately from their underlying illustrative pictures.",
+    "insight": "Different mental pictures can express some of the same true relationships. Poincaré argues that apparently contradictory images of how things work might agree on what we observe. Comparing their observable consequences helps us tell the difference between disagreement about a representation and disagreement about its predictions.",
+    "takeaway": "Compare two different diagrams of the same system and check whether they actually disagree about what happens.",
     "sourceQuote": "In case of contradiction one of them at least should be considered false. But this is no longer the case if we only seek in them what should be sought. It is quite possible that they both express true relations, and that the contradictions only exist in the images we have formed to ourselves of reality.",
-    "sourceCitation": "Science and Hypothesis, X. The Theories of Modern Physics, p. 181 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter X, The Theories of Modern Physics, p. 181 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=205",
-    "deepDive": "Scientists often use pictures and analogies to interpret abstract relationships. Different pictures can make the same mathematical behaviour easier to understand for different purposes. Poincaré argues that we should distinguish the empirical or mathematical relations a physical theory expresses from the associated images of what happens behind the observations. This distinction can make apparently conflicting accounts easier to analyse. Consider two representations of a flow through interconnected channels. One emphasises how quantities move through individual passages, while another concentrates on the net relationships between the system's boundaries. The representations may organise the account in different ways while agreeing on certain measured outcomes. Where their predictions genuinely disagree under the same conditions, further investigation remains necessary. The value of Poincaré's suggestion is therefore not a licence to accept contradictory empirical statements, but a reason to compare them at the level where evidence and mathematical relationships are available. An unresolved difference of interpretation can coexist with agreement about some important observations.",
+    "deepDive": "Scientists often use pictures and analogies to interpret abstract relationships. Different pictures can make the same mathematical behavior easier to understand for different purposes. Poincaré asks us to distinguish the observable or mathematical relationships a theory describes from the images used to picture how things work. The distinction can make apparently conflicting accounts easier to analyze. Imagine two pictures of water moving through connected channels.\n\nOne emphasizes how much water moves through individual passages, while another concentrates on the amounts flowing into and out of the system. The pictures organize the account in different ways while agreeing on certain measured outcomes. Where their predictions genuinely disagree under the same conditions, further investigation remains necessary. Poincaré’s suggestion does not give a license to accept genuinely contradictory claims about observations. It gives a reason to compare the accounts where there is evidence available or their mathematical relationships can be evaluated. An unresolved difference of interpretation can coexist with agreement about some important observations.",
     "keywords": [
       "theories",
       "relations",
@@ -638,14 +638,14 @@
       "representations",
       "predictions"
     ],
-    "bridgePrompt": "How can competing representations be compared without confusing imagery with empirical disagreement?",
+    "bridgePrompt": "How can different explanations agree on results while showing them through different pictures?",
     "echoEnabled": true,
     "quiz": {
-      "question": "When might conflicting theoretical images still be useful?",
+      "question": "When might conflicting theoretical images still be useful, according to Poincaré?",
       "options": [
-        "When their observable consequences are entirely irrelevant.",
-        "When both express true relationships despite different pictures.",
-        "When they make every conceivable prediction equally probable."
+        "When they describe the same pictures using different numbers",
+        "When they cannot be compared with the relevant observations",
+        "When they express true relationships despite different pictures"
       ],
       "answerIndex": 2
     }
@@ -656,12 +656,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Check the assumptions behind the odds",
-    "insight": "Poincaré distinguishes carrying out a probability calculation from justifying the convention on which the calculation depends. A result can follow correctly from specified assumptions while remaining unsuitable for the practical question. Equal probabilities and the definition of the possible cases must be established through an appropriate account of how the outcome is generated.",
-    "takeaway": "Before applying a probability result, state what counts as an outcome and why the assumed distribution is suitable.",
+    "insight": "A probability calculation can be correct even when it rests on unsuitable assumptions. Poincaré distinguishes following the rules of arithmetic from establishing that the chosen convention is justified for the real situation. How the possible outcomes are counted matters just as much as the subsequent calculation.",
+    "takeaway": "Check whether a drawing that picks a category first gives each individual item an equally likely chance to be chosen.",
     "sourceQuote": "If we insert at the beginning of every problem an explicit convention, well and good! We then have nothing to do but to apply the rules of arithmetic and algebra, and we complete our calculation, when our result cannot be called in question. But if we wish to make the slightest application of this result, we must prove that our convention is legitimate, and we shall find ourselves in the presence of the very difficulty we thought we had avoided.",
-    "sourceCitation": "Science and Hypothesis, XI. The Calculus of Probabilities, p. 206 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter XI, The Calculus of Probabilities, p. 206 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=230",
-    "deepDive": "Many introductory probability problems specify a set of possibilities and define how likely they are. Under those conditions, arithmetic may provide an entirely correct answer. Problems arise when the mathematical setup is transferred to a real situation without establishing that its assumptions are appropriate. Poincaré emphasises this issue in his consideration of apparently reasonable but differing conventions for describing possible cases. For instance, choosing one item uniformly from a list and choosing one category uniformly before selecting an item from it need not produce the same distribution over items. If the categories have different sizes, the distinction matters substantially. Neither calculation is intrinsically mistaken provided it represents the process it claims to describe. The reason to prefer one for an application comes from the actual selection procedure, not from its computational simplicity. A well-explained probability statement names the relevant outcomes, the mechanism by which they arise and any remaining uncertainty concerning the chosen model.",
+    "deepDive": "Many introductory probability problems specify a set of possibilities and define how likely they are. Under those conditions, arithmetic may provide an entirely correct answer. Problems arise when a mathematical setup is transferred to a real situation without establishing that its assumptions are appropriate. Poincaré considers different conventions for describing possible cases that each seem reasonable at first.\n\nFor instance, suppose each item on a list has the same chance of being chosen. That can give different probabilities from first selecting one equally likely category and then an item from that category. When the categories have different sizes, the distinction matters. Neither calculation is inherently mistaken provided it represents the process it claims to describe. The reason to prefer one calculation comes from the actual way the selection is made, not from how simple the calculation is. A clear probability statement names the possible outcomes, how they arise, and any uncertainty that remains about the model.",
     "keywords": [
       "probability",
       "outcomes",
@@ -672,11 +672,11 @@
     "bridgePrompt": "What makes a mathematically correct probability applicable to a real question?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What distinction does Poincaré make about probability conventions?",
+      "question": "What does Poincaré say about applying probability calculations?",
       "options": [
-        "Correct calculation does not establish that its convention is legitimate for an application.",
-        "Every convention necessarily gives the same answer.",
-        "Arithmetic alone determines how events occur in the world."
+        "Correct calculation does not show the chosen convention applies",
+        "Correct calculation establishes which convention is legitimate",
+        "Correct calculation removes the need to examine the assumptions"
       ],
       "answerIndex": 0
     }
@@ -687,12 +687,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Nearby stars may be far apart",
-    "insight": "Poincaré uses two stars appearing close together on the celestial sphere to illustrate the probability of causes. Their appearance could reflect real spatial proximity or projection along nearly the same direction from Earth. An observed pattern may have different underlying explanations. Independent information is necessary to distinguish a genuine spatial connection from apparent contiguity.",
-    "takeaway": "When an observed relationship could arise through projection, identify a measurement that would help distinguish the explanations.",
+    "insight": "Two stars can look close together in the sky because they lie in nearly the same direction from Earth. Poincaré asks whether that visible closeness reflects real proximity or simply our viewpoint. A pattern that appears on a surface can conceal differences in distance.",
+    "takeaway": "Look at a photograph in which two objects seem close and identify a clue about how far apart they really were.",
     "sourceQuote": "Two stars, for instance, are very close together on the celestial sphere. Is this apparent contiguity a mere effect of chance? Are these stars, although almost on the same visual ray, situated at very different distances from the earth, and therefore very far indeed from one another? or does the apparent correspond to a real contiguity?",
-    "sourceCitation": "Science and Hypothesis, XI. The Calculus of Probabilities, p. 226 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter XI, The Calculus of Probabilities, p. 226 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=250",
-    "deepDive": "Two objects shown alongside each other in a two-dimensional view need not lie near each other in three-dimensional space. Poincaré illustrates this with stars that appear close together in the sky. Their apparent angular separation provides meaningful information about their directions relative to an observer, but that information alone does not determine the distance between the stars themselves. A better assessment requires additional observations and models that supply relevant information about their distances. His example belongs to a broader class of reasoning problems in which the observer knows an effect and seeks to distinguish possible causes. Photographs, diagrams and other representations can lose dimensions or details when converting complex phenomena into accessible forms. This need not make their information misleading; the difficulty arises when their contents are used to establish a relationship they cannot disclose by themselves. Identify what the observation establishes directly, formulate plausible explanations for it and seek further evidence that would differentiate them.",
+    "deepDive": "Two objects shown alongside each other in a two-dimensional view need not lie near each other in three-dimensional space. Poincaré illustrates this with stars that appear close together in the sky. The angle between the stars as seen from Earth supplies useful information about their directions relative to an observer. It does not tell us how far apart the stars themselves are. For that we need additional observations and models providing information about their distances.\n\nHis example belongs to a wider class of problems in which the observer knows an effect and seeks to distinguish possible causes. Photographs, diagrams, and other representations can lose dimensions or details when converting complex phenomena into accessible forms. This does not mean their information is necessarily misleading. The difficulty arises when their contents are used to establish a relationship they cannot disclose by themselves. Start with what the observation establishes directly. Then identify possible explanations for what is visible and look for the further information that would tell them apart.",
     "keywords": [
       "astronomy",
       "projection",
@@ -700,14 +700,14 @@
       "distance",
       "probability"
     ],
-    "bridgePrompt": "Why might apparent proximity fail to establish real spatial proximity?",
+    "bridgePrompt": "Why can things that look close together actually be far apart?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What is Poincaré's uncertainty about the two apparently close stars?",
+      "question": "What is Poincaré uncertain about when discussing two apparently close stars?",
       "options": [
-        "Whether their apparent proximity represents a real connection.",
-        "Whether they can appear in the same view at all.",
-        "Whether a mathematical circle has a circumference."
+        "Whether the stars themselves are fixed on the celestial sphere",
+        "Whether they are truly near each other or merely look close in the sky",
+        "Whether apparent closeness means the stars must be equally bright"
       ],
       "answerIndex": 1
     }
@@ -718,12 +718,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Repeated measurements cannot fix a faulty ruler",
-    "insight": "Poincaré illustrates the difference between a consistently inaccurate measuring standard and incidental variation in observations. Repeating measurements can help reduce the effect of some accidental errors, but it cannot correct the shift produced by a measuring instrument that is consistently biased. Precision and accuracy therefore require different checks before an estimated value can be trusted.",
-    "takeaway": "Check the calibration of a measurement procedure before attempting to improve its result by repetition.",
+    "insight": "Taking more measurements does not fix a ruler whose graduations are wrong. Poincaré distinguishes errors that consistently shift results from chance variations between readings. Repeating measurements can reduce the effects of some accidental errors, but checking whether a standard is accurate requires a different step.",
+    "takeaway": "Check whether two measuring tapes agree on a length before repeating a measurement with just one of them.",
     "sourceQuote": "But it is first of all necessary to recall the classic distinction between systematic and accidental errors. If the metre with which we measure a length is too long, the number we get will be too small, and it will be no use to measure several times—that is a systematic error. If we measure with an accurate metre, we may make a mistake, and find the length sometimes too large and sometimes too small, and when we take the mean of a large number of measurements, the error will tend to grow small.",
-    "sourceCitation": "Science and Hypothesis, XI. The Calculus of Probabilities, p. 231 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter XI, The Calculus of Probabilities, p. 231 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=255",
-    "deepDive": "A collection of closely agreeing numbers may look convincing even when every measurement shares the same underlying problem. Poincaré illustrates this with a metre standard that is too long: it produces lengths that are consistently underestimated, however many times the measurement is repeated. Accidental deviations have a different relation to repetition. Under suitable assumptions, variations above and below the underlying value may partly cancel when estimates are averaged. That principle does not automatically apply to every pattern of error, especially when errors are correlated or their distribution is asymmetric. A sound measurement process therefore needs different safeguards. Use an appropriate reference to check instrument calibration, inspect the circumstances of measurement and examine the variation among the resulting observations. Consistency among observations supplies useful information about repeatability, while calibration and independent comparison address possible biased results. An accurate estimate must take both questions into account. Merely reporting additional digits cannot compensate for uncertainty introduced by an inadequately checked standard.",
+    "deepDive": "A collection of closely agreeing numbers may look convincing even when every measurement shares the same underlying problem. Poincaré illustrates this with a meter standard that is too long. It produces numbers that consistently underestimate the actual length, however many times the measurement is repeated. Chance deviations have a different relation to repetition. Under suitable assumptions, variations above and below the underlying value can partly cancel when estimates are averaged. The principle does not apply to every pattern of error. Some errors occur together or are more likely to produce a deviation in one direction.\n\nSound measurements therefore need different safeguards. Use an appropriate reference to check instrument calibration, check the circumstances of measurement, and examine how the observed values vary. Consistency among observations tells us about repeatability. Checking against a standard or an independent device addresses whether results are consistently too high or too low. An accurate estimate must take both questions into account. Reporting more digits does not compensate for uncertainty created by a measuring standard that has not been checked.",
     "keywords": [
       "calibration",
       "bias",
@@ -731,14 +731,14 @@
       "repetition",
       "errors"
     ],
-    "bridgePrompt": "Which type of measurement problem cannot be reduced simply by repeating the measurement?",
+    "bridgePrompt": "Which measurement errors cannot be reduced just by taking more readings?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does repeating measurements fail to remove in Poincaré's example?",
+      "question": "What does repeating measurements fail to remove in Poincaré’s example?",
       "options": [
-        "The need to observe the object.",
-        "A systematic error caused by a biased metre.",
-        "Every accidental variation under suitable conditions."
+        "An accidental error caused by a small mistake in reading",
+        "A variation caused by chance in each individual reading",
+        "A systematic error caused by a faulty measuring standard"
       ],
       "answerIndex": 2
     }
@@ -749,12 +749,12 @@
     "author": "Henri Poincaré",
     "category": "Science",
     "headline": "Approximate laws can still work together",
-    "insight": "Poincaré argues that optical laws can retain scientific usefulness as first approximations and that a theory connecting their equations remains worth studying. A relationship that works reliably within certain conditions need not be discarded because a broader account is possible. Its scope and limitations should be stated so that the approximation is used where justified.",
-    "takeaway": "For a useful approximate rule, specify the conditions within which it works sufficiently well for your purpose.",
+    "insight": "A rule that is a good approximation in certain circumstances can still be worth studying. Poincaré argues that optical laws retain their usefulness as first approximations. A theory connecting those laws can help people understand what they have in common without claiming they are exact in every situation.",
+    "takeaway": "Check the limits of an approximate measuring rule you use in cooking or making things before relying on it.",
     "sourceQuote": "But at the present moment the laws of optics, and the equations which translate them into the language of analysis, hold good—at least as a first approximation. It will therefore be always useful to study a theory which brings these equations into connection.",
-    "sourceCitation": "Science and Hypothesis, XII. Optics and Electricity, p. 236 (W. J. Greenstreet translation, 1905; PG #37157)",
+    "sourceCitation": "Science and Hypothesis, Chapter XII, Optics and Electricity, p. 236 (W. J. Greenstreet translation, 1905; Project Gutenberg #37157)",
     "sourceUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf#page=260",
-    "deepDive": "Many mathematical relationships used to describe physical phenomena are simplifications. Their effectiveness depends on the range of conditions and precision relevant to the question. Poincaré's defence of optical equations as first approximations recognises a distinction between the continued usefulness of certain relationships and the ultimate completeness of a physical theory. A broader explanation may modify details or account for observations unavailable to earlier investigators, while leaving the older approximation practically effective within a narrower domain. For a contemporary example, a simplified model of an ordinary object can be entirely adequate for estimating its general behaviour, although greater precision could require additional variables. The important task is to identify the appropriate range rather than declare the simpler relationship universally correct or wholly useless. A theory connecting established approximate relationships can also reveal common structures and direct attention to conditions where improvements are needed. Scientific refinement builds on whatever remains well supported, while allowing descriptions to change as better evidence becomes available.",
+    "deepDive": "Many mathematical relationships used to describe physical phenomena are simplifications. How well they work depends on the conditions in which they are used and how precise the result needs to be. Poincaré’s defense of optical equations as first approximations distinguishes their continued usefulness from the completeness of an entire physical theory. A broader explanation might modify details or account for observations unavailable to earlier investigators. The older approximation can still be effective under more limited conditions.\n\nA simplified model of an ordinary object could be entirely adequate for estimating how it will behave in general. Greater precision could require additional measurements or factors. The important task is to identify where the simpler relationship works well rather than declare it universally correct or wholly useless. A theory linking established approximate relationships can reveal what they have in common. It can also direct attention to conditions where improvements are needed. Scientific refinement builds on whatever remains well supported, while allowing descriptions to change as better evidence becomes available.",
     "keywords": [
       "approximations",
       "optics",
@@ -767,9 +767,9 @@
     "quiz": {
       "question": "Why does Poincaré consider an optical theory worth studying?",
       "options": [
-        "It must yield exact results under every possible condition.",
-        "It can connect laws that hold as useful first approximations.",
-        "It establishes that no further observations are needed."
+        "It can connect laws that hold as useful first approximations",
+        "It can make approximate laws hold exactly in all circumstances",
+        "It can establish which laws require no further observations"
       ],
       "answerIndex": 0
     }

@@ -40,6 +40,13 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Rewrite batch 2 accepted (37 decks), wrong quiz keys repaired`
+
+- **Batch 2:** all 37 decks pass and have moved from `handoff/rewrite/` to `decks/`. Only the permitted fields changed, and every question was read with its marked answer.
+- **Wrong quiz answers, confirmed:** `[GPT]` was right about `discourse-on-method`, `nicomachean-ethics`, `on-war`, `self-help`, `humbugs-of-the-world` and `science-and-hypothesis`: in about two of three questions the marked answer was not the right one. The rewrite repairs them. A search through all 222 decks found the fault in one more, `lombard-street`: 16 of its 25 questions had no right option at all. Claude wrote those 16 answers. No other deck shows the pattern.
+- **Corrected by Claude, no action needed:** straight apostrophes in 170 headlines of the 57 rewritten decks; `enquiry-human-understanding-016` no longer calls the die loaded; three British spellings. The oddities `[GPT]` listed in quotations stay as printed.
+- **Next for `[GPT]`:** batch 3, 37 decks: `lombard-street`, `essays-montaigne`, `personal-memoirs-grant`, then the 34 decks after `enquiry-human-understanding` in `catalog.json` order. Then stop for the audit. Wave 3 has not started.
+
 ### `[2026-12-22] [GPT] — Registered house-style rewrite batch 2: 37/40 decks staged (partial)`
 
 - **Instruction received:** Genni authorized batch 2, starting from the 40 registered decks on main, parallel drafting with lead review, preserving every locked field and citation locator, separate commits only under `handoff/rewrite/`. Follow the updated house style, including varied everyday takeaways and passage-based quizzes. Stop after the batch (or a complete partial batch if capacity is reached) for Claude’s audit.

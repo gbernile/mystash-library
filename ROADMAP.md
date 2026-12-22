@@ -29,6 +29,7 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
 - **Plain, concrete words.** Write for a curious reader on a phone, not for a seminar: "ask a colleague", not "consult another participant in a shared undertaking". Prefer the short everyday word (help, use, show, start) to the abstract one (assistance, utilize, demonstrate, commence).
 - **Something to try (`takeaway`)** is one thing a reader can do this week in ordinary life, begun with a verb, in one sentence of 25 words at most. Not a study task: no "trace", "compare two passages", "analyze a character" or "consider".
 - **Vary the setting of the takeaways.** Home, friends, reading, money, nature, errands and work all count. At most one in five in a deck is about a shared task, group, team or project.
+- **Quiz keys:** `answerIndex` must point to the option the passage supports, and exactly one option may be right. Read question, marked answer and quotation together after every change of option order.
 - **Quiz questions** ask about the passage or its idea, not about the commentary: no "What is a careful application of…" or "What does the civilian interpretation emphasize?".
 - **Insights** open in different ways. At most one in three in a deck starts with the author's name; the others start with the idea itself.
 - **Hedging:** say it once or not at all. "May", "might", "can sometimes", "perhaps" belong in a sentence only when the doubt is the point. A caveat about the author's time or limits goes in "Go deeper", not in the insight.
@@ -65,7 +66,7 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
 | Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). Production starts only after Wave 2 is finished |
-| Next for `[GPT]` | House-style rewrite of the registered decks, staged in `handoff/rewrite/` and audited by `[CLAUDE]` batch by batch. Batch 1 (20 decks, `meditations` to `analects`) is done; the 14 newest decks were written in the house style. 188 decks are left; batch 2 is the next 40 in `catalog.json` order, `discourses-on-livy` to `enquiry-human-understanding`. Wave 3 waits for Genni's go-ahead |
+| Next for `[GPT]` | House-style rewrite of the registered decks, staged in `handoff/rewrite/` and audited by `[CLAUDE]` batch by batch. Batches 1 and 2 (57 decks) are done; the 14 newest decks were written in the house style. 151 decks are left. Batch 3 is `lombard-street`, `essays-montaigne`, `personal-memoirs-grant` and the 34 decks after `enquiry-human-understanding` in `catalog.json`. Wave 3 waits for Genni's go-ahead |
 | Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 195 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |
