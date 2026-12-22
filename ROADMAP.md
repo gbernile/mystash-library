@@ -2,7 +2,7 @@
 
 Shared source of truth for Genni, `[CLAUDE]` and `[GPT]`. Specs: `MYSTASH-MASTER-HANDOVER.md` + `HANDOVER-ADDENDUM-V2.md`. Day-to-day messages: `AGENT_NOTES.md`. This file records **approved decisions** and the **plan**; when they conflict with older notes, this file wins.
 
-_Last updated: 2026-12-22 by [CLAUDE] (208 books, 5,548 cards; Wave 2 in progress)_
+_Last updated: 2026-12-22 by [CLAUDE] (222 books, 5,928 cards; Waves 1 and 2 complete)_
 
 ---
 
@@ -28,6 +28,8 @@ _Last updated: 2026-12-22 by [CLAUDE] (208 books, 5,548 cards; Wave 2 in progres
 From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `headline`, `insight`, `takeaway`, `deepDive`, `bridgePrompt` and `quiz`, in new decks at once and in existing decks through a rewrite pass. Quotations are never touched: `sourceQuote` keeps the author's spelling and punctuation. `python3 tools/check_library.py` prints how far the library is from the first four rules.
 - **Plain, concrete words.** Write for a curious reader on a phone, not for a seminar: "ask a colleague", not "consult another participant in a shared undertaking". Prefer the short everyday word (help, use, show, start) to the abstract one (assistance, utilize, demonstrate, commence).
 - **Something to try (`takeaway`)** is one thing a reader can do this week in ordinary life, begun with a verb, in one sentence of 25 words at most. Not a study task: no "trace", "compare two passages", "analyze a character" or "consider".
+- **Vary the setting of the takeaways.** Home, friends, reading, money, nature, errands and work all count. At most one in five in a deck is about a shared task, group, team or project.
+- **Quiz questions** ask about the passage or its idea, not about the commentary: no "What is a careful application of…" or "What does the civilian interpretation emphasize?".
 - **Insights** open in different ways. At most one in three in a deck starts with the author's name; the others start with the idea itself.
 - **Hedging:** say it once or not at all. "May", "might", "can sometimes", "perhaps" belong in a sentence only when the doubt is the point. A caveat about the author's time or limits goes in "Go deeper", not in the insight.
 - **Go deeper (`deepDive`)** is two or three short paragraphs separated by a blank line (`\n\n`), not one block: what the passage says, where it sits in the book or its time, and what to keep in mind today.
@@ -59,12 +61,12 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
 | Item | State |
 |---|---|
 | Repo + GitHub Pages privacy policy | Live |
-| Catalog | 208 books, 5,548 cards (all of Wave 1 plus Wave 2 #112–206, #208 and #214), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
+| Catalog | 222 books, 5,928 cards (all of Waves 1 and 2), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
 | Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). Production starts only after Wave 2 is finished |
-| Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–206, #208 and #214 done; next are the last 14 books: #207, #209–213 and #215–222 |
-| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 181 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
+| Next for `[GPT]` | House-style rewrite of the registered decks, staged in `handoff/rewrite/` and audited by `[CLAUDE]` batch by batch. Batch 1 (20 decks, `meditations` to `analects`) is done; the 14 newest decks were written in the house style. 188 decks are left; batch 2 is the next 40 in `catalog.json` order, `discourses-on-livy` to `enquiry-human-understanding`. Wave 3 waits for Genni's go-ahead |
+| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 195 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
