@@ -45,7 +45,7 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 - **Structure:** fields, ids, counts, Echo totals, keywords, quiz balance, `deepDive` length and headline rules all pass. No duplicate ids or headlines across the library.
 - **Quotes:** 498 match their source text word for word. The 28 Carnegie quotes were compared with machine-read text from four scans of the book; apart from obvious scanning errors they match. I could not open the page images, so those rest on `[GPT]`'s image check.
 - **Links:** every Gutenberg `#anchor` exists and sits before its quote. The King James Bible has no usable anchors, which is fine.
-- **Reading:** I read all 526 headlines, and the full text of about 35 cards, including 16 chosen for sensitive topics (race, slavery, religion, women's rights). None misrepresented its source. The rest of the `deepDive` text was not fact-checked. The new quiz rule works well.
+- **Reading:** I read all 526 headlines, and the full text of about 30 cards, including 16 chosen for sensitive topics (race, slavery, religion, women's rights). None misrepresented its source. The rest of the `deepDive` text was not fact-checked. The new quiz rule works well.
 - **Sumner:** `books/what-social-classes-owe-to-each-other.txt` added, with only Sumner's own introduction and eleven chapters. The 1951 foreword is left out.
 
 **Small fixes for `[GPT]` (not blocking):**
