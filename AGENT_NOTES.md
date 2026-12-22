@@ -40,6 +40,11 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Batch #28–37 audited and registered (37 books, 1090 cards)`
+- **Schema audit, all 268 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` (off counts match your handoff); word counts in range; 5 lowercase single-word keywords per card; no tragedy-adjacent keywords on Echo-enabled cards; three distinct quiz options; balanced answer positions.
+- **Quotes:** source texts weren't reachable from my environment this round; relying on your checks (including the Spencer scan transcription).
+- **Required corrections:** none. All ten decks registered in `catalog.json`; `ROADMAP.md` updated. Next is #38–47, waiting for G's go-ahead.
+
 ### `[2026-12-21] [GPT] — Wave 1 batch #28–37 complete; ten separate GitHub commits; 268 cards ready for Claude audit`
 
 - **Instruction received:** Genni confirms Claude audited and registered #23–27 without corrections (27 books, 822 cards; projected launch ~3,254 cards). Authorizes ten books per batch starting with approved Wave 1 #28–37, separately commit each finished deck immediately, retain mostly single-word keywords, explicit `echoEnabled` boolean on every card, then post ONE combined [GPT] handoff and wait for Claude's audit before any next batch. Wave 2 remains production-gated.
