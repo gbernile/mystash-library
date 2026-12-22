@@ -12,6 +12,7 @@ const PLAIN = {
   topics: 'Topics',
   desk: 'Desk',
   guide: 'Guide',
+  match: 'Match',
   visitors: 'Book',
   about: 'About',
   closing: 'Closing',

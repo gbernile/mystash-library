@@ -24,6 +24,7 @@ export type Routes = {
   Collection: undefined;
   Desk: undefined;
   Guide: undefined;
+  Match: undefined;
   Book: undefined;
   About: undefined;
   Closing: undefined;

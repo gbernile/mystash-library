@@ -1,8 +1,12 @@
-// The museum's website is only files. This runs for one address, /notes, and nothing else.
+// The museum's website is only files. This runs for two addresses, /notes and /article, and nothing else.
 // Not under /api/: on every continuami.com address, that belongs to another service.
 import { DurableObject } from 'cloudflare:workers';
 
+import { answerArticle } from './article.mjs';
 import { answerNotes } from './notes.mjs';
+
+/** Links one visitor, and all together, may have read in a day. */
+const MOST_LINKS = { sender: 40, all: 2000 };
 
 /** One private box with every note in it. */
 export class NoteBox extends DurableObject {
@@ -27,6 +31,19 @@ export class NoteBox extends DurableObject {
     return true;
   }
 
+  /** Links read today, by internet address. Like the count above, only in memory. */
+  links = { day: '', all: 0, count: new Map() };
+
+  mayFetch(sender) {
+    const day = new Date().toISOString().slice(0, 10);
+    if (this.links.day !== day) this.links = { day, all: 0, count: new Map() };
+    const mine = (this.links.count.get(sender) ?? 0) + 1;
+    if (mine > MOST_LINKS.sender || this.links.all >= MOST_LINKS.all) return false;
+    this.links.count.set(sender, mine);
+    this.links.all++;
+    return true;
+  }
+
   list(after) {
     return this.sql
       .exec('SELECT n, received, note FROM notes WHERE n > ? ORDER BY n LIMIT 500', after)
@@ -43,7 +60,10 @@ export class NoteBox extends DurableObject {
 
 export default {
   fetch(request, env) {
-    if (new URL(request.url).pathname !== '/notes') return env.ASSETS.fetch(request);
-    return answerNotes(request, env.NOTES.get(env.NOTES.idFromName('notes')));
+    const { pathname } = new URL(request.url);
+    const box = () => env.NOTES.get(env.NOTES.idFromName('notes'));
+    if (pathname === '/notes') return answerNotes(request, box());
+    if (pathname === '/article') return answerArticle(request, box());
+    return env.ASSETS.fetch(request);
   },
 };

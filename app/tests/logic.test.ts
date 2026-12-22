@@ -1,14 +1,18 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { readFileSync, statSync } from 'node:fs';
 import { test } from 'node:test';
 
 import { bestVoice, partsOf, placeOf, scriptFor, sentences } from '../src/audio/script.ts';
 import { nextSpeed, rateFor } from '../src/audio/speed.ts';
 import { ideaOf, pageOfTalk, playerOf, talksIn } from '../src/content/talks.ts';
+import { decoded, publicPage } from '../hosting/article.mjs';
+import { given, mayNeedHelp } from '../src/matcher/given.ts';
+import { DEPTH, passagesOf } from '../../match/meaning.mjs';
+import { deckOf, versionOf } from '../../match/prepare.mjs';
 import { inSections } from '../src/content/sections.ts';
 import { isSensitive, storiesFor } from '../src/matcher/match.ts';
-import type { Book, Card } from '../src/content/types.ts';
+import type { Book, Card, Catalog } from '../src/content/types.ts';
 import { deskMessageFor, deskNewsOpener, messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
 import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
@@ -453,4 +457,43 @@ test('the lecture hall and its talks have addresses of their own', () => {
   const rooms = ['Philosophy'];
   for (const hash of ['hall', 'hall-philosophy', 'talk-the-prince']) assert.equal(hashFor(placeFor(hash, rooms)), hash);
   assert.equal(placeFor('hall-nowhere', rooms).name, 'Entrance');
+});
+
+test('what a visitor puts in the box is told apart', () => {
+  assert.equal(given('  ').kind, 'nothing');
+  assert.equal(given('hello there').kind, 'short');
+  assert.equal(given('money can’t buy happiness').kind, 'text');
+  assert.deepEqual(given('www.nature.com/articles/x'), { kind: 'article', url: 'https://www.nature.com/articles/x' });
+  for (const link of ['https://youtu.be/abc', 'https://www.youtube.com/watch?v=abc', 'https://example.org/talk.mp3']) assert.equal(given(link).kind, 'recording');
+  assert.equal(given('Read https://example.org because it is good').kind, 'text');
+  assert.ok(mayNeedHelp('Lately I don’t want to live'));
+  assert.ok(!mayNeedHelp('The killing of the king ends the play'));
+});
+
+test('the museum opens only links to ordinary public pages', () => {
+  assert.equal(publicPage('http://example.org/a?b=1')?.href, 'https://example.org/a?b=1');
+  for (const link of ['https://127.0.0.1/', 'https://[::1]/', 'https://localhost/', 'https://printer.local/', 'https://example.org:8443/', 'https://me:pw@example.org/', 'ftp://example.org/', 'file:///etc/passwd', 'https://museum.continuami.com/notes', 'https://2130706433/', 'x']) {
+    assert.equal(publicPage(link), null, link);
+  }
+  assert.equal(decoded('Tom &amp; &#8220;Jerry&#x201d; &unknown;'), 'Tom & “Jerry” &unknown;');
+});
+
+test('a text is split into passages without losing words', () => {
+  const text = `Title\n${'One sentence follows another. '.repeat(80)}\nShort end`;
+  const passages = passagesOf(text);
+  assert.ok(passages.length > 2 && passages.every((passage) => passage.length <= 960));
+  assert.equal(passages.join(' ').replace(/\s+/g, ' '), text.replace(/\s+/g, ' ').trim());
+  assert.deepEqual(passagesOf(''), []);
+});
+
+test('every idea was read again after its words last changed', () => {
+  const root = new URL('../../', import.meta.url);
+  const read = JSON.parse(readFileSync(new URL('match/ideas.json', root), 'utf8')) as Record<string, string>;
+  const { books } = JSON.parse(readFileSync(new URL('catalog.json', root), 'utf8')) as Catalog;
+  assert.deepEqual(Object.keys(read).sort(), books.map((book) => book.id).sort());
+  for (const { id } of books) {
+    const cards = deckOf(id);
+    assert.equal(read[id], versionOf(cards), `${id} changed: run npm run snapshot`);
+    assert.equal(statSync(new URL(`match/ideas/${id}.bin`, root)).size, cards.length * DEPTH, id);
+  }
 });

@@ -124,11 +124,25 @@ export function ReceptionScreen() {
               <Text style={styles.hand}>{read.length === 1 ? 'idea read' : 'ideas read'}</Text>
             </View>
           </Pressable>
-          <Pressable accessibilityRole="button" accessibilityLabel="Open the visitors’ book" onPress={() => nav.navigate('Book')} style={[features.guide || features.hall ? place(0.18, 1.6725, 0.645, 0.25) : place(0.18, 1.595, 0.645, 0.335), styles.panel]}>
-            <View style={styles.panelHead}>
-              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Visitors’ book</Text>
+          {features.match && (
+            <Pressable accessibilityRole="button" accessibilityLabel="Match my content: find ideas that fit your own text" onPress={() => nav.navigate('Match')} style={[place(0.18, 1.6725, 0.645, 0.105), styles.guide]}>
+              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Match my content</Text>
               <Icon name="next" size={20} />
-            </View>
+            </Pressable>
+          )}
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Open the visitors’ book"
+            onPress={() => nav.navigate('Book')}
+            style={[features.match ? place(0.18, 1.7775, 0.645, 0.145) : features.guide || features.hall ? place(0.18, 1.6725, 0.645, 0.25) : place(0.18, 1.595, 0.645, 0.335), styles.panel]}
+          >
+            {/* With a fourth line on the desk, the open book above and this week's stamps lead there on their own */}
+            {!features.match && (
+              <View style={styles.panelHead}>
+                <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Visitors’ book</Text>
+                <Icon name="next" size={20} />
+              </View>
+            )}
             <Week tone="wood" />
           </Pressable>
           {features.guide && (

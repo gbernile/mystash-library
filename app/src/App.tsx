@@ -25,6 +25,7 @@ import { HallScreen, HallTopicScreen, TalkScreen } from './screens/HallScreens';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
 import { ListenScreen } from './screens/ListenScreen';
+import { MatchScreen } from './screens/MatchScreen';
 import { PlanScreen } from './screens/PlanScreen';
 import { ContentsScreen, EditionScreen, ReadScreen } from './screens/ReadScreen';
 import { ReceptionScreen } from './screens/Reception';
@@ -109,6 +110,7 @@ function Museum() {
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
         {features.guide && <Stack.Screen name="Guide" component={GuideScreen} />}
+        {features.match && <Stack.Screen name="Match" component={MatchScreen} />}
         <Stack.Screen name="Book" component={BookScreen} />
         <Stack.Screen name="About" component={AboutScreen} />
         <Stack.Screen name="Closing" component={ClosingScreen} />

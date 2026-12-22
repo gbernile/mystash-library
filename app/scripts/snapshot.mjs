@@ -6,6 +6,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
+import { prepareIdeas } from '../../match/prepare.mjs';
+
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const out = fileURLToPath(new URL('../src/content/bundled/', import.meta.url));
 const read = (path) => JSON.parse(readFileSync(root + path, 'utf8'));
@@ -24,3 +26,6 @@ mkdirSync(out, { recursive: true });
 writeFileSync(out + 'catalog.json', JSON.stringify(catalog));
 writeFileSync(out + 'art.json', JSON.stringify(read('art/art.json')));
 writeFileSync(out + 'talks.json', JSON.stringify(read('talks.json')));
+
+// Ideas whose words changed are read again for "Match my content", about a second for each book
+console.log(`Match my content: ${await prepareIdeas()} books read again`);

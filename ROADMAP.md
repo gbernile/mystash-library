@@ -95,7 +95,7 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
   - Gemini: only a trial for Google AI Ultra and seven named coding apps, until 9 January 2027. Look again after that.
   - Claude: "Sign in with Claude" only identifies the person; it doesn't lend their plan. Claude users have the museum plugin instead.
 - **Lecture hall (built before the freeze, 2026-12-22):** one TED or YouTube talk for each book, 333 at launch, never the same talk twice (`talks.json`; rules in `app/README.md`). Each new batch of books needs its talks before it is registered.
-- **Match my content:** user shares text/link (free, on-device matcher) or audio/video (needs AI; no way without keys chosen yet) → app suggests matching cards. Share-sheet entry ("Share to MyStash").
+- **Match my content (built for the web version before the freeze, 2026-12-22):** a pasted text or an article's link is matched by meaning in the visitor's own browser, free (`match/README.md`). Videos and recordings go to the visitor's own AI app, with or without the museum plugin. Still to do with the phone build: the same matching on phones, and a share-sheet entry ("Share to the museum").
 - **Community cards:** in-app submission (form/email, no server) → Genni curates → `[GPT]` formats → ships in updates with `contributor` credit. Curated-only publishing avoids live-UGC moderation rules.
 - **Contests:** e.g. "Card of the Month"; official rules name the developer as sponsor (Apple guideline 5.3).
 - **Offline full-book reader:** book texts stored in the repo (`books/`), downloaded on demand. Scanned books (Capital, The Man Versus the State) need a clean text first.

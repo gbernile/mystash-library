@@ -82,3 +82,10 @@ The app plays it in TED's or YouTube's own player (`components/Player.web.tsx`),
 - The players' two hosts are allowed by `frame-src` in `hosting/_headers`.
 - On phones the talk opens at TED or YouTube for now (`components/Player.tsx`). A player inside the app needs `react-native-webview`, to be added with the phone build.
 - To take a talk down, replace it. To close the hall, set `features.hall` to false in `catalog.json`.
+
+## Match my content
+
+`screens/MatchScreen.tsx` takes a text or a link. A text is read in the visitor's browser by a small language model, in a worker beside
+the page (`../match/`, see its README). A link goes to `/article` (`hosting/article.mjs`), which fetches the page and returns its paragraphs,
+because a browser may not read other sites. It opens only public https pages, takes requests only from the museum's own page, keeps nothing,
+and stops at 40 links a day for each visitor. Phones don't offer it yet (`matcher/meaning.ts`): they need `onnxruntime-react-native`.

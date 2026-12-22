@@ -22,6 +22,8 @@ export const DEFAULT_FEATURES = {
   fullText: true,
   /** The lecture hall: one TED or YouTube talk for each book. */
   hall: true,
+  /** Match my content: finds the ideas closest to a visitor's own text. */
+  match: true,
   /** The testers' note tab. Switch it off at launch. */
   notes: true,
 };
