@@ -221,28 +221,28 @@
     "book": "The Guide for the Perplexed",
     "author": "Moses Maimonides",
     "category": "Philosophy",
-    "headline": "Familiarity and inherited opinion",
-    "insight": "Opinions acquired early in life may feel persuasive because they are familiar rather than because they have been carefully examined. Maimonides describes attachment to habitual views as an obstacle to investigation. This does not make an inherited belief necessarily false, but it does make familiarity an insufficient test of its truth.",
-    "takeaway": "Pick one long-held assumption and list its supporting reasons independently of the circumstances in which you learned it.",
-    "sourceQuote": "The same is the case with those opinions of man to which he has been accustomed from his youth; he likes them, defends them, and shuns the opposite views. This is likewise one of the causes which prevent men from finding truth, and which make them cling to their habitual opinions.",
-    "sourceCitation": "The Guide for the Perplexed, Part I, Chapter XXXI (1910 (revised edition); Project Gutenberg eBook #73584, unmodified UTF-8 plain text; Michael Friedländer (d. 1910))",
+    "headline": "Contradictions hidden in a chain of inference",
+    "insight": "Maimonides identifies contradictions that become visible only after a series of inferences have been drawn from each statement. A reader may find two premises individually persuasive without noticing that their consequences cannot both hold. The number of intermediate steps explains why even capable authors can miss this more demanding kind of inconsistency.",
+    "takeaway": "For two claims that seem compatible, trace several of their necessary implications and compare the resulting conclusions.",
+    "sourceQuote": "Sixth cause: The contradiction is not apparent, and only becomes evident through a series of premises. The larger the number of premises necessary to prove the contradiction between the two conclusions, the greater is the chance that it will escape detection, and that the author will not perceive his own inconsistency. Only when from each conclusion, by means of suitable premises, an inference is made, and from the enunciation thus inferred, by means of proper arguments, other conclusions are formed, and after that process has been repeated many times, then it becomes clear that the original conclusions are contradictories or contraries. Even able writers are liable to overlook such inconsistencies.",
+    "sourceCitation": "The Guide for the Perplexed, Introduction, Introductory Remarks (1910 (revised edition); Project Gutenberg eBook #73584, unmodified UTF-8 plain text; Michael Friedländer (d. 1910))",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/73584/pg73584.txt",
-    "deepDive": "The Guide explains how inherited interpretations can affect a reader's ability to consider philosophical alternatives. Maimonides is particularly concerned with literal readings of passages whose theological meaning he understands differently. His larger point is that familiarity with a view can become a reason for defending it, even when the evidence has not independently been considered. This happens in a variety of intellectual settings. A student taught one classification system may find a second system awkward because its distinctions are unfamiliar. Yet that experience reveals comparatively little about which system better serves a particular inquiry. Unfamiliarity can pose a genuine learning cost; it should not be mistaken for a refutation. At the same time, a familiar view can possess excellent supporting arguments and need not be rejected merely for having been adopted early. The reader's task is to separate the history of acquiring an opinion from the grounds for endorsing it today. The passage encourages testing arguments even when their conclusions do not initially feel comfortable.",
+    "deepDive": "The sixth cause of contradiction in Maimonides's opening taxonomy is notable because the conflicting propositions need not appear to oppose one another directly. An inconsistency may become visible only by connecting each proposition to other premises and carrying the argument through a series of further conclusions. As the chains lengthen, the original propositions become increasingly difficult to compare by a simple inspection of their wording. Maimonides notes that even competent writers can overlook inconsistencies of this kind. His description draws attention to the need for reasoning procedures that preserve intermediate steps rather than relying solely on the apparent plausibility of statements considered in isolation. For example, two separately accepted rules in a classification system could lead to incompatible descriptions of an object once both are applied across several related categories. The problem becomes intelligible when the pathways leading to the competing descriptions are written out. In the Guide, such analysis helps distinguish superficial disagreements from the more complex logical tensions that require investigation of the argument itself.",
     "keywords": [
-      "familiarity",
-      "education",
-      "habits",
-      "opinions",
-      "evidence"
+      "inference",
+      "contradiction",
+      "premises",
+      "consistency",
+      "logic"
     ],
-    "bridgePrompt": "What helps a person evaluate an inherited explanation without automatically defending or rejecting it?",
+    "bridgePrompt": "How can tracing the consequences of individually plausible statements reveal an inconsistency that is invisible on first reading?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Maimonides describe habitual opinions as an obstacle to truth?",
+      "question": "Why are some contradictions difficult even for capable authors to detect?",
       "options": [
-        "Opinions acquired earlier in life never contain any sound reasoning",
-        "People may like and defend them while avoiding alternatives because they are accustomed to them",
-        "A familiar explanation is always more complicated than an unfamiliar one"
+        "Every contradiction must appear immediately in the wording of two statements",
+        "They become apparent only after chains of inferences produce incompatible conclusions",
+        "The original propositions cannot have any logical consequences beyond themselves"
       ],
       "answerIndex": 1
     }
