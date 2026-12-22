@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Body, Go, Stage, Title } from '../components/ui';
 import { useNav } from '../navigation/routes';
+import { useProgress } from '../progress/ProgressProvider';
 
 /** A full painting with a few words under it. Kept for arriving and leaving. */
 function Scene({ image, label, position, children }: { image: number; label: string; position?: string; children: ReactNode }) {
@@ -40,8 +41,12 @@ export function EntranceScreen() {
   );
 }
 
+/** The farewell at the end of the day's visit. */
 export function ClosingScreen() {
   const nav = useNav();
+  const { tour, quizzes } = useProgress();
+  const answers = (tour?.ids ?? []).flatMap((id) => quizzes[id] ?? []);
+  const right = answers.filter(Boolean).length;
   return (
     <Scene
       image={require('../../assets/museum/closing.jpg')}
@@ -49,9 +54,11 @@ export function ClosingScreen() {
       position="70%"
     >
       <Title>Closing time</Title>
-      <Body style={styles.line}>You’ve seen today’s three works. The doors open again in the morning.</Body>
+      <Body style={styles.line}>
+        You’ve seen today’s three works{right ? `, and got ${right} of ${answers.length} right` : ''}. The doors open again in the morning.
+      </Body>
       <View style={styles.two}>
-        <Go label="Take the quiz" onPress={() => nav.navigate('Quiz')} />
+        <Go label="Leave" onPress={() => nav.navigate('Entrance', undefined, { pop: true })} />
         <Go quiet label="Stay a little longer" onPress={() => nav.navigate('Reception', undefined, { pop: true })} />
       </View>
     </Scene>

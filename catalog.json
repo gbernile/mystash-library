@@ -2,9 +2,41 @@
   "schemaVersion": 3,
   "updatedAt": "2026-12-22",
   "sections": {
+    "Philosophy": [
+      "Greece and Rome",
+      "Wisdom of the East",
+      "Faith and doubt",
+      "Reason and freedom"
+    ],
+    "Strategy": [
+      "War and power",
+      "How to govern",
+      "Rebels and reformers"
+    ],
+    "Economics": [
+      "Markets and money",
+      "Rich and poor",
+      "Work and industry"
+    ],
     "History": [
       "The great histories",
       "Lives"
+    ],
+    "Psychology": [
+      "Habits and character",
+      "How the mind works",
+      "Learning"
+    ],
+    "Science": [
+      "Living things",
+      "Matter and the stars",
+      "How science thinks"
+    ],
+    "Literature": [
+      "Myths and tales",
+      "Novels and stories",
+      "Plays and poems",
+      "Essays and wit"
     ]
   },
   "books": [
@@ -13,6 +45,7 @@
       "title": "Meditations",
       "author": "Marcus Aurelius",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 75,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/meditations.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/15877/pg15877-images.html#THE_THOUGHTS"
@@ -22,6 +55,7 @@
       "title": "The Art of War",
       "author": "Sun Tzu",
       "category": "Strategy",
+      "section": "War and power",
       "cardCount": 61,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/art-of-war.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/44024/pg44024-images.html#THE_ARTICLES_OF_SUNTZU"
@@ -31,6 +65,7 @@
       "title": "The Enchiridion",
       "author": "Epictetus",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 43,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/enchiridion.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109-images.html#c4"
@@ -40,6 +75,7 @@
       "title": "Self-Reliance",
       "author": "Ralph Waldo Emerson",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/self-reliance.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html#link2H_4_0002"
@@ -49,6 +85,7 @@
       "title": "Walden",
       "author": "Henry David Thoreau",
       "category": "Philosophy",
+      "section": "Reason and freedom",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/walden.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/205/pg205-images.html#chap01"
@@ -58,6 +95,7 @@
       "title": "On the Shortness of Life",
       "author": "Seneca",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/shortness-of-life.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/64576/pg64576-images.html#p288"
@@ -67,6 +105,7 @@
       "title": "How to Live on 24 Hours a Day",
       "author": "Arnold Bennett",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/how-to-live-24-hours.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/2274/pg2274-images.html#chap00"
@@ -76,6 +115,7 @@
       "title": "The Prince",
       "author": "Niccolò Machiavelli",
       "category": "Strategy",
+      "section": "War and power",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-prince.json",
       "bookUrl": "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott/text/single-page"
@@ -85,6 +125,7 @@
       "title": "The New State",
       "author": "Mary Parker Follett",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-new-state.json",
       "bookUrl": "https://standardebooks.org/ebooks/mary-parker-follett/the-new-state/text/single-page"
@@ -94,6 +135,7 @@
       "title": "Tao Te Ching",
       "author": "Laozi",
       "category": "Philosophy",
+      "section": "Wisdom of the East",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/tao-te-ching.json",
       "bookUrl": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/single-page"
@@ -103,6 +145,7 @@
       "title": "The Wealth of Nations",
       "author": "Adam Smith",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/wealth-of-nations.json",
       "bookUrl": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations/text/single-page"
@@ -112,6 +155,7 @@
       "title": "Capital, Volume I: A Critique of Political Economy",
       "author": "Karl Marx",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/capital-volume-1.json",
       "bookUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Capital_-_Marx_-_1887_-_Volume_1.pdf"
@@ -121,6 +165,7 @@
       "title": "Three Hundred Aesop’s Fables",
       "author": "Aesop",
       "category": "Literature",
+      "section": "Myths and tales",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/aesops-fables.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/21/pg21-images.html"
@@ -140,6 +185,7 @@
       "title": "On the Origin of Species",
       "author": "Charles Darwin",
       "category": "Science",
+      "section": "Living things",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/origin-of-species.json",
       "bookUrl": "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/single-page"
@@ -149,6 +195,7 @@
       "title": "Mutual Aid: A Factor of Evolution",
       "author": "Peter Kropotkin",
       "category": "Science",
+      "section": "Living things",
       "cardCount": 27,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/mutual-aid.json",
       "bookUrl": "https://standardebooks.org/ebooks/peter-kropotkin/mutual-aid/text/single-page"
@@ -158,6 +205,7 @@
       "title": "The Autobiography of Benjamin Franklin",
       "author": "Benjamin Franklin",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/autobiography-benjamin-franklin.json",
       "bookUrl": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin/text/single-page"
@@ -167,6 +215,7 @@
       "title": "Memoirs of Extraordinary Popular Delusions and the Madness of Crowds",
       "author": "Charles Mackay",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/extraordinary-popular-delusions.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/24518/pg24518-images.html"
@@ -176,6 +225,7 @@
       "title": "The Essays or Counsels, Civil and Moral",
       "author": "Francis Bacon",
       "category": "Literature",
+      "section": "Essays and wit",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/essays-bacon.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/575/pg575-images.html"
@@ -185,6 +235,7 @@
       "title": "Analects",
       "author": "Confucius",
       "category": "Philosophy",
+      "section": "Wisdom of the East",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/analects.json",
       "bookUrl": "https://standardebooks.org/ebooks/confucius/analects/james-legge/text/single-page"
@@ -194,6 +245,7 @@
       "title": "Discourses on Livy",
       "author": "Niccolò Machiavelli",
       "category": "Strategy",
+      "section": "War and power",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/discourses-on-livy.json",
       "bookUrl": "https://standardebooks.org/ebooks/niccolo-machiavelli/discourses-on-livy/ninian-hill-thomson/text/single-page"
@@ -203,6 +255,7 @@
       "title": "The Federalist Papers",
       "author": "Alexander Hamilton, James Madison, and John Jay",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/federalist-papers.json",
       "bookUrl": "https://standardebooks.org/ebooks/alexander-hamilton_john-jay_james-madison/the-federalist-papers/text/single-page"
@@ -212,6 +265,7 @@
       "title": "Democracy in America",
       "author": "Alexis de Tocqueville",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/democracy-in-america.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/815/pg815-images.html"
@@ -231,6 +285,7 @@
       "title": "Newer Ideals of Peace",
       "author": "Jane Addams",
       "category": "Strategy",
+      "section": "Rebels and reformers",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/newer-ideals-of-peace.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/69879/pg69879-images.html"
@@ -240,6 +295,7 @@
       "title": "The Chemical History of a Candle",
       "author": "Michael Faraday",
       "category": "Science",
+      "section": "Matter and the stars",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/chemical-history-candle.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/14474/pg14474-images.html"
@@ -249,6 +305,7 @@
       "title": "Talks to Teachers on Psychology; and to Students on Some of Life's Ideals",
       "author": "William James",
       "category": "Psychology",
+      "section": "Learning",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/talks-to-teachers.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/16287/pg16287-images.html"
@@ -258,6 +315,7 @@
       "title": "The Prophet",
       "author": "Kahlil Gibran",
       "category": "Literature",
+      "section": "Plays and poems",
       "cardCount": 29,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-prophet.json",
       "bookUrl": "https://standardebooks.org/ebooks/kahlil-gibran/the-prophet/text/single-page"
@@ -267,6 +325,7 @@
       "title": "Confessions",
       "author": "Augustine of Hippo",
       "category": "Philosophy",
+      "section": "Faith and doubt",
       "cardCount": 29,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/confessions-augustine.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/3296/pg3296-images.html"
@@ -276,6 +335,7 @@
       "title": "The Age of Reason",
       "author": "Thomas Paine",
       "category": "Philosophy",
+      "section": "Faith and doubt",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/age-of-reason.json",
       "bookUrl": "https://standardebooks.org/ebooks/thomas-paine/the-age-of-reason/text/single-page"
@@ -285,6 +345,7 @@
       "title": "Economic Sophisms",
       "author": "Frédéric Bastiat",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 27,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/economic-sophisms.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/44145/pg44145-images.html"
@@ -294,6 +355,7 @@
       "title": "What Is Property?",
       "author": "Pierre-Joseph Proudhon",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/what-is-property.json",
       "bookUrl": "https://standardebooks.org/ebooks/pierre-joseph-proudhon/what-is-property/benjamin-tucker/text/single-page"
@@ -303,6 +365,7 @@
       "title": "On Liberty",
       "author": "John Stuart Mill",
       "category": "Philosophy",
+      "section": "Reason and freedom",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/on-liberty.json",
       "bookUrl": "https://standardebooks.org/ebooks/john-stuart-mill/on-liberty/text/single-page"
@@ -312,6 +375,7 @@
       "title": "The Communist Manifesto",
       "author": "Karl Marx and Friedrich Engels",
       "category": "Strategy",
+      "section": "Rebels and reformers",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/communist-manifesto.json",
       "bookUrl": "https://standardebooks.org/ebooks/karl-marx_friedrich-engels/the-communist-manifesto/samuel-moore/text/single-page"
@@ -321,6 +385,7 @@
       "title": "The Man Versus the State",
       "author": "Herbert Spencer",
       "category": "Strategy",
+      "section": "Rebels and reformers",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/man-versus-the-state.json",
       "bookUrl": "https://archive.org/details/manversusstatec00spengoog"
@@ -330,6 +395,7 @@
       "title": "The Art of Money Getting",
       "author": "P. T. Barnum",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/art-of-money-getting.json",
       "bookUrl": "https://standardebooks.org/ebooks/p-t-barnum/the-art-of-money-getting/text/single-page"
@@ -339,6 +405,7 @@
       "title": "The Theory of the Leisure Class",
       "author": "Thorstein Veblen",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 29,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/theory-leisure-class.json",
       "bookUrl": "https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class/text/single-page"
@@ -358,6 +425,7 @@
       "title": "As a Man Thinketh",
       "author": "James Allen",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 27,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/as-a-man-thinketh.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507-images.html"
@@ -367,6 +435,7 @@
       "title": "Flatland",
       "author": "Edwin A. Abbott",
       "category": "Literature",
+      "section": "Novels and stories",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/flatland.json",
       "bookUrl": "https://standardebooks.org/ebooks/edwin-a-abbott/flatland/text/single-page"
@@ -376,6 +445,7 @@
       "title": "On War",
       "author": "Carl von Clausewitz",
       "category": "Strategy",
+      "section": "War and power",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/on-war.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/1946/pg1946-images.html"
@@ -385,6 +455,7 @@
       "title": "Nicomachean Ethics",
       "author": "Aristotle",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/nicomachean-ethics.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/8438/pg8438-images.html"
@@ -394,6 +465,7 @@
       "title": "A Christmas Carol",
       "author": "Charles Dickens",
       "category": "Literature",
+      "section": "Novels and stories",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/a-christmas-carol.json",
       "bookUrl": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol/text/single-page"
@@ -403,6 +475,7 @@
       "title": "Self Help",
       "author": "Samuel Smiles",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/self-help.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/935/pg935-images.html"
@@ -422,6 +495,7 @@
       "title": "Discourse on the Method",
       "author": "René Descartes",
       "category": "Philosophy",
+      "section": "Reason and freedom",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/discourse-on-method.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/59/pg59-images.html"
@@ -431,6 +505,7 @@
       "title": "The Humbugs of the World",
       "author": "P. T. Barnum",
       "category": "Strategy",
+      "section": "War and power",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/humbugs-of-the-world.json",
       "bookUrl": "https://standardebooks.org/ebooks/p-t-barnum/the-humbugs-of-the-world/text/single-page"
@@ -440,6 +515,7 @@
       "title": "The Voyage of the Beagle",
       "author": "Charles Darwin",
       "category": "Science",
+      "section": "Living things",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/voyage-of-beagle.json",
       "bookUrl": "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/text/single-page"
@@ -449,6 +525,7 @@
       "title": "The Book of Tea",
       "author": "Okakura Kakuzō",
       "category": "Literature",
+      "section": "Essays and wit",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/book-of-tea.json",
       "bookUrl": "https://standardebooks.org/ebooks/okakura-kakuzo/the-book-of-tea/text/single-page"
@@ -468,6 +545,7 @@
       "title": "The Theory of Moral Sentiments",
       "author": "Adam Smith",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/theory-moral-sentiments.json",
       "bookUrl": "https://standardebooks.org/ebooks/adam-smith/the-theory-of-moral-sentiments/text/single-page"
@@ -477,6 +555,7 @@
       "title": "Unto This Last",
       "author": "John Ruskin",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/unto-this-last.json",
       "bookUrl": "https://standardebooks.org/ebooks/john-ruskin/unto-this-last/text/single-page"
@@ -486,6 +565,7 @@
       "title": "Treatises on Friendship and Old Age",
       "author": "Cicero",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/friendship-and-old-age.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/2808/pg2808-images.html"
@@ -495,6 +575,7 @@
       "title": "The Devil's Dictionary",
       "author": "Ambrose Bierce",
       "category": "Literature",
+      "section": "Essays and wit",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/devils-dictionary.json",
       "bookUrl": "https://standardebooks.org/ebooks/ambrose-bierce/the-devils-dictionary/text/single-page"
@@ -504,6 +585,7 @@
       "title": "Science and Hypothesis",
       "author": "Henri Poincaré",
       "category": "Science",
+      "section": "How science thinks",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/science-and-hypothesis.json",
       "bookUrl": "https://www.gutenberg.org/files/37157/37157-pdf.pdf"
@@ -513,6 +595,7 @@
       "title": "The Mind in the Making",
       "author": "James Harvey Robinson",
       "category": "Psychology",
+      "section": "How the mind works",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/mind-in-the-making.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/8077/pg8077-images.html"
@@ -522,6 +605,7 @@
       "title": "Lombard Street: A Description of the Money Market",
       "author": "Walter Bagehot",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/lombard-street.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/4359/pg4359-images.html"
@@ -531,6 +615,7 @@
       "title": "Essays",
       "author": "Michel de Montaigne",
       "category": "Literature",
+      "section": "Essays and wit",
       "cardCount": 27,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/essays-montaigne.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/3600/pg3600-images.html"
@@ -550,6 +635,7 @@
       "title": "An Enquiry Concerning Human Understanding",
       "author": "David Hume",
       "category": "Philosophy",
+      "section": "Reason and freedom",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/enquiry-human-understanding.json",
       "bookUrl": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-human-understanding/text/single-page"
@@ -559,6 +645,7 @@
       "title": "Cyropaedia: The Education of Cyrus",
       "author": "Xenophon",
       "category": "Strategy",
+      "section": "War and power",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/cyropaedia.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/2085/pg2085-images.html"
@@ -568,6 +655,7 @@
       "title": "The Fairy-Land of Science",
       "author": "Arabella Buckley",
       "category": "Science",
+      "section": "Matter and the stars",
       "cardCount": 27,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/fairy-land-of-science.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/5726/pg5726-images.html"
@@ -577,6 +665,7 @@
       "title": "Psychology: Briefer Course",
       "author": "William James",
       "category": "Psychology",
+      "section": "How the mind works",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/psychology-briefer-course.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/55262/pg55262-images.html"
@@ -586,6 +675,7 @@
       "title": "A Confession",
       "author": "Leo Tolstoy",
       "category": "Literature",
+      "section": "Essays and wit",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/a-confession.json",
       "bookUrl": "https://standardebooks.org/ebooks/leo-tolstoy/a-confession/aylmer-maude/text/single-page"
@@ -595,6 +685,7 @@
       "title": "The Confessions of Al Ghazzali",
       "author": "Al-Ghazali",
       "category": "Philosophy",
+      "section": "Faith and doubt",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/confessions-al-ghazzali.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/58977/pg58977-images.html"
@@ -604,6 +695,7 @@
       "title": "The Guide for the Perplexed",
       "author": "Moses Maimonides",
       "category": "Philosophy",
+      "section": "Faith and doubt",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/guide-for-the-perplexed.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/73584/pg73584-images.html"
@@ -613,6 +705,7 @@
       "title": "The Varieties of Religious Experience",
       "author": "William James",
       "category": "Psychology",
+      "section": "How the mind works",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/varieties-religious-experience.json",
       "bookUrl": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience/text/single-page"
@@ -622,6 +715,7 @@
       "title": "The Consolation of Philosophy",
       "author": "Boethius",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/consolation-of-philosophy.json",
       "bookUrl": "https://standardebooks.org/ebooks/boethius/the-consolation-of-philosophy/h-r-james/text/single-page"
@@ -641,6 +735,7 @@
       "title": "Space, Time and Gravitation",
       "author": "Arthur Stanley Eddington",
       "category": "Science",
+      "section": "Matter and the stars",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/space-time-gravitation.json",
       "bookUrl": "https://www.gutenberg.org/files/29782/29782-pdf.pdf"
@@ -650,6 +745,7 @@
       "title": "The Republic",
       "author": "Plato",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-republic.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/1497/pg1497-images.html"
@@ -659,6 +755,7 @@
       "title": "Politics: A Treatise on Government",
       "author": "Aristotle",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/politics.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/6762/pg6762-images.html"
@@ -668,6 +765,7 @@
       "title": "Reflections on the Revolution in France",
       "author": "Edmund Burke",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/reflections-revolution-france.json",
       "bookUrl": "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france/text/single-page"
@@ -677,6 +775,7 @@
       "title": "A Vindication of the Rights of Woman",
       "author": "Mary Wollstonecraft",
       "category": "Philosophy",
+      "section": "Reason and freedom",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/vindication-rights-of-woman.json",
       "bookUrl": "https://standardebooks.org/ebooks/mary-wollstonecraft/a-vindication-of-the-rights-of-woman/text/single-page"
@@ -686,6 +785,7 @@
       "title": "The Kural",
       "author": "Thiruvalluvar",
       "category": "Philosophy",
+      "section": "Wisdom of the East",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-kural.json",
       "bookUrl": "https://standardebooks.org/ebooks/thiruvalluvar/the-kural/v-v-s-aiyar/text/single-page"
@@ -695,6 +795,7 @@
       "title": "The Dhammapada",
       "author": "Traditional",
       "category": "Philosophy",
+      "section": "Wisdom of the East",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/dhammapada.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/2017/pg2017-images.html"
@@ -714,6 +815,7 @@
       "title": "Leviathan",
       "author": "Thomas Hobbes",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/leviathan.json",
       "bookUrl": "https://standardebooks.org/ebooks/thomas-hobbes/leviathan/text/single-page"
@@ -723,6 +825,7 @@
       "title": "Two Treatises of Government",
       "author": "John Locke",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/two-treatises-government.json",
       "bookUrl": "https://standardebooks.org/ebooks/john-locke/two-treatises-of-government/text/single-page"
@@ -732,6 +835,7 @@
       "title": "The English Constitution",
       "author": "Walter Bagehot",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/english-constitution.json",
       "bookUrl": "https://standardebooks.org/ebooks/walter-bagehot/the-english-constitution/text/single-page"
@@ -741,6 +845,7 @@
       "title": "Some Thoughts Concerning Education",
       "author": "John Locke",
       "category": "Psychology",
+      "section": "Learning",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/some-thoughts-concerning-education.json",
       "bookUrl": "https://standardebooks.org/ebooks/john-locke/some-thoughts-concerning-education/text/single-page"
@@ -750,6 +855,7 @@
       "title": "The Principles of Scientific Management",
       "author": "Frederick Winslow Taylor",
       "category": "Economics",
+      "section": "Work and industry",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principles-scientific-management.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/6435/pg6435-images.html"
@@ -759,6 +865,7 @@
       "title": "The Condition of the Working Class in England",
       "author": "Friedrich Engels",
       "category": "Economics",
+      "section": "Work and industry",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/condition-working-class.json",
       "bookUrl": "https://standardebooks.org/ebooks/friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky/text/single-page"
@@ -768,6 +875,7 @@
       "title": "The Happy Prince and Other Tales",
       "author": "Oscar Wilde",
       "category": "Literature",
+      "section": "Novels and stories",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/happy-prince.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/902/pg902-images.html"
@@ -777,6 +885,7 @@
       "title": "Six Lectures on Light",
       "author": "John Tyndall",
       "category": "Science",
+      "section": "Matter and the stars",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/six-lectures-light.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/14000/pg14000-images.html"
@@ -786,6 +895,7 @@
       "title": "Utilitarianism",
       "author": "John Stuart Mill",
       "category": "Philosophy",
+      "section": "Reason and freedom",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/utilitarianism.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/11224/pg11224-images.html"
@@ -805,6 +915,7 @@
       "title": "Illusions: A Psychological Study",
       "author": "James Sully",
       "category": "Psychology",
+      "section": "How the mind works",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/illusions.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/17815/pg17815-images.html"
@@ -814,6 +925,7 @@
       "title": "Progress and Poverty",
       "author": "Henry George",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/progress-and-poverty.json",
       "bookUrl": "https://standardebooks.org/ebooks/henry-george/progress-and-poverty/text/single-page"
@@ -823,6 +935,7 @@
       "title": "On the Principles of Political Economy and Taxation",
       "author": "David Ricardo",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principles-political-economy-taxation.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/33310/pg33310-images.html"
@@ -832,6 +945,7 @@
       "title": "An Essay on the Principle of Population",
       "author": "Thomas Robert Malthus",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/principle-of-population.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/4239/pg4239-images.html"
@@ -841,6 +955,7 @@
       "title": "Principles of Political Economy (abridged edition)",
       "author": "John Stuart Mill",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/political-economy-mill.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/30107/pg30107-images.html"
@@ -850,6 +965,7 @@
       "title": "The Importance of Being Earnest",
       "author": "Oscar Wilde",
       "category": "Literature",
+      "section": "Plays and poems",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/importance-of-being-earnest.json",
       "bookUrl": "https://standardebooks.org/ebooks/oscar-wilde/the-importance-of-being-earnest/text/single-page"
@@ -859,6 +975,7 @@
       "title": "The Expression of the Emotions in Man and Animals",
       "author": "Charles Darwin",
       "category": "Science",
+      "section": "Living things",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/expression-of-emotions.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/1227/pg1227-images.html"
@@ -868,6 +985,7 @@
       "title": "Epicurus: Life, Letters and Principal Doctrines (Book X)",
       "author": "Diogenes Laertius",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 27,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/epicurus.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html"
@@ -887,6 +1005,7 @@
       "title": "Short Fiction",
       "author": "O. Henry",
       "category": "Literature",
+      "section": "Novels and stories",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/short-fiction-o-henry.json",
       "bookUrl": "https://standardebooks.org/ebooks/o-henry/short-fiction/text/single-page"
@@ -896,6 +1015,7 @@
       "title": "The Sidereal Messenger of Galileo Galilei",
       "author": "Galileo Galilei",
       "category": "Science",
+      "section": "Matter and the stars",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/sidereal-messenger.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html"
@@ -905,6 +1025,7 @@
       "title": "Bhagavad Gita (The Song Celestial)",
       "author": "Anonymous ancient Sanskrit text, traditionally attributed to Vyasa",
       "category": "Philosophy",
+      "section": "Wisdom of the East",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/bhagavad-gita.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html"
@@ -914,6 +1035,7 @@
       "title": "Apology",
       "author": "Plato",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/apology.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/1656/pg1656-images.html"
@@ -923,6 +1045,7 @@
       "title": "The Odyssey",
       "author": "Homer",
       "category": "Literature",
+      "section": "Myths and tales",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-odyssey.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/1727/pg1727-images.html"
@@ -932,6 +1055,7 @@
       "title": "Science & Education: Essays",
       "author": "Thomas Henry Huxley",
       "category": "Science",
+      "section": "How science thinks",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/science-and-education.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/7150/pg7150-images.html"
@@ -951,6 +1075,7 @@
       "title": "Poetics",
       "author": "Aristotle",
       "category": "Literature",
+      "section": "Essays and wit",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/poetics.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/1974/pg1974-images.html"
@@ -960,6 +1085,7 @@
       "title": "The Natural History of Selborne",
       "author": "Gilbert White",
       "category": "Science",
+      "section": "Living things",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/natural-history-selborne.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/1408/pg1408-images.html"
@@ -979,6 +1105,7 @@
       "title": "Dream Psychology: Psychoanalysis for Beginners",
       "author": "Sigmund Freud",
       "category": "Psychology",
+      "section": "How the mind works",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/dream-psychology.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/15489/pg15489-images.html"
@@ -988,6 +1115,7 @@
       "title": "Zhuangzi (Chuang Tzu: Mystic, Moralist, and Social Reformer)",
       "author": "Zhuangzi",
       "category": "Philosophy",
+      "section": "Wisdom of the East",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/zhuangzi.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/59709/pg59709-images.html"
@@ -1007,6 +1135,7 @@
       "title": "The Forms of Water in Clouds and Rivers, Ice and Glaciers",
       "author": "John Tyndall",
       "category": "Science",
+      "section": "Matter and the stars",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/forms-of-water.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/63803/pg63803-images.html"
@@ -1016,6 +1145,7 @@
       "title": "The Kybalion",
       "author": "Three Initiates",
       "category": "Philosophy",
+      "section": "Faith and doubt",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-kybalion.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/14209/pg14209-images.html"
@@ -1025,6 +1155,7 @@
       "title": "On Benefits",
       "author": "Seneca",
       "category": "Philosophy",
+      "section": "Greece and Rome",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/on-benefits.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/3794/pg3794-images.html"
@@ -1034,6 +1165,7 @@
       "title": "The Human Machine",
       "author": "Arnold Bennett",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/human-machine-bennett.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/12811/pg12811-images.html"
@@ -1043,6 +1175,7 @@
       "title": "Happiness: Essays on the Meaning of Life",
       "author": "Carl Hilty",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/happiness-hilty.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/68817/pg68817-images.html"
@@ -1052,6 +1185,7 @@
       "title": "The Pleasures of Life",
       "author": "John Lubbock",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-pleasures-of-life.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/7952/pg7952-images.html"
@@ -1061,6 +1195,7 @@
       "title": "The Dance of Life",
       "author": "Havelock Ellis",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/dance-of-life.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/65714/pg65714-images.html"
@@ -1070,6 +1205,7 @@
       "title": "Pushing to the Front",
       "author": "Orison Swett Marden",
       "category": "Psychology",
+      "section": "Habits and character",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/pushing-to-the-front.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/21291/pg21291-images.html"
@@ -1079,6 +1215,7 @@
       "title": "On the Art of Writing",
       "author": "Arthur Quiller-Couch",
       "category": "Literature",
+      "section": "Essays and wit",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/art-of-writing.json",
       "bookUrl": "https://standardebooks.org/ebooks/arthur-quiller-couch/on-the-art-of-writing/text/single-page"
@@ -1088,6 +1225,7 @@
       "title": "Physics and Politics",
       "author": "Walter Bagehot",
       "category": "Strategy",
+      "section": "How to govern",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/physics-and-politics.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/4350/pg4350-images.html"
@@ -1097,6 +1235,7 @@
       "title": "What Social Classes Owe to Each Other",
       "author": "William Graham Sumner",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/what-social-classes-owe-to-each-other.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/18603/pg18603-images.html"
@@ -1106,6 +1245,7 @@
       "title": "The Conquest of Bread",
       "author": "Peter Kropotkin",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 30,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/conquest-of-bread.json",
       "bookUrl": "https://standardebooks.org/ebooks/peter-kropotkin/the-conquest-of-bread/chapman-and-hall/text/single-page"
@@ -1115,6 +1255,7 @@
       "title": "The Gospel of Wealth and Other Timely Essays",
       "author": "Andrew Carnegie",
       "category": "Economics",
+      "section": "Rich and poor",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/gospel-of-wealth.json",
       "bookUrl": "https://archive.org/details/cu31924001214539"
@@ -1124,6 +1265,7 @@
       "title": "The History of the Standard Oil Company",
       "author": "Ida M. Tarbell",
       "category": "Economics",
+      "section": "Work and industry",
       "cardCount": 27,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/history-standard-oil.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/60692/pg60692-images.html"
@@ -1133,6 +1275,7 @@
       "title": "Harmonies of Political Economy",
       "author": "Frédéric Bastiat",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/harmonies-political-economy.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/45002/pg45002-images.html"
@@ -1142,6 +1285,7 @@
       "title": "Woman and Labour",
       "author": "Olive Schreiner",
       "category": "Economics",
+      "section": "Work and industry",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/woman-and-labour.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/1440/pg1440-images.html"
@@ -1151,6 +1295,7 @@
       "title": "Political Economy",
       "author": "William Stanley Jevons",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 28,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/political-economy-jevons.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/33219/pg33219-images.html"
@@ -1160,6 +1305,7 @@
       "title": "On the Economy of Machinery and Manufactures",
       "author": "Charles Babbage",
       "category": "Economics",
+      "section": "Work and industry",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/economy-machinery-manufactures.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html"
@@ -1169,6 +1315,7 @@
       "title": "Thrift",
       "author": "Samuel Smiles",
       "category": "Economics",
+      "section": "Markets and money",
       "cardCount": 26,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/thrift-smiles.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/14418/pg14418-images.html"
@@ -1178,6 +1325,7 @@
       "title": "The Bible (King James Version)",
       "author": "Ancient authors",
       "category": "Philosophy",
+      "section": "Faith and doubt",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/king-james-bible.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/30/pg30-images.html"
@@ -1187,6 +1335,7 @@
       "title": "The Koran",
       "author": "Traditional Qur’anic text",
       "category": "Philosophy",
+      "section": "Faith and doubt",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/quran-rodwell.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/2800/pg2800-images.html"
@@ -1196,6 +1345,7 @@
       "title": "The Upanishads (Paramananda selection)",
       "author": "Ancient authors",
       "category": "Philosophy",
+      "section": "Wisdom of the East",
       "cardCount": 25,
       "deckUrl": "https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/upanishads-paramananda.json",
       "bookUrl": "https://www.gutenberg.org/cache/epub/3283/pg3283-images.html"
