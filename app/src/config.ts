@@ -16,5 +16,7 @@ export const DEFAULT_FEATURES = {
   guide: true,
   /** Whole books, opened from their ideas. */
   fullText: true,
+  /** The testers' note tab. Switch it off at launch. */
+  notes: true,
 };
 export type Features = typeof DEFAULT_FEATURES;

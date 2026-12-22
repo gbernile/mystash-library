@@ -9,6 +9,8 @@ import { inSections } from '../src/content/sections.ts';
 import { findStories, isSensitive, score, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card } from '../src/content/types.ts';
 import { messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
+import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
+import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
 import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
@@ -344,4 +346,50 @@ test('every book opens at the passage of every idea, and shows its licence', () 
     assert.equal(!!noticeOf(text), index.edition === 'Project Gutenberg', id);
     assert.match(licence, index.edition === 'Project Gutenberg' ? /for the use of anyone anywhere.*START: FULL LICENSE/is : /Uncopyright/, id);
   }
+});
+
+const note = (id: string, text = 'Nice'): Note => ({ id, written: '2026-12-22T10:00:00Z', screen: 'Reception', place: 'reception', face: 'love', text });
+
+test('a note is kept until the museum clearly says it arrived', async (t) => {
+  const waiting = Array.from({ length: 45 }, (_, i) => note(`n${i}`));
+  const answers = [Response.json({ ok: true }), new Response('<html>'), Response.json({ ok: true })];
+  const sizes: number[] = [];
+  t.mock.method(globalThis, 'fetch', async (_url: string, init: { body: string }) => {
+    sizes.push(JSON.parse(init.body).notes.length);
+    return answers[sizes.length - 1]!;
+  });
+  const left = await deliver({ who: '', waiting }, '/api/notes', 'Test');
+  assert.deepEqual([left.length, left[0]!.id], [25, 'n20']);
+  assert.deepEqual(sizes, [20, 20]);
+});
+
+test('a note names its screen in words', () => {
+  const titleOf = (id: string) => (id === 'walden' ? 'Walden' : undefined);
+  assert.equal(screenName({ name: 'Idea', params: { id: 'walden-003', walk: 'book' } }, titleOf), 'Idea: Walden');
+  assert.equal(screenName({ name: 'Room', params: { room: 'History' } }, titleOf), 'Room: History');
+  assert.equal(screenName({ name: 'Desk' }, titleOf), 'Front desk');
+  assert.equal(asText({ who: 'Ann', waiting: [note('a')] }), 'Reception (#reception)\nI love it\nNice\nFrom Ann');
+});
+
+test('only the promised fields of a note are kept, and only with the key can they be read', async () => {
+  const sent = { who: 'Ann', device: 'Test', ip: '1.2.3.4', notes: [{ ...note('a', 'x'.repeat(9000)), ip: '1.2.3.4' }, { id: 'empty' }, null] };
+  const [kept, ...rest] = cleanNotes(sent);
+  assert.equal(rest.length, 0);
+  assert.deepEqual(Object.keys(kept!).sort(), ['device', 'face', 'id', 'place', 'screen', 'text', 'who', 'written']);
+  assert.equal(kept!.text.length, 3000);
+
+  const box = { add: () => true, list: () => ['secret'], remove: () => 1 };
+  const ask = async (init?: RequestInit) => (await answerNotes(new Request('https://museum.test/api/notes', init), box)).status;
+  assert.equal(await ask({ method: 'POST', body: JSON.stringify(sent) }), 200);
+  assert.equal(await ask({ method: 'POST', body: JSON.stringify(sent), headers: { origin: 'https://elsewhere.test' } }), 403);
+  assert.equal(await ask(), 401);
+  assert.equal(await ask({ headers: { authorization: 'Bearer guess' } }), 401);
+  assert.equal(await ask({ method: 'DELETE' }), 401);
+});
+
+test('spoken words follow what is already written', () => {
+  assert.equal(withSpeech('', ['I like', ' the rooms']), 'I like the rooms');
+  assert.equal(withSpeech('First. ', [' then this']), 'First. then this');
+  assert.equal(withSpeech('Kept', []), 'Kept');
+  assert.equal(withSpeech('', ['x'.repeat(5000)]).length, 3000);
 });
