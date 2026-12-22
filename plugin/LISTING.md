@@ -23,7 +23,7 @@ Until the plugin is listed, a reader has to add it by its address, and not every
 
 - Plan a short museum visit about patience.
 - What does the museum have on money and happiness?
-- Find two ideas that disagree about who should rule.
+- Find two ideas that disagree about government.
 
 ## Claude
 
