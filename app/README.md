@@ -16,8 +16,8 @@ npm run web:preview    # self-contained web build in dist/
 | Folder | What it does |
 |---|---|
 | `src/content/` | Reads `catalog.json`, `decks/` and `art/` from this repo, keeps a copy on the phone, and falls back to the bundled catalogue and ten welcome cards when offline |
-| `src/sources/` | News stories. The phone reads public RSS and Atom feeds (`feeds.ts`) at most twice a day; browsers can't, so the web version shows invented samples |
-| `src/matcher/` | Pairs a card with a story. Opens the window only when `echoEnabled === true`, needs two keyword hits or one phrase with the subject in the title, and skips sensitive news |
+| `src/sources/` | Today's news. The app downloads one small list, `window.json`, made four times a day by `tools/window` and kept on the `window` branch. A web page that can't reach it shows invented samples |
+| `src/matcher/` | Finds a card's stories in that list. Opens the window only when `echoEnabled === true`, and holds the words that mark sensitive news. Keyword matching is only for the samples |
 | `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free |
 | `src/guide/` | The optional AI guide: Gemini, OpenAI or Claude with the reader's own key, kept in the phone's secure storage. The web version takes no key and gives a sample answer |
 | `src/haptics.ts` | Small vibrations |
@@ -29,7 +29,6 @@ npm run web:preview    # self-contained web build in dist/
 
 `catalog.json` can switch features off for everyone with a `features` object, for example `"features": { "window": false, "guide": false }`. It can also carry, without an app update:
 
-- `feeds`: a new list of `{ source, url }`, if a news feed closes
 - `neverMatch`: more word beginnings that keep a story out of the window
 - `models`: newer AI model names, such as `{ "gemini": "…" }`, when one is retired
 

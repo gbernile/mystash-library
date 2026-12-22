@@ -1,6 +1,6 @@
 import { Image } from 'expo-image';
 import { useState } from 'react';
-import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { BackButton, Body, DimPage, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
@@ -145,9 +145,7 @@ const ABOUT = [
   ['The pictures', 'All in the public domain, from The Metropolitan Museum of Art’s open collection.'],
   [
     'The window',
-    Platform.OS === 'web'
-      ? 'News is matched to ideas by keywords, automatically. When nothing fits, the window stays dark. The stories here are samples: real ones need the phone app.'
-      : 'Your phone reads the public feeds of news sites and matches stories to ideas by keywords, automatically. When nothing fits, the window stays dark. You can close it at the front desk.',
+    'Stories from the public feeds of news sites are matched to ideas by meaning, automatically, a few times a day. When nothing fits, the window stays dark. Stories marked as samples are invented. You can close the window at the front desk.',
   ],
   ['The audio guide', 'Reads any idea aloud. Choose “Hands-free” to hear one after another.'],
   ['The guide', 'Answers questions about an idea with AI, if you connect your own account. What it says can be wrong.'],

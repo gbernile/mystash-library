@@ -2,6 +2,10 @@
 export const LIBRARY_ORIGIN = 'https://raw.githubusercontent.com/gbernile/mystash-library/main';
 export const LIBRARY_BASE = process.env.EXPO_PUBLIC_LIBRARY_BASE ?? LIBRARY_ORIGIN;
 
+/** Today's news, already paired with ideas. Written by .github/workflows/window.yml to its own branch. */
+export const WINDOW_URL =
+  process.env.EXPO_PUBLIC_WINDOW_URL ?? 'https://raw.githubusercontent.com/gbernile/mystash-library/window/window.json';
+
 /** Feature switches. catalog.json can override any of these with a `features` object. */
 export const DEFAULT_FEATURES = {
   window: true,

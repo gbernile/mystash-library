@@ -2,10 +2,13 @@
 export type Story = {
   id: string;
   title: string;
-  /** The opening words from the feed. Used for matching, and never shown. */
-  summary: string;
+  /** The opening words. Only the samples carry them; never shown. */
+  summary?: string;
   source: string;
   /** Missing on sample stories. */
   url?: string;
   sample?: boolean;
 };
+
+/** Stories, and which of them fit which card (story ids by card id, best first). Samples have no `matches`. */
+export type News = { stories: Story[]; matches?: Record<string, string[]> };

@@ -25,7 +25,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 
 ### Live World Echo
 - Echo runs **only** when `card.echoEnabled === true`. Missing/false/non-boolean = off (RSS and BYOK alike).
-- Safeguards: tragedy-topic blocklist; require 2+ keyword hits or a phrase hit; calmer feeds (business, science, tech, education); "Matched automatically" label; user switch to turn Echo off; show only title + source + link, never article text.
+- Safeguards: tragedy-topic blocklist; stories are paired with ideas by meaning, not by shared keywords, in a scheduled GitHub job (`tools/window/README.md`); calmer feeds (business, science, tech, education, arts); "Matched automatically" label; user switch to turn Echo off; show only title + source + link, never article text.
 - BYOK AI output is labelled AI-generated and prompted to stay neutral and descriptive.
 
 ### App architecture
@@ -35,7 +35,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 - Progress keyed by card ID, so deck updates never reset streaks or duplicate cards.
 - App tolerates unknown fields (future-proof); feature switches can live in `catalog.json`.
 - At scale, serve repo files via jsDelivr CDN; full book texts may move to a separate repo.
-- Web build can't read RSS (browser CORS): web testers see sample stories; live Echo is tested in the phone app (Expo Go → TestFlight / Play closed test).
+- Phones and the web build read the same published list of real stories (`window` branch). A web preview that blocks other sites shows sample stories.
 - Design: Warm Editorial Sanctuary theme, Today's 3-Minute Stash, Hands-Free Commute Audio, Go Deeper sheets (Idea Deep Dive with "Read original" links; Echo Deep Dive with up to 3 related stories + Read/Watch links).
 
 ---
