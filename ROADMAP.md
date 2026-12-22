@@ -76,7 +76,7 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
 2. **Full v1 features:** live RSS Echo with safeguards, "Ask the guide" through the reader's own AI app, audio, quizzes, streaks, reminders.
 3. **Web test-launch:** a test version is online at `https://museum.continuami.com` since 22 December 2026.
    - After the freeze: try on real phones how ChatGPT, Claude and Gemini receive shared text. The message links back to its idea in the museum.
-   - News matching: built 2026-12-22 (by meaning, on GitHub). More sources and a second check that rejects loose pairs added the same day, tested on ten weeks of stories.
+   - News matching: built 2026-12-22 (by meaning, on GitHub). More sources and a second check that rejects loose pairs added the same day, tested on ten weeks of stories. A stricter check with a larger free model halves the loose pairs and leaves out party politics.
    - If the app is ever sold or shows ads: Project Gutenberg's licence then asks for a royalty or for its name and pages to be taken out of the texts. Check it first.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
 5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.

@@ -16,13 +16,16 @@ npm run build              # writes window.json and verdicts.json here; a first 
 4. A larger language model, the judge, reads each of those pairs and says how likely it is that they belong together
    (Gemma 4 26B A4B, Apache 2.0, running inside the job: no account, key or cost). Pairs of at least `FITS` (`pair.ts`) stay.
 5. The judge also reads each story that would be shown, and leaves out party politics and suffering that the word list missed.
-6. Pairs from earlier runs stay for 14 days.
+6. One story stands beside five ideas at most, and an idea has three stories at most. Pairs from earlier runs stay for 14 days.
 
 The judge needs a machine with 16 GB of memory. `verdicts.json` remembers its answers, so later runs only read new pairs.
 A run reads for three hours at most, the most promising pairs first, and leaves the rest to the next one. Change `JUDGE` in
 `build.ts` along with the model or its instructions, so that everything is read again.
 
-RESULTS
+Measured on 13 to 27 October 2026, a fortnight not used for choosing any setting, with a third of the ideas and by Claude's
+reading, without knowing which method chose each pair: against the earlier, smaller judge, the share of loose pairs fell from
+26% to 12%, and ideas with a story rose from 52 to 57. Of 13 headlines about party politics in a test set of 377 the judge left
+out all 13, and with them 9 harmless ones. `FITS` = 0.5 instead of 0.1 would leave 5% loose pairs and 48 ideas.
 
 Only titles, sources, links and dates are published, never a story's text. When the file is more than three days old the app
 closes the window. GitHub pauses scheduled jobs in a repository with no activity for 60 days; the Actions page turns them back on.
