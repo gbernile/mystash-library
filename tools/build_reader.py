@@ -233,6 +233,9 @@ def build(slug, book):
         else:
             skip += [[base + a, base + b] for a, b in extra]
         lines += own
+    # A text without chapters goes by the book's own title, not by whatever its title page says
+    if len(chapters) == 1:
+        chapters[0][2] = book['title']
     stream = [(w, i) for a, b in parts for i in range(a, b) for w in words(lines[i])]
     index = {}
     for n in range(len(stream) - 3):

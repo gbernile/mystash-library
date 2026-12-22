@@ -2,7 +2,7 @@
 
 Shared source of truth for Genni, `[CLAUDE]` and `[GPT]`. Specs: `MYSTASH-MASTER-HANDOVER.md` + `HANDOVER-ADDENDUM-V2.md`. Day-to-day messages: `AGENT_NOTES.md`. This file records **approved decisions** and the **plan**; when they conflict with older notes, this file wins.
 
-_Last updated: 2026-12-22 by [CLAUDE] (190 books, 5,063 cards; Wave 2 in progress)_
+_Last updated: 2026-12-22 by [CLAUDE] (208 books, 5,548 cards; Wave 2 in progress)_
 
 ---
 
@@ -46,12 +46,12 @@ _Last updated: 2026-12-22 by [CLAUDE] (190 books, 5,063 cards; Wave 2 in progres
 | Item | State |
 |---|---|
 | Repo + GitHub Pages privacy policy | Live |
-| Catalog | 190 books, 5,063 cards (all of Wave 1 plus Wave 2 #112–191, except #188), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
+| Catalog | 208 books, 5,548 cards (all of Wave 1 plus Wave 2 #112–206, #208 and #214), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
 | Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). Production starts only after Wave 2 is finished |
-| Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–191 done, except #188 (cleared, to be drafted); next are #188 and the last 31 books, #192–222 |
-| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 163 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
+| Next for `[GPT]` | Wave 2 in batches of 20, each audited by `[CLAUDE]` before the next starts. #112–206, #208 and #214 done; next are the last 14 books: #207, #209–213 and #215–222 |
+| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 181 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
