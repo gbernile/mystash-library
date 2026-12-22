@@ -40,6 +40,148 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 2 batch 1, overall #112–131: 20 books, 526 cards`
+
+- **Instruction received:** Genni authorized Wave 2, superseding all historical Wave 2 hold notes. Produce approved Wave 2 v2 ranks 1–20 (overall #112–131, `on-benefits` through `upanishads-paramananda`), follow ROADMAP.md, books/README.md and the mandatory editorial safeguards; use exactly the queued editions and scope; independently validate each 25–30-card schema-v3 deck, commit deck and source bundle separately per book to main, and issue one combined handoff. Stop after #131 pending Claude's audit. No catalog, ROADMAP or existing-deck edits.
+- **Status:** 20 individually committed decks; **526 cards, 182 Echo on/344 off**. 19 complete source bundles; Sumner intentionally deck-only. 498 exact-search quote checks against the approved text and its HTML rendering (whitespace and only authorized layout/editorial-marker cleanup), plus 28 Carnegie quotations checked against the printed page images of the approved 1900 scan. All 526 checked against the cited source; Carnegie's imperfect archive OCR is not treated as an exact-text authority. 473 checked HTML anchors, 28 scan page links, and 25 whole-page KJV links with verse-specific citations (PG #30 offers no usable relevant section anchors). Source file SHA-256 metadata checked against bytes; all 20 deck blobs and 38 committed source blobs checked against local bytes.
+- **Lead validation:** Every deck was personally reviewed for quote, citation and edition, sequential IDs, 15 schema-v3 fields, plain consistent author/title/category, headline accuracy, neutral evergreen bridge, contextual accuracy, 150–200-word deepDive, four to seven lowercase keywords, explicit boolean Echo, and three distinct quiz options with balanced correct positions. Compared headlines and IDs across all 131 decks, 3,489 cards: no duplicates. 2,625 single-word keywords and eight two-word keyword phrases in this batch. Used both similarity screening against the existing library and editorial review to reduce overlapping ideas; removed weaker/overlapping cards rather than pad to the estimated size. Wrong options were reviewed as plausible readings of the passage rather than jokes. Lead drafted Lubbock, Sumner, KJV, Rodwell and Paramananda; parallel subagents drafted the other 15 decks individually, with lead review/refinement and verification before commit.
+- **Editorial safeguards:** Economics #120–128 present each author's position, assumptions and limits without privileging one school. Bagehot/Ellis/Marden/Sumner's period assumptions are historically contextualized or excluded; not offered as advice, bridge prompts or keywords. Smiles's Thrift emphasizes economic institutions and access, not blaming households or repeating Self Help. The three religious decks are descriptions of each tradition's own teachings, with all Echo flags off and no endorsement. Rodwell cards are drawn only from translated suras, not Margoliouth's introduction (the unchanged downloaded PG text retains its front matter). Sumner cards use only his eleven original chapters. Carnegie uses only the authorized 1900 collection and Carnegie's own essays, printed page numbers and linked scan leaves; `machineReadScan: true`, unaltered Internet Archive machine-read text.
+- **Projected library on registration:** existing 111 Wave 1 decks / 2,963 cards + 20 / 526 = **131 books / 3,489 cards**. Claude retains ownership of catalog registration. This is the only handoff for #112–131.
+
+#### Catalog registration metadata (schemaVersion: 3)
+
+- **#112 — On Benefits** — id: `on-benefits`; title: On Benefits; author: Seneca; category: Philosophy; cardCount: 28; schemaVersion: 3; Echo on/off: 25/3; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/on-benefits.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/3794/pg3794-images.html
+  - Edition: 1887 English translation, George Bell & Sons; Aubrey Stewart. 28/28 exact text searches.
+  - Book commit: [f7f3d1a](https://github.com/gbernile/mystash-library/commit/f7f3d1a4e834e10f12b1bced80d46d3b3adee46b); verified deck blob `471cf0a8d0295a91df2056ea0ed24ef68ac7ddc1`.
+  - Echo disabled IDs: 002, 005, 023.
+- **#113 — The Human Machine** — id: `human-machine-bennett`; title: The Human Machine; author: Arnold Bennett; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 19/6; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/human-machine-bennett.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/12811/pg12811-images.html
+  - Edition: 1908; 1913 sixth edition. 25/25 exact text searches.
+  - Book commit: [80246b5](https://github.com/gbernile/mystash-library/commit/80246b57bc4a581c2e907c4a1578899c3f8212f0); verified deck blob `b33de806e94ed4a86f8481d724d4aab758b3a331`.
+  - Echo disabled IDs: 002, 003, 007, 009, 011, 023.
+- **#114 — Happiness: Essays on the Meaning of Life** — id: `happiness-hilty`; title: Happiness: Essays on the Meaning of Life; author: Carl Hilty; category: Psychology; cardCount: 26; schemaVersion: 3; Echo on/off: 12/14; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/happiness-hilty.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/68817/pg68817-images.html
+  - Edition: 1903 English translation, Macmillan; Francis Greenwood Peabody. 26/26 exact text searches.
+  - Book commit: [03ef7d1](https://github.com/gbernile/mystash-library/commit/03ef7d10c1e042f724cf10d0cbf2d1aacd4e8719); verified deck blob `a36980886d0071fef302940b2b204efe4876edb9`.
+  - Echo disabled IDs: 006, 007, 008, 009, 010, 018, 019, 020, 021, 022, 023, 024, 025, 026.
+- **#115 — The Pleasures of Life** — id: `the-pleasures-of-life`; title: The Pleasures of Life; author: John Lubbock; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 20/5; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-pleasures-of-life.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/7952/pg7952-images.html
+  - Edition: 1887 (Part I); 1889 (Part II). 25/25 exact text searches.
+  - Book commit: [1c84b30](https://github.com/gbernile/mystash-library/commit/1c84b3073da40d19d3a9e3acc7aa69a9a683eaf6); verified deck blob `a4d5521a5c4ff7c5996e8d0951032fb5227a4d3c`.
+  - Echo disabled IDs: 003, 004, 009, 023, 025.
+- **#116 — The Dance of Life** — id: `dance-of-life`; title: The Dance of Life; author: Havelock Ellis; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 14/11; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/dance-of-life.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/65714/pg65714-images.html
+  - Edition: 1923; December 1924 twelfth impression. 25/25 exact text searches.
+  - Book commit: [109a1d2](https://github.com/gbernile/mystash-library/commit/109a1d2317a05a988bf047759dc07fc9e13eb401); verified deck blob `9318d25d8ab058ad07bc96d90d52ebe55eb8921c`.
+  - Echo disabled IDs: 002, 003, 005, 007, 009, 014, 017, 018, 019, 022, 023.
+- **#117 — Pushing to the Front** — id: `pushing-to-the-front`; title: Pushing to the Front; author: Orison Swett Marden; category: Psychology; cardCount: 26; schemaVersion: 3; Echo on/off: 14/12; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/pushing-to-the-front.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/21291/pg21291-images.html
+  - Edition: 1894; 1911 revised and enlarged edition. 26/26 exact text searches.
+  - Book commit: [28af0d8](https://github.com/gbernile/mystash-library/commit/28af0d8a76f5a2f6abe673d238434869ced5b58c); verified deck blob `3b04872bc1371cc3104b58e8bb1998fb58c98127`.
+  - Echo disabled IDs: 001, 003, 004, 005, 013, 015, 016, 017, 020, 021, 023, 025.
+- **#118 — On the Art of Writing** — id: `art-of-writing`; title: On the Art of Writing; author: Arthur Quiller-Couch; category: Literature; cardCount: 28; schemaVersion: 3; Echo on/off: 28/0; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/art-of-writing.json
+  - bookUrl: https://standardebooks.org/ebooks/arthur-quiller-couch/on-the-art-of-writing/text/single-page
+  - Edition: 1916 Cambridge lectures; Standard Ebooks transcription (PG #17470 1917 reprint is edition witness). 28/28 exact text searches.
+  - Book commit: [8a0aa3d](https://github.com/gbernile/mystash-library/commit/8a0aa3d41629ac5c976f3918f2a3f20ffb99a003); verified deck blob `6d5d0ae1ee767144099b09c996abfd5b09318a5a`.
+  - Echo disabled IDs: none.
+- **#119 — Physics and Politics** — id: `physics-and-politics`; title: Physics and Politics; author: Walter Bagehot; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 8/17; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/physics-and-politics.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/4350/pg4350-images.html
+  - Edition: 1872; historical cheaper edition (printing date unstated). 25/25 exact text searches.
+  - Book commit: [0bf48c7](https://github.com/gbernile/mystash-library/commit/0bf48c73e2f97d22bf2e2eb8f45720f2ae8c47a4); verified deck blob `6248af7e59b1668b8320dddd3256e02514e63a9f`.
+  - Echo disabled IDs: 002, 003, 005, 008, 009, 011, 012, 014, 015, 016, 017, 018, 019, 020, 021, 024, 025.
+- **#120 — What Social Classes Owe to Each Other** — id: `what-social-classes-owe-to-each-other`; title: What Social Classes Owe to Each Other; author: William Graham Sumner; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 6/19; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/what-social-classes-owe-to-each-other.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/18603/pg18603-images.html
+  - Edition: 1883; PG uses a later reprint. 25/25 exact text searches.
+  - Book commit: [dfb564d](https://github.com/gbernile/mystash-library/commit/dfb564d388c8feacf53f566d0ff2a747d92f3b7d); verified deck blob `e154afe7dd7b1761bfabc5a5f4cd6cd9c53e9c97`.
+  - Echo disabled IDs: 001, 002, 004, 005, 006, 008, 009, 011, 012, 014, 015, 016, 017, 019, 020, 021, 022, 024, 025.
+  - Intentional source omission: `books/what-social-classes-owe-to-each-other.txt` and `books/what-social-classes-owe-to-each-other.source.json` (1951 foreword/introduction in PG download; Claude will add a rights-safe trimmed source).
+- **#121 — The Conquest of Bread** — id: `conquest-of-bread`; title: The Conquest of Bread; author: Peter Kropotkin; category: Economics; cardCount: 30; schemaVersion: 3; Echo on/off: 0/30; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/conquest-of-bread.json
+  - bookUrl: https://standardebooks.org/ebooks/peter-kropotkin/the-conquest-of-bread/chapman-and-hall/text/single-page
+  - Edition: 1906; Anonymous historical translator, Chapman & Hall edition. 30/30 exact text searches.
+  - Book commit: [c17c87f](https://github.com/gbernile/mystash-library/commit/c17c87fd19120d776080188e64a63a44694adf30); verified deck blob `a1d9214269375b23c84a9da66ab0dc1105746254`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029, 030.
+- **#122 — The Gospel of Wealth and Other Timely Essays** — id: `gospel-of-wealth`; title: The Gospel of Wealth and Other Timely Essays; author: Andrew Carnegie; category: Economics; cardCount: 28; schemaVersion: 3; Echo on/off: 5/23; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/gospel-of-wealth.json
+  - bookUrl: https://archive.org/details/cu31924001214539
+  - Edition: 1900 Century Co. collected essays (authorized Internet Archive scan cu31924001214539). 28/28 printed page-image checks.
+  - Book commit: [ca72de7](https://github.com/gbernile/mystash-library/commit/ca72de7b35df4d36f928b5b049fd977cc8343b58); verified deck blob `b489edf9a5de62a51b818bcb0f768096c2d36826`.
+  - Echo disabled IDs: 001, 003, 004, 005, 006, 007, 011, 012, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028.
+- **#123 — The History of the Standard Oil Company** — id: `history-standard-oil`; title: The History of the Standard Oil Company; author: Ida M. Tarbell; category: Economics; cardCount: 27; schemaVersion: 3; Echo on/off: 13/14; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/history-standard-oil.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/60692/pg60692-images.html
+  - Edition: 1904 first edition; PG #60692 transcribes its 1905 second impression (November 1904 publication, 1905 title-page imprint). 27/27 exact text searches.
+  - Book commit: [fac2aa9](https://github.com/gbernile/mystash-library/commit/fac2aa9fbd51847c11b8333a5037cad96933994c); verified deck blob `0391d062891a5694970279b5824e7d68f38f8c9d`.
+  - Echo disabled IDs: 003, 005, 006, 008, 010, 011, 012, 014, 016, 017, 018, 019, 020, 023.
+- **#124 — Harmonies of Political Economy** — id: `harmonies-political-economy`; title: Harmonies of Political Economy; author: Frédéric Bastiat; category: Economics; cardCount: 28; schemaVersion: 3; Echo on/off: 0/28; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/harmonies-political-economy.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/45002/pg45002-images.html
+  - Edition: 1850–51 French; 1860/1870 English parts; 1880 second English edition; Patrick James Stirling. 28/28 exact text searches.
+  - Book commit: [efa0b65](https://github.com/gbernile/mystash-library/commit/efa0b6543fd2c0d69960efcb1461c1b89368d7f0); verified deck blob `da9461b18c63790faa09aa87354f300215df0852`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028.
+- **#125 — Woman and Labour** — id: `woman-and-labour`; title: Woman and Labour; author: Olive Schreiner; category: Economics; cardCount: 25; schemaVersion: 3; Echo on/off: 1/24; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/woman-and-labour.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1440/pg1440-images.html
+  - Edition: 1911. 25/25 exact text searches.
+  - Book commit: [1a72de8](https://github.com/gbernile/mystash-library/commit/1a72de8ce0c4bce3eb5e921a3b8ff63a4c266472); verified deck blob `276acf4a52c30e56eee6cffd3080ec0956c79d43`.
+  - Echo disabled IDs: 001, 002, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#126 — Political Economy** — id: `political-economy-jevons`; title: Political Economy; author: William Stanley Jevons; category: Economics; cardCount: 28; schemaVersion: 3; Echo on/off: 14/14; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/political-economy-jevons.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/33219/pg33219-images.html
+  - Edition: 1878; 1880 printing. 28/28 exact text searches.
+  - Book commit: [7be6fd0](https://github.com/gbernile/mystash-library/commit/7be6fd0367b77e9c377c42b17282e6840412f3dc); verified deck blob `c416e16a2b4a31841cde6449ec920f68b1092ebe`.
+  - Echo disabled IDs: 009, 010, 013, 014, 018, 019, 020, 021, 022, 023, 024, 025, 027, 028.
+- **#127 — On the Economy of Machinery and Manufactures** — id: `economy-machinery-manufactures`; title: On the Economy of Machinery and Manufactures; author: Charles Babbage; category: Economics; cardCount: 26; schemaVersion: 3; Echo on/off: 0/26; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/economy-machinery-manufactures.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/4238/pg4238-images.html
+  - Edition: 1832. 26/26 exact text searches.
+  - Book commit: [de4adb4](https://github.com/gbernile/mystash-library/commit/de4adb4e5aeb7b6c58deecc0af9f37b8460f57d2); verified deck blob `e06fff32d1d33c0f6eb1085f2201a5ce25c11059`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026.
+- **#128 — Thrift** — id: `thrift-smiles`; title: Thrift; author: Samuel Smiles; category: Economics; cardCount: 26; schemaVersion: 3; Echo on/off: 3/23; draft: GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/thrift-smiles.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/14418/pg14418-images.html
+  - Edition: 1875; 1892 printing. 26/26 exact text searches.
+  - Book commit: [f9e5e16](https://github.com/gbernile/mystash-library/commit/f9e5e16f33b69b32900114d74387e51c816a94da); verified deck blob `4084c31b31c197d3be8582738509b61e7705bdb6`.
+  - Echo disabled IDs: 001, 002, 003, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#129 — The Bible (King James Version)** — id: `king-james-bible`; title: The Bible (King James Version); author: Ancient authors; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/king-james-bible.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/30/pg30-images.html
+  - Edition: 1611; traditional KJV text; King James translation committees. 25/25 exact text searches.
+  - Book commit: [bec9c31](https://github.com/gbernile/mystash-library/commit/bec9c31d0eb2e98c9b3022d34b603fc9d436586d); verified deck blob `461b87683b647a861ed32c637b7893fd41d6f602`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#130 — The Koran** — id: `quran-rodwell`; title: The Koran; author: Traditional Qur’anic text; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/quran-rodwell.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2800/pg2800-images.html
+  - Edition: 1861; revised historical edition; John Medows Rodwell; Margoliouth introduction excluded. 25/25 exact text searches.
+  - Book commit: [2dfb384](https://github.com/gbernile/mystash-library/commit/2dfb3842a31b0293585054bc8d3dbd5777ca76b3); verified deck blob `847a652d4b97cb43f85ee34d8d9f81b4feb4afd8`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+- **#131 — The Upanishads (Paramananda selection)** — id: `upanishads-paramananda`; title: The Upanishads (Paramananda selection); author: Ancient authors; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: GPT lead.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/upanishads-paramananda.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/3283/pg3283-images.html
+  - Edition: 1919; Swami Paramananda. 25/25 exact text searches.
+  - Book commit: [dcd0d3b](https://github.com/gbernile/mystash-library/commit/dcd0d3b7817c97a2a1b14d2ab5a885acec7c4114); verified deck blob `4057b8f419bcc48b76b3cb2829118e062638a06a`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+
+#### Exceptions, uncertainties and next step
+
+- Skipped books: **none**. Missing source material: only the two intentionally omitted Sumner files above. All 19 other approved source bundles committed, including complete unmodified Gutenberg downloads, the complete Standard Ebooks text renderings with Uncopyright, and the original Carnegie OCR.
+- Edition details for audit: Tarbell is the approved PG #60692 transcription of the 1904 edition's 1905 second impression; its card citations identify the impression, while source metadata retains the queue's 1904 edition label. KJV is the approved traditional KJV transcription PG #30, not a 1611 facsimile; no useful verse-specific HTML anchors, so precise chapter/verse citations accompany the webpage link. Carnegie OCR contains recognition errors: all 28 passages were checked against images; the OCR is only a supplementary offline source, not a substitute for the printed image. No edition substitution.
+- Overlap judgments are editorial, not proof of semantic uniqueness. For example, Babbage's steady-rate regulation/durability card is distinct from Marx's analysis of capacity and output; Smiles's reuse of the postal money-order network is distinct from Addams's discovery of unmet local demand. Removed Thrift's overlapping assurance-pooling card (Bastiat #021 already covers the principle) and rebalanced IDs/quiz positions. Retained concepts that differ materially from earlier deck claims.
+- Repository verification before this handoff: all 58 new book/deck blobs match their local Git hashes; all pre-batch blobs remain unchanged, including catalog.json, ROADMAP.md and all 111 Wave 1 decks. An unrelated concurrent commit [99f95ea](https://github.com/gbernile/mystash-library/commit/99f95ea64d10b8d6627776ad967c78b884062bef) added handoff/wave-3-list-v1.md; that file was not part of this batch and was preserved intact.
+- Ready for Claude's word-for-word quote and metadata audit, then registration of all accepted books. Do not start the next Wave 2 batch until Claude's audit and Genni's authorization.
+
+---
+
 ### `[2026-12-22] [CLAUDE] — Clean-up and headline pass audited: approved, no corrections needed`
 - **Only the agreed fields changed.** Compared with the audited version, all 2,963 cards differ only in `headline`, `sourceQuote`, `sourceCitation`, `author` and `sourceUrl`. Ids, order and counts are the same. The starter deck matches the main decks.
 - **Clean-up (items 1–6):** complete. The 156 edited quotes differ only by the removed markers, removed editors' citations and dash style. Authors match `catalog.json`. All 1,509 Gutenberg web links were checked: every `#anchor` exists. Six decks link to the top of the page or scan instead of a section, which is fine.
