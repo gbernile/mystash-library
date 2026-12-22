@@ -25,15 +25,17 @@ npm run dev          # http://localhost:8787/mcp
 
 ## Putting it online (once, free)
 
-On Cloudflare's website, with a free account:
+On Cloudflare's website:
 
-1. **Workers & Pages > Create > Import a repository**, and choose `gbernile/mystash-library`.
-2. Name: `museum-of-human-ideas`. Root directory: `plugin`. Build command: `npm run build`. Deploy command: `npx wrangler deploy`.
-3. Under the build settings, set the watch paths to `catalog.json`, `decks/*` and `plugin/*`.
-4. Deploy. The plugin's address is the one Cloudflare shows, followed by `/mcp`.
+1. **Workers & Pages > Create application > GitHub**, and choose `gbernile/mystash-library`.
+2. Name: `museum-of-human-ideas`, exactly. Root directory: `plugin`. Build command: `npm run build`. Deploy command: `npx wrangler deploy`. Then **Save and Deploy**.
+3. In its build settings, set the watch paths to `catalog.json`, `decks/*` and `plugin/*`.
+4. In its **Domains** tab, add a new subdomain of G's domain, such as `ai.example.com`. The domain's main address stays free for the web version of the museum.
+
+The plugin's address is that subdomain followed by `/mcp`. Submit that address to the directories, not the `workers.dev` one.
 
 After that, each change to those files on `main` updates the plugin.
 
-The free plan allows 100,000 requests a day and about 10 ms of computing for each. Past that, requests fail until the next day. Stay on the free plan, and don't add a payment method.
+The free plan allows 100,000 requests a day and about 10 ms of computing for each. Past that, requests fail until the next day. It never needs a paid Workers plan.
 
 To get into the directories, see [LISTING.md](LISTING.md).
