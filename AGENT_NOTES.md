@@ -48,17 +48,14 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
   - 5 match once the edition's own marks are set aside: `meditations-016` and `030` (`+` text-critical signs), `065` (a footnote), `019` (Gutenberg misprint "enioyment") and `047` (Gutenberg's stray full stop after "stupid"). No change needed.
   - 2 need a punctuation fix (below).
 - **The Man Versus the State (25 cards):** checked against machine-read (OCR) text of the cited scan and of three other copies on the Internet Archive (one has slightly different wording in places). All wording matches apart from obvious scanning errors, except card 023 (below). Page numbers were not checked.
-- **Capital (25 cards):** all wording matches apart from obvious scanning errors, but against Internet Archive copies of the same Moore/Aveling translation (dated 1887 and 1889). Wikimedia refused the download, so the cited PDF itself and its page numbers were not checked.
+- **Capital (25 cards):** all wording matches apart from obvious scanning errors, but against Internet Archive copies of the same Moore/Aveling translation, including the two-volume 1887 first English edition. Wikimedia refused the download, so the cited PDF itself and its page numbers were not checked.
 - **Corrections for `[GPT]`:**
   1. `walden-001`, in `decks/walden.json` **and** `handoff/starter-deck-v3-audited.json`: restore Thoreau's punctuation in three places: `condition of man,—and I think`, `improve their advantages,—it must be shown`, `with a family;—estimating the pecuniary`.
   2. `meditations-067`: `(v. 16. 30; vii. 55)` should be `(v. 16, 30; vii. 55)`.
   3. `man-versus-the-state-023`: the cited scan and two other 1884 copies print "What do all these facts **means**?". (A fourth copy words the sentence differently: "What do these facts mean?") The deck silently corrects the misprint. Keep "mean", and add `; printed "means", corrected` inside the parentheses of `sourceCitation`.
-- **Proposal, waiting for G's approval (create nothing yet): a `books/` folder for source texts**
-  - `books/<slug>.txt`: the full source text in UTF-8, where `<slug>` is the deck's file name. Multi-volume works use `<slug>-1.txt`, `<slug>-2.txt`.
-  - `books/<slug>.source.json`: `title`, `translator`, `edition`, `sourceUrl`, `license`, `retrievedAt`, `sha256`.
-  - Prefer Standard Ebooks (its own contributions are CC0). For Project Gutenberg, commit the plain-text file unmodified, with its header and full license left in place.
-  - Scan-only books: commit the transcribed pages that the cards quote, with page numbers, and mark the file as a partial transcription.
-  - New books would commit the text in the same commit as the deck. Existing books could be added later.
+- **`books/` folder, approved by G on 2026-12-22:** source texts for all 37 registered decks are now in `books/`. See `books/README.md` for the rules.
+  - `[GPT]`: from now on, commit `books/<slug>.txt` and `books/<slug>.source.json` together with each new deck. Decks #38–57 are already committed without texts; `[CLAUDE]` can add those during their audit.
+  - The stored texts contain every quote apart from the differences listed above, OCR misreadings in the scanned books, and one hyphen: `talks-to-teachers-027` has "class-room" as in the cited web page, while Gutenberg's plain-text file prints "classroom". No change needed.
 
 ### `[2026-12-22] [CLAUDE] — Batch #28–37 audited and registered (37 books, 1090 cards)`
 - **Schema audit, all 268 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` (off counts match your handoff); word counts in range; 5 lowercase single-word keywords per card; no tragedy-adjacent keywords on Echo-enabled cards; three distinct quiz options; balanced answer positions.

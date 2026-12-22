@@ -11,6 +11,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (batch #28–37 registered, 1090 cards)_
 ### Content & schema
 - **Schema v3** on every card: `id, book, author, category, headline, insight, takeaway, sourceQuote, sourceCitation, sourceUrl, deepDive, keywords, bridgePrompt, echoEnabled, quiz`. Catalog entries carry `bookUrl`. `catalog.json` uses `schemaVersion: 3`.
 - **Verbatim quotes only**, copied from the named public-domain translation (Standard Ebooks preferred, otherwise Project Gutenberg). Keep Gutenberg credit/license wording wherever Gutenberg files are used.
+- **Source texts:** every deck's source text is stored in `books/` with its source and license (rules in `books/README.md`). New decks and their texts are committed together.
 - **Copyright screen:** first published in 1930 or earlier (US) **and** author + translator died in 1945 or earlier (EU/Spain).
 - **Keywords:** lowercase; mostly single words; short phrases up to 3 words allowed when a concept needs it. Avoid tragedy-adjacent terms. Prefer specific over generic words.
 - **bridgePrompts:** evergreen, neutral, never take political sides.
@@ -61,7 +62,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (batch #28–37 registered, 1090 cards)_
 - **Match my content:** user shares text/link (free, on-device matcher) or audio/video (via BYOK AI) → app suggests matching cards. Share-sheet entry ("Share to MyStash").
 - **Community cards:** in-app submission (form/email, no server) → Genni curates → `[GPT]` formats → ships in updates with `contributor` credit. Curated-only publishing avoids live-UGC moderation rules.
 - **Contests:** e.g. "Card of the Month"; official rules name the developer as sponsor (Apple guideline 5.3).
-- **Offline full-book reader:** book texts stored in the repo (`books/`), downloaded on demand.
+- **Offline full-book reader:** book texts stored in the repo (`books/`), downloaded on demand. Scanned books (Capital, The Man Versus the State) need a clean text first.
 - **Bulk deck automation:** script + AI API for overnight batches, once the app proves itself.
 
 ---
