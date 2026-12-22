@@ -14,6 +14,7 @@ import { AskGuide } from '../components/AskGuide';
 import { Deeper, Idea } from '../components/CardText';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, Fold, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
@@ -63,6 +64,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const { markRead, toggleKept, kept } = useProgress();
   const { features } = useLibrary();
   const { line, speaking, goDeeper } = useNarrator();
+  const { watch, arrows } = useScrollArrows();
   const [deeper, setDeeper] = useState(false);
   const lineAt = line?.id === card.id ? line.at : undefined;
   const isKept = kept.some((k) => k.id === card.id);
@@ -100,7 +102,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   return (
     <Stage>
       <GestureDetector gesture={pan} touchAction="pan-y">
-        <ScrollView keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingBottom: insets.bottom + 26 }}>
+        <ScrollView {...watch} keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingBottom: insets.bottom + 26 }}>
           <View style={{ height: pictureHeight }}>
             <Artwork book={book} style={StyleSheet.absoluteFill} />
             <LinearGradient
@@ -169,6 +171,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
           </Animated.View>
         </ScrollView>
       </GestureDetector>
+      {arrows}
       <TopBar>
         <BackButton dark />
         <View style={styles.tools}>

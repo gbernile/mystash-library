@@ -7,6 +7,7 @@ import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, w
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Icon } from '../components/Icon';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Go, Small, Stage, TopBar } from '../components/ui';
 import { Week } from '../components/Week';
 import { useLibrary } from '../content/LibraryProvider';
@@ -29,6 +30,7 @@ export function ReceptionScreen() {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { width, height } = useStage();
+  const { watch, arrows } = useScrollArrows();
   const still = useReducedMotion();
   const tour = useOpenTour();
   const { streak, read } = useProgress();
@@ -92,7 +94,7 @@ export function ReceptionScreen() {
 
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
-      <ScrollView bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: Math.max(height, DESK_FOOT * width - lift) }} style={styles.scroll}>
+      <ScrollView {...watch} bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: Math.max(height, DESK_FOOT * width - lift) }} style={styles.scroll}>
         <Animated.View style={[{ width, height: width * PICTURE, marginTop: -lift }, walk]}>
           <Image
             source={require('../../assets/museum/reception.jpg')}
@@ -139,6 +141,7 @@ export function ReceptionScreen() {
           <Pressable accessibilityLabel="Printed floor plans" onPress={() => nav.navigate('Plan')} style={place(0.77, 1.34, 0.15, 0.12)} />
         </Animated.View>
       </ScrollView>
+      {arrows}
       <TopBar>
         <BackButton dark label="Leave the museum" onPress={() => nav.navigate('Entrance', undefined, { pop: true })} />
       </TopBar>

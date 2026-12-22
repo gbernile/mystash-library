@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, DimPage, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { Week } from '../components/Week';
@@ -31,6 +32,7 @@ const clock = (hour: number) => new Date(2000, 0, 1, hour).toLocaleTimeString([]
 export function DeskScreen() {
   const nav = useNav();
   const { width, height } = useStage();
+  const { watch, arrows } = useScrollArrows();
   const { settings, toggleSetting, setReminder } = useProgress();
   const [blocked, setBlocked] = useState(false);
   const changeReminder = async () => {
@@ -45,7 +47,7 @@ export function DeskScreen() {
   const minHeight = width * 0.086;
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
-      <ScrollView contentContainerStyle={{ height: Math.max(height, width * 2.15) }}>
+      <ScrollView {...watch} contentContainerStyle={{ height: Math.max(height, width * 2.15) }}>
         <Image source={require('../../assets/museum/desk.jpg')} accessibilityLabel="The museum’s reception desk, with a visitors’ book, a bell and a lamp" style={{ width, height: width * 2.3 }} />
         <Pressable
           accessibilityLabel="Open the visitors’ book"
@@ -70,6 +72,7 @@ export function DeskScreen() {
           <Row minHeight={minHeight} label="About the museum" onPress={() => nav.navigate('About')} />
         </View>
       </ScrollView>
+      {arrows}
       <TopBar>
         <BackButton dark />
         <PlanButton />
@@ -82,13 +85,14 @@ export function DeskScreen() {
 export function BookScreen() {
   const nav = useNav();
   const insets = useSafeAreaInsets();
+  const { watch, arrows } = useScrollArrows();
   const { rooms } = useLibrary();
   const { days, read, kept, quizzes, streak, readPerBook } = useProgress();
   const line = streak > 1 ? `${streak} days in a row` : days.length ? (streak ? 'You came today. Welcome.' : 'Good to see you again.') : 'The page is waiting for you.';
   return (
     <Stage>
       <Image source={require('../../assets/museum/page.jpg')} contentFit="fill" style={StyleSheet.absoluteFill} />
-      <ScrollView contentContainerStyle={{ paddingTop: insets.top + 64, paddingBottom: insets.bottom + 26, paddingLeft: 44, paddingRight: 26 }}>
+      <ScrollView {...watch} contentContainerStyle={{ paddingTop: insets.top + 64, paddingBottom: insets.bottom + 26, paddingLeft: 44, paddingRight: 26 }}>
         <Title style={{ color: colors.ink, fontSize: 43 }}>Visitors’ book</Title>
         <Text style={styles.hand}>{line}</Text>
         <View style={styles.week}>
@@ -119,6 +123,7 @@ export function BookScreen() {
           );
         })}
       </ScrollView>
+      {arrows}
       <TopBar>
         <View style={styles.inkBack}>
           <BackButton dark />

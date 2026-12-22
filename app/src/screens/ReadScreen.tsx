@@ -1,10 +1,11 @@
 import type { StaticScreenProps } from '@react-navigation/native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View, type ListRenderItem, type ScrollViewInstance } from 'react-native';
+import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View, type ListRenderItem } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Icon } from '../components/Icon';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, DimPage, Go, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
@@ -96,7 +97,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { settings, toggleSetting } = useProgress();
-  const scroll = useRef<ScrollViewInstance>(null);
+  const { page: scroll, watch, arrows } = useScrollArrows();
   const { index, pages } = text;
   const page = pages[at]!;
   const chapter = index.chapters[page.chapter]![2];
@@ -105,7 +106,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
 
   return (
     <Stage>
-      <ScrollView ref={scroll} contentContainerStyle={{ paddingTop: top, paddingBottom: insets.bottom + 26, paddingHorizontal: 26, gap: 17 }}>
+      <ScrollView {...watch} contentContainerStyle={{ paddingTop: top, paddingBottom: insets.bottom + 26, paddingHorizontal: 26, gap: 17 }}>
         {at === 0 && (
           <View style={styles.titlePage}>
             <Title>{book.shortTitle}</Title>
@@ -127,7 +128,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
             <View
               key={block.from}
               style={here && styles.passage}
-              onLayout={here ? (event) => scroll.current?.scrollTo({ y: Math.max(0, event.nativeEvent.layout.y - top - 8), animated: false }) : undefined}
+              onLayout={here ? (event) => scroll.current?.scrollTo?.({ y: Math.max(0, event.nativeEvent.layout.y - top - 8), animated: false }) : undefined}
             >
               {here && <Small style={{ color: colors.amber, marginBottom: 6 }}>The words behind the idea</Small>}
               <BlockView block={block} />
@@ -154,6 +155,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
           </Pressable>
         </View>
       </ScrollView>
+      {arrows}
       <LinearGradient pointerEvents="none" colors={[colors.night, 'rgba(8,5,4,0.85)', 'rgba(8,5,4,0)']} style={[styles.veil, { height: top }]} />
       <TopBar>
         <BackButton dark />

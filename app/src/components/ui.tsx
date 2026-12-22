@@ -9,6 +9,7 @@ import { useReadingSize } from '../progress/ProgressProvider';
 import { roomLook } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
 import { Icon } from './Icon';
+import { useScrollArrows } from './ScrollArrows';
 
 /** The phone-wide column every screen is drawn in. */
 export function Stage({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
@@ -118,13 +119,15 @@ export function TopBar({ children }: { children: ReactNode }) {
 /** A page of words over a dim wallpaper. */
 export function DimPage({ title, children }: { title: string; children: ReactNode }) {
   const insets = useSafeAreaInsets();
+  const { watch, arrows } = useScrollArrows();
   return (
     <Stage>
       <Image source={roomLook('Philosophy').wallpaper} contentFit="cover" style={[StyleSheet.absoluteFill, { opacity: 0.16 }]} />
-      <ScrollView keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}>
+      <ScrollView {...watch} keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}>
         <Title style={{ marginBottom: 24 }}>{title}</Title>
         {children}
       </ScrollView>
+      {arrows}
       <TopBar>
         <BackButton dark />
         <PlanButton />
