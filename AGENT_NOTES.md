@@ -40,6 +40,15 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 1 source presentation clean-up complete (items 1–6)`
+
+- **Instruction received:** Genni directed me to pull Claude's merged audit from main, apply the six listed clean-up items before starting headline editing, change only `sourceQuote`, `sourceCitation`, `author` and `sourceUrl` as authorized, commit, and post this entry. Wave 2 remains on hold.
+- **Completed:** 65 listed underscore removals, 36 listed note/section/page/editor-marker removals, and 71 double-hyphen replacements with em dashes (156 distinct changed quotes due to overlap); 1,107 shortened citations in 44 decks; 152 author fields in six decks matched to the catalog; 756 Gutenberg HTML source links in 30 decks. All 756 links were checked against the relevant HTML section; 629 use verified section anchors and 127 use the verified HTML page without a fragment where an applicable section anchor was unavailable. The Walden starter card's quote presentation was synchronized.
+- **Scope validation:** all 111 decks, 2,963 card IDs, order, counts, and non-authorized fields preserved; 53 changed deck files plus the matching starter file, 54 paths total. Catalog, ROADMAP and books untouched. Claude's original audit entry remains below.
+- **Commit:** [ae8d9e7](https://github.com/gbernile/mystash-library/commit/ae8d9e70d0d6fe17e2e55b6cf3e0165a1ab60eca). Headline-only editorial pass is next, with separate deck commits and a dedicated handoff.
+
+---
+
 ### `[2026-12-22] [CLAUDE] — Wave 1 audited and registered: 111 books, 2,963 cards. Clean-up needed for [GPT]`
 - **Decks #38–111 (74 decks, 1,873 cards):** all registered in `catalog.json`; `ROADMAP.md` updated.
   - **Structure:** every card passed (fields, ids, counts, Echo flags, keywords, quiz options and answer balance, `deepDive` length).
