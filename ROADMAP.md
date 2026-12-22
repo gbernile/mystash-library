@@ -63,7 +63,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (149 books, 3,953 cards; Wave 2 in progres
 2. **Full v1 features:** live RSS Echo with safeguards, "Ask the guide" through the reader's own AI app, audio, quizzes, streaks, reminders.
 3. **Web test-launch:** a test version is online at `https://museum.continuami.com` since 22 December 2026.
    - After the freeze: try on real phones how ChatGPT, Claude and Gemini receive shared text. The message links back to its idea in the museum.
-   - News matching: built 2026-12-22 (by meaning, on GitHub). Before release, re-read a week of matches and consider more calm feeds.
+   - News matching: built 2026-12-22 (by meaning, on GitHub). Tested on ten weeks of stories from more sources the same day.
    - If the app is ever sold or shows ads: Project Gutenberg's licence then asks for a royalty or for its name and pages to be taken out of the texts. Check it first.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
 5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.

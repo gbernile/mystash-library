@@ -35,6 +35,13 @@ test('news feeds of both kinds are read, without old stories or unsafe links', (
   assert.ok(FEEDS.every((f) => f.url.startsWith('https://')));
 });
 
+test('a feed that dates its stories the older way is read too', () => {
+  const xml = '<rss><item><title>Small kindnesses</title><link>https://a.test/</link><content:encoded><![CDATA[<p>They add up.</p>]]></content:encoded><dc:date>2026-12-21T16:43:00+00:00\n</dc:date></item></rss>';
+  const [story] = parseFeed(xml, 'Test', now);
+  assert.equal(story?.date, '2026-12-21T16:43:00.000Z');
+  assert.equal(story?.summary, 'They add up.');
+});
+
 test('text is split into the pieces the model knows', () => {
   const split = tokenizer(['[UNK]', '[CLS]', '[SEP]', 'play', '##ing', 'cafe', ',', "'"]);
   assert.deepEqual(split("Playing, 'Café' zzz"), [1, 3, 4, 6, 7, 5, 7, 0, 2]);

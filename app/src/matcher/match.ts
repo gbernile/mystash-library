@@ -10,7 +10,7 @@ const NEVER = [
   'explosion', 'evacuat', 'tragedy', 'tragic', 'mourn', 'grief', 'drown', 'execut', 'mudslide', 'landslide', 'ebola',
   // Conflict and party politics: an old idea under one of these reads as taking a side
   'pentagon', 'military', 'army', 'troops', 'soldier', 'weapon', 'gun', 'guns', 'refugee', 'deport', 'racis', 'racial', 'convict',
-  'violen', 'cruel', 'protest', 'jail', 'prison', 'arrest', 'misconduct', 'scandal', 'disaster', 'avalanch', 'carcass', 'skeleton', 'hurt',
+  'violen', 'cruel', 'protest', 'jail', 'prison', 'arrest', 'misconduct', 'scandal', 'disaster', 'avalanch', 'carcass', 'skeleton', 'hurt', 'griev', 'crime', 'crimin', 'forensic', 'hospice', 'palliative',
   'hezbollah', 'hamas', 'gaza', 'israel', 'palestin', 'ukrain', 'migrant', 'immigra', 'colonis', 'coloniz', 'colonial',
   'slave', 'nazi', 'holocaust', 'abortion', 'miscarr', 'bereave', 'addict', 'dementia', 'alzheimer',
   'trump', 'putin', 'netanyahu', 'republican', 'democrats', 'election',

@@ -9,7 +9,7 @@ npm test
 npm run build              # writes window.json here
 ```
 
-1. Reads the feeds in `feeds.ts`: business, technology, science, environment, education, arts and ethics. No health or politics.
+1. Reads the feeds in `feeds.ts`: sections of BBC News, The Conversation, NPR and Smithsonian Magazine, plus eight magazines. No health or politics sections.
 2. Drops stories with sensitive words (`app/src/matcher/match.ts`, plus `neverMatch` in `catalog.json`).
 3. Compares each story with every idea in `catalog.json` whose `echoEnabled` is exactly `true`.
 4. Keeps up to three stories per idea that are closer than `CLOSE_ENOUGH` (`pair.ts`). Pairs from earlier runs stay for 14 days.

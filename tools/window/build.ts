@@ -20,7 +20,8 @@ const cards = readdirSync(`${root}decks`)
 
 const answers = await Promise.allSettled(
   FEEDS.map(async ({ url, source }) => {
-    const response = await fetch(url, { signal: AbortSignal.timeout(30_000) });
+    // Some sites turn away programs that don't say what they are
+    const response = await fetch(url, { headers: { 'user-agent': 'MuseumFeedReader/1.0' }, signal: AbortSignal.timeout(30_000) });
     if (!response.ok) throw new Error(`${url}: ${response.status}`);
     return parseFeed(await response.text(), source);
   }),

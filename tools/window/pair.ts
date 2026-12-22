@@ -2,8 +2,8 @@ import { isSensitive } from '../../app/src/matcher/match.ts';
 import { MAX_AGE, type FeedStory } from './feeds.ts';
 
 /**
- * How close an idea and a story must be. Chosen by reading 127 pairs from live feeds: above it nearly
- * every pair made sense, and from 0.40 down about four in ten did not.
+ * How close an idea and a story must be. Chosen by reading pairs from ten separate weeks of stories:
+ * above it about five in six made sense, and a stricter limit helped little. From 0.40 down it is about half.
  */
 export const CLOSE_ENOUGH = 0.43;
 const PER_CARD = 3;

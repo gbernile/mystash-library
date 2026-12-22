@@ -18,12 +18,30 @@ const CONVERSATION: Record<string, string[]> = {
   nz: ['arts', 'business', 'education', 'environment'],
   africa: ['arts', 'business', 'education', 'environment', 'technology'],
 };
+/** Magazines and public radio. Each was tested on ten weeks of its stories; NASA and MIT News matched too loosely. */
+const OTHERS: Feed[] = [
+  { source: 'Greater Good', url: 'https://greatergood.berkeley.edu/site/rss' },
+  { source: 'Nautilus', url: 'https://nautil.us/feed' },
+  { source: 'Literary Hub', url: 'https://lithub.com/feed/' },
+  { source: 'JSTOR Daily', url: 'https://daily.jstor.org/feed/' },
+  { source: 'Open Culture', url: 'https://www.openculture.com/feed' },
+  { source: 'Aeon', url: 'https://aeon.co/feed.rss' },
+  { source: 'Psyche', url: 'https://psyche.co/feed.rss' },
+  { source: 'Quanta Magazine', url: 'https://www.quantamagazine.org/feed/' },
+  ...['history', 'science-nature', 'arts-culture', 'innovation'].map((section) => ({
+    source: 'Smithsonian Magazine',
+    url: `https://www.smithsonianmag.com/rss/${section}/`,
+  })),
+  // Business, science, education, books
+  ...[1006, 1007, 1013, 1032].map((id) => ({ source: 'NPR', url: `https://feeds.npr.org/${id}/rss.xml` })),
+];
 
 export const FEEDS: Feed[] = [
   ...BBC.map((section) => ({ source: 'BBC News', url: `https://feeds.bbci.co.uk/news/${section}/rss.xml` })),
   ...Object.entries(CONVERSATION).flatMap(([edition, sections]) =>
     sections.map((section) => ({ source: 'The Conversation', url: `https://theconversation.com/${edition}/${section}/articles.atom` })),
   ),
+  ...OTHERS,
 ];
 
 /** Feeds may hold older pieces; the window is about today's world. */
@@ -65,9 +83,9 @@ export function parseFeed(xml: string, source: string, now = Date.now()): FeedSt
     const title = plain(inside(entry, 'title'));
     const atomLink = (entry.match(/<link\s[^>]*>/gi) ?? []).find((tag) => !/\srel=/i.test(tag) || /\srel="alternate"/i.test(tag));
     const url = inside(entry, 'link').trim() || decode(/\shref="([^"]+)"/i.exec(atomLink ?? '')?.[1] ?? '');
-    const date = Date.parse(inside(entry, 'pubDate', 'published', 'updated').trim());
+    const date = Date.parse(inside(entry, 'pubDate', 'published', 'updated', 'dc:date').trim());
     if (!title || !/^https:\/\//i.test(url) || !(now - date <= MAX_AGE)) return [];
-    const summary = plain(inside(entry, 'description', 'summary', 'content')).slice(0, SUMMARY_LENGTH);
+    const summary = plain(inside(entry, 'description', 'summary', 'content', 'content:encoded')).slice(0, SUMMARY_LENGTH);
     return [{ id: url, title, summary, source, url, date: new Date(Math.min(date, now)).toISOString() }];
   });
 }
