@@ -1,5 +1,5 @@
 /** Where the library (catalog.json, decks/, art/) is read from. */
-export const LIBRARY_ORIGIN = 'https://raw.githubusercontent.com/gbernile/mystash-library/main';
+export const LIBRARY_ORIGIN = 'https://raw.githubusercontent.com/gbernile/mystash-library/release';
 export const LIBRARY_BASE = process.env.EXPO_PUBLIC_LIBRARY_BASE ?? LIBRARY_ORIGIN;
 
 /** Today's news, already paired with ideas. Written by .github/workflows/window.yml to its own branch. */
