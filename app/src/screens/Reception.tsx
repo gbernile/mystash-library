@@ -18,14 +18,16 @@ import { useOpenTour } from '../today/useOpenTour';
 
 /** Height of the picture divided by its width. Places in it are fractions of its width too. */
 const PICTURE = 2.3;
-const DOOR = { width: 0.3, top: 0.39, height: 0.86 };
-const DOORS = { today: 0, topics: 0.7 };
+const DOOR = { width: 0.28, top: 0.39, height: 0.86 };
+const DOORS = { today: 0, topics: 0.36, hall: 0.72 };
 /** On short screens the ceiling goes first. */
 const CEILING = 0.1;
+/** The front of the desk, with a line for each thing it offers. */
+const PANEL = { top: 1.545, height: 0.395, line: 0.087 };
 const DESK_FOOT = 2.1;
 const WALK = 520;
 
-/** Where every visit starts: the desk with the reader's own page of the visitors' book, and a door on either side. */
+/** Where every visit starts: the desk with the reader's own page of the visitors' book, and three doors behind it. */
 export function ReceptionScreen() {
   const nav = useNav();
   const insets = useSafeAreaInsets();
@@ -40,7 +42,7 @@ export function ReceptionScreen() {
   const steps = useSharedValue(0);
   const towards = useSharedValue(0.5);
 
-  // Back at the desk, facing both doors again
+  // Back at the desk, facing the doors again
   useFocusEffect(
     useCallback(() => {
       walking.current = false;
@@ -79,6 +81,11 @@ export function ReceptionScreen() {
     walking.current = true;
     enter(DOORS.topics, () => nav.navigate('Topics'));
   };
+  const hall = () => {
+    if (walking.current) return;
+    walking.current = true;
+    enter(DOORS.hall, () => nav.navigate('Hall'));
+  };
 
   const place = (left: number, top: number, w: number, h: number) => ({
     position: 'absolute' as const,
@@ -87,6 +94,11 @@ export function ReceptionScreen() {
     width: w * width,
     height: h * width,
   });
+
+  const lines = [
+    features.guide && { label: 'AI guide', hint: 'AI guide: ask a question', open: () => nav.navigate('Guide') },
+    features.match && { label: 'Match my content', hint: 'Match my content: find ideas that fit your own text', open: () => nav.navigate('Match') },
+  ].filter((line) => !!line);
 
   const lift = Math.max(0, Math.min(CEILING * width, DESK_FOOT * width - height));
   const visits = streak ? `${streak} ${streak === 1 ? 'day' : 'days in a row'}` : 'No visits yet';
@@ -98,7 +110,7 @@ export function ReceptionScreen() {
         <Animated.View style={[{ width, height: width * PICTURE, marginTop: -lift }, walk]}>
           <Image
             source={require('../../assets/museum/reception.jpg')}
-            accessibilityLabel="The reception of the Museum of Human Ideas, with an open door on each side of the desk"
+            accessibilityLabel="The reception of the Museum of Human Ideas, with three open doors behind the desk"
             style={StyleSheet.absoluteFill}
           />
           <Pressable
@@ -108,6 +120,9 @@ export function ReceptionScreen() {
             style={place(DOORS.today, DOOR.top, DOOR.width, DOOR.height)}
           />
           <Pressable accessibilityRole="button" accessibilityLabel="Topic rooms" onPress={topics} style={place(DOORS.topics, DOOR.top, DOOR.width, DOOR.height)} />
+          {features.hall && (
+            <Pressable accessibilityRole="button" accessibilityLabel="Lecture hall: talks and debates" onPress={hall} style={place(DOORS.hall, DOOR.top, DOOR.width, DOOR.height)} />
+          )}
           <Pressable accessibilityRole="button" accessibilityLabel={`Visitors’ book: ${visits}, ${ideas}`} onPress={() => nav.navigate('Book')} style={place(0.23, 1.12, 0.51, 0.3)}>
             <View style={[styles.page, { left: 0.035 * width, width: 0.215 * width }]}>
               {streak ? (
@@ -124,39 +139,24 @@ export function ReceptionScreen() {
               <Text style={styles.hand}>{read.length === 1 ? 'idea read' : 'ideas read'}</Text>
             </View>
           </Pressable>
-          {features.match && (
-            <Pressable accessibilityRole="button" accessibilityLabel="Match my content: find ideas that fit your own text" onPress={() => nav.navigate('Match')} style={[place(0.18, 1.6725, 0.645, 0.105), styles.guide]}>
-              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Match my content</Text>
+          {lines.map(({ label, hint, open }, i) => (
+            <Pressable key={label} accessibilityRole="button" accessibilityLabel={hint} onPress={open} style={[place(0.18, PANEL.top + i * PANEL.line, 0.645, PANEL.line), styles.line]}>
+              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>{label}</Text>
               <Icon name="next" size={20} />
             </Pressable>
-          )}
+          ))}
           <Pressable
             accessibilityRole="button"
             accessibilityLabel="Open the visitors’ book"
             onPress={() => nav.navigate('Book')}
-            style={[features.match ? place(0.18, 1.7775, 0.645, 0.145) : features.guide || features.hall ? place(0.18, 1.6725, 0.645, 0.25) : place(0.18, 1.595, 0.645, 0.335), styles.panel]}
+            style={[place(0.18, PANEL.top + lines.length * PANEL.line, 0.645, PANEL.height - lines.length * PANEL.line), styles.panel]}
           >
-            {/* With a fourth line on the desk, the open book above and this week's stamps lead there on their own */}
-            {!features.match && (
-              <View style={styles.panelHead}>
-                <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Visitors’ book</Text>
-                <Icon name="next" size={20} />
-              </View>
-            )}
+            <View style={styles.line}>
+              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Visitors’ book</Text>
+              <Icon name="next" size={20} />
+            </View>
             <Week tone="wood" />
           </Pressable>
-          {features.guide && (
-            <Pressable accessibilityRole="button" accessibilityLabel="AI guide: ask a question" onPress={() => nav.navigate('Guide')} style={[place(0.18, 1.5575, features.hall ? 0.27 : 0.645, 0.115), styles.guide]}>
-              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>AI guide</Text>
-              <Icon name="next" size={20} />
-            </Pressable>
-          )}
-          {features.hall && (
-            <Pressable accessibilityRole="button" accessibilityLabel="Lecture hall: tonight’s talks and a debate" onPress={() => nav.navigate('Hall')} style={[features.guide ? place(0.49, 1.5575, 0.335, 0.115) : place(0.18, 1.5575, 0.645, 0.115), styles.guide]}>
-              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Lecture hall</Text>
-              <Icon name="next" size={Math.min(20, width * 0.05)} />
-            </Pressable>
-          )}
           <Pressable accessibilityLabel="Bell: ask the AI guide" onPress={() => nav.navigate(features.guide ? 'Guide' : 'Desk')} style={place(0.09, 1.31, 0.13, 0.13)} />
           <Pressable accessibilityLabel="Printed floor plans" onPress={() => nav.navigate('Plan')} style={place(0.77, 1.34, 0.15, 0.12)} />
         </Animated.View>
@@ -188,9 +188,8 @@ const styles = StyleSheet.create({
   page: { position: 'absolute', top: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   tally: { fontFamily: fonts.display, fontSize: 38, lineHeight: 42, color: colors.stamp },
   hand: { fontFamily: fonts.hand, fontSize: 10.5, lineHeight: 24, color: colors.penInk },
-  panel: { justifyContent: 'center', gap: 6 },
-  panelHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  guide: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  panel: { justifyContent: 'center', gap: 3 },
+  line: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   panelTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 32, color: colors.ivory },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 34, paddingHorizontal: 20 },
   links: { flexDirection: 'row', justifyContent: 'space-between' },
