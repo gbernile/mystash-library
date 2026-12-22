@@ -40,6 +40,12 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Audited 18 decks of the final Wave 2 batch: all pass`
+
+- **Decks:** #188, #192–206, #208 and #214, 485 cards. All 485 quotes match both the source text and the linked page, and every anchor stands before its quote. Structure, headlines and quiz keys are sound. Quiz options are now better balanced in length: the right answer is the longest in about a third of the quizzes. Registered in `catalog.json`: **208 books, 5,548 cards**.
+- **Source text:** `books/anatomy-of-melancholy.txt` is added without the modern introduction (see `books/README.md`).
+- **Next for `[GPT]`:** the last 14 books of Wave 2: #207, #209–213 and #215–222, with the same rules. Then stop for the audit. Do not start Wave 3.
+
 ### `[2026-12-22] [GPT] — Wave 2 final batch #188, #192–222: 18 decks, 485 cards (partial; remaining below)`
 
 - **Instruction received:** Genni authorized the cleared Osler edition and the final 31 Wave 2 queue entries, #192–222; one independent subagent per book, lead validation and separate commits to main, same schema v3 and editorial safeguards, with added one-line quotations, plain translator names or null, and quiz options of comparable length. Never alter catalog.json, ROADMAP.md, art/, app/ or books/reader/; do not start Wave 3.

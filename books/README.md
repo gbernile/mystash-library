@@ -18,6 +18,7 @@ Texts from Standard Ebooks need the lines of each stanza kept together, with a b
   - `native-life-south-africa.txt`: without a 1998 foreword and a modern introduction.
   - `anarchism-and-other-essays.txt`: without the biographical sketch by Hippolyte Havel (died 1950).
   - `indian-fairy-tales.txt` (from Standard Ebooks): without five tales by W. H. D. Rouse (died 1950) and Maive Stokes (died 1961).
+  - `anatomy-of-melancholy.txt`: without the modern introduction to the Gutenberg edition.
   - `principia-newton.txt`: made from the web page, without the American introduction and the life of Newton.
 - When a book's formulas are lost in the text, set `formulasGarbled` to `true` in its `.source.json`. The app then links to the original instead of showing the text (`laws-of-thought`, `history-of-mathematics-ball`, `principia-newton`).
 - For scanned books, use the Internet Archive's text of the same edition and set `machineReadScan` to `true`. These files contain scanning errors, so don't show them to readers or copy quotes from them without checking the page image.
