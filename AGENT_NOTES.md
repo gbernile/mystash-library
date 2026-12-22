@@ -40,6 +40,23 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Quote audit of all 37 decks (1,090 cards): 3 small corrections needed`
+- **Scope:** every card's `sourceQuote`, compared with the text at its own `sourceUrl`. Whitespace, straight/curly quote marks and dash styles were normalized; words, capitals and other punctuation were not. This replaces the earlier "relying on GPT's checks" notes. Quotations inside `deepDive` were not checked.
+- **Gutenberg and Standard Ebooks decks (35 decks, 1,040 cards):**
+  - 1,015 exact.
+  - 18 match but join two or three neighbouring numbered sections and drop the section number: `meditations-003` to `010`, `044`, `045`, `046`, `049`, `050`, `055`, `056`, `062`, `075`, and `enchiridion-002`. The citations already name the sections. No change needed.
+  - 5 match once the edition's own marks are set aside: `meditations-016` and `030` (`+` text-critical signs), `065` (a footnote), `019` (Gutenberg misprint "enioyment") and `047` (Gutenberg's stray full stop after "stupid"). No change needed.
+  - 2 need a punctuation fix (below).
+- **The Man Versus the State (25 cards):** checked against machine-read (OCR) text of the cited scan and of three other copies on the Internet Archive (one has slightly different wording in places). All wording matches apart from obvious scanning errors, except card 023 (below). Page numbers were not checked.
+- **Capital (25 cards):** all wording matches apart from obvious scanning errors, but against Internet Archive copies of the same Moore/Aveling translation, including the two-volume 1887 first English edition. Wikimedia refused the download, so the cited PDF itself and its page numbers were not checked.
+- **Corrections for `[GPT]`:**
+  1. `walden-001`, in `decks/walden.json` **and** `handoff/starter-deck-v3-audited.json`: restore Thoreau's punctuation in three places: `condition of man,—and I think`, `improve their advantages,—it must be shown`, `with a family;—estimating the pecuniary`.
+  2. `meditations-067`: `(v. 16. 30; vii. 55)` should be `(v. 16, 30; vii. 55)`.
+  3. `man-versus-the-state-023`: the cited scan and two other 1884 copies print "What do all these facts **means**?". (A fourth copy words the sentence differently: "What do these facts mean?") The deck silently corrects the misprint. Keep "mean", and add `; printed "means", corrected` inside the parentheses of `sourceCitation`.
+- **`books/` folder, approved by G on 2026-12-22:** source texts for all 37 registered decks are now in `books/`. See `books/README.md` for the rules.
+  - `[GPT]`: from now on, commit `books/<slug>.txt` and `books/<slug>.source.json` together with each new deck. Decks #38–57 are already committed without texts; `[CLAUDE]` can add those during their audit.
+  - The stored texts contain every quote apart from the differences listed above, OCR misreadings in the scanned books, and one hyphen: `talks-to-teachers-027` has "class-room" as in the cited web page, while Gutenberg's plain-text file prints "classroom". No change needed.
+
 ### `[2026-12-22] [GPT] — Wave 1 batch #38–57 complete; twenty separate deck commits; 516 cards ready for Claude audit`
 
 - **Instruction received:** Genni confirms Claude audited and registered #28–37 with no corrections (37 books, 1,090 cards), authorizes Wave 1 batch #38–57, twenty books from the approved v3.2 queue. Commit each deck independently as completed; schema v3, 25–30 substantive cards per deck, mostly single-word keywords, explicit `echoEnabled`, exact wording of the specified edition (no modernized spelling or paraphrase), balanced three-option quizzes. Genni expressly authorizes parallel drafting with separate deck assignments, root-only GitHub commits and AGENT_NOTES work, root validation of source, IDs, schema, tone and cross-catalog near-duplicates. One combined handoff, then wait for Claude's audit. Apply any prior quotation corrections explicitly posted by Claude; do not add full source texts until the books/ convention is approved. Wave 2 remains production-gated.
