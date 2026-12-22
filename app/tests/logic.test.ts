@@ -6,6 +6,7 @@ import { inSections } from '../src/content/sections.ts';
 import { findStory, isSensitive, score } from '../src/matcher/match.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
+import { nextHour, planReminders } from '../src/reminder/plan.ts';
 import { chooseBooks, chooseCard } from '../src/today/chooseTour.ts';
 
 const story = (title: string, summary = '') => ({ id: title, title, summary, source: 'Test' });
@@ -112,4 +113,25 @@ test('every book in the catalogue has a picture and its cards belong to it', () 
     assert.equal(deck.length, book.cardCount, book.id);
     assert.ok(deck.every((c: { id: string }) => c.id.replace(/-\d+$/, '') === book.id), book.id);
   }
+});
+
+test('daily reminders name the books on show that day, and leave out days already visited', () => {
+  // The app gives each book its short title as it loads the catalogue
+  const books = catalog.books.map((b: { title: string }) => ({ ...b, shortTitle: b.title }));
+  const none = new Map<string, number>();
+  const now = new Date(2026, 11, 22, 8);
+  assert.deepEqual(planReminders({ books, readPerBook: none, days: [], hour: null, now }), []);
+  const plan = planReminders({ books, readPerBook: none, days: [], hour: 9, now });
+  assert.equal(plan.length, 31);
+  assert.equal(new Set(plan.map((r) => r.at.toDateString())).size, 31);
+  assert.ok(plan.every((r) => r.at.getHours() === 9));
+  const [first] = chooseBooks(books, none, '2026-12-22');
+  assert.ok(plan[0]!.body.startsWith(first!.shortTitle));
+  // Already visited today, or the hour has gone by: the first one is tomorrow's
+  assert.equal(planReminders({ books, readPerBook: none, days: ['2026-12-22'], hour: 9, now })[0]!.at.getDate(), 23);
+  assert.equal(planReminders({ books, readPerBook: none, days: [], hour: 9, now: new Date(2026, 11, 22, 10) })[0]!.at.getDate(), 23);
+});
+
+test('the reminder setting goes round its hours and back to off', () => {
+  assert.deepEqual([null, 9, 13, 19].map(nextHour), [9, 13, 19, null]);
 });

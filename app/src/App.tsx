@@ -15,6 +15,7 @@ import { LibraryProvider } from './content/LibraryProvider';
 import { navigationRef, type Routes } from './navigation/routes';
 import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
 import { ProgressProvider, useProgress } from './progress/ProgressProvider';
+import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
 import { IdeaScreen } from './screens/IdeaScreen';
@@ -92,6 +93,7 @@ function Museum() {
         <Stack.Screen name="Closing" component={ClosingScreen} />
         <Stack.Screen name="Quiz" component={QuizScreen} />
       </Stack.Navigator>
+      <ReminderKeeper />
     </NavigationContainer>
   );
 }

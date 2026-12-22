@@ -30,6 +30,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 ### App architecture
 - **One Expo (React Native + TypeScript) codebase**: web test-launch first (hosted free on GitHub Pages), then native iOS/Android via EAS. No rewrite.
 - Modular: content, matcher (shared by Echo and "Match my content"), AI provider (BYOK), news sources, progress.
+- Daily reminder: an optional notification (off by default) that names today's three books and opens today's works. The phone schedules it itself, so no server is needed. It stops after a month without a visit.
 - Progress keyed by card ID, so deck updates never reset streaks or duplicate cards.
 - App tolerates unknown fields (future-proof); feature switches can live in `catalog.json`.
 - At scale, serve repo files via jsDelivr CDN; full book texts may move to a separate repo.

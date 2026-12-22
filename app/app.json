@@ -24,6 +24,18 @@
       "output": "single",
       "backgroundColor": "#080504"
     },
-    "plugins": ["expo-font", "expo-image", "expo-splash-screen"]
+    "plugins": [
+      "expo-font",
+      "expo-image",
+      "expo-splash-screen",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/android-icon-monochrome.png",
+          "color": "#E0A06A",
+          "enableRemoteNotifications": false
+        }
+      ]
+    ]
   }
 }

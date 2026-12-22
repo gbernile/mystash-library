@@ -1,17 +1,18 @@
 import { Image } from 'expo-image';
-import type { ReactNode } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useState, type ReactNode } from 'react';
+import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import Svg, { Circle, Text as SvgText } from 'react-native-svg';
 
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { QuizQuestion } from '../components/QuizQuestion';
+import { Week } from '../components/Week';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
 import { useNav } from '../navigation/routes';
-import { dayKey, daysAgo } from '../progress/days';
 import { useProgress } from '../progress/ProgressProvider';
+import { askToRemind, canRemind } from '../reminder/device';
+import { nextHour } from '../reminder/plan';
 import { ROOM_NAMES, roomLook } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
 
@@ -24,11 +25,23 @@ function Row({ label, value, onPress, minHeight, first }: { label: string; value
   );
 }
 
+const clock = (hour: number) => new Date(2000, 0, 1, hour).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+
 /** The front desk: settings live on its panel, and the objects on top work too. */
 export function DeskScreen() {
   const nav = useNav();
   const { width, height } = useStage();
-  const { settings, toggleSetting, streak } = useProgress();
+  const { settings, toggleSetting, setReminder } = useProgress();
+  const [blocked, setBlocked] = useState(false);
+  const changeReminder = async () => {
+    if (!canRemind) return;
+    const hour = nextHour(settings.reminder);
+    const allowed = hour === null || (await askToRemind().catch(() => false));
+    // Once refused, a phone doesn't ask again: only its own settings can change that
+    if (!allowed && blocked) Linking.openSettings().catch(() => {});
+    setBlocked(!allowed);
+    setReminder(allowed ? hour : null);
+  };
   const minHeight = width * 0.114;
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
@@ -45,7 +58,13 @@ export function DeskScreen() {
           style={{ position: 'absolute', left: '66%', width: '24%', top: width * 0.68, height: width * 0.32 }}
         />
         <View style={{ position: 'absolute', left: '14%', right: '14%', top: width * 1.208 }}>
-          <Row first minHeight={minHeight} label="Visitors’ book" value={`${streak} ${streak === 1 ? 'day' : 'days'}`} onPress={() => nav.navigate('Book')} />
+          <Row
+            first
+            minHeight={minHeight}
+            label="Daily reminder"
+            value={!canRemind ? 'In the phone app' : blocked ? 'Allow in Settings' : settings.reminder === null ? 'Off' : clock(settings.reminder)}
+            onPress={changeReminder}
+          />
           <Row minHeight={minHeight} label="News in the window" value={settings.window ? 'On' : 'Off'} onPress={() => toggleSetting('window')} />
           <Row minHeight={minHeight} label="Reading size" value={settings.largeText ? 'Large' : 'Medium'} onPress={() => toggleSetting('largeText')} />
           <Row minHeight={minHeight} label="About the museum" onPress={() => nav.navigate('About')} />
@@ -59,16 +78,12 @@ export function DeskScreen() {
   );
 }
 
-const TILT = [-9, 6, -4, 11, -12, 4, 8];
-
 /** Progress, as a page in the visitors' book. */
 export function BookScreen() {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { rooms } = useLibrary();
   const { days, read, kept, quizzes, streak, readPerBook } = useProgress();
-  const now = new Date();
-  const week = [...'MTWTFSS'].map((letter, i) => ({ letter, date: daysAgo(((now.getDay() + 6) % 7) - i, now) }));
   const line = streak > 1 ? `${streak} days in a row` : days.length ? (streak ? 'You came today. Welcome.' : 'Good to see you again.') : 'The page is waiting for you.';
   return (
     <Stage>
@@ -77,29 +92,7 @@ export function BookScreen() {
         <Title style={{ color: colors.ink, fontSize: 43 }}>Visitors’ book</Title>
         <Text style={styles.hand}>{line}</Text>
         <View style={styles.week}>
-          {week.map(({ letter, date }, i) => {
-            const visited = days.includes(dayKey(date));
-            return (
-              <View key={i} accessible accessibilityLabel={`${date.toDateString()}${visited ? ', visited' : ''}`} style={styles.dayColumn}>
-                {visited ? (
-                  <View style={[styles.day, { borderColor: 'transparent', transform: [{ rotate: `${TILT[i]}deg` }] }]}>
-                    <Svg width="112%" height="112%" viewBox="0 0 60 60">
-                      <Circle cx={30} cy={30} r={27} fill="none" stroke={colors.stamp} strokeWidth={2.6} strokeDasharray="31 1.5 44 2 60 1" />
-                      <Circle cx={30} cy={30} r={22} fill="none" stroke={colors.stamp} strokeWidth={1} />
-                      <SvgText x={30} y={37} textAnchor="middle" fill={colors.stamp} fontSize={21} fontFamily={fonts.display}>
-                        {date.getDate()}
-                      </SvgText>
-                    </Svg>
-                  </View>
-                ) : (
-                  <View style={styles.day}>
-                    <Text style={styles.dayNumber}>{date.getDate()}</Text>
-                  </View>
-                )}
-                <Text style={styles.letter}>{letter}</Text>
-              </View>
-            );
-          })}
+          <Week tone="paper" />
         </View>
         <View style={styles.tally}>
           {([[read.length, 'ideas read'], [kept.length, 'kept'], [Object.keys(quizzes).length, 'quizzes']] as const).map(([n, label]) => (
@@ -157,7 +150,7 @@ const ABOUT = [
   ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any card to read them.'],
   ['The pictures', 'All in the public domain, from The Metropolitan Museum of Art’s open collection.'],
   ['The window', 'News is matched to ideas by keywords, automatically. When nothing fits, the window stays dark. The stories you see for now are samples.'],
-  ['Opening later', 'A daily reminder, an audio guide, and a guide who answers questions using your own AI.'],
+  ['Opening later', 'An audio guide, and a guide who answers questions using your own AI.'],
   ['The lecture hall', 'Talks by living speakers on the ideas you’ve read.'],
   ['Become a museum contributor', 'Send in an idea of your own. The best ones get hung, with your name on the label.'],
 ] as const;
@@ -199,10 +192,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 16, borderTopWidth: 1, borderTopColor: colors.line },
   rowText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.ivory },
   hand: { fontFamily: fonts.hand, fontSize: 17, lineHeight: 36, color: colors.penInk, marginTop: 4 },
-  week: { flexDirection: 'row', gap: 6, marginTop: 18 },
-  dayColumn: { flex: 1, alignItems: 'center', gap: 4 },
-  day: { width: '100%', aspectRatio: 1, borderWidth: 1, borderStyle: 'dashed', borderColor: 'rgba(70,45,25,0.45)', borderRadius: 40, alignItems: 'center', justifyContent: 'center' },
-  dayNumber: { fontFamily: fonts.display, fontSize: 17, color: colors.inkSoft },
+  week: { marginTop: 18 },
   letter: { fontFamily: fonts.text, fontSize: 13.5, color: colors.inkSoft },
   tally: { flexDirection: 'row', gap: 28, marginTop: 22 },
   big: { fontFamily: fonts.display, fontSize: 38, lineHeight: 42, color: colors.ink },
