@@ -226,6 +226,47 @@ PROVISIONAL = {
     'genuine-works-hippocrates-vol-1': (468268, (.34, .02, .66, .9), (.5, .5), 'Sarcophagus with a Greek Physician', 'Unidentified artist', 'early 300s'),
     'preliminary-discourse-natural-philosophy': (436106, F, (.5, .35), 'Antoine Laurent Lavoisier and Marie Anne Lavoisier', 'Jacques Louis David', '1788'),
     'principia-newton': (193606, (.15, .15, .85, .93), (.5, .45), 'Celestial globe with clockwork', 'Gerhard Emmoser', '1579'),
+    # Faraday showed that lightning and laboratory electricity are the same thing
+    'experimental-researches-electricity-vol-1': (11050, F, (.5, .5), 'Approaching Thunder Storm', 'Martin Johnson Heade', '1859'),
+    'principles-of-geology': (12052, F, (.6, .5), 'Bringing Down Marble from the Quarries to Carrara', 'John Singer Sargent', '1911'),
+    'history-astronomy-clerke': (446297, (.06, .24, .92, .93), (.5, .5), 'The Bears, from the Book of the Images of the Fixed Stars', '‘Abd al-Rahman al-Sufi', 'late 1400s'),
+    'radio-active-substances': (437190, F, (.75, .5), 'The Farrier', 'Aert van der Neer', '1650s'),
+    'anatomy-of-melancholy': (435981, F, (.5, .35), 'Reverie', 'Camille Corot', '1857 or later'),
+    'principles-of-psychology-james': (436519, F, (.5, .35), 'Before the Mirror', 'Pierre-Paul-Léon Glaize', '1873'),
+    # Wallace paid his way by collecting insects
+    'malay-archipelago': (436976, F, (.5, .5), 'Still Life with Poppy, Insects, and Reptiles', 'Otto Marseus van Schrieck', 'about 1670'),
+    # Bacon's title page shows ships sailing out beyond the known world
+    'novum-organum': (436084, F, (.65, .5), 'Boats on the Seacoast at Étaples', 'Charles-François Daubigny', '1871'),
+    'tesla-inventions-researches': (11136, F, (.4, .5), 'Searchlight on Harbor Entrance, Santiago de Cuba', 'Winslow Homer', '1902'),
+    'descent-of-man': (36459, F, (.5, .7), 'Peahen and Hibiscus', 'Bian Lu', 'mid-1300s'),
+    'motion-heart-blood': (435598, F, (.5, .35), 'Portrait of a Man, Possibly a Botanist', 'David Bailly', '1641'),
+    'popular-lectures-scientific-subjects-2': (437880, F, (.5, .4), 'Young Woman with a Lute', 'Johannes Vermeer', 'about 1662–63'),
+    'preliminary-dissertation-mechanisms-heavens': (437790, (.03, .02, .97, .98), (.5, .5), 'Allegory of the Planets and Continents', 'Giovanni Battista Tiepolo', '1752'),
+    'geographical-distribution-animals': (11081, F, (.6, .5), 'Peaceable Kingdom', 'Edward Hicks', 'about 1830–32'),
+    'the-crowd': (10353, (.02, .02, .98, .93), (.5, .75), 'Wall Street, Half Past Two, October 13, 1857', 'James H. Cafferty and Charles G. Rosenberg', '1857'),
+    # Huxley compares ethics to a garden kept up against wild nature
+    'evolution-and-ethics': (437096, (.04, .04, .96, .96), (.5, .5), 'Garden Scene', 'Jean-François Millet', '1854'),
+    'record-buddhistic-kingdoms': (45238, (.15, .22, .84, .94), (.5, .3), 'Portrait of Jion Daishi (Guiji)', 'Unidentified artist', '1300s'),
+    'history-civilization-england': (437643, F, (.6, .5), 'The Building of Westminster Bridge', 'Samuel Scott', '1700s'),
+    'decline-and-fall-roman-empire': (437472, F, (.72, .5), 'Arches in Ruins', 'Hubert Robert', '1700s'),
+    # Keckley was a dressmaker
+    'behind-the-scenes-keckley': (10468, F, (.4, .4), 'For the Little One', 'William Merritt Chase', 'about 1896'),
+    # Pepys ran the navy's office
+    'diary-pepys': (435842, F, (.5, .5), 'A State Yacht and Other Craft in Calm Water', 'Jan van de Cappelle', 'about 1660'),
+    'history-mary-prince': (11124, F, (.4, .5), 'Hurricane, Bahamas', 'Winslow Homer', '1898'),
+    'higher-education-women': (16580, F, (.5, .6), 'Art Students', 'Louis Lang', 'about 1871'),
+    # Made by the people whose destruction the book reports
+    'brief-account-destruction-indies': (312602, (.08, .03, .92, .97), (.5, .4), 'Zemí Cohoba Stand', 'Taíno artist', 'about 1000'),
+    'conquest-of-mexico': (307635, (.1, .1, .9, .92), (.5, .5), 'Coiled Serpent', 'Mexica artist', '1325–1521'),
+    'germania-tacitus': (438816, F, (.5, .5), 'The Forest in Winter at Sunset', 'Théodore Rousseau', 'about 1846–67'),
+    # Polybius saw Carthage fall
+    'histories-polybius': (437795, (.03, .11, .97, .8), (.6, .5), 'The Capture of Carthage', 'Giovanni Battista Tiepolo', '1725–29'),
+    'anabasis-xenophon': (436005, F, (.6, .5), 'The Calm Sea', 'Gustave Courbet', '1869'),
+    'travels-marco-polo': (436596, F, (.5, .5), 'Venice from the Bacino di San Marco', 'Francesco Guardi', 'about 1765–75'),
+    # Reynolds was Johnson's friend, and Boswell dedicated the book to him
+    'life-of-johnson-vol-1': (437447, F, (.5, .3), 'Captain George K. H. Coussmaker', 'Joshua Reynolds', '1782'),
+    # Jacobs escaped to the North by sea
+    'incidents-life-slave-girl': (11325, F, (.5, .5), 'Sunset on the Sea', 'John Frederick Kensett', '1872'),
 }
 
 
