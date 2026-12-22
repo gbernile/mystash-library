@@ -5,6 +5,7 @@ import { Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AskGuide } from '../components/AskGuide';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
@@ -18,6 +19,7 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { height } = useStage();
+  const { watch, arrows } = useScrollArrows();
   const { byId, features } = useLibrary();
   const { ready, windowFor } = useStories();
   const card = useDeck(bookIdOf(route.params.id)).cards.find((c) => c.id === route.params.id);
@@ -35,7 +37,7 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
         style={styles.view}
       />
       <LinearGradient colors={['rgba(8,5,4,0)', 'rgba(8,5,4,0)', colors.night]} locations={[0, 0.4, 0.68]} style={StyleSheet.absoluteFill} />
-      <ScrollView contentContainerStyle={{ minHeight: height, justifyContent: 'flex-end' }}>
+      <ScrollView {...watch} contentContainerStyle={{ minHeight: height, justifyContent: 'flex-end' }}>
         <LinearGradient colors={['rgba(8,5,4,0)', 'rgba(8,5,4,0.86)', colors.night]} locations={[0, 0.2, 0.7]} style={[styles.words, { paddingBottom: insets.bottom + 24 }]}>
           {story && card && (
             <>
@@ -82,6 +84,7 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
           <Go label="Back to the painting" onPress={() => (nav.canGoBack() ? nav.goBack() : back())} />
         </LinearGradient>
       </ScrollView>
+      {arrows}
       <TopBar>
         <BackButton dark />
         <PlanButton />

@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Artwork } from '../components/Artwork';
 import { Icon } from '../components/Icon';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
@@ -35,10 +36,12 @@ export function ListPage<T extends { id: string }>({
   action?: ReactElement;
 }) {
   const insets = useSafeAreaInsets();
+  const { watch, arrows } = useScrollArrows();
   return (
     <Stage>
       <Image source={roomLook(category).wallpaper} contentFit="cover" style={[StyleSheet.absoluteFill, { opacity: 0.16 }]} />
       <FlatList
+        {...watch}
         data={data}
         keyExtractor={(item) => item.id}
         renderItem={renderItem}
@@ -52,6 +55,7 @@ export function ListPage<T extends { id: string }>({
         }
         contentContainerStyle={{ paddingTop: insets.top + 66, paddingBottom: insets.bottom + 28, paddingHorizontal: 24 }}
       />
+      {arrows}
       <TopBar>
         <BackButton dark />
         <PlanButton />
