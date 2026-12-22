@@ -1,0 +1,63 @@
+# MyStash app
+
+The Museum of Human Ideas: one Expo (React Native + TypeScript) codebase for iPhone, Android and the web.
+
+```bash
+npm install
+npm start              # scan the code with Expo Go, or press w for the browser
+npm run typecheck
+npm test
+npm run snapshot       # after any change to catalog.json, decks/ or art/: refresh deck versions and the catalogue inside the app
+npm run web:preview    # self-contained web build in dist/
+npm run web:host       # the same, with the settings for its public address
+```
+
+## Where things live
+
+| Folder | What it does |
+|---|---|
+| `src/content/` | Reads `catalog.json`, `decks/` and `art/` from this repo, and keeps a copy on the phone. The phone app is built with every deck and small painting inside (`builtIn.ts`), so all ideas open offline; it downloads only full-size paintings and decks that changed since. The web version fetches everything when needed |
+| `src/reader/` | Whole books: fetches a text from `books/` and its list of chapters from `books/reader/`, keeps both on the phone, and lays them out in pages. See `books/README.md` |
+| `src/sources/` | Today's news. The app downloads one small list, `window.json`, made four times a day by `tools/window` and kept on the `window` branch. A web page that can't reach it shows invented samples |
+| `src/matcher/` | Finds a card's stories in that list. Opens the window only when `echoEnabled === true`, and holds the words that mark sensitive news. Keyword matching is only for the samples |
+| `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free, with the card on screen, scrolling along and marking the sentence being read. It reads "Go deeper" too when that is switched on, or open on the idea page |
+| `src/guide/` | "Ask the guide": puts a question, the idea and its original words into one message, and hands it to the reader's own AI app through the share menu or by copying. No keys, no calls to AI services. The reader says whether their AI has the museum plugin, which changes the ready-made questions and the message. `GuideScreen` offers the same at the reception, with the day's three ideas |
+| `src/haptics.ts` | Small vibrations |
+| `src/progress/` | Read, kept, streak, quizzes and settings, saved on the device and keyed by card ID |
+| `src/today/` | Chooses the day's three works, with a story in the window for at least one when it can |
+| `src/navigation/` | Screens, and the web address for each one |
+| `src/reminder` | The daily notification: which books it names, and the phone's own list |
+| `src/notes/` | The testers' note tab |
+| `src/rooms.ts` | The rooms: walls and place on the floor plan |
+
+`catalog.json` can switch features off for everyone with a `features` object, for example `"features": { "window": false, "guide": false }`. It can also carry, without an app update:
+
+- `webUrl`: the museum's public web address, once it has one. Questions handed to an AI app then link back to their idea
+- `neverMatch`: more word beginnings that keep a story out of the window
+
+Set `EXPO_PUBLIC_LIBRARY_BASE` to read the library from somewhere other than the `main` branch.
+
+## The public web version
+
+Cloudflare builds and hosts it for free, from `main`, as the project `museum-web` (`wrangler.jsonc`). Root directory: `app`. Build command:
+`npm run web:host`. Deploy command: `npx wrangler@4 deploy`. Watch paths: `app/*`, `art/*`, `books/*`, `decks/*`, `catalog.json`.
+While it is a test version, `hosting/_headers` keeps it out of search engines.
+
+### Testers' notes
+
+The note tab on every screen sends a tester's note to `/notes` (`hosting/worker.mjs`, `hosting/notes.mjs`). Notes are kept in a private
+Durable Object at Cloudflare, not in this repository, because the repository is public. Reading and deleting them takes a key; only its SHA-256
+fingerprint is in the code. To change the key, replace `KEY_SHA256`. When testing ends: read the notes, delete them, and set
+`"features": { "notes": false }` in `catalog.json`.
+
+To try it on a computer: `npm run web:host && npx wrangler@4 dev`.
+
+## Pictures
+
+`art/` holds one public-domain work per book from The Met's Open Access collection, in two sizes, plus `art.json`.
+`tools/build_art.py` holds the choices (object, crop, focus) and rebuilds the files. Entries with `"approved": false`
+are provisional.
+
+## Not tried on a phone yet
+
+Reminders, vibration, the audio guide's voice, live news and the AI guide with a real key.

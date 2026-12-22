@@ -1,0 +1,932 @@
+[
+  {
+    "id": "opticks-newton-001",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "What counts as a ray?",
+    "insight": "Newton begins by defining a ray through what can happen to one portion of light independently of another. One part can be stopped or transmitted without necessarily stopping the rest. His definition supplies an operational way of distinguishing portions of light, without itself establishing that light consists exclusively of tiny material particles.",
+    "takeaway": "Ask how a definition links an object of study to an observable distinction.",
+    "sourceQuote": "The least Light or part of Light, which may be stopp'd alone without the rest of the Light, or propagated alone, or do or suffer any thing alone, which the rest of the Light doth not or suffers not, I call a Ray of Light.",
+    "sourceCitation": "Opticks, Book I, part I, definition I, p. 2, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_2",
+    "deepDive": "The first definition of Opticks introduces the rays with which Newton conducts much of his subsequent reasoning. His account distinguishes portions of light both in succession, at different moments, and simultaneously, in different locations. The ability to stop one such portion or allow it to proceed without affecting the whole body of light gives him a criterion for speaking about it separately. The passage is written in terms of what can happen to the light, rather than a complete theory of the physical constituents of light. This distinction is significant because a concept employed to describe an observation need not settle the question of what ultimately explains the observation. In modern geometrical optics, rays are useful idealizations of the directions in which light travels, appropriate under certain conditions. Newton's usage belongs to his own physical investigations and is not an exact statement of the later account of photons or electromagnetic waves. His opening definition shows how he establishes the language required for the discussion that follows.",
+    "keywords": [
+      "light",
+      "optics",
+      "rays",
+      "transmission",
+      "definitions"
+    ],
+    "bridgePrompt": "How can the ways in which something behaves help define the objects or distinctions used to study it?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How does Newton initially distinguish a ray of light?",
+      "options": [
+        "As a portion of light that may act or be affected independently of the rest.",
+        "As an indivisible material atom whose existence is demonstrated by the definition.",
+        "As the entire body of light traveling simultaneously through a single opening."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-002",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Equal bending defines Newton's simple light",
+    "insight": "Newton calls light homogeneous when its rays agree in refrangibility, or how they bend when refracted. He explicitly restricts the claim of similarity to the properties under investigation. His terminology describes an experimentally useful category; it does not assert that every other physical aspect of the light must be identical.",
+    "takeaway": "Check which specific properties a category is intended to hold constant before applying it more broadly.",
+    "sourceQuote": "The former Light I call Homogeneal, not because I would affirm it so in all respects, but because the Rays which agree in Refrangibility, agree at least in all those their other Properties which I consider in the following Discourse.",
+    "sourceCitation": "Opticks, Book I, part I, definition VII, p. 4, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_4",
+    "deepDive": "Newton distinguishes simple or homogeneous light from compound or heterogeneous light at the outset of the work. The classification is based on whether the rays have the same refrangibility, the characteristic by which their behavior when refracted can be compared. He makes a qualification that is easy to overlook: the term homogeneous is not intended to assert sameness in every conceivable respect. It is sufficient for the purposes of the investigation that the rays agree in the related properties he discusses. His definition thus describes a particular experimental classification. Modern optics often describes the spectral composition of light in terms of wavelengths, although equality of refrangibility in a given material should not automatically be taken to establish identity of all possible physical properties such as polarization or intensity. Newton is working with his own conceptual and observational vocabulary here. Reading the limitation he gives to the word is important to interpreting the claims later made about homogeneous light. The precision of his classification lies partly in its deliberately bounded application.",
+    "keywords": [
+      "refraction",
+      "homogeneity",
+      "spectra",
+      "classification",
+      "properties"
+    ],
+    "bridgePrompt": "When is it useful to classify different things as alike for one purpose without claiming that all their properties are identical?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does homogeneous light mean within Newton's definition?",
+      "options": [
+        "Its rays are claimed to be identical in every possible physical characteristic.",
+        "Its rays agree in refrangibility and the relevant properties Newton considers.",
+        "Its rays share a perceived appearance even if their refrangibility differs."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-003",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Light reflects at equal angles",
+    "insight": "Newton states the familiar law that the angle of reflection equals the angle of incidence. Both angles are measured from the line perpendicular to the reflecting surface, rather than from an arbitrary reference direction. This simple geometrical relation accounts for the direction of regular reflection from a smooth surface.",
+    "takeaway": "Use the surface normal as the consistent reference when reading or constructing a reflection diagram.",
+    "sourceQuote": "The Angle of Reflexion is equal to the Angle of Incidence.",
+    "sourceCitation": "Opticks, Book I, part I, axiom II, p. 5, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_5",
+    "deepDive": "Among the initial axioms in Opticks, Newton records the relationship between the direction in which light approaches a reflecting surface and the direction in which it leaves that surface. The two angles are measured with reference to the perpendicular at the point where the light meets the surface. This perpendicular is usually called the normal in modern optics. The equality is a rule for regular, or specular, reflection: it gives the direction of the reflected ray relative to the incident ray and the local reflecting surface. If a surface is curved, the relevant perpendicular is the one at the point of incidence, so different parts of a curved mirror may direct rays differently. Diffuse reflecting surfaces have microscopic structure that sends incident light into many directions; their overall behavior cannot usually be represented by one reflected ray alone. Newton's short axiom supplies a geometrical foundation for understanding optical paths, including the behavior of mirrors used in the many more complicated arrangements that he considers later in the book.",
+    "keywords": [
+      "reflection",
+      "mirrors",
+      "angles",
+      "geometry",
+      "normals"
+    ],
+    "bridgePrompt": "What reference direction makes it possible to compare the angles of incident and regularly reflected light?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How are the angles related in Newton's second axiom?",
+      "options": [
+        "They are equal only when the incident ray is itself perpendicular to the surface.",
+        "Their sum must remain fixed as the incident direction changes.",
+        "They are equal when measured relative to the perpendicular at the surface."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-004",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "A refracted path can run backward",
+    "insight": "Newton states that if a refracted ray is sent back in the opposite direction along its existing path, it returns along the line of the original incident ray. This describes the reversibility of the geometrical light path in the ordinary stationary optical materials he considers, rather than a universal rule for all optical devices.",
+    "takeaway": "Trace an ordinary refracted optical path in both directions to understand the correspondence between its angles.",
+    "sourceQuote": "If the refracted Ray be returned directly back to the Point of Incidence, it shall be refracted into the Line before described by the incident Ray.",
+    "sourceCitation": "Opticks, Book I, part I, axiom III, p. 5, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_5",
+    "deepDive": "The third axiom considers what would happen if the direction of a refracted ray were exactly reversed at the boundary between the same two media. Newton says that it would then leave the interface on the line previously followed by the incident ray. The original direction becomes the return direction, and the two segments of the geometrical path exchange their roles. It is worth distinguishing this statement from the claim that a refraction boundary normally sends all incoming light directly back toward its source. Newton is describing the path a ray would take when specifically traveling in the reverse direction, not what automatically happens to every ray upon incidence. The principle is useful in ordinary passive and stationary optical systems because it permits a light path to be investigated starting at either end. Modern optics recognizes more complicated systems where reciprocity requires additional qualifications, such as systems containing certain magneto-optic components. The axiom expresses a basic geometrical relationship within the scope of Newton's discussion of ordinary refraction.",
+    "keywords": [
+      "refraction",
+      "optical paths",
+      "reversibility",
+      "interfaces",
+      "angles"
+    ],
+    "bridgePrompt": "How can tracing an optical path backward help someone understand the geometry of a lens or transparent boundary?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What happens when Newton's refracted ray is returned exactly along its original direction in reverse?",
+      "options": [
+        "It is refracted back along the line of the original incident ray.",
+        "It undergoes the same angular change in the original direction rather than retracing the path.",
+        "It leaves the boundary along the perpendicular regardless of its incident angle."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-005",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Light bends toward a higher refractive index",
+    "insight": "Newton describes the change in direction when light enters a denser optical medium: it bends toward the perpendicular at the interface. In modern optics, the relevant property is the refractive index, not simply the mass density of a substance. The direction of bending depends on the optical properties of both materials.",
+    "takeaway": "Compare refractive indices, rather than material weight alone, when predicting the direction of refraction.",
+    "sourceQuote": "Refraction out of the rarer Medium into the denser, is made towards the Perpendicular; that is, so that the Angle of Refraction be less than the Angle of Incidence.",
+    "sourceCitation": "Opticks, Book I, part I, axiom IV, p. 5, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_5",
+    "deepDive": "Newton's fourth axiom describes a ray traveling from what he calls a rarer medium into a denser one. The angle made with the perpendicular after refraction is smaller than the corresponding incident angle. In modern descriptions of ordinary refraction at an interface, this is the expected direction of bending when the ray passes from a lower refractive index to a higher one, at an angle to the perpendicular. The distinction between refractive index and physical density matters. Although the two may be related for some categories of materials, mass density alone does not determine the refractive index of every substance. Optical behavior is also affected by the wavelength of the light. The relevant comparison is between the optical properties on the two sides of the interface. Newton's terminology reflects the vocabulary and ideas of his own period; interpreting his geometrical statement with modern terminology prevents an overly literal generalization about physical density. The axiom helps explain why familiar transparent objects alter the apparent directions from which light arrives.",
+    "keywords": [
+      "refraction",
+      "interfaces",
+      "refractive index",
+      "angles",
+      "materials"
+    ],
+    "bridgePrompt": "Which information about transparent materials is needed to tell whether a transmitted ray bends toward or away from the perpendicular?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How is Newton's account of refraction into a denser medium best expressed in modern terms?",
+      "options": [
+        "Entry into any material of greater mass density necessarily has the same optical effect.",
+        "Entry into a higher refractive index bends the ray toward the perpendicular.",
+        "Entry into a lower refractive index bends the ray toward the perpendicular."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-006",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "An image forms where rays meet",
+    "insight": "Newton describes a real optical image as the result of rays from points on an object meeting again at corresponding points after reflection or refraction. When these points lie on a suitable receiving surface, a picture can appear there. The image depends on an ordered correspondence, not merely on collecting light.",
+    "takeaway": "Distinguish the gathering of light from bringing light originating at each point to the appropriate image point.",
+    "sourceQuote": "Wherever the Rays which come from all the Points of any Object meet again in so many Points after they have been made to converge by Reflection or Refraction, there they will make a Picture of the Object upon any white Body on which they fall.",
+    "sourceCitation": "Opticks, Book I, part I, axiom VII, p. 14, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_14",
+    "deepDive": "Newton's seventh axiom discusses the formation of an image following the convergence of rays. A visible object has many points from which light travels toward an optical system. If reflection or refraction makes the rays associated with each point meet at another corresponding point, there is an arrangement of image points representing the original object. A suitable receiving surface placed in that region can display a real image. The correspondence between points is an essential feature of the explanation. If light originating from different regions of the object becomes indiscriminately mixed across the receiving surface, merely receiving a considerable amount of light will not produce a well-defined picture. The axiom is an idealized geometrical description. Actual optical systems may introduce aberrations, diffraction, or other effects that prevent exact convergence to infinitesimally small points. Nevertheless, the basic distinction between collecting light and forming a spatially organized image is of importance to the mathematical treatment of lenses and mirrors, including the instruments investigated by Newton.",
+    "keywords": [
+      "images",
+      "lenses",
+      "convergence",
+      "projection",
+      "optics"
+    ],
+    "bridgePrompt": "What has to occur beyond collecting light for an optical system to produce a recognizable real image?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What condition does Newton give for forming a picture on a receiving surface?",
+      "options": [
+        "Rays from all the object points must converge on one common image point.",
+        "Light must illuminate the receiving surface uniformly, regardless of its original point.",
+        "Rays from each object point reconverge at its corresponding image point."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-007",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Visible position can differ from actual position",
+    "insight": "Newton explains apparent position by following the rays received by an observer backward to the place from which they seem to diverge after reflection or refraction. That apparent origin may not coincide with the physical position of the object, as familiar virtual images formed by mirrors or refracting surfaces illustrate.",
+    "takeaway": "Distinguish the location from which light appears to come from the physical location of its source.",
+    "sourceQuote": "An Object seen by Reflexion or Refraction, appears in that place from whence the Rays after their last Reflexion or Refraction diverge in falling on the Spectator's Eye.",
+    "sourceCitation": "Opticks, Book I, part I, axiom VIII, p. 18, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_18",
+    "deepDive": "Newton describes the location at which an object appears after light has undergone one or more reflections or refractions. His account concerns the directions of the rays following their final interaction before they reach the observer. Those directions can indicate an apparent origin that is distinct from the original location from which the light began its path. A familiar case is a plane mirror, where the reflected rays appear to diverge from points behind the mirror, although the physical object is in front of it. Such an image is called virtual because the light does not in fact converge at the apparent image position. In another context, refraction at a transparent boundary may change the apparent position of an object seen through the material. The geometrical explanation is not a general psychological theory of depth perception; other cues also contribute to how an observer interprets a scene. Newton's axiom addresses a particular optical basis for apparent position. It makes the distinction between the physical source and the directions from which its light appears to come.",
+    "keywords": [
+      "virtual images",
+      "reflection",
+      "refraction",
+      "position",
+      "optics"
+    ],
+    "bridgePrompt": "How can a light path make an object appear to occupy a position other than its actual location?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "According to Newton, what determines the apparent position of an object after reflection or refraction?",
+      "options": [
+        "The place from which rays appear to diverge after their final optical interaction.",
+        "The location of the first surface at which the rays underwent a change of direction.",
+        "The physical location of the object regardless of the resulting directions of its rays."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-008",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Different colours refract by different amounts",
+    "insight": "Newton identifies a relation between the colour of light and its degree of refrangibility in the optical materials and conditions investigated. A prism can separate light of mixed spectral composition because different wavelengths ordinarily experience different refractive indices. This property, now called dispersion, underlies several of the later optical effects in Opticks.",
+    "takeaway": "Look for the role of wavelength-dependent refraction when a transparent optical element produces colour separation.",
+    "sourceQuote": "Lights which differ in Colour, differ also in Degrees of Refrangibility.",
+    "sourceCitation": "Opticks, Book I, part I, proposition I, theorem I, p. 20, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_20",
+    "deepDive": "Newton opens a major part of Opticks with the proposition that lights of different colours also differ in refrangibility. In his investigations, this relation helps explain why a beam composed of different kinds of light can be separated into coloured components. Modern optics describes the interaction in terms of dispersion: the refractive index of a given material varies with wavelength, so the change in direction at its surfaces can depend on the spectral composition of the incident light. The exact relationship depends on the material and wavelength range involved. A perceived colour also need not correspond to a single wavelength; mixtures of several wavelengths may create the same colour sensation as some other spectral composition. Newton's compressed proposition should thus be understood within the experimental treatment of spectral light developed in the work, rather than applied without qualification to every perception of colour or every optical material. The central result supplies a physical reason why refraction can alter the spatial arrangement of the colours composing a beam.",
+    "keywords": [
+      "dispersion",
+      "refraction",
+      "colour",
+      "prisms",
+      "wavelengths"
+    ],
+    "bridgePrompt": "How could the optical properties of a material make different components of incoming light travel in different directions?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What relationship underlies colour separation by ordinary optical dispersion?",
+      "options": [
+        "Light of different wavelengths necessarily bends by the same amount into differently coloured regions.",
+        "The refractive index varies with wavelength, so spectral components can bend differently.",
+        "A prism creates new wavelengths because its surface is transparent to different colours."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-009",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Bending simple light preserves its colour",
+    "insight": "Newton reports that refraction did not alter the colour of the homogeneous light considered in his experiments. Refraction changes its direction, but the original simple spectral component does not thereby become another spectral colour. In ordinary passive refraction this is different from separating a beam containing a mixture of wavelengths.",
+    "takeaway": "Separate changes in the direction of simple spectral light from changes in its spectral composition.",
+    "sourceQuote": "And in these three Experiments it is farther very remarkable, that the Colour of homogeneal Light was never changed by the Refraction.",
+    "sourceCitation": "Opticks, Book I, part I, proposition V, theorem IV, p. 75, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_75",
+    "deepDive": "Newton's earlier discussion of different refrangibilities explains how a mixed beam can be separated into its components by refraction. Here he emphasizes a separate result of three experiments concerning light already classified as homogeneous. Subjecting that light to refraction again did not change its colour. The distinction is important because otherwise the coloured appearance of refracted light could be interpreted as the creation of new colours by the boundary itself. On Newton's account, the behaviour of the separated light supports the interpretation that the ordinary refraction being studied does not itself generate a new simple colour. In modern language, the frequency of light passing across an ordinary stationary refracting interface remains unchanged, although its speed and wavelength within the medium may differ. More complicated physical processes can change the frequency or spectral composition of light, but those processes are not what this experiment is describing. The passage illustrates a difference between the optical separation of component colours and a physical change to the spectrum of the light itself.",
+    "keywords": [
+      "refraction",
+      "spectra",
+      "colour",
+      "frequency",
+      "dispersion"
+    ],
+    "bridgePrompt": "How might an observation distinguish sorting existing spectral components from creating new ones?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What did Newton report about homogeneous light in the experiments described here?",
+      "options": [
+        "Its colour changed by a small amount proportional to the angle of refraction.",
+        "Its colour changed when combined light was refracted but previously separated light could not be tested.",
+        "Its colour remained unchanged through ordinary refraction."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-010",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "A lens can have different colour foci",
+    "insight": "Newton calculates that rays of different refrangibility meet at different distances from a lens. In an ordinary dispersive positive lens, more strongly refracted spectral components can focus nearer the lens. The numerical estimates belong to Newton's specified conditions; the general phenomenon is what modern optics calls longitudinal chromatic aberration.",
+    "takeaway": "Check whether differently coloured components of light share a focal plane before judging the sharpness of an optical design.",
+    "sourceQuote": "Now by what has been said, it's certain that the Rays which differ in Refrangibility do not converge to the same Focus; but if they flow from a lucid Point, as far from the Lens on one side as their Foci are on the other, the Focus of the most refrangible Rays shall be nearer to the Lens than that of the least refrangible, by above the fourteenth Part of the whole distance; and if they flow from a lucid Point, so very remote from the Lens, that before their Incidence they may be accounted parallel, the Focus of the most refrangible Rays shall be nearer to the Lens than the Focus of the least refrangible, by about the 27th or 28th Part of their whole distance from it.",
+    "sourceCitation": "Opticks, Book I, part I, proposition VII, theorem VI, p. 94, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_94",
+    "deepDive": "In considering the optical consequences of dispersion, Newton distinguishes the foci of rays that have different refrangibilities. A lens with ordinary dispersion bends different spectral components by different amounts, so rays originating from the same object point need not converge in the same plane. For a converging lens, the more strongly refracted rays can focus closer to the lens than the less strongly refracted ones. Newton gives quantitative estimates for particular arrangements distinguished by the location of the initial luminous point. Those numerical proportions should not be assumed to apply to every material, wavelength combination, or optical system. Modern optical design can combine elements with different dispersive properties and employ other techniques to reduce chromatic aberration. The point of the passage is that an optical instrument intended to produce a sharp image must contend with the properties of the different component wavelengths, not merely establish that rays of one particular kind of light converge. A single nominal focal distance may therefore fail to characterize the full performance of a lens under illumination of mixed spectral composition.",
+    "keywords": [
+      "chromatic aberration",
+      "lenses",
+      "focus",
+      "dispersion",
+      "wavelengths"
+    ],
+    "bridgePrompt": "What effect could differently positioned colour foci have on the sharpness of an image formed using a simple lens?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Newton establish about the foci of a particular simple lens with dispersive light?",
+      "options": [
+        "Rays of different refrangibilities can converge at different distances from the lens.",
+        "The foci coincide, although some spectral components travel faster through the lens.",
+        "The foci differ only if the spectral components originate at different object points."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-011",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Spectral colours differ in apparent brightness",
+    "insight": "Newton observes that yellow and orange appeared particularly luminous in his prismatically separated light. His findings lead him to weigh colours differently when choosing a useful focus for an instrument. Perceived brightness is not an invariant property of a colour name alone: it also depends on the spectrum and viewing conditions.",
+    "takeaway": "Account for perceived brightness as well as spectral composition when comparing coloured regions of an optical image.",
+    "sourceQuote": "But it's farther to be noted, that the most luminous of the Prismatick Colours are the yellow and orange. These affect the Senses more strongly than all the rest together, and next to these in strength are the red and green.",
+    "sourceCitation": "Opticks, Book I, part I, proposition VII, theorem VI, p. 97, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_97",
+    "deepDive": "In his discussion of chromatic aberration, Newton considers which focus is likely to yield the most useful visible image when different spectral components converge at different distances. He reports that the yellow and orange regions of his prismatic spectrum affect the senses strongly compared with the other regions. This gives him a reason to consider the visible contribution of the different colours rather than assuming that each contributes equally to a viewer's perception of image detail. The report concerns his experimental illumination and observations, not a universal ranking applicable to every light source or every viewing condition. Modern accounts of luminous efficiency distinguish radiant power from the strength of the visual response: under typical bright-light conditions the standard human response peaks in the yellow-green portion of the spectrum, and it changes under low illumination. The source's distribution of power across wavelengths also affects the apparent brightness of the separated colours. Newton's reasoning highlights why an optical image intended for human viewing involves both the physical properties of the system and the sensitivity of the observer.",
+    "keywords": [
+      "brightness",
+      "spectra",
+      "luminance",
+      "image quality",
+      "focus"
+    ],
+    "bridgePrompt": "How can the observer's sensitivity to different wavelengths affect which optical imperfections are most noticeable?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does Newton consider the luminosity of spectral colours in his discussion of focus?",
+      "options": [
+        "The brightness of each spectral region directly determines its angle of refraction.",
+        "Some spectral regions contribute more strongly to visible brightness in his observations than others.",
+        "Every spectral component contributes equally once its focal distance has been measured."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-012",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Small mirror flaws blur the picture",
+    "insight": "Newton describes an intended reflecting telescope whose glass seemed adequately worked until its reflecting surface revealed numerous irregularities. Objects appeared indistinct through the resulting instrument. The difficulty lay not in the nominal design alone but in the exactness with which the surface implementing the optical design could be manufactured.",
+    "takeaway": "Include achievable surface precision when evaluating whether an optical design will deliver the expected image quality.",
+    "sourceQuote": "And by reason of these Inequalities, Objects appeared indistinct in this Instrument.",
+    "sourceCitation": "Opticks, Book I, part I, proposition VII, theorem VI, p. 106, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_106",
+    "deepDive": "Newton recounts a difficulty encountered in trying to produce one of his reflecting telescopes. According to the passage surrounding the quotation, the crafted glass initially appeared to meet the ordinary standard of telescope objective glasses. Yet once its reflection was examined, numerous inequalities in the surface became evident, and objects observed through the instrument lacked distinctness. Newton gives particular attention to the sensitivity of reflected rays to such irregularities. This illustrates a distinction between an ideal optical design and the actual shape and quality of a component made according to that design. A reflecting surface redirects light in accordance with its local orientation, so deviations from the intended shape may compromise image formation even when the overall component appears well finished. The account concerns historical instrument manufacture; it is not advice about Newton's period-specific reflecting materials or processes, some of which involved hazardous substances. In modern optical engineering, measurements of surface quality and tolerances help evaluate whether manufactured components will support the intended optical performance.",
+    "keywords": [
+      "mirrors",
+      "telescopes",
+      "surface quality",
+      "precision",
+      "manufacturing"
+    ],
+    "bridgePrompt": "How could a measurement of surface precision reveal limitations of a component that looks adequate on ordinary inspection?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Newton identify as the cause of the indistinct appearance of objects in this reflecting instrument?",
+      "options": [
+        "The nominal focal distance of the instrument being too long for its designed magnification.",
+        "A change in its colour focus that arose from the absence of a sufficiently bright spectral component.",
+        "Surface irregularities that became apparent when the glass was used in reflection."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-013",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "The same orange can hide different spectra",
+    "insight": "Newton compares a spectral orange with a mixture of red and yellow that can appear orange to the observer. Although the colours resemble one another visually, a prism can reveal the different refrangibilities within the mixture. The apparent colour of light alone therefore does not uniquely determine its spectral composition.",
+    "takeaway": "Do not infer a light's exact spectral composition solely from the name of the colour it appears to have.",
+    "sourceQuote": "For a Mixture of homogeneal red and yellow compounds an Orange, like in appearance of Colour to that orange which in the series of unmixed prismatick Colours lies between them; but the Light of one orange is homogeneal as to Refrangibility, and that of the other is heterogeneal, and the Colour of the one, if viewed through a Prism, remains unchanged, that of the other is changed and resolved into its component Colours red and yellow.",
+    "sourceCitation": "Opticks, Book I, part II, proposition IV, theorem III, pp. 132–133, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_132",
+    "deepDive": "Newton illustrates a difference between the appearance of colours and their composition by considering two kinds of orange light. One is a simple homogeneous spectral orange in his terminology. Another is produced by combining a red and a yellow component. The combined light may have a similar orange appearance, but refraction through a prism can separate it back into the original component colours. The same procedure does not similarly divide the homogeneous orange into red and yellow. The comparison shows how a visual likeness can occur even when the optical composition of the light differs. Modern colour science recognizes that different spectral distributions can produce matching perceived colours for a particular observer under particular conditions, a phenomenon called metamerism. Newton's specific example should not be read as guaranteeing that every mixture of red and yellow reproduces every possible spectral orange exactly. Its significance is the distinction between perceived colour and the physical spectrum required to produce it. A spectrally selective measuring instrument can detect distinctions not necessarily apparent from the colour sensation alone.",
+    "keywords": [
+      "colour",
+      "spectra",
+      "metamerism",
+      "prisms",
+      "perception"
+    ],
+    "bridgePrompt": "Why might two patches of light that look alike behave differently when their component wavelengths are measured?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What difference between two apparently orange lights does Newton emphasize?",
+      "options": [
+        "One can have a single spectral component while the other contains separable red and yellow components.",
+        "They must consist of identical spectral components if their appearance is alike.",
+        "The homogeneous orange separates into red and yellow while the mixture remains unchanged."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-014",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Rapid colour changes can seem blended",
+    "insight": "Newton describes how successive colour impressions that cannot be perceived individually may combine into a single sensation. In the case he investigates, the resulting impression is white. This is a phenomenon of temporal visual integration, dependent on the sequence's components and their relative strengths, rather than a guarantee that any fast colour changes produce white.",
+    "takeaway": "Distinguish a rapidly changing series of stimuli from the single appearance that an observer may perceive.",
+    "sourceQuote": "But if the Impressions follow one another so quickly, that they cannot be severally perceived, there ariseth out of them all one common Sensation, which is neither of this Colour alone nor of that alone, but hath it self indifferently to 'em all, and this is a Sensation of Whiteness.",
+    "sourceCitation": "Opticks, Book I, part II, proposition V, theorem IV, p. 141, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_141",
+    "deepDive": "In considering the composition of white light, Newton investigates the effect of colour impressions following one another rapidly. His explanation emphasizes that if the intervals are short enough for the individual changes not to be distinguished, the observer can experience a combined sensation. Under the conditions he describes, that combined sensation is one of whiteness. The result is not the same physical configuration as a single unmixed ray whose colour is inherently white. White appearance can arise from a suitable combination of spectral contributions, and the temporal response of the visual system affects whether those contributions are perceived separately or together. The rate of succession and the relative strengths of the different colours matter: an arbitrary selection of colours at an arbitrary rate need not give a white appearance. Modern displays provide familiar contexts in which temporal integration and visual sensitivity are important, although their engineering differs from Newton's arrangements. The passage establishes a distinction between the varying stimulus and the appearance of that stimulus when individual changes cannot be resolved.",
+    "keywords": [
+      "colour",
+      "temporal integration",
+      "perception",
+      "white light",
+      "display"
+    ],
+    "bridgePrompt": "How can the rate at which visual stimuli change affect whether their differences remain apparent?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What condition does Newton identify for successive colour impressions to produce one common sensation?",
+      "options": [
+        "They remain individually distinguishable but are physically combined into a single wavelength.",
+        "They follow so quickly that the observer cannot resolve them separately.",
+        "They have equal refrangibility even though their individual appearances remain separately visible."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-015",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Illumination changed which sample looked white",
+    "insight": "Newton reports that a grey mixture of coloured powders under strong illumination appeared as white as white paper receiving less light. He asked a visitor, without identifying the samples, to compare their appearances. The visitor could not distinguish their whiteness, illustrating the importance of viewing conditions in apparent colour.",
+    "takeaway": "Compare sample appearances under equivalent illumination when the aim is to learn whether their reflectance differs.",
+    "sourceQuote": "And after he had at that distance viewed them well, he answer'd, that they were both good Whites, and that he could not say which was best, nor wherein their Colours differed.",
+    "sourceCitation": "Opticks, Book I, part II, proposition V, theorem IV, experiment 15, p. 153, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_153",
+    "deepDive": "In his fifteenth experiment on the composition of colours, Newton distinguishes the relatively dull appearance of some mixtures from their appearance under stronger illumination. His account describes a comparison between a powder mixture and white paper. Rather than judging their material properties from the initial difference in visible brightness, he changed the relative illumination and asked a visitor who had not been told which substance was which to judge the appearances. The visitor's answer concerned the two samples under those particular conditions. Matching perceived whiteness does not establish that the samples have identical spectral reflectance or that they would look alike under all arrangements. The observation instead shows how different combinations of surface properties and illumination can give similar visual appearances. Newton's historical materials should not be used as experimental advice. His comparison is significant for anyone reading an optical report about object colour: a statement that two surfaces look equally white is not, without further specification, a statement about what the same two surfaces would reflect under a common standardized light source.",
+    "keywords": [
+      "whiteness",
+      "illumination",
+      "brightness",
+      "appearance",
+      "comparison"
+    ],
+    "bridgePrompt": "Why could two materials that differ in their reflected brightness under one arrangement become visually similar under another?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What did the visitor report after viewing Newton's two differently illuminated samples?",
+      "options": [
+        "Both had similar brightness, but the visitor easily identified the powder as noticeably coloured.",
+        "The brighter paper still looked clearly whiter regardless of the changed illumination.",
+        "Both appeared convincingly white, without an evident difference in their colour."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-016",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "A useful colour rule can be approximate",
+    "insight": "Newton gives a rule for estimating the colour resulting from a mixture, while explicitly acknowledging that it is not mathematically exact. He judges its accuracy adequate for the practical purpose he has in mind. The claim concerns a bounded approximation in his colour model, not a proof of an exact universal law.",
+    "takeaway": "Match the expected accuracy of a colour-mixing model to the demands of the task for which it is used.",
+    "sourceQuote": "This Rule I conceive accurate enough for practice, though not mathematically accurate; and the truth of it may be sufficiently proved to Sense, by stopping any of the Colours at the Lens in the tenth Experiment of this Book.",
+    "sourceCitation": "Opticks, Book I, part II, proposition VI, problem II, p. 158, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_158",
+    "deepDive": "Newton presents a method of estimating the resulting colour of mixtures of different spectral components. He organizes the colours and their relative quantities through a diagram and describes how their combined appearance may be estimated. In judging the rule, he distinguishes adequacy for practice from mathematical exactness. His proposed test concerns the appearance produced by the remaining colours in arrangements discussed elsewhere in the book. Modern colour science uses more extensively quantified information about light spectra and visual responses; Newton's arrangement is not an exact equivalent of later standard colorimetric methods. His historical color-mixing rule should therefore not be given a level of reliability exceeding the qualification he makes. The question of appropriate precision in this passage is tightly connected with the optical task: a representation may be useful for estimating the appearance of mixtures without providing an exact mathematical description of the observer's response. The adequacy of the approximation depends both on the conditions in which it is used and on what the estimate is required to accomplish.",
+    "keywords": [
+      "colour",
+      "approximation",
+      "colour mixing",
+      "models",
+      "precision"
+    ],
+    "bridgePrompt": "When would a colour approximation be sufficient for a task, and when would a more precise measurement be important?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How does Newton characterize his rule for estimating colour mixtures?",
+      "options": [
+        "An approximation he considers sufficiently accurate for practical use.",
+        "An exact mathematical prediction with no need for subsequent observational comparison.",
+        "A rough diagram intended only for illustration and not sufficiently accurate for practice."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-017",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "The second rainbow reverses its colours",
+    "insight": "Newton explains the brighter primary rainbow using one internal reflection of light within water drops and the fainter secondary rainbow using two. The different optical paths also reverse the order of the colours. This connects observable features of the two arcs to the geometry and changing intensity of their respective paths.",
+    "takeaway": "Look at the order of colours and relative brightness when comparing primary and secondary rainbow images.",
+    "sourceQuote": "Thus shall there be made two Bows of Colours, an interior and stronger, by one Reflexion in the Drops, and an exterior and fainter by two; for the Light becomes fainter by every Reflexion. And their Colours shall lie in a contrary Order to one another, the red of both Bows bordering upon the Space GF, which is between the Bows.",
+    "sourceCitation": "Opticks, Book I, part II, proposition IX, problem IV, pp. 174–175, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_174",
+    "deepDive": "Newton treats two familiar atmospheric optical effects as the results of different routes taken by light through water drops. The stronger inner bow results from a path including one internal reflection, whereas the fainter outer bow is associated with two internal reflections. The relationship between the path, the refraction at the surfaces of the drop, and the directions in which different spectral components emerge determines the arrangement of the colours as seen by an observer. The order of colours is reversed in the secondary bow. The additional reflection and the distribution of emerging light also help explain why it usually appears fainter. Real rainbows vary in visibility with the illumination and the distribution of drops, and finer details can involve wave-optical effects beyond the idealized ray description. Newton's account nevertheless connects the conspicuous differences between the two bows to the different histories of light traversing their drops. The relationship is more specific than the broad assertion that rainbows are caused by refraction: it explains why one atmospheric configuration can produce two differently ordered arcs.",
+    "keywords": [
+      "rainbows",
+      "droplets",
+      "reflection",
+      "refraction",
+      "dispersion"
+    ],
+    "bridgePrompt": "How might the order of the colours help distinguish two rainbows produced by different paths through water droplets?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "How does Newton explain the differing colour order of the two rainbows?",
+      "options": [
+        "Both follow paths containing one internal reflection, but the outer bow has fewer spectral colours.",
+        "Their paths contain different numbers of internal reflections within the drops.",
+        "The brighter bow results from two reflections, reversing the inner colours relative to the fainter bow."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-018",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "A body's colour depends on reflected light",
+    "insight": "Newton explains the colour of an ordinary body through its tendency to reflect certain kinds of light in greater proportion than others. Its appearance is thus related to the spectral composition of the reflected light, rather than being an isolated property perceptible independently of illumination. His proposition describes chiefly non-luminous reflecting bodies.",
+    "takeaway": "Take account of the illumination when assessing the colour of a reflecting object.",
+    "sourceQuote": "Every Body reflects the Rays of its own Colour more copiously than the rest, and from their excess and predominance in the reflected Light has its Colour.",
+    "sourceCitation": "Opticks, Book I, part II, proposition X, problem V, p. 179, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_179",
+    "deepDive": "Newton treats the colours of bodies as connected with how their surfaces return different components of incident light. In this account, the predominant colour is associated with those rays that are reflected more copiously than the rest. The statement refers to a reflecting body in suitable illumination. If the light falling on it lacks wavelengths that the body normally reflects effectively, its perceived appearance can differ from its appearance under broader-spectrum illumination. The relationship between spectral reflectance and the spectrum of the available illumination therefore matters. Modern optics also distinguishes a number of processes that may produce or modify visible colour, including emission, fluorescence, scattering, and interference. Newton's single proposition about the predominance of reflected rays is not a complete explanation of every possible coloured material or of every visual sensation. Its importance within his argument is the connection it makes between the selective reflection of light and ordinary object colour. It shifts attention from the body's name or assumed intrinsic appearance to the light that actually reaches an observer from the body.",
+    "keywords": [
+      "reflectance",
+      "colour",
+      "illumination",
+      "spectra",
+      "materials"
+    ],
+    "bridgePrompt": "Why can the same reflecting object have different appearances under light sources with different spectra?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Newton identify as the basis of the colour of an ordinary reflecting body?",
+      "options": [
+        "The body's ability to convert all incident wavelengths into one new wavelength.",
+        "The body's total reflectivity independently of the spectral properties of incident light.",
+        "The predominance of particular components in the light reflected from it."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-019",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Colour spots reveal uneven bubble films",
+    "insight": "Newton observed coloured spots moving along the sides of soap bubbles, connecting them with irregularities as the liquid subsided. The appearance of a thin film can change with its varying thickness. Modern accounts of the colours emphasize interference of light reflected from the film's boundaries rather than a changing dye within the liquid.",
+    "takeaway": "Read changing colour patches on a thin film as possible evidence of changes in the film rather than added pigments.",
+    "sourceQuote": "Besides the aforesaid colour'd Rings there would often appear small Spots of Colours, ascending and descending up and down the sides of the Bubble, by reason of some Inequalities in the subsiding of the Water.",
+    "sourceCitation": "Opticks, Book II, part I, observation 17, p. 215, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_215",
+    "deepDive": "Newton's seventeenth observation concerns the colours displayed by thin films of water forming bubbles. Besides the rings described elsewhere in the observation, he reports coloured spots appearing at different positions and moving along the bubble's sides. He attributes their appearance to inequalities in the descending water. As a thin liquid film varies in thickness, the relationship between light reflected from its two boundaries changes. Modern wave optics explains such colours through interference: the reflected light can reinforce some wavelengths and reduce others depending on their relative phase, which in turn depends on the properties and thickness of the film and the viewing arrangement. Thus a change in the film's form can change the colour seen without a corresponding change in the dye content or chemical composition of the liquid. Newton's observation predates the later wave-optical explanation and should not be conflated with a full account of that theory. It establishes a notable connection between the dynamics of a thin film and the changing patterns visible on it.",
+    "keywords": [
+      "thin films",
+      "bubbles",
+      "interference",
+      "thickness",
+      "colour"
+    ],
+    "bridgePrompt": "What features of a changing film might help explain alterations in the pattern of its reflected colours?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "To what does Newton attribute the moving coloured spots on the bubble?",
+      "options": [
+        "Uneven distribution and movement of the water forming its thin film.",
+        "An uneven concentration of newly generated spectral dyes in the water.",
+        "Changes in the external object's colour that are independent of the film's thickness."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-020",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "A prism revealed hidden optical rings",
+    "insight": "Newton reports that the same arrangement of two lenses could look uniformly white to unaided vision and yet reveal numerous rings through a prism. The prism altered the spatial separation of the spectral contributions to the pattern. This exposed structure obscured in the unaided appearance, without constructing physically new boundaries in the glass.",
+    "takeaway": "Consider whether overlapping spectral patterns may hide spatial structure in an otherwise uniform-looking optical image.",
+    "sourceQuote": "I have sometimes so lay'd one Object-glass upon the other, that to the naked Eye they have all over seem'd uniformly white, without the least Appearance of any of the colour'd Rings; and yet by viewing them through a Prism, great Multitudes of those Rings have discover'd themselves.",
+    "sourceCitation": "Opticks, Book II, part I, observation 24, p. 224, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_224",
+    "deepDive": "In his twenty-fourth observation of thin transparent bodies, Newton considers the way a prism affects the visibility of the rings seen when two object glasses are arranged together. He observes that in some configurations he could see no coloured rings unaided, but through a prism numerous rings became distinguishable. The surrounding discussion indicates that the improvement in visibility was not equivalent over every part of the pattern. Some portions became distinct while others were confused. Modern descriptions of thin-film interference recognize that the overlapping contributions of different wavelengths can affect the contrast and apparent visibility of fringes. Changing how those contributions are spatially directed can consequently alter which portions of a pattern stand out. Newton's historical observations do not imply that any uniform-looking illuminated surface conceals the same kind of rings. They concern a particular optical arrangement that already supports the formation of interference patterns. Their importance lies in the specific difference between the optical pattern produced by the object and the extent to which its details are available to direct observation.",
+    "keywords": [
+      "optical rings",
+      "prisms",
+      "fringes",
+      "visibility",
+      "spectra"
+    ],
+    "bridgePrompt": "How might spectral contributions conceal a pattern in an unaided view even when an optical arrangement capable of separating them reveals it?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What change did Newton report when examining the uniformly white-looking arrangement of lenses through a prism?",
+      "options": [
+        "The visible rings merged into uniform white because the prism removed the original pattern.",
+        "Numerous previously indistinct rings became visible through the changed optical view.",
+        "Only the brightness of the uniform appearance changed, with no spatial structure becoming evident."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-021",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Internal boundaries can make materials opaque",
+    "insight": "Newton links opacity in some materials to the numerous discontinuities encountered by light as it travels through them. Changing the optical contrast between their parts can change the amount of scattered light and thereby the transparency. His suggestion that discontinuities principally explain opacity needs qualification: absorption can also be central.",
+    "takeaway": "Distinguish opacity caused by light scattering at internal boundaries from opacity caused by absorption.",
+    "sourceQuote": "But farther, that this discontinuity of parts is the principal Cause of the opacity of Bodies, will appear by considering, that opake Substances become transparent by filling their Pores with any Substance of equal or almost equal density with their parts.",
+    "sourceCitation": "Opticks, Book II, part III, proposition III, p. 249, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_249",
+    "deepDive": "Newton investigates the relation between the internal arrangement of materials and their ability to transmit light. In this passage he argues that some opaque substances become more transparent if the spaces within them are occupied by a material whose optical properties more nearly match those of the other parts. His description concerns the many boundaries within a material which can redirect the incident light, rather than only the outer surface. Modern optics explains analogous effects through the scattering of light at regions with differing refractive indices. Reducing the optical contrast across those regions can reduce scattering in particular materials. The relevant comparison is not simply between their mass densities, despite Newton's historical use of the word density. His claim that discontinuity is the principal cause of opacity also requires qualification, because substantial absorption can make a material opaque even when scattering is not dominant. The passage nevertheless recognizes that the arrangement of internal components can strongly affect the transmission of light through an object. This is a material property distinct from the composition of its outermost surface alone.",
+    "keywords": [
+      "opacity",
+      "transparency",
+      "scattering",
+      "refractive index",
+      "materials"
+    ],
+    "bridgePrompt": "How could two objects made from similar materials differ in transparency because of their internal structure?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Newton propose as an important source of opacity in this passage?",
+      "options": [
+        "A surface's selective absorption regardless of the arrangement of internal parts.",
+        "The sheer thickness of all bodies, irrespective of how their internal regions differ.",
+        "Optical discontinuities among the parts through which the light travels."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-022",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Peacock feathers change colour with angle",
+    "insight": "Newton notes that the colours on a single region of a peacock feather change with viewing position, comparing them with the changing colours of thin transparent bodies. He attributes the effect to the tiny feather structures. Modern accounts identify particular nanoscale structures producing interference and other optical effects rather than a simple thin-plate mechanism alone.",
+    "takeaway": "Look for angle-dependent appearance as a clue that a colour may depend on structure as well as pigment.",
+    "sourceQuote": "The finely colour'd Feathers of some Birds, and particularly those of Peacocks Tails, do, in the very same part of the Feather, appear of several Colours in several Positions of the Eye, after the very same manner that thin Plates were found to do in the 7th and 19th Observations, and therefore their Colours arise from the thinness of the transparent parts of the Feathers; that is, from the slenderness of the very fine Hairs, or Capillamenta, which grow out of the sides of the grosser lateral Branches or Fibres of those Feathers.",
+    "sourceCitation": "Opticks, Book II, part III, proposition V, p. 252, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_252",
+    "deepDive": "Newton compares the brilliant, changeable colours of certain feathers with those observed in his investigation of thin transparent bodies. He singles out peacock tail feathers because the same part can show different colours from different viewing positions. This fact suggests to him that the relevant feature is the fine physical structure of the feather, rather than a single colour belonging permanently to each visible region. Modern research into structural colour explains how organized nanoscale structures in feathers and other natural materials can interact with light to give selective reflection that changes with angle. The precise structures and mechanisms need not be identical to those of a simple transparent film, and Newton's account in terms of the slenderness of fine hairs does not supply their modern microscopic description. His observational comparison nevertheless identifies a significant clue to the origin of a colour: its dependence on the geometry of illumination and observation. Structural colour can also coexist with pigment, so angle dependence is evidence to investigate rather than an exhaustive classification of a natural specimen.",
+    "keywords": [
+      "feathers",
+      "iridescence",
+      "structural colour",
+      "interference",
+      "angles"
+    ],
+    "bridgePrompt": "What might a change in the apparent colour of the same feather region at different angles reveal about its optical structure?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "Why does Newton compare peacock feathers with thin transparent bodies?",
+      "options": [
+        "The same region can change its apparent colour when the viewing position changes.",
+        "The feather pigments absorb every colour other than a single fixed wavelength.",
+        "Both display an identical colour regardless of the position from which they are viewed."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-023",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Could microscopes reveal the source of colour?",
+    "insight": "Newton anticipates that improved microscopes might reveal the small structures of bodies on which their colours depend. His statement is deliberately conditional, expressing a possibility rather than claiming that those structures had already been conclusively identified. The passage concerns the future relationship between microscopic observation and the explanation of colour.",
+    "takeaway": "Compare an instrument's resolving capability with the scale of the structures that a proposed colour explanation requires.",
+    "sourceQuote": "In these Descriptions I have been the more particular, because it is not impossible but that Microscopes may at length be improved to the discovery of the Particles of Bodies on which their Colours depend, if they are not already in some measure arrived to that degree of perfection.",
+    "sourceCitation": "Opticks, Book II, part III, proposition VII, p. 261, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_261",
+    "deepDive": "In considering the microscopic structure of different materials, Newton makes a point of describing their appearance and then discusses what further improvement of microscopes might reveal. He expresses the possibility that the particles underlying colours could eventually be accessible to observation, while allowing that microscopes might already have made some progress toward that capability. The claim is not an observational report of all such structures being resolved in his instruments. It illustrates the relation between an explanation in terms of a material's microscopic parts and the technological means available for examining those parts. Modern investigations of the origin of colour use a range of tools, including microscopy and measurements of material structure and spectral response. Some relevant features are smaller than ordinary visible-light microscopes can resolve individually, so improved investigation may depend on different methods, not just stronger magnification. Newton's comment should thus be understood as a historical expectation rather than a precise prediction of later instrumental technologies. It brings the limits of observation into his discussion of how the colours of bodies can be explained.",
+    "keywords": [
+      "microscopy",
+      "resolution",
+      "materials",
+      "colour",
+      "microstructure"
+    ],
+    "bridgePrompt": "How can the scale of a hypothesized structure influence the kind of instrument required to investigate it?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What possibility does Newton raise regarding improved microscopes?",
+      "options": [
+        "They had already confirmed the precise structures producing all known material colours.",
+        "They might reveal microscopic constituents or structures relevant to the colours of bodies.",
+        "They might make the optical study of a material unnecessary by identifying its colour from shape alone."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-024",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Glass reflects differently next to water",
+    "insight": "Newton compares reflection when light crosses boundaries involving glass, air, and water. A glass-air boundary can reflect considerably more light than a glass-water boundary. The observation challenges an explanation based solely on one material's reflecting parts and points toward the optical properties of both materials that meet at the interface.",
+    "takeaway": "Describe the two materials at an interface when comparing how much light different glass surfaces reflect.",
+    "sourceQuote": "First, That in the passage of Light out of Glass into Air there is a Reflexion as strong as in its passage out of Air into Glass, or rather a little stronger, and by many degrees stronger than in its passage out of Glass into Water.",
+    "sourceCitation": "Opticks, Book II, part III, proposition VIII, p. 262, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_262",
+    "deepDive": "Newton compares the strength of reflection at interfaces joining different transparent materials. He discusses light passing between glass and air in either direction and compares that with light passing between glass and water. His observation is important to the argument that the amount of reflection cannot be determined simply by identifying the glass itself. The neighboring material also plays a part. In modern terms, reflection depends on the optical contrast between the media, as well as on such conditions as the angle of incidence, polarization, and the wavelength of the light. The refractive indices of ordinary glass and water tend to be closer to one another than those of glass and air, which helps explain the difference under comparable viewing arrangements. Exact reflectance values cannot be inferred without specifying the relevant conditions, and Newton's comparison between opposing directions is a historical observation rather than a universal quantitative statement. What matters in this passage is the optical role of the interface: the same solid surface can interact differently with light according to the material bordering it.",
+    "keywords": [
+      "interfaces",
+      "reflection",
+      "glass",
+      "water",
+      "refractive index"
+    ],
+    "bridgePrompt": "Why might specifying only that a surface is glass be insufficient to determine its reflectance?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What is illustrated by Newton's comparison of glass-air and glass-water reflection?",
+      "options": [
+        "Reflection depends on the glass alone; the adjoining medium changes transmission but not reflection.",
+        "The glass-air boundary reflects less because air contains less material than water.",
+        "The optical properties of the adjoining medium affect the reflection at a glass boundary."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-025",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Newton proposed repeating states of light",
+    "insight": "To account for repeated patterns of reflection and transmission in thin bodies, Newton proposes that a ray enters a periodically returning state after crossing a refracting surface. These hypothesized fits of easy transmission and reflection belong to his historical theory. Modern wave optics explains the underlying patterns without accepting those states as Newton conceived them.",
+    "takeaway": "Identify Newton's proposed periodic state as an explanation of the observations, not the observed pattern itself.",
+    "sourceQuote": "Every Ray of Light in its passage through any refracting Surface is put into a certain transient Constitution or State, which in the progress of the Ray returns at equal Intervals, and disposes the Ray at every return to be easily transmitted through the next refracting Surface, and between the returns to be easily reflected by it.",
+    "sourceCitation": "Opticks, Book II, part III, proposition XII, p. 278, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_278",
+    "deepDive": "Newton's twelfth proposition offers an explanatory picture for the periodic effects he observed in thin transparent bodies. He suggests that a ray assumes a condition at a refracting boundary that recurs at equal intervals during its subsequent travel. Depending on whether the ray arrives at another boundary during one of these recurring conditions or between them, the proposed state makes transmission or reflection easier. This is the theory usually described using Newton's phrase fits of easy reflection and easy transmission. The observations of alternating bright and dark rings or alternating reflection and transmission can be studied independently of his account of their physical cause. Modern wave optics explains such regularities in terms of interference of light contributions with different optical paths and phases, not through the specific transient constitutions Newton proposes. The passage is particularly informative about the historical development of optics because the patterned observations remain important while the theoretical entity introduced to account for them has been replaced. Newton's hypothesis should therefore not be taught as an established property of individual rays.",
+    "keywords": [
+      "optics",
+      "interference",
+      "hypotheses",
+      "periodicity",
+      "reflection"
+    ],
+    "bridgePrompt": "How can the measured periodicity of an optical pattern remain meaningful even when the proposed mechanism accounting for it is replaced?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What theory does Newton propose in this passage?",
+      "options": [
+        "A periodically returning state of a ray favouring alternating transmission and reflection.",
+        "A permanent change in a ray after refraction that prevents any subsequent reflection.",
+        "A material-specific refractive index that fixes the same intensity of reflection at every film thickness."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-026",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Even polished surfaces scatter some light",
+    "insight": "Newton observed that a polished glass or mirror could send a faint portion of incident light in irregular directions as well as the expected directions of refraction and reflection. That scattered light explains why the surface itself could be visible outside the direction of its principal reflection in his historical observations.",
+    "takeaway": "Account for stray scattered light as well as the main designed route of light through an optical system.",
+    "sourceQuote": "There is no Glass or Speculum how well soever polished, but, besides the Light which it refracts or reflects regularly, scatters every way irregularly a faint Light, by means of which the polish'd Surface, when illuminated in a dark room by a beam of the Sun's Light, may be easily seen in all positions of the Eye.",
+    "sourceCitation": "Opticks, Book II, part IV, observations on thick plates, p. 289, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_289",
+    "deepDive": "Newton introduces his observations on thick, polished transparent plates by pointing out a distinction between the regular and irregular directions in which light emerges from a surface. A glass plate or mirror may be made with the intention of refracting or reflecting light according to a well-defined optical arrangement. Newton reports that even apparently highly polished examples send a faint proportion of light in other directions. This scattered light can make the surface apparent to observers who are not located along the direction of its principal reflection. Modern optical systems can exhibit stray scattering because of numerous effects, including microscopic surface irregularities, dust, or inhomogeneities within the material. The precise causes cannot be identified solely from the presence of scattered light. Newton's historical statement should also not be interpreted as a claim about a perfectly ideal mathematical surface. It concerns physical objects he was able to examine. The passage highlights a practical property of real optical surfaces: the designed optical path does not necessarily describe the direction in which all the incident light is distributed.",
+    "keywords": [
+      "scattering",
+      "optical surfaces",
+      "mirrors",
+      "stray light",
+      "polishing"
+    ],
+    "bridgePrompt": "How might faint light traveling outside the intended optical path affect the performance of an imaging instrument?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Newton observe about polished optical surfaces?",
+      "options": [
+        "They redirect all reflected light along the regular path, even when the surface is visible elsewhere.",
+        "They can send a faint scattered portion of the light in addition to the regular beams.",
+        "They produce faint scattered light only when the principal direction of reflection disappears."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-027",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Shadows can have coloured fringes",
+    "insight": "Newton describes coloured bands at the margins of shadows in his investigations of the bending of light near bodies. The observations reveal structure at the boundary between the illuminated and shadowed regions rather than an infinitely sharp division. Modern diffraction theory explains such effects through the wave properties of light.",
+    "takeaway": "Distinguish the geometric outline of a shadow from the finer diffraction structure that can appear around it.",
+    "sourceQuote": "The Shadows of all Bodies (Metals, Stones, Glass, Wood, Horn, Ice, &c.) in this Light were border'd with three Parallel Fringes or Bands of colour'd Light, whereof that which was contiguous to the Shadow was broadest and most luminous, and that which was remotest from it was narrowest, and so faint, as not easily to be visible.",
+    "sourceCitation": "Opticks, Book III, part I, observation 2, p. 320, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_320",
+    "deepDive": "Newton's third book contains observations concerning what he calls inflexions of the rays of light. In the quoted observation, he reports coloured fringes bordering shadows made by a variety of bodies. He also describes variations in the widths and relative brightness of the bands in his arrangement. The observation matters because the elementary geometrical depiction of a shadow treats the boundary between light and darkness as determined by straight paths passing around the obstructing object. In a sufficiently sensitive optical description, however, such a boundary may have a pattern of light and dark fringes. Modern wave optics explains these patterns through diffraction and interference. The exact appearance depends on the wavelength and on the geometry of the illumination, obstacle, and observation. Newton's particular description of three coloured bands is therefore not a universal count that every shadow must display. The source records an effect that could not be fully characterized by the simplest geometrical picture of light. It supplies evidence for the need to examine the structure of the shadow boundary itself under appropriate conditions.",
+    "keywords": [
+      "diffraction",
+      "shadows",
+      "fringes",
+      "interference",
+      "wavelengths"
+    ],
+    "bridgePrompt": "How could the pattern near a shadow's edge reveal limitations of a purely geometric account of its formation?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What does Newton report observing around the shadows in this arrangement?",
+      "options": [
+        "One broad region of colour of uniform brightness extending into the shadow.",
+        "Coloured bands uniformly separated from the shadow by a region of constant illumination.",
+        "Several coloured bands differing in width and visibility."
+      ],
+      "answerIndex": 2
+    }
+  },
+  {
+    "id": "opticks-newton-028",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Two successive crystals can produce four beams",
+    "insight": "Newton observes that light already divided into two components by one birefringent crystal can undergo further division in another appropriately oriented crystal. Each first-stage beam separates again when the optical orientations are suitably different. Modern optics explains this through the alignment of the polarization modes in the two crystals.",
+    "takeaway": "Account for the relative orientations of successive birefringent elements, not solely the properties of each one considered separately.",
+    "sourceQuote": "If the Planes of the perpendicular Refraction of the two Crystals be neither parallel nor perpendicular to one another, but contain an acute Angle: The two beams of Light which emerge out of the first Crystal, will be each of them divided into two more at their Incidence on the second Crystal.",
+    "sourceCitation": "Opticks, Book III, part I, query 26, p. 361, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_361",
+    "deepDive": "Newton's twenty-sixth query extends his consideration of double refraction to the effects of sending the beams emerging from one crystal through another. He distinguishes a case in which the relevant planes of the crystals stand at an acute angle to each other, rather than being parallel or at right angles. In that case he describes the division of each of the two incoming beams into two more. In modern terms, light emerging from the first birefringent crystal has components associated with its optical polarization directions. When the relevant optical directions of the second crystal are differently aligned, each incoming polarized component can have projections onto both of the second crystal's polarization modes. This accounts for further division under the specified conditions. Newton's own explanatory terminology of different sides of rays is historical rather than the modern description of polarization. The observation concerns the combination of two optical elements rather than the simple double image formed by one crystalline material. It highlights how the arrangement of components in a sequence can determine the resulting optical paths.",
+    "keywords": [
+      "polarization",
+      "crystals",
+      "orientation",
+      "birefringence",
+      "optical modes"
+    ],
+    "bridgePrompt": "How could the relative orientations of two crystalline optical components determine the number of resulting beams?",
+    "echoEnabled": true,
+    "quiz": {
+      "question": "What happens in the case Newton specifies with the relevant planes of the two crystals at an acute angle?",
+      "options": [
+        "Each beam emerging from the first crystal splits into two at the second.",
+        "The ordinary beam splits again but the extraordinary beam retains its original direction only.",
+        "The second crystal recombines the two separated beams into a single optical mode."
+      ],
+      "answerIndex": 0
+    }
+  },
+  {
+    "id": "opticks-newton-029",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Did Newton think light consisted of particles?",
+    "insight": "In one of his queries Newton asks whether rays of light might be extremely small bodies emitted from luminous substances. This is a proposed physical explanation rather than an observation proving the claim. Modern photons exhibit properties beyond a simple corpuscular picture, and Newton's proposed particles must not be equated directly with them.",
+    "takeaway": "Read a question introducing a physical hypothesis differently from a proposition reporting an experimental result.",
+    "sourceQuote": "Are not the Rays of Light very small Bodies emitted from shining Substances?",
+    "sourceCitation": "Opticks, Book III, part I, query 29, p. 370, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_370",
+    "deepDive": "Newton's twenty-ninth query proposes a particular way of understanding the nature of the rays whose observed properties have been the subject of much of Opticks. The suggestion that shining bodies emit very small material particles forms part of his attempt to account for several optical phenomena using a corpuscular picture. The query goes on to consider relationships between the suggested bodies and the matter with which they interact. It is important that the quotation is framed as a question exploring a possible explanation, not a direct observation of such particles. Later physical theories demonstrated wave effects and developed quantum descriptions in which light is associated with photons, but modern quantum theory is not equivalent to Newton's classical suggestion of small material bodies traveling along definite trajectories. The historical importance of the passage lies in the way Newton tries to connect experimental optical results to an account of the nature of light. The distinction between the results and the proposed explanatory picture helps readers evaluate what the source established and what remained conjectural.",
+    "keywords": [
+      "light",
+      "corpuscles",
+      "hypotheses",
+      "photons",
+      "optics"
+    ],
+    "bridgePrompt": "How does the status of an experimental observation differ from that of a proposed account of the physical nature of light?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What is Newton doing when he asks whether rays are very small bodies?",
+      "options": [
+        "Introducing the definition of modern photons and demonstrating their quantum behaviour.",
+        "Proposing a possible physical explanation of light rather than reporting its direct demonstration.",
+        "Restricting his earlier experiments to light that has already been observed as material particles."
+      ],
+      "answerIndex": 1
+    }
+  },
+  {
+    "id": "opticks-newton-030",
+    "book": "Opticks",
+    "author": "Isaac Newton",
+    "category": "Science",
+    "headline": "Newton linked colour and sound by analogy",
+    "insight": "Newton asks whether different kinds of light might produce vibrations of different sizes associated with different colour sensations, comparing them to the vibrations that cause different sounds. This was an exploratory hypothesis about the production of sensory impressions. Modern accounts connect the perceived colour of light and the pitch of sound to different physical processes.",
+    "takeaway": "Use the colour-sound analogy to identify a proposed correspondence without assuming that light and sound are physically identical.",
+    "sourceQuote": "Do not several sorts of Rays make Vibrations of several bignesses, which according to their bignesses excite Sensations of several Colours, much after the manner that the Vibrations of the Air, according to their several bignesses excite Sensations of several Sounds?",
+    "sourceCitation": "Opticks, Book III, part I, query 13, p. 345, 4th ed., 1730, Project Gutenberg #33504.",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/33504/pg33504-images.html#Page_345",
+    "deepDive": "In his thirteenth query Newton considers a possible relationship between properties of different rays, vibrations, and sensations of colour. He compares the idea with the role of vibrations of the air in the production of sensations of sound. The comparison offers a way to think about differing perceptual experiences being connected with systematically differing properties of a stimulus. The hypothesis concerning vibrations belongs to Newton's exploration of the physical basis of visual perception and should not be read as a demonstration of the correctness of all the mechanisms he proposed. Modern accounts of optical and acoustic phenomena distinguish electromagnetic waves from mechanical waves in materials such as air. They also recognize that the perceived colours of light cannot always be reduced to the frequency of one wave, since mixtures of wavelengths can give a range of colour sensations. The relation between sound and pitch has its own perceptual complexities. Newton's analogy has a historical role as a suggested correspondence between classes of sensory phenomena, without establishing that the two processes are physically the same.",
+    "keywords": [
+      "colour",
+      "sound",
+      "vibrations",
+      "frequency",
+      "analogy"
+    ],
+    "bridgePrompt": "What useful correspondence might an analogy between sound and colour suggest without implying that their physical mechanisms are identical?",
+    "echoEnabled": false,
+    "quiz": {
+      "question": "What role does sound play in Newton's thirteenth query?",
+      "options": [
+        "It establishes that optical rays and vibrations of air are the same kind of physical disturbance.",
+        "It supplies direct measurements of the vibrations responsible for each distinct colour sensation.",
+        "It provides an analogy for a proposed connection between vibrations and different sensations of colour."
+      ],
+      "answerIndex": 2
+    }
+  }
+]

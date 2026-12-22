@@ -1,0 +1,67 @@
+import type { Routes, Walk } from './routes';
+
+export type Place = { [K in keyof Routes]: { name: K; params: Routes[K] } }[keyof Routes];
+
+const slug = (room: string) => room.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+
+const PLAIN = {
+  plan: 'Plan',
+  collection: 'Collection',
+  reception: 'Reception',
+  topics: 'Topics',
+  desk: 'Desk',
+  guide: 'Guide',
+  visitors: 'Book',
+  about: 'About',
+  closing: 'Closing',
+  quiz: 'Quiz',
+} as const;
+
+/** The part of the web address after #, so the browser's back button and shared links work. */
+export function hashFor(place: { name: string; params?: unknown }): string {
+  const p = (place.params ?? {}) as Record<string, string>;
+  switch (place.name) {
+    case 'Room':
+      return `room-${slug(p.room ?? '')}`;
+    case 'Works':
+      return `works-${slug(p.room ?? '')}`;
+    case 'Ideas':
+      return `ideas-${p.bookId}`;
+    case 'Idea':
+      return `${p.walk === 'book' ? 'idea' : p.walk}-${p.id}`;
+    case 'Listen':
+      return `listen-${p.walk}-${p.id}`;
+    case 'Read':
+      return p.card ? `passage-${p.card}` : `read-${p.bookId}`;
+    case 'Contents':
+      return `contents-${p.bookId}`;
+    case 'Edition':
+      return `edition-${p.bookId}`;
+    case 'Window':
+      return `window-${p.id}`;
+    default:
+      return Object.entries(PLAIN).find(([, name]) => name === place.name)?.[0] ?? '';
+  }
+}
+
+export function placeFor(hash: string, rooms: string[]): Place {
+  const text = hash.replace(/^#/, '');
+  if (text in PLAIN) return { name: PLAIN[text as keyof typeof PLAIN], params: undefined };
+  const cut = text.indexOf('-');
+  const kind = text.slice(0, cut);
+  const rest = text.slice(cut + 1);
+  const room = rooms.find((r) => slug(r) === rest);
+  if (kind === 'room' && room) return { name: 'Room', params: { room } };
+  if (kind === 'works' && room) return { name: 'Works', params: { room } };
+  if (kind === 'ideas') return { name: 'Ideas', params: { bookId: rest } };
+  if (kind === 'idea') return { name: 'Idea', params: { id: rest, walk: 'book' } };
+  if (kind === 'today' || kind === 'kept') return { name: 'Idea', params: { id: rest, walk: kind } };
+  const listen = /^(book|today|kept)-(.+)$/.exec(rest);
+  if (kind === 'listen' && listen) return { name: 'Listen', params: { id: listen[2]!, walk: listen[1] as Walk } };
+  if (kind === 'read') return { name: 'Read', params: { bookId: rest } };
+  if (kind === 'passage') return { name: 'Read', params: { bookId: rest.replace(/-\d+$/, ''), card: rest } };
+  if (kind === 'contents') return { name: 'Contents', params: { bookId: rest } };
+  if (kind === 'edition') return { name: 'Edition', params: { bookId: rest } };
+  if (kind === 'window') return { name: 'Window', params: { id: rest } };
+  return { name: 'Entrance', params: undefined };
+}

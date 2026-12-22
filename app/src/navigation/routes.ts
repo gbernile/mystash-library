@@ -1,0 +1,31 @@
+import { createNavigationContainerRef, useNavigation, type NavigationProp } from '@react-navigation/native';
+
+/** Which list of ideas the reader is walking through. */
+export type Walk = 'book' | 'today' | 'kept';
+
+export type Routes = {
+  Entrance: undefined;
+  Reception: undefined;
+  Topics: undefined;
+  Plan: undefined;
+  Room: { room: string };
+  Works: { room: string };
+  Ideas: { bookId: string };
+  Idea: { id: string; walk: Walk };
+  Listen: { id: string; walk: Walk };
+  /** The book itself: at an idea's passage, at a line, or where the reader left off. */
+  Read: { bookId: string; card?: string; line?: number };
+  Contents: { bookId: string };
+  Edition: { bookId: string };
+  Window: { id: string };
+  Collection: undefined;
+  Desk: undefined;
+  Guide: undefined;
+  Book: undefined;
+  About: undefined;
+  Closing: undefined;
+  Quiz: undefined;
+};
+
+export const navigationRef = createNavigationContainerRef<Routes>();
+export const useNav = () => useNavigation<NavigationProp<Routes>>();

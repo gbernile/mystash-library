@@ -1,0 +1,107 @@
+import { LIBRARY_BASE, LIBRARY_ORIGIN } from '../config';
+import bundledArt from './bundled/art.json';
+import bundledCatalog from './bundled/catalog.json';
+import { builtInDeck, builtInPainting } from './builtIn';
+import { readCached, writeCached } from './deviceCache';
+import { inSections } from './sections';
+import type { ArtManifest, Book, Card, Catalog } from './types';
+
+export type Shelf = { catalog: Catalog; art: ArtManifest };
+
+export const bundledShelf: Shelf = {
+  catalog: bundledCatalog as Catalog,
+  art: bundledArt as unknown as ArtManifest,
+};
+
+const builtInVersions = new Map(bundledShelf.catalog.books.map((b) => [b.id, b.deckVersion]));
+
+/** Always ask whether there is a newer copy, or an old cached one would replace the bundled catalogue. */
+const FRESH: RequestInit = { cache: 'no-cache' };
+
+async function download(url: string, options?: RequestInit): Promise<string> {
+  const response = await fetch(url, options);
+  if (!response.ok) throw new Error(`${response.status} for ${url}`);
+  return response.text();
+}
+
+const isCatalog = (x: Catalog) => Array.isArray(x?.books) && x.books.every((b) => b.id && b.deckUrl && b.category);
+
+function parseShelf(catalogText: string | null, artText: string | null): Shelf | null {
+  try {
+    if (!catalogText || !artText) return null;
+    const catalog = JSON.parse(catalogText) as Catalog;
+    const art = JSON.parse(artText) as ArtManifest;
+    return isCatalog(catalog) && art.works ? { catalog, art } : null;
+  } catch {
+    return null;
+  }
+}
+
+/** The newest copy saved on this device, unless an update of the app brought a newer one. */
+export async function savedShelf(): Promise<Shelf | null> {
+  const [catalog, art] = await Promise.all([readCached('catalog.json'), readCached('art.json')]);
+  const shelf = parseShelf(catalog, art);
+  return shelf && shelf.catalog.updatedAt >= bundledShelf.catalog.updatedAt ? shelf : null;
+}
+
+export async function latestShelf(): Promise<Shelf | null> {
+  const [catalog, art] = await Promise.all([
+    download(`${LIBRARY_BASE}/catalog.json`, FRESH),
+    download(`${LIBRARY_BASE}/art/art.json`, FRESH),
+  ]);
+  const shelf = parseShelf(catalog, art);
+  if (shelf) {
+    writeCached('catalog.json', catalog);
+    writeCached('art.json', art);
+  }
+  return shelf;
+}
+
+export function toBooks({ catalog, art }: Shelf): Book[] {
+  return inSections(catalog).map((book) => ({
+    ...book,
+    shortTitle: (book.title.split(/[:;(]/)[0] ?? book.title).trim(),
+    art: art.works[book.id],
+  }));
+}
+
+function parseDeck(text: string | null): Card[] | null {
+  try {
+    const cards = text ? (JSON.parse(text) as Card[]) : null;
+    const usable = Array.isArray(cards) ? cards.filter((c) => c?.id && c.headline && c.insight) : [];
+    return usable.length ? usable : null;
+  } catch {
+    return null;
+  }
+}
+
+/** The deck the app came with, unless the library has a newer one. `complete` is false when that one can't be fetched yet. */
+export async function loadDeck(book: Book): Promise<{ cards: Card[]; complete: boolean }> {
+  const builtIn = builtInDeck(book.id);
+  if (builtIn && book.deckVersion === builtInVersions.get(book.id)) return { cards: builtIn, complete: true };
+  const path = `decks/${book.id}@${book.deckVersion}.json`;
+  const saved = parseDeck(await readCached(path));
+  if (saved) return { cards: saved, complete: true };
+  try {
+    const text = await download(book.deckUrl.replace(LIBRARY_ORIGIN, LIBRARY_BASE));
+    const cards = parseDeck(text);
+    if (cards) {
+      writeCached(path, text);
+      return { cards, complete: true };
+    }
+  } catch {
+    // Offline: fall through to what the app shipped with.
+  }
+  return { cards: builtIn ?? [], complete: false };
+}
+
+/** `the-prince-014` belongs to `the-prince`. */
+export const bookIdOf = (cardId: string) => cardId.replace(/-\d+$/, '');
+
+const artUrl = (bookId: string, size: 'full' | 'small') => `${LIBRARY_BASE}/art/${bookId}${size === 'small' ? '-s' : ''}.jpg`;
+
+/** Where to load a book's painting from. The small one comes with the phone app, unless the book has since been given another work. */
+export function paintingFor(book: Book, size: 'full' | 'small') {
+  const sameWork = book.art?.objectId === bundledShelf.art.works[book.id]?.objectId;
+  return (size === 'small' && sameWork && builtInPainting(book.id)) || { uri: artUrl(book.id, size) };
+}

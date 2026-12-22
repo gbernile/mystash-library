@@ -1,0 +1,21 @@
+// Refreshes the copy of the library that ships inside the app, so the first launch works offline:
+// the catalogue and the list of paintings. The phone app also packs decks/ and the small paintings itself (src/content/builtIn.ts).
+// First it gives every book in catalog.json the version of its deck, so installed apps know which decks to download again.
+// Run after any change to catalog.json, decks/ or art/: npm run snapshot
+import { createHash } from 'node:crypto';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('../../', import.meta.url));
+const out = fileURLToPath(new URL('../src/content/bundled/', import.meta.url));
+const read = (path) => JSON.parse(readFileSync(root + path, 'utf8'));
+
+const catalog = read('catalog.json');
+for (const book of catalog.books) {
+  book.deckVersion = createHash('sha256').update(readFileSync(`${root}decks/${book.id}.json`)).digest('hex').slice(0, 8);
+}
+writeFileSync(root + 'catalog.json', JSON.stringify(catalog, null, 2) + '\n');
+
+mkdirSync(out, { recursive: true });
+writeFileSync(out + 'catalog.json', JSON.stringify(catalog));
+writeFileSync(out + 'art.json', JSON.stringify(read('art/art.json')));

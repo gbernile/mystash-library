@@ -1,0 +1,97 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+
+import { tokenizer } from './embed.ts';
+import { FEEDS, parseFeed } from './feeds.ts';
+import { candidates, closeness, finalScore, isWelcome, publish, CLOSE_ENOUGH, type IdeaCard } from './pair.ts';
+
+const RSS = `<rss><channel><title>BBC News</title><item>
+  <title><![CDATA[Bakers &amp; makers: it's back]]></title><description><![CDATA[A <b>small</b> revival.]]></description>
+  <link>https://www.bbc.co.uk/news/articles/a?x=1&amp;y=2</link><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item>
+  <item><title>Old</title><link>https://www.bbc.co.uk/old</link><pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate></item>
+  <item><title>Unsafe</title><link>javascript:alert(1)</link><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>`;
+const ATOM = `<feed xml:lang="en"><title>The Conversation</title><link rel="self" href="https://theconversation.com/feed"/><entry>
+  <published>2026-12-21T14:25:52Z</published><updated>2026-12-21T14:25:52Z</updated>
+  <link rel="alternate" type="text/html" href="https://theconversation.com/letters-1"/><title>Why we still write letters</title>
+  <content type="html">&lt;figure&gt;&lt;figcaption&gt;A photo&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Letters &amp;amp; patience.&lt;/p&gt;</content></entry></feed>`;
+
+test('news feeds of both kinds are read, without old stories or unsafe links', () => {
+  const now = Date.parse('2026-12-22T12:00:00Z');
+  assert.deepEqual(parseFeed(RSS, 'BBC News', now), [
+    {
+      id: 'https://www.bbc.co.uk/news/articles/a?x=1&y=2',
+      title: "Bakers & makers: it's back",
+      summary: 'A small revival.',
+      source: 'BBC News',
+      url: 'https://www.bbc.co.uk/news/articles/a?x=1&y=2',
+      date: '2026-12-21T10:00:00.000Z',
+    },
+  ]);
+  const [letter] = parseFeed(ATOM, 'The Conversation', now);
+  assert.equal(letter?.url, 'https://theconversation.com/letters-1');
+  assert.equal(letter?.title, 'Why we still write letters');
+  assert.equal(letter?.summary, 'Letters & patience.');
+  assert.deepEqual(parseFeed('<html>Not a feed</html>', 'x', now), []);
+  assert.ok(FEEDS.every((f) => f.url.startsWith('https://')));
+});
+
+test('a feed that dates its stories the older way is read too', () => {
+  const xml = '<rss><item><title>Small kindnesses</title><link>https://a.test/</link><content:encoded><![CDATA[<p>They add up.</p>]]></content:encoded><dc:date>2026-12-21T16:43:00+00:00\n</dc:date></item></rss>';
+  const [story] = parseFeed(xml, 'Test', now);
+  assert.equal(story?.date, '2026-12-21T16:43:00.000Z');
+  assert.equal(story?.summary, 'They add up.');
+});
+
+test('text is split into the pieces the model knows', () => {
+  const split = tokenizer(['[UNK]', '[CLS]', '[SEP]', 'play', '##ing', 'cafe', ',', "'"]);
+  assert.deepEqual(split("Playing, 'Café' zzz"), [1, 3, 4, 6, 7, 5, 7, 0, 2]);
+});
+
+const now = Date.parse('2026-12-22T12:00:00Z');
+const story = (id: string, date = '2026-12-22T06:00:00.000Z', title = 'A title with enough words') => ({ id, title, summary: 'Secret', source: 'Test', url: `https://${id}.test/`, date });
+const idea = (id: string, echoEnabled: unknown = true): IdeaCard => ({ id, headline: '', insight: '', bridgePrompt: '', keywords: [], echoEnabled });
+const row = (...scores: number[]) => Float32Array.from(scores);
+
+test('only close pairs are published, best first, three at most, without summaries', () => {
+  const stories = ['a', 'b', 'c', 'd', 'e'].map((id) => story(id));
+  const list = publish([idea('x-1'), idea('x-2'), idea('x-3', 'true')], stories, [row(0.5, 0.6, 0.45, 0.44, 0.1), row(0.39, 0, 0, 0, 0), row(0.9, 0, 0, 0, 0)], null, [], now);
+  assert.deepEqual(list.matches, { 'x-1': ['b', 'a', 'c'] });
+  assert.deepEqual(list.stories.map((s) => s.id), ['a', 'b', 'c']);
+  assert.ok(!JSON.stringify(list).includes('Secret'));
+});
+
+test('earlier pairs stay for two weeks, unless their story or idea is no longer welcome', () => {
+  const cards = [idea('x-1')];
+  const first = publish(cards, [story('a')], [row(0.5)], null, [], now);
+  const next = (when: number, never: string[] = [], deck = cards) => publish(deck, [story('b')], [row(0.6)], first, never, when).matches['x-1'];
+  assert.deepEqual(next(now), ['b', 'a']);
+  assert.deepEqual(next(now + 15 * 24 * 60 * 60 * 1000), ['b']);
+  assert.deepEqual(next(now, ['enough']), ['b']);
+  assert.equal(next(now, [], [idea('x-1', false)]), undefined);
+  // Still in the feeds, but judged not close any more
+  assert.deepEqual(publish(cards, [story('a')], [row(0.2)], first, [], now).matches, {});
+});
+
+test('a story that is a little close to everything loses part of its head start', () => {
+  const v = (...x: number[]) => [Float32Array.from(x), Float32Array.from(x)];
+  const [first] = closeness([v(1, 0, 0.5), v(0, 1, 0.5)], [v(0.5, 0, 0), v(0, 0, 1)]);
+  assert.ok(first![0]! > first![1]!);
+});
+
+test('the closest two stories of each idea are judged, closest first', () => {
+  const pairs = candidates([row(0.5, 0.37, 0.41), row(0.2, 0.3, 0.45)]);
+  assert.deepEqual(pairs.map(({ card, story }) => [card, story]), [[0, 0], [1, 2], [0, 2]]);
+});
+
+test('a yes lets a pair in, a no keeps it out, and without a verdict it must be closer', () => {
+  const passes = (closeness: number, verdict?: number) => finalScore(closeness, verdict) >= CLOSE_ENOUGH;
+  assert.ok(passes(0.37, 5));
+  assert.ok(!passes(0.44, -6));
+  assert.ok(passes(0.44) && !passes(0.42));
+});
+
+test('programme pages and sensitive stories are not welcome', () => {
+  assert.equal(isWelcome({ title: 'Tech Now' }), false);
+  assert.equal(isWelcome({ title: 'Why three towns fear the flood' }), false);
+  assert.equal(isWelcome({ title: 'Why three towns share a library' }), true);
+});
