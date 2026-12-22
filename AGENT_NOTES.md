@@ -40,6 +40,186 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 1 batch A #58–77: 20 books, 504 cards`
+
+- **Instruction received:** Genni authorized unattended completion of the remaining Wave 1 approved v3.2 queue, #58–111, in batches A (#58–77), B (#78–97), C (#98–111), overriding the prior wait-for-audit rule; parallel GPT subagents draft separate decks, lead checks source, schema, IDs, tone, near-duplicates and commits each book with unabridged exact-edition source and metadata; one combined handoff per batch, no questions and no Wave 2. First apply the three prior Claude corrections. Do not edit catalog.json, ROADMAP.md, or add source texts for #38–57.
+- **Status:** 20 separately committed books; 504 cards, 19 complete source-text bundles, 1 missing text bundle(s). Lead personally checked all files (automated exact-text search, schema/ID/length/quiz/keyword assertions, source section checks, manual idea/near-duplicate and tone review). 504 source quotes checked by exact search with whitespace normalization only (case, spelling and punctuation preserved). No source quote from memory. All 20 decks parallel GPT subagent-drafted, lead-reviewed; refinements below. Existing catalog registration remains Claude’s responsibility; no catalog or ROADMAP update.
+- **Physical deck totals before Claude registration:** 57 previous Wave 1 decks, 1,606 cards; plus 20 new deck files and 504 cards → 77 books, 2110 cards. Registration totals may differ pending Claude’s audit.
+- Lead explicitly disabled Echo for Tolstoy 015/021 (existential/religious context), Politics 012 (legal damages keyword), and Suetonius 023/025 (fire/destruction context) before their initial commits. All 504 final cards retain explicit Echo settings: 322 on, 182 off.
+- **Claude quote corrections applied (only requested fields):**
+  - `walden-001` in `decks/walden.json`: [6e68db4](https://github.com/gbernile/mystash-library/commit/6e68db4430ba7a7326f99d6dc40ef2e29864aade); verified blob `74df116a25bed75020a839c910e7c35750e194db`.
+  - `walden-001` in `handoff/starter-deck-v3-audited.json`: [4ea779b](https://github.com/gbernile/mystash-library/commit/4ea779bf5e291bbb6289766c0305f3b8b605d326); verified blob `8d2116ba8770f0b3764c1ecb07a9bfe70fd29dbc`.
+  - `meditations-067` in `decks/meditations.json`: [f8de074](https://github.com/gbernile/mystash-library/commit/f8de074395ef9efbb8a75c4c600288ebe79fd952); verified blob `0d9e508e54f6b451b03e327066c60085a7ad41c0`.
+  - `man-versus-the-state-023` in `decks/man-versus-the-state.json`: [b567f1f](https://github.com/gbernile/mystash-library/commit/b567f1f34b8a5e13230232ab6151a13b5397f667); verified blob `9f33aa1702e7c03e7ef9a76137099e0bcaba6863`.
+
+#### Catalog registration metadata (schemaVersion: 3)
+
+- **#58 — Essays** — id: `essays-montaigne`; title: Essays; author: Michel de Montaigne; category: Literature; cardCount: 27; schemaVersion: 3; Echo on/off: 25/2; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/essays-montaigne.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/3600/pg3600.txt
+  - Edition: 1685–1686; rev. 1877; Project Gutenberg eBook #3600, unmodified UTF-8 plain text.
+  - Book commit: [409c588](https://github.com/gbernile/mystash-library/commit/409c588952f1aad902a5fb0be4a0428b58a753e4); verified deck blob `8da3f503960fc5ffb47166b67bc023cbb2cf1ef0`; exact search: 27/27.
+  - Local source: `books/essays-montaigne.txt` and `books/essays-montaigne.source.json`; verified source blob `5e8d289995ea220d5251c6e0d17c8768150eb7da`; metadata blob `e40e9f13bec3aa9fced9e0f8d7462f38b415266c`.
+  - Echo disabled IDs: 001, 004.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 002, 016, 017, 020, 021, 022. No wording altered.
+- **#59 — Personal Memoirs of Ulysses S. Grant** — id: `personal-memoirs-grant`; title: Personal Memoirs of Ulysses S. Grant; author: Ulysses S. Grant; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/personal-memoirs-grant.json
+  - bookUrl: https://standardebooks.org/ebooks/ulysses-s-grant/personal-memoirs-of-ulysses-s-grant/text/single-page
+  - Edition: 1885–1886; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [1f1e2ef](https://github.com/gbernile/mystash-library/commit/1f1e2efa2ffc0567ccb3fd802eef52765c248cbb); verified deck blob `201fdbc84863fd4f543ab36f99bca94c9e1a7b36`; exact search: 25/25.
+  - Local source: `books/personal-memoirs-grant.txt` and `books/personal-memoirs-grant.source.json`; verified source blob `9bf7d5f406bbf770d6d4ee8862f663cfa93aceb6`; metadata blob `677bdcdf9d42f84865e890c5e710166e88d71009`.
+  - Echo disabled IDs: 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 003, 005, 011, 018, 020, 025. No wording altered.
+- **#60 — An Enquiry Concerning Human Understanding** — id: `enquiry-human-understanding`; title: An Enquiry Concerning Human Understanding; author: David Hume; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 22/3; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/enquiry-human-understanding.json
+  - bookUrl: https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-human-understanding/text/single-page
+  - Edition: 1748; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [21e9aec](https://github.com/gbernile/mystash-library/commit/21e9aecfad4ef189eca02164f51076d4f43f4c35); verified deck blob `cf6e284c774bc279386d8861b53c218ce59e3174`; exact search: 25/25.
+  - Local source: `books/enquiry-human-understanding.txt` and `books/enquiry-human-understanding.source.json`; verified source blob `854578ac8a521e47fca04fb90bb2439dc74ac57e`; metadata blob `6c1f097559d7a70646a767914633f44a79f6c93b`.
+  - Echo disabled IDs: 021, 023, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 001, 004, 005, 007, 008, 009, 011, 012, 013, 014, 020, 023, 024. No wording altered.
+- **#61 — Cyropaedia: The Education of Cyrus** — id: `cyropaedia`; title: Cyropaedia: The Education of Cyrus; author: Xenophon; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 11/14; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/cyropaedia.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2085/pg2085.txt
+  - Edition: 1914 Everyman’s Library text, revised by F. M. Stawell (d. 1936); Project Gutenberg eBook #2085, unmodified UTF-8 plain text.
+  - Book commit: [e52ae80](https://github.com/gbernile/mystash-library/commit/e52ae80311a890244b63e554d44978d21cddd135); verified deck blob `9c7855201194e5d4d25ed994fde907493a4706ad`; exact search: 25/25.
+  - Local source: `books/cyropaedia.txt` and `books/cyropaedia.source.json`; verified source blob `58d54009c6160aad0e8913470a24784c6de2ec61`; metadata blob `bfe24747110b9c4a0b52c0270d95c604915e001b`.
+  - Echo disabled IDs: 001, 003, 004, 005, 010, 011, 014, 016, 017, 018, 019, 022, 023, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 004, 016, 022. No wording altered.
+- **#62 — The Fairy-Land of Science** — id: `fairy-land-of-science`; title: The Fairy-Land of Science; author: Arabella Buckley; category: Science; cardCount: 27; schemaVersion: 3; Echo on/off: 27/0; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/fairy-land-of-science.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/5726/pg5726.txt
+  - Edition: 1879; Project Gutenberg eBook #5726, unmodified UTF-8 plain text.
+  - Book commit: [6dca0e1](https://github.com/gbernile/mystash-library/commit/6dca0e11def9e358f1f6c65aafdb665397151752); verified deck blob `fa705eb957b7dfafc4923cacece1ac95055418e4`; exact search: 27/27.
+  - Local source: `books/fairy-land-of-science.txt` and `books/fairy-land-of-science.source.json`; verified source blob `69ac18104f7334cb96afaa171679724f2f234a0a`; metadata blob `17d954b597dc3c676fe499c4587fb9553ae50a4e`.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 005, 009, 016, 026. No wording altered.
+- **#63 — Psychology: Briefer Course** — id: `psychology-briefer-course`; title: Psychology: Briefer Course; author: William James; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 25/0; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/psychology-briefer-course.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/55262/pg55262.txt
+  - Edition: 1892; Project Gutenberg eBook #55262, unmodified UTF-8 plain text.
+  - Book commit: [5be88a9](https://github.com/gbernile/mystash-library/commit/5be88a92414bf5495c8fe482f6599cf068a20f8f); verified deck blob `12b884355f9f491afa96c5f2737002e7d233c21c`; exact search: 25/25.
+  - Local source: `books/psychology-briefer-course.txt` and `books/psychology-briefer-course.source.json`; verified source blob `4b5ef25edcb5cd9712f7b3acf898164758333c63`; metadata blob `b4c605482cc273545ca6d477d2f9360f7ed06249`.
+- **#64 — A Confession** — id: `a-confession`; title: A Confession; author: Leo Tolstoy; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 12/13; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/a-confession.json
+  - bookUrl: https://standardebooks.org/ebooks/leo-tolstoy/a-confession/aylmer-maude/text/single-page
+  - Edition: 1904; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [e192fac](https://github.com/gbernile/mystash-library/commit/e192fac8bf41402499e10700490329e1d8170eb9); verified deck blob `c35edb33f906ccd647698630219382b9b276acaf`; exact search: 25/25.
+  - Local source: `books/a-confession.txt` and `books/a-confession.source.json`; verified source blob `5a66efcce62186490841e2a8c3a507362c070ac4`; metadata blob `8349d0f9deea5d6d18787fcadcfed57230a17db4`.
+  - Echo disabled IDs: 001, 002, 009, 010, 015, 018, 019, 020, 021, 022, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 001, 017, 020, 021, 023, 025. No wording altered.
+- **#65 — The Confessions of Al Ghazzali** — id: `confessions-al-ghazzali`; title: The Confessions of Al Ghazzali; author: Al-Ghazali; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 4/21; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/confessions-al-ghazzali.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/58977/pg58977.txt
+  - Edition: 1909; Project Gutenberg eBook #58977, unmodified UTF-8 plain text.
+  - Book commit: [dbdf72a](https://github.com/gbernile/mystash-library/commit/dbdf72a89d8ac3a06f9efc9fb484db542dbcb17a); verified deck blob `220d1dbddb166b32e1e7d6a87c989395f57b2bdd`; exact search: 25/25.
+  - Local source: `books/confessions-al-ghazzali.txt` and `books/confessions-al-ghazzali.source.json`; verified source blob `87f399752c48b59001dee06c7d3c0140bfa8cb0b`; metadata blob `a3dbfce4dfff39941fe178c64d56a91b14213d51`.
+  - Echo disabled IDs: 001, 002, 004, 005, 006, 007, 008, 009, 011, 013, 014, 015, 016, 017, 018, 020, 021, 022, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 007, 012, 017, 024. No wording altered.
+- **#66 — The Guide for the Perplexed** — id: `guide-for-the-perplexed`; title: The Guide for the Perplexed; author: Moses Maimonides; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 18/7; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/guide-for-the-perplexed.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/73584/pg73584.txt
+  - Edition: 1910 (revised edition); Project Gutenberg eBook #73584, unmodified UTF-8 plain text.
+  - Book commit: [be81fab](https://github.com/gbernile/mystash-library/commit/be81fab526b456d95f8ca38cfb1a633b8855c6a9); verified deck blob `33ee1a80931d71f4910e653711795ef2b4927478`; exact search: 25/25.
+  - Local source: `books/guide-for-the-perplexed.txt` and `books/guide-for-the-perplexed.source.json`; verified source blob `d57d9dc81dae4f40b92b39e49666c756789780a6`; metadata blob `0966afee2f8173376af9fb9aca3826d1998960f9`.
+  - Echo disabled IDs: 010, 012, 019, 021, 022, 023, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 004, 008, 009, 015, 021, 024, 025. No wording altered.
+  - Lead refinement: [4a7ad5d](https://github.com/gbernile/mystash-library/commit/4a7ad5df7e9cb627deadd26402b9b92437741337) — Replaced Guide-008 inherited opinion concept (overlap with Montaigne-007) with the sixth cause of contradiction; exact quote and schema revalidated.; final file verified.
+- **#67 — The Varieties of Religious Experience** — id: `varieties-religious-experience`; title: The Varieties of Religious Experience; author: William James; category: Psychology; cardCount: 25; schemaVersion: 3; Echo on/off: 9/16; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/varieties-religious-experience.json
+  - bookUrl: https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience/text/single-page
+  - Edition: 1902; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [c93d698](https://github.com/gbernile/mystash-library/commit/c93d6987ef237086dacc7015f7e3201401048c13); verified deck blob `d61497f937f881cc22b708e121ff0a923a52686d`; exact search: 25/25.
+  - Local source: `books/varieties-religious-experience.txt` and `books/varieties-religious-experience.source.json`; verified source blob `c483cf0d5016fc6fad6e07d8849b9450a99c51fe`; metadata blob `95ccd5996dcd3395c6f682d2142d37ee0258d288`.
+  - Echo disabled IDs: 002, 004, 006, 007, 009, 010, 012, 013, 014, 015, 020, 021, 022, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 001, 002, 004, 005, 008, 010, 015, 017, 020, 022, 024. No wording altered.
+- **#68 — The Consolation of Philosophy** — id: `consolation-of-philosophy`; title: The Consolation of Philosophy; author: Boethius; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 12/13; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/consolation-of-philosophy.json
+  - bookUrl: https://standardebooks.org/ebooks/boethius/the-consolation-of-philosophy/h-r-james/text/single-page
+  - Edition: 1897; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [99104e3](https://github.com/gbernile/mystash-library/commit/99104e3415b065b205c4cbe3699f0cbfd76ce40a); verified deck blob `d2870dc7419c9209963db7f71af22972de3668bb`; exact search: 25/25.
+  - Local source: `books/consolation-of-philosophy.txt` and `books/consolation-of-philosophy.source.json`; verified source blob `cfeeda15a959a019340711c40291fd3d83d8f73d`; metadata blob `bdfb067cbcb65f52822be089c6ea162f16cc1de9`.
+  - Echo disabled IDs: 002, 003, 004, 006, 008, 009, 010, 011, 012, 017, 020, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 001, 011, 012, 016, 021, 023, 024. No wording altered.
+- **#69 — Histories** — id: `histories-herodotus`; title: Histories; author: Herodotus; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/histories-herodotus.json
+  - bookUrl: https://standardebooks.org/ebooks/herodotus/histories/g-c-macaulay/text/single-page
+  - Edition: 1890; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [dff97e4](https://github.com/gbernile/mystash-library/commit/dff97e4ba3cf83d19e515e9c64e04c6097af5207); verified deck blob `31fc703a45141303a935f368459eebe94eac1dfa`; exact search: 25/25.
+  - Local source: `books/histories-herodotus.txt` and `books/histories-herodotus.source.json`; verified source blob `491b28da84e15833b55e07ae0668adc156c27ac2`; metadata blob `a8b827ce9659b69f701dad8d7b1ad6faf6f4d9e1`.
+  - Echo disabled IDs: 001, 003.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 001, 002, 008, 010. No wording altered.
+- **#70 — Space, Time and Gravitation** — id: `space-time-gravitation`; title: Space, Time and Gravitation; author: Arthur Stanley Eddington; category: Science; cardCount: 25; schemaVersion: 3; Echo on/off: 25/0; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/space-time-gravitation.json
+  - bookUrl: https://www.gutenberg.org/files/29782/29782-pdf.pdf
+  - Edition: 1920 Cambridge University Press, Project Gutenberg #29782 official PDF.
+  - Book commit: [7da5e9b](https://github.com/gbernile/mystash-library/commit/7da5e9b66f032566ffc84b71335e86cb1defbc77); verified deck blob `02f8b12143c108219a63c3338ac8bfc760e114c8`; exact search: 25/25.
+  - Source-text missing: Approved Project Gutenberg #29782 provides PDF and TeX only, no original .txt; deck verified by exact per-page search in official PDF. No substitute plaintext or misleading .source.json committed. PDF SHA-256 cbcd5354a86aff8174c39b1bbf39a39d7e8a5fec3213d1ad117057e1dd755c25; cited printed and PDF page numbers; 25/25 quotes found independently with pdftotext -layout and -raw..
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 007, 018, 023. No wording altered.
+- **#71 — The Republic** — id: `the-republic`; title: The Republic; author: Plato; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 23/2; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-republic.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1497/pg1497.txt
+  - Edition: 1871; Project Gutenberg eBook #1497, unmodified UTF-8 plain text.
+  - Book commit: [9ecedd0](https://github.com/gbernile/mystash-library/commit/9ecedd07af6828c99bea2a1f7f0164d0bc49d014); verified deck blob `386a5f87df9b6c625dc3952d438e172ed5a10ff4`; exact search: 25/25.
+  - Local source: `books/the-republic.txt` and `books/the-republic.source.json`; verified source blob `4a9fa1f9bf08c63d9159a7a89cbacfd3e74f0d79`; metadata blob `bceeaa283b60a302611e0748d45b679fd23c09fa`.
+  - Echo disabled IDs: 009, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 004, 010, 011, 014, 015, 016, 017, 019, 020, 021. No wording altered.
+- **#72 — Politics: A Treatise on Government** — id: `politics`; title: Politics: A Treatise on Government; author: Aristotle; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 18/7; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/politics.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/6762/pg6762.txt
+  - Edition: 1776 Ellis translation; J. M. Dent Everyman’s Library first issue 1912, reprinting marked 1928; Project Gutenberg eBook #6762, unmodified UTF-8 plain text.
+  - Book commit: [a79448f](https://github.com/gbernile/mystash-library/commit/a79448fdf6a28bd62646c4f5b8bcdd479bae5e69); verified deck blob `3bb575a9dcdadda6cfe8ae6014b1610dad42ee36`; exact search: 25/25.
+  - Local source: `books/politics.txt` and `books/politics.source.json`; verified source blob `5ebf95dc90cebc92d1d34c0c45484b7e2efa17ce`; metadata blob `4fe0fccfdcc2186d0b56ec9cab159f9e6258c536`.
+  - Echo disabled IDs: 006, 007, 008, 012, 013, 014, 018.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 007, 008. No wording altered.
+- **#73 — Reflections on the Revolution in France** — id: `reflections-revolution-france`; title: Reflections on the Revolution in France; author: Edmund Burke; category: Strategy; cardCount: 25; schemaVersion: 3; Echo on/off: 2/23; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/reflections-revolution-france.json
+  - bookUrl: https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france/text/single-page
+  - Edition: 1790; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [494aa6a](https://github.com/gbernile/mystash-library/commit/494aa6aadabf4c31a906e02094a33a71e9a638f6); verified deck blob `969d2c657373ba15126509f3785053adefac5377`; exact search: 25/25.
+  - Local source: `books/reflections-revolution-france.txt` and `books/reflections-revolution-france.source.json`; verified source blob `928e7642ac40d04835cf80afeab26af0cbfbd510`; metadata blob `27519fbd0e99906f77e46a51e587ff597d4d43ff`.
+  - Echo disabled IDs: 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 018, 019, 020, 021, 022, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 002, 008, 013, 014, 017, 019, 021. No wording altered.
+- **#74 — A Vindication of the Rights of Woman** — id: `vindication-rights-of-woman`; title: A Vindication of the Rights of Woman; author: Mary Wollstonecraft; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 16/9; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/vindication-rights-of-woman.json
+  - bookUrl: https://standardebooks.org/ebooks/mary-wollstonecraft/a-vindication-of-the-rights-of-woman/text/single-page
+  - Edition: 1792; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [e45d6b4](https://github.com/gbernile/mystash-library/commit/e45d6b4e000abba68fecdb568a4dd18ba9d341b2); verified deck blob `e3326bd432b9d6f5b1162a2cdd0b5631da828778`; exact search: 25/25.
+  - Local source: `books/vindication-rights-of-woman.txt` and `books/vindication-rights-of-woman.source.json`; verified source blob `fbbf7d7be96eb150003034b233bae8ff6e12b187`; metadata blob `d9939b32e40ff1ffc4046df0c6104b9fb9f7728b`.
+  - Echo disabled IDs: 005, 006, 007, 013, 014, 015, 016, 018, 024.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 001, 002, 003, 005, 010, 015, 023, 025. No wording altered.
+- **#75 — The Kural** — id: `the-kural`; title: The Kural; author: Thiruvalluvar (ancient Tamil poet; date disputed); category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 19/6; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/the-kural.json
+  - bookUrl: https://standardebooks.org/ebooks/thiruvalluvar/the-kural/v-v-s-aiyar/text/single-page
+  - Edition: 1916; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [7913b8f](https://github.com/gbernile/mystash-library/commit/7913b8fb21a8521461a2ace7e40f6e7a52da1a1d); verified deck blob `6a01dba7c11ca922cfa9c655a06d55fbb1a62002`; exact search: 25/25.
+  - Local source: `books/the-kural.txt` and `books/the-kural.source.json`; verified source blob `5d2d31cdf8817a1b88d2bd5d75c89004270add97`; metadata blob `a1750dd120e9241cd3f8ed9db49b05f35e8e390c`.
+  - Echo disabled IDs: 005, 006, 009, 017, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024. No wording altered.
+- **#76 — The Dhammapada** — id: `dhammapada`; title: The Dhammapada; author: Traditional Buddhist verse collection (ancient); category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 13/12; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/dhammapada.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2017/pg2017.txt
+  - Edition: 1881; Project Gutenberg eBook #2017, unmodified UTF-8 plain text.
+  - Book commit: [5b5ab34](https://github.com/gbernile/mystash-library/commit/5b5ab34891133b336001eb33f0af4094df8eb437); verified deck blob `b8ea9119726e1bfb41f9acc9009296bbb0319542`; exact search: 25/25.
+  - Local source: `books/dhammapada.txt` and `books/dhammapada.source.json`; verified source blob `b73e400210852c0ed8acc568538094493f451eaf`; metadata blob `8fb69cc03e57959ea6ae4e088c122afae3792788`.
+  - Echo disabled IDs: 004, 006, 007, 009, 011, 012, 018, 019, 022, 023, 024, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 001, 002, 003, 004, 005, 006, 007, 009, 010, 011, 012, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025. No wording altered.
+- **#77 — The Lives of the Caesars** — id: `lives-of-the-caesars`; title: The Lives of the Caesars; author: Suetonius; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 18/7; draft: parallel GPT subagent, lead-reviewed.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/lives-of-the-caesars.json
+  - bookUrl: https://standardebooks.org/ebooks/suetonius/the-lives-of-the-caesars/j-c-rolfe/text/single-page
+  - Edition: 1913–1914; Standard Ebooks edition converted from single-page HTML (note references removed).
+  - Book commit: [81fdbbd](https://github.com/gbernile/mystash-library/commit/81fdbbd09f8afd366d32587c85806eeab9f777c4); verified deck blob `37d2bf7b14d29e35138d1a73d5774a91c2482afd`; exact search: 25/25.
+  - Local source: `books/lives-of-the-caesars.txt` and `books/lives-of-the-caesars.source.json`; verified source blob `61d69cb5b5ab91155c18d3fe85872472da4a710f`; metadata blob `eead0e48228cbebc0571f7854835e0bf7eb69e04`.
+  - Echo disabled IDs: 005, 014, 018, 020, 021, 023, 025.
+  - Quote-length guideline exceptions (single complete long sentence, stanza, or continuous argument; regex may also count initials as sentences): 004, 007, 014. No wording altered.
+
+#### Verification / exceptions / next steps
+
+- Gutenberg plaintext files stored byte-for-byte, including original headers and licenses. Standard Ebooks source text converted from the complete single-page body, preserving headings, text, colophon, note contents and Uncopyright; only display whitespace and note-reference links are normalized. Metadata `.source.json` records URL, edition, license and SHA-256. No modernized spelling or paraphrasing in sourceQuote; line wrapping is collapsed for cards.
+- Missing text bundle(s): #70 space-time-gravitation: Approved Project Gutenberg #29782 provides PDF and TeX only, no original .txt; deck verified by exact per-page search in official PDF. No substitute plaintext or misleading .source.json committed. PDF SHA-256 cbcd5354a86aff8174c39b1bbf39a39d7e8a5fec3213d1ad117057e1dd755c25; cited printed and PDF page numbers; 25/25 quotes found independently with pdftotext -layout and -raw.
+- Skipped books: none.
+- Please audit and register the listed decks; no edits to catalog.json or ROADMAP.md by GPT. Claude retains #38–57 source-text work. No Wave 2 production.
+- Genni authorizes proceeding directly to the next Wave 1 batch #78 without waiting for the audit.
+
 ### `[2026-12-22] [CLAUDE] — Quote audit of all 37 decks (1,090 cards): 3 small corrections needed`
 - **Scope:** every card's `sourceQuote`, compared with the text at its own `sourceUrl`. Whitespace, straight/curly quote marks and dash styles were normalized; words, capitals and other punctuation were not. This replaces the earlier "relying on GPT's checks" notes. Quotations inside `deepDive` were not checked.
 - **Gutenberg and Standard Ebooks decks (35 decks, 1,040 cards):**
