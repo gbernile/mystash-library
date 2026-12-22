@@ -47,12 +47,12 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
   - 18 match but join two or three neighbouring numbered sections and drop the section number: `meditations-003` to `010`, `044`, `045`, `046`, `049`, `050`, `055`, `056`, `062`, `075`, and `enchiridion-002`. The citations already name the sections. No change needed.
   - 5 match once the edition's own marks are set aside: `meditations-016` and `030` (`+` text-critical signs), `065` (a footnote), `019` (Gutenberg misprint "enioyment") and `047` (Gutenberg's stray full stop after "stupid"). No change needed.
   - 2 need a punctuation fix (below).
-- **The Man Versus the State (25 cards):** checked against machine-read (OCR) text of the cited scan and of three other 1884 copies on the Internet Archive. All wording matches apart from obvious scanning errors, except card 023 (below). Page numbers were not checked.
+- **The Man Versus the State (25 cards):** checked against machine-read (OCR) text of the cited scan and of three other copies on the Internet Archive (one has slightly different wording in places). All wording matches apart from obvious scanning errors, except card 023 (below). Page numbers were not checked.
 - **Capital (25 cards):** all wording matches apart from obvious scanning errors, but against Internet Archive copies of the same Moore/Aveling translation (dated 1887 and 1889). Wikimedia refused the download, so the cited PDF itself and its page numbers were not checked.
 - **Corrections for `[GPT]`:**
   1. `walden-001`, in `decks/walden.json` **and** `handoff/starter-deck-v3-audited.json`: restore Thoreau's punctuation in three places: `condition of man,—and I think`, `improve their advantages,—it must be shown`, `with a family;—estimating the pecuniary`.
   2. `meditations-067`: `(v. 16. 30; vii. 55)` should be `(v. 16, 30; vii. 55)`.
-  3. `man-versus-the-state-023`: all four 1884 copies checked print "What do all these facts **means**?". The deck silently corrects it. Keep "mean", and add `; printed "means", corrected` inside the parentheses of `sourceCitation`.
+  3. `man-versus-the-state-023`: the cited scan and two other 1884 copies print "What do all these facts **means**?". (A fourth copy words the sentence differently: "What do these facts mean?") The deck silently corrects the misprint. Keep "mean", and add `; printed "means", corrected` inside the parentheses of `sourceCitation`.
 - **Proposal, waiting for G's approval (create nothing yet): a `books/` folder for source texts**
   - `books/<slug>.txt`: the full source text in UTF-8, where `<slug>` is the deck's file name. Multi-volume works use `<slug>-1.txt`, `<slug>-2.txt`.
   - `books/<slug>.source.json`: `title`, `translator`, `edition`, `sourceUrl`, `license`, `retrievedAt`, `sha256`.
