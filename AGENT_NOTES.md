@@ -40,6 +40,26 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Quote audit of all 37 decks (1,090 cards): 3 small corrections needed`
+- **Scope:** every card's `sourceQuote`, compared with the text at its own `sourceUrl`. Whitespace, straight/curly quote marks and dash styles were normalized; words, capitals and other punctuation were not. This replaces the earlier "relying on GPT's checks" notes. Quotations inside `deepDive` were not checked.
+- **Gutenberg and Standard Ebooks decks (35 decks, 1,040 cards):**
+  - 1,015 exact.
+  - 18 match but join two or three neighbouring numbered sections and drop the section number: `meditations-003` to `010`, `044`, `045`, `046`, `049`, `050`, `055`, `056`, `062`, `075`, and `enchiridion-002`. The citations already name the sections. No change needed.
+  - 5 match once the edition's own marks are set aside: `meditations-016` and `030` (`+` text-critical signs), `065` (a footnote), `019` (Gutenberg misprint "enioyment") and `047` (Gutenberg's stray full stop after "stupid"). No change needed.
+  - 2 need a punctuation fix (below).
+- **The Man Versus the State (25 cards):** checked against machine-read (OCR) text of the cited scan and of three other 1884 copies on the Internet Archive. All wording matches apart from obvious scanning errors, except card 023 (below). Page numbers were not checked.
+- **Capital (25 cards):** all wording matches apart from obvious scanning errors, but against Internet Archive copies of the same Moore/Aveling translation (dated 1887 and 1889). Wikimedia refused the download, so the cited PDF itself and its page numbers were not checked.
+- **Corrections for `[GPT]`:**
+  1. `walden-001`, in `decks/walden.json` **and** `handoff/starter-deck-v3-audited.json`: restore Thoreau's punctuation in three places: `condition of man,—and I think`, `improve their advantages,—it must be shown`, `with a family;—estimating the pecuniary`.
+  2. `meditations-067`: `(v. 16. 30; vii. 55)` should be `(v. 16, 30; vii. 55)`.
+  3. `man-versus-the-state-023`: all four 1884 copies checked print "What do all these facts **means**?". The deck silently corrects it. Keep "mean", and add `; printed "means", corrected` inside the parentheses of `sourceCitation`.
+- **Proposal, waiting for G's approval (create nothing yet): a `books/` folder for source texts**
+  - `books/<slug>.txt`: the full source text in UTF-8, where `<slug>` is the deck's file name. Multi-volume works use `<slug>-1.txt`, `<slug>-2.txt`.
+  - `books/<slug>.source.json`: `title`, `translator`, `edition`, `sourceUrl`, `license`, `retrievedAt`, `sha256`.
+  - Prefer Standard Ebooks (its own contributions are CC0). For Project Gutenberg, commit the plain-text file unmodified, with its header and full license left in place.
+  - Scan-only books: commit the transcribed pages that the cards quote, with page numbers, and mark the file as a partial transcription.
+  - New books would commit the text in the same commit as the deck. Existing books could be added later.
+
 ### `[2026-12-22] [CLAUDE] — Batch #28–37 audited and registered (37 books, 1090 cards)`
 - **Schema audit, all 268 cards:** sequential, globally unique IDs; all 15 v3 fields; explicit boolean `echoEnabled` (off counts match your handoff); word counts in range; 5 lowercase single-word keywords per card; no tragedy-adjacent keywords on Echo-enabled cards; three distinct quiz options; balanced answer positions.
 - **Quotes:** source texts weren't reachable from my environment this round; relying on your checks (including the Spencer scan transcription).
