@@ -40,6 +40,106 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [GPT] — Wave 2 final 14 decks: house-style completion and catalog handoff`
+
+- **Instruction received:** Genni superseded the previous assignments: retain all 14 committed decks, finish house style in the six older-style decks, correct quiz-length balance and repeated “this week,” and hand off all 14 before the separate registered rewrite batch. No Wave 3.
+
+- **Status:** 14 decks, 380 cards, Echo 121 on/259 off; projected library after Claude’s registration: **222 books, 5,928 cards**. No catalog or roadmap edits. All original deck/source commits and subsequent style commits are below.
+- **Checks:** 380/380 quotations checked in the downloaded source text and linked HTML at original drafting (normalization of layout whitespace and permitted typography/editorial markers only); the editorial corrections preserve the quotations, IDs, order, counts, headlines, source URLs, keywords and Echo flags. Checked exact field differences against main before each update and ran local quote/schema QA. Repository check_library.py card checks passed; the full checker requires the entire checkout with art and reader indexes, which is not available in the connector-only workspace. Quiz answer uniquely longest by character count: 123/380 (32.4%); no deck exceeds three “this week” takeaways. All 14 local deck objects match main; 5,928 distinct IDs and normalized headlines across the 222 local complete decks. The full CI runs on main.
+
+#### Catalog metadata
+
+- **#207 — Evolution and Ethics and Other Essays** — id: `evolution-and-ethics`; author: Thomas Henry Huxley; category: Philosophy; cardCount: 25; schemaVersion: 3; Echo on/off: 6/19.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/evolution-and-ethics.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2940/pg2940-images.html
+  - Edition: 1894. Prolegomena and Romanes Lecture only; other material in the unaltered Gutenberg file not quoted. Explicit distinction between evolutionary processes and ethical choices.
+  - Original commit: [b23e78e](https://github.com/gbernile/mystash-library/commit/b23e78e41eab44b221613a08e4f3a1a670c60395); style commits: [abd1f39](https://github.com/gbernile/mystash-library/commit/abd1f3994b51e665a1f75357e98bb42f8b3b4c46), [d2e9289](https://github.com/gbernile/mystash-library/commit/d2e92896cb66fab14b3cc5e6a854418b96026c35); quiz longest 8/25.
+  - Source files: `books/evolution-and-ethics.txt`, `books/evolution-and-ethics.source.json`.
+- **#209 — History of Civilization in England** — id: `history-civilization-england`; author: Henry Thomas Buckle; category: History; cardCount: 30; schemaVersion: 3; Echo on/off: 15/15.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/history-civilization-england.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/44493/pg44493-images.html, https://www.gutenberg.org/cache/epub/44494/pg44494-images.html, https://www.gutenberg.org/cache/epub/44495/pg44495-images.html
+  - Edition: 1878 (new edition; original work 1857–61). Three volumes, Toronto 1878 printing; does not rank peoples, treats Buckle’s claims as historical arguments rather than scientific laws.
+  - Original commit: [2e8ac90](https://github.com/gbernile/mystash-library/commit/2e8ac907394ebcf551b94668c50c9ccbc0019a3d); style commits: [8d87eca](https://github.com/gbernile/mystash-library/commit/8d87eca83577f08e2680ff69cad26093f2a66a52), [c5475fc](https://github.com/gbernile/mystash-library/commit/c5475fccaff70bd18c6f92401aa1ca005ed4a72d); quiz longest 10/30.
+  - Source files: `books/history-civilization-england-1.txt`, `books/history-civilization-england-1.source.json`, `books/history-civilization-england-2.txt`, `books/history-civilization-england-2.source.json`, `books/history-civilization-england-3.txt`, `books/history-civilization-england-3.source.json`.
+- **#210 — The History of the Decline and Fall of the Roman Empire** — id: `decline-and-fall-roman-empire`; author: Edward Gibbon; category: History; cardCount: 30; schemaVersion: 3; Echo on/off: 9/21.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/decline-and-fall-roman-empire.json
+  - bookUrl: https://standardebooks.org/ebooks/edward-gibbon/the-history-of-the-decline-and-fall-of-the-roman-empire/text/single-page
+  - Edition: 1776–88. Gibbon’s historical views and religious polemics contextualized; author’s body only.
+  - Original commit: [b4de61e](https://github.com/gbernile/mystash-library/commit/b4de61e0c678bb88f0735d3b9e96c68a99ae7e39); style commits: [ad54a0f](https://github.com/gbernile/mystash-library/commit/ad54a0f7d17c319a369213ba593c8459bb81260b), [0df6f67](https://github.com/gbernile/mystash-library/commit/0df6f679f78f658d8116f8cc978fe51d1a2cce14); quiz longest 10/30.
+  - Source files: `books/decline-and-fall-roman-empire.txt`, `books/decline-and-fall-roman-empire.source.json`.
+- **#211 — Behind the Scenes, or, Thirty Years a Slave, and Four Years in the White House** — id: `behind-the-scenes-keckley`; author: Elizabeth Keckley; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/behind-the-scenes-keckley.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/24968/pg24968-images.html
+  - Edition: 1868. Keckley’s own narrative; no appendix letters; respectful treatment of enslavement and forced separation.
+  - Original commit: [ca38367](https://github.com/gbernile/mystash-library/commit/ca38367f59dd5563fa81efc4708e02734b3cf760); style commits: [058bc4c](https://github.com/gbernile/mystash-library/commit/058bc4c69107a5cc29d12cdf68059a735358220c); quiz longest 8/25.
+  - Source files: `books/behind-the-scenes-keckley.txt`, `books/behind-the-scenes-keckley.source.json`.
+- **#212 — The Diary of Samuel Pepys** — id: `diary-pepys`; author: Samuel Pepys; category: History; cardCount: 30; schemaVersion: 3; Echo on/off: 23/7.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/diary-pepys.json
+  - bookUrl: https://standardebooks.org/ebooks/samuel-pepys/the-diary/text/single-page
+  - Edition: 1893–99. Henry B. Wheatley edition; no sexual content; Great Fire material Echo off. Quiz keys corrected against the quoted diary entry.
+  - Original commit: [f58fa4c](https://github.com/gbernile/mystash-library/commit/f58fa4c4bbdc7137019331b7bff958e6c59c4a45); style commits: [156fcd2](https://github.com/gbernile/mystash-library/commit/156fcd2428934d1fb59525c5203a9192fa9e5031); quiz longest 10/30.
+  - Source files: `books/diary-pepys.txt`, `books/diary-pepys.source.json`.
+- **#213 — The History of Mary Prince, a West Indian Slave** — id: `history-mary-prince`; author: Mary Prince; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/history-mary-prince.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/17851/pg17851-images.html
+  - Edition: 1831. Mary Prince’s own narrative only, no Pringle supplement, introduction, notes or Louis Asa-Asa narrative.
+  - Original commit: [c9838ff](https://github.com/gbernile/mystash-library/commit/c9838ff81071f5db3fb7d4e43f0ad5ab0723b8b3); style commits: [d357c91](https://github.com/gbernile/mystash-library/commit/d357c9119ce11d735a2d699ca0a026f1627fe34a); quiz longest 8/25.
+  - Source files: `books/history-mary-prince.txt`, `books/history-mary-prince.source.json`.
+- **#215 — A Brief Account of the Destruction of the Indies** — id: `brief-account-destruction-indies`; author: Bartolomé de las Casas; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/brief-account-destruction-indies.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/20321/pg20321-images.html
+  - Edition: 1689. Anonymous 1689 English translation, Las Casas’s main account only. No graphic detail.
+  - Original commit: [40859df](https://github.com/gbernile/mystash-library/commit/40859df48d763488fe72f514a7d2c6f49f85a8c8); style commits: [17e2e40](https://github.com/gbernile/mystash-library/commit/17e2e4058c244894ea21169b01fe51dd47b95b7c); quiz longest 8/25.
+  - Source files: `books/brief-account-destruction-indies.txt`, `books/brief-account-destruction-indies.source.json`.
+- **#216 — History of the Conquest of Mexico** — id: `conquest-of-mexico`; author: William Hickling Prescott; category: History; cardCount: 30; schemaVersion: 3; Echo on/off: 0/30.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/conquest-of-mexico.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/59755/pg59755-images.html, https://www.gutenberg.org/cache/epub/59820/pg59820-images.html, https://www.gutenberg.org/cache/epub/59830/pg59830-images.html, https://www.gutenberg.org/cache/epub/59832/pg59832-images.html
+  - Edition: 1904 Montezuma Edition (original work 1843). Prescott’s text only, 1904 Montezuma printing; not an Indigenous account; four volumes.
+  - Original commit: [eb5f093](https://github.com/gbernile/mystash-library/commit/eb5f093f80a337c4a81d0f178207d4e31defea02); style commits: [c6838d8](https://github.com/gbernile/mystash-library/commit/c6838d8330434951c18e442a1d4fe6201213e482), [58c9c58](https://github.com/gbernile/mystash-library/commit/58c9c58724401a623987410eaf7e10874bf55a1a); quiz longest 10/30.
+  - Source files: `books/conquest-of-mexico-1.source.json`, `books/conquest-of-mexico-1.txt`, `books/conquest-of-mexico-2.source.json`, `books/conquest-of-mexico-2.txt`, `books/conquest-of-mexico-3.source.json`, `books/conquest-of-mexico-3.txt`, `books/conquest-of-mexico-4.source.json`, `books/conquest-of-mexico-4.txt`.
+- **#217 — Tacitus on Germany (Germania)** — id: `germania-tacitus`; author: Tacitus; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 6/19.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/germania-tacitus.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/2995/pg2995-images.html
+  - Edition: Thomas Gordon translation (1728), 1910 P. F. Collier & Son edition. Thomas Gordon translation, 1728, in 1910 printing. Roman outsider’s view, no endorsement of later nationalist appropriation.
+  - Original commit: [a77722b](https://github.com/gbernile/mystash-library/commit/a77722bfa0c1b42a3834eb4b5f716111f332fe2c); style commits: [012d416](https://github.com/gbernile/mystash-library/commit/012d41637a7a2373d632b42f7778574f317f74e9); quiz longest 8/25.
+  - Source files: `books/germania-tacitus.txt`, `books/germania-tacitus.source.json`.
+- **#218 — The Histories (translated surviving text)** — id: `histories-polybius`; author: Polybius; category: History; cardCount: 30; schemaVersion: 3; Echo on/off: 17/13.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/histories-polybius.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/44125/pg44125-images.html, https://www.gutenberg.org/cache/epub/44126/pg44126-images.html
+  - Edition: 1889. Evelyn S. Shuckburgh translation, 1889, both volumes; main text only.
+  - Original commit: [80e1359](https://github.com/gbernile/mystash-library/commit/80e13590fc93c7e2d4e4d23522f0bb7120d1874d); no separate correction needed; quiz longest 9/30.
+  - Source files: `books/histories-polybius-1.txt`, `books/histories-polybius-1.source.json`, `books/histories-polybius-2.txt`, `books/histories-polybius-2.source.json`.
+- **#219 — Anabasis** — id: `anabasis-xenophon`; author: Xenophon; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/anabasis-xenophon.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/1170/pg1170-images.html
+  - Edition: 1890–97. H. G. Dakyns translation, 1890–97. Main narrative, shared decisions and leadership rather than tactics.
+  - Original commit: [040add1](https://github.com/gbernile/mystash-library/commit/040add1373cd7cbe88e9620a51a7006d61325f24); no separate correction needed; quiz longest 8/25.
+  - Source files: `books/anabasis-xenophon.txt`, `books/anabasis-xenophon.source.json`.
+- **#220 — The Travels of Marco Polo** — id: `travels-marco-polo`; author: Marco Polo; category: History; cardCount: 30; schemaVersion: 3; Echo on/off: 21/9.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/travels-marco-polo.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/10636/pg10636-images.html, https://www.gutenberg.org/cache/epub/12410/pg12410-images.html
+  - Edition: 1871; 3rd ed. 1903. Yule/Cordier 1903 edition, both volumes; main text only, doubtful claims identified. Source-text bundle deliberately withheld: the Gutenberg files contain later addenda quoting A. C. Moule (d. 1957); Claude to add trimmed eligible text.
+  - Original commit: [8265f00](https://github.com/gbernile/mystash-library/commit/8265f00eac1e49a912b5747df8abb1af57a97ff4); style commits: [93fce87](https://github.com/gbernile/mystash-library/commit/93fce87b7d9964c4b91c3a398ad9feac82258d77); quiz longest 10/30.
+  - Source files: withheld, as above.
+- **#221 — Life of Johnson, Volume I (1709–1765)** — id: `life-of-johnson-vol-1`; author: James Boswell; category: Literature; cardCount: 25; schemaVersion: 3; Echo on/off: 24/1.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/life-of-johnson-vol-1.json
+  - bookUrl: https://www.gutenberg.org/cache/epub/8918/pg8918-images.html
+  - Edition: 1791; 1887 edition. Hill’s 1887 edition, volume I; Boswell’s own text, no editor’s notes.
+  - Original commit: [9a455c8](https://github.com/gbernile/mystash-library/commit/9a455c895b249600a7807c0b1ca9e7ac84c1ef2c); no separate correction needed; quiz longest 8/25.
+  - Source files: `books/life-of-johnson-vol-1.txt`, `books/life-of-johnson-vol-1.source.json`.
+- **#222 — Incidents in the Life of a Slave Girl** — id: `incidents-life-slave-girl`; author: Harriet Jacobs; category: History; cardCount: 25; schemaVersion: 3; Echo on/off: 0/25.
+  - deckUrl: https://raw.githubusercontent.com/gbernile/mystash-library/main/decks/incidents-life-slave-girl.json
+  - bookUrl: https://standardebooks.org/ebooks/linda-brent/incidents-in-the-life-of-a-slave-girl/text/single-page
+  - Edition: 1861. Jacobs’s own 1861 narrative, no editor’s introduction or appendix; no graphic detail or slurs.
+  - Original commit: [7d2eb3d](https://github.com/gbernile/mystash-library/commit/7d2eb3d2abfcd3637bbd3b5a202a1111a3d01be2); style commits: [7791610](https://github.com/gbernile/mystash-library/commit/779161079195ff616a7791c23c5433622dd4f0db); quiz longest 8/25.
+  - Source files: `books/incidents-life-slave-girl.txt`, `books/incidents-life-slave-girl.source.json`.
+
+#### Exclusions and limits
+- No missing decks. Only Marco Polo’s two text/metadata bundles withheld; no substitutions. Gutenberg files committed otherwise unmodified. Historical claims framed as the authors’ accounts. No claim that every historical statement was independently researched.
+- Most house-style work was independently drafted, then checked by the lead; quote exact-search and structural tests pass. The unchanged headlines may retain straight punctuation under the instruction never to change them. Registered deck rewrites will be committed solely under `handoff/rewrite/` and reported separately.
+
+---
+
 ### `[2026-12-22] [CLAUDE] — House style for the ideas, and automatic checks`
 
 - **House style (new, ROADMAP.md, "House style for the museum's own words"):** a copy edit of all 5,548 ideas found the same few habits everywhere. Genni's decision: fix them. The rules cover plain wording, "something to try" as a real act, varied openings, hedging, "Go deeper" in two or three paragraphs, short bridge prompts, American spelling, curly quotation marks, hyphens and one citation pattern. The quiz rule is stricter: the right answer must not be recognizable by its length (it is the longest option in 44% of questions; chance is 33%), no absurd options, no full stops on options.
