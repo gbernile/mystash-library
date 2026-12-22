@@ -1,7 +1,7 @@
 import { useFocusEffect, type StaticScreenProps } from '@react-navigation/native';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { FadeIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
@@ -14,7 +14,7 @@ import { AskGuide } from '../components/AskGuide';
 import { Deeper, Idea } from '../components/CardText';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
-import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
+import { BackButton, Body, Fold, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { useWalk } from '../content/useWalk';
@@ -263,29 +263,6 @@ function WindowPane({ card }: { card: Card }) {
   );
 }
 
-function Fold({ title, onToggle, children }: { title: string; onToggle?: (open: boolean) => void; children: ReactNode }) {
-  const [open, setOpen] = useState(false);
-  const toggle = () => {
-    setOpen(!open);
-    onToggle?.(!open);
-  };
-  return (
-    <View style={styles.fold}>
-      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={toggle} style={styles.foldHead}>
-        <Body>{title}</Body>
-        <View style={open && { transform: [{ rotate: '90deg' }] }}>
-          <Icon name="next" size={22} />
-        </View>
-      </Pressable>
-      {open && (
-        <Animated.View entering={FadeIn.duration(250)} style={styles.foldBody}>
-          {children}
-        </Animated.View>
-      )}
-    </View>
-  );
-}
-
 const styles = StyleSheet.create({
   idea: { marginTop: -74, paddingHorizontal: 28, gap: 18 },
   tools: { flexDirection: 'row', gap: 10 },
@@ -297,8 +274,5 @@ const styles = StyleSheet.create({
   glass: { width: 112, height: 148 },
   dark: { position: 'absolute', backgroundColor: 'rgba(8,5,4,0.84)' },
   paneTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 27, color: colors.ivory, marginBottom: 5 },
-  fold: { borderTopWidth: 1, borderTopColor: colors.line },
-  foldHead: { minHeight: 54, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  foldBody: { gap: 14, paddingTop: 4, paddingBottom: 22 },
   ends: { flexDirection: 'row', justifyContent: 'space-between', borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 10 },
 });

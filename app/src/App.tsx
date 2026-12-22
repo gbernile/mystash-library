@@ -21,6 +21,7 @@ import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
+import { GuideScreen } from './screens/GuideScreen';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
 import { ListenScreen } from './screens/ListenScreen';
@@ -104,6 +105,7 @@ function Museum() {
         <Stack.Screen name="Window" component={WindowScreen} />
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
+        {features.guide && <Stack.Screen name="Guide" component={GuideScreen} />}
         <Stack.Screen name="Book" component={BookScreen} />
         <Stack.Screen name="About" component={AboutScreen} />
         <Stack.Screen name="Closing" component={ClosingScreen} />

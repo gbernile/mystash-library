@@ -6,7 +6,8 @@ export const LIBRARY_BASE = process.env.EXPO_PUBLIC_LIBRARY_BASE ?? LIBRARY_ORIG
 export const WINDOW_URL =
   process.env.EXPO_PUBLIC_WINDOW_URL ?? 'https://raw.githubusercontent.com/gbernile/mystash-library/window/window.json';
 
-/** How to add the museum plugin to an AI app. */
+/** The museum plugin for AI apps: its address, and how to add it. */
+export const PLUGIN_ADDRESS = 'https://museum-ai.continuami.com/mcp';
 export const PLUGIN_PAGE = 'https://museum-ai.continuami.com/#add';
 
 /** Feature switches. catalog.json can override any of these with a `features` object. */
