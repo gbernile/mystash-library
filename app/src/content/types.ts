@@ -30,6 +30,8 @@ export type CatalogBook = {
   cardCount: number;
   deckUrl: string;
   bookUrl?: string;
+  /** The whole text can be read in the app. Set by tools/build_reader.py. */
+  fullText?: boolean;
 };
 
 export type Catalog = {

@@ -8,6 +8,7 @@ import { findStories, isSensitive, score } from '../src/matcher/match.ts';
 import { explain, modelFor, PROVIDER_IDS, PROVIDERS } from '../src/guide/providers.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { streakFrom } from '../src/progress/days.ts';
+import { blocksIn, blocksOf, licenceOf, noticeOf, openText, pageOf, runsOf, type Block, type BookIndex } from '../src/reader/text.ts';
 import { nextHour, planReminders } from '../src/reminder/plan.ts';
 import { FEEDS, parseFeed } from '../src/sources/feeds.ts';
 import { chooseBooks, chooseCard, chooseSpares } from '../src/today/chooseTour.ts';
@@ -248,4 +249,40 @@ test('daily reminders name the books on show that day, and leave out days alread
 
 test('the reminder setting goes round its hours and back to off', () => {
   assert.deepEqual([null, 9, 13, 19].map(nextHour), [9, 13, 19, null]);
+});
+
+test('a page of a book keeps verse, tables and italics, and drops what only print needs', () => {
+  const lines = ['CHAPTER I', '', 'It is a truth', 'known to _all_ of us, and to every one of our kind neighbours.', '', '    Hail to thee,', '      blithe spirit!', '', '[Illustration: A lark]', '', '* * * * *', '', 'One      2', 'Two      3', '', '[Pg 12]', 'The end.'];
+  const blocks = blocksIn(lines, 2, lines.length);
+  assert.deepEqual(blocks.map((b) => b.kind), ['prose', 'verse', 'break', 'table', 'prose']);
+  assert.equal(blocks[0]!.text, 'It is a truth known to _all_ of us, and to every one of our kind neighbours.');
+  assert.equal(blocks[1]!.text, 'Hail to thee,\n\u2003blithe spirit!');
+  assert.equal(blocks[4]!.text, 'The end.');
+  assert.deepEqual(runsOf('to _all_ of us').map((r) => [r.text, r.italic]), [['to ', false], ['all', true], [' of us', false]]);
+});
+
+test('every book opens at the passage of every idea, and shows its licence', () => {
+  const root = new URL('../../', import.meta.url);
+  const words = (text: string) => text.normalize('NFKD').replace(/[\u0300-\u036f’'‘_]/g, '').toLowerCase().match(/[a-z0-9]+/g) ?? [];
+  const books = JSON.parse(readFileSync(new URL('catalog.json', root), 'utf8')).books.filter((b: { fullText?: boolean }) => b.fullText);
+  assert.ok(books.length > 100);
+  for (const { id } of books) {
+    const index = JSON.parse(readFileSync(new URL(`books/reader/${id}.json`, root), 'utf8')) as BookIndex;
+    const text = openText(index, index.files.map((file) => readFileSync(new URL(`books/${file}`, root), 'utf8')));
+    assert.ok(text, id);
+    const { pages } = text;
+    pages.forEach((page, i) => assert.ok(page.to > page.from && (!i || page.from >= pages[i - 1]!.to), `${id} page ${i}`));
+    for (const card of JSON.parse(readFileSync(new URL(`decks/${id}.json`, root), 'utf8'))) {
+      const line = index.places[card.id]!;
+      const page = pages[pageOf(pages, line)]!;
+      const at: Block | undefined = blocksOf(text, page).find((b) => b.from <= line && b.to > line);
+      assert.ok(at, `${card.id} is not on its page`);
+      const quote = new Set(words(card.sourceQuote));
+      assert.ok(words(at.text).filter((w) => quote.has(w)).length >= 3, `${card.id} opens at another passage`);
+    }
+    if (index.edition === 'Public domain') continue;
+    const licence = licenceOf(text).map((b) => b.text).join(' ');
+    assert.equal(!!noticeOf(text), index.edition === 'Project Gutenberg', id);
+    assert.match(licence, index.edition === 'Project Gutenberg' ? /for the use of anyone anywhere.*START: FULL LICENSE/is : /Uncopyright/, id);
+  }
 });

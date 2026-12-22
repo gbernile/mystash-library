@@ -10,6 +10,9 @@ const onWeb = Platform.OS === 'web';
 export function useBrowserHistory(rooms: string[]) {
   const last = useRef<{ key: string; depth: number } | null>(null);
 
+  /** The app itself went back, and the browser is following. */
+  const goingBack = useRef(false);
+
   const onStateChange = useCallback(() => {
     if (!onWeb || !navigationRef.isReady()) return;
     const state = navigationRef.getRootState();
@@ -20,7 +23,10 @@ export function useBrowserHistory(rooms: string[]) {
     last.current = { key: route.key, depth: state.index };
     if (window.location.hash.slice(1) === hash) return;
     if (!before || before.key === route.key) window.history.replaceState(null, '', `#${hash}`);
-    else if (state.index < before.depth) window.history.go(state.index - before.depth);
+    else if (state.index < before.depth) {
+      goingBack.current = true;
+      window.history.go(state.index - before.depth);
+    }
     else window.location.hash = hash;
   }, []);
 
@@ -30,6 +36,13 @@ export function useBrowserHistory(rooms: string[]) {
       if (!navigationRef.isReady()) return;
       const state = navigationRef.getRootState();
       if (!state) return;
+      const here = state.routes[state.index];
+      if (goingBack.current && here) {
+        // The screen returned to may show something else by now, such as another chapter
+        goingBack.current = false;
+        window.history.replaceState(null, '', `#${hashFor(here)}`);
+        return;
+      }
       const hash = window.location.hash.slice(1);
       const at = state.routes.map((r) => hashFor(r)).lastIndexOf(hash, state.index);
       if (at === state.index) return;
@@ -39,8 +52,8 @@ export function useBrowserHistory(rooms: string[]) {
         navigationRef.dispatch({ type: 'PUSH', payload: { name, params } });
       }
     };
-    window.addEventListener('hashchange', onHash);
-    return () => window.removeEventListener('hashchange', onHash);
+    window.addEventListener('popstate', onHash);
+    return () => window.removeEventListener('popstate', onHash);
   }, [rooms]);
 
   return onStateChange;

@@ -141,7 +141,7 @@ export function BookScreen() {
 }
 
 const ABOUT = [
-  ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any card to read them.'],
+  ['The books', 'Every idea comes from a public-domain classic and shows the original words it is based on. Open “Go deeper” on any card to read them, and to step into the book itself. A book you’ve opened stays on your phone.'],
   ['The pictures', 'All in the public domain, from The Metropolitan Museum of Art’s open collection.'],
   [
     'The window',

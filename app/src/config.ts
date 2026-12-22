@@ -7,5 +7,7 @@ export const DEFAULT_FEATURES = {
   window: true,
   /** Answers from the reader's own AI account. */
   guide: true,
+  /** Whole books, opened from their ideas. */
+  fullText: true,
 };
 export type Features = typeof DEFAULT_FEATURES;

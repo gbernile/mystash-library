@@ -60,7 +60,9 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 1. **Web prototype** (Expo, browser + Expo Go): card reader, bundled starter deck, catalog sync, Go Deeper sheets, sample Echo, theme.
 2. **Full v1 features:** live RSS Echo with safeguards, BYOK AI (Gemini free tier first, Test Connection), audio, quizzes, streaks, reminders.
 3. **Web test-launch** on GitHub Pages.
-   - Before release: give readers a way to report an AI answer (Google Play asks for this), and check Google's terms for Gemini's free plan with readers in Europe.
+   - Before release: give readers a way to report an AI answer (Google Play asks for this), and settle whether readers in Europe may use a free Gemini key: Google's terms ask for a paid plan when an app is offered there, and say nothing about readers bringing their own key (G: important, 2026-12-22).
+   - Before release: improve how often news fits an idea. On 2026-12-22 real headlines matched about 1 idea in 100, some loosely (G: important). Options: more feeds, better keywords in the decks, or a smarter matcher.
+   - If the app is ever sold or shows ads: Project Gutenberg's licence then asks for a royalty or for its name and pages to be taken out of the texts. Check it first.
 4. **Native testing:** TestFlight + Google Play 14-day closed test (12 testers).
 5. **Store launch** with 333 books (Waves 1–3; launch content is frozen there); then add books steadily ("New this week") toward 1,111.
 
@@ -68,6 +70,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (131 books, 3,489 cards; Wave 2 in progres
 
 ## 4. Future features (after v1)
 
+- **Full books in the app** (G chose this first, 2026-12-22): built. Each idea opens the book at its passage. The three scanned works are not shown, only linked.
 - **Match my content:** user shares text/link (free, on-device matcher) or audio/video (via BYOK AI) → app suggests matching cards. Share-sheet entry ("Share to MyStash").
 - **Community cards:** in-app submission (form/email, no server) → Genni curates → `[GPT]` formats → ships in updates with `contributor` credit. Curated-only publishing avoids live-UGC moderation rules.
 - **Contests:** e.g. "Card of the Month"; official rules name the developer as sponsor (Apple guideline 5.3).

@@ -14,6 +14,7 @@ import { AskAboutIdea } from '../components/AskGuide';
 import { Icon } from '../components/Icon';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar, styles as ui } from '../components/ui';
+import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { useWalk } from '../content/useWalk';
 import { useGuide } from '../guide/GuideProvider';
@@ -61,6 +62,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const { width, height } = useStage();
   const { markRead, toggleKept, kept } = useProgress();
   const guide = useGuide();
+  const { features } = useLibrary();
   const isKept = kept.some((k) => k.id === card.id);
   const hasPrevious = at > 0;
   const hasNext = at < count - 1 || walk === 'today';
@@ -126,9 +128,11 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
                     {text}
                   </Body>
                 ))}
-                {card.sourceUrl?.startsWith('https://') && (
+                {features.fullText && book.fullText ? (
+                  <Go label="Read it in the book" onPress={() => nav.navigate('Read', { bookId: book.id, card: card.id })} />
+                ) : card.sourceUrl?.startsWith('https://') ? (
                   <Go label="Read the original" onPress={() => Linking.openURL(card.sourceUrl!)} />
-                )}
+                ) : null}
               </Fold>
               {guide.open && (
                 <Fold title="Ask the guide">

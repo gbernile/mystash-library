@@ -25,6 +25,7 @@ import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
 import { ListenScreen } from './screens/ListenScreen';
 import { PlanScreen } from './screens/PlanScreen';
+import { ContentsScreen, EditionScreen, ReadScreen } from './screens/ReadScreen';
 import { ReceptionScreen } from './screens/Reception';
 import { CollectionScreen, RoomScreen, TopicsScreen } from './screens/Rooms';
 import { ClosingScreen, EntranceScreen } from './screens/Scenes';
@@ -94,6 +95,9 @@ function Museum() {
         <Stack.Screen name="Ideas" component={IdeasScreen} />
         <Stack.Screen name="Idea" component={IdeaScreen} />
         <Stack.Screen name="Listen" component={ListenScreen} />
+        <Stack.Screen name="Read" component={ReadScreen} />
+        <Stack.Screen name="Contents" component={ContentsScreen} />
+        <Stack.Screen name="Edition" component={EditionScreen} />
         <Stack.Screen name="Window" component={WindowScreen} />
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />

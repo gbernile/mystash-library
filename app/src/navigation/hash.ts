@@ -31,6 +31,12 @@ export function hashFor(place: { name: string; params?: unknown }): string {
       return `${p.walk === 'book' ? 'idea' : p.walk}-${p.id}`;
     case 'Listen':
       return `listen-${p.walk}-${p.id}`;
+    case 'Read':
+      return p.card ? `passage-${p.card}` : `read-${p.bookId}`;
+    case 'Contents':
+      return `contents-${p.bookId}`;
+    case 'Edition':
+      return `edition-${p.bookId}`;
     case 'Window':
       return `window-${p.id}`;
     default:
@@ -52,6 +58,10 @@ export function placeFor(hash: string, rooms: string[]): Place {
   if (kind === 'today' || kind === 'kept') return { name: 'Idea', params: { id: rest, walk: kind } };
   const listen = /^(book|today|kept)-(.+)$/.exec(rest);
   if (kind === 'listen' && listen) return { name: 'Listen', params: { id: listen[2]!, walk: listen[1] as Walk } };
+  if (kind === 'read') return { name: 'Read', params: { bookId: rest } };
+  if (kind === 'passage') return { name: 'Read', params: { bookId: rest.replace(/-\d+$/, ''), card: rest } };
+  if (kind === 'contents') return { name: 'Contents', params: { bookId: rest } };
+  if (kind === 'edition') return { name: 'Edition', params: { bookId: rest } };
   if (kind === 'window') return { name: 'Window', params: { id: rest } };
   return { name: 'Entrance', params: undefined };
 }

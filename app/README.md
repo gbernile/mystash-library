@@ -16,6 +16,7 @@ npm run web:preview    # self-contained web build in dist/
 | Folder | What it does |
 |---|---|
 | `src/content/` | Reads `catalog.json`, `decks/` and `art/` from this repo, keeps a copy on the phone, and falls back to the bundled catalogue and ten welcome cards when offline |
+| `src/reader/` | Whole books: fetches a text from `books/` and its list of chapters from `books/reader/`, keeps both on the phone, and lays them out in pages. See `books/README.md` |
 | `src/sources/` | News stories. The phone reads public RSS and Atom feeds (`feeds.ts`) at most twice a day; browsers can't, so the web version shows invented samples |
 | `src/matcher/` | Pairs a card with a story. Opens the window only when `echoEnabled === true`, needs two keyword hits or one phrase with the subject in the title, and skips sensitive news |
 | `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free |
