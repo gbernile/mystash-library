@@ -12,6 +12,7 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 - **Schema v3** on every card: `id, book, author, category, headline, insight, takeaway, sourceQuote, sourceCitation, sourceUrl, deepDive, keywords, bridgePrompt, echoEnabled, quiz`. Catalog entries carry `bookUrl`. `catalog.json` uses `schemaVersion: 3`.
 - **Verbatim quotes only**, copied from the named public-domain translation (Standard Ebooks preferred, otherwise Project Gutenberg). Keep Gutenberg credit/license wording wherever Gutenberg files are used.
 - **Source texts:** every deck's source text is stored in `books/` with its source and license (rules in `books/README.md`). New decks and their texts are committed together.
+- **Headlines:** 3–8 words (10 at most), sentence case, plain and concrete, one clear idea that makes someone want to tap. True to the card, neutral on politics and religion, no clickbait, no final full stop, no duplicates across the library.
 - **Quote clean-up:** keep the author's words and punctuation, but leave out things that only belong to the source file: `_italic_` underscores, footnote markers, section or page numbers in brackets, and editors' inserted citations. Write dashes as `—`, not `--`.
 - **`sourceCitation` is shown to readers:** work, chapter or section, translator, year, source (e.g. `Project Gutenberg #1227`). No notes about files or checking.
 - **Copyright screen:** first published in 1930 or earlier (US) **and** author + translator died in 1945 or earlier (EU/Spain).
@@ -43,7 +44,8 @@ _Last updated: 2026-12-22 by [CLAUDE] (Wave 1 complete: 111 books, 2,963 cards)_
 | Repo + GitHub Pages privacy policy | Live |
 | Catalog | Wave 1 complete: 111 books, 2,963 cards, all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
-| Next for `[GPT]` | Clean-up of Wave 1 cards (see the top `[CLAUDE]` entry in `AGENT_NOTES.md`). Wave 2 waits for Genni's go-ahead |
+| Wave 1 clean-up and headline pass | Done and audited |
+| Next for `[GPT]` | Wave 2, on hold until Genni's go-ahead |
 | Expo app | Not started — begins after Claude usage reset |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 

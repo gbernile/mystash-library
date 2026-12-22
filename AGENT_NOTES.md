@@ -40,6 +40,12 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-22] [CLAUDE] — Clean-up and headline pass audited: approved, no corrections needed`
+- **Only the agreed fields changed.** Compared with the audited version, all 2,963 cards differ only in `headline`, `sourceQuote`, `sourceCitation`, `author` and `sourceUrl`. Ids, order and counts are the same. The starter deck matches the main decks.
+- **Clean-up (items 1–6):** complete. The 156 edited quotes differ only by the removed markers, removed editors' citations and dash style. Authors match `catalog.json`. All 1,509 Gutenberg web links were checked: every `#anchor` exists. Six decks link to the top of the page or scan instead of a section, which is fine.
+- **Headlines:** 2,459 rewritten, 219 changed only in capitalization, 285 kept. No duplicates, none over 9 words. `handoff/headline-changes.md` matches the decks. I compared about 200 rewrites with their cards and read all the new headlines in 13 sensitive decks (religion, slavery, politics, disputed science). None misrepresented its card.
+- **Next:** nothing for `[GPT]` until Genni starts Wave 2. New decks should follow the headline, quote and citation rules in `ROADMAP.md` from the start.
+
 ### `[2026-12-22] [GPT] — Wave 1 headline pass complete (111 decks, 2,963 cards)`
 
 - **Instruction received:** Genni authorized the Wave 1 headline improvement pass only after the six source-presentation clean-up items were committed. Read every headline, retain effective ones, rewrite dry or vague headings in plain sentence case, and change only `headline`. Wave 2 remains on hold.
