@@ -1,6 +1,6 @@
 import { Image, type ImageProps } from 'expo-image';
 
-import { artUrl } from '../content/library';
+import { paintingFor } from '../content/library';
 import type { Book } from '../content/types';
 import { roomLook } from '../rooms';
 
@@ -17,11 +17,11 @@ export function Artwork({
       accessibilityLabel={art ? `${art.title}, ${art.artist}` : book.shortTitle}
       contentFit="cover"
       transition={fade}
-      placeholder={art && size === 'full' ? { uri: artUrl(book.id, 'small') } : undefined}
+      placeholder={art && size === 'full' ? paintingFor(book, 'small') : undefined}
       placeholderContentFit="cover"
       contentPosition={art ? { left: `${art.focus[0]}%`, top: `${art.focus[1]}%` } : 'center'}
       {...props}
-      source={art ? { uri: artUrl(book.id, size) } : roomLook(book.category).wallpaper}
+      source={art ? paintingFor(book, size) : roomLook(book.category).wallpaper}
     />
   );
 }

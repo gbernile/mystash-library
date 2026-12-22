@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
@@ -238,6 +239,14 @@ test('every book in the catalogue has a picture and its cards belong to it', () 
     assert.equal(deck.length, book.cardCount, book.id);
     assert.ok(deck.every((c: { id: string }) => c.id.replace(/-\d+$/, '') === book.id), book.id);
   }
+});
+
+test('the catalogue knows the current version of every deck, and the app carries that catalogue', () => {
+  for (const book of catalog.books) {
+    const deck = readFileSync(new URL(`../../decks/${book.id}.json`, import.meta.url));
+    assert.equal(book.deckVersion, createHash('sha256').update(deck).digest('hex').slice(0, 8), `${book.id}: run npm run snapshot`);
+  }
+  assert.deepEqual(JSON.parse(readFileSync(new URL('../src/content/bundled/catalog.json', import.meta.url), 'utf8')), catalog);
 });
 
 test('daily reminders name the books on show that day, and leave out days already visited', () => {

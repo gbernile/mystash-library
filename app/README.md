@@ -7,7 +7,7 @@ npm install
 npm start              # scan the code with Expo Go, or press w for the browser
 npm run typecheck
 npm test
-npm run snapshot       # refresh the library copy that ships inside the app
+npm run snapshot       # after any change to catalog.json, decks/ or art/: refresh deck versions and the catalogue inside the app
 npm run web:preview    # self-contained web build in dist/
 npm run web:host       # the same, with the settings for its public address
 ```
@@ -16,7 +16,7 @@ npm run web:host       # the same, with the settings for its public address
 
 | Folder | What it does |
 |---|---|
-| `src/content/` | Reads `catalog.json`, `decks/` and `art/` from this repo, keeps a copy on the phone, and falls back to the bundled catalogue and ten welcome cards when offline |
+| `src/content/` | Reads `catalog.json`, `decks/` and `art/` from this repo, and keeps a copy on the phone. The phone app is built with every deck and small painting inside (`builtIn.ts`), so all ideas open offline; it downloads only full-size paintings and decks that changed since. The web version fetches everything when needed |
 | `src/reader/` | Whole books: fetches a text from `books/` and its list of chapters from `books/reader/`, keeps both on the phone, and lays them out in pages. See `books/README.md` |
 | `src/sources/` | Today's news. The app downloads one small list, `window.json`, made four times a day by `tools/window` and kept on the `window` branch. A web page that can't reach it shows invented samples |
 | `src/matcher/` | Finds a card's stories in that list. Opens the window only when `echoEnabled === true`, and holds the words that mark sensitive news. Keyword matching is only for the samples |

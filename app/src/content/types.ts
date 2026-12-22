@@ -29,6 +29,8 @@ export type CatalogBook = {
   section?: string;
   cardCount: number;
   deckUrl: string;
+  /** Changes whenever the deck does. Set by `npm run snapshot`. */
+  deckVersion?: string;
   bookUrl?: string;
   /** The whole text can be read in the app. Set by tools/build_reader.py. */
   fullText?: boolean;
@@ -52,6 +54,7 @@ export type Artwork = {
   artist: string;
   date: string;
   source: string;
+  objectId: number;
   /** Width divided by height. */
   ratio: number;
   /** The part to show when the picture is cropped, as percentages from the left and top. */
