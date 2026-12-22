@@ -2,6 +2,7 @@
 // only relative addresses, so it can be hosted in any folder. Run: npm run web:preview
 // Decks are packed into one file per room to stay under hosting limits on the number of files.
 import { execSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { cpSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,7 +28,9 @@ rmSync(join(dist, 'assets'), { recursive: true });
 const scripts = join(dist, '_expo/static/js/web');
 const bundle = readdirSync(scripts).find((name) => name.endsWith('.js'));
 const code = readFileSync(join(scripts, bundle), 'utf8').replace(/(["'])\/assets\/([^"']+)\1/g, (_, q, path) => `${q}./media/${basename(path)}${q}`);
-writeFileSync(join(dist, 'app.js'), code);
+// A new name for each version, so browsers never show an old one
+const appFile = `app-${createHash('sha256').update(code).digest('hex').slice(0, 10)}.js`;
+writeFileSync(join(dist, appFile), code);
 rmSync(join(dist, '_expo'), { recursive: true });
 
 const { books } = JSON.parse(readFileSync(join(root, 'catalog.json'), 'utf8'));
@@ -53,7 +56,7 @@ const page = join(dist, 'index.html');
 writeFileSync(
   page,
   readFileSync(page, 'utf8')
-    .replace(/<script src="[^"]*\.js"/, () => `${unpack}\n  <script src="./app.js"`)
+    .replace(/<script src="[^"]*\.js"/, () => `${unpack}\n  <script src="./${appFile}"`)
     .replace('href="/', 'href="./')
     .replace(
       /<title>.*<\/title>/,

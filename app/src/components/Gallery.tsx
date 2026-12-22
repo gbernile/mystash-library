@@ -105,6 +105,7 @@ export function Gallery({
   });
 
   const work = works[at];
+  const sections = [...new Set(works.flatMap((w) => w.section ?? []))];
   // Bare walls on either side of the first and last picture
   const walls = [];
   for (let i = at - 2; i <= at + 2; i++) {
@@ -124,7 +125,7 @@ export function Gallery({
       </GestureDetector>
 
       <LinearGradient
-        pointerEvents="none"
+        pointerEvents="box-none"
         colors={['rgba(8,5,4,0.78)', 'rgba(8,5,4,0.45)', 'rgba(8,5,4,0)']}
         locations={[0, 0.6, 1]}
         style={[styles.header, { paddingTop: insets.top + 9 }]}
@@ -132,7 +133,25 @@ export function Gallery({
         <Title numberOfLines={1} style={styles.heading}>
           {heading}
         </Title>
-        {(work?.section ?? note) ? <Small style={styles.note}>{work?.section ?? note}</Small> : null}
+        {note ? <Small style={styles.note}>{note}</Small> : null}
+        {sections.length > 1 && (
+          <View style={styles.sections}>
+            {sections.map((name) => {
+              const here = name === work?.section;
+              return (
+                <Pressable
+                  key={name}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: here }}
+                  onPress={() => face(works.findIndex((w) => w.section === name))}
+                  style={[styles.section, here && styles.sectionHere]}
+                >
+                  <Text style={[styles.sectionText, here && { color: colors.amber }]}>{name}</Text>
+                </Pressable>
+              );
+            })}
+          </View>
+        )}
       </LinearGradient>
       <TopBar>
         <BackButton />
@@ -236,6 +255,11 @@ const styles = StyleSheet.create({
   header: { position: 'absolute', top: 0, left: 0, right: 0, paddingLeft: 60, paddingRight: 24, paddingBottom: 46 },
   heading: { fontSize: 36, lineHeight: 46 },
   note: { color: '#E6D6C6', marginTop: 2 },
+  // starts under the back button, so both names fit on a small phone
+  sections: { flexDirection: 'row', gap: 22, marginLeft: -36, marginTop: 6 },
+  section: { minHeight: 44, justifyContent: 'center', borderBottomWidth: 2, borderBottomColor: 'transparent' },
+  sectionHere: { borderBottomColor: colors.amber },
+  sectionText: { fontFamily: fonts.display, fontSize: 24, lineHeight: 30, color: colors.ivory },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 74, paddingHorizontal: 24 },
   caption: { minHeight: 96 },
   captionTitle: { fontFamily: fonts.display, fontSize: 31, lineHeight: 36, color: colors.ivory, marginBottom: 5 },

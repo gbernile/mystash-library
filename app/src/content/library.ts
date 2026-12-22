@@ -13,8 +13,11 @@ export const bundledShelf: Shelf = {
   art: bundledArt as unknown as ArtManifest,
 };
 
-async function download(url: string): Promise<string> {
-  const response = await fetch(url);
+/** Always ask whether there is a newer copy, or an old cached one would replace the bundled catalogue. */
+const FRESH: RequestInit = { cache: 'no-cache' };
+
+async function download(url: string, options?: RequestInit): Promise<string> {
+  const response = await fetch(url, options);
   if (!response.ok) throw new Error(`${response.status} for ${url}`);
   return response.text();
 }
@@ -40,8 +43,8 @@ export async function savedShelf(): Promise<Shelf | null> {
 
 export async function latestShelf(): Promise<Shelf | null> {
   const [catalog, art] = await Promise.all([
-    download(`${LIBRARY_BASE}/catalog.json`),
-    download(`${LIBRARY_BASE}/art/art.json`),
+    download(`${LIBRARY_BASE}/catalog.json`, FRESH),
+    download(`${LIBRARY_BASE}/art/art.json`, FRESH),
   ]);
   const shelf = parseShelf(catalog, art);
   if (shelf) {
