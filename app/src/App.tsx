@@ -20,7 +20,7 @@ import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
 import { ClassicScreen, OfferStoryScreen } from './screens/ContributeForms';
-import { ContributeScreen, MyContentScreen, VisitorIdeaScreen, WallScreen } from './screens/ContributorScreens';
+import { BroughtScreen, ContributeScreen, MyContentScreen, VisitorIdeaScreen, WallScreen } from './screens/ContributorScreens';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
 import { GuideScreen } from './screens/GuideScreen';
 import { DebateScreen, DebatesScreen, HallScreen, HallTopicScreen, TalkScreen } from './screens/HallScreens';
@@ -119,6 +119,7 @@ function Museum() {
             <Stack.Screen name="Contribute" component={ContributeScreen} />
             <Stack.Screen name="Classic" component={ClassicScreen} />
             <Stack.Screen name="OfferStory" component={OfferStoryScreen} />
+            <Stack.Screen name="Brought" component={BroughtScreen} />
           </>
         )}
         <Stack.Screen name="Collection" component={CollectionScreen} />

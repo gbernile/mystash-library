@@ -13,9 +13,9 @@ import { Plaque } from '../components/Plaque';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, DimPage, Fold, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
-import { asBook, type VisitorIdea } from '../content/contributions';
+import { asBook } from '../content/contributions';
 import { useLibrary } from '../content/LibraryProvider';
-import type { Sent } from '../contribute/draft';
+import { standing, type Standing } from '../contribute/draft';
 import { useContributions } from '../contribute/useContributions';
 import { useNav, type Routes } from '../navigation/routes';
 import { colors, fonts, useStage } from '../theme';
@@ -88,8 +88,9 @@ export function ContributeScreen() {
   const insets = useSafeAreaInsets();
   const { width } = useStage();
   const { watch, arrows } = useScrollArrows();
-  const { visitorIdeas, visitorStories, books } = useLibrary();
-  const { idea, sent, withdraw } = useContributions();
+  const { books } = useLibrary();
+  const { idea } = useContributions();
+  const brought = useBrought();
   const painting = books.find(({ id }) => id === 'how-to-live-24-hours') ?? books[0];
   return (
     <Stage>
@@ -118,7 +119,20 @@ export function ContributeScreen() {
             />
             <Way picture={<Image source={require('../../assets/museum/plaque.jpg')} contentFit="cover" style={styles.fill} />} name="An idea of your own" line="Original ideas deserve a room of their own. We’re preparing it with care." />
           </View>
-          <Mine sent={sent} hung={visitorIdeas} shown={visitorStories.map(({ ref, card }) => ({ ref, card }))} withdraw={withdraw} />
+          {brought.length > 0 && (
+            <View>
+              <Title style={styles.sub}>What you’ve sent</Title>
+              {brought.map(({ item, line }) => (
+                <Pressable key={item.ref} accessibilityRole="button" onPress={() => nav.navigate('Brought', { ref: item.ref })} style={styles.door}>
+                  <View style={{ flex: 1 }}>
+                    <Text style={styles.name}>{item.headline}</Text>
+                    <Small style={{ color: colors.amber }}>{line}</Small>
+                  </View>
+                  <Icon name="next" size={22} />
+                </Pressable>
+              ))}
+            </View>
+          )}
           <Go quiet label="To the visitors’ wall" onPress={() => nav.navigate('Wall')} />
         </View>
       </ScrollView>
@@ -131,49 +145,118 @@ export function ContributeScreen() {
   );
 }
 
-/** What became of the things sent from this device. */
-function Mine({ sent, hung, shown, withdraw }: { sent: Sent[]; hung: VisitorIdea[]; shown: { ref: string; card: string }[]; withdraw: (gone: Sent) => Promise<unknown> }) {
+const STANDS: Record<Standing, string> = {
+  wall: 'It hangs on the visitors’ wall',
+  window: 'It opened the window',
+  leaving: 'Taken back, and coming down within a few days',
+  checking: 'Only yours while the museum checks it',
+  yours: 'Only yours',
+};
+
+/** What this device sent, and what became of it. */
+export function useBrought() {
+  const { visitorIdeas, visitorStories } = useLibrary();
+  return useContributions().sent.map((item) => {
+    const stands = standing(item, visitorIdeas, visitorStories);
+    return { item, stands, line: STANDS[stands] };
+  });
+}
+
+/** Something this visitor brought, as they wrote it. Only this device has this page. */
+export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
   const nav = useNav();
-  const [asking, setAsking] = useState<string | null>(null);
+  const { width } = useStage();
+  const { visitorIdeas } = useLibrary();
+  const { loaded, withdraw, forget } = useContributions();
+  const found = useBrought().find(({ item }) => item.ref === route.params.ref);
+  const [asking, setAsking] = useState(false);
   const [failed, setFailed] = useState(false);
-  if (!sent.length) return null;
+  if (!found) {
+    if (!loaded) return <Stage>{null}</Stage>;
+    return (
+      <NotHere title="This one isn’t here" line="What you bring to the museum is kept only on the device you sent it from.">
+        <Go label="Your collection" onPress={() => nav.navigate('Collection', undefined, { pop: true })} />
+      </NotHere>
+    );
+  }
+  const { item, stands, line } = found;
+  const { idea, offer } = item;
+  const work = visitorIdeas.find(({ ref }) => ref === item.ref);
+  const mine = stands === 'yours';
+  const act = async () => {
+    if (mine) {
+      nav.navigate('Collection', undefined, { pop: true });
+      return forget(item);
+    }
+    setFailed((await withdraw(item)) !== 'arrived');
+    setAsking(false);
+  };
   return (
-    <View>
-      <Title style={styles.sub}>What you’ve sent</Title>
-      {sent.map((item) => {
-        const work = hung.find(({ ref }) => ref === item.ref);
-        const story = shown.find(({ ref }) => ref === item.ref);
-        const chosen = work || story;
-        return (
-          <View key={item.ref} style={styles.mine}>
-            <Text style={styles.name}>{item.headline}</Text>
-            <Small style={{ color: colors.amber }}>{work ? 'It hangs on the visitors’ wall' : story ? 'It opened the window' : 'Sent, and being checked'}</Small>
-            {asking === item.ref ? (
+    <DimPage title={item.headline}>
+      <View style={{ gap: 16 }}>
+        <Small style={{ color: colors.amber }}>{line}</Small>
+        {idea && (
+          <>
+            <Small>
+              {idea.author}, {idea.work}
+            </Small>
+            <Body>{idea.insight}</Body>
+            <Body style={styles.takeaway}>{idea.takeaway}</Body>
+            <View>
+              <Fold title="Go deeper">
+                <Body style={{ fontFamily: fonts.italic }}>“{idea.quote}”</Body>
+                <Small>{[idea.place, idea.edition, idea.year].filter(Boolean).join(', ')}</Small>
+                <Body delta={-0.5}>{idea.today}</Body>
+                <Go label="Read it online" onPress={() => Linking.openURL(idea.link)} />
+              </Fold>
+              <Fold title="The question">
+                <Body>{idea.question}</Body>
+                <Small>Right: {idea.right}</Small>
+                <Small>Wrong: {idea.wrong1}</Small>
+                <Small>Wrong: {idea.wrong2}</Small>
+              </Fold>
+            </View>
+          </>
+        )}
+        {offer && (
+          <>
+            <Body>{offer.why}</Body>
+            <View>
+              <Go label="Read the story" onPress={() => Linking.openURL(offer.link)} />
+              <Go quiet label="See the idea" onPress={() => nav.navigate('Idea', { id: offer.card, walk: 'book' })} />
+            </View>
+          </>
+        )}
+        {(idea || offer) && (stands === 'wall' || stands === 'window') && (
+          <View style={{ marginHorizontal: -24 }}>
+            <Plaque name={(idea ?? offer)!.name} thanks={idea ? `Who brought us ${idea.author}’s words` : 'With the museum’s thanks'} width={width} />
+          </View>
+        )}
+        <View>
+          {stands === 'wall' && work && <Go label="See it on the wall" onPress={() => nav.navigate('VisitorIdea', { id: work.id })} />}
+          {stands === 'window' && offer && <Go label="See it at the window" onPress={() => nav.navigate('Window', { id: offer.card })} />}
+          {stands !== 'leaving' &&
+            (asking ? (
               <Animated.View entering={FadeIn.duration(250)}>
-                <Small>{chosen ? 'It will be taken down, usually within a few days.' : 'The museum will delete it.'}</Small>
+                <Small>
+                  {mine
+                    ? 'This is the only copy. It can’t be brought back.'
+                    : stands === 'checking'
+                      ? 'The museum will delete it. It stays here in your collection.'
+                      : 'It will be taken down, usually within a few days. It stays here in your collection.'}
+                </Small>
                 <View style={styles.two}>
-                  <Go
-                    label="Take it back"
-                    onPress={async () => {
-                      setFailed((await withdraw(item)) !== 'arrived');
-                      setAsking(null);
-                    }}
-                  />
-                  <Go quiet label="Leave it" onPress={() => setAsking(null)} />
+                  <Go label={mine ? 'Remove it' : 'Take it back'} onPress={act} />
+                  <Go quiet label="Leave it" onPress={() => setAsking(false)} />
                 </View>
               </Animated.View>
             ) : (
-              <View style={styles.two}>
-                {work && <Go label="See it" onPress={() => nav.navigate('VisitorIdea', { id: work.id })} />}
-                {story && <Go label="See it" onPress={() => nav.navigate('Window', { id: story.card })} />}
-                <Go quiet label="Take it back" onPress={() => setAsking(item.ref)} />
-              </View>
-            )}
-          </View>
-        );
-      })}
-      {failed && <Small style={{ color: colors.amber }}>That didn’t work. Check your connection and try again.</Small>}
-    </View>
+              <Go quiet label={mine ? 'Remove it from your collection' : 'Take it back from the museum'} onPress={() => setAsking(true)} />
+            ))}
+          {failed && <Small style={{ color: colors.amber }}>That didn’t work. Check your connection and try again.</Small>}
+        </View>
+      </View>
+    </DimPage>
   );
 }
 
@@ -288,6 +371,5 @@ const styles = StyleSheet.create({
   takeaway: { fontFamily: fonts.italic, color: colors.amber },
   ends: { flexDirection: 'row', justifyContent: 'space-between', marginTop: 14 },
   sub: { fontSize: 29, lineHeight: 33, marginBottom: 12 },
-  mine: { borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 12, paddingBottom: 4, gap: 2 },
   two: { flexDirection: 'row', justifyContent: 'space-between' },
 });

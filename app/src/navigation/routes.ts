@@ -33,6 +33,8 @@ export type Routes = {
   /** A news story for an idea whose window is dark. Without an id, the visitor chooses one. */
   OfferStory: { id?: string };
   Collection: undefined;
+  /** Something this visitor sent, kept on this device. */
+  Brought: { ref: string };
   Desk: undefined;
   Guide: undefined;
   Match: undefined;

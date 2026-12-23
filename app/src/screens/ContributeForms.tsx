@@ -21,7 +21,7 @@ import { colors, fonts, useStage } from '../theme';
 const FAILED = 'It couldn’t be sent from here. Your words are safe on this device. Check your connection and try again.';
 const ENOUGH = 'That’s enough for today. This one is saved on your device, so you can send it tomorrow.';
 const KEEPING =
-  'Only the museum’s makers read what you send. What isn’t chosen is deleted after six months at the latest. The museum doesn’t ask for your address, so it can’t write back: this device remembers what you sent.';
+  'Only the museum’s makers read what you send. What isn’t chosen is deleted after six months at the latest. The museum doesn’t ask for your address, so it can’t write back. Your own copy stays in Your collection, on this device only.';
 
 function Field({ label, hint, longest, style, ...input }: { label: string; hint?: string; longest: number } & TextInputProps) {
   const left = longest - (input.value?.length ?? 0);
@@ -80,11 +80,12 @@ function Thanks({ line, name, again }: { line: string; name: string; again: () =
     <DimPage key="thanks" title="Thank you">
       <View style={{ gap: 14 }}>
         <Body accessibilityLiveRegion="polite">{line}</Body>
-        <Body>Come back to “Contribute to the museum” on this device to see what became of it.</Body>
+        <Body>It hangs in Your collection now, on this device. Until the museum chooses it, only you can see it there.</Body>
         <View style={{ marginHorizontal: -24, marginVertical: 8 }}>
           <Plaque name={name} thanks="With the museum’s thanks" width={width} />
         </View>
-        <Go label="Bring another" onPress={again} />
+        <Go label="See it in your collection" onPress={() => nav.navigate('Collection')} />
+        <Go quiet label="Bring another" onPress={again} />
         <Go quiet label="Back to the reception" onPress={() => nav.navigate('Reception', undefined, { pop: true })} />
       </View>
     </DimPage>

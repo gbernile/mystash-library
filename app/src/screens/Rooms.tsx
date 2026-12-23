@@ -1,7 +1,8 @@
 import type { StaticScreenProps } from '@react-navigation/native';
 
-import { Gallery } from '../components/Gallery';
+import { Gallery, type Hung } from '../components/Gallery';
 import { Go, Stage } from '../components/ui';
+import { asBook } from '../content/contributions';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useNav, type Routes } from '../navigation/routes';
@@ -9,6 +10,7 @@ import { useProgress } from '../progress/ProgressProvider';
 import { COLLECTION_WALL, ROOM_NAMES, roomLook } from '../rooms';
 import { curly } from '../content/typography';
 import { useOpenBook } from '../today/openBook';
+import { useBrought } from './ContributorScreens';
 
 export function RoomScreen({ route }: StaticScreenProps<Routes['Room']>) {
   const nav = useNav();
@@ -70,23 +72,35 @@ export function TopicsScreen() {
   );
 }
 
+const BROUGHT = 'What you brought';
+
 export function CollectionScreen() {
   const nav = useNav();
-  const { byId } = useLibrary();
+  const { byId, features, rooms, visitorIdeas } = useLibrary();
   const { kept } = useProgress();
-  const works = kept.flatMap(({ id, headline }) => {
+  const sent = useBrought();
+  const ideas: Hung[] = kept.flatMap(({ id, headline }) => {
     const book = byId.get(bookIdOf(id));
-    return book ? [{ key: id, book, title: curly(headline), line: `${book.author}, ${book.shortTitle}` }] : [];
+    return book ? [{ key: id, book, section: 'Ideas you kept', title: curly(headline), line: `${book.author}, ${book.shortTitle}` }] : [];
   });
+  // What this visitor brought hangs here too, whether or not the museum ever shows it
+  const brought: Hung[] = (features.contributors ? sent : []).flatMap(({ item, line }) => {
+    const hung = visitorIdeas.find(({ ref }) => ref === item.ref);
+    // Until it has a painting of its own, it borrows one: from the idea's book, or from its room
+    const room = rooms.get(item.idea?.room ?? '') ?? [];
+    const book = hung ? asBook(hung) : ((item.offer && byId.get(bookIdOf(item.offer.card))) ?? room.find(({ author }) => author === item.idea?.author) ?? room[0] ?? [...byId.values()][0]);
+    return book ? [{ key: item.ref, book, section: BROUGHT, title: item.headline, line }] : [];
+  });
+  const works = [...ideas, ...brought];
   return (
     <Stage>
       <Gallery
         id="collection"
         wall={COLLECTION_WALL}
         heading="Your collection"
-        note={works.length ? `${works.length} ${works.length > 1 ? 'ideas' : 'idea'} you’ve kept` : undefined}
+        note={ideas.length && !brought.length ? `${ideas.length} ${ideas.length > 1 ? 'ideas' : 'idea'} you’ve kept` : undefined}
         works={works}
-        onOpen={(work) => nav.navigate('Idea', { id: work.key, walk: 'kept' })}
+        onOpen={(work) => (work.section === BROUGHT ? nav.navigate('Brought', { ref: work.key }) : nav.navigate('Idea', { id: work.key, walk: 'kept' }))}
         empty={{ title: 'These walls are waiting', line: 'Open an idea and tap the bookmark to hang it here.' }}
         footer={<Go quiet label="Floor plan" onPress={() => nav.navigate('Plan', undefined, { pop: true })} />}
       />

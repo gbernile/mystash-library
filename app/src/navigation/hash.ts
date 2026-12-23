@@ -55,6 +55,8 @@ export function hashFor(place: { name: string; params?: unknown }): string {
       return `debate-${p.id}`;
     case 'VisitorIdea':
       return `${p.id}`;
+    case 'Brought':
+      return `brought-${p.ref}`;
     case 'OfferStory':
       return p.id ? `offer-${p.id}` : 'offer';
     case 'Window':
@@ -78,6 +80,7 @@ export function placeFor(hash: string, rooms: string[]): Place {
   if (kind === 'talk') return { name: 'Talk', params: { bookId: rest } };
   if (kind === 'debate') return { name: 'Debate', params: { id: rest } };
   if (kind === 'visitor') return { name: 'VisitorIdea', params: { id: text } };
+  if (kind === 'brought') return { name: 'Brought', params: { ref: rest } };
   if (kind === 'ideas') return { name: 'Ideas', params: { bookId: rest } };
   if (kind === 'idea') return { name: 'Idea', params: { id: rest, walk: 'book' } };
   // Addresses from before December 2026

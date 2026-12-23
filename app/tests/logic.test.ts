@@ -17,7 +17,7 @@ import { AI_APPS, deskMessageFor, deskNewsOpener, linkInto, messageFor, MUSEUM_N
 import { answerContribute, cleanIdea, ROOMS } from '../hosting/contribute.mjs';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
 import { contributionsIn, withStories } from '../src/content/contributions.ts';
-import { BLANK, classicMessage, LONGEST, missing, missingOffer, newCodes, readAnswer, ROOM_NAMES, samePassage, type Classic } from '../src/contribute/draft.ts';
+import { BLANK, classicMessage, LONGEST, missing, missingOffer, newCodes, readAnswer, ROOM_NAMES, samePassage, standing, type Classic } from '../src/contribute/draft.ts';
 import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { curly } from '../src/content/typography.ts';
@@ -604,5 +604,16 @@ test('the visitors’ wall shows whole ideas only, the newest first, and a visit
   const card = { id: 'walden-004', echoEnabled: true };
   assert.deepEqual(storiesFor(card, withStories(news, visitorStories, Date.parse('2026-12-23'))).map(({ id, by }) => [id, by]), [['b', 'Ann'], ['x', undefined]]);
   assert.deepEqual(withStories(news, visitorStories, Date.parse('2027-03-01')), news);
-  for (const hash of ['wall', 'my-content', 'contribute', 'bring-classic', 'offer', 'offer-walden-004', 'visitor-001', 'visitors']) assert.equal(hashFor(placeFor(hash, [])), hash);
+  for (const hash of ['wall', 'my-content', 'contribute', 'bring-classic', 'offer', 'offer-walden-004', 'visitor-001', 'brought-0a1b', 'visitors']) assert.equal(hashFor(placeFor(hash, [])), hash);
+});
+
+test('a contribution stays its visitor’s own until the museum shows it', () => {
+  const now = Date.parse('2026-12-23');
+  const sent = { ref: 'a', key: 'k', headline: 'x', day: '2026-12-20' };
+  assert.equal(standing(sent, [], [], now), 'checking');
+  assert.equal(standing({ ...sent, day: '2026-05-01' }, [], [], now), 'yours');
+  assert.equal(standing({ ...sent, back: true }, [], [], now), 'yours');
+  assert.equal(standing(sent, [{ ref: 'a' }], [], now), 'wall');
+  assert.equal(standing(sent, [], [{ ref: 'a' }], now), 'window');
+  assert.equal(standing({ ...sent, back: true }, [{ ref: 'a' }], [], now), 'leaving');
 });

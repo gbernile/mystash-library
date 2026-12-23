@@ -23,8 +23,21 @@ export type Classic = {
 };
 /** A news story for an idea whose window is dark. `card` is the idea's id. */
 export type Offer = { card: string; link: string; why: string; name: string };
-/** What this device remembers of something it sent. `key` is the secret half: with it, it can be taken back. */
-export type Sent = { ref: string; key: string; headline: string; day: string };
+/**
+ * What this device remembers of something it sent, word for word. `key` is the secret half: with it, it can be taken back.
+ * `back` says that it was. Ones sent before the words were kept have only their headline.
+ */
+export type Sent = { ref: string; key: string; headline: string; day: string; idea?: Classic; offer?: Offer; back?: boolean };
+
+/** What isn't chosen is deleted from the letter box after this long (hosting/contribute.mjs). */
+const WAITS = 180 * 24 * 60 * 60 * 1000;
+export type Standing = 'wall' | 'window' | 'leaving' | 'checking' | 'yours';
+/** Where a contribution stands. Until the museum shows it, and after, it belongs to this device alone. */
+export function standing({ ref, day, back }: Sent, ideas: { ref: string }[], stories: { ref: string }[], now = Date.now()): Standing {
+  const shown = ideas.some((x) => x.ref === ref) ? 'wall' : stories.some((x) => x.ref === ref) ? 'window' : undefined;
+  if (shown) return back ? 'leaving' : shown;
+  return !back && now - Date.parse(day) < WAITS ? 'checking' : 'yours';
+}
 
 /** The museum's rooms, in the words the letter box knows. */
 export const ROOM_NAMES = ['Philosophy', 'Strategy', 'Psychology', 'Economics', 'Literature', 'History', 'Science'];
