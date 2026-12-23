@@ -19,11 +19,14 @@ import { NoteTab } from './notes/NoteTab';
 import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { ROOM_NAMES } from './rooms';
+import { ContributeScreen, VisitorIdeaScreen, WallScreen } from './screens/ContributorScreens';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
 import { GuideScreen } from './screens/GuideScreen';
+import { DebateScreen, DebatesScreen, HallScreen, HallTopicScreen, TalkScreen } from './screens/HallScreens';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
 import { ListenScreen } from './screens/ListenScreen';
+import { MatchScreen } from './screens/MatchScreen';
 import { PlanScreen } from './screens/PlanScreen';
 import { ContentsScreen, EditionScreen, ReadScreen } from './screens/ReadScreen';
 import { ReceptionScreen } from './screens/Reception';
@@ -98,9 +101,26 @@ function Museum() {
         <Stack.Screen name="Contents" component={ContentsScreen} />
         <Stack.Screen name="Edition" component={EditionScreen} />
         <Stack.Screen name="Window" component={WindowScreen} />
+        {features.hall && (
+          <>
+            <Stack.Screen name="Hall" component={HallScreen} />
+            <Stack.Screen name="HallTopic" component={HallTopicScreen} />
+            <Stack.Screen name="Talk" component={TalkScreen} />
+            <Stack.Screen name="Debates" component={DebatesScreen} />
+            <Stack.Screen name="Debate" component={DebateScreen} />
+          </>
+        )}
+        {features.contributors && (
+          <>
+            <Stack.Screen name="Wall" component={WallScreen} />
+            <Stack.Screen name="VisitorIdea" component={VisitorIdeaScreen} />
+            <Stack.Screen name="Contribute" component={ContributeScreen} />
+          </>
+        )}
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
         {features.guide && <Stack.Screen name="Guide" component={GuideScreen} />}
+        {features.match && <Stack.Screen name="Match" component={MatchScreen} />}
         <Stack.Screen name="Book" component={BookScreen} />
         <Stack.Screen name="About" component={AboutScreen} />
         <Stack.Screen name="Closing" component={ClosingScreen} />

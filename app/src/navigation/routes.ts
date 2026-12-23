@@ -18,9 +18,19 @@ export type Routes = {
   Contents: { bookId: string };
   Edition: { bookId: string };
   Window: { id: string };
+  Hall: undefined;
+  HallTopic: { room: string };
+  Talk: { bookId: string };
+  Debates: undefined;
+  Debate: { id: string };
+  /** The visitors' wall, with the ideas the museum chose. */
+  Wall: undefined;
+  VisitorIdea: { id: string };
+  Contribute: undefined;
   Collection: undefined;
   Desk: undefined;
   Guide: undefined;
+  Match: undefined;
   Book: undefined;
   About: undefined;
   Closing: undefined;

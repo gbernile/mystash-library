@@ -7,6 +7,8 @@ import { cpSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, write
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { DEPTH } from '../../match/meaning.mjs';
+
 const app = fileURLToPath(new URL('../', import.meta.url));
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const dist = join(app, 'dist');
@@ -66,9 +68,33 @@ const compact = (file) => JSON.stringify(JSON.parse(readFileSync(file, 'utf8')))
 const library = join(dist, 'library');
 mkdirSync(library);
 cpSync(join(root, 'catalog.json'), join(library, 'catalog.json'));
+for (const list of ['talks.json', 'contributions.json']) cpSync(join(root, list), join(library, list));
 mkdirSync(join(library, 'decks'));
 for (const { id } of books) writeFileSync(join(library, 'decks', `${id}.json`), compact(join(root, 'decks', `${id}.json`)));
 cpSync(join(root, 'art'), join(library, 'art'), { recursive: true });
+
+// "Match my content": the reader, and every idea as it reads them, in one file
+const match = join(dist, 'match');
+mkdirSync(match);
+for (const file of ['meaning.mjs', 'worker.mjs']) cpSync(join(root, 'match', file), join(match, file));
+for (const file of ['ort.wasm.min.mjs', 'ort-wasm-simd-threaded.mjs', 'ort-wasm-simd-threaded.wasm']) cpSync(join(app, 'node_modules/onnxruntime-web/dist', file), join(match, file));
+const named = (name, end, bytes) => {
+  const file = `${name}-${createHash('sha256').update(bytes).digest('hex').slice(0, 10)}${end}`;
+  writeFileSync(join(match, file), bytes);
+  return file;
+};
+const model = readFileSync(join(root, 'match/model/model.onnx'));
+const ideas = books.map(({ id }) => readFileSync(join(root, 'match/ideas', `${id}.bin`)));
+writeFileSync(
+  join(match, 'files.json'),
+  JSON.stringify({
+    model: named('model', '.onnx', model),
+    size: model.length,
+    vocabulary: named('words', '.txt', readFileSync(join(root, 'match/model/vocab.txt'))),
+    ideas: named('ideas', '.bin', Buffer.concat(ideas)),
+    books: books.map(({ id }, i) => ({ id, count: ideas[i].length / DEPTH })),
+  }),
+);
 
 // Whole books, for the ones the app can open
 mkdirSync(join(library, 'books/reader'), { recursive: true });

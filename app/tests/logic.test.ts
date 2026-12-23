@@ -1,15 +1,23 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { readFileSync, statSync } from 'node:fs';
 import { test } from 'node:test';
 
 import { bestVoice, partsOf, placeOf, scriptFor, sentences } from '../src/audio/script.ts';
 import { nextSpeed, rateFor } from '../src/audio/speed.ts';
+import { debatesIn, ideaOf, pageOfFilm, playerOf, talksIn } from '../src/content/talks.ts';
+import { decoded, publicPage } from '../hosting/article.mjs';
+import { given, mayNeedHelp } from '../src/matcher/given.ts';
+import { DEPTH, passagesOf } from '../../match/meaning.mjs';
+import { deckOf, versionOf } from '../../match/prepare.mjs';
 import { inSections } from '../src/content/sections.ts';
 import { isSensitive, storiesFor } from '../src/matcher/match.ts';
-import type { Book, Card } from '../src/content/types.ts';
+import type { Book, Card, Catalog } from '../src/content/types.ts';
 import { deskMessageFor, deskNewsOpener, messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
+import { answerContribute, cleanIdea, ROOMS } from '../hosting/contribute.mjs';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
+import { visitorIdeasIn } from '../src/content/contributions.ts';
+import { BLANK, LONGEST, missing, newCodes } from '../src/contribute/draft.ts';
 import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { curly } from '../src/content/typography.ts';
@@ -435,4 +443,113 @@ test('one sender can’t use up everybody’s notes, and addresses aren’t kept
   assert.ok(most.sender < most.all / 10);
   assert.equal(sender, '1.2.3.4');
   assert.ok(!JSON.stringify(notes).includes('1.2.3.4'));
+});
+
+test('a talk needs a plain name at TED or YouTube, and says which idea it goes with', () => {
+  const talk = { title: 'A', channel: 'TED', why: 'Because.', idea: 7 };
+  const talks = talksIn({ talks: { a: { ...talk, ted: 'someone_a_talk' }, b: { ...talk, youtube: 'abc-DEF_123' }, c: talk, d: { ...talk, ted: '../x' }, e: { ...talk, youtube: 'abc"onload' }, f: null } });
+  assert.deepEqual([...talks.keys()], ['a', 'b']);
+  assert.equal(playerOf(talks.get('a')!), 'https://embed.ted.com/talks/someone_a_talk');
+  assert.match(playerOf(talks.get('b')!), /^https:\/\/www\.youtube-nocookie\.com\/embed\/abc-DEF_123\?/);
+  assert.equal(pageOfFilm(talks.get('b')!), 'https://www.youtube.com/watch?v=abc-DEF_123');
+  assert.equal(ideaOf('the-prince', talks.get('a')!), 'the-prince-007');
+  for (const damaged of [null, [], {}, { talks: 3 }, 'x']) assert.equal(talksIn(damaged).size, 0);
+});
+
+test('a debate needs a question, a film that can play here, and ideas', () => {
+  const debate = { question: 'Why?', room: 'Philosophy', title: 'A', channel: 'B', why: 'Because.', youtube: 'abc-DEF_123', ideas: ['the-prince-007'] };
+  const debates = debatesIn({ debates: { a: debate, b: { ...debate, youtube: 'x"' }, c: { ...debate, ideas: 'the-prince-007' }, d: { ...debate, question: undefined }, e: null } });
+  assert.deepEqual(debates.map(({ id }) => id), ['a']);
+  for (const damaged of [null, [], {}, { debates: 3 }, 'x']) assert.equal(debatesIn(damaged).length, 0);
+});
+
+test('the lecture hall and its talks have addresses of their own', () => {
+  const rooms = ['Philosophy'];
+  for (const hash of ['hall', 'hall-philosophy', 'talk-the-prince', 'debates', 'debate-free-will']) assert.equal(hashFor(placeFor(hash, rooms)), hash);
+  assert.equal(placeFor('hall-nowhere', rooms).name, 'Entrance');
+});
+
+test('what a visitor puts in the box is told apart', () => {
+  assert.equal(given('  ').kind, 'nothing');
+  assert.equal(given('hello there').kind, 'short');
+  assert.equal(given('money can’t buy happiness').kind, 'text');
+  assert.deepEqual(given('www.nature.com/articles/x'), { kind: 'article', url: 'https://www.nature.com/articles/x' });
+  for (const link of ['https://youtu.be/abc', 'https://www.youtube.com/watch?v=abc', 'https://example.org/talk.mp3']) assert.equal(given(link).kind, 'recording');
+  assert.equal(given('Read https://example.org because it is good').kind, 'text');
+  assert.ok(mayNeedHelp('Lately I don’t want to live'));
+  assert.ok(!mayNeedHelp('The killing of the king ends the play'));
+});
+
+test('the museum opens only links to ordinary public pages', () => {
+  assert.equal(publicPage('http://example.org/a?b=1')?.href, 'https://example.org/a?b=1');
+  for (const link of ['https://127.0.0.1/', 'https://[::1]/', 'https://localhost/', 'https://printer.local/', 'https://example.org:8443/', 'https://me:pw@example.org/', 'ftp://example.org/', 'file:///etc/passwd', 'https://museum.continuami.com/notes', 'https://2130706433/', 'x']) {
+    assert.equal(publicPage(link), null, link);
+  }
+  assert.equal(decoded('Tom &amp; &#8220;Jerry&#x201d; &unknown;'), 'Tom & “Jerry” &unknown;');
+});
+
+test('a text is split into passages without losing words', () => {
+  const text = `Title\n${'One sentence follows another. '.repeat(80)}\nShort end`;
+  const passages = passagesOf(text);
+  assert.ok(passages.length > 2 && passages.every((passage) => passage.length <= 960));
+  assert.equal(passages.join(' ').replace(/\s+/g, ' '), text.replace(/\s+/g, ' ').trim());
+  assert.deepEqual(passagesOf(''), []);
+});
+
+test('every idea was read again after its words last changed', () => {
+  const root = new URL('../../', import.meta.url);
+  const read = JSON.parse(readFileSync(new URL('match/ideas.json', root), 'utf8')) as Record<string, string>;
+  const { books } = JSON.parse(readFileSync(new URL('catalog.json', root), 'utf8')) as Catalog;
+  assert.deepEqual(Object.keys(read).sort(), books.map((book) => book.id).sort());
+  for (const { id } of books) {
+    const cards = deckOf(id);
+    assert.equal(read[id], versionOf(cards), `${id} changed: run npm run snapshot`);
+    assert.equal(statSync(new URL(`match/ideas/${id}.bin`, root)).size, cards.length * DEPTH, id);
+  }
+});
+
+test('an idea is whole before it is sent, and the letter box keeps only what was promised', async () => {
+  const draft = { ...BLANK, headline: 'Ask before you help', insight: 'x'.repeat(80), room: 'Psychology', name: 'Ann' };
+  assert.equal(missing(draft, true), null);
+  assert.ok(missing(draft, false));
+  for (const field of ['headline', 'insight', 'room', 'name'] as const) assert.ok(missing({ ...draft, [field]: '' }, true), field);
+
+  const codes = newCodes();
+  assert.notEqual(codes.ref, codes.key);
+  const body = { ...draft, ...codes, agreed: true, email: 'ann@example.org' };
+  const kept = cleanIdea(body)!;
+  assert.deepEqual(Object.keys(kept.idea).sort(), Object.keys(BLANK).sort());
+  assert.ok(!JSON.stringify(kept).includes('example.org'));
+  assert.equal(cleanIdea({ ...body, insight: 'x'.repeat(5000) })!.idea.insight.length, LONGEST.insight);
+  for (const wrong of [{ agreed: false }, { agreed: 'true' }, { name: '' }, { room: 'Kitchen' }, { ref: 'short' }, { key: undefined }]) assert.equal(cleanIdea({ ...body, ...wrong }), null, JSON.stringify(wrong));
+  for (const nonsense of [null, undefined, 3, []]) assert.equal(cleanIdea(nonsense), null);
+  assert.deepEqual([...new Set(catalog.books.map((b: { category: string }) => b.category))].sort(), [...ROOMS].sort());
+});
+
+test('ideas come only from the museum’s page, and only the key or their own code opens them', async () => {
+  let taken: unknown[] = [];
+  const box = { addIdea: () => true, withdraw: (...codes: unknown[]) => void (taken = codes), listIdeas: () => ['secret'], hang: () => 1, removeIdeas: () => 1 };
+  const codes = newCodes();
+  const body = JSON.stringify({ headline: 'A', insight: 'B', room: 'History', name: 'C', agreed: true, ...codes });
+  const ask = async (init?: RequestInit, query = '') => (await answerContribute(new Request(`https://museum.test/contribute${query}`, init), box)).status;
+  const headers = { origin: 'https://museum.test' };
+  assert.equal(await ask({ method: 'POST', body, headers }), 200);
+  assert.equal(await ask({ method: 'POST', body }), 403);
+  assert.equal(await ask({ method: 'POST', body: '{', headers }), 400);
+  assert.equal(await ask({ method: 'POST', body: 'x'.repeat(30_000), headers }), 413);
+  assert.equal(await ask({ method: 'DELETE', body, headers }), 200);
+  assert.deepEqual(taken, [codes.ref, codes.key]);
+  assert.equal(await ask({ method: 'DELETE', body }), 403);
+  assert.equal(await ask({ method: 'DELETE', body: '{}', headers }), 400);
+  for (const method of ['GET', 'PUT', 'DELETE']) {
+    assert.equal(await ask({ method, headers }, '?n=1'), 401, method);
+    assert.equal(await ask({ method, headers: { authorization: 'Bearer guess' } }, '?n=1'), 401, method);
+  }
+});
+
+test('the visitors’ wall shows whole ideas only, the newest first', () => {
+  const idea = { id: 'visitor-001', ref: 'a', headline: 'H', insight: 'I', room: 'History', name: 'N' };
+  assert.deepEqual(visitorIdeasIn({ ideas: [idea, { ...idea, id: 'visitor-002' }, { ...idea, id: '../x' }, { ...idea, name: '' }, null] }).map(({ id }) => id), ['visitor-002', 'visitor-001']);
+  for (const damaged of [null, {}, { ideas: 3 }]) assert.deepEqual(visitorIdeasIn(damaged), []);
+  for (const hash of ['wall', 'contribute', 'visitor-001', 'visitors']) assert.equal(hashFor(placeFor(hash, [])), hash);
 });
