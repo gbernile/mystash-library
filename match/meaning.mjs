@@ -82,6 +82,18 @@ export function passagesOf(text) {
   return passages;
 }
 
+/**
+ * Leaves out names and numbers inside sentences: in a news story they drown what it is about.
+ * Only good as a second try, because a name can also carry the meaning.
+ */
+export const withoutNames = (text) =>
+  text
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/(?<=^|[\p{Ll}\d,;–-]\s)(?:(?:U\.S\.|\p{Lu}[\p{L}’'.-]*)(?:[ ,]+(?:and |of )?(?=\p{Lu}))?)+/gu, ' ')
+    .replace(/\d[\d–.,-]*(?:st|nd|rd|th)?/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
 /** Takes away what all ideas have in common, so that what sets each one apart counts. */
 export function prepare(packed) {
   const count = packed.length / DEPTH;

@@ -21,7 +21,7 @@ npm run web:host       # the same, with the settings for its public address
 | `src/sources/` | Today's news. The app downloads one small list, `window.json`, made four times a day by `tools/window` and kept on the `window` branch. When it can't be reached, the windows stay dark |
 | `src/matcher/` | Finds a card's stories in that list. Opens the window only when `echoEnabled === true`, and holds the words that mark sensitive news |
 | `src/audio/` | The audio guide: reads an idea with the device's own voice, or a whole list hands-free, with the card on screen, scrolling along and marking the sentence being read. "Short card" reads the idea, "Play all" goes on with "Go deeper"; the choice is remembered and holds hands-free too |
-| `src/guide/` | "Ask the guide": puts a question, the idea and its original words into one message, and hands it to the reader's own AI app through the share menu or by copying. No keys, no calls to AI services. The reader says whether their AI has the museum plugin, which changes the ready-made questions and the message. `GuideScreen` offers the same at the reception, with the day's three ideas |
+| `src/guide/` | "Ask the guide": puts a question, the idea and its original words into one message, and hands it to the reader's own AI app: by copying, by opening Claude, ChatGPT or Gemini (`AI_APPS`), or through a phone's share menu. No keys, no calls to AI services. The reader says whether their AI has the museum plugin, which changes the ready-made questions and the message. `GuideScreen` offers the same at the reception, with the day's three ideas |
 | `src/haptics.ts` | Small vibrations |
 | `src/progress/` | Read, kept, streak, quizzes and settings, saved on the device and keyed by card ID |
 | `src/today/` | Chooses the day's three works, with a story in the window for at least one when it can |
@@ -78,6 +78,7 @@ The app plays it in TED's or YouTube's own player (`components/Player.web.tsx`),
 
 - Every registered book needs a talk, and no talk is used twice. `tools/check_library.py` checks both.
 - Before adding a YouTube video, check that it may be embedded: `https://www.youtube.com/oembed?format=json&url=<its address>` must answer. That isn't enough for a broadcast: play it once too, because one that was taken down still answers.
+- Judge the talk itself, not its title: a TED page holds the whole transcript (`"transcript"` in its source). Tie it to the idea the talk is really about, not just to the book, and pass over any with graphic pictures.
 - YouTube's rules: nothing may cover the player, and it must be at least 200 points high and wide. TED's: use its own player, with credit and a link.
 - The players' two hosts are allowed by `frame-src` in `hosting/_headers`.
 - On phones the talk opens at TED or YouTube for now (`components/Player.tsx`). A player inside the app needs `react-native-webview`, to be added with the phone build.

@@ -13,7 +13,7 @@ import { deckOf, versionOf } from '../../match/prepare.mjs';
 import { inSections } from '../src/content/sections.ts';
 import { isSensitive, storiesFor } from '../src/matcher/match.ts';
 import type { Book, Card, Catalog } from '../src/content/types.ts';
-import { deskMessageFor, deskNewsOpener, messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
+import { AI_APPS, deskMessageFor, deskNewsOpener, linkInto, messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
 import { answerContribute, cleanIdea, ROOMS } from '../hosting/contribute.mjs';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
 import { visitorIdeasIn } from '../src/content/contributions.ts';
@@ -471,13 +471,22 @@ test('the lecture hall and its talks have addresses of their own', () => {
 
 test('what a visitor puts in the box is told apart', () => {
   assert.equal(given('  ').kind, 'nothing');
-  assert.equal(given('hello there').kind, 'short');
+  assert.equal(given('pizza').kind, 'text');
   assert.equal(given('money can’t buy happiness').kind, 'text');
   assert.deepEqual(given('www.nature.com/articles/x'), { kind: 'article', url: 'https://www.nature.com/articles/x' });
   for (const link of ['https://youtu.be/abc', 'https://www.youtube.com/watch?v=abc', 'https://example.org/talk.mp3']) assert.equal(given(link).kind, 'recording');
   assert.equal(given('Read https://example.org because it is good').kind, 'text');
   assert.ok(mayNeedHelp('Lately I don’t want to live'));
   assert.ok(!mayNeedHelp('The killing of the king ends the play'));
+});
+
+test('an AI app opens with the question in it, or empty when the link can’t carry it', () => {
+  const [claude, , gemini] = AI_APPS;
+  const { url, filled } = linkInto(claude, 'What is “virtue” & why?\n\nA line');
+  assert.ok(filled);
+  assert.equal(new URL(url).searchParams.get('q'), 'What is “virtue” & why?\n\nA line');
+  assert.deepEqual(linkInto(claude, '”'.repeat(2000)), { url: claude.page, filled: false });
+  assert.deepEqual(linkInto(gemini, 'Hello'), { url: gemini.page, filled: false });
 });
 
 test('the museum opens only links to ordinary public pages', () => {

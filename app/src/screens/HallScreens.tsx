@@ -103,7 +103,8 @@ export function HallScreen() {
   const talks = (tonight ?? []).map((id) => byId.get(id)).filter(withTalk);
   return (
     <Stage>
-      <ScrollView {...watch} contentContainerStyle={{ paddingBottom: insets.bottom + 28 }}>
+      {/* A computer's scrollbar would narrow the picture, and push the film off its screen */}
+      <ScrollView {...watch} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: insets.bottom + 28 }}>
         <View style={{ height: width * PICTURE }}>
           <Image source={HALL} accessibilityLabel="The museum’s lecture hall: a vaulted stone room full of daylight, with rows of seats facing a large screen" style={StyleSheet.absoluteFill} />
           <Painting style={place(width)} />

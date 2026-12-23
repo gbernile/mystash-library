@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { Pressable, StyleSheet, TextInput, View } from 'react-native';
+import { Linking, Pressable, StyleSheet, TextInput, View } from 'react-native';
 
 import { canShare, copy, share } from '../guide/handOver';
+import { AI_APPS, linkInto, type AiApp } from '../guide/question';
 import { tick } from '../haptics';
 import { useProgress } from '../progress/ProgressProvider';
 import { colors, fonts } from '../theme';
@@ -35,6 +36,39 @@ export function PluginChoice({ handed }: { handed: string }) {
   );
 }
 
+/** Ways to take a message to the reader's own AI app: copy it, or open the app with it. `missing` says what is still needed first. */
+export function Ways({ message, missing }: { message: string; missing?: string }) {
+  const [note, setNote] = useState<{ about: string; text: string } | null>(null);
+  const say = (text: string) => setNote({ about: message, text });
+  const copied = () => copy(message).catch(() => false);
+  const given = (way: () => Promise<void>) => () => {
+    if (missing) return say(missing);
+    tick();
+    return way();
+  };
+  const open = async (app: AiApp) => {
+    // Copied as well, in case the app opens empty
+    const safe = await copied();
+    const { url, filled } = linkInto(app, message);
+    say(filled ? `Opening ${app.name} with your question.${safe ? ' If it comes up empty, paste: the question is copied too.' : ''}` : safe ? `Copied. Paste it into ${app.name}.` : `It couldn’t be copied here. Select the text and copy it into ${app.name}.`);
+    await Linking.openURL(url).catch(() => say(`${app.name} didn’t open.${safe ? ' Your question is copied, so you can paste it there.' : ''}`));
+  };
+  const faint = missing ? styles.faint : undefined;
+  return (
+    <View>
+      <Go label="Copy for my AI app" onPress={given(async () => say((await copied()) ? 'Copied. Paste it into your AI app.' : 'It couldn’t be copied here.'))} style={faint} />
+      <View style={styles.apps}>
+        <Small>Or open it in</Small>
+        {AI_APPS.map((app) => (
+          <Go key={app.name} quiet label={app.name} onPress={given(() => open(app))} style={faint} />
+        ))}
+        {canShare && <Go quiet label="Another app" onPress={given(() => share(message).catch(() => say('The share menu didn’t open. Copy the question instead.')))} style={faint} />}
+      </View>
+      {note?.about === message && <Small style={{ color: colors.amber }}>{note.text}</Small>}
+    </View>
+  );
+}
+
 /**
  * Hands a question to the reader's own AI app: a ready-made one, or their own.
  * `filled` starts with the first ready-made question. `messageFor` adds what the AI needs to know.
@@ -51,22 +85,10 @@ export function HandOver({ openers, filled, messageFor }: { openers: string[]; f
     if (!question || gone) setQuestion(first);
     setNote(gone && !first ? 'That question was for the other choice. Pick a new one.' : null);
   }
-  const ready = !!question.trim();
 
   const change = (text: string) => {
     setQuestion(text);
     setNote(null);
-  };
-  const handOver = async (how: 'share' | 'copy') => {
-    if (!ready) return setNote(openers.length > 1 ? 'Pick a question or write your own first.' : 'Write a question first.');
-    tick();
-    const message = messageFor(question);
-    try {
-      if (how === 'share') await share(message);
-      else setNote((await copy(message)) ? 'Copied. Paste it into your AI app.' : 'It couldn’t be copied here.');
-    } catch {
-      setNote(how === 'share' ? 'The share menu didn’t open. Copy the question instead.' : 'It couldn’t be copied here.');
-    }
   };
 
   return (
@@ -89,10 +111,7 @@ export function HandOver({ openers, filled, messageFor }: { openers: string[]; f
         maxLength={500}
         style={styles.input}
       />
-      <View style={styles.ways}>
-        {canShare && <Go label="Send to my AI app" onPress={() => handOver('share')} style={!ready && styles.faint} />}
-        <Go quiet={canShare} label="Copy" onPress={() => handOver('copy')} style={!ready && styles.faint} />
-      </View>
+      <Ways message={messageFor(question)} missing={question.trim() ? undefined : openers.length > 1 ? 'Pick a question or write your own first.' : 'Write a question first.'} />
       {note && <Small style={{ color: colors.amber }}>{note}</Small>}
     </>
   );
@@ -104,6 +123,6 @@ const styles = StyleSheet.create({
   chosen: { borderBottomColor: colors.amber },
   opener: { minHeight: 44, justifyContent: 'center' },
   input: { minHeight: 48, paddingVertical: 12, fontFamily: fonts.text, fontSize: 16.5, lineHeight: 24, color: colors.ivory, borderBottomWidth: 1, borderBottomColor: colors.line },
-  ways: { flexDirection: 'row', justifyContent: 'space-between' },
+  apps: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 20 },
   faint: { color: '#9A8D7D' },
 });
