@@ -121,7 +121,7 @@ export function ContributeScreen() {
           </View>
           {brought.length > 0 && (
             <View>
-              <Title style={styles.sub}>What you’ve sent</Title>
+              <Title style={styles.sub}>What you contributed</Title>
               {brought.map(({ item, line }) => (
                 <Pressable key={item.ref} accessibilityRole="button" onPress={() => nav.navigate('Brought', { ref: item.ref })} style={styles.door}>
                   <View style={{ flex: 1 }}>

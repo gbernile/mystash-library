@@ -72,7 +72,7 @@ const NAMES: Record<string, string> = {
   Classic: 'Bring a classic idea',
   OfferStory: 'A story for a dark window',
   Collection: 'Your collection',
-  Brought: 'Something you brought',
+  Brought: 'Something you contributed',
   Desk: 'Settings',
   Guide: 'AI guide',
   Match: 'Analyze my content',

@@ -72,7 +72,7 @@ export function TopicsScreen() {
   );
 }
 
-const BROUGHT = 'What you brought';
+const BROUGHT = 'What you contributed';
 
 export function CollectionScreen() {
   const nav = useNav();
