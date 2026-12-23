@@ -1,13 +1,19 @@
 import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 
 import { DEFAULT_FEATURES, type Features } from '../config';
-import { bundledShelf, latestShelf, loadDeck, savedShelf, toBooks } from './library';
+import { withPictures, type VisitorIdea } from './contributions';
+import { bookIdOf, bundledShelf, latestShelf, loadDeck, savedShelf, toBooks } from './library';
+import type { Debate } from './talks';
 import type { Book, Card, Catalog } from './types';
 
 type Library = {
   books: Book[];
   byId: Map<string, Book>;
   rooms: Map<string, Book[]>;
+  /** The recorded debates, each with those of its ideas that hang here. */
+  debates: Debate[];
+  /** Ideas by visitors that the museum chose, the newest first. */
+  visitorIdeas: VisitorIdea[];
   features: Features;
   catalog: Catalog;
   getDeck: (bookId: string) => Promise<Card[]>;
@@ -49,6 +55,11 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
     return map;
   }, [books]);
 
+  const debates = useMemo(
+    () => shelf.debates.map((debate) => ({ ...debate, ideas: debate.ideas.filter((id) => byId.has(bookIdOf(id))) })).filter((debate) => debate.ideas.length),
+    [shelf, byId],
+  );
+
   const getDeck = useCallback(
     (bookId: string) => {
       const book = byId.get(bookId);
@@ -67,9 +78,11 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
     [byId],
   );
 
+  const visitorIdeas = useMemo(() => withPictures(shelf.visitorIdeas, shelf.art), [shelf]);
+
   const value = useMemo(
-    () => ({ books, byId, rooms, features: readFeatures(shelf.catalog), catalog: shelf.catalog, getDeck }),
-    [books, byId, rooms, shelf, getDeck],
+    () => ({ books, byId, rooms, debates, visitorIdeas, features: readFeatures(shelf.catalog), catalog: shelf.catalog, getDeck }),
+    [books, byId, rooms, debates, visitorIdeas, shelf, getDeck],
   );
   return <LibraryContext value={value}>{children}</LibraryContext>;
 }

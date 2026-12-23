@@ -1,9 +1,9 @@
 {
-  // Hosts the web version: files, plus one address that takes testers' notes
+  // Hosts the web version: files, plus an address for testers' notes, one for contributors' ideas and one that reads an article for Match my content
   "name": "museum-web",
   "main": "hosting/worker.mjs",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "dist", "binding": "ASSETS", "run_worker_first": ["/notes"] },
+  "assets": { "directory": "dist", "binding": "ASSETS", "run_worker_first": ["/notes", "/contribute", "/article"] },
   "durable_objects": { "bindings": [{ "name": "NOTES", "class_name": "NoteBox" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["NoteBox"] }],
   // Nothing about visitors is logged

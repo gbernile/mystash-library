@@ -20,6 +20,12 @@ export const DEFAULT_FEATURES = {
   guide: true,
   /** Whole books, opened from their ideas. */
   fullText: true,
+  /** The lecture hall: one TED or YouTube talk for each book. */
+  hall: true,
+  /** Match my content: finds the ideas closest to a visitor's own text. */
+  match: true,
+  /** Become a museum contributor: visitors send ideas, and the chosen ones hang on the visitors' wall. */
+  contributors: true,
   /** The testers' note tab. Switch it off at launch. */
   notes: true,
 };
