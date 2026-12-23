@@ -258,7 +258,7 @@ function WindowPane({ card }: { card: Card }) {
       <View style={{ flex: 1 }}>
         <Text style={styles.paneTitle}>{open ? 'Look out of the window' : 'The window is dark'}</Text>
         <Small>
-          {open ? 'Something in the news fits this idea.' : 'Nothing in the news fits this idea, so the window stays dark.'}
+          {open ? 'Something in the news fits this idea.' : 'The window brightens when the idea ties to current stories.'}
         </Small>
         {!open && leads && <Small style={{ color: colors.amber }}>{features.guide ? 'Ask your AI to look further' : ''}{features.guide && features.contributors ? ', or offer a story' : features.contributors ? 'Offer a story' : ''}</Small>}
       </View>
