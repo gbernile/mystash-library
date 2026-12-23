@@ -40,6 +40,11 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-23] [GPT] — Registered house-style rewrite assignment completed`
+
+- Staged all remaining 18 assigned decks (485 cards), `faust-part-one` through `silas-marner`, one commit/deck under `handoff/rewrite/`; GPT assignment complete (80 staged in total, 2,092 cards; 43 decks/1,139 cards in the final reassigned list). Zero GPT-assigned decks left. Claude owns the earlier deepDive restorations through `upanishads-paramananda`, final 34 decks from `representative-government`, and Wave 3. No edits to live `decks/` or `catalog.json` by GPT.
+- Parallel drafting, lead review of all rewritten prose and every shuffled question, options, key and locked quotation; field-preservation and card-level style/length validators passed for all 18, with exact committed-file readback. DeepDive 154–190 words (mean 174.5; original mean 168.1), insight 39–54 words; 156/485 (32.2%) correct options uniquely longest; key counts 164/161/160. No unequivocally wrong inherited keys found in these 18; clarified inherited quiz wording/ambiguity in `war-and-peace-016`, `wuthering-heights-013`, `conjure-woman-004`, `jekyll-and-hyde-024`, `decameron-002`, and `gullivers-travels-002` (threat to work, not already-proven interruption). Corrected a provisional drafting error before committing `pride-and-prejudice-004`; its inherited key was correct. No repo-wide checker/snapshot or independent source-text revalidation (locked quotations preserved; Claude audits/merges).
+
 ### `[2026-12-23] [GPT] — Registered house-style rewrite continuation`
 
 - Staged 40 additional decks (1,051 cards), `pushing-to-the-front` through `hamlet`, one commit/deck under `handoff/rewrite/`; cumulative GPT staging 62/114 decks (1,607 cards). The 15 decks (397 cards) from this run through `upanishads-paramananda` precede Genni’s depth correction; Claude owns their restoration and that of the earlier short drafts. Of the reassigned 43 `light-of-asia`–`silas-marner` decks, staged 25 (654 cards) with deepDive 130–190 words (2–3 paragraphs) and insight 35–60 words (2–4 sentences). Parallel drafting; lead checked shuffled questions/options/keys against locked quotes, protected fields, card-level house style, lengths, and exact committed-file readback.
