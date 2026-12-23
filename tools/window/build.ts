@@ -73,7 +73,10 @@ const ask = async (list: Record<string, number>, key: string, question: () => Pr
   return list[key];
 };
 
-const pairs = candidates(close);
+const pairs = candidates(
+  close,
+  stories.map((s) => s.source),
+);
 const accepted: Parameters<typeof publish>[2] = [];
 let unread = 0;
 for (const { card, story } of pairs) {
@@ -89,7 +92,16 @@ console.log(`${pairs.length} pairs worth reading, ${unread} left for the next ru
 
 // Pairs an earlier judge let through are not kept
 const earlier = known === saved && existsSync(output) ? read<Published>(output) : null;
+if (earlier) {
+  // A source we no longer read leaves the window at once
+  const sources = new Set(FEEDS.map((feed) => feed.source));
+  earlier.stories = earlier.stories.filter((story) => sources.has(story.source));
+}
 const list = publish(cards, stories, accepted, earlier, neverMatch);
 writeFileSync(output, JSON.stringify(list));
 console.log(`${stories.length} of ${all.size} stories used; ${Object.keys(list.matches).length} of ${cards.length} ideas have a story (${list.stories.length} different ones)`);
+const sourceOf = new Map(list.stories.map((s) => [s.id, s.source]));
+const bySource = Map.groupBy(Object.values(list.matches).flat(), (id) => sourceOf.get(id)!);
+const most = [...bySource].sort(([, a], [, b]) => b.length - a.length).slice(0, 10);
+console.log(`Pairs by source: ${most.map(([source, { length }]) => `${source} ${length}`).join(', ')}`);
 process.exit();
