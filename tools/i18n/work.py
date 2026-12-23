@@ -3,7 +3,7 @@
 
   work.py prepare <lang> <book>   cuts decks/<book>.json into small files to translate, in /tmp/i18n/<lang>/<book>/
   work.py unpack  <lang> <book>   for a review: the same small files, with the existing translation beside them
-  work.py finish  <lang> <book>   joins the translated files, checks them, and writes decks/<lang>/<book>.json
+  work.py finish  <lang> <book> [reviewed]   joins the translated files, checks them, and writes decks/<lang>/<book>.json
 
 A translated file holds only the words a visitor reads, by idea id. Everything else (links, the right answer,
 whether the idea may meet the news) is read from the English file, so the two can never disagree.
@@ -76,7 +76,7 @@ def tidy(text):
     return text.replace("'", '’').replace('\u00a0', ' ').strip()
 
 
-def finish(lang, book):
+def finish(lang, book, reviewed=''):
     cards, keep = deck(book), fields(lang, book)
     folder, errors, done = WORK / lang / book, [], {}
     try:
@@ -153,9 +153,9 @@ def finish(lang, book):
         sys.exit(1)
     out = ROOT / 'decks' / lang / f'{book}.json'
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps({'language': lang, 'book': book, 'title': title, 'author': author, 'cards': result}, ensure_ascii=False, indent=1) + '\n')
+    out.write_text(json.dumps({'language': lang, 'book': book, 'title': title, 'author': author, 'reviewed': reviewed == 'reviewed', 'cards': result}, ensure_ascii=False, indent=1) + '\n')
     print(f'OK {lang}/{book}: {len(result)} ideas')
 
 
 if __name__ == '__main__':
-    {'prepare': prepare, 'finish': finish, 'unpack': unpack}[sys.argv[1]](sys.argv[2], sys.argv[3])
+    {'prepare': prepare, 'finish': finish, 'unpack': unpack}[sys.argv[1]](*sys.argv[2:])

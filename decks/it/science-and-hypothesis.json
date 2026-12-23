@@ -1,0 +1,383 @@
+{
+ "language": "it",
+ "book": "science-and-hypothesis",
+ "title": "La scienza e l’ipotesi",
+ "author": "Henri Poincaré",
+ "cards": {
+  "science-and-hypothesis-001": {
+   "headline": "Non tutte le ipotesi fanno lo stesso lavoro",
+   "insight": "Non tutto ciò che una teoria assume è un’affermazione su quello che accade davvero. Poincaré distingue tra ipotesi che si possono mettere alla prova, idee che ci aiutano a immaginare qualcosa e scelte di definizioni o convenzioni. Ognuna ha uno scopo diverso, quindi ognuna va esaminata in modo diverso.",
+   "takeaway": "Individua quali parti di una carta meteorologica sono dati misurati e quali sono simboli usati per rappresentarli.",
+   "sourceQuote": "Invece di pronunciare una condanna sommaria, dobbiamo esaminare con la massima cura il ruolo dell’ipotesi; riconosceremo allora non solo che è necessaria, ma che nella maggior parte dei casi è legittima. Vedremo anche che vi sono diverse specie di ipotesi; che alcune sono verificabili e, una volta confermate dall’esperimento, diventano verità di grande fecondità; che altre possono esserci utili per fissare le nostre idee; e infine che altre ancora sono ipotesi solo in apparenza e si riducono a definizioni o a convenzioni mascherate. Queste ultime si incontrano soprattutto nella matematica e nelle scienze a cui essa si applica.",
+   "sourceCitation": "La scienza e l’ipotesi, Prefazione dell’autore, p. xvii (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "La parola ipotesi può indicare elementi del ragionamento molto diversi tra loro. Un’ipotesi fisica può prevedere un cambiamento osservabile in certe condizioni, e per questo si può mettere alla prova. Un altro tipo di assunzione può aiutare a visualizzare le parti di un modello, senza sostenere che il sistema contenga letteralmente ciò che l’immagine mostra. Una convenzione può stabilire il punto di riferimento usato per esprimere una certa misura. La classificazione di Poincaré aiuta chi legge a separare questi ruoli prima di giudicare quanto fidarsi di una spiegazione.\n\nImmagina una mappa che indica i luoghi con delle coordinate, contiene icone utili e prevede come cambierà un fiume dopo forti piogge. La scelta delle coordinate, i simboli e la previsione vanno valutati ciascuno in modo diverso. Le coordinate devono essere definite con chiarezza e le icone devono farsi capire. La previsione va controllata osservando il fiume. Confondere i ruoli può portare a fidarsi senza motivo delle previsioni o a criticare a torto simboli utili. Stabilisci a che cosa serve ogni assunzione prima di decidere come si può controllare.",
+   "bridgePrompt": "Perché conta se un’assunzione si può verificare o è solo un modo di descrivere qualcosa?",
+   "question": "Che cosa sottolinea Poincaré a proposito delle ipotesi?",
+   "options": [
+    "Includono tesi verificabili, aiuti al pensiero e convenzioni",
+    "Sono idee verificabili che pretendono tutte di descrivere la natura",
+    "Sono convenzioni che servono tutte a fissare ciò che capiamo"
+   ]
+  },
+  "science-and-hypothesis-002": {
+   "headline": "Una breve dimostrazione può coprire infiniti casi",
+   "insight": "L’induzione matematica è un modo di dimostrare, con un ragionamento finito, che qualcosa vale per infiniti casi. Poincaré mette in luce come funziona: si stabilisce un caso di partenza, poi si dimostra che il risultato per un caso qualsiasi lo garantisce anche per il successivo.",
+   "takeaway": "Costruisci una breve fila di tessere del domino per vedere come una spinta iniziale e un legame che si ripete producano una sequenza più grande.",
+   "sourceQuote": "Vediamo dunque che, nel ragionamento per ricorrenza, ci limitiamo a enunciare la minore del primo sillogismo e la formula generale che contiene come casi particolari tutte le maggiori. Questa serie interminabile di sillogismi si riduce così a una frase di poche righe.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo I, Sulla natura del ragionamento matematico, p. 13 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Supponiamo che un matematico abbia stabilito un risultato per il primo intero positivo. Poi dimostra che, ogni volta che vale per un intero positivo, deve valere anche per il successivo. Per il principio di induzione matematica, il risultato si estende a tutti gli interi positivi. Questa procedura viene spesso presentata come una semplice tecnica di dimostrazione, ma Poincaré si ferma a riflettere sul suo significato filosofico. La dimostrazione scritta garantisce infinite conseguenze che non si potrebbero mai elencare tutte una per una.\n\nNon tutte le regolarità si prestano a questo metodo. Tanti esempi favorevoli non possono sostituire la dimostrazione che da un caso segue il successivo. E dimostrare quel passaggio, da solo, non prova che la sequenza abbia un caso di partenza valido. Tenere separate le due parti aiuta chi studia ad affrontare i problemi sulle regolarità. Una fila di tessere del domino offre un’immagine della regola, non la dimostrazione di un’affermazione matematica. Gli esempi possono suggerire che cosa dimostrare e dove potrebbero esserci dei limiti. La forza sta in un rapporto tra casi successivi stabilito con rigore, non nel numero di casi esaminati.",
+   "bridgePrompt": "Come fa una breve dimostrazione a stabilire qualcosa su infiniti casi?",
+   "question": "Che cosa condensa il ragionamento per ricorrenza, secondo Poincaré?",
+   "options": [
+    "Un elenco finito di esempi dimostrati uno per uno",
+    "Una serie senza fine di deduzioni logiche concatenate",
+    "Una serie senza fine di congetture slegate tra loro"
+   ]
+  },
+  "science-and-hypothesis-003": {
+   "headline": "Una previsione non è una dimostrazione matematica",
+   "insight": "Una previsione basata sulle osservazioni è diversa da una dimostrazione matematica. Poincaré mette a confronto l’induzione matematica, in cui un punto di partenza dimostrato e un passaggio generale valido stabiliscono il risultato, con le previsioni delle scienze fisiche, dove l’osservazione di una regolarità non può garantire tutte le osservazioni future.",
+   "takeaway": "Quando fai programmi, considera una previsione di tutti i giorni come un’aspettativa e non come una certezza.",
+   "sourceQuote": "Ma esiste una differenza essenziale. L’induzione applicata alle scienze fisiche è sempre incerta, perché si basa sulla credenza in un ordine generale dell’universo, un ordine che è esterno a noi. L’induzione matematica — cioè la dimostrazione per ricorrenza — ci si impone invece necessariamente, perché è soltanto l’affermazione di una proprietà della mente stessa.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo I, Sulla natura del ragionamento matematico, p. 17 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "La parola induzione compare sia in matematica sia nelle scienze, ma non sempre indica la stessa operazione logica. Una dimostrazione valida per induzione matematica stabilisce un caso di partenza. Poi dimostra che, ogni volta che il risultato vale per un intero, vale anche per il successivo. Nel quadro abituale della matematica, ne segue che la proposizione vale per tutti i numeri naturali a partire da quel punto. L’induzione scientifica, invece, può consistere nel ricavare una regolarità dalle misure di un sistema.\n\nLe misure possono offrire prove eccellenti che la regolarità continuerà in circostanze simili. Ma osservazioni future possono far emergere condizioni importanti che all’inizio non c’erano. Poincaré considera questa differenza centrale per capire la matematica e l’indagine fisica. La sua spiegazione dell’induzione matematica riflette la sua personale filosofia della matematica. La distinzione conta quando si discute mettendo insieme modelli numerici e risultati misurati. Un teorema matematico su un modello definito con precisione si può dimostrare. Che il modello descriva bene un processo reale richiede invece delle prove. Quando presenti una conclusione, rendi chiara la differenza tra la dimostrazione matematica e la sua applicazione al mondo reale.",
+   "bridgePrompt": "In che cosa una dimostrazione matematica differisce da una previsione basata sull’esperienza?",
+   "question": "Quale distinzione fa Poincaré tra i due tipi di induzione?",
+   "options": [
+    "Entrambi stabiliscono leggi fisiche con lo stesso grado di certezza",
+    "La ricorrenza e l’induzione fisica richiedono entrambe esperimenti",
+    "La ricorrenza ha fondamenti diversi da quelli dell’induzione fisica"
+   ]
+  },
+  "science-and-hypothesis-004": {
+   "headline": "Confronta gli esempi per trovare una regola",
+   "insight": "Una costruzione matematica può acquistare valore quando la si vede come parte di una famiglia più grande. Poincaré ci esorta a guardare insieme costruzioni affini per scoprire un rapporto comune. Un risultato che spiega più esempi può dirci più dell’esame di ciascun esempio preso da solo.",
+   "takeaway": "Osserva diverse forme di carta piegata per trovare un modo di fare una piega che funzioni per tutte.",
+   "sourceQuote": "Una costruzione diventa interessante solo quando può essere messa accanto ad altre costruzioni analoghe che formano specie dello stesso genere. Per far questo dobbiamo necessariamente risalire dal particolare al generale, salendo uno o più gradini. Il procedimento analitico “per costruzione” non ci costringe a scendere, ma ci lascia allo stesso livello.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo I, Sulla natura del ragionamento matematico, p. 20 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Una costruzione matematica può risolvere un problema particolare riordinando, collegando o combinando oggetti semplici. Una volta capita una costruzione, possiamo chiederci perché ha funzionato e se altre disposizioni hanno alla base lo stesso rapporto. Poincaré vede in questo movimento verso un rapporto generale una fonte di progresso matematico. Per esempio, chi studia può ricavare le misure o le forme di diverse figure dividendole in pezzi più semplici. Esaminando i rapporti che quelle divisioni hanno in comune, potrebbe scoprire un risultato valido per un’intera classe di figure.\n\nQuesto non significa che ogni raccolta di esempi simili in superficie appartenga a una stessa famiglia significativa per la matematica. Le proprietà comuni vanno enunciate con abbastanza precisione da poterci ragionare sopra. Le singole costruzioni restano importanti. Possiamo usarle per controllare se una regola generale proposta è coerente dal punto di vista logico o se ha un controesempio. Andare avanti e indietro tra l’enunciato generale e i suoi esempi concreti aiuta a capire meglio entrambi. L’obiettivo è una spiegazione che colleghi gli esempi, non solo un elenco più lungo.",
+   "bridgePrompt": "Come si può scoprire, confrontando più esempi, una regola che li spieghi tutti?",
+   "question": "Come propone Poincaré di ampliare il significato di una costruzione?",
+   "options": [
+    "Confrontarla con costruzioni simili e cercare una regola generale",
+    "Confrontarla con costruzioni simili e conservarne le differenze",
+    "Confrontarne i dettagli solo col problema per cui è stata pensata"
+   ]
+  },
+  "science-and-hypothesis-005": {
+   "headline": "La matematica studia i rapporti tra le cose",
+   "insight": "La matematica può studiare un rapporto senza bisogno di sapere di che cosa sono fatte le cose coinvolte. Poincaré osserva che un oggetto può prendere il posto di un altro senza che il ragionamento cambi, se i rapporti che contano restano gli stessi. È questo che permette a un risultato di valere in contesti per il resto diversi.",
+   "takeaway": "Traccia delle semplici linee per mostrare i legami tra i tuoi parenti e nota come lo stesso tipo di schema potrebbe mostrare le linee degli autobus.",
+   "sourceQuote": "I matematici non studiano gli oggetti, ma i rapporti tra gli oggetti; per loro è indifferente che questi oggetti siano sostituiti da altri, purché i rapporti non cambino. La materia non occupa la loro attenzione: li interessa soltanto la forma.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo II, La grandezza matematica e l’esperienza, p. 25 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Un insieme di oggetti si può organizzare secondo rapporti che non hanno niente a che vedere con il loro colore, il materiale o la storia. Per esempio, città collegate da strade e compiti che dipendono l’uno dall’altro si possono rappresentare entrambi con schemi di punti uniti da linee. In tutti e due i casi, certe coppie di oggetti sono legate in un modo ben preciso. La matematica può studiare quei collegamenti. Non ha bisogno di sapere se un insieme di punti rappresenta luoghi e un altro attività.\n\nÈ il tipo di astrazione che descrive Poincaré. Ma applicare un risultato a un contesto nuovo richiede attenzione, perché alcune caratteristiche saranno diverse. Una strada può permettere di muoversi in entrambi i sensi, mentre un compito potrebbe dover seguire un altro in un ordine stabilito. Ignorare questa differenza può cambiare le conclusioni. Un buon modello conserva esattamente le proprietà necessarie alla domanda che ci si pone. Così si può riutilizzare un buon ragionamento senza confondere i rapporti che studia con gli oggetti che li mostrano.",
+   "bridgePrompt": "Che cosa permette a un risultato matematico di valere per oggetti che sembrano diversi?",
+   "question": "Che cosa conta quando si sostituiscono gli oggetti, secondo Poincaré?",
+   "options": [
+    "Che gli oggetti in questione conservino gli stessi nomi",
+    "Che i rapporti in questione restino immutati",
+    "Che gli oggetti in questione siano di materiali simili"
+   ]
+  },
+  "science-and-hypothesis-006": {
+   "headline": "Indistinguibile non vuol dire uguale",
+   "insight": "Due oggetti possono sembrare identici ai nostri sensi anche se le loro misure reali sono diverse. Poincaré descrive un confronto in cui gli osservatori non riuscivano a distinguere tra pesi vicini, ma distinguevano il primo dall’ultimo. Un metodo di misura che non rileva una piccola differenza non ha dimostrato che la differenza sia zero.",
+   "takeaway": "Controlla qual è il più piccolo scatto che la tua bilancia da cucina riesce a indicare prima di dire che due pesi sono identici.",
+   "sourceQuote": "Ma se esaminiamo gli esperimenti con cui si è cercato di stabilire questa legge, saremo condotti a una conclusione diametralmente opposta. Si è osservato, per esempio, che un peso A di 10 grammi e un peso B di 11 grammi producevano sensazioni identiche, che il peso B non si poteva più distinguere da un peso C di 12 grammi, ma che il peso A si distingueva facilmente dal peso C.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo II, La grandezza matematica e l’esperienza, p. 27 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Il problema nasce solo quando trattiamo un rapporto osservato con i sensi come se fosse un’uguaglianza matematica. L’uguaglianza matematica è transitiva. Se il primo numero è uguale al secondo, e il secondo è uguale al terzo, allora il primo è uguale al terzo. Una persona o uno strumento possono non cogliere la differenza tra valori vicini, e invece rilevare la differenza più grande tra valori più lontani. Per Poincaré questo è un motivo per cui il continuo matematico non si può semplicemente identificare con l’esperienza immediata della misura.\n\nLa sua specifica descrizione, legata al suo tempo, non va presa come una soglia universale della percezione umana. Il punto più generale riguarda ciò che una misura può stabilire. Una bilancia o un righello che danno lo stesso valore per due campioni potrebbero non essere abbastanza precisi da rivelare una piccola differenza tra loro. Riporta il risultato in modo che si capisca quali differenze il metodo di misura era davvero in grado di rilevare. Così un’affermazione su ciò che sembra uguale non viene scambiata per l’affermazione che due quantità sono esattamente identiche.",
+   "bridgePrompt": "Perché due piccole differenze possono sfuggire, mentre la loro somma salta agli occhi?",
+   "question": "Che cosa illustra l’esempio dei pesi di Poincaré?",
+   "options": [
+    "La somiglianza percepita prova l’uguaglianza se si cambia per gradi",
+    "La somiglianza percepita dipende dal confrontare più volte pesi uguali",
+    "La somiglianza percepita può non seguire le regole dell’uguaglianza"
+   ]
+  },
+  "science-and-hypothesis-007": {
+   "headline": "Nuovi simboli sciolgono ciò che i sensi confondono",
+   "insight": "I simboli matematici aiutano a esprimere distinzioni che le descrizioni comuni non colgono con precisione. Poincaré collega lo sviluppo dell’idea di continuo matematico alle contraddizioni presenti nelle informazioni grezze che ci danno i sensi. Un nuovo modo di rappresentare qualcosa può risolvere un problema che la descrizione di partenza non sa affrontare.",
+   "takeaway": "Aggiungi un’etichetta più precisa a un elenco di casa quando le categorie che ha non fanno vedere distinzioni utili.",
+   "sourceQuote": "Nel caso che ci riguarda, la ragione è data dall’idea del continuo fisico, tratta dai dati grezzi dei sensi. Ma questa idea conduce a una serie di contraddizioni, da ciascuna delle quali dobbiamo liberarci a turno. In questo modo siamo costretti a immaginare un sistema di simboli sempre più complicato.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo II, La grandezza matematica e l’esperienza, p. 33 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Le descrizioni comuni possono essere utili entro un numero limitato di circostanze. I problemi nascono quando chiediamo loro di fare distinzioni che le parole o i simboli di partenza non rappresentano bene. Poincaré esamina un problema di questo tipo nel rapporto tra grandezza matematica e osservazioni fisiche. Le impressioni dei sensi hanno una precisione limitata. Il ragionamento matematico richiede rapporti che si comportino in modo coerente quando vi eseguiamo delle operazioni. Simboli più precisi permettono di esprimere distinzioni che le descrizioni di partenza non avevano a disposizione.\n\nNon si tratta semplicemente di inventare notazioni arbitrarie. I simboli diventano utili perché affrontano una difficoltà reale. E le loro regole devono funzionare insieme in modo coerente quando le si usa. Un elenco di compiti può classificare ciascuno come fatto o non fatto. In seguito si scopre che alcuni passano per importanti fasi intermedie che le due categorie non sanno rappresentare. Un insieme di categorie più ricco potrebbe rendere più accurata la pianificazione. Quelle distinzioni in più hanno valore se rispondono a un problema vero, invece di complicare inutilmente un sistema che prima andava bene.",
+   "bridgePrompt": "Quando vale la pena di aggiungere una distinzione a un sistema di descrizione?",
+   "question": "Perché Poincaré parla dello sviluppo di simboli più complicati?",
+   "options": [
+    "Per risolvere le contraddizioni nate dalle descrizioni dei sensi",
+    "Per sostituire le descrizioni dei sensi con nozioni che non c’entrano",
+    "Per descrivere le informazioni dei sensi senza cambiarle in nulla"
+   ]
+  },
+  "science-and-hypothesis-008": {
+   "headline": "Come si sceglie una geometria, secondo Poincaré?",
+   "insight": "L’esperienza può aiutare gli scienziati a scegliere la geometria più comoda per una certa descrizione. Poincaré sostiene che l’esperienza guida la scelta, ma non impone da sola una geometria. Sottolinea il modo in cui lavorano insieme le osservazioni, le descrizioni matematiche e ciò che si crede sugli strumenti di misura.",
+   "takeaway": "Scegli tra due tipi di mappa controllando quale mostra meglio le distanze o i percorsi che ti servono.",
+   "sourceQuote": "L’esperienza ci guida in questa scelta, ma non ce la impone. Ci dice non quale sia la geometria più vera, ma quale sia la più comoda. Si noterà che la mia descrizione di questi mondi fantastici non ha richiesto altro linguaggio che quello della geometria ordinaria.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo IV, Lo spazio e la geometria, p. 82 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Una descrizione fisica può unire una geometria matematica ad altre assunzioni sul comportamento degli strumenti di misura, della luce o dei corpi materiali. Poincaré suggerisce che a volte si potrebbero conservare geometrie diverse modificando di conseguenza la descrizione dei fenomeni fisici. Le prove potrebbero quindi valutare l’insieme, invece di scegliere una geometria separatamente da tutto il resto. La sua posizione convenzionalista è precedente alla relatività generale. La fisica moderna sviluppa il rapporto tra geometria e misura in modi che la sua trattazione non coglie del tutto.\n\nEppure la sua domanda resta preziosa: che cosa sostiene esattamente l’esperienza quando una rappresentazione dipende da diverse assunzioni collegate? Immagina una mappa che usa una griglia rettangolare per indicare luoghi su una superficie curva. Può essere comoda per uno scopo limitato senza rappresentare con precisione tutte le distanze e le direzioni. Per un altro scopo potrebbe essere preferibile una mappa diversa. Giudica la mappa in base al compito che deve svolgere e a quanto bene rappresenta gli aspetti che contano. Non basarti solo sul fatto che il suo aspetto ti sia familiare.",
+   "bridgePrompt": "Come possono le osservazioni aiutarci a scegliere una rappresentazione matematica utile?",
+   "question": "Che cosa fa l’esperienza nella scelta della geometria, secondo Poincaré?",
+   "options": [
+    "Dimostra che tutte le geometrie sono comode per descrivere",
+    "Ci guida verso una geometria comoda per descrivere",
+    "Stabilisce da sola che una geometria è l’unica vera"
+   ]
+  },
+  "science-and-hypothesis-009": {
+   "headline": "Misurare un cerchio non mette alla prova solo la geometria",
+   "insight": "Misurare un cerchio reale non mette alla prova soltanto la geometria. Poincaré fa notare che entrano in gioco anche la forma dell’oggetto e le proprietà degli strumenti di misura. Le misure ci dicono di più quando capiamo come la realtà fisica corrisponde alla forma matematica ideale.",
+   "takeaway": "Misura un coperchio rotondo con un metro flessibile e annota le irregolarità che potrebbero influire sul risultato.",
+   "sourceQuote": "Pensate a un cerchio materiale, misuratene il raggio e la circonferenza, e guardate se il rapporto tra le due lunghezze è uguale a π. Che cosa abbiamo fatto? Abbiamo fatto un esperimento sulle proprietà della materia con cui è stata realizzata questa rotondità, e di cui è fatta la misura che abbiamo usato.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo V, L’esperienza e la geometria, p. 83 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Un cerchio matematico è definito da rapporti esatti tra i suoi punti. Un oggetto fisico è un’altra cosa. Il modo in cui è stato fabbricato, la sua superficie e i cambiamenti che può subire in condizioni diverse influiscono sulle misure possibili. Anche uno strumento eccellente ha dei limiti. Nel passo citato c’è anche un apparente errore matematico: nella normale geometria euclidea, la circonferenza divisa per il diametro dà π, mentre divisa per il raggio dà 2π. Il punto più generale di Poincaré non cambia. Misurare un oggetto materiale non basta, da solo, a mettere alla prova una proposizione di geometria astratta. Dobbiamo sapere come le circostanze agiscono sia sullo strumento di misura sia sull’oggetto studiato.\n\nQuesto non rende inutile la misura sperimentale. Capire i fattori che influiscono sulle misure dà più significato ai risultati. Supponiamo che ripetute misure di un anello di metallo si discostino dal valore ricavato dal progetto. La differenza può dipendere dalla fabbricazione, dalla precisione dello strumento o dal modello dell’oggetto. Annota le circostanze della misura ed esamina le possibili ragioni dello scarto. Così si capisce che cosa l’esperimento stabilisce davvero sull’oggetto fisico.",
+   "bridgePrompt": "Di che cosa devo tenere conto quando misuro la forma di un oggetto reale?",
+   "question": "Che cosa indaga la misura di un cerchio materiale, secondo Poincaré?",
+   "options": [
+    "Le proprietà dei cerchi ideali, a prescindere dai loro materiali",
+    "I rapporti geometrici, senza alcuna assunzione sui materiali",
+    "Le proprietà fisiche dell’oggetto e dei materiali per misurarlo"
+   ]
+  },
+  "science-and-hypothesis-010": {
+   "headline": "Che cosa ci dicono davvero i nostri strumenti?",
+   "insight": "La posizione di un oggetto e la sua distanza da altri oggetti sono cose diverse. Poincaré sottolinea che gli strumenti possono stabilire qualcosa attraverso i rapporti che misurano, non la posizione o l’orientamento assoluti di un intero sistema. Due descrizioni possono usare riferimenti diversi e conservare le stesse distanze misurabili.",
+   "takeaway": "Descrivi un oggetto che passa accanto a un autobus come lo vede chi è a bordo e come lo vede chi sta fermo sul marciapiede.",
+   "sourceQuote": "Tutto ciò che i nostri strumenti, per quanto perfetti, potranno farci conoscere sarà lo stato delle diverse parti dell’universo e le loro distanze reciproche. La nostra legge di relatività si può dunque enunciare così: le indicazioni che potremo leggere sui nostri strumenti in un istante qualsiasi dipenderanno solo dalle indicazioni che abbiamo potuto leggere sugli stessi strumenti nell’istante iniziale.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo V, L’esperienza e la geometria, p. 89 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Quando due persone descrivono il movimento di un oggetto, i numeri che riportano possono essere diversi perché ciascuna usa un diverso sistema di riferimento. Una può confrontare l’oggetto con un veicolo in moto, l’altra con elementi fissi al suolo. Le due descrizioni possono essere coerenti, se si dichiara quali sono i riferimenti. Poincaré esamina la questione alla scala dell’universo. Si chiede che cosa possano registrare gli strumenti posti all’interno di un sistema.\n\nLa sua trattazione appartiene alla sua epoca e non va confusa con il quadro completo offerto dalla fisica relativistica moderna. Mette in risalto la differenza tra le coordinate usate per esprimere un’osservazione e i rapporti che possono restare validi anche cambiando coordinate. Immagina due schemi con oggetti disposti allo stesso modo ma in punti diversi della pagina. Le distanze tra gli oggetti restano tutte uguali. Per capire una grandezza contestata, chiediti se dipende dal sistema di riferimento di chi osserva o se è una proprietà dei rapporti indicati.",
+   "bridgePrompt": "Come possono due persone descrivere un movimento in modo diverso e avere entrambe ragione?",
+   "question": "Che cosa sottolinea Poincaré sulle letture degli strumenti?",
+   "options": [
+    "Rivelano stati misurabili e distanze reciproche",
+    "Rivelano la posizione assoluta di tutto il sistema",
+    "Rivelano singoli stati senza distanze reciproche"
+   ]
+  },
+  "science-and-hypothesis-011": {
+   "headline": "Che cosa rende uguali due durate?",
+   "insight": "Per confrontare la lunghezza di due periodi serve un campione di misura del tempo. Poincaré sostiene che l’uguaglianza tra due periodi di tempo ha senso grazie a una convenzione per confrontarli. La questione riguarda il modo in cui usiamo un orologio o un’altra misura per dare a quel confronto un significato preciso.",
+   "takeaway": "Usa lo stesso orologio per cronometrare due tragitti abituali, così potrai confrontarne le durate.",
+   "sourceQuote": "Non esiste un tempo assoluto. Quando diciamo che due periodi sono uguali, l’affermazione non ha alcun senso, e può acquistarne uno solo per convenzione.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo VI, La meccanica classica, p. 102 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Dire che due intervalli sono durati lo stesso tempo sembra la cosa più semplice del mondo. Eppure per fare quel confronto non basta indicare l’inizio e la fine di ciascuno. Serve un procedimento di misura che li metta in rapporto con un campione comune, come il funzionamento regolare di un orologio preciso. Poincaré richiama l’attenzione sulle convenzioni grazie alle quali questi confronti acquistano un significato. La sua trattazione precede gli sviluppi successivi della fisica relativistica e va letta in quel contesto storico.\n\nResta però utile la sua insistenza sul modo in cui si eseguono le misure. Supponiamo che si confronti il tempo necessario per svolgere lo stesso compito in luoghi diversi. Se si usano orologi imprecisi o si stabiliscono inizio e fine in modi differenti, le durate riportate potrebbero non essere confrontabili. Ciascuno potrebbe comunque riferire un numero con molta sicurezza. Servono un metodo comune, un’indicazione chiara dell’eventuale incertezza e strumenti adatti alla domanda. Una convenzione precisa rende possibili i confronti, non li rende arbitrari.",
+   "bridgePrompt": "Perché ci serve un metodo comune per confrontare due durate?",
+   "question": "Che cosa dà senso all’uguaglianza tra periodi, secondo Poincaré?",
+   "options": [
+    "La sensazione soggettiva che sia passato del tempo",
+    "Una convenzione per confrontare i periodi",
+    "Una regola per cui i periodi osservati sono uguali"
+   ]
+  },
+  "science-and-hypothesis-012": {
+   "headline": "Una definizione scientifica deve dire come misurare",
+   "insight": "Una definizione scientifica utile dovrebbe dire come misurare ciò che descrive. Poincaré lo spiega con il concetto di forza. Discutere di che cosa sia la forza in sé non dice necessariamente a chi fa ricerca come stabilire se due forze hanno la stessa intensità.",
+   "takeaway": "Controlla che cosa misura davvero l’indice di efficienza di un elettrodomestico prima di usarlo per confrontare due modelli.",
+   "sourceQuote": "Perché una definizione sia di qualche utilità, deve insegnarci a misurare la forza; e questo è del tutto sufficiente, poiché non è affatto necessario dire che cosa sia la forza in sé, né se sia la causa o l’effetto del movimento. Dobbiamo dunque definire anzitutto che cosa si intende per uguaglianza di due forze.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo VI, La meccanica classica, p. 111 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Un termine scientifico può sembrare capace di spiegare anche quando il suo significato resta troppo vago per guidare una ricerca. Chiamare qualcosa una misura dell’efficacia, per esempio, non dice quali osservazioni ne determinino il valore e come si possano confrontare casi diversi. Poincaré parla della forza in termini simili. Separa le spiegazioni su che cosa sia davvero la forza dai procedimenti che permettono di misurarla. Questi ultimi consentono a ricercatori diversi di collegare il concetto alle osservazioni e di confrontare i risultati.\n\nLa descrizione di una misura dovrebbe indicare le condizioni, gli strumenti e le unità che contano. Dovrebbe anche dire quando il metodo è utile e dove smette di funzionare bene. Questo non risolve tutte le domande filosofiche sul concetto. E non garantisce che un solo metodo di misura possa servire a ogni scopo. Metodi diversi potrebbero rivelare aspetti diversi di un fenomeno complesso. Collegare un concetto a un procedimento dichiarato ne chiarisce il significato in un esperimento. Se i ricercatori non sono d’accordo, possono capire quali altre osservazioni aiuterebbero a risolvere il disaccordo.",
+   "bridgePrompt": "Che cosa rende possibile confrontare con le osservazioni il significato di un termine scientifico?",
+   "question": "Che cosa deve fornire una definizione utile di forza, per Poincaré?",
+   "options": [
+    "Una descrizione di come una persona avverte la forza",
+    "Una spiegazione dell’essenza ultima della forza",
+    "Un procedimento con cui si possa misurare la forza"
+   ]
+  },
+  "science-and-hypothesis-013": {
+   "headline": "La sensazione di sforzo non misura la forza",
+   "insight": "Persone diverse possono sentire uno sforzo diverso nel compiere la stessa azione fisica. Poincaré usa questa differenza per spiegare perché una sensazione immediata non può fornire una misura oggettiva della forza. L’esperienza personale resta significativa, ma non determina il valore fisico che gli osservatori vogliono confrontare.",
+   "takeaway": "Tieni distinta la tua impressione del peso di una borsa della spesa dal peso del contenuto indicato sulle confezioni o misurato.",
+   "sourceQuote": "Ora, questa nozione immediata di sforzo non ci è di alcuna utilità per misurare la forza. È chiaro, per esempio, che io proverò più fatica nel sollevare un peso di 100 libbre di un uomo abituato a sollevare carichi pesanti.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo VI, La meccanica classica, p. 120 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Un’attività fisica può sembrare facile a una persona e faticosa a un’altra. Fattori come la familiarità con un movimento influiscono su come si avverte lo sforzo. Ciò che ciascuno riferisce conta per certi scopi, ma non è una misura universale di una grandezza meccanica. Poincaré distingue il modo in cui ci facciamo una prima idea di forza dal modo in cui ne stabiliamo il valore. La sensazione di una resistenza può aiutare a spiegare da dove nasce l’idea. Non fornisce un’unità numerica affidabile.\n\nÈ la domanda a cui vogliamo rispondere a decidere quale tipo di osservazione conta. Uno studio sull’esperienza personale farà bene a considerare come le persone vivono quel compito. Un’indagine meccanica ha invece bisogno di strumenti che misurino le interazioni fisiche in condizioni confrontabili. Entrambe le domande possono essere legittime, e nessuna delle due risposte chiude automaticamente l’altra. Separare ciò che una persona prova da una misura fisica conserva informazioni che altrimenti verrebbero confuse o trascurate.",
+   "bridgePrompt": "Quando conviene annotare come si sente una cosa separatamente dalla sua misura fisica?",
+   "question": "Perché per Poincaré lo sforzo personale non serve a misurare la forza?",
+   "options": [
+    "Persone diverse possono sentire sforzi diversi per lo stesso peso",
+    "Lo sforzo cambia perché ognuno modifica la forza del peso",
+    "Le persone riferiscono sforzi diversi perché usano unità diverse"
+   ]
+  },
+  "science-and-hypothesis-014": {
+   "headline": "Una buona curva non deve toccare ogni punto",
+   "insight": "Le misure non cadono sempre esattamente sulla curva semplice che meglio ne rappresenta l’andamento complessivo. Poincaré descrive come un fisico traccia una curva vicina ai punti registrati, senza costringerla a passare per ciascuno. Lo scopo è cogliere un rapporto sistematico, non ogni oscillazione registrata.",
+   "takeaway": "Riporta su un grafico i consumi elettrici di casa per diversi giorni e cerca un andamento, senza scambiare ogni piccola variazione per un cambiamento duraturo.",
+   "sourceQuote": "La curva così tracciata passerà tra i punti osservati e vicino a essi; non passerà per i punti stessi. Così non ci limitiamo a generalizzare l’esperimento, lo correggiamo; e il fisico che si astenesse da queste correzioni, e si accontentasse davvero dell’esperimento puro e semplice, sarebbe costretto a enunciare leggi davvero molto strane. I fatti isolati non possono dunque soddisfarci, ed è per questo che la nostra scienza deve essere ordinata o, meglio ancora, generalizzata.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo IX, Le ipotesi in fisica, p. 159 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Un grafico di misure reali contiene spesso punti che non stanno esattamente su una curva semplice. Trattare ogni oscillazione registrata come qualcosa che il processo sottostante deve riprodurre può rendere un modello molto più complicato del necessario. Poincaré richiama l’attenzione sul lavoro di ricerca di un rapporto generale che si compie quando si traccia una curva vicino ai valori misurati. Oggi gli scienziati hanno molti modi per stimare i rapporti, mettere alla prova le assunzioni sugli errori di misura ed esaminare dove un modello funziona male. La scelta di fondo resta riconoscibile.\n\nUn modello deve dare conto delle regolarità che contano e riconoscere l’incertezza, senza scambiare una variazione casuale per una regola affidabile. Uno scarto non va eliminato solo perché rende meno convincente la curva che si preferisce. Un andamento inatteso può rivelare un fattore trascurato o un limite del modello. Confronta rappresentazioni diverse e controlla gli scarti tra previsioni e letture. Controlla quanto bene ciascuna si adatta a nuove osservazioni che non erano state usate per costruirla. Conserva le misure originali, così si potranno considerare altre spiegazioni.",
+   "bridgePrompt": "Perché una curva che manca alcune misure può rappresentare meglio il quadro generale?",
+   "question": "Che cosa dice Poincaré di una buona curva tracciata sui dati?",
+   "options": [
+    "Deve riprodurre esattamente ogni punto misurato, senza scarti",
+    "Può passare vicino ai punti misurati invece che per tutti quanti",
+    "Si può ricavare dalla teoria generale anziché dalle misure fatte"
+   ]
+  },
+  "science-and-hypothesis-015": {
+   "headline": "Una previsione utile non dev’essere certa",
+   "insight": "Una previsione ben fondata può essere utile senza essere certa. Poincaré sottolinea che anche una previsione basata su prove solide potrebbe rivelarsi falsa alla verifica. Una previsione ci dà qualcosa di concreto su cui lavorare e da rivedere se un’osservazione successiva non le corrisponde.",
+   "takeaway": "Prevedi l’arrivo di una normale consegna indicando una fascia oraria e, quando arriva, controlla se ci avevi preso.",
+   "sourceQuote": "Per quanto solidamente fondata ci possa sembrare una previsione, non siamo mai assolutamente sicuri che l’esperimento non la dimostrerà infondata, se ci mettiamo a verificarla. Ma la probabilità che sia esatta è spesso così grande che in pratica possiamo accontentarcene. È molto meglio prevedere senza certezza che non aver previsto affatto.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo IX, Le ipotesi in fisica, p. 160 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Una previsione permette alle osservazioni passate e alla comprensione teorica di guidare le aspettative su qualcosa che non è ancora stato osservato. Per esempio, sapere come si spiegano i cambiamenti di temperatura durante un processo può aiutare chi fa ricerca ad anticipare il risultato di un esperimento successivo. Una previsione è utile perché indirizza l’attenzione, aiuta a programmare le misure e offre un banco di prova per la teoria. Il suo valore non dipende dalla certezza logica che il risultato sarà esattamente quello atteso.\n\nPoincaré distingue tra le prove solide a sostegno di un’affermazione basata sull’esperienza e il fatto che nuove osservazioni possono comunque smentirla. Dichiara le condizioni in cui la previsione vale, la precisione che ci si può realisticamente aspettare e i tipi di risultato che darebbero informazioni nuove e utili. Così chi fa ricerca ha un modo chiaro per valutare che cosa è successo. E si impedisce che qualcuno cambi dopo il criterio di successo, in modo che qualunque risultato sembri andare bene. Un’incertezza ben fondata non significa non poter sapere nulla.",
+   "bridgePrompt": "Come può essere utile una previsione anche se non è sicuro che sia esatta?",
+   "question": "Qual è la posizione di Poincaré sull’incertezza delle previsioni?",
+   "options": [
+    "Una previsione ben fondata non ha più bisogno di essere verificata",
+    "Una previsione ben fondata dev’essere certa per essere utile",
+    "Una previsione ben fondata può essere utile anche senza certezza"
+   ]
+  },
+  "science-and-hypothesis-016": {
+   "headline": "La teoria aiuta a mettere in ordine i fatti",
+   "insight": "Gli esperimenti aggiungono fatti a quelli che gli scienziati già hanno, mentre la fisica matematica aiuta a organizzarli. Poincaré paragona i due ruoli all’acquisto di libri per una biblioteca e alla compilazione del suo catalogo. Un buon catalogo rende i libri più facili da usare e mostra anche che cosa manca alla biblioteca.",
+   "takeaway": "Raggruppa gli scontrini di casa per tipo di spesa e controlla se la mancanza di una categoria ti rende più difficile capire le tue uscite.",
+   "sourceQuote": "La fisica sperimentale deve fare gli acquisti, e solo la fisica sperimentale può arricchire la biblioteca. Quanto alla fisica matematica, il suo compito è redigere il catalogo. Se il catalogo è fatto bene, la biblioteca non ne diventa più ricca; ma il lettore sarà messo in grado di utilizzarne le ricchezze; e inoltre, mostrando al bibliotecario le lacune della sua collezione, lo aiuterà a fare un uso oculato dei suoi fondi, cosa tanto più importante in quanto quei fondi sono del tutto insufficienti.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo IX, Le ipotesi in fisica, p. 161 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Accumulare una gran quantità di risultati sperimentali non basta a capire con chiarezza come sono collegati tra loro. Chi fa ricerca può avere misure raccolte in circostanze molto diverse. Deve ancora capire quali sono esempi della stessa regolarità e quali rivelano una parte del problema finora trascurata. Il paragone di Poincaré con la biblioteca presenta la fisica matematica come un modo rigoroso di organizzare questo materiale. Un buon catalogo permette ai lettori di trovare i libri che interessano e di collegarli. Rivela anche le lacune a chi ha il compito di far crescere la collezione.\n\nAllo stesso modo, una struttura teorica chiara può aiutare a confrontare i risultati, accorgersi di una misura mancante e programmare esperimenti più istruttivi. Creare teorie può richiedere intuizioni creative che vanno oltre l’immagine della catalogazione. Il valore del paragone è mostrare come le due attività si completino a vicenda. Raccogliere osservazioni e organizzarle con la teoria sono ruoli distinti. Nessuno dei due sostituisce semplicemente l’altro. Chiediti che cosa ti permettono di indagare le conoscenze che hai e quali nuove informazioni le renderebbero più utili.",
+   "bridgePrompt": "In che modo mettere in ordine ciò che sappiamo può rivelare che cosa resta da scoprire?",
+   "question": "Che funzione ha la fisica matematica nel paragone della biblioteca?",
+   "options": [
+    "Cataloga le conoscenze raccolte con gli esperimenti",
+    "Aggiunge informazioni senza bisogno di esperimenti",
+    "Produce un sostituto della collezione già esistente"
+   ]
+  },
+  "science-and-hypothesis-017": {
+   "headline": "Le medie semplici possono nascondere dettagli complessi",
+   "insight": "Il comportamento d’insieme di molte cose può rivelare una regolarità semplice anche quando ognuna si comporta in modo complicato. Poincaré usa la teoria cinetica dei gas per mostrare come il moto complesso delle molecole possa convivere con una legge relativamente semplice sul gas nel suo insieme.",
+   "takeaway": "Controlla i singoli prezzi che stanno dietro la tua spesa media prima di concludere che è aumentato tutto quello che compri.",
+   "sourceQuote": "Nella teoria cinetica dei gas si parla di molecole dotate di velocità enormi, le cui traiettorie, deformate da urti incessanti, hanno le forme più capricciose e solcano lo spazio in tutte le direzioni. Il risultato osservabile è la semplice legge di Mariotte. Ogni singolo fatto era complicato.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo IX, Le ipotesi in fisica, p. 164 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Una media può rivelare un andamento regolare anche quando gli elementi che la compongono sono molto diversi tra loro. È un fatto che colpisce soprattutto quando la media generale è abbastanza stabile da permettere previsioni, mentre le singole osservazioni restano difficili da anticipare. Poincaré illustra la differenza con la descrizione cinetica dei gas. I moti delle singole molecole sono complessi, mentre il loro comportamento d’insieme può seguire un rapporto più semplice. La sua descrizione appartiene all’inizio del Novecento, ma la distinzione tra comportamento individuale e andamento generale resta utile.\n\nUna famiglia potrebbe scoprire che le spese mensili hanno una media familiare, anche se i singoli costi variano molto. La media aiuta a capire il bilancio nel suo insieme. Guardare i singoli costi aiuta a individuare esigenze insolite o a vedere perché la somma disponibile per un certo scopo può essere diversa. Nessuna delle due descrizioni va scartata solo perché ha una scala diversa. Stabilisci che rapporto c’è tra il dato complessivo e le singole osservazioni. Chiediti quali regolarità rivela ciascuna descrizione e quando il quadro semplificato non basta più.",
+   "bridgePrompt": "Che cosa può nascondere una media sulle singole cose che riassume?",
+   "question": "Che cosa illustra Poincaré con la teoria cinetica dei gas?",
+   "options": [
+    "Ogni singola molecola segue la stessa legge dell’intero gas",
+    "Singoli moti complessi possono convivere con una legge semplice",
+    "Singoli moti complessi impediscono che emerga una legge generale"
+   ]
+  },
+  "science-and-hypothesis-018": {
+   "headline": "Un’ipotesi fallita può far avanzare la scienza",
+   "insight": "Una prova che smentisce un’ipotesi non è per forza un fallimento della scienza. Poincaré sottolinea il servizio che un’ipotesi sbagliata può rendere. Poiché una previsione chiara dà a chi fa ricerca qualcosa da aspettarsi, un’osservazione che se ne discosta pone una nuova domanda: perché il risultato è stato diverso?",
+   "takeaway": "Scrivi che cosa ti ha sorpreso quando una ricetta ha dato un risultato diverso da quello che ti aspettavi.",
+   "sourceQuote": "L’ipotesi così respinta è stata dunque sterile? Tutt’altro. Si può persino dire che ha reso più servizi di un’ipotesi vera.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo IX, Le ipotesi in fisica, p. 168 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Un’osservazione è inattesa solo rispetto a qualcosa che prima ci aspettavamo. Poincaré sostiene che un’ipotesi respinta può rendere significativo uno scarto. Senza l’ipotesi, forse quel risultato si sarebbe appena notato. Supponiamo che qualcuno preveda che il rendimento di un dispositivo crescerà in proporzione a ciò che vi si immette. Osservazioni affidabili possono rivelare che, a certi livelli, il rapporto cambia. A quel punto c’è una domanda concreta sulle condizioni che causano la deviazione.\n\nUna spiegazione migliore potrebbe dare conto di un effetto che prima non era stato riconosciuto. Questo non significa che ogni ipotesi fallita sia particolarmente preziosa, o che programmare male sia meglio che partire da una proposta ben fondata. L’ipotesi deve essere abbastanza chiara da creare aspettative sensate. Le osservazioni vanno valutate con cura prima di trarre conclusioni. Conserva la previsione iniziale e le misure. Controlla i possibili errori, poi elabora una spiegazione migliore là dove quella attuale si dimostra inadeguata.",
+   "bridgePrompt": "In che modo una previsione sbagliata può darci qualcosa di nuovo da indagare?",
+   "question": "Quale valore trova Poincaré in un’ipotesi respinta?",
+   "options": [
+    "Può confermare indirettamente la previsione di partenza",
+    "Può aiutare a stabilire che l’esperimento era inutile",
+    "Può dare ai ricercatori una domanda che porta a scoperte"
+   ]
+  },
+  "science-and-hypothesis-019": {
+   "headline": "Con troppe assunzioni è difficile trovare l’errore",
+   "insight": "Mettere alla prova più assunzioni insieme rende più difficile sapere perché una previsione è fallita. Poincaré si chiede come un esperimento che contraddice una teoria basata su molte ipotesi possa dirci quale premessa rivedere. La difficoltà sta nel separare il contributo di ogni assunzione al risultato complessivo.",
+   "takeaway": "Se hai cambiato diversi ingredienti di una ricetta e il risultato ti ha sorpreso, scegli una sola modifica da provare separatamente la prossima volta.",
+   "sourceQuote": "Osserviamo anche che è importante non moltiplicare le ipotesi all’infinito. Se costruiamo una teoria fondata su ipotesi multiple e l’esperimento la condanna, quale delle premesse bisogna cambiare? È impossibile dirlo.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo IX, Le ipotesi in fisica, p. 169 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Immagina un esperimento pensato per spiegare un cambiamento nella lettura di uno strumento. Chi lo conduce può fare assunzioni sul dispositivo, sull’ambiente, sull’oggetto misurato e sul rapporto teorico che li lega. Se il risultato si discosta dal valore atteso, non è detto che a cedere sia stata una particolare assunzione decisa in anticipo. Restano diverse possibilità, compreso un problema che riguarda più di un elemento. Poincaré mette in guardia dal moltiplicare le ipotesi al punto da offuscare ciò che le prove sperimentali possono stabilire.\n\nSi possono fare osservazioni complementari che aiutano a distinguere tra spiegazioni in concorrenza. Per esempio, confrontare un caso di riferimento già noto, esaminare lo strumento a parte o osservare l’effetto di un solo cambiamento significativo lasciando uguali le altre condizioni che contano. Alcuni sistemi richiedono metodi che tengano conto di fattori che interagiscono, invece di trattarli come del tutto indipendenti. L’importante è raccogliere informazioni sulle spiegazioni alternative e dichiarare le incertezze che restano. Un solo risultato favorevole non può dimostrare automaticamente che ogni assunzione usata per ricavarlo sia corretta di per sé.",
+   "bridgePrompt": "Come può una prova aiutarci a distinguere tra diverse spiegazioni possibili?",
+   "question": "Quale difficoltà vede Poincaré nelle ipotesi multiple?",
+   "options": [
+    "Una prova fallita può non indicare quale assunzione va cambiata",
+    "Una previsione fallita dimostra che ogni assunzione va cambiata",
+    "Una previsione fallita stabilisce quale assunzione ha pesato di più"
+   ]
+  },
+  "science-and-hypothesis-020": {
+   "headline": "Il presente può spiegare che cosa succederà?",
+   "insight": "Lo stato presente di una cosa può contenere informazioni sul suo passato. Poincaré descrive un modo di studiare il cambiamento collegando ogni istante a quello che lo precede. Il metodo è potente quando la descrizione dello stato attuale include tutto ciò che conta per quello che succederà dopo.",
+   "takeaway": "Controlla se due piante dall’aspetto simile hanno ricevuto di recente le stesse cure prima di aspettarti che crescano allo stesso modo.",
+   "sourceQuote": "Anzitutto, rispetto al tempo. Invece di abbracciare nel suo insieme lo sviluppo progressivo di un fenomeno, cerchiamo semplicemente di collegare ogni istante con quello immediatamente precedente. Ammettiamo che lo stato presente del mondo dipenda soltanto dal passato più prossimo, senza essere influenzato direttamente, per così dire, dal ricordo di un passato più lontano.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo IX, Le ipotesi in fisica, p. 171 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Un modello del cambiamento evita spesso di ripetere ogni dettaglio della storia di un sistema, riassumendo le informazioni che contano nella descrizione della sua condizione attuale. Poincaré spiega come questa assunzione aiuti a scrivere equazioni che legano istanti successivi, invece di descrivere in un colpo solo tutta l’evoluzione. L’approccio riduce la quantità di informazioni sul passato necessarie per studiare che cosa accadrà. Ma dipende da quanto è completa la descrizione dello stato presente.\n\nSe effetti importanti di condizioni passate restano non registrati, due situazioni presenti in apparenza identiche possono evolvere in modo diverso. Per esempio, il modello di un materiale potrebbe essere inadeguato se trascura i cambiamenti che le temperature del passato hanno provocato al suo interno. Si può rimediare inserendo nella descrizione dello stato attuale nuove misure pertinenti. Oppure si può adottare un modello che tenga conto direttamente degli effetti delle condizioni precedenti. La lezione non è che la storia non conta mai. Decidere che cosa costituisce lo stato presente è già una scelta importante quando si costruisce un modello.",
+   "bridgePrompt": "Quando la descrizione del presente ci dice abbastanza su ciò che accadrà dopo?",
+   "question": "Quale assunzione semplificatrice descrive Poincaré?",
+   "options": [
+    "Ogni istante dipende direttamente da tutta la sua storia passata",
+    "Ogni istante dipende direttamente dallo stato appena precedente",
+    "Ogni istante può svilupparsi a prescindere dallo stato precedente"
+   ]
+  },
+  "science-and-hypothesis-021": {
+   "headline": "Teorie diverse possono descrivere gli stessi rapporti",
+   "insight": "Immagini mentali diverse possono esprimere alcuni degli stessi rapporti veri. Poincaré sostiene che rappresentazioni del funzionamento delle cose in apparenza contraddittorie possono concordare su ciò che osserviamo. Confrontarne le conseguenze osservabili aiuta a capire se il disaccordo riguarda la rappresentazione o le previsioni.",
+   "takeaway": "Confronta due schemi diversi di uno stesso sistema e controlla se sono davvero in disaccordo su ciò che succede.",
+   "sourceQuote": "In caso di contraddizione, almeno una delle due dovrebbe essere considerata falsa. Ma non è più così se vi cerchiamo soltanto ciò che vi si deve cercare. È possibilissimo che entrambe esprimano rapporti veri, e che le contraddizioni esistano soltanto nelle immagini che ci siamo formati della realtà.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo X, Le teorie della fisica moderna, p. 181 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Gli scienziati usano spesso immagini e analogie per interpretare rapporti astratti. Immagini diverse possono rendere più comprensibile lo stesso comportamento matematico per scopi diversi. Poincaré ci chiede di distinguere i rapporti osservabili o matematici che una teoria descrive dalle immagini usate per figurarsi come funzionano le cose. La distinzione può rendere più facile analizzare descrizioni che sembrano in conflitto. Immagina due disegni dell’acqua che scorre in una rete di canali.\n\nUno mette in risalto quanta acqua passa nei singoli tratti, l’altro si concentra sulle quantità che entrano ed escono dal sistema. I disegni organizzano il racconto in modi diversi, ma concordano su certi risultati misurati. Dove le loro previsioni sono davvero in disaccordo nelle stesse condizioni, serve indagare ancora. Il suggerimento di Poincaré non autorizza ad accettare affermazioni davvero contraddittorie sulle osservazioni. Offre un motivo per confrontare le descrizioni là dove ci sono prove disponibili o dove si possono valutare i loro rapporti matematici. Una differenza di interpretazione non risolta può convivere con l’accordo su alcune osservazioni importanti.",
+   "bridgePrompt": "Come possono spiegazioni diverse concordare sui risultati pur usando immagini diverse?",
+   "question": "Quando teorie con immagini contrastanti possono ancora servire, per Poincaré?",
+   "options": [
+    "Quando descrivono le stesse immagini usando numeri diversi",
+    "Quando non si possono confrontare con le osservazioni pertinenti",
+    "Quando esprimono rapporti veri pur con immagini diverse"
+   ]
+  },
+  "science-and-hypothesis-022": {
+   "headline": "Controlla le assunzioni dietro le probabilità",
+   "insight": "Un calcolo delle probabilità può essere corretto anche se si basa su assunzioni inadatte. Poincaré distingue tra seguire le regole dell’aritmetica e stabilire che la convenzione scelta è giustificata per la situazione reale. Il modo in cui si contano i risultati possibili conta quanto il calcolo che segue.",
+   "takeaway": "Controlla se un sorteggio che estrae prima una categoria dà a ogni singolo elemento la stessa probabilità di essere scelto.",
+   "sourceQuote": "Se all’inizio di ogni problema inseriamo una convenzione esplicita, benissimo! Allora non ci resta che applicare le regole dell’aritmetica e dell’algebra, e portiamo a termine il calcolo senza che il nostro risultato possa essere messo in dubbio. Ma se vogliamo fare la minima applicazione di questo risultato, dobbiamo dimostrare che la nostra convenzione è legittima, e ci troveremo di fronte proprio alla difficoltà che credevamo di avere evitato.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo XI, Il calcolo delle probabilità, p. 206 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Molti problemi elementari di probabilità indicano un insieme di possibilità e stabiliscono quanto sono probabili. A quelle condizioni, l’aritmetica può dare una risposta del tutto corretta. I problemi nascono quando si trasferisce uno schema matematico a una situazione reale senza aver stabilito che le sue assunzioni sono appropriate. Poincaré considera diverse convenzioni per descrivere i casi possibili, ciascuna delle quali a prima vista sembra ragionevole.\n\nSupponiamo, per esempio, che ogni voce di un elenco abbia la stessa probabilità di essere scelta. Questo può dare probabilità diverse rispetto a scegliere prima una categoria, tutte ugualmente probabili, e poi una voce di quella categoria. Quando le categorie hanno dimensioni diverse, la distinzione conta. Nessuno dei due calcoli è di per sé sbagliato, purché rappresenti il processo che dice di descrivere. La ragione per preferirne uno viene dal modo in cui la scelta avviene davvero, non da quanto è semplice il calcolo. Un’affermazione chiara sulle probabilità indica i risultati possibili, come si producono e le incertezze che restano sul modello.",
+   "bridgePrompt": "Che cosa rende applicabile a un caso reale una probabilità calcolata correttamente?",
+   "question": "Che cosa dice Poincaré sull’applicare i calcoli delle probabilità?",
+   "options": [
+    "Un calcolo corretto non prova che la convenzione scelta valga",
+    "Un calcolo corretto stabilisce quale convenzione sia legittima",
+    "Un calcolo corretto rende inutile esaminare le assunzioni fatte"
+   ]
+  },
+  "science-and-hypothesis-023": {
+   "headline": "Stelle vicine in cielo possono essere lontanissime",
+   "insight": "Due stelle possono sembrare vicine in cielo perché si trovano quasi nella stessa direzione vista dalla Terra. Poincaré si chiede se quella vicinanza visibile rispecchi una prossimità reale o soltanto il nostro punto di vista. Una figura che appare su una superficie può nascondere differenze di distanza.",
+   "takeaway": "Guarda una foto in cui due oggetti sembrano vicini e cerca un indizio di quanto fossero distanti davvero.",
+   "sourceQuote": "Due stelle, per esempio, sono vicinissime sulla sfera celeste. Questa contiguità apparente è un semplice effetto del caso? Queste stelle, pur trovandosi quasi sulla stessa linea visuale, sono situate a distanze molto diverse dalla Terra, e quindi lontanissime l’una dall’altra? Oppure l’apparenza corrisponde a una contiguità reale?",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo XI, Il calcolo delle probabilità, p. 226 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Due oggetti che appaiono fianco a fianco in una veduta a due dimensioni non sono per forza vicini nello spazio a tre dimensioni. Poincaré lo illustra con stelle che in cielo sembrano vicine. L’angolo tra le stelle viste dalla Terra dà informazioni utili sulle loro direzioni rispetto a chi osserva. Non ci dice quanto siano distanti le stelle tra loro. Per questo servono altre osservazioni e modelli che informino sulle loro distanze.\n\nIl suo esempio appartiene a una classe più ampia di problemi, in cui chi osserva conosce un effetto e cerca di distinguere tra le possibili cause. Foto, schemi e altre rappresentazioni possono perdere dimensioni o dettagli quando traducono fenomeni complessi in forme accessibili. Questo non significa che le loro informazioni siano per forza ingannevoli. La difficoltà nasce quando le si usa per stabilire un rapporto che da sole non possono rivelare. Parti da ciò che l’osservazione stabilisce direttamente. Poi individua le possibili spiegazioni di quello che si vede e cerca le informazioni in più che permetterebbero di distinguerle.",
+   "bridgePrompt": "Perché cose che sembrano vicine possono in realtà essere lontane?",
+   "question": "Di che cosa dubita Poincaré parlando di due stelle in apparenza vicine?",
+   "options": [
+    "Se le stelle stesse siano fisse sulla sfera celeste",
+    "Se siano davvero vicine o lo sembrino soltanto in cielo",
+    "Se l’apparente vicinanza implichi pari luminosità"
+   ]
+  },
+  "science-and-hypothesis-024": {
+   "headline": "Ripetere le misure non corregge un righello difettoso",
+   "insight": "Fare più misure non aggiusta un righello con le tacche sbagliate. Poincaré distingue gli errori che spostano sempre i risultati nello stesso modo dalle variazioni casuali tra una lettura e l’altra. Ripetere le misure può ridurre gli effetti di alcuni errori accidentali, ma controllare se un campione di misura è esatto richiede un passo diverso.",
+   "takeaway": "Controlla se due metri danno la stessa lunghezza prima di ripetere una misura usandone uno solo.",
+   "sourceQuote": "Ma bisogna anzitutto ricordare la classica distinzione tra errori sistematici ed errori accidentali. Se il metro con cui misuriamo una lunghezza è troppo lungo, il numero che otteniamo sarà troppo piccolo, e non servirà a nulla misurare più volte: questo è un errore sistematico. Se misuriamo con un metro esatto, possiamo sbagliarci e trovare la lunghezza ora troppo grande e ora troppo piccola, e quando facciamo la media di un gran numero di misure, l’errore tenderà a diventare piccolo.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo XI, Il calcolo delle probabilità, p. 231 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Una serie di numeri molto vicini tra loro può sembrare convincente anche quando tutte le misure hanno lo stesso difetto di fondo. Poincaré lo illustra con un metro campione troppo lungo. Dà numeri che sottostimano sempre la lunghezza reale, per quante volte si ripeta la misura. Gli scarti casuali hanno un rapporto diverso con la ripetizione. In base ad assunzioni adeguate, le variazioni sopra e sotto il valore di fondo possono compensarsi in parte quando si fa la media delle stime. Il principio non vale per ogni tipo di errore. Alcuni errori si presentano insieme o tendono a produrre scarti in una sola direzione.\n\nMisure solide richiedono quindi cautele diverse. Usa un riferimento adatto per controllare la taratura dello strumento, verifica le circostanze della misura ed esamina come variano i valori osservati. L’accordo tra le osservazioni ci dice quanto la misura è ripetibile. Il controllo con un campione o con uno strumento indipendente dice se i risultati sono sempre troppo alti o troppo bassi. Una stima accurata deve tenere conto di entrambe le questioni. Riportare più cifre non compensa l’incertezza creata da un campione di misura non controllato.",
+   "bridgePrompt": "Quali errori di misura non si riducono solo ripetendo le letture?",
+   "question": "Che cosa non si elimina ripetendo le misure, nell’esempio di Poincaré?",
+   "options": [
+    "Un errore accidentale dovuto a una piccola svista di lettura",
+    "Una variazione dovuta al caso in ogni singola lettura",
+    "Un errore sistematico dovuto a un campione di misura difettoso"
+   ]
+  },
+  "science-and-hypothesis-025": {
+   "headline": "Leggi approssimate possono comunque stare insieme",
+   "insight": "Una regola che in certe circostanze è una buona approssimazione può comunque meritare di essere studiata. Poincaré sostiene che le leggi dell’ottica restano utili come prime approssimazioni. Una teoria che colleghi quelle leggi può aiutare a capire che cosa hanno in comune, senza sostenere che siano esatte in ogni situazione.",
+   "takeaway": "Controlla i limiti di una misura approssimativa che usi in cucina o nel fai da te prima di affidartici.",
+   "sourceQuote": "Ma nel momento presente le leggi dell’ottica, e le equazioni che le traducono nel linguaggio dell’analisi, restano valide — almeno come prima approssimazione. Sarà dunque sempre utile studiare una teoria che metta in collegamento queste equazioni.",
+   "sourceCitation": "La scienza e l’ipotesi, Capitolo XII, L’ottica e l’elettricità, p. 236 (traduzione inglese di W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Molti rapporti matematici usati per descrivere i fenomeni fisici sono semplificazioni. Quanto funzionano bene dipende dalle condizioni in cui li si usa e da quanto preciso deve essere il risultato. La difesa che Poincaré fa delle equazioni dell’ottica come prime approssimazioni distingue la loro persistente utilità dalla completezza di un’intera teoria fisica. Una spiegazione più ampia potrebbe modificare dei dettagli o dare conto di osservazioni che chi faceva ricerca prima non aveva a disposizione. La vecchia approssimazione può restare efficace in condizioni più limitate.\n\nUn modello semplificato di un oggetto comune potrebbe bastare perfettamente per stimare come si comporterà in generale. Una precisione maggiore potrebbe richiedere altre misure o altri fattori. L’importante è individuare dove il rapporto più semplice funziona bene, invece di dichiararlo universalmente corretto o del tutto inutile. Una teoria che collega rapporti approssimati ben stabiliti può rivelare che cosa hanno in comune. Può anche indicare le condizioni in cui servono miglioramenti. La scienza si affina costruendo su ciò che resta ben fondato e lasciando che le descrizioni cambino quando arrivano prove migliori.",
+   "bridgePrompt": "Quando un rapporto scientifico approssimato resta utile?",
+   "question": "Perché per Poincaré vale la pena di studiare una teoria dell’ottica?",
+   "options": [
+    "Può collegare leggi valide come utili prime approssimazioni",
+    "Può rendere esatte in ogni circostanza le leggi approssimate",
+    "Può stabilire quali leggi non richiedono altre osservazioni"
+   ]
+  }
+ }
+}

@@ -26,7 +26,7 @@ and "Per language": those are the rules the translation must meet.
      native would not write. Then tone: plain and easy at first reading, warm and engaging, never condescending, never bureaucratic.
      Rewrite what is stiff. Leave alone what is already good: do not change for the sake of changing.
    - **Title and author** in `<lang>-0.json`: the title readers of the language know the work by.
-3. Run `python3 tools/i18n/work.py finish <lang> <book>` and fix what it reports until it prints `OK`. Do not edit anything else in
+3. Run `python3 tools/i18n/work.py finish <lang> <book> reviewed` (the last word records that the book was reviewed) and fix what it reports until it prints `OK`. Do not edit anything else in
    the repository and do not use git.
 4. Logs, appended with `cat >> …`, one line each, starting with the idea id:
    - `/tmp/i18n/quotes-<lang>.tsv`: for each quotation you changed in substance or could not settle: id, what you compared it with
