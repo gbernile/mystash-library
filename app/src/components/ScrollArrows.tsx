@@ -11,6 +11,7 @@ const STEP = 0.8;
 /** While a tap's own movement may still be running, the next tap adds to it. */
 const GLIDE = 600;
 const TALL = 44;
+const GAP = 4;
 /** Fits in the side margin of every page. */
 const SLIM = 22;
 
@@ -20,9 +21,9 @@ type Ways = { up: boolean; down: boolean };
 
 /**
  * Faint arrows in the margin of a page that scrolls: down while there is more below, up once some of it is above.
- * Spread `watch` on the ScrollView or FlatList, and put `arrows` after it.
+ * Spread `watch` on the ScrollView or FlatList, and put `arrows` after it. They stay below `from`, such as the foot of a film.
  */
-export function useScrollArrows(onTap?: () => void) {
+export function useScrollArrows(onTap?: () => void, from = 0) {
   const page = useRef<Page>(null);
   const tell = useRef<(ways: Ways) => void>(undefined);
   const tapped = useRef(onTap);
@@ -58,36 +59,38 @@ export function useScrollArrows(onTap?: () => void) {
         look();
       },
     };
-    const arrows: ReactElement = <Arrows tell={tell} go={go} look={look} />;
+    const arrows: ReactElement = <Arrows tell={tell} go={go} look={look} from={from} />;
     return { page, watch, arrows };
-  }, []);
+  }, [from]);
 }
 
 /** Holds its own state, so the page isn't drawn again when an arrow comes or goes. */
-function Arrows({ tell, go, look }: { tell: { current: ((ways: Ways) => void) | undefined }; go: (way: 1 | -1) => void; look: () => void }) {
+function Arrows({ tell, go, look, from }: { tell: { current: ((ways: Ways) => void) | undefined }; go: (way: 1 | -1) => void; look: () => void; from: number }) {
   const { height } = useStage();
   const [ways, setWays] = useState<Ways>({ up: false, down: false });
   tell.current = (now) => setWays((was) => (was.up === now.up && was.down === now.down ? was : now));
+  // Just above the testers' note tab, on pages of any length
+  const foot = height * 0.6 - 8;
+  const tall = Math.min(TALL, (foot - from - GAP) / 2);
   return (
-    // Just above the testers' note tab, on pages of any length
-    <View pointerEvents="box-none" onLayout={look} style={[styles.rail, { top: height * 0.6 - 2 * TALL - 12 }]}>
-      <Arrow way="up" shown={ways.up} onPress={() => go(-1)} />
-      <Arrow way="down" shown={ways.down} onPress={() => go(1)} />
+    <View pointerEvents="box-none" onLayout={look} style={[styles.rail, { top: foot - 2 * tall - GAP }]}>
+      <Arrow way="up" tall={tall} shown={ways.up} onPress={() => go(-1)} />
+      <Arrow way="down" tall={tall} shown={ways.down} onPress={() => go(1)} />
     </View>
   );
 }
 
-function Arrow({ way, shown, onPress }: { way: 'up' | 'down'; shown: boolean; onPress: () => void }) {
-  if (!shown) return <View pointerEvents="none" style={styles.arrow} />;
+function Arrow({ way, tall, shown, onPress }: { way: 'up' | 'down'; tall: number; shown: boolean; onPress: () => void }) {
+  if (!shown) return <View pointerEvents="none" style={[styles.arrow, { height: tall }]} />;
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={`Scroll ${way}`} onPress={onPress} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.arrow, styles.shown, pressed && { opacity: 1 }]}>
+    <Pressable accessibilityRole="button" accessibilityLabel={`Scroll ${way}`} onPress={onPress} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.arrow, { height: tall }, styles.shown, pressed && { opacity: 1 }]}>
       <Icon name={way} size={20} />
     </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
-  rail: { position: 'absolute', right: 0, gap: 4 },
-  arrow: { width: SLIM, height: TALL, alignItems: 'center', justifyContent: 'center' },
+  rail: { position: 'absolute', right: 0, gap: GAP },
+  arrow: { width: SLIM, alignItems: 'center', justifyContent: 'center' },
   shown: { opacity: 0.75, borderTopLeftRadius: 10, borderBottomLeftRadius: 10, backgroundColor: 'rgba(8,5,4,0.4)' },
 });

@@ -1,14 +1,17 @@
 import type { StaticScreenProps } from '@react-navigation/native';
 
 import { Gallery } from '../components/Gallery';
+import { TwoDoors } from '../components/TwoDoors';
 import { Go, Stage } from '../components/ui';
+import { asBook } from '../content/contributions';
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useNav, type Routes } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
-import { COLLECTION_WALL, ROOM_NAMES, roomLook } from '../rooms';
+import { COLLECTION_WALL, CONTRIBUTIONS_WALL, ROOM_NAMES, roomLook } from '../rooms';
 import { curly } from '../content/typography';
 import { useOpenBook } from '../today/openBook';
+import { useBrought } from './ContributorScreens';
 
 export function RoomScreen({ route }: StaticScreenProps<Routes['Room']>) {
   const nav = useNav();
@@ -70,7 +73,36 @@ export function TopicsScreen() {
   );
 }
 
+/** The way into the visitor's own two rooms. */
 export function CollectionScreen() {
+  const nav = useNav();
+  const { features } = useLibrary();
+  const { kept } = useProgress();
+  const brought = useBrought().length;
+  return (
+    <TwoDoors
+      picture={require('../../assets/museum/private-collection.jpg')}
+      description="Private collection: two doorways. Through one, a painting that has just arrived stands on an easel. Through the other, chosen paintings hang on a green wall"
+      doors={[
+        features.contributors && {
+          label: 'What you bring…',
+          line: brought ? `${brought} ${brought > 1 ? 'contributions' : 'contribution'} to the museum` : 'Your contributions to the museum. Nothing here yet.',
+          side: 'left',
+          open: () => nav.navigate('Bring'),
+        },
+        {
+          label: 'What you take…',
+          line: kept.length ? `${kept.length} ${kept.length > 1 ? 'ideas' : 'idea'} you’ve kept` : 'The ideas you keep. Nothing here yet.',
+          side: 'right',
+          open: () => nav.navigate('Take'),
+        },
+      ]}
+    />
+  );
+}
+
+/** The ideas this visitor kept. */
+export function TakeScreen() {
   const nav = useNav();
   const { byId } = useLibrary();
   const { kept } = useProgress();
@@ -81,14 +113,46 @@ export function CollectionScreen() {
   return (
     <Stage>
       <Gallery
-        id="collection"
+        id="take"
         wall={COLLECTION_WALL}
-        heading="Your collection"
+        heading="What you take…"
         note={works.length ? `${works.length} ${works.length > 1 ? 'ideas' : 'idea'} you’ve kept` : undefined}
         works={works}
         onOpen={(work) => nav.navigate('Idea', { id: work.key, walk: 'kept' })}
         empty={{ title: 'These walls are waiting', line: 'Open an idea and tap the bookmark to hang it here.' }}
         footer={<Go quiet label="Floor plan" onPress={() => nav.navigate('Plan', undefined, { pop: true })} />}
+      />
+    </Stage>
+  );
+}
+
+/** What this visitor brought to the museum, whether or not the museum ever shows it. */
+export function BringScreen() {
+  const nav = useNav();
+  const { byId, rooms, visitorIdeas } = useLibrary();
+  const works = useBrought().flatMap(({ item, line }) => {
+    const hung = visitorIdeas.find(({ ref }) => ref === item.ref);
+    // Until it has a painting of its own, it borrows one: from the idea's book, or from its room
+    const room = rooms.get(item.idea?.room ?? '') ?? [];
+    const book = hung ? asBook(hung) : ((item.offer && byId.get(bookIdOf(item.offer.card))) ?? room.find(({ author }) => author === item.idea?.author) ?? room[0] ?? [...byId.values()][0]);
+    return book ? [{ key: item.ref, book, title: item.headline, line }] : [];
+  });
+  return (
+    <Stage>
+      <Gallery
+        id="bring"
+        wall={CONTRIBUTIONS_WALL}
+        heading="What you bring…"
+        note={works.length ? 'Yours, whether or not the museum shows it' : undefined}
+        works={works}
+        onOpen={(work) => nav.navigate('Brought', { ref: work.key })}
+        empty={{ title: 'These walls are waiting', line: 'What you contribute to the museum hangs here first, and only you see it.' }}
+        footer={
+          <>
+            <Go quiet label="Floor plan" onPress={() => nav.navigate('Plan', undefined, { pop: true })} />
+            <Go label="Contribute" onPress={() => nav.navigate('Contribute')} />
+          </>
+        }
       />
     </Stage>
   );

@@ -12,6 +12,23 @@ export const NEWS_OPENER = 'Find a story in this week’s news that this idea he
 
 /** For visitors whose AI has the museum plugin, and so can look beyond this one idea. */
 const MUSEUM_OPENERS = ['Which ideas in the museum disagree with this one?', 'Plan a short museum visit that starts here', 'Where else in the museum does this idea turn up?'];
+/** AI apps a link can open. Claude and ChatGPT fill in the message from the link; Gemini has no way to (checked December 2026), so it opens empty. */
+export const AI_APPS = [
+  { name: 'Claude', page: 'https://claude.ai/new', fills: true },
+  { name: 'ChatGPT', page: 'https://chatgpt.com/', fills: true },
+  { name: 'Gemini', page: 'https://gemini.google.com/app', fills: false },
+] as const;
+export type AiApp = (typeof AI_APPS)[number];
+
+/** A longer link may arrive cut off, so the message is pasted instead. */
+const LONGEST_LINK = 8000;
+
+/** The link that opens an AI app, and whether the message is already in it. */
+export function linkInto({ page, fills }: AiApp, message: string): { url: string; filled: boolean } {
+  const url = `${page}?q=${encodeURIComponent(message)}`;
+  return fills && url.length <= LONGEST_LINK ? { url, filled: true } : { url: page, filled: false };
+}
+
 export const MUSEUM_NEWS_OPENER = 'Pair three ideas from the museum with this week’s news';
 
 /** Ways to begin, by where the visitor is and whether their AI has the museum plugin. At the window, the first is already filled in. */

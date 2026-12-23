@@ -159,9 +159,10 @@ def check_debates(card_ids, rooms):
     return len(debates)
 
 
-def check_contributions(book_ids, rooms):
-    """The visitors' wall: every idea has a room, a name for its label and a picture."""
-    ideas = read('contributions.json').get('ideas', [])
+def check_contributions(book_ids, rooms, cards):
+    """The visitors' wall: every idea is a whole card with a picture and a name for its plaque. And visitors' news stories, each for an idea in `cards`."""
+    file = read('contributions.json')
+    ideas = file.get('ideas', [])
     art = read('art/art.json').get('works', {})
     seen = set()
     for i, idea in enumerate(ideas):
@@ -174,7 +175,7 @@ def check_contributions(book_ids, rooms):
             wrong('ref should be the code the idea came with')
         if 'key' in idea:
             wrong('key is the author\'s secret and must not be here')
-        for key in ('headline', 'insight', 'name') + tuple(k for k in ('takeaway', 'spark') if k in idea):
+        for key in ('headline', 'insight', 'takeaway', 'author', 'work', 'quote', 'citation', 'today', 'name'):
             text = idea.get(key)
             if not isinstance(text, str) or not text.strip() or text != text.strip() or STRAY.search(text) or '"' in text or "'" in text:
                 wrong(f'{key} is missing, or has stray spaces, markup or straight quotation marks')
@@ -184,6 +185,21 @@ def check_contributions(book_ids, rooms):
             wrong(f'{idea["book"]} is not a registered book')
         if vid not in art or not all(os.path.exists(f'{ROOT}art/{vid}{size}.jpg') for size in ('', '-s')):
             wrong('has no picture in art/ (tools/build_art.py)')
+        if not str(idea.get('link')).startswith('https://'):
+            wrong('link should be the page where the quotation can be read')
+        quiz = idea.get('quiz') or {}
+        if len(quiz.get('options', [])) != 3 or quiz.get('answerIndex') not in (0, 1, 2) or not quiz.get('question'):
+            wrong('quiz needs a question, three options and an answerIndex')
+    for story in file.get('stories', []):
+        wrong = lambda what: problems.append(f'contributions.json, story for {story.get("card")}: {what}')
+        if 'key' in story or not re.fullmatch(r'[a-z0-9]{16,40}', story.get('ref') or ''):
+            wrong('ref should be the code the story came with, and key must not be here')
+        if story.get('card') not in cards:
+            wrong('no such idea, or its window is closed to news (echoEnabled)')
+        if not str(story.get('url')).startswith('https://') or not re.fullmatch(r'\d{4}-\d\d-\d\d', story.get('day') or ''):
+            wrong('url should start with https:// and day be like 2026-12-23')
+        if not all(story.get(key) for key in ('title', 'source', 'name')):
+            wrong('title, source and name are needed')
     return len(ideas)
 
 
@@ -288,7 +304,8 @@ def main():
 
     talks = check_talks(books)
     debates = check_debates(seen_cards, {book.get('category') for book in books})
-    visitors = check_contributions({book.get('id') for book in books}, {book.get('category') for book in books})
+    visitors = check_contributions({book.get('id') for book in books}, {book.get('category') for book in books},
+                                   {card.get('id') for deck in decks for card in deck if isinstance(card, dict) and card.get('echoEnabled') is True})
     for note in notes:
         print('Note:', note)
     print(house_style(decks))

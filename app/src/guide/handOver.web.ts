@@ -1,7 +1,7 @@
 import * as Clipboard from 'expo-clipboard';
 
-/** Most computers have no share menu in the browser. Copying works everywhere. */
-export const canShare = typeof navigator !== 'undefined' && !!navigator.share;
+/** A computer's share menu rarely lists an AI app, so only phones and tablets offer it. Copying works everywhere. */
+export const canShare = typeof navigator !== 'undefined' && !!navigator.share && matchMedia('(pointer: coarse)').matches;
 
 export async function share(message: string) {
   try {

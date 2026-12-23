@@ -9,8 +9,12 @@ const PLAIN = {
   hall: 'Hall',
   debates: 'Debates',
   wall: 'Wall',
+  'my-content': 'MyContent',
   contribute: 'Contribute',
+  'bring-classic': 'Classic',
   collection: 'Collection',
+  'what-you-bring': 'Bring',
+  'what-you-take': 'Take',
   reception: 'Reception',
   topics: 'Topics',
   desk: 'Desk',
@@ -53,6 +57,10 @@ export function hashFor(place: { name: string; params?: unknown }): string {
       return `debate-${p.id}`;
     case 'VisitorIdea':
       return `${p.id}`;
+    case 'Brought':
+      return `brought-${p.ref}`;
+    case 'OfferStory':
+      return p.id ? `offer-${p.id}` : 'offer';
     case 'Window':
       return `window-${p.id}`;
     default:
@@ -63,6 +71,7 @@ export function hashFor(place: { name: string; params?: unknown }): string {
 export function placeFor(hash: string, rooms: string[]): Place {
   const text = hash.replace(/^#/, '');
   if (text in PLAIN) return { name: PLAIN[text as keyof typeof PLAIN], params: undefined };
+  if (text === 'offer') return { name: 'OfferStory', params: {} };
   const cut = text.indexOf('-');
   const kind = text.slice(0, cut);
   const rest = text.slice(cut + 1);
@@ -73,6 +82,7 @@ export function placeFor(hash: string, rooms: string[]): Place {
   if (kind === 'talk') return { name: 'Talk', params: { bookId: rest } };
   if (kind === 'debate') return { name: 'Debate', params: { id: rest } };
   if (kind === 'visitor') return { name: 'VisitorIdea', params: { id: text } };
+  if (kind === 'brought') return { name: 'Brought', params: { ref: rest } };
   if (kind === 'ideas') return { name: 'Ideas', params: { bookId: rest } };
   if (kind === 'idea') return { name: 'Idea', params: { id: rest, walk: 'book' } };
   // Addresses from before December 2026
@@ -83,6 +93,7 @@ export function placeFor(hash: string, rooms: string[]): Place {
   if (kind === 'passage') return { name: 'Read', params: { bookId: rest.replace(/-\d+$/, ''), card: rest } };
   if (kind === 'contents') return { name: 'Contents', params: { bookId: rest } };
   if (kind === 'edition') return { name: 'Edition', params: { bookId: rest } };
+  if (kind === 'offer') return { name: 'OfferStory', params: { id: rest } };
   if (kind === 'window') return { name: 'Window', params: { id: rest } };
   return { name: 'Entrance', params: undefined };
 }

@@ -19,7 +19,7 @@ type Narrator = {
   line: { id: string; at: number } | null;
   /** The card whose reading couldn't start. */
   silent: string | null;
-  /** Reads a card, from where it was paused if it was. `then` runs only when it is read to the end. */
+  /** Reads a card, from where it was paused if it was, or goes on with the deeper part if only the short card was read. `then` runs only when it is read to the end. */
   play: (card: Card, book: Book, deeper: boolean, then?: () => void) => void;
   pause: () => void;
   changeSpeed: () => void;
@@ -74,7 +74,7 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
       setSpeaking(card.id);
       setSilent(null);
       const finish = () => {
-        place.current = null;
+        place.current = deeper ? null : { id: card.id, at: script.length };
         setLine(null);
         setSpeaking(null);
         then?.();
@@ -113,7 +113,14 @@ export function NarratorProvider({ children }: { children: ReactNode }) {
     [hush],
   );
 
-  const play = useCallback((card: Card, book: Book, deeper: boolean, then?: () => void) => void start(card, book, deeper, settings.speed, then), [start, settings.speed]);
+  const play = useCallback(
+    (card: Card, book: Book, deeper: boolean, then?: () => void) => {
+      // Nothing left to read means it is asked for again
+      if (place.current?.id === card.id && place.current.at >= scriptFor(card, book, deeper).length) place.current = null;
+      void start(card, book, deeper, settings.speed, then);
+    },
+    [start, settings.speed],
+  );
   const pause = useCallback(() => {
     hush();
     setSpeaking(null);

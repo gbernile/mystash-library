@@ -21,10 +21,13 @@ import { ROOM_NAMES } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
 
 function Row({ label, value, onPress, minHeight, first }: { label: string; value?: string; onPress: () => void; minHeight: number; first?: boolean }) {
+  const { width } = useStage();
+  // The panel is part of the picture, so the words shrink with it
+  const size = { fontSize: Math.min(16.5, width * 0.0423) };
   return (
     <Pressable accessibilityRole="button" onPress={onPress} style={[styles.row, { minHeight }, first && { borderTopWidth: 0 }]}>
-      <Text style={styles.rowText}>{label}</Text>
-      {value ? <Text style={[styles.rowText, { color: '#F0BE84' }]}>{value}</Text> : null}
+      <Text style={[styles.rowText, size]}>{label}</Text>
+      {value ? <Text style={[styles.rowText, size, { color: '#F0BE84' }]}>{value}</Text> : null}
     </Pressable>
   );
 }
@@ -47,10 +50,10 @@ export function DeskScreen() {
     setBlocked(!allowed);
     setReminder(allowed ? hour : null);
   };
-  const minHeight = width * 0.104;
+  const minHeight = width * 0.085;
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
-      <ScrollView {...watch} contentContainerStyle={{ height: Math.max(height, width * 2.15) }}>
+      <ScrollView {...watch} contentContainerStyle={{ height: Math.max(height, width * 2.15), overflow: 'hidden' }}>
         <Image source={require('../../assets/museum/desk.jpg')} accessibilityLabel="The museum’s front desk, with a visitors’ book, a bell and a lamp" style={{ width, height: width * 2.3 }} />
         <Pressable
           accessibilityLabel="Open the visitors’ book"
@@ -62,7 +65,7 @@ export function DeskScreen() {
           onPress={() => toggleSetting('largeText')}
           style={{ position: 'absolute', left: '66%', width: '24%', top: width * 0.68, height: width * 0.32 }}
         />
-        <View style={{ position: 'absolute', left: '14%', right: '14%', top: width * 1.243 }}>
+        <View style={{ position: 'absolute', left: '14%', right: '14%', top: width * 1.24 }}>
           <Row
             first
             minHeight={minHeight}
@@ -70,6 +73,7 @@ export function DeskScreen() {
             value={!canRemind ? 'Phone app only' : blocked ? 'Allow in Settings' : settings.reminder === null ? 'Off' : clock(settings.reminder)}
             onPress={changeReminder}
           />
+          <Row minHeight={minHeight} label="Start with Today’s Special" value={settings.special ? 'On' : 'Off'} onPress={() => toggleSetting('special')} />
           <Row minHeight={minHeight} label="News in the window" value={settings.window ? 'On' : 'Off'} onPress={() => toggleSetting('window')} />
           <Row minHeight={minHeight} label="Text size" value={settings.largeText ? 'Large' : 'Normal'} onPress={() => toggleSetting('largeText')} />
           <Row minHeight={minHeight} label="About the museum" onPress={() => nav.navigate('About')} />
@@ -127,8 +131,8 @@ export function BookScreen() {
         })}
         {features.contributors && (
           <Pressable accessibilityRole="button" onPress={() => nav.navigate('Contribute')} style={styles.invite}>
-            <Text style={styles.inviteName}>Become a museum contributor</Text>
-            <Text style={styles.letter}>Have an idea of your own? Send it in. The best hang on the visitors’ wall, with their author’s name.</Text>
+            <Text style={styles.inviteName}>Contribute to the museum</Text>
+            <Text style={styles.letter}>Bring a classic idea or a story from the news. What the museum chooses carries a plaque with your name.</Text>
           </Pressable>
         )}
       </ScrollView>
@@ -150,11 +154,11 @@ const ABOUT = [
     'The window',
     'Stories from the public feeds of news sites are matched to ideas by meaning, automatically, a few times a day. When nothing fits, the window stays dark. You can close it in Settings, under “News in the window”.',
   ],
-  ['The audio guide', 'Reads any idea aloud. Choose “Hands-free” to hear one after another.'],
+  ['The audio guide', 'Reads any idea aloud. “Short card” reads the idea itself, and “Play all” goes on with the original words and “Go deeper”. Choose “Hands-free” to hear one idea after another, at the length you chose.'],
   ['The AI guide', 'Takes your question to the AI app you already use, together with the idea and its original words. Ask on any idea, or at the reception. The museum never sees that conversation. Add the free museum plugin to your AI, and it can look through every room and link you to what it finds. The plugin sees only what your AI searches for, and stores nothing. What an AI says can be wrong.'],
   ['The lecture hall', 'One talk for each book, chosen by the museum from TED, TED-Ed, After Skool, universities and other museums. Beside them, recorded debates on the questions the ideas raise. They play in the makers’ own players, and only when you press play.'],
-  ['Match my content', 'Paste a text or a link to an article, and the museum finds the ideas closest to it. Your text is read in your own browser and never reaches the museum. For a video or a recording, your own AI app does the listening.'],
-  ['Become a museum contributor', 'Send in an idea of your own. The museum reads every one, and hangs the best on the visitors’ wall, each with a painting and your name on the label. You can take yours back at any time.'],
+  ['Analyze my content', 'In “My content”, at the reception. Paste a text or a link to an article, on any subject, and the museum finds the ideas closest to it. Your text is read in your own browser and never reaches the museum. For a video or a recording, your own AI app does the listening.'],
+  ['Contribute to the museum', 'Bring a classic idea by an author who died before 1946, or a news story for an idea whose window is dark. Your own AI app can prepare the card with you. The museum checks every word against the source, and chooses. What it chooses carries a plaque with your name, and you can take it back at any time. Original ideas are coming soon.'],
 ] as const;
 
 export function AboutScreen() {

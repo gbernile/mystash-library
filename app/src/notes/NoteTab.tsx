@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useNarrator } from '../audio/NarratorProvider';
 import { Icon } from '../components/Icon';
+import { useScrollArrows } from '../components/ScrollArrows';
 import { useLibrary } from '../content/LibraryProvider';
 import { copy } from '../guide/handOver';
 import { tick } from '../haptics';
@@ -94,6 +95,7 @@ export function NoteTab() {
     dictation.stop();
     setHere(null);
   };
+  const { watch, arrows } = useScrollArrows();
   const speak = () => {
     tick();
     if (dictation.listening) dictation.stop();
@@ -116,7 +118,7 @@ export function NoteTab() {
         <KeyboardAvoidingView behavior={Platform.OS === 'web' ? undefined : 'padding'} style={styles.over}>
           <Pressable accessibilityLabel="Close the note" onPress={close} style={StyleSheet.absoluteFill} />
           <View style={[styles.sheet, { width, maxHeight: window.height * 0.88 }]}>
-            <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 24, paddingBottom: insets.bottom + 16, gap: 14 }}>
+            <ScrollView {...watch} keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 24, paddingBottom: insets.bottom + 16, gap: 14 }}>
               <Text style={styles.small}>For testers · not part of the museum</Text>
               {step === 'writing' ? (
                 <>
@@ -129,7 +131,7 @@ export function NoteTab() {
                       <Pressable
                         key={key}
                         accessibilityRole="radio"
-                        accessibilityState={{ checked: face === key }}
+                        aria-checked={face === key}
                         accessibilityLabel={label}
                         onPress={() => setFace(face === key ? '' : key)}
                         style={[styles.face, face === key && styles.chosen]}
@@ -203,6 +205,7 @@ export function NoteTab() {
                 </>
               )}
             </ScrollView>
+            {arrows}
           </View>
         </KeyboardAvoidingView>
       </Modal>
@@ -214,7 +217,7 @@ function Button({ label, onPress, strong, disabled }: { label: string; onPress: 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityState={{ disabled }}
+      aria-disabled={disabled}
       disabled={disabled}
       onPress={onPress}
       style={[styles.button, strong && { backgroundColor: colors.ink }, disabled && { opacity: 0.4 }]}

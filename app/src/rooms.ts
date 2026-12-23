@@ -48,4 +48,5 @@ export const ROOMS: Record<string, Look> = {
 
 export const ROOM_NAMES = Object.keys(ROOMS);
 export const COLLECTION_WALL = require('../assets/museum/room-collection.jpg') as number;
+export const CONTRIBUTIONS_WALL = require('../assets/museum/room-contributions.jpg') as number;
 export const roomLook = (category: string) => ROOMS[category] ?? ROOMS.Philosophy!;

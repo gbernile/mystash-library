@@ -8,8 +8,10 @@ export type Saved = {
   bookmarks: Record<string, number>;
   /** Today's three ideas, fixed once chosen. */
   tour: { day: string; ids: string[] } | null;
-  /** `reminder` is the hour of the daily notification, or null for none. `speed` and `deeper` are the audio guide's: how fast it reads, and whether it reads "Go deeper" too. `plugin` is whether the reader says their AI has the museum plugin. */
-  settings: { window: boolean; largeText: boolean; plugin: boolean; reminder: number | null; speed: number; deeper: boolean };
+  /** The last day on which the app opened with Today's Special by itself. */
+  greeted: string | null;
+  /** `special` is whether the first visit of a day starts there. `reminder` is the hour of the daily notification, or null for none. `speed` and `deeper` are the audio guide's: how fast it reads, and whether it reads "Go deeper" too. `plugin` is whether the reader says their AI has the museum plugin. */
+  settings: { window: boolean; special: boolean; largeText: boolean; plugin: boolean; reminder: number | null; speed: number; deeper: boolean };
 };
 
 export const EMPTY: Saved = {
@@ -19,7 +21,8 @@ export const EMPTY: Saved = {
   quizzes: {},
   bookmarks: {},
   tour: null,
-  settings: { window: true, largeText: false, plugin: false, reminder: null, speed: 1, deeper: false },
+  greeted: null,
+  settings: { window: true, special: false, largeText: false, plugin: false, reminder: null, speed: 1, deeper: false },
 };
 
 const isRecord = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
@@ -53,6 +56,7 @@ export function parseSaved(text: string): { saved: Saved; whole: boolean } | nul
     quizzes: part(stored.quizzes, record<boolean>, EMPTY.quizzes),
     bookmarks: part(stored.bookmarks, record<number>, EMPTY.bookmarks),
     tour: isRecord(tour) && typeof tour.day === 'string' && ids ? { day: tour.day, ids } : null,
+    greeted: typeof stored.greeted === 'string' ? stored.greeted : null,
     settings: { ...EMPTY.settings, ...part(stored.settings, record<never>, {}) },
   };
   return { saved, whole };

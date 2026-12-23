@@ -103,7 +103,8 @@ export function HallScreen() {
   const talks = (tonight ?? []).map((id) => byId.get(id)).filter(withTalk);
   return (
     <Stage>
-      <ScrollView {...watch} contentContainerStyle={{ paddingBottom: insets.bottom + 28 }}>
+      {/* A computer's scrollbar would narrow the picture, and push the film off its screen */}
+      <ScrollView {...watch} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: insets.bottom + 28 }}>
         <View style={{ height: width * PICTURE }}>
           <Image source={HALL} accessibilityLabel="The museum’s lecture hall: a vaulted stone room full of daylight, with rows of seats facing a large screen" style={StyleSheet.absoluteFill} />
           <Painting style={place(width)} />
@@ -202,6 +203,8 @@ function OnScreen({ film, kind, book, children }: { film: Film; kind: 'talk' | '
   const top = insets.top + 62;
   // YouTube's smallest player is 200 points high
   const height = Math.max(200, width * (9 / 16));
+  // YouTube allows nothing over its player
+  const { watch, arrows } = useScrollArrows(undefined, top + height);
   const shift = top + height / 2 - (SCREEN.top + SCREEN.height / 2) * width;
   const openPage = () => Linking.openURL(pageOfFilm(film));
   const play = () => {
@@ -234,7 +237,7 @@ function OnScreen({ film, kind, book, children }: { film: Film; kind: 'talk' | '
           </Animated.View>
         )}
       </View>
-      <ScrollView contentContainerStyle={[styles.talkWords, { paddingBottom: insets.bottom + 28 }]}>
+      <ScrollView {...watch} contentContainerStyle={[styles.talkWords, { paddingBottom: insets.bottom + 28 }]}>
         {children}
         <View style={styles.ends}>
           <Go quiet label={`Open it on ${site}`} onPress={openPage} />
@@ -247,6 +250,7 @@ function OnScreen({ film, kind, book, children }: { film: Film; kind: 'talk' | '
           The museum chose it, and isn’t connected with the people who made it.
         </Small>
       </ScrollView>
+      {arrows}
       <TopBar>
         <BackButton dark />
         <PlanButton />

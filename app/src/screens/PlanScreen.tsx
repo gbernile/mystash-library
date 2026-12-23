@@ -117,7 +117,7 @@ export function PlanScreen() {
         </View>
       </View>
       <View style={styles.two}>
-        <Go quiet label="Your collection" onPress={() => nav.navigate('Collection')} />
+        <Go quiet label="Private collection" onPress={() => nav.navigate('Collection')} />
         <Go quiet label="Reception" onPress={() => nav.navigate('Reception', undefined, { pop: true })} />
       </View>
     </Stage>
