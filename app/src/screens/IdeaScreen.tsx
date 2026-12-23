@@ -8,6 +8,7 @@ import Animated, { FadeIn, useAnimatedStyle, useSharedValue, withTiming } from '
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { scheduleOnRN } from 'react-native-worklets';
 
+import { LENGTHS } from '../audio/lengths';
 import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
 import { AskGuide } from '../components/AskGuide';
@@ -56,11 +57,10 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   const nav = useNav();
   const insets = useSafeAreaInsets();
   const { width, height } = useStage();
-  const { markRead, toggleKept, kept } = useProgress();
+  const { markRead, toggleKept, kept, settings } = useProgress();
   const { features } = useLibrary();
-  const { line, speaking, goDeeper } = useNarrator();
+  const { line, speaking } = useNarrator();
   const { watch, arrows } = useScrollArrows();
-  const [deeper, setDeeper] = useState(false);
   const lineAt = line?.id === card.id ? line.at : undefined;
   const isKept = kept.some((k) => k.id === card.id);
   const hasPrevious = at > 0;
@@ -114,19 +114,13 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
               </Small>
               <Small style={{ color: colors.amber }}>{where}</Small>
             </Pressable>
-            <Listen card={card} book={book} walk={walk} deeper={deeper} />
+            <Listen card={card} book={book} walk={walk} />
             <Idea card={card} at={lineAt} />
             <WindowPane card={card} />
             <TalkPane book={book} cardId={card.id} />
             <DebatePane cardId={card.id} />
             <View>
-              <Fold
-                title="Go deeper"
-                onToggle={(open) => {
-                  setDeeper(open);
-                  if (speaking === card.id) goDeeper(open);
-                }}
-              >
+              <Fold title="Go deeper" opened={speaking === card.id && settings.deeper}>
                 <Deeper card={card} at={lineAt} />
                 {features.fullText && book.fullText ? (
                   <Go label="Read it in the book" onPress={() => nav.navigate('Read', { bookId: book.id, card: card.id })} />
@@ -157,9 +151,9 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
                   <Go label={nextLabel} onPress={() => go(1)} />
                 ) : (
                   <Go
-                    label={walk === 'kept' ? 'Back to your collection' : `Back to ${book.category}`}
+                    label={walk === 'kept' ? 'Back to what you took' : `Back to ${book.category}`}
                     onPress={() =>
-                      walk === 'kept' ? nav.navigate('Collection', undefined, { pop: true }) : nav.navigate('Room', { room: book.category }, { pop: true })
+                      walk === 'kept' ? nav.navigate('Take', undefined, { pop: true }) : nav.navigate('Room', { room: book.category }, { pop: true })
                     }
                   />
                 )}
@@ -175,8 +169,8 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
           <PlanButton />
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={isKept ? 'Take this idea out of your collection' : 'Keep this idea'}
-            accessibilityState={{ selected: isKept }}
+            accessibilityLabel={isKept ? 'Take this idea out of your private collection' : 'Keep this idea'}
+            aria-selected={isKept}
             onPress={() => {
               thud();
               toggleKept(card.id, card.headline);
@@ -191,11 +185,11 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
   );
 }
 
-/** Reads this idea aloud, with "Go deeper" if that is open, or hands over to the audio guide for the whole list. */
-function Listen({ card, book, walk, deeper }: { card: Card; book: Book; walk: Walk; deeper: boolean }) {
+/** Reads this idea aloud, only the short card or "Go deeper" too, or hands over to the audio guide for the whole list. */
+function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
   const nav = useNav();
-  const { settings } = useProgress();
-  const { speaking, silent, play, pause, changeSpeed } = useNarrator();
+  const { settings, toggleSetting } = useProgress();
+  const { speaking, silent, play, pause, changeSpeed, goDeeper } = useNarrator();
   const on = speaking === card.id;
   // Turning the page, or leaving, stops the voice. Not when the audio guide has just taken over.
   const mine = useRef(false);
@@ -208,9 +202,12 @@ function Listen({ card, book, walk, deeper }: { card: Card; book: Book; walk: Wa
       [pause],
     ),
   );
-  const toggle = () => {
-    mine.current = !on;
-    if (on) pause();
+  const listen = (deeper: boolean) => {
+    const same = settings.deeper === deeper;
+    if (!same) toggleSetting('deeper');
+    mine.current = !(on && same);
+    if (on && same) pause();
+    else if (on) goDeeper(deeper);
     else play(card, book, deeper);
   };
   const handsFree = () => {
@@ -221,17 +218,23 @@ function Listen({ card, book, walk, deeper }: { card: Card; book: Book; walk: Wa
   return (
     <View>
       <View style={styles.listen}>
-        <Pressable accessibilityRole="button" onPress={toggle} style={styles.listenButton}>
-          <Icon name={on ? 'pause' : 'sound'} color={colors.amber} />
-          <Text style={[styles.listenText, { color: colors.amber }]}>{on ? 'Pause' : 'Listen'}</Text>
-        </Pressable>
+        {LENGTHS.map(({ deeper, label, hint }) => {
+          const reading = on && settings.deeper === deeper;
+          return (
+            <Pressable key={label} accessibilityRole="button" accessibilityLabel={reading ? `Pause. ${label}` : `${label}: ${hint}`} onPress={() => listen(deeper)} style={styles.listenButton}>
+              <Icon name={reading ? 'pause' : 'sound'} color={colors.amber} />
+              <Text style={[styles.listenText, { color: colors.amber }]}>{label}</Text>
+            </Pressable>
+          );
+        })}
         <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} style={styles.listenButton}>
           <Text style={styles.listenText}>{settings.speed}x</Text>
         </Pressable>
-        <Pressable accessibilityRole="button" onPress={handsFree} style={styles.listenButton}>
-          <Text style={styles.listenText}>Hands-free</Text>
-        </Pressable>
       </View>
+      <Pressable accessibilityRole="button" onPress={handsFree} style={[styles.listenButton, styles.handsFree]}>
+        <Text style={styles.listenText}>Hands-free, idea after idea</Text>
+        <Icon name="next" size={18} color={colors.soft} />
+      </Pressable>
       {silent === card.id && <Small>The voice didn’t start. Check that your device has an English voice.</Small>}
     </View>
   );
@@ -245,7 +248,7 @@ function WindowPane({ card }: { card: Card }) {
   if (view.state === 'off' || !ready) return null;
   const open = view.state === 'open';
   // A dark window still leads somewhere: the reader's own AI can look further
-  const leads = open || features.guide;
+  const leads = open || features.guide || features.contributors;
   return (
     <Pressable accessibilityRole={leads ? 'button' : undefined} disabled={!leads} onPress={() => nav.navigate('Window', { id: card.id })} style={styles.pane}>
       <View>
@@ -255,9 +258,9 @@ function WindowPane({ card }: { card: Card }) {
       <View style={{ flex: 1 }}>
         <Text style={styles.paneTitle}>{open ? 'Look out of the window' : 'The window is dark'}</Text>
         <Small>
-          {open ? 'Something in the news fits this idea.' : 'Nothing in the news fits this idea, so the window stays dark.'}
+          {open ? 'Something in the news fits this idea.' : 'The window brightens when the idea ties to current stories.'}
         </Small>
-        {!open && leads && <Small style={{ color: colors.amber }}>Ask your AI to look further</Small>}
+        {!open && leads && <Small style={{ color: colors.amber }}>{features.guide ? 'Ask your AI to look further' : ''}{features.guide && features.contributors ? ', or offer a story' : features.contributors ? 'Offer a story' : ''}</Small>}
       </View>
     </Pressable>
   );
@@ -269,6 +272,7 @@ const styles = StyleSheet.create({
   headline: { fontSize: 43, lineHeight: 44 },
   listen: { flexDirection: 'row', justifyContent: 'space-between', borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   listenButton: { minHeight: 48, minWidth: 48, flexDirection: 'row', alignItems: 'center', gap: 10 },
+  handsFree: { justifyContent: 'space-between', borderBottomWidth: 1, borderColor: colors.line },
   listenText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.ivory },
   pane: { flexDirection: 'row', gap: 18, alignItems: 'center', marginTop: 10 },
   glass: { width: 112, height: 148 },

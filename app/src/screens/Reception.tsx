@@ -97,7 +97,7 @@ export function ReceptionScreen() {
 
   const lines = [
     features.guide && { label: 'AI guide', hint: 'AI guide: ask a question', open: () => nav.navigate('Guide') },
-    features.match && { label: 'Match my content', hint: 'Match my content: find ideas that fit your own text', open: () => nav.navigate('Match') },
+    (features.match || features.contributors) && { label: 'My content', hint: 'My content: analyze a text of your own, or contribute to the museum', open: () => nav.navigate('MyContent') },
   ].filter((line) => !!line);
 
   const lift = Math.max(0, Math.min(CEILING * width, DESK_FOOT * width - height));
@@ -106,7 +106,7 @@ export function ReceptionScreen() {
 
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
-      <ScrollView {...watch} bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: Math.max(height, DESK_FOOT * width - lift) }} style={styles.scroll}>
+      <ScrollView {...watch} bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: Math.max(height, DESK_FOOT * width - lift), overflow: 'hidden' }} style={styles.scroll}>
         <Animated.View style={[{ width, height: width * PICTURE, marginTop: -lift }, walk]}>
           <Image
             source={require('../../assets/museum/reception.jpg')}
@@ -173,10 +173,16 @@ export function ReceptionScreen() {
       >
         {stuck && <Small style={styles.stuck}>Today’s ideas need a connection. Try again when you’re online.</Small>}
         <View style={styles.links}>
-          <Go quiet label="Floor plan" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Plan')} />
-          <Go quiet label="Audio guide" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={listen} />
-          <Go quiet label="Collection" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Collection')} />
-          <Go quiet label="Settings" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Desk')} />
+          {(
+            [
+              ['Floor\nplan', () => nav.navigate('Plan')],
+              ['Audio\nguide', listen],
+              ['Private\ncollection', () => nav.navigate('Collection')],
+              ['Settings', () => nav.navigate('Desk')],
+            ] as const
+          ).map(([label, open]) => (
+            <Go key={label} quiet label={label} style={styles.link} onPress={open} />
+          ))}
         </View>
       </LinearGradient>
     </Stage>
@@ -192,6 +198,7 @@ const styles = StyleSheet.create({
   line: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   panelTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 32, color: colors.ivory },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 34, paddingHorizontal: 20 },
-  links: { flexDirection: 'row', justifyContent: 'space-between' },
+  links: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  link: { fontSize: 15, lineHeight: 18, textAlign: 'center' },
   stuck: { textAlign: 'center', marginBottom: 4 },
 });

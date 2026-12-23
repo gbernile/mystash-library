@@ -1,5 +1,5 @@
 /** What a visitor put in the box: their own words, a link to an article, or a link to something to watch or hear. */
-export type Given = { kind: 'nothing' } | { kind: 'short' } | { kind: 'text'; text: string } | { kind: 'article' | 'recording'; url: string };
+export type Given = { kind: 'nothing' } | { kind: 'text'; text: string } | { kind: 'article' | 'recording'; url: string };
 
 const RECORDINGS = /(^|\.)(youtube\.com|youtu\.be|vimeo\.com|spotify\.com|podcasts\.apple\.com|soundcloud\.com|tiktok\.com|twitch\.tv|dailymotion\.com|ted\.com)$/;
 
@@ -14,7 +14,8 @@ export function given(box: string): Given {
       // Not a link after all
     }
   }
-  return text.split(/\s+/).length < 3 ? { kind: 'short' } : { kind: 'text', text };
+  // Any length and any subject: what a visitor matches is private, and never filtered
+  return { kind: 'text', text };
 }
 
 /** Measured on fourteen texts (match/README.md): about seven in ten ideas from CLOSE up are worth showing, and one in three between the two. */

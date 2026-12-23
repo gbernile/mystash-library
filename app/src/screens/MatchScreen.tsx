@@ -4,11 +4,10 @@ import Animated, { FadeIn } from 'react-native-reanimated';
 
 import { Artwork } from '../components/Artwork';
 import { Care } from '../components/Care';
-import { PluginChoice } from '../components/HandOver';
+import { PluginChoice, Ways } from '../components/HandOver';
 import { Body, DimPage, Fold, Go, Small, Title } from '../components/ui';
 import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
-import { canShare, copy, share } from '../guide/handOver';
 import { tick } from '../haptics';
 import { CLOSE, FAR, given, mayNeedHelp, recordingMessage } from '../matcher/given';
 import { canMatch, fetchArticle, findIdeas, type Progress } from '../matcher/meaning';
@@ -19,6 +18,8 @@ import { colors, fonts } from '../theme';
 type Match = { card: Card; book: Book; close: boolean; passage?: string };
 type Outcome = { matches: Match[]; from?: string; careful: boolean };
 
+/** Whatever the text is about, the visitor always gets the closest ideas there are. */
+const LEAST = 4;
 const MOST = 6;
 const shorten = (text: string) => (text.length > 110 ? `${text.slice(0, 110).replace(/\s+\S*$/, '')}…` : text);
 
@@ -38,7 +39,7 @@ function MatchRow({ match: { card, book, passage } }: { match: Match }) {
   );
 }
 
-/** Match my content: the visitor's own text or an article's link goes in, and the closest ideas in the museum come out. */
+/** Analyze my content: the visitor's own text or an article's link goes in, and the closest ideas in the museum come out. */
 export function MatchScreen() {
   const { byId, getDeck, catalog } = useLibrary();
   const { settings } = useProgress();
@@ -54,7 +55,6 @@ export function MatchScreen() {
   const find = async () => {
     setOutcome(null);
     if (it.kind === 'nothing') return setNote('Paste a text or a link first.');
-    if (it.kind === 'short') return setNote('A few more words, please. A sentence is enough.');
     if (it.kind === 'recording') return setNote('That’s a video or a recording. See “A video or a recording” below.');
     tick();
     const mine = ++run.current;
@@ -81,7 +81,7 @@ export function MatchScreen() {
     setNow({ step: 'reading', done: 0 });
     try {
       const { found, alone } = await findIdeas(text, (progress) => current() && setNow(progress));
-      const near = found.filter(({ score, book }) => score >= FAR && byId.has(book)).slice(0, MOST);
+      const near = found.filter(({ book }) => byId.has(book)).filter(({ score }, place) => place < LEAST || score >= FAR).slice(0, MOST);
       const matches = await Promise.all(
         near.map(async ({ book, index, score, passage }) => {
           const card = (await getDeck(book))[index];
@@ -98,9 +98,9 @@ export function MatchScreen() {
   const close = outcome?.matches.filter((match) => match.close) ?? [];
   const further = outcome?.matches.filter((match) => !match.close) ?? [];
   return (
-    <DimPage title="Match my content">
+    <DimPage title="Analyze my content">
       <View style={{ gap: 12 }}>
-        <Body>Bring something you’ve read or written, and see which classic ideas it meets here.</Body>
+        <Body>Bring anything you’ve read or written, on any subject, and see which classic ideas it meets here. It’s private: only you see it.</Body>
         {canMatch ? (
           <>
             <TextInput
@@ -146,11 +146,11 @@ export function MatchScreen() {
                 {close.map((match) => (
                   <MatchRow key={match.card.id} match={match} />
                 ))}
-                {further.length > 0 && <Title style={styles.sub}>{close.length ? 'Further away' : 'Nothing very close, but perhaps'}</Title>}
+                {further.length > 0 && <Title style={styles.sub}>{close.length ? 'Further away' : 'The closest the museum has'}</Title>}
                 {further.map((match) => (
                   <MatchRow key={match.card.id} match={match} />
                 ))}
-                {!outcome.matches.length && !outcome.careful && <Body>Nothing in the museum comes close to this. Try a longer passage, or text in English.</Body>}
+                {!close.length && <Small>Nothing here speaks to it directly. A longer passage, or text in English, usually finds more.</Small>}
               </Animated.View>
             )}
             <Small>
@@ -171,7 +171,6 @@ export function MatchScreen() {
 }
 
 function Recording({ url, plugin, webUrl }: { url?: string; plugin: boolean; webUrl?: string }) {
-  const [note, setNote] = useState<string | null>(null);
   const message = recordingMessage(url, plugin, webUrl);
   return (
     <>
@@ -182,11 +181,7 @@ function Recording({ url, plugin, webUrl }: { url?: string; plugin: boolean; web
           : 'Your AI writes out the main points. Copy its answer, paste it into the box above, and the museum finds the ideas.'}
       </Small>
       <Small>{url ? `It will be asked about ${url}` : 'Paste the video’s link in the box above first, or attach the file in your AI app.'}</Small>
-      <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-        {canShare && <Go label="Send to my AI app" onPress={() => share(message).catch(() => setNote('The share menu didn’t open. Copy the request instead.'))} />}
-        <Go quiet={canShare} label="Copy the request" onPress={async () => setNote((await copy(message).catch(() => false)) ? 'Copied. Paste it into your AI app.' : 'It couldn’t be copied here.')} />
-      </View>
-      {note && <Small style={{ color: colors.amber }}>{note}</Small>}
+      <Ways message={message} />
       <Small>Which videos and recordings it can open, and how long, depends on that app and your plan.</Small>
     </>
   );

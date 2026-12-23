@@ -1,5 +1,5 @@
 import { Image } from 'expo-image';
-import { useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -79,16 +79,15 @@ export function PlanButton() {
   );
 }
 
-/** A heading that opens in place. `line` says what is inside. */
-export function Fold({ title, line, onToggle, children }: { title: string; line?: string; onToggle?: (open: boolean) => void; children: ReactNode }) {
+/** A heading that opens in place, by a tap or once `opened` is true. `line` says what is inside. */
+export function Fold({ title, line, opened = false, children }: { title: string; line?: string; opened?: boolean; children: ReactNode }) {
   const [open, setOpen] = useState(false);
-  const toggle = () => {
-    setOpen(!open);
-    onToggle?.(!open);
-  };
+  useEffect(() => {
+    if (opened) setOpen(true);
+  }, [opened]);
   return (
     <View style={styles.fold}>
-      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={toggle} style={[styles.foldHead, !!line && { paddingVertical: 12 }]}>
+      <Pressable accessibilityRole="button" aria-expanded={open} onPress={() => setOpen(!open)} style={[styles.foldHead, !!line && { paddingVertical: 12 }]}>
         <View style={{ flex: 1 }}>
           <Body>{title}</Body>
           {line && <Small>{line}</Small>}

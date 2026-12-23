@@ -1,20 +1,168 @@
-export type Draft = { headline: string; insight: string; takeaway: string; room: string; spark: string; name: string };
-/** What this device remembers of an idea it sent. `key` is the secret half: with it the idea can be taken back. */
-export type Sent = { ref: string; key: string; headline: string; day: string };
+import type { Card } from '../content/types';
 
-export const BLANK: Draft = { headline: '', insight: '', takeaway: '', room: '', spark: '', name: '' };
+/** A classic idea, with everything the museum's own cards have. Years are typed as text: an ancient author may have died "about 135". */
+export type Classic = {
+  headline: string;
+  insight: string;
+  author: string;
+  died: string;
+  work: string;
+  edition: string;
+  year: string;
+  quote: string;
+  place: string;
+  link: string;
+  today: string;
+  takeaway: string;
+  question: string;
+  right: string;
+  wrong1: string;
+  wrong2: string;
+  room: string;
+  name: string;
+};
+/** A news story for an idea whose window is dark. `card` is the idea's id. */
+export type Offer = { card: string; link: string; why: string; name: string };
+/**
+ * What this device remembers of something it sent, word for word. `key` is the secret half: with it, it can be taken back.
+ * `back` says that it was. Ones sent before the words were kept have only their headline.
+ */
+export type Sent = { ref: string; key: string; headline: string; day: string; idea?: Classic; offer?: Offer; back?: boolean };
+
+/** What isn't chosen is deleted from the letter box after this long (hosting/contribute.mjs). */
+const WAITS = 180 * 24 * 60 * 60 * 1000;
+export type Standing = 'wall' | 'window' | 'leaving' | 'checking' | 'yours';
+/** Where a contribution stands. Until the museum shows it, and after, it belongs to this device alone. */
+export function standing({ ref, day, back }: Sent, ideas: { ref: string }[], stories: { ref: string }[], now = Date.now()): Standing {
+  const shown = ideas.some((x) => x.ref === ref) ? 'wall' : stories.some((x) => x.ref === ref) ? 'window' : undefined;
+  if (shown) return back ? 'leaving' : shown;
+  return !back && now - Date.parse(day) < WAITS ? 'checking' : 'yours';
+}
+
+/** The museum's rooms, in the words the letter box knows. */
+export const ROOM_NAMES = ['Philosophy', 'Strategy', 'Psychology', 'Economics', 'Literature', 'History', 'Science'];
+
+export const BLANK: Classic = {
+  headline: '', insight: '', author: '', died: '', work: '', edition: '', year: '', quote: '', place: '', link: '',
+  today: '', takeaway: '', question: '', right: '', wrong1: '', wrong2: '', room: '', name: '',
+};
+export const NO_OFFER: Offer = { card: '', link: '', why: '', name: '' };
 /** The museum's letter box cuts at the same lengths (hosting/contribute.mjs). */
-export const LONGEST = { headline: 90, insight: 900, takeaway: 300, spark: 120, name: 60 };
-const SHORTEST_IDEA = 60;
+export const LONGEST: Record<keyof Classic, number> = {
+  headline: 90, insight: 900, author: 90, died: 40, work: 160, edition: 200, year: 40, quote: 1200, place: 160, link: 500,
+  today: 1800, takeaway: 300, question: 200, right: 200, wrong1: 200, wrong2: 200, room: 20, name: 60,
+};
+export const LONGEST_OFFER = { link: 500, why: 300, name: 60 };
 
-/** The first thing still missing, in words for the visitor. */
-export function missing(draft: Draft, agreed: boolean): string | null {
-  if (!draft.headline.trim()) return 'Give your idea a headline first.';
-  if (draft.insight.trim().length < SHORTEST_IDEA) return 'Explain your idea a little more. Two or three sentences are enough.';
-  if (!draft.room) return 'Choose the room it belongs in.';
-  if (!draft.name.trim()) return 'Which name should go on the label? A first name or a pen name is fine.';
+/** Free to use everywhere: the author gone for eighty years, and the edition out of copyright in the United States too. */
+export const LAST_DEATH = 1945;
+export const LAST_EDITION = 1930;
+const newest = (text: string) => Math.max(0, ...(text.match(/\d+/g) ?? []).map(Number));
+const isLink = (text: string) => /^https:\/\/[^\s/]+\.[^\s/]+/i.test(text.trim());
+
+/** What is still missing or can't be accepted, in words for the visitor. */
+export function missing(idea: Classic, agreed: boolean): string | null {
+  const has = (field: keyof Classic, least = 1) => idea[field].trim().length >= least;
+  if (!has('author') || !has('work')) return 'Say who wrote it, and in which book.';
+  if (!has('died')) return 'When did the author die? A rough year will do.';
+  if (!newest(idea.died) || newest(idea.died) > LAST_DEATH) return `The museum hangs only authors who died before ${LAST_DEATH + 1}. Their words belong to everyone.`;
+  if (!has('edition') || !has('year')) return 'Which edition is the quotation from, and when was it published?';
+  if (!newest(idea.year) || newest(idea.year) > LAST_EDITION) return `That edition may still be under copyright. Look for one published before ${LAST_EDITION + 1}.`;
+  if (!has('headline')) return 'Give the idea a headline.';
+  if (!has('insight', 60)) return 'Explain the idea a little more. Two or three sentences are enough.';
+  if (!has('quote', 20)) return 'Add the author’s own words, exactly as the book has them.';
+  if (!has('place')) return 'Say where in the book the quotation stands, such as the chapter.';
+  if (!isLink(idea.link)) return 'Add a link to a page where the quotation can be read. It starts with https://';
+  if (!has('today', 60)) return 'Say why it matters today, in a few sentences.';
+  if (!has('takeaway')) return 'Add something a reader could try.';
+  if (!has('question') || !has('right') || !has('wrong1') || !has('wrong2')) return 'The question needs one right answer and two wrong ones.';
+  if (!has('room')) return 'Choose the room it belongs in.';
+  if (!has('name')) return 'Which name should go on the plaque? A first name or a pen name is fine.';
   if (!agreed) return 'Please tick the box above, so that the museum may hang it.';
   return null;
+}
+
+export function missingOffer(offer: Offer, agreed: boolean): string | null {
+  if (!offer.card) return 'Choose an idea first.';
+  if (!isLink(offer.link)) return 'Paste the story’s link. It starts with https://';
+  if (offer.why.trim().length < 20) return 'Say in a sentence how the story and the idea meet.';
+  if (!offer.name.trim()) return 'Which name should stand beside it? A first name or a pen name is fine.';
+  if (!agreed) return 'Please tick the box above, so that the museum may show it.';
+  return null;
+}
+
+/** How the visitor's AI marks each part of its answer, and what belongs there. */
+const PARTS: [keyof Classic, string, string][] = [
+  ['headline', 'HEADLINE', 'the idea as one short, plain sentence of at most 10 words'],
+  ['insight', 'IDEA', 'what the author means, in 2 to 4 plain sentences of your own'],
+  ['author', 'AUTHOR', 'full name'],
+  ['died', 'AUTHOR DIED', 'year'],
+  ['work', 'BOOK', 'title'],
+  ['edition', 'EDITION', 'translator with year of death if there is one, and publisher'],
+  ['year', 'PUBLISHED', 'year of this edition'],
+  ['quote', 'QUOTATION', 'the author’s exact words, 15 to 90 of them'],
+  ['place', 'WHERE', 'chapter or section'],
+  ['link', 'LINK', 'the page where you read the quotation'],
+  ['today', 'WHY IT MATTERS TODAY', 'two short paragraphs'],
+  ['takeaway', 'SOMETHING TO TRY', 'one small thing to do today'],
+  ['question', 'QUESTION', 'one question that checks whether the idea was understood'],
+  ['right', 'RIGHT ANSWER', 'one sentence'],
+  ['wrong1', 'WRONG ANSWER 1', 'believable, and as long as the right one'],
+  ['wrong2', 'WRONG ANSWER 2', 'the same'],
+  ['room', 'ROOM', `one of ${ROOM_NAMES.join(', ')}`],
+];
+
+/** Asks the visitor's own AI to prepare the whole card. */
+export function classicMessage(wish: string, plugin: boolean, webUrl?: string): string {
+  return [
+    `Help me bring a classic idea to the Museum of Human Ideas${webUrl ? ` (${webUrl})` : ''}. What I have in mind: ${wish.trim()}`,
+    `The rules: the author, and the translator if there is one, died before ${LAST_DEATH + 1}, and the edition was published before ${LAST_EDITION + 1}. Find the book on the web, best at Project Gutenberg, Standard Ebooks, Wikisource or the Internet Archive, and copy the quotation from that page word for word, never from memory. If you can’t open the page, or the rules rule it out, tell me and stop.`,
+    plugin
+      ? 'Before you write, search the museum, which I’ve added to you as a plugin or connector. If it already has this idea from this author, show me that one and suggest another idea instead.'
+      : '',
+    'Write in plain American English for a curious reader, fair to all sides. Then answer with exactly these lines, and nothing else:',
+    PARTS.map(([, label, what]) => `${label}: (${what})`).join('\n'),
+  ]
+    .filter(Boolean)
+    .join('\n\n');
+}
+
+const LABELS = new Map(PARTS.map(([field, label]) => [label, field]));
+const LINE = new RegExp(`^[\\s*#>_-]*(${[...LABELS.keys()].sort((a, b) => b.length - a.length).join('|')})[\\s*_]*:[\\s*_]*(.*)$`, 'i');
+
+/** Reads the AI's answer back into the card's fields. Empty when it isn't such an answer. */
+export function readAnswer(text: string): Partial<Classic> {
+  const found: Partial<Classic> = {};
+  let field: keyof Classic | undefined;
+  for (const line of text.split(/\r?\n/)) {
+    const part = LINE.exec(line);
+    if (part) field = LABELS.get(part[1]!.toUpperCase());
+    if (field) found[field] = part ? part[2]! : `${found[field]}\n${line}`;
+  }
+  for (const key of Object.keys(found) as (keyof Classic)[]) {
+    let words = found[key]!.trim().replace(/\n{3,}/g, '\n\n').replace(/\*\*/g, '');
+    if (key === 'quote') words = words.replace(/^["“”]+|["“”]+$/g, '');
+    // An app may write a link as [name](address)
+    if (key === 'link') words = /https:\/\/[^\s)\]>]+/.exec(words)?.[0] ?? words;
+    if (key === 'room') words = ROOM_NAMES.find((room) => words.toLowerCase().includes(room.toLowerCase())) ?? '';
+    found[key] = words.slice(0, LONGEST[key]);
+  }
+  return found;
+}
+
+const RUN = 6;
+const runs = (text: string) => {
+  const words = text.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+  return new Set(words.slice(RUN - 1).map((_, i) => words.slice(i, i + RUN).join(' ')));
+};
+/** An idea of the museum's that already stands on the same passage. */
+export function samePassage(quote: string, cards: Card[]): Card | undefined {
+  const mine = runs(quote);
+  return cards.find((card) => {
+    const theirs = runs(card.sourceQuote);
+    const shared = [...mine].filter((run) => theirs.has(run)).length;
+    return shared > 0 && shared >= 0.4 * Math.min(mine.size, theirs.size);
+  });
 }
 
 const code = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (byte) => byte.toString(16).padStart(2, '0')).join('');
@@ -33,5 +181,7 @@ async function post(method: 'POST' | 'DELETE', url: string, body: object): Promi
   }
 }
 
-export const sendIdea = (url: string, draft: Draft, codes: { ref: string; key: string }) => post('POST', url, { ...draft, ...codes, agreed: true });
+type Codes = { ref: string; key: string };
+export const sendIdea = (url: string, idea: Classic, codes: Codes) => post('POST', url, { kind: 'classic', ...idea, ...codes, agreed: true });
+export const sendOffer = (url: string, offer: Offer, codes: Codes) => post('POST', url, { kind: 'story', ...offer, ...codes, agreed: true });
 export const takeBack = (url: string, { ref, key }: Sent) => post('DELETE', url, { ref, key });

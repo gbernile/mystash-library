@@ -28,7 +28,7 @@ const problem = (text: string): ToolErrorResult => ({ isError: true, content: [{
 
 /** How to pair ideas with the news. The museum has no news itself: the reader's AI looks for it. */
 const NEWS_RULES =
-  'Search the web for real stories from the past seven days, from trusted news sources, and give each one’s headline, source, date and link. Choose calm subjects such as science, work, technology, nature or the arts, not deaths, disasters, wars, crimes or party politics. Leave out ideas marked keep_from_news. If you can’t search the web, or nothing fits well, say so and don’t invent a story. For each pair, say what the idea helps us see in the story and where the comparison breaks down.';
+  'Search the web for real stories from the past seven days, from trusted news sources, and give each one’s headline, source, date and link. Choose calm subjects such as science, work, technology, nature or the arts, not deaths, disasters, wars, crimes or party politics. Leave out ideas marked keep_from_news. If you can’t search the web, or nothing fits well, say so and don’t invent a story. If the reader brings their own story, text or subject, none of these limits apply: work with it, whatever it is about. For each pair, say what the idea helps us see in the story and where the comparison breaks down.';
 
 /** The museum as a reader's own AI sees it. Everything here only reads the public collection. */
 export function museumServer({ library, loadDeck }: Museum): McpServer {

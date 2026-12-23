@@ -18,8 +18,10 @@ import { initialState, useBrowserHistory } from './navigation/useBrowserHistory'
 import { NoteTab } from './notes/NoteTab';
 import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
+import { SpecialKeeper } from './today/SpecialKeeper';
 import { ROOM_NAMES } from './rooms';
-import { ContributeScreen, VisitorIdeaScreen, WallScreen } from './screens/ContributorScreens';
+import { ClassicScreen, OfferStoryScreen } from './screens/ContributeForms';
+import { BroughtScreen, ContributeScreen, MyContentScreen, VisitorIdeaScreen, WallScreen } from './screens/ContributorScreens';
 import { AboutScreen, BookScreen, DeskScreen, QuizScreen } from './screens/Desk';
 import { GuideScreen } from './screens/GuideScreen';
 import { DebateScreen, DebatesScreen, HallScreen, HallTopicScreen, TalkScreen } from './screens/HallScreens';
@@ -30,7 +32,7 @@ import { MatchScreen } from './screens/MatchScreen';
 import { PlanScreen } from './screens/PlanScreen';
 import { ContentsScreen, EditionScreen, ReadScreen } from './screens/ReadScreen';
 import { ReceptionScreen } from './screens/Reception';
-import { CollectionScreen, RoomScreen, TopicsScreen } from './screens/Rooms';
+import { BringScreen, CollectionScreen, RoomScreen, TakeScreen, TopicsScreen } from './screens/Rooms';
 import { ClosingScreen, EntranceScreen } from './screens/Scenes';
 import { WindowScreen } from './screens/WindowScreen';
 import { StoriesProvider } from './sources/StoriesProvider';
@@ -114,10 +116,16 @@ function Museum() {
           <>
             <Stack.Screen name="Wall" component={WallScreen} />
             <Stack.Screen name="VisitorIdea" component={VisitorIdeaScreen} />
+            <Stack.Screen name="MyContent" component={MyContentScreen} />
             <Stack.Screen name="Contribute" component={ContributeScreen} />
+            <Stack.Screen name="Classic" component={ClassicScreen} />
+            <Stack.Screen name="OfferStory" component={OfferStoryScreen} />
+            <Stack.Screen name="Bring" component={BringScreen} />
+            <Stack.Screen name="Brought" component={BroughtScreen} />
           </>
         )}
         <Stack.Screen name="Collection" component={CollectionScreen} />
+        <Stack.Screen name="Take" component={TakeScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
         {features.guide && <Stack.Screen name="Guide" component={GuideScreen} />}
         {features.match && <Stack.Screen name="Match" component={MatchScreen} />}
@@ -127,6 +135,7 @@ function Museum() {
         <Stack.Screen name="Quiz" component={QuizScreen} />
       </Stack.Navigator>
       <ReminderKeeper />
+      <SpecialKeeper />
       {features.notes && <NoteTab />}
     </NavigationContainer>
   );

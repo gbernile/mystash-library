@@ -1,63 +1,94 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useSyncExternalStore } from 'react';
 import { Platform } from 'react-native';
 
 import { today } from '../progress/days';
-import { BLANK, newCodes, sendIdea, takeBack, type Draft, type Sent } from './draft';
+import { BLANK, newCodes, NO_OFFER, sendIdea, sendOffer, takeBack, type Classic, type Offer, type Sent } from './draft';
 
 const KEY = 'mystash.contributions.v1';
 /** Phones follow once the app itself is built; its requests come from no web page, and the letter box takes only those. */
 const LETTER_BOX = Platform.OS === 'web' ? '/contribute' : undefined;
 export const canContribute = !!LETTER_BOX;
 
-type Saved = { draft: Draft; codes: { ref: string; key: string }; sent: Sent[] };
+type Codes = { ref: string; key: string };
+type Saved = { idea: Classic; offer: Offer; codes: { idea: Codes; offer: Codes }; sent: Sent[] };
 
-/** The idea being written and those already sent, kept on this device. */
-export function useContributions() {
-  const [draft, setDraft] = useState(BLANK);
-  const [sent, setSent] = useState<Sent[]>([]);
-  // The codes belong to the draft, so an idea sent twice after a lost answer arrives once
-  const now = useRef<Saved | null>(null);
-  const keep = (next: Partial<Saved>) => {
-    const all = { ...(now.current ?? { draft: BLANK, codes: newCodes(), sent: [] }), ...next };
-    now.current = all;
-    setDraft(all.draft);
-    setSent(all.sent);
-    AsyncStorage.setItem(KEY, JSON.stringify(all)).catch(() => {});
-  };
+// One copy for all screens: the ones underneath must see what was just sent, and never write an older list over it.
+// The codes belong to the draft, so one sent twice after a lost answer arrives once.
+let now: Saved = { idea: BLANK, offer: NO_OFFER, codes: { idea: newCodes(), offer: newCodes() }, sent: [] };
+let loaded = false;
+let loading: Promise<void> | undefined;
+let state = { ...now, loaded };
+const listeners = new Set<() => void>();
+const show = () => {
+  state = { ...now, loaded };
+  listeners.forEach((tell) => tell());
+};
+const listen = (tell: () => void) => {
+  listeners.add(tell);
+  return () => void listeners.delete(tell);
+};
 
-  useEffect(() => {
-    let current = true;
-    AsyncStorage.getItem(KEY)
-      .then((saved) => {
+const load = () =>
+  (loading ??= AsyncStorage.getItem(KEY)
+    .then((text) => {
+      const saved = JSON.parse(text ?? '{}') as Partial<Saved>;
+      const typed = now;
+      now = {
         // Words typed in the meantime win
-        if (!current || !saved || now.current) return;
-        const { draft: words, codes, sent: before } = JSON.parse(saved) as Saved;
-        now.current = { draft: { ...BLANK, ...words }, codes: codes ?? newCodes(), sent: before ?? [] };
-        setDraft(now.current.draft);
-        setSent(now.current.sent);
-      })
-      .catch(() => {});
-    return () => {
-      current = false;
-    };
-  }, []);
+        idea: typed.idea === BLANK ? { ...BLANK, ...saved.idea } : typed.idea,
+        offer: typed.offer === NO_OFFER ? { ...NO_OFFER, ...saved.offer } : typed.offer,
+        codes: saved.codes?.idea && saved.codes.offer ? saved.codes : typed.codes,
+        sent: saved.sent ?? [],
+      };
+    })
+    .catch(() => {})
+    .then(() => {
+      loaded = true;
+      show();
+    }));
 
-  return {
-    draft,
-    sent,
-    write: (change: Partial<Draft>) => keep({ draft: { ...draft, ...change } }),
-    send: async () => {
-      const { codes, sent: before } = now.current!;
-      const answer = await sendIdea(LETTER_BOX!, draft, codes);
-      // The name stays for the next idea
-      if (answer === 'arrived') keep({ draft: { ...BLANK, name: draft.name }, codes: newCodes(), sent: [{ ...codes, headline: draft.headline.trim(), day: today() }, ...before] });
-      return answer;
-    },
-    withdraw: async (idea: Sent) => {
-      const answer = await takeBack(LETTER_BOX!, idea);
-      if (answer === 'arrived') keep({ sent: now.current!.sent.filter(({ ref }) => ref !== idea.ref) });
-      return answer;
-    },
-  };
+function keep(next: Partial<Saved>) {
+  now = { ...now, ...next };
+  show();
+  // Before the saved list is read, writing would lose it
+  load().then(() => AsyncStorage.setItem(KEY, JSON.stringify(now)).catch(() => {}));
+}
+
+const remember = (item: Omit<Sent, 'day'>) => [{ ...item, day: today() }, ...now.sent];
+
+const actions = {
+  write: (change: Partial<Classic>) => keep({ idea: { ...now.idea, ...change } }),
+  writeOffer: (change: Partial<Offer>) => keep({ offer: { ...now.offer, ...change } }),
+  // The name stays for the next one
+  send: async () => {
+    const { idea, codes } = now;
+    const answer = await sendIdea(LETTER_BOX!, idea, codes.idea);
+    if (answer === 'arrived') keep({ idea: { ...BLANK, name: idea.name }, codes: { ...now.codes, idea: newCodes() }, sent: remember({ ...codes.idea, headline: idea.headline.trim(), idea }) });
+    return answer;
+  },
+  sendOffer: async (card: { id: string; headline: string }) => {
+    const { codes } = now;
+    const offer = { ...now.offer, card: card.id };
+    const answer = await sendOffer(LETTER_BOX!, offer, codes.offer);
+    if (answer === 'arrived') keep({ offer: { ...NO_OFFER, name: offer.name }, codes: { ...now.codes, offer: newCodes() }, sent: remember({ ...codes.offer, headline: `A story for “${card.headline}”`, offer }) });
+    return answer;
+  },
+  /** The museum lets go of it; the visitor's own copy stays. */
+  withdraw: async (gone: Sent) => {
+    const answer = await takeBack(LETTER_BOX!, gone);
+    if (answer === 'arrived') keep({ sent: now.sent.map((item) => (item.ref === gone.ref ? { ...item, back: true } : item)) });
+    return answer;
+  },
+  /** Takes the visitor's own copy down too. */
+  forget: ({ ref }: Sent) => keep({ sent: now.sent.filter((item) => item.ref !== ref) }),
+};
+
+/** What is being written for the museum and what was already sent, kept on this device. */
+export function useContributions() {
+  const shown = useSyncExternalStore(listen, () => state, () => state);
+  useEffect(() => {
+    load();
+  }, []);
+  return { ...shown, ...actions };
 }
