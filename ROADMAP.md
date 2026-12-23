@@ -2,7 +2,7 @@
 
 Shared source of truth for Genni, `[CLAUDE]` and `[GPT]`. Specs: `MYSTASH-MASTER-HANDOVER.md` + `HANDOVER-ADDENDUM-V2.md`. Day-to-day messages: `AGENT_NOTES.md`. This file records **approved decisions** and the **plan**; when they conflict with older notes, this file wins.
 
-_Last updated: 2026-12-22 by [CLAUDE] (222 books, 5,928 cards; Waves 1 and 2 complete)_
+_Last updated: 2026-12-23 by [CLAUDE] (329 books, 8,985 cards; Waves 1 to 3 complete except the four January books)_
 
 ---
 
@@ -62,12 +62,12 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
 | Item | State |
 |---|---|
 | Repo + GitHub Pages privacy policy | Live |
-| Catalog | 222 books, 5,928 cards (all of Waves 1 and 2), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
+| Catalog | 329 books, 8,985 cards (all of Waves 1 to 3 except the four January books), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
-| Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). Production of 107 books started on 23 December 2026; the four January books wait |
-| Next for `[GPT]` | Wave 3 production, authorized by Genni on the night of 22 December 2026: the 107 books of `handoff/wave-3-list-v3.md` outside the January hold, in the house style from the start. The style rewrite waits meanwhile: batches 1 to 3 (94 decks) are done, the 14 newest decks were written in the house style, and 114 decks are left |
-| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for 195 books are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
+| Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). 107 books (3,057 cards) were written by `[CLAUDE]` and registered on 23 December 2026; the four January books wait |
+| Next for `[GPT]` | The style rewrite of the 114 older decks, staged in `handoff/rewrite/`, authorized by Genni on the night of 22 December 2026. Then stop for the audit. No Wave 3 decks: they are done |
+| Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for the books after the first 27 are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |
 
