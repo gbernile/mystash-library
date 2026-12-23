@@ -24,7 +24,7 @@ npm run web:host       # the same, with the settings for its public address
 | `src/guide/` | "Ask the guide": puts a question, the idea and its original words into one message, and hands it to the reader's own AI app: by copying, by opening Claude, ChatGPT or Gemini (`AI_APPS`), or through a phone's share menu. No keys, no calls to AI services. The reader says whether their AI has the museum plugin, which changes the ready-made questions and the message. `GuideScreen` offers the same at the reception, with the day's three ideas |
 | `src/haptics.ts` | Small vibrations |
 | `src/progress/` | Read, kept, streak, quizzes and settings, saved on the device and keyed by card ID |
-| `src/today/` | Chooses the day's three works, with a story in the window for at least one when it can |
+| `src/today/` | Chooses the day's three works, with a story in the window for at least one when it can. `SpecialKeeper` starts a day with them, for those who chose that in Settings |
 | `src/navigation/` | Screens, and the web address for each one |
 | `src/reminder` | The daily notification: which books it names, and the phone's own list |
 | `src/notes/` | The testers' note tab |

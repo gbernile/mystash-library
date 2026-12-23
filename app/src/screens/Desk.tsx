@@ -21,10 +21,13 @@ import { ROOM_NAMES } from '../rooms';
 import { colors, fonts, useStage } from '../theme';
 
 function Row({ label, value, onPress, minHeight, first }: { label: string; value?: string; onPress: () => void; minHeight: number; first?: boolean }) {
+  const { width } = useStage();
+  // The panel is part of the picture, so the words shrink with it
+  const size = { fontSize: Math.min(16.5, width * 0.0423) };
   return (
     <Pressable accessibilityRole="button" onPress={onPress} style={[styles.row, { minHeight }, first && { borderTopWidth: 0 }]}>
-      <Text style={styles.rowText}>{label}</Text>
-      {value ? <Text style={[styles.rowText, { color: '#F0BE84' }]}>{value}</Text> : null}
+      <Text style={[styles.rowText, size]}>{label}</Text>
+      {value ? <Text style={[styles.rowText, size, { color: '#F0BE84' }]}>{value}</Text> : null}
     </Pressable>
   );
 }
@@ -47,7 +50,7 @@ export function DeskScreen() {
     setBlocked(!allowed);
     setReminder(allowed ? hour : null);
   };
-  const minHeight = width * 0.104;
+  const minHeight = width * 0.085;
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
       <ScrollView {...watch} contentContainerStyle={{ height: Math.max(height, width * 2.15), overflow: 'hidden' }}>
@@ -62,7 +65,7 @@ export function DeskScreen() {
           onPress={() => toggleSetting('largeText')}
           style={{ position: 'absolute', left: '66%', width: '24%', top: width * 0.68, height: width * 0.32 }}
         />
-        <View style={{ position: 'absolute', left: '14%', right: '14%', top: width * 1.243 }}>
+        <View style={{ position: 'absolute', left: '14%', right: '14%', top: width * 1.24 }}>
           <Row
             first
             minHeight={minHeight}
@@ -70,6 +73,7 @@ export function DeskScreen() {
             value={!canRemind ? 'Phone app only' : blocked ? 'Allow in Settings' : settings.reminder === null ? 'Off' : clock(settings.reminder)}
             onPress={changeReminder}
           />
+          <Row minHeight={minHeight} label="Start with Today’s Special" value={settings.special ? 'On' : 'Off'} onPress={() => toggleSetting('special')} />
           <Row minHeight={minHeight} label="News in the window" value={settings.window ? 'On' : 'Off'} onPress={() => toggleSetting('window')} />
           <Row minHeight={minHeight} label="Text size" value={settings.largeText ? 'Large' : 'Normal'} onPress={() => toggleSetting('largeText')} />
           <Row minHeight={minHeight} label="About the museum" onPress={() => nav.navigate('About')} />

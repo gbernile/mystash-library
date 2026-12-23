@@ -6,7 +6,7 @@ import { streakFrom, today } from './days';
 import { onOtherTab } from './otherTabs';
 import { EMPTY, join, parseSaved, type Saved } from './saved';
 
-type Switch = 'window' | 'largeText' | 'plugin' | 'deeper';
+type Switch = 'window' | 'special' | 'largeText' | 'plugin' | 'deeper';
 
 const KEY = 'mystash.progress.v1';
 /** Where a damaged record goes, so that it can still be rescued by hand. */
@@ -22,6 +22,7 @@ type Progress = Saved & {
   answerQuiz: (id: string, correct: boolean) => void;
   setBookmark: (bookId: string, line: number) => void;
   setTour: (ids: string[]) => void;
+  setGreeted: () => void;
   toggleSetting: (name: Switch) => void;
   setReminder: (hour: number | null) => void;
   setSpeed: (speed: number) => void;
@@ -79,6 +80,9 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const setTour = useCallback((ids: string[]) => {
     setSaved((s) => ({ ...s, tour: { day: today(), ids } }));
   }, []);
+  const setGreeted = useCallback(() => {
+    setSaved((s) => ({ ...s, greeted: today() }));
+  }, []);
   const toggleSetting = useCallback((name: Switch) => {
     setSaved((s) => ({ ...s, settings: { ...s.settings, [name]: !s.settings[name] } }));
   }, []);
@@ -105,11 +109,12 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       answerQuiz,
       setBookmark,
       setTour,
+      setGreeted,
       toggleSetting,
       setReminder,
       setSpeed,
     };
-  }, [saved, ready, markRead, toggleKept, answerQuiz, setBookmark, setTour, toggleSetting, setReminder, setSpeed]);
+  }, [saved, ready, markRead, toggleKept, answerQuiz, setBookmark, setTour, setGreeted, toggleSetting, setReminder, setSpeed]);
 
   return <ProgressContext value={value}>{children}</ProgressContext>;
 }
