@@ -47,7 +47,9 @@ test('a search finds the ideas on a subject, best first', () => {
   assert.ok(found.length > 5);
   assert.ok(found.every((one, i) => !i || one.score <= found[i - 1]!.score));
   assert.ok(varied(found, 10, 2).every((one, _, all) => all.filter((other) => other.book === one.book).length <= 2));
-  assert.deepEqual(search(library, 'constructor __proto__ xyzzy'), []);
+  // Names that every JavaScript object carries must not count as words, also when no idea uses them
+  const { constructor: _used, ...words } = library.words;
+  assert.deepEqual(search({ ...library, words }, 'constructor __proto__ xyzzy'), []);
 });
 
 test('a room or a book narrows the search', () => {
