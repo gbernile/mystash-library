@@ -115,15 +115,15 @@ export function ReceptionScreen() {
           />
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={`Today’s special, ${tour.seen ? `${tour.seen} of 3 ideas seen` : '3 ideas'}`}
+            accessibilityLabel={`Today’s Special, ${tour.seen ? `${tour.seen} of 3 ideas seen` : '3 ideas'}`}
             onPress={today}
             style={place(DOORS.today, DOOR.top, DOOR.width, DOOR.height)}
           />
-          <Pressable accessibilityRole="button" accessibilityLabel="Topic rooms" onPress={topics} style={place(DOORS.topics, DOOR.top, DOOR.width, DOOR.height)} />
+          <Pressable accessibilityRole="button" accessibilityLabel="Topic Rooms" onPress={topics} style={place(DOORS.topics, DOOR.top, DOOR.width, DOOR.height)} />
           {features.hall && (
-            <Pressable accessibilityRole="button" accessibilityLabel="Lecture hall: talks and debates" onPress={hall} style={place(DOORS.hall, DOOR.top, DOOR.width, DOOR.height)} />
+            <Pressable accessibilityRole="button" accessibilityLabel="Lecture Hall: talks and debates" onPress={hall} style={place(DOORS.hall, DOOR.top, DOOR.width, DOOR.height)} />
           )}
-          <Pressable accessibilityRole="button" accessibilityLabel={`Visitors’ book: ${visits}, ${ideas}`} onPress={() => nav.navigate('Book')} style={place(0.23, 1.12, 0.51, 0.3)}>
+          <Pressable accessibilityRole="button" accessibilityLabel={`Visitors’ Book: ${visits}, ${ideas}`} onPress={() => nav.navigate('Book')} style={place(0.23, 1.12, 0.51, 0.3)}>
             <View style={[styles.page, { left: 0.035 * width, width: 0.215 * width }]}>
               {streak ? (
                 <>
@@ -152,7 +152,7 @@ export function ReceptionScreen() {
             style={[place(0.18, PANEL.top + lines.length * PANEL.line, 0.645, PANEL.height - lines.length * PANEL.line), styles.panel]}
           >
             <View style={styles.line}>
-              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Visitors’ book</Text>
+              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Visitors’ Book</Text>
               <Icon name="next" size={20} />
             </View>
             <Week tone="wood" />

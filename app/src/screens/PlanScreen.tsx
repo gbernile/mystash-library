@@ -86,18 +86,18 @@ export function PlanScreen() {
           {wing > 0 && (
             <Pressable
               accessibilityRole="button"
-              accessibilityLabel={`Lecture hall, ${talks} talks and ${debates.length} debates`}
+              accessibilityLabel={`Lecture Hall, ${talks} talks and ${debates.length} debates`}
               onPress={() => nav.navigate('Hall')}
               style={[box(41, 15 - wing, 266, wing - 15), styles.room, { borderTopLeftRadius: 84 * scale, borderTopRightRadius: 84 * scale }]}
             >
               <Image source={require('../../assets/museum/plan-hall.jpg')} contentFit="cover" style={[StyleSheet.absoluteFill, { opacity: 0.8 }]} />
-              <Text style={[styles.name, { fontSize: 24 * scale, lineHeight: 28 * scale }]}>Lecture hall</Text>
+              <Text style={[styles.name, { fontSize: 24 * scale, lineHeight: 28 * scale }]}>Lecture Hall</Text>
               <Text style={[styles.count, { fontSize: 13 * scale, lineHeight: 18 * scale }]}>{talks} talks{debates.length ? `, ${debates.length} debates` : ''}</Text>
             </Pressable>
           )}
           {features.contributors && (
-            <Pressable accessibilityRole="button" accessibilityLabel="Visitors’ wall: ideas by visitors" onPress={() => nav.navigate('Wall')} style={[box(225, 512, 116, 41), styles.room, styles.hall]}>
-              <Text style={[styles.name, { fontSize: 19 * scale, lineHeight: 22 * scale }]}>Visitors’ wall</Text>
+            <Pressable accessibilityRole="button" accessibilityLabel="Visitors’ Wall: ideas by visitors" onPress={() => nav.navigate('Wall')} style={[box(225, 512, 116, 41), styles.room, styles.hall]}>
+              <Text style={[styles.name, { fontSize: 19 * scale, lineHeight: 22 * scale }]}>Visitors’ Wall</Text>
               {visitorIdeas.length > 0 && (
                 <Text style={[styles.count, { fontSize: 12 * scale, lineHeight: 15 * scale }]}>
                   {visitorIdeas.length} {visitorIdeas.length === 1 ? 'idea' : 'ideas'}
@@ -108,8 +108,8 @@ export function PlanScreen() {
           {[...DOORS, ...(wing ? HALL_DOORS : []), ...(features.contributors ? ANNEX_DOOR : [])].map((d, i) => (
             <View key={i} style={[box(...d), styles.hall]} />
           ))}
-          <Pressable accessibilityRole="button" accessibilityLabel="Today’s special, three ideas" onPress={openTour} style={[box(137, 355, 74, 205), styles.room, styles.hall]}>
-            <Text style={[styles.name, { fontSize: 25 * scale, lineHeight: 28 * scale, color: colors.amber }]}>Today’s special</Text>
+          <Pressable accessibilityRole="button" accessibilityLabel="Today’s Special, three ideas" onPress={openTour} style={[box(137, 355, 74, 205), styles.room, styles.hall]}>
+            <Text style={[styles.name, { fontSize: 25 * scale, lineHeight: 28 * scale, color: colors.amber }]}>Today’s Special</Text>
             <Text style={[styles.count, { fontSize: 13 * scale, lineHeight: 18 * scale }]}>
               {stuck ? 'Try again when you’re online' : tour.seen ? `${tour.seen} of 3 seen` : '3 ideas'}
             </Text>

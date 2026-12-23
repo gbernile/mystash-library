@@ -10,6 +10,7 @@ import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
 import { Icon } from '../components/Icon';
 import { NotHere } from '../components/NotHere';
+import { Painting } from '../components/Painting';
 import { Player, playsHere } from '../components/Player';
 import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
@@ -104,16 +105,13 @@ export function HallScreen() {
     <Stage>
       <ScrollView {...watch} contentContainerStyle={{ paddingBottom: insets.bottom + 28 }}>
         <View style={{ height: width * PICTURE }}>
-          <Image source={HALL} accessibilityLabel="The museum’s lecture hall: a vaulted stone room full of daylight, with rows of seats facing David’s The Death of Socrates on the screen" style={StyleSheet.absoluteFill} />
-          {/* On the dark wall above Socrates, like the title of a film */}
-          <View style={[place(width), { paddingTop: width * 0.022 }]}>
-            <Text style={[styles.onScreen, { fontSize: width * 0.088, lineHeight: width * 0.1 }]}>Talks & Debates</Text>
-          </View>
+          <Image source={HALL} accessibilityLabel="The museum’s lecture hall: a vaulted stone room full of daylight, with rows of seats facing a large screen" style={StyleSheet.absoluteFill} />
+          <Painting style={place(width)} />
           <LinearGradient colors={['rgba(8,5,4,0)', colors.night]} style={styles.floor} />
         </View>
         <View style={styles.words}>
-          <Title style={styles.sub}>Lecture hall</Title>
-          <Small style={{ marginBottom: 26 }}>Talks and debates on the ideas in this museum.</Small>
+          <Title style={styles.sub}>Lecture Hall</Title>
+          <Small style={{ marginBottom: 26 }}>Talks and debates on the ideas in this museum. On the screen: Raphael’s The School of Athens, painted in 1509–11, with Plato and Aristotle at its center.</Small>
           <Title style={styles.sub}>Tonight’s program</Title>
           <Small style={{ marginBottom: 14 }}>
             {tonight && !talks.length ? 'Tonight’s program needs a connection. Try again when you’re online.' : 'One talk for each of today’s three books.'}
@@ -378,7 +376,6 @@ const place = (width: number) => ({
 
 const styles = StyleSheet.create({
   center: { alignItems: 'center', justifyContent: 'center' },
-  onScreen: { fontFamily: fonts.display, color: '#F6E7C9', textAlign: 'center' },
   floor: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '34%' },
   words: { marginTop: -58, paddingHorizontal: 24 },
   sub: { fontSize: 32, lineHeight: 36 },

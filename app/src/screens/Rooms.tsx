@@ -39,7 +39,7 @@ export function RoomScreen({ route }: StaticScreenProps<Routes['Room']>) {
   );
 }
 
-/** Behind the "Topic rooms" door: one wall for each room, in that room's own colours. */
+/** Behind the "Topic Rooms" door: one wall for each room, in that room's own colours. */
 export function TopicsScreen() {
   const nav = useNav();
   const { rooms } = useLibrary();
@@ -56,7 +56,7 @@ export function TopicsScreen() {
       <Gallery
         id="topics"
         wall={COLLECTION_WALL}
-        heading="Topic rooms"
+        heading="Topic Rooms"
         works={works}
         onOpen={(work) => nav.navigate('Room', { room: work.key })}
         footer={(facing) => (

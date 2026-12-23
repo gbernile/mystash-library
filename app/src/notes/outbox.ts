@@ -55,7 +55,7 @@ export function screenName(route: { name: string; params?: unknown }, titleOf: (
 }
 
 const NAMES: Record<string, string> = {
-  Topics: 'Topic rooms',
+  Topics: 'Topic Rooms',
   Plan: 'Floor plan',
   Works: 'List of books',
   Ideas: 'List of ideas',
@@ -63,16 +63,16 @@ const NAMES: Record<string, string> = {
   Read: 'Reading the book',
   Contents: 'Book’s chapters',
   Edition: 'About this edition',
-  Hall: 'Lecture hall',
-  HallTopic: 'Lecture hall',
-  Wall: 'Visitors’ wall',
+  Hall: 'Lecture Hall',
+  HallTopic: 'Lecture Hall',
+  Wall: 'Visitors’ Wall',
   VisitorIdea: 'Idea by a visitor',
   Contribute: 'Become a museum contributor',
   Collection: 'Kept ideas',
   Desk: 'Settings',
   Guide: 'AI guide',
   Match: 'Match my content',
-  Book: 'Visitors’ book',
+  Book: 'Visitors’ Book',
   About: 'About the museum',
   Closing: 'Farewell',
 };

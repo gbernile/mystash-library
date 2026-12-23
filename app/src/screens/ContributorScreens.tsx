@@ -27,7 +27,7 @@ export function WallScreen() {
   const nav = useNav();
   const { visitorIdeas } = useLibrary();
   return (
-    <DimPage title="Visitors’ wall">
+    <DimPage title="Visitors’ Wall">
       <Body style={{ marginBottom: 26 }}>
         {visitorIdeas.length ? 'Ideas by people who came to look, and had one of their own.' : 'This wall is for ideas by visitors. Nothing hangs here yet, so the first one could be yours.'}
       </Body>

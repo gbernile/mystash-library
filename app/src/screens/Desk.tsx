@@ -96,7 +96,7 @@ export function BookScreen() {
     <Stage>
       <Image source={require('../../assets/museum/page.jpg')} contentFit="fill" style={StyleSheet.absoluteFill} />
       <ScrollView {...watch} contentContainerStyle={{ paddingTop: insets.top + 64, paddingBottom: insets.bottom + 26, paddingLeft: 44, paddingRight: 26 }}>
-        <Title style={{ color: colors.ink, fontSize: 43 }}>Visitors’ book</Title>
+        <Title style={{ color: colors.ink, fontSize: 43 }}>Visitors’ Book</Title>
         <Text style={styles.hand}>{line}</Text>
         <View style={styles.week}>
           <Week tone="paper" />
