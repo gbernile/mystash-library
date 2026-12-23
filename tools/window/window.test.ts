@@ -86,9 +86,9 @@ test('a story that is a little close to everything loses part of its head start'
   assert.ok(first![0]! > first![1]!);
 });
 
-test('the closest three stories of each idea are judged, closest first', () => {
-  const pairs = candidates([row(0.5, 0.37, 0.41, 0.36), row(0.2, 0.29, 0.45, 0.3)], ['A', 'B', 'C', 'D']);
-  assert.deepEqual(pairs.map(({ card, story }) => [card, story]), [[0, 0], [1, 2], [0, 2], [0, 1], [1, 3]]);
+test('the closest five stories of each idea are judged, closest first', () => {
+  const pairs = candidates([row(0.5, 0.37, 0.41, 0.36, 0.34, 0.33), row(0.2, 0.29, 0.45, 0.3)], ['A', 'B', 'C', 'D', 'E', 'F']);
+  assert.deepEqual(pairs.map(({ card, story }) => [card, story]), [[0, 0], [1, 2], [0, 2], [0, 1], [0, 3], [0, 4], [1, 3]]);
 });
 
 test("an idea's candidates come from different sources", () => {

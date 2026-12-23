@@ -6,7 +6,7 @@ import { MAX_AGE, type FeedStory } from './feeds.ts';
  * how likely it is that they belong together. The limits come from reading pairs from ten weeks of stories; see README.md.
  */
 const WORTH_JUDGING = 0.3;
-const JUDGED_PER_CARD = 3;
+const JUDGED_PER_CARD = 5;
 /** The judge is strict: many pairs it calls unlikely are fine, but hardly any below this. */
 export const FITS = 0.1;
 /** A story is left out when the judge is at least this sure it is about party politics or suffering. */

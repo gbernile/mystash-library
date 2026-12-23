@@ -12,7 +12,7 @@ npm run build              # writes window.json and verdicts.json here; a first 
 1. Reads the feeds in `feeds.ts`: sections of BBC News, The Conversation, NPR and Smithsonian Magazine, plus some forty magazines, universities, and science and arts sites. No health or politics sections, and no sites known to sit behind a paywall.
 2. Drops stories with sensitive words (`app/src/matcher/match.ts`, plus `neverMatch` in `catalog.json`).
 3. Finds pairs that may fit: compares each story with every idea in `catalog.json` whose `echoEnabled` is exactly `true`
-   (all-MiniLM-L6-v2), and takes up to three stories per idea, each from a different source.
+   (all-MiniLM-L6-v2), and takes up to five stories per idea, each from a different source.
 4. A larger language model, the judge, reads each of those pairs and says how likely it is that they belong together
    (Gemma 4 26B A4B, Apache 2.0, running inside the job: no account, key or cost). Pairs of at least `FITS` (`pair.ts`) stay.
 5. The judge also reads each story that would be shown, and leaves out party politics and suffering that the word list missed.
