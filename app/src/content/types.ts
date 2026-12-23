@@ -1,3 +1,4 @@
+import type { Language } from '../i18n/languages';
 import type { Talk } from './talks';
 
 export type Quiz = { question: string; options: string[]; answerIndex: number };
@@ -20,6 +21,10 @@ export type Card = {
   /** The window only ever opens when this is exactly `true`. */
   echoEnabled?: unknown;
   quiz?: Quiz;
+  /** Set when the words above are a translation (translated.ts). Without it they are English. */
+  language?: Language;
+  /** The checked English quotation, when `sourceQuote` is the museum's translation of it. */
+  original?: string;
 };
 
 export type CatalogBook = {
@@ -47,6 +52,8 @@ export type Catalog = {
   features?: Record<string, unknown>;
   /** Where the museum can be visited on the web, once it is public. Shared questions then link back to their idea. */
   webUrl?: string;
+  /** The languages visitors are offered, such as ["en", "it"]. Missing means English only. `?lang=` in the address shows any. */
+  languages?: string[];
   /** Extra words that keep a story out of the window, on top of the app's own list. */
   neverMatch?: string[];
 };
@@ -65,4 +72,4 @@ export type Artwork = {
 
 export type ArtManifest = { schemaVersion: number; works: Record<string, Artwork> };
 
-export type Book = CatalogBook & { shortTitle: string; art?: Artwork; talk?: Talk };
+export type Book = CatalogBook & { shortTitle: string; art?: Artwork; talk?: Talk; /** The names above are translated; these are the English ones. */ english?: { title: string; author: string } };

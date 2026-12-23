@@ -1,25 +1,73 @@
 {
  "language": "it",
  "books": {
+  "a-christmas-carol": {
+   "title": "Canto di Natale",
+   "author": "Charles Dickens"
+  },
   "aesops-fables": {
    "title": "Favole",
    "author": "Esopo"
+  },
+  "age-of-reason": {
+   "title": "L’età della ragione",
+   "author": "Thomas Paine"
   },
   "analects": {
    "title": "Dialoghi",
    "author": "Confucio"
   },
+  "art-of-money-getting": {
+   "title": "L’arte di fare soldi",
+   "author": "P. T. Barnum"
+  },
   "art-of-war": {
    "title": "L’arte della guerra",
    "author": "Sun Tzu"
+  },
+  "as-a-man-thinketh": {
+   "title": "Come un uomo pensa",
+   "author": "James Allen"
   },
   "autobiography-benjamin-franklin": {
    "title": "Autobiografia",
    "author": "Benjamin Franklin"
   },
+  "book-of-tea": {
+   "title": "Il libro del tè",
+   "author": "Okakura Kakuzō"
+  },
   "capital-volume-1": {
    "title": "Il capitale, libro primo: critica dell’economia politica",
    "author": "Karl Marx"
+  },
+  "chemical-history-candle": {
+   "title": "La storia chimica di una candela",
+   "author": "Michael Faraday"
+  },
+  "communist-manifesto": {
+   "title": "Manifesto del Partito Comunista",
+   "author": "Karl Marx e Friedrich Engels"
+  },
+  "confessions-augustine": {
+   "title": "Confessioni",
+   "author": "Agostino d’Ippona"
+  },
+  "democracy-in-america": {
+   "title": "La democrazia in America",
+   "author": "Alexis de Tocqueville"
+  },
+  "discourse-on-method": {
+   "title": "Discorso sul metodo",
+   "author": "Cartesio"
+  },
+  "discourses-on-livy": {
+   "title": "Discorsi sopra la prima deca di Tito Livio",
+   "author": "Niccolò Machiavelli"
+  },
+  "economic-sophisms": {
+   "title": "Sofismi economici",
+   "author": "Frédéric Bastiat"
   },
   "enchiridion": {
    "title": "Manuale",
@@ -33,9 +81,29 @@
    "title": "La pazzia delle folle",
    "author": "Charles Mackay"
   },
+  "federalist-papers": {
+   "title": "Il Federalista",
+   "author": "Alexander Hamilton, James Madison e John Jay"
+  },
+  "flatland": {
+   "title": "Flatlandia",
+   "author": "Edwin A. Abbott"
+  },
+  "history-peloponnesian-war": {
+   "title": "La guerra del Peloponneso",
+   "author": "Tucidide"
+  },
   "how-to-live-24-hours": {
    "title": "Come vivere 24 ore al giorno",
    "author": "Arnold Bennett"
+  },
+  "humbugs-of-the-world": {
+   "title": "The Humbugs of the World",
+   "author": "P. T. Barnum"
+  },
+  "man-versus-the-state": {
+   "title": "L’uomo contro lo Stato",
+   "author": "Herbert Spencer"
   },
   "meditations": {
    "title": "Meditazioni",
@@ -45,9 +113,37 @@
    "title": "Il mutuo appoggio: un fattore dell’evoluzione",
    "author": "Pëtr Kropotkin"
   },
+  "narrative-frederick-douglass": {
+   "title": "Racconto della vita di Frederick Douglass",
+   "author": "Frederick Douglass"
+  },
+  "newer-ideals-of-peace": {
+   "title": "Newer Ideals of Peace",
+   "author": "Jane Addams"
+  },
+  "nicomachean-ethics": {
+   "title": "Etica Nicomachea",
+   "author": "Aristotele"
+  },
+  "on-liberty": {
+   "title": "Sulla libertà",
+   "author": "John Stuart Mill"
+  },
+  "on-war": {
+   "title": "Della guerra",
+   "author": "Carl von Clausewitz"
+  },
   "origin-of-species": {
    "title": "L’origine delle specie",
    "author": "Charles Darwin"
+  },
+  "plutarch-lives": {
+   "title": "Vite parallele",
+   "author": "Plutarco"
+  },
+  "self-help": {
+   "title": "Chi si aiuta Dio l’aiuta",
+   "author": "Samuel Smiles"
   },
   "self-reliance": {
    "title": "Fiducia in sé stessi",
@@ -61,6 +157,10 @@
    "title": "Sud",
    "author": "Ernest Shackleton"
   },
+  "talks-to-teachers": {
+   "title": "Discorsi agli insegnanti sulla psicologia e agli studenti su alcuni ideali della vita",
+   "author": "William James"
+  },
   "tao-te-ching": {
    "title": "Tao Te Ching",
    "author": "Laozi"
@@ -73,6 +173,26 @@
    "title": "Il principe",
    "author": "Niccolò Machiavelli"
   },
+  "the-prophet": {
+   "title": "Il profeta",
+   "author": "Kahlil Gibran"
+  },
+  "theory-leisure-class": {
+   "title": "La teoria della classe agiata",
+   "author": "Thorstein Veblen"
+  },
+  "theory-moral-sentiments": {
+   "title": "Teoria dei sentimenti morali",
+   "author": "Adam Smith"
+  },
+  "up-from-slavery": {
+   "title": "Up from Slavery",
+   "author": "Booker T. Washington"
+  },
+  "voyage-of-beagle": {
+   "title": "Viaggio di un naturalista intorno al mondo",
+   "author": "Charles Darwin"
+  },
   "walden": {
    "title": "Walden",
    "author": "Henry David Thoreau"
@@ -80,6 +200,10 @@
   "wealth-of-nations": {
    "title": "La ricchezza delle nazioni",
    "author": "Adam Smith"
+  },
+  "what-is-property": {
+   "title": "Che cos’è la proprietà?",
+   "author": "Pierre-Joseph Proudhon"
   }
  }
 }

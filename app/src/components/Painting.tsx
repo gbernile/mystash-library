@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useIsFocused } from '@react-navigation/native';
 import { Image } from 'expo-image';
 import { useCallback, useEffect, useState } from 'react';
@@ -58,7 +59,7 @@ export function Painting({ style }: { style: ViewStyle & { width: number; height
     <Pressable
       disabled={still}
       accessibilityRole={still ? 'image' : 'button'}
-      accessibilityLabel={`Raphael’s The School of Athens on the screen${still ? '' : running ? '. Stop the film' : '. Play the film'}`}
+      accessibilityLabel={[t('Raphael’s The School of Athens on the screen'), !still && (running ? t('Stop the film') : t('Play the film'))].filter(Boolean).join('. ')}
       onPress={() => setRunning(!running)}
       style={[style, { overflow: 'hidden' }]}>
       <Animated.View style={[StyleSheet.absoluteFill, camera]}>

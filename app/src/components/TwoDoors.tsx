@@ -3,7 +3,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { colors, fonts, useStage } from '../theme';
+import { colors, fonts, sheet, useStage } from '../theme';
 import { Icon } from './Icon';
 import { useScrollArrows } from './ScrollArrows';
 import { BackButton, PlanButton, Small, Stage, TopBar } from './ui';
@@ -50,8 +50,8 @@ export function TwoDoors({ picture, description, doors }: { picture: number; des
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   doors: { paddingHorizontal: 24, marginTop: 4 },
   door: { flexDirection: 'row', alignItems: 'center', gap: 16, paddingVertical: 16, borderTopWidth: 1, borderTopColor: colors.line },
   name: { fontFamily: fonts.display, fontSize: 25, lineHeight: 28, color: colors.ivory, marginBottom: 2 },
-});
+}));

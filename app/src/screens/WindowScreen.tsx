@@ -12,6 +12,7 @@ import { BackButton, Body, Go, PlanButton, Small, Stage, Title, TopBar } from '.
 import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
+import { language, t } from '../i18n';
 import { useNav, type Routes } from '../navigation/routes';
 import { useStories } from '../sources/StoriesProvider';
 import { colors, useStage } from '../theme';
@@ -29,13 +30,15 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
   const view = card && windowFor(card);
   const [story, ...more] = view?.state === 'open' ? view.stories : [];
   const book = byId.get(bookIdOf(route.params.id));
+  // The news sources are English for now
+  const inEnglish = language() === 'en' ? '' : ` · ${t('in English')}`;
   const back = () => nav.navigate('Idea', { id: route.params.id, walk: 'book' }, { pop: true });
   if (!card && !loading) return <MissingIdea offline={!!book && !cards.length} />;
   return (
     <Stage>
       <Image
         source={require('../../assets/museum/window.jpg')}
-        accessibilityLabel="A window with vine leaves outside, by Anton Dieffenbach"
+        accessibilityLabel={t('A window with vine leaves outside, by Anton Dieffenbach')}
         contentFit="cover"
         contentPosition={{ left: '52%', top: '40%' }}
         style={styles.view}
@@ -45,7 +48,10 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
         <LinearGradient colors={['rgba(8,5,4,0)', 'rgba(8,5,4,0.86)', colors.night]} locations={[0, 0.2, 0.7]} style={[styles.words, { paddingBottom: insets.bottom + 24 }]}>
           {story && card && (
             <>
-              <Small>From {story.source} · {story.by ? 'found by a visitor' : 'matched automatically'}</Small>
+              <Small>
+                {t('From {source}', { source: story.source })} · {story.by ? t('found by a visitor') : t('matched automatically')}
+                {inEnglish}
+              </Small>
               <Title style={styles.title}>{story.title}</Title>
               <View style={styles.why}>
                 <Body delta={-0.5}>{card.bridgePrompt}</Body>
@@ -53,7 +59,7 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
                   {card.headline}
                 </Body>
               </View>
-              <Go label="Read the story" onPress={() => Linking.openURL(story.url)} />
+              <Go label={t('Read the story')} onPress={() => Linking.openURL(story.url)} />
               {story.by && (
                 <View style={styles.plaque}>
                   <SmallPlaque name={story.by} width={216} />
@@ -61,19 +67,20 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
               )}
               {features.guide && book && (
                 <View style={styles.why}>
-                  <Body delta={-0.5}>Ask the guide</Body>
+                  <Body delta={-0.5}>{t('Ask the guide')}</Body>
                   <AskGuide key={story.id} card={card} book={book} story={story} atWindow />
                 </View>
               )}
               {more.length > 0 && (
                 <View style={styles.why}>
-                  <Small>Also in view</Small>
+                  <Small>{t('Also in view')}</Small>
                   {more.map((other) => (
                     <Pressable key={other.id} accessibilityRole="link" onPress={() => Linking.openURL(other.url)}>
                       <Body delta={-0.5}>{other.title}</Body>
                       <Small>
                         {other.source}
-                        {other.by ? ` · brought by ${other.by}, museum contributor` : ''}
+                        {other.by ? ` · ${t('brought by {name}, museum contributor', { name: other.by })}` : ''}
+                        {inEnglish}
                       </Small>
                     </Pressable>
                   ))}
@@ -83,8 +90,9 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
           )}
           {ready && view?.state === 'dark' && card && book && (
             <>
-              <Title style={styles.title}>Nothing here today</Title>
-              <Body delta={-0.5}>No story we follow truly fits this idea.{features.guide ? ' If your AI app can search the web, it can look further.' : ''}</Body>
+              <Title style={styles.title}>{t('Nothing here today')}</Title>
+              <Body delta={-0.5}>{t('No story we follow truly fits this idea.')}
+                {features.guide ? ` ${t('If your AI app can search the web, it can look further.')}` : ''}</Body>
               <View style={styles.why}>
                 <Body delta={-0.5} style={{ color: colors.amber }}>
                   {card.headline}
@@ -93,13 +101,13 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
               </View>
               {features.contributors && (
                 <View style={styles.why}>
-                  <Body delta={-0.5}>Know a story that fits?</Body>
-                  <Go label="Offer it to the museum" onPress={() => nav.navigate('OfferStory', { id: card.id })} />
+                  <Body delta={-0.5}>{t('Know a story that fits?')}</Body>
+                  <Go label={t('Offer it to the museum')} onPress={() => nav.navigate('OfferStory', { id: card.id })} />
                 </View>
               )}
             </>
           )}
-          <Go label="Back to the idea" onPress={() => (nav.canGoBack() ? nav.goBack() : back())} />
+          <Go label={t('Back to the idea')} onPress={() => (nav.canGoBack() ? nav.goBack() : back())} />
         </LinearGradient>
       </ScrollView>
       {arrows}

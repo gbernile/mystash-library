@@ -1,7 +1,8 @@
 import { Image } from 'expo-image';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { fonts } from '../theme';
+import { t } from '../i18n';
+import { fonts, sheet } from '../theme';
 
 /** Height of the picture divided by its width, and where the bronze lies in it, as fractions of its width and height. */
 const SHAPE = 0.74;
@@ -32,8 +33,8 @@ function Picture({ name, line, caption, width }: { name: string; line: string; c
 /** The bronze plaque of a museum contributor, on its wall. `thanks` says what for. */
 export function Plaque({ name, thanks, width }: { name: string; thanks: string; width: number }) {
   return (
-    <View accessible accessibilityRole="image" accessibilityLabel={`Bronze plaque: ${name}, museum contributor. ${thanks}`}>
-      <Picture name={name} line={thanks} caption="MUSEUM CONTRIBUTOR" width={width} />
+    <View accessible accessibilityRole="image" accessibilityLabel={`${t('Bronze plaque: {name}, museum contributor.', { name })} ${thanks}`}>
+      <Picture name={name} line={thanks} caption={t('MUSEUM CONTRIBUTOR')} width={width} />
     </View>
   );
 }
@@ -42,17 +43,17 @@ export function Plaque({ name, thanks, width }: { name: string; thanks: string; 
 export function SmallPlaque({ name, width }: { name: string; width: number }) {
   const whole = width / BRONZE.width;
   return (
-    <View accessible accessibilityRole="image" accessibilityLabel={`Bronze plaque: brought by ${name}, museum contributor`} style={{ width, height: whole * SHAPE * BRONZE.height, overflow: 'hidden', borderRadius: 3 }}>
+    <View accessible accessibilityRole="image" accessibilityLabel={t('Bronze plaque: brought by {name}, museum contributor', { name })} style={{ width, height: whole * SHAPE * BRONZE.height, overflow: 'hidden', borderRadius: 3 }}>
       <View style={{ position: 'absolute', left: -BRONZE.left * whole, top: -BRONZE.top * whole * SHAPE }}>
-        <Picture name={name} line="Museum contributor" width={whole} />
+        <Picture name={name} line={t('Museum contributor')} width={whole} />
       </View>
     </View>
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   plate: { position: 'absolute', alignItems: 'center', justifyContent: 'center', gap: 4 },
   // Dark in the cut, with light on its lower edge
   cut: { fontFamily: fonts.display, color: '#1C1006', textAlign: 'center', textShadowColor: 'rgba(255,214,150,0.4)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 0.5 },
   small: { fontFamily: fonts.text },
-});
+}));

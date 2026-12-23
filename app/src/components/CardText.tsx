@@ -1,10 +1,11 @@
-import type { ReactNode } from 'react';
-import { StyleSheet, Text, type LayoutRectangle, type TextStyle } from 'react-native';
+import { useState, type ReactNode } from 'react';
+import { Text, View, type LayoutRectangle } from 'react-native';
 
 import { partsOf } from '../audio/script';
 import type { Card } from '../content/types';
-import { colors, fonts } from '../theme';
-import { Body, Small } from './ui';
+import { t } from '../i18n';
+import { colors, fonts, sheet } from '../theme';
+import { Body, Go, Small } from './ui';
 
 type Props = { card: Card; at?: number; onLayout?: (part: string, box: LayoutRectangle) => void };
 
@@ -22,7 +23,7 @@ function Paragraphs({ card, at, onLayout, deeper }: Props & { deeper: boolean })
   return partsOf(card)
     .filter((part) => part.deeper === deeper)
     .map(({ name, lines }) => (
-      <Paragraph key={name} name={name} onLayout={onLayout} citation={card.sourceCitation}>
+      <Paragraph key={name} name={name} onLayout={onLayout} after={name === 'quote' && <Source card={card} />}>
         {lines.map((line, i) => (
           <Text key={line.at}>
             {i > 0 && ' '}
@@ -33,20 +34,46 @@ function Paragraphs({ card, at, onLayout, deeper }: Props & { deeper: boolean })
     ));
 }
 
-function Paragraph({ name, onLayout, citation, children }: Pick<Props, 'onLayout'> & { name: string; citation: string; children: ReactNode }) {
+function Paragraph({ name, onLayout, after, children }: Pick<Props, 'onLayout'> & { name: string; after: ReactNode; children: ReactNode }) {
   return (
     <>
-      <Body delta={name.startsWith('deeper') ? -0.5 : 0} style={LOOKS[name]} onLayout={(e) => onLayout?.(name, e.nativeEvent.layout)}>
+      <Body delta={name.startsWith('deeper') ? -0.5 : 0} style={name === 'takeaway' ? styles.takeaway : name === 'quote' ? styles.quote : undefined} onLayout={(e) => onLayout?.(name, e.nativeEvent.layout)}>
         {children}
       </Body>
-      {name === 'quote' && <Small>{citation}</Small>}
+      {after}
     </>
   );
 }
 
-const styles = StyleSheet.create({
+/** Where the quotation stands. Under a translated one, that the museum translated it, with the checked words one tap away. */
+function Source({ card }: { card: Card }) {
+  const [shown, setShown] = useState(false);
+  const { language, original, sourceCitation } = card;
+  return (
+    <View>
+      <Small>{sourceCitation}</Small>
+      {language && !original && <Small style={{ color: colors.amber }}>{t('In the words of the English edition')}</Small>}
+      {original && (
+        <>
+          <View style={styles.translated}>
+            <Small style={{ color: colors.amber }}>{t('Translated by the museum')}</Small>
+            <Go quiet label={shown ? t('Hide the original words') : t('Original words')} onPress={() => setShown(!shown)} style={styles.original} />
+          </View>
+          {shown && (
+            <Body delta={-0.5} accessibilityLanguage="en" style={styles.quote}>
+              “{original}”
+            </Body>
+          )}
+        </>
+      )}
+    </View>
+  );
+}
+
+const styles = sheet(() => ({
   takeaway: { fontFamily: fonts.italic, color: colors.amber },
   quote: { fontFamily: fonts.italic },
+  translated: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', columnGap: 16 },
+  original: { fontSize: 14.5, lineHeight: 21, textDecorationLine: 'underline' },
   marked: { backgroundColor: 'rgba(224,160,106,0.24)' },
-});
-const LOOKS: Record<string, TextStyle> = { takeaway: styles.takeaway, quote: styles.quote };
+}));

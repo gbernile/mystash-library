@@ -3,11 +3,14 @@
 // Every deck and book is a file of its own, so opening an idea fetches only what it needs.
 import { execSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { cpSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { DEPTH } from '../../match/meaning.mjs';
+
+/** The languages of src/i18n/languages.ts besides English. A test compares the two. */
+const LANGUAGES = ['it', 'es', 'ru', 'fr', 'de'];
 
 const app = fileURLToPath(new URL('../', import.meta.url));
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -71,6 +74,20 @@ cpSync(join(root, 'catalog.json'), join(library, 'catalog.json'));
 for (const list of ['talks.json', 'contributions.json']) cpSync(join(root, list), join(library, list));
 mkdirSync(join(library, 'decks'));
 for (const { id } of books) writeFileSync(join(library, 'decks', `${id}.json`), compact(join(root, 'decks', `${id}.json`)));
+// Each language has its translated books, the list of them, and the words of the lecture hall. Where nothing is translated
+// yet the lists are empty, so that nobody's browser asks for a file that isn't there.
+mkdirSync(join(library, 'talks'));
+for (const language of LANGUAGES) {
+  const from = join(root, 'decks', language);
+  const to = join(library, 'decks', language);
+  mkdirSync(to);
+  const known = existsSync(join(from, 'index.json')) ? JSON.parse(readFileSync(join(from, 'index.json'), 'utf8')).books : {};
+  const translated = books.filter(({ id }) => known[id] && existsSync(join(from, `${id}.json`)));
+  for (const { id } of translated) writeFileSync(join(to, `${id}.json`), compact(join(from, `${id}.json`)));
+  writeFileSync(join(to, 'index.json'), JSON.stringify({ language, books: Object.fromEntries(translated.map(({ id }) => [id, known[id]])) }));
+  const hall = join(root, 'talks', `${language}.json`);
+  writeFileSync(join(library, 'talks', `${language}.json`), existsSync(hall) ? compact(hall) : '{}');
+}
 cpSync(join(root, 'art'), join(library, 'art'), { recursive: true });
 
 // "Match my content": the reader, and every idea as it reads them, in one file

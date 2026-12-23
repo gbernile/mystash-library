@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
+import { language, localeOf, phrase, t } from '../i18n';
 import type { Dictation } from './dictation';
 import { withSpeech } from './outbox';
 
@@ -23,10 +24,10 @@ const Recognizer = browser.SpeechRecognition ?? browser.webkitSpeechRecognition;
 export const canDictate = !!Recognizer;
 
 const PROBLEMS: Record<string, string> = {
-  'not-allowed': 'The microphone is blocked for this page. Allow it in your browser, or type your note.',
-  'service-not-allowed': 'This browser doesn’t allow dictation here. Please type your note.',
-  'audio-capture': 'No microphone was found. Please type your note.',
-  'no-speech': 'Nothing was heard. Tap to try again.',
+  'not-allowed': phrase('The microphone is blocked for this page. Allow it in your browser, or type your note.'),
+  'service-not-allowed': phrase('This browser doesn’t allow dictation here. Please type your note.'),
+  'audio-capture': phrase('No microphone was found. Please type your note.'),
+  'no-speech': phrase('Nothing was heard. Tap to try again.'),
 };
 
 /** Writes what the tester says after what is already in the box. The sound itself is never kept. */
@@ -49,7 +50,7 @@ export function useDictation(onText: (text: string) => void): Dictation {
     setProblem(null);
     const recognition = new Recognizer();
     const isCurrent = () => current.current === recognition;
-    recognition.lang = navigator.language;
+    recognition.lang = language() === 'en' ? navigator.language : localeOf(language());
     // Chrome on Android repeats earlier words when it listens on and on
     recognition.continuous = !/Android/.test(navigator.userAgent);
     recognition.interimResults = true;
@@ -57,7 +58,7 @@ export function useDictation(onText: (text: string) => void): Dictation {
       if (isCurrent()) onText(withSpeech(before, Array.from(results, (result) => result[0]?.transcript ?? '')));
     };
     recognition.onerror = ({ error }) => {
-      if (isCurrent()) setProblem(PROBLEMS[error] ?? 'Dictation stopped working. Please type your note.');
+      if (isCurrent()) setProblem(t(PROBLEMS[error] ?? phrase('Dictation stopped working. Please type your note.')));
     };
     recognition.onend = () => {
       if (isCurrent()) stop();
@@ -68,7 +69,7 @@ export function useDictation(onText: (text: string) => void): Dictation {
       setListening(true);
     } catch {
       stop();
-      setProblem('Dictation didn’t start. Please type your note.');
+      setProblem(t('Dictation didn’t start. Please type your note.'));
     }
   };
 

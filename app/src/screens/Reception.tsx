@@ -11,9 +11,10 @@ import { useScrollArrows } from '../components/ScrollArrows';
 import { BackButton, Go, Small, Stage, TopBar } from '../components/ui';
 import { Week } from '../components/Week';
 import { useLibrary } from '../content/LibraryProvider';
+import { plural, t } from '../i18n';
 import { useNav } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
-import { colors, fonts, useStage } from '../theme';
+import { colors, fonts, sheet, useStage } from '../theme';
 import { useOpenTour } from '../today/useOpenTour';
 
 /** Height of the picture divided by its width. Places in it are fractions of its width too. */
@@ -96,13 +97,23 @@ export function ReceptionScreen() {
   });
 
   const lines = [
-    features.guide && { label: 'AI guide', hint: 'AI guide: ask a question', open: () => nav.navigate('Guide') },
-    (features.match || features.contributors) && { label: 'My content', hint: 'My content: analyze a text of your own, or contribute to the museum', open: () => nav.navigate('MyContent') },
+    features.guide && { label: t('AI guide'), hint: t('AI guide: ask a question'), open: () => nav.navigate('Guide') },
+    (features.match || features.contributors) && { label: t('My content'), hint: t('My content: analyze a text of your own, or contribute to the museum'), open: () => nav.navigate('MyContent') },
   ].filter((line) => !!line);
 
   const lift = Math.max(0, Math.min(CEILING * width, DESK_FOOT * width - height));
-  const visits = streak ? `${streak} ${streak === 1 ? 'day' : 'days in a row'}` : 'No visits yet';
-  const ideas = `${read.length} ${read.length === 1 ? 'idea' : 'ideas'} read`;
+  const visits = streak ? plural(streak, '{n} day', '{n} days in a row') : t('No visits yet');
+  const ideas = plural(read.length, '{n} idea read', '{n} ideas read');
+
+  const links = [
+    [t('Floor\nplan'), () => nav.navigate('Plan')],
+    [t('Audio\nguide'), listen],
+    [t('Private\ncollection'), () => nav.navigate('Collection')],
+    [t('Settings'), () => nav.navigate('Desk')],
+  ] as const;
+  // Some languages have longer words: on a narrow phone they are set a little smaller, so the four never touch
+  const letters = links.reduce((sum, [label]) => sum + Math.max(...label.split('\n').map((line) => line.length)), 0);
+  const linkSize = Math.min(15, (width - 76) / (letters * 0.5));
 
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
@@ -110,33 +121,33 @@ export function ReceptionScreen() {
         <Animated.View style={[{ width, height: width * PICTURE, marginTop: -lift }, walk]}>
           <Image
             source={require('../../assets/museum/reception.jpg')}
-            accessibilityLabel="The reception of the Museum of Human Ideas: a vaulted stone hall full of daylight, with three open arches behind the desk"
+            accessibilityLabel={t('The reception of the Museum of Human Ideas: a vaulted stone hall full of daylight, with three open arches behind the desk')}
             style={StyleSheet.absoluteFill}
           />
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={`Today’s Special, ${tour.seen ? `${tour.seen} of 3 ideas seen` : '3 ideas'}`}
+            accessibilityLabel={`${t('Today’s Special')}, ${tour.seen ? t('{seen} of 3 ideas seen', { seen: tour.seen }) : t('3 ideas')}`}
             onPress={today}
             style={place(DOORS.today, DOOR.top, DOOR.width, DOOR.height)}
           />
-          <Pressable accessibilityRole="button" accessibilityLabel="Topic Rooms" onPress={topics} style={place(DOORS.topics, DOOR.top, DOOR.width, DOOR.height)} />
+          <Pressable accessibilityRole="button" accessibilityLabel={t('Topic Rooms')} onPress={topics} style={place(DOORS.topics, DOOR.top, DOOR.width, DOOR.height)} />
           {features.hall && (
-            <Pressable accessibilityRole="button" accessibilityLabel="Lecture Hall: talks and debates" onPress={hall} style={place(DOORS.hall, DOOR.top, DOOR.width, DOOR.height)} />
+            <Pressable accessibilityRole="button" accessibilityLabel={t('Lecture Hall: talks and debates')} onPress={hall} style={place(DOORS.hall, DOOR.top, DOOR.width, DOOR.height)} />
           )}
-          <Pressable accessibilityRole="button" accessibilityLabel={`Visitors’ Book: ${visits}, ${ideas}`} onPress={() => nav.navigate('Book')} style={place(0.23, 1.12, 0.51, 0.3)}>
+          <Pressable accessibilityRole="button" accessibilityLabel={`${t('Visitors’ Book')}: ${visits}, ${ideas}`} onPress={() => nav.navigate('Book')} style={place(0.23, 1.12, 0.51, 0.3)}>
             <View style={[styles.page, { left: 0.035 * width, width: 0.215 * width }]}>
               {streak ? (
                 <>
                   <Text style={styles.tally}>{streak}</Text>
-                  <Text style={styles.hand}>{streak === 1 ? 'day' : 'days in a row'}</Text>
+                  <Text style={styles.hand}>{plural(streak, 'day', 'days in a row')}</Text>
                 </>
               ) : (
-                <Text style={styles.hand}>Welcome</Text>
+                <Text style={styles.hand}>{t('Welcome')}</Text>
               )}
             </View>
             <View style={[styles.page, { left: 0.262 * width, width: 0.225 * width }]}>
               <Text style={styles.tally}>{read.length}</Text>
-              <Text style={styles.hand}>{read.length === 1 ? 'idea read' : 'ideas read'}</Text>
+              <Text style={styles.hand}>{plural(read.length, 'idea read', 'ideas read')}</Text>
             </View>
           </Pressable>
           {lines.map(({ label, hint, open }, i) => (
@@ -147,23 +158,23 @@ export function ReceptionScreen() {
           ))}
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel="Open the visitors’ book"
+            accessibilityLabel={t('Open the visitors’ book')}
             onPress={() => nav.navigate('Book')}
             style={[place(0.18, PANEL.top + lines.length * PANEL.line, 0.645, PANEL.height - lines.length * PANEL.line), styles.panel]}
           >
             <View style={styles.line}>
-              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>Visitors’ Book</Text>
+              <Text numberOfLines={1} style={[styles.panelTitle, { fontSize: Math.min(24, width * 0.06) }]}>{t('Visitors’ Book')}</Text>
               <Icon name="next" size={20} />
             </View>
             <Week tone="wood" />
           </Pressable>
-          <Pressable accessibilityLabel="Bell: ask the AI guide" onPress={() => nav.navigate(features.guide ? 'Guide' : 'Desk')} style={place(0.09, 1.31, 0.13, 0.13)} />
-          <Pressable accessibilityLabel="Printed floor plans" onPress={() => nav.navigate('Plan')} style={place(0.77, 1.34, 0.15, 0.12)} />
+          <Pressable accessibilityLabel={t('Bell: ask the AI guide')} onPress={() => nav.navigate(features.guide ? 'Guide' : 'Desk')} style={place(0.09, 1.31, 0.13, 0.13)} />
+          <Pressable accessibilityLabel={t('Printed floor plans')} onPress={() => nav.navigate('Plan')} style={place(0.77, 1.34, 0.15, 0.12)} />
         </Animated.View>
       </ScrollView>
       {arrows}
       <TopBar>
-        <BackButton dark label="Leave the museum" onPress={() => nav.navigate('Entrance', undefined, { pop: true })} />
+        <BackButton dark label={t('Leave the museum')} onPress={() => nav.navigate('Entrance', undefined, { pop: true })} />
       </TopBar>
       <LinearGradient
         pointerEvents="box-none"
@@ -171,17 +182,10 @@ export function ReceptionScreen() {
         locations={[0, 0.38, 1]}
         style={[styles.footer, { paddingBottom: insets.bottom + 12 }]}
       >
-        {stuck && <Small style={styles.stuck}>Today’s ideas need a connection. Try again when you’re online.</Small>}
+        {stuck && <Small style={styles.stuck}>{t('Today’s ideas need a connection. Try again when you’re online.')}</Small>}
         <View style={styles.links}>
-          {(
-            [
-              ['Floor\nplan', () => nav.navigate('Plan')],
-              ['Audio\nguide', listen],
-              ['Private\ncollection', () => nav.navigate('Collection')],
-              ['Settings', () => nav.navigate('Desk')],
-            ] as const
-          ).map(([label, open]) => (
-            <Go key={label} quiet label={label} style={styles.link} onPress={open} />
+          {links.map(([label, open]) => (
+            <Go key={label} quiet label={label} style={[styles.link, { fontSize: linkSize }]} onPress={open} />
           ))}
         </View>
       </LinearGradient>
@@ -189,7 +193,7 @@ export function ReceptionScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   scroll: { flex: 1 },
   page: { position: 'absolute', top: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   tally: { fontFamily: fonts.display, fontSize: 38, lineHeight: 42, color: colors.stamp },
@@ -201,4 +205,4 @@ const styles = StyleSheet.create({
   links: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   link: { fontSize: 15, lineHeight: 18, textAlign: 'center' },
   stuck: { textAlign: 'center', marginBottom: 4 },
-});
+}));

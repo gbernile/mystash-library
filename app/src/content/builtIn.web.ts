@@ -5,6 +5,10 @@ export function builtInDeck(_bookId: string): Card[] | null {
   return null;
 }
 
+export function builtInNames(_language: string): unknown {
+  return null;
+}
+
 export function builtInPainting(_bookId: string): number | null {
   return null;
 }
