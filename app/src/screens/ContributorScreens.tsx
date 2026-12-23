@@ -188,7 +188,7 @@ export function ContributeScreen() {
                 <Pressable
                   key={room}
                   accessibilityRole="radio"
-                  accessibilityState={{ checked: chosen }}
+                  aria-checked={chosen}
                   onPress={() => {
                     setNote(null);
                     write({ room: chosen ? '' : room });
@@ -205,7 +205,7 @@ export function ContributeScreen() {
         <Field label="The name on the label" hint="Everyone will see it. A first name or a pen name is fine." autoComplete="name" {...field('name')} />
         <Pressable
           accessibilityRole="checkbox"
-          accessibilityState={{ checked: agreed }}
+          aria-checked={agreed}
           onPress={() => {
             setNote(null);
             setAgreed(!agreed);

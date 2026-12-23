@@ -25,7 +25,8 @@ export function QuizQuestion({ card }: { card: Card }) {
           <Pressable
             key={i}
             accessibilityRole="button"
-            accessibilityState={{ selected: picked === i || (!!before && right), disabled: answered }}
+            aria-selected={picked === i || (!!before && right)}
+            aria-disabled={answered}
             disabled={answered}
             onPress={() => {
               setPicked(i);

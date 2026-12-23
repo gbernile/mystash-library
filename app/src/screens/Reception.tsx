@@ -106,7 +106,7 @@ export function ReceptionScreen() {
 
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
-      <ScrollView {...watch} bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: Math.max(height, DESK_FOOT * width - lift) }} style={styles.scroll}>
+      <ScrollView {...watch} bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: Math.max(height, DESK_FOOT * width - lift), overflow: 'hidden' }} style={styles.scroll}>
         <Animated.View style={[{ width, height: width * PICTURE, marginTop: -lift }, walk]}>
           <Image
             source={require('../../assets/museum/reception.jpg')}

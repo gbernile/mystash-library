@@ -265,7 +265,7 @@ function Parts({ names, here, onPress }: { names: string[]; here?: string; onPre
         <Pressable
           key={name}
           accessibilityRole="button"
-          accessibilityState={{ selected: name === here }}
+          aria-selected={name === here}
           onLayout={(event) => places.current.set(name, event.nativeEvent.layout.x)}
           onPress={() => onPress(name)}
           style={[styles.section, name === here && styles.sectionHere]}

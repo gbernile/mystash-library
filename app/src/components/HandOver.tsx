@@ -17,7 +17,7 @@ export function PluginChoice({ handed }: { handed: string }) {
         <Pressable
           key={name}
           accessibilityRole="radio"
-          accessibilityState={{ checked: added === plugin }}
+          aria-checked={added === plugin}
           onPress={() => {
             if (added === plugin) return;
             tick();
@@ -73,7 +73,7 @@ export function HandOver({ openers, filled, messageFor }: { openers: string[]; f
     <>
       {openers.length > 1 &&
         openers.map((opener) => (
-          <Pressable key={opener} accessibilityRole="radio" accessibilityState={{ checked: opener === question }} onPress={() => change(opener)} style={styles.opener}>
+          <Pressable key={opener} accessibilityRole="radio" aria-checked={opener === question} onPress={() => change(opener)} style={styles.opener}>
             <Body delta={-0.5} style={opener === question && { color: colors.amber }}>
               {opener}
             </Body>

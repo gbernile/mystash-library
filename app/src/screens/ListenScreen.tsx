@@ -6,6 +6,7 @@ import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { LENGTHS } from '../audio/lengths';
 import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
 import { FollowedPage } from '../components/FollowedPage';
@@ -153,22 +154,31 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
         </View>
         {stuck && <Small style={styles.note}>The voice didn’t start. Tap play to try again, or check that your device has an English voice.</Small>}
         {ended && <Small style={styles.note}>{walk === 'today' ? 'Those were today’s three ideas.' : 'That was the last one.'}</Small>}
+        <View accessibilityRole="radiogroup" accessibilityLabel="How much to read" style={styles.lengths}>
+          {LENGTHS.map(({ deeper, label, hint }) => {
+            const chosen = settings.deeper === deeper;
+            return (
+              <Pressable
+                key={label}
+                accessibilityRole="radio"
+                aria-checked={chosen}
+                accessibilityLabel={`${label}: ${hint}`}
+                onPress={() => {
+                  if (chosen) return;
+                  tick();
+                  toggleSetting('deeper');
+                  goDeeper(deeper);
+                }}
+                style={[styles.length, chosen && styles.chosen]}
+              >
+                <Text style={[styles.speedText, chosen && { color: colors.amber }]}>{label}</Text>
+              </Pressable>
+            );
+          })}
+        </View>
         <View style={styles.ends}>
           <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} hitSlop={8} style={styles.speed}>
             <Text style={styles.speedText}>{settings.speed}x</Text>
-          </Pressable>
-          <Pressable
-            accessibilityRole="switch"
-            accessibilityState={{ checked: settings.deeper }}
-            accessibilityLabel="Also read “Go deeper”"
-            onPress={() => {
-              toggleSetting('deeper');
-              goDeeper(!settings.deeper);
-            }}
-            hitSlop={8}
-            style={styles.speed}
-          >
-            <Text style={[styles.speedText, settings.deeper && { color: colors.amber }]}>Go deeper: {settings.deeper ? 'on' : 'off'}</Text>
           </Pressable>
           {ended && walk === 'today' ? (
             <Go label="To the quiz" onPress={() => nav.navigate('Quiz')} />
@@ -194,6 +204,9 @@ const styles = StyleSheet.create({
   side: { width: 56, height: 56, alignItems: 'center', justifyContent: 'center' },
   faint: { opacity: 0.3 },
   note: { textAlign: 'center', marginBottom: 12 },
+  lengths: { flexDirection: 'row', gap: 10 },
+  length: { flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: colors.line },
+  chosen: { borderColor: colors.amber },
   ends: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   speed: { minWidth: 44, minHeight: 44, justifyContent: 'center' },
   speedText: { fontFamily: fonts.text, fontSize: 17, color: colors.ivory },

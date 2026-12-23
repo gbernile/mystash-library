@@ -50,7 +50,7 @@ export function DeskScreen() {
   const minHeight = width * 0.104;
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
-      <ScrollView {...watch} contentContainerStyle={{ height: Math.max(height, width * 2.15) }}>
+      <ScrollView {...watch} contentContainerStyle={{ height: Math.max(height, width * 2.15), overflow: 'hidden' }}>
         <Image source={require('../../assets/museum/desk.jpg')} accessibilityLabel="The museum’s front desk, with a visitors’ book, a bell and a lamp" style={{ width, height: width * 2.3 }} />
         <Pressable
           accessibilityLabel="Open the visitors’ book"
@@ -150,7 +150,7 @@ const ABOUT = [
     'The window',
     'Stories from the public feeds of news sites are matched to ideas by meaning, automatically, a few times a day. When nothing fits, the window stays dark. You can close it in Settings, under “News in the window”.',
   ],
-  ['The audio guide', 'Reads any idea aloud. Choose “Hands-free” to hear one after another.'],
+  ['The audio guide', 'Reads any idea aloud. “Short card” reads the idea itself, and “Play all” goes on with the original words and “Go deeper”. Choose “Hands-free” to hear one idea after another, at the length you chose.'],
   ['The AI guide', 'Takes your question to the AI app you already use, together with the idea and its original words. Ask on any idea, or at the reception. The museum never sees that conversation. Add the free museum plugin to your AI, and it can look through every room and link you to what it finds. The plugin sees only what your AI searches for, and stores nothing. What an AI says can be wrong.'],
   ['The lecture hall', 'One talk for each book, chosen by the museum from TED, TED-Ed, After Skool, universities and other museums. Beside them, recorded debates on the questions the ideas raise. They play in the makers’ own players, and only when you press play.'],
   ['Match my content', 'Paste a text or a link to an article, and the museum finds the ideas closest to it. Your text is read in your own browser and never reaches the museum. For a video or a recording, your own AI app does the listening.'],
