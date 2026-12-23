@@ -5,12 +5,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "What exists in its own right?",
-    "insight": "Spinoza defines substance as what exists in itself and can be conceived without invoking something else. His highly technical use of the word differs from ordinary descriptions of material substances. The definition establishes the starting point of a metaphysical system rather than identifying a particular experimentally observed material.",
-    "takeaway": "When reading a philosophical definition, test what it rules out as well as what it includes.",
+    "insight": "Substance, in the strict sense Spinoza gives the term, depends on nothing else either for what it is or for how it can be understood. This definition differs sharply from the familiar use of the word for materials and starts his metaphysical argument.",
+    "takeaway": "Use a shared, precise definition of a key term when you and someone else seem to be talking past each other.",
     "sourceQuote": "By substance, I mean that which is in itself, and is conceived through itself: in other words, that of which a conception can be formed independently of any other conception.",
     "sourceCitation": "Ethics, Part I, Definition III (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap01",
-    "deepDive": "In the first definitions of the Ethics, the word substance has a demanding meaning. It is not simply another word for stuff, nor does it mean whatever seems durable or substantial. The definition imposes two requirements: substance must be in itself and must be conceived through itself. A property conceived through a thing that has that property would therefore not qualify on this account. The requirement concerns dependence in existence and in understanding. Later arguments rely on those requirements when Spinoza develops his account of God, nature, attributes and finite things. A reader who substitutes the everyday sense of substance for the technical one risks misunderstanding the entire argument, even before assessing whether the argument follows. Philosophers can disagree about whether anything satisfies this definition, whether existence and conceivability involve the same dependencies, and what can be deduced from the definition alone. The value of noticing it is that the reader can identify which assumptions are operating in the subsequent propositions, rather than accepting a familiar word without checking its newly specified meaning.",
+    "deepDive": "The word substance usually suggests a kind of material. In the opening definitions of the Ethics, however, it means what is in itself and what can be conceived through itself. A property conceived through the thing it belongs to would not meet this definition, even if it is an enduring and important property.\n\nSpinoza builds his account of God, nature, attributes, and finite things on this technical meaning. His definition concerns two kinds of dependence: dependence for existence and dependence for being understood. Both will be important as he tries to show what follows from the definitions he has established at the outset.\n\nOther philosophers can dispute whether anything meets these conditions, whether the same things are dependent in both senses, and what can be deduced from them. Understanding the words in Spinoza’s sense is a necessary first step before assessing his argument. The familiar sense of substance as material stuff is not enough.",
     "keywords": [
       "substance",
       "metaphysics",
@@ -18,16 +18,16 @@
       "dependence",
       "conception"
     ],
-    "bridgePrompt": "How might two thinkers reach different conclusions because they assign different technical meanings to the same word?",
+    "bridgePrompt": "Which familiar word have you encountered with a stricter meaning in philosophy or science?",
     "echoEnabled": false,
     "quiz": {
       "question": "What does Spinoza require of substance?",
       "options": [
-        "It exists in itself and can be conceived through itself.",
-        "It is whatever can be understood through its properties.",
-        "It is whatever retains its material form through change."
+        "It exists only through its observable properties",
+        "It retains its material form through all changes",
+        "It exists in itself and is conceived through itself"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -36,12 +36,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "An indwelling cause, not an external maker",
-    "insight": "Spinoza describes God as the indwelling cause of everything rather than a cause that acts from outside its effects. This follows his claim that finite things exist in God. It is a distinctive metaphysical interpretation of divine causation, not a demonstration accepted by every religious or philosophical tradition.",
-    "takeaway": "Ask how the relation between cause and effect differs in these two models.",
+    "insight": "God is the cause within which things exist, in Spinoza’s view, rather than a maker who stands apart from what has been made. His claim concerns how everything depends on God, not simply how any particular event came about.",
+    "takeaway": "Distinguish the role of a device’s maker from what keeps the device operating when you next arrange a repair.",
     "sourceQuote": "God is the indwelling and not the transient cause of all things.",
     "sourceCitation": "Ethics, Part I, Proposition XVIII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap01",
-    "deepDive": "The proposition contrasts two ways of imagining a cause. An artisan who produces an object may be considered separately from the result, once the object is made. That is a familiar picture of a cause acting upon something other than itself. The relation Spinoza proposes between God and things is different. In his system, God or substance is not one item standing outside the totality of things it produces. Finite things are modifications, understood through the substance in which they exist. This is what makes the notion of an indwelling cause significant to the argument. His formulation is not just a claim about whether a particular event happened by natural means or by divine intervention. It concerns how existence itself is related to its ultimate cause. Readers from other traditions may understand divine creation, transcendence, and dependence rather differently. Neither the familiar artisan illustration nor its contrast with this proposition establishes which metaphysical account is correct. The distinction clarifies a particular way of understanding the relationship between the world and the cause of its being.",
+    "deepDive": "An artisan may finish making an object and leave it apart from herself. This is a familiar picture of a cause acting on something other than itself. The relation Spinoza proposes between God and things is different: things are modifications of the one substance in which they exist and through which they are understood.\n\nThe concept of an indwelling cause follows from Spinoza’s earlier account of substance. In this account God does not stand outside the whole collection of things as one more thing interacting with them. His description concerns the relation of existence itself to its ultimate cause, not simply the way a particular event happened.\n\nReligious and philosophical traditions understand creation, transcendence, and the relationship between God and the world in different ways. His proposition expresses one distinctive metaphysical account, rather than an argument whose conclusion every tradition accepts. The example of the artisan supplies a contrast; it does not itself settle which account of causation is correct.",
     "keywords": [
       "causation",
       "metaphysics",
@@ -49,16 +49,16 @@
       "immanence",
       "philosophy"
     ],
-    "bridgePrompt": "How would an explanation change if the cause were understood as present within its effects rather than outside them?",
+    "bridgePrompt": "What difference does it make to an explanation if a cause is thought of as separate from its effects?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What distinction does this proposition make?",
+      "question": "What distinction does Spinoza draw about God as a cause?",
       "options": [
-        "God produces some things and leaves others without a cause.",
-        "God is understood as an indwelling cause rather than an external producer.",
-        "God is primarily a name for the effects of earlier finite causes."
+        "God is an indwelling cause rather than an external maker",
+        "God is the combined effect of numerous independent causes",
+        "God is an external maker who is separate from all things"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -67,12 +67,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Each finite cause has its own conditions",
-    "insight": "Spinoza argues that finite things do not independently originate their existence or activity. Each is conditioned by another finite cause, which in turn has a further cause. The proposition forms part of his comprehensive account of necessity; it does not license a claim that we can identify every actual cause.",
-    "takeaway": "Follow a proposed explanation one step further and ask which conditions made its cause possible.",
+    "insight": "In Spinoza’s system, each finite thing depends on other finite causes for its existence and actions, and the chain has no finite starting point. This is a claim about necessity, not a promise that human beings can discover every cause.",
+    "takeaway": "Check what caused a minor household breakdown before replacing the part that appears to have failed.",
     "sourceQuote": "Every individual thing, or everything which is finite and has a conditioned existence, cannot exist or be conditioned to act, unless it be conditioned for existence and action by a cause other than itself, which also is finite, and has a conditioned existence; and likewise this cause cannot in its turn exist, or be conditioned to act, unless it be conditioned for existence and action by another cause, which also is finite, and has a conditioned existence, and so on to infinity.",
     "sourceCitation": "Ethics, Part I, Proposition XXVIII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap01",
-    "deepDive": "The proposition presents a chain of finite dependence. A thing does not act in a particular way merely because a description singles it out as an individual. On Spinoza's account, something else has conditioned it to exist and act, and the same requirement applies to that conditioning thing. His final phrase extends the chain without granting a finite item the status of an absolutely independent beginning. This is a more extensive metaphysical claim than the ordinary observation that an event has a prior cause. It belongs to the argument of Part I about substance and the necessity of the order of nature. A particular explanation can nevertheless be useful without tracing every part of that order. Investigating a change in a machine might require examining the mechanism that changed its movement, and then the circumstances that altered the mechanism. Neither observation completes an infinite inquiry. For a reader assessing the philosophical proposition, the crucial point is to distinguish the dependence Spinoza asserts from the amount of information available to someone investigating an individual event.",
+    "deepDive": "The proposition describes a chain of dependence. A finite thing requires a cause other than itself to exist and act, and the cause that conditions it is subject to the same requirement. Spinoza extends the chain indefinitely, so that no particular finite cause gains the status of an absolutely independent beginning.\n\nHis claim forms part of his comprehensive account of substance and the necessity of the order of nature in Part I. It is stronger than the observation that any single event we study has a preceding cause. Rather, the explanation of any finite thing’s existence and particular activity refers to others that require explanations in turn.\n\nWe can investigate the causes of particular events without possessing knowledge of the entire chain. For instance, investigating a mechanical change might require tracing both the mechanism that changed and what affected that mechanism. Our ability to investigate an event remains distinct from the universal claim about dependence that Spinoza makes.",
     "keywords": [
       "causes",
       "conditions",
@@ -80,16 +80,16 @@
       "dependence",
       "explanation"
     ],
-    "bridgePrompt": "When does an immediate cause provide enough explanation, and when would its own conditions matter?",
+    "bridgePrompt": "How far might you trace the causes of an ordinary change before encountering something you cannot explain?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What does Spinoza assert about a finite cause?",
+      "question": "What does Spinoza say about the finite cause of a thing?",
       "options": [
-        "Its effects are conditioned, but its own activity is independent.",
-        "It is explained once its earliest observable effect has been found.",
-        "It is itself conditioned by another finite cause."
+        "It has effects but is itself independent",
+        "It is conditioned by another finite cause",
+        "It is explained by the effects it produces"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -98,12 +98,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Will belongs inside the causal chain",
-    "insight": "Spinoza rejects the idea that will is exempt from necessity. For him, a volition participates in the same order of causes as other finite things. This is his philosophical account of agency and freedom; it does not resolve the continuing disagreement over what responsibility requires.",
-    "takeaway": "When comparing accounts of freedom, ask what each takes freedom from causation to mean.",
+    "insight": "A decision of the will belongs within the necessary order of nature, according to Spinoza. The process of deciding is itself something that needs explanation, rather than an independent origin exempt from the causes that govern other aspects of life.",
+    "takeaway": "Write down two influences on a recent decision before trying to explain why you made it.",
     "sourceQuote": "Will cannot be called a free cause, but only a necessary cause.",
     "sourceCitation": "Ethics, Part I, Proposition XXXII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap01",
-    "deepDive": "The proposition says something narrower and also more radical than a claim that people often make poor decisions. It denies that will as a cause has the kind of independence commonly attributed to it. Within the first part of the Ethics, freedom in the strict sense is defined through acting from the necessity of one's own nature, whereas finite things are conditioned by other things. Spinoza accordingly treats volition as something that itself needs explanation. The distinction between deciding and being determined is not the same distinction for him as it would be in a theory that locates freedom in the power to choose otherwise independently of causes. He does not conclude here that deliberation never occurs, or that different kinds of deliberation cannot lead to different actions. His proposition changes the underlying picture in which those activities are understood. Other accounts may locate freedom in alternatives, in rational self government, or in the absence of particular kinds of constraint. The reader can compare those definitions without assuming that a single short proposition settles the debate.",
+    "deepDive": "For Spinoza, freedom in the strict sense means acting from the necessity of one’s own nature. Finite things, by contrast, are conditioned by other things. His assertion puts the will itself within this order rather than treating it as an independent origin of action. It is a much stronger claim than saying that people often make poor decisions.\n\nThe proposition does not deny that people deliberate or that different ways of deliberating can yield different actions. His system explains those processes differently from theories that make freedom depend on the ability to choose independently of causes. For him the act of deciding itself occurs within the necessary order he has described in Part I.\n\nOther accounts may place freedom in a person’s ability to choose differently, to govern themselves rationally, or to act without particular constraints. We can compare the meanings of freedom involved without assuming that this one proposition settles wider debates about agency and responsibility.",
     "keywords": [
       "will",
       "agency",
@@ -111,16 +111,16 @@
       "necessity",
       "causation"
     ],
-    "bridgePrompt": "Which meaning of freedom is being used when somebody says a decision was freely made?",
+    "bridgePrompt": "What might change if explaining a decision did not mean denying that someone made it?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What kind of cause is will in this proposition?",
+      "question": "What kind of cause is the will in this proposition?",
       "options": [
-        "A necessary cause within the order of things.",
-        "An independent cause exempt from the order of nature.",
-        "A cause that only becomes necessary after a choice has been made."
+        "A cause that becomes necessary after acting",
+        "A necessary cause within the order of nature",
+        "A free cause outside the order of nature"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -129,12 +129,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Does nature have human purposes?",
-    "insight": "Spinoza questions the assumption that natural processes act with purposes like those of human beings. He connects the assumption to the way people seek useful outcomes and interpret their surroundings. His rejection of final causes is part of his own seventeenth-century philosophy, rather than a conclusion about all possible forms of explanation.",
-    "takeaway": "When a natural process seems designed for a purpose, separate its apparent usefulness from the mechanism producing it.",
+    "insight": "A natural event that benefits us does not necessarily happen for our benefit. Spinoza challenges the habit of transferring the way people understand their own intentions to nature, allowing a useful effect to stand in for an account of its causes.",
+    "takeaway": "Find out what actually caused a welcome change in your garden or neighborhood rather than assuming it happened for your benefit.",
     "sourceQuote": "All such opinions spring from the notion commonly entertained, that all things in nature act as men themselves act, namely, with an end in view.",
     "sourceCitation": "Ethics, Part I, Appendix (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap01",
-    "deepDive": "The appendix turns from the formal propositions to an account of why readers might find them difficult to accept. Spinoza observes that people commonly act in order to achieve aims. A builder, for example, has an idea of the building she wishes to construct. It is tempting to carry that pattern of explanation over to things in nature and interpret their occurrence as an attempt to deliver a result useful to human beings. The philosopher objects to the assumption that nature works in the same way. His criticism concerns an inference from the familiar structure of human intentions to an explanation of the natural order. It does not show that a feature cannot have consequences important to a living organism, or that an explanation of its function is always inappropriate. Those are different questions whose answers depend on the kind of inquiry involved. Spinoza's argument can help a reader notice when describing an outcome as useful has been allowed to substitute for investigating the causes of the outcome.",
+    "deepDive": "The appendix to Part I considers why the preceding propositions might be difficult for readers to accept. People understand many of their own actions through the ends they intend to achieve. A builder, for example, starts with an idea of the structure to be built. Spinoza says people transfer this familiar pattern to nature as a whole and suppose events occur in order to achieve a result.\n\nHis objection is to interpreting nature as if it possesses human intentions, particularly when people find some natural consequence useful to them. He questions the move from a familiar account of human conduct to an account of how nature works.\n\nHis argument does not show that a feature of a living thing has no important function or useful consequences. Those are different kinds of questions requiring their own forms of evidence. A reader can distinguish a description of a benefit from an explanation of the causes that produce it.",
     "keywords": [
       "purpose",
       "causation",
@@ -142,16 +142,16 @@
       "explanations",
       "mechanisms"
     ],
-    "bridgePrompt": "How can an explanation of why an outcome occurs differ from an explanation of why it is useful?",
+    "bridgePrompt": "Where might calling something useful be mistaken for explaining how it came about?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What assumption does the appendix question?",
+      "question": "What assumption about nature does Spinoza question?",
       "options": [
-        "People sometimes act without understanding how their projects will end.",
-        "Natural processes pursue purposes in the same manner as human actions.",
-        "A natural event can have more than one observable consequence."
+        "Natural things produce consequences in many different ways",
+        "Natural things can remain unchanged despite human purposes",
+        "Natural things pursue purposes in the way human beings do"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -160,12 +160,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Which property belongs to the essence?",
-    "insight": "Spinoza defines a thing's essence by a strong relation of mutual dependence: when that essence is given, the thing is given, and when it is removed, the thing is removed. The definition excludes many merely incidental features. It provides a criterion for his argument, not an agreed procedure for identifying every object's essence.",
-    "takeaway": "Try identifying whether changing a feature leaves the same thing recognizable, then ask what the definition demands beyond that test.",
+    "insight": "A feature that often accompanies a thing does not necessarily form part of its essence. In Spinoza’s stricter definition, a thing and its essence depend on one another both for their existence and for the way they can be understood.",
+    "takeaway": "List which features a replacement for a broken household object must have and which could vary.",
     "sourceQuote": "I consider as belonging to the essence of a thing that, which being given, the thing is necessarily given also, and, which being removed, the thing is necessarily removed also; in other words, that without which the thing, and which itself without the thing, can neither be nor be conceived.",
     "sourceCitation": "Ethics, Part II, Definition II (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap02",
-    "deepDive": "The word essential often means extremely important in everyday conversation. Spinoza is using it more strictly here. His formulation connects the existence and conception of the thing to that of what belongs to its essence. A feature that happens to accompany a thing on a particular occasion would not meet the stated criterion merely because it was striking or useful. If a geometric figure is described through a defining condition, for example, not every feature of the drawing belongs to the figure's definition. The size of one drawing can vary while the kind of figure depicted remains the same. In the Ethics, the question concerns much more than shapes drawn on paper. The definition prepares the reader for claims about what constitutes the mind and what does not constitute it. The philosopher's criterion is a part of his system and may be contested by other approaches to identity and essence. Rather than assuming an important association to be a necessary feature, a reader can ask why the proposed relationship is supposed to hold in both directions.",
+    "deepDive": "In everyday speech, essential can mean very important. Spinoza uses the word more strictly here: the essence given means that the thing is given, and the essence removed means that the thing is removed. Neither can be conceived independently of the other. The definition rules out a feature that simply happens to accompany a thing on a particular occasion.\n\nConsider a drawing of a triangle. Its size, color, and location can change while the kind of figure depicted remains the same. Those features may matter for other purposes, but they do not have the strong relationship to a triangle that is involved in defining what it is.\n\nSpinoza will apply his demanding criterion beyond such examples, especially to his account of what constitutes the mind. Other accounts of identity and essence may differ. The definition supplies his criterion, rather than a generally agreed way to identify a necessary feature of every object.",
     "keywords": [
       "essence",
       "identity",
@@ -173,16 +173,16 @@
       "definitions",
       "necessity"
     ],
-    "bridgePrompt": "How could a thinker test whether a characteristic is merely typical or essential to the thing being discussed?",
+    "bridgePrompt": "What feature could disappear from an object without changing what kind of thing it is?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What does the definition require?",
+      "question": "What relationship does Spinoza’s definition of essence require?",
       "options": [
-        "The essence is the most conspicuous feature of the thing to an observer.",
-        "The essence consists of every property observed in an individual instance.",
-        "The thing and its essence cannot be conceived or exist independently of one another."
+        "The thing and its essence cannot exist or be conceived separately",
+        "The essence must be the thing’s most visible or useful property",
+        "The thing and its essence need only appear together consistently"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -191,12 +191,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Why call an idea a conception?",
-    "insight": "Spinoza chooses the word conception because he wishes to emphasize that the mind is active in forming an idea. The alternative word perception seems to him to suggest passivity toward its object. His choice of vocabulary prepares for a broader distinction between mental activity and being affected by something.",
-    "takeaway": "When reading a theory of mind, notice whether its terms portray knowing as receiving or forming something.",
+    "insight": "The word conception better expresses the activity of the mind than perception, in Spinoza’s terminology. His deliberate choice of words prepares for his later distinction between acting through adequate ideas and merely undergoing the effects of other causes.",
+    "takeaway": "Demonstrate a familiar skill by showing someone how you recognize when the next step is needed.",
     "sourceQuote": "I say conception rather than perception, because the word perception seems to imply that the mind is passive in respect to the object; whereas conception seems to express an activity of the mind.",
     "sourceCitation": "Ethics, Part II, Definition III, Explanation (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap02",
-    "deepDive": "The explanation accompanies Spinoza's definition of idea in the second part of the Ethics. An idea, in his usage, is a conception of the mind formed by it as a thinking thing. The terminological choice is deliberate. He thinks the word perception can suggest that the mind merely undergoes something when an object affects it, whereas the word conception better expresses activity. The contrast is important because later propositions distinguish the situations in which a person acts through adequate ideas from those in which the person is only a partial cause of what occurs. This is not a modern technical distinction between particular sensory or cognitive processes. It is a clue to how his vocabulary operates within his own theory. Other philosophers and psychologists may employ the word perception quite differently, including for processes involving substantial activity. The reader need not accept Spinoza's psychology to recognize the impact of vocabulary on an explanation: the same everyday description may invite an entirely different picture of what a mind is doing.",
+    "deepDive": "When defining an idea in Part II of the Ethics, Spinoza calls it a conception of the mind formed by it as a thinking thing. The choice of words is deliberate. He thinks perception can suggest that the mind simply undergoes something when affected by an object, while conception better conveys the mind’s own activity.\n\nThis distinction prepares for the later account of acting through adequate ideas rather than being only partly the cause of what occurs. Choosing the word conception directs the reader toward his philosophical picture of what a mind does, not toward a separate account of how a particular sensory process occurs.\n\nOther philosophers and psychologists may use perception to describe active processes. They may also distinguish types of mental activity using quite different concepts. His explanation clarifies the role these words play in his own system rather than settling the general meaning of either one. Readers can recognize the influence of a technical word on an argument without having to accept Spinoza’s whole theory of mind.",
     "keywords": [
       "conception",
       "perception",
@@ -204,16 +204,16 @@
       "ideas",
       "cognition"
     ],
-    "bridgePrompt": "How can choosing a different term alter the account a reader imagines of a familiar process?",
+    "bridgePrompt": "How might changing one word alter your picture of what a mind is doing?",
     "echoEnabled": true,
     "quiz": {
       "question": "Why does Spinoza prefer the word conception?",
       "options": [
-        "It emphasizes an activity of the mind.",
-        "It suggests a more accurate sensory impression.",
-        "It sets thinking apart from the activity of the mind."
+        "It emphasizes accurate sensory observation",
+        "It emphasizes the activity of the mind",
+        "It separates thinking from mental activity"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -222,12 +222,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Ideas and things follow corresponding orders",
-    "insight": "Spinoza asserts a correspondence between the order of ideas and the order of things. This belongs to his account of thought and extension as attributes, not to an empirical theory that every human belief accurately represents a particular external object. His proposition concerns the structure of reality in his system.",
-    "takeaway": "Ask which kind of correspondence the proposition asserts before applying it to an ordinary mistaken belief.",
+    "insight": "The connections between ideas correspond to the connections between things, Spinoza asserts. The proposition concerns the order of one substance as understood under the attributes of thought and extension; it is not the claim that everyone’s beliefs accurately describe their objects.",
+    "takeaway": "Distinguish what you know about an unfamiliar object from what you have inferred simply from its appearance.",
     "sourceQuote": "The order and connection of ideas is the same as the order and connection of things.",
     "sourceCitation": "Ethics, Part II, Proposition VII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap02",
-    "deepDive": "Part II pursues what follows from the account of substance established in Part I. Spinoza has introduced thought and extension as attributes under which the one substance is understood. He now asserts a parallel order and connection of ideas and things. The proposition should not be read as a promise that an individual's opinions will reliably mirror the external world. He goes on to devote considerable attention to inadequate, fragmentary, and confused ideas in the human mind. Instead, the claim concerns the ordered connections under the different attributes of his metaphysics. The accompanying proof and note link his account of causes with his account of knowledge. The philosophical issue is not resolved by finding a case of mistaken perception, because Spinoza's own account allows inadequate human ideas. Nor does the parallelism by itself explain how someone should undertake an experiment or correct a belief. A reader can recognize this proposition as a structural commitment in a system and then investigate how the subsequent arguments about particular human ideas depend on that commitment.",
+    "deepDive": "Part II of the Ethics explores what follows from Spinoza’s earlier account of substance. Thought and extension, as he understands them, are attributes of the same substance. He now asserts a corresponding order and connection of ideas and things under these attributes. His claim links the orderly connections of causes with his account of knowledge.\n\nThis is not a promise that a person’s ideas will invariably describe external things correctly. Spinoza devotes considerable attention in later propositions to inadequate, fragmentary, and confused ideas. The possibility that someone can misunderstand an object belongs to his system rather than automatically serving to disprove this particular proposition.\n\nThe parallel between ideas and things concerns a fundamental structure of his metaphysical account, not a procedure for correcting an impression or carrying out an experiment. Readers can distinguish that claim from the reliability of someone’s actual thoughts and investigate how his subsequent arguments about the mind depend on it.",
     "keywords": [
       "ideas",
       "extension",
@@ -235,16 +235,16 @@
       "correspondence",
       "metaphysics"
     ],
-    "bridgePrompt": "How can a theory of the overall relationship between mind and reality differ from a claim about an individual's beliefs?",
+    "bridgePrompt": "What would be lost if the order of ideas were confused with the accuracy of someone’s beliefs?",
     "echoEnabled": false,
     "quiz": {
       "question": "What does the proposition maintain?",
       "options": [
-        "Every idea formed by a person describes its object accurately.",
-        "The order and connections of ideas correspond to those of things.",
-        "The order of ideas determines the order of all extended things."
+        "The sequence of ideas determines the order of all things",
+        "Every idea a person forms accurately describes its object",
+        "The connections of ideas correspond to those of things"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -253,12 +253,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "An impression involves both sides",
-    "insight": "Spinoza argues that an idea of how the body is affected by an external object reflects both the receiving body and the object affecting it. It cannot simply be treated as an isolated account of the external thing. This is part of his historical theory of perception and bodily modification.",
-    "takeaway": "When two people react differently to an object, ask what each encounter contributes to the resulting impression.",
+    "insight": "An impression of something involves both what affects us and our own body that receives the effect, in Spinoza’s account. Describing the impression therefore need not isolate what belongs to the object from what belongs to the particular observer.",
+    "takeaway": "Listen to the same sound from two positions and notice how your location affects what you hear.",
     "sourceQuote": "The idea of every mode, in which the human body is affected by external bodies, must involve the nature of the human body, and also the nature of the external body.",
     "sourceCitation": "Ethics, Part II, Proposition XVI (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap02",
-    "deepDive": "Spinoza's formulation starts from the idea of a modification of the body, meaning a way the body is affected rather than an object considered in complete separation. The resulting idea, according to his proposition, must involve two natures: the body receiving the effect and the external body that affects it. A reader might compare the appearance of an object under different conditions, or notice how the same sound seems different from different positions. Such examples help clarify the distinction without proving the philosopher's full account of mind and body. A straightforward report of an impression can be informative, yet the report may not isolate what belongs to the object from what belongs to the circumstances of encountering it. His subsequent propositions develop the limits of knowledge that follows from bodily modifications alone. Modern investigations of perception have methods and concepts unknown to the seventeenth century. It is therefore useful to retain the conceptual contrast without treating this historical metaphysics as a current account of sensory physiology.",
+    "deepDive": "The proposition begins from a bodily modification, which is a way in which the body is affected rather than a description of an object considered in isolation. Spinoza says the idea of such a modification involves two natures: the body receiving the effect and the external body that affects it.\n\nFor instance, someone may notice that the same music sounds very different when heard from another position in the room. Moving the listener has not necessarily changed the piece being performed. That comparison illustrates the importance of both what is encountered and the conditions in which the encounter takes place without establishing Spinoza’s full theory of mind and body.\n\nThe later propositions consider the limits of knowledge gained through these bodily modifications alone. Modern investigations of perception use concepts and methods that were unavailable in the seventeenth century. The narrower contrast is worth retaining: an impression can be informative without separating all that belongs to the object from what belongs to the conditions of encountering it.",
     "keywords": [
       "perception",
       "impressions",
@@ -266,16 +266,16 @@
       "observer",
       "conditions"
     ],
-    "bridgePrompt": "What could help separate the properties of an object from the conditions under which somebody encounters it?",
+    "bridgePrompt": "When could a difference in your experience come from you rather than the object you encounter?",
     "echoEnabled": true,
     "quiz": {
       "question": "What must an idea of bodily modification involve?",
       "options": [
-        "Only the nature of the external body acting upon the observer.",
-        "Only the nature of the observer, independently of the object.",
-        "The nature of both the affected body and the affecting external body."
+        "The nature of both the affected and the affecting bodies",
+        "Only the nature of the external body that affects us",
+        "Only the nature of the body that receives the effect"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -284,12 +284,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "A false idea may lack something crucial",
-    "insight": "Spinoza locates falsity in inadequate knowledge rather than in a special positive ingredient added to an idea. A fragmentary idea may be misleading because it leaves out information required to understand its object adequately. This account depends on his definition of adequate ideas and should be distinguished from other theories of error.",
-    "takeaway": "When a report seems false, check whether missing context rather than a fabricated detail explains the error.",
+    "insight": "For Spinoza, falsity consists in the knowledge absent from an inadequate or confused idea. A mistaken understanding may arise because important connections are missing from it, rather than because a false element needs to be removed from an otherwise complete account.",
+    "takeaway": "Check whether a confusing account of a recent event omits an earlier event that would make it easier to understand.",
     "sourceQuote": "Falsity consists in the privation of knowledge, which inadequate, fragmentary, or confused ideas involve.",
     "sourceCitation": "Ethics, Part II, Proposition XXXV (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap02",
-    "deepDive": "The proposition belongs to a series distinguishing adequate and inadequate ideas. Spinoza is interested in what makes an idea false, not merely in listing the ways in which people reach mistaken conclusions. His answer treats falsity as a privation of knowledge in a confused or fragmentary idea. For instance, an account can report something that did occur and still give a mistaken picture because it omits the surrounding events necessary to interpret it. The example illustrates the distinction between incomplete understanding and the addition of deliberately false information. It does not establish that every mistaken statement has precisely the origin his theory assigns. Nor does the proposition imply that a partial description is necessarily useless or that anyone must possess unlimited knowledge in order to speak truthfully. The word adequate carries a technical meaning within this argument. Readers evaluating competing claims can nonetheless notice when trying to remove a false element from a description is less helpful than supplying a missing relation or relevant circumstance.",
+    "deepDive": "Spinoza is distinguishing adequate ideas from inadequate ones and asks what makes an idea false. His answer locates falsity in a lack of knowledge in a fragmentary or confused idea. The proposition concerns the nature of falsity within his theory of knowledge, rather than merely listing situations in which a person can make errors.\n\nSuppose a report accurately describes something that occurred but omits the surrounding events needed to interpret it. The resulting impression may be mistaken even if the report contains no deliberately invented information. This illustrates how missing knowledge can make an account misleading without proving that every mistake originates in the precise way Spinoza proposes.\n\nHis use of adequate knowledge is technical, and he is not declaring every partial report worthless or requiring anyone to know everything before making a true claim. In an ordinary inquiry, a missing detail or relationship may sometimes change the understanding more effectively than simply removing an element from the description.",
     "keywords": [
       "falsity",
       "context",
@@ -297,14 +297,14 @@
       "knowledge",
       "evidence"
     ],
-    "bridgePrompt": "What additional information might turn an apparently misleading description into an intelligible account of what occurred?",
+    "bridgePrompt": "When might adding a missing detail be more useful than removing a mistaken one?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Where does Spinoza locate falsity in an inadequate idea?",
+      "question": "What constitutes falsity in an inadequate idea, according to Spinoza?",
       "options": [
-        "In the knowledge that its fragmentary or confused form lacks.",
-        "In a distinct false element added to an otherwise adequate idea.",
-        "In the fact that its object belongs to the world outside the mind."
+        "The knowledge missing from its fragmentary or confused form",
+        "The existence of an external object beyond the thinking mind",
+        "A false element added to an otherwise adequate form of thought"
       ],
       "answerIndex": 0
     }
@@ -315,12 +315,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "One calculation, three routes to knowledge",
-    "insight": "Spinoza compares ways a trader might solve a proportion: remembering an unproved rule, testing it in simple cases, or relying on a mathematical demonstration. His illustration differentiates the grounds on which people know or accept the same answer. The arithmetic result alone does not disclose how it was reached.",
-    "takeaway": "Solve a familiar proportional calculation, then ask whether you can explain why the method works.",
+    "insight": "People can arrive at the same correct calculation with quite different kinds of understanding. Spinoza distinguishes someone following a remembered rule, someone relying on repeated experience, and someone whose calculation is grounded in a general demonstration that explains the rule.",
+    "takeaway": "Choose a shortcut you use for an everyday calculation and explain why it works rather than only reciting the steps.",
     "sourceQuote": "Three numbers are given for finding a fourth, which shall be to the third as the second is to the first. Tradesmen without hesitation multiply the second by the third, and divide the product by the first; either because they have not forgotten the rule which they received from a master without any proof, or because they have often made trial of it with simple numbers, or by virtue of the proof of the nineteenth proposition of the seventh book of Euclid, namely, in virtue of the general property of proportionals.",
     "sourceCitation": "Ethics, Part II, Proposition XL, Note II (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap02",
-    "deepDive": "Spinoza distinguishes kinds of knowledge within a larger philosophical scheme. He illustrates them using the ordinary mathematical task of finding a fourth proportional from three given numbers. Multiplication and division can deliver an answer regardless of how the person learned the procedure. One trader may remember how a teacher instructed him to calculate. Another may have used the rule repeatedly and found that it works in familiar cases. A person acquainted with Euclid may instead derive the rule from a general demonstration about proportions. The author also discusses intuition as a further kind of knowledge, an important concept in the system that cannot be reduced to guessing or unexamined feeling. The useful feature of the mathematical example is that different routes can converge on the same numerical answer while providing different kinds of justification. It invites a reader to ask not only whether an answer is correct, but whether the process that produced it can explain why the method will apply beyond cases already encountered.",
+    "deepDive": "Spinoza uses the mathematical task of finding a fourth proportional to illustrate different kinds of knowledge. The calculation itself can be carried out in the same way regardless of how the person learned it. A trader may follow a teacher’s rule without knowing a proof, or may have repeatedly applied the rule to simple examples and found that it works.\n\nAnother person might know Euclid’s general demonstration about proportions and use it to understand why the rule holds. Spinoza also discusses intuitive knowledge in this section, a distinct concept within his system that should not be confused with guessing or an unexamined feeling.\n\nThe illustration draws attention to a distinction between obtaining a correct answer and the grounds on which that answer is justified. In ordinary reasoning, remembering a successful procedure can be useful. But being able to explain why it applies may allow someone to recognize when it works beyond the cases in which they have already tried it.",
     "keywords": [
       "mathematics",
       "proportions",
@@ -328,14 +328,14 @@
       "rules",
       "learning"
     ],
-    "bridgePrompt": "How could two people produce the same result while possessing different kinds of understanding of the method?",
+    "bridgePrompt": "When can knowing why a rule works matter more than remembering the procedure?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What distinguishes the trader who knows Euclid's proof?",
+      "question": "What distinguishes the trader who knows Euclid’s proof?",
       "options": [
-        "The trader uses an entirely different arithmetic operation to obtain the answer.",
-        "The calculation is grounded in a general demonstration rather than remembered practice alone.",
-        "The trader can apply the rule only to the same simple examples as before."
+        "The rule requires a different arithmetic procedure",
+        "The rule is grounded in a general demonstration",
+        "The rule works only for previously tested examples"
       ],
       "answerIndex": 1
     }
@@ -346,12 +346,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Certainty requires more than absent doubt",
-    "insight": "Spinoza distinguishes certainty from merely having no doubts. A person who accepts an inadequate idea without hesitation does not, in his terminology, possess the positive certainty associated with adequate knowledge. This distinction asks readers to separate the strength of someone’s confidence from the grounds for the person's judgment.",
-    "takeaway": "When an assertion feels unquestionable, ask what evidence supports it besides your lack of hesitation.",
+    "insight": "A person can accept an idea confidently without ever having doubted it, but that is not the same as certainty for Spinoza. He insists that certainty involves something positive in the understanding of an idea, rather than just the absence of doubt.",
+    "takeaway": "Find positive grounds for one claim you accept rather than relying on the fact that nobody has challenged it.",
     "sourceQuote": "For by certainty we mean something positive (II. xliii. and note), not merely the absence of doubt.",
     "sourceCitation": "Ethics, Part II, Proposition XLIX, Note (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap02",
-    "deepDive": "The final note to Part II addresses objections arising from Spinoza's account of will and error. The author examines the case of somebody accepting what is false without wavering. It might be tempting to call that condition certainty because the person is subjectively convinced. Spinoza reserves the word for something positive, rather than defining it by the absence of doubt. In his view, lacking a reason to challenge an impression is not equivalent to having the knowledge required to establish its truth. This distinction is significant to the dispute about how ideas and affirmation are connected within his system. It also makes possible a useful question about ordinary information: are there positive grounds for accepting an account, or have competing explanations simply not been encountered? A confident person can hold a belief for reasons that are incomplete, confused, or unexamined. The philosophical notion of adequate knowledge is stronger than many contemporary standards of evidence, and the two should not simply be equated. The contrast nonetheless makes different grounds for apparent conviction easier to identify.",
+    "deepDive": "The final note to Part II considers objections to Spinoza’s account of will and error. Imagine a person who accepts a false idea without wavering. It might be tempting to call that condition certainty because the person has no doubts, but Spinoza reserves the word for something positive that is not defined by the absence of doubt.\n\nThe distinction matters to his argument about the relation between ideas and affirmation. For him, lacking a reason to challenge an impression is not equivalent to possessing the knowledge needed to establish its truth. Someone may be extremely confident while remaining ignorant of conditions or connections essential to the understanding of the matter.\n\nSpinoza’s technical notion of adequate knowledge is stronger than many contemporary standards of evidence. We need not treat those standards as identical to his to recognize the difference between grounds for accepting an account and a feeling of conviction produced by not having encountered an alternative.",
     "keywords": [
       "certainty",
       "doubt",
@@ -359,14 +359,14 @@
       "evidence",
       "judgment"
     ],
-    "bridgePrompt": "What difference would it make to an inquiry to separate an absence of objections from positive grounds for a conclusion?",
+    "bridgePrompt": "What is the difference between never having doubted an idea and knowing why it is true?",
     "echoEnabled": true,
     "quiz": {
       "question": "How does Spinoza characterize certainty?",
       "options": [
-        "As the condition of a belief that has never been questioned.",
-        "As the degree of confidence expressed by the person holding an idea.",
-        "As something positive, not simply a lack of doubt."
+        "Confidence expressed by the person holding an idea",
+        "A conviction that has never been seriously questioned",
+        "Something positive, not merely an absence of doubt"
       ],
       "answerIndex": 2
     }
@@ -377,12 +377,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Withholding judgment has its own cause",
-    "insight": "Spinoza treats suspension of judgment as a perception of inadequacy rather than an exercise of a separate, independently free faculty. His claim arises from the larger argument that ideas and affirmation cannot be separated as commonly supposed. It offers an account of hesitation within his theory of necessity.",
-    "takeaway": "Ask what new information makes a previously unquestioned appearance become a matter for judgment.",
+    "insight": "Withholding judgment means perceiving that we have not understood something adequately, in Spinoza’s account. He treats the hesitation people experience as part of the order of ideas and their causes, rather than as an independent act of will.",
+    "takeaway": "Name the new information that makes you less certain about a claim when you next hesitate over it.",
     "sourceQuote": "Suspension of judgment is, therefore, strictly speaking, a perception, and not free will.",
     "sourceCitation": "Ethics, Part II, Proposition XLIX, Note (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap02",
-    "deepDive": "Spinoza answers an objection according to which people can independently decide to suspend judgment about what they perceive. He disputes the interpretation of that experience. Someone who withholds judgment, he says, perceives that the matter has not been adequately understood. He illustrates this in the surrounding passage with a child imagining a horse and with the experience of dreaming. An image taken as present may cease to be treated that way when another perception changes how it is understood. This is related to his account of inadequate ideas and to the argument against a completely independent faculty of free will. The important distinction is between the observable experience of withholding assent and a philosophical explanation of what makes it possible. Other accounts may treat deliberate reflection as an operation of volition, or describe it using different psychological mechanisms. Spinoza's example cannot settle those disputes. It invites a closer description of the circumstances in which a person begins to hesitate about what previously seemed evident, rather than explaining the change simply by naming an act of will.",
+    "deepDive": "Spinoza is answering the objection that people are able to exercise a separate faculty of will to suspend judgment about what they perceive. He disputes that interpretation of the experience. Someone who withholds judgment, he says, perceives that the matter has not been adequately understood.\n\nTo illustrate this, he discusses a child imagining a horse and the experience of dreaming. An image that someone initially treats as present can cease to be treated in that way when another perception changes the context in which it is understood. For Spinoza this change happens within the order of ideas and their causes, rather than through an independent faculty of choice.\n\nOther philosophical and psychological accounts may give different explanations for a person’s deliberate hesitation. The examples do not settle the disagreement. They can draw our attention to what changed in a person’s understanding when something that previously seemed evident came to seem more uncertain.",
     "keywords": [
       "judgment",
       "suspension",
@@ -390,16 +390,16 @@
       "assent",
       "reflection"
     ],
-    "bridgePrompt": "What changes when somebody moves from taking an impression for granted to regarding it as uncertain?",
+    "bridgePrompt": "What might you have learned by the time you begin to doubt a previously convincing impression?",
     "echoEnabled": false,
     "quiz": {
-      "question": "How does Spinoza describe suspension of judgment?",
+      "question": "What does Spinoza identify suspension of judgment as?",
       "options": [
-        "As perceiving that the matter is not adequately understood.",
-        "As the exercise of a separate will that suspends the perception.",
-        "As a state requiring the original impression to disappear completely."
+        "A separate act of will that suspends the perception",
+        "A perception of something not adequately understood",
+        "A state in which the initial impression must vanish"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -408,12 +408,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "When is an emotion an activity?",
-    "insight": "Spinoza calls an emotion an activity when the person can be its adequate cause and a passion otherwise. The distinction is technical: it does not simply label intense feelings as passive or quiet ones as active. His theory connects the status of emotions to how completely their causes can be understood.",
-    "takeaway": "Read the terms activity and passion here as descriptions of causation rather than ordinary judgments of temperament.",
+    "insight": "An emotion is an activity when the person is its adequate cause, and a passion otherwise, in Spinoza’s terminology. His distinction concerns the way a change is caused, not how intensely someone feels it or how openly it is displayed.",
+    "takeaway": "Identify one outside circumstance that helped shape a recent change in your mood.",
     "sourceQuote": "If we can be the adequate cause of any of these modifications, I then call the emotion an activity, otherwise I call it a passion, or state wherein the mind is passive.",
     "sourceCitation": "Ethics, Part III, Definition III (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap03",
-    "deepDive": "The third part of the Ethics develops an account of emotions that is intended to follow from the preceding metaphysics and theory of mind. Spinoza distinguishes an adequate cause, whose effect can be perceived clearly and distinctly through it, from a partial or inadequate cause. The quoted definition applies that framework to emotions. An activity, for him, is not simply a visibly energetic behavior. A passion is not simply an unusually intense feeling or an enduring enthusiasm for a pursuit. The words identify different ways an effect is caused and understood. A change in the person may involve external conditions through which that person is only a partial cause, for example. The account belongs to a historical philosophical model rather than a clinical description of emotional regulation. The reader should not use it to classify other people as active or passive personalities. The definition helps explain why Spinoza repeatedly connects knowledge, action, and freedom later in the work, despite describing human beings as belonging to an entirely necessary causal order.",
+    "deepDive": "Part III of the Ethics develops an account of emotions that is intended to follow from Spinoza’s earlier theory of mind and of the order of nature. He introduces an adequate cause, through which its effect can be perceived clearly and distinctly, in contrast with a cause that only partially explains an effect. The quoted definition applies that distinction to emotions.\n\nActivity in this sense does not mean energetic outward behavior. Nor does passion necessarily mean an unusually intense feeling or an enduring enthusiasm for something. A change in the person may involve external conditions through which that person is only a partial cause of what occurs; the terms concern the nature of the causal relationship.\n\nThis is a historical philosophical model, not clinical advice about regulating emotions or a way of labeling people’s personalities as active or passive. The definition helps explain why knowledge, action, and freedom become connected concepts in Spinoza’s account of human life.",
     "keywords": [
       "emotions",
       "activity",
@@ -421,16 +421,16 @@
       "causation",
       "definitions"
     ],
-    "bridgePrompt": "How might an explanation of what causes an emotion differ from a description of its outward intensity?",
+    "bridgePrompt": "Why might an intense emotion tell you little about what has caused it?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What distinguishes an activity from a passion under this definition?",
+      "question": "What distinguishes an activity from a passion in this definition?",
       "options": [
-        "Whether the emotion is displayed through action or remains private.",
-        "Whether the person is its adequate cause or only a partial cause.",
-        "Whether the feeling persists longer than an ordinary impression."
+        "Whether we are its adequate cause or only a partial cause",
+        "Whether the emotion lasts beyond the immediate circumstance",
+        "Whether we show the emotion openly or experience it privately"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -439,12 +439,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Resemblance can transfer an emotional response",
-    "insight": "Spinoza proposes that one object may become attractive or unwelcome because it resembles another object associated with a feeling. The shared feature need not have caused the original response. His point concerns a possible mechanism of emotional association, not a claim that every response to resemblance has this explanation.",
-    "takeaway": "When a new object evokes an old preference, ask whether the shared feature actually matters.",
+    "insight": "A resemblance to something familiar can awaken an old feeling about something new, Spinoza argues. This can happen even if the feature that recalls the feeling has nothing to do with the original cause of the pleasure or pain.",
+    "takeaway": "Compare what an unfamiliar product actually offers with one you enjoyed before, instead of relying on familiar packaging.",
     "sourceQuote": "Simply from the fact that we conceive, that a given object has some point of resemblance with another object which is wont to affect the mind pleasurably or painfully, although the point of resemblance be not the efficient cause of the said emotions, we shall still regard the first—named object with love or hate.",
     "sourceCitation": "Ethics, Part III, Proposition XVI (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap03",
-    "deepDive": "Part III examines how emotions may be associated with images of things. This proposition addresses resemblance rather than direct causation. Suppose a reader enjoyed a beautifully produced book with a particular style of cover. A newly encountered book with a similar appearance might benefit from that association before its contents are known. Spinoza's explanation distinguishes the property that reminds someone of an earlier object from the effective cause of the earlier pleasure. The example is not a demonstration of his proposition; it makes visible the kind of transfer he describes. Resemblance can sometimes offer useful information, but it can also draw attention toward irrelevant characteristics. A person who wants to establish the quality of the second book needs information about that book, not simply about the association its appearance arouses. Modern accounts of learning and affect need not adopt Spinoza's broader metaphysical system. The conceptual distinction remains useful for interpreting an apparent preference: an object may inherit significance from a related image without inheriting the property that originally made the other object valuable.",
+    "deepDive": "Part III of the Ethics considers the associations that can arise among images of things and the emotions we experience. Imagine someone enjoyed a book with a particular style of cover. A newly encountered book with a similar appearance might benefit from that association before the reader knows anything about what is inside.\n\nThe resemblance in this example is distinct from the actual cause of the reader’s enjoyment. The cover might simply recall the earlier experience, even if the pleasure came from the story within the book. Spinoza describes a preference arising from one connection when the property that produced the earlier emotion is another matter.\n\nA resemblance may provide information that is genuinely useful, but it can also draw attention toward an irrelevant detail. The example illustrates Spinoza’s theory rather than verifying it, and current accounts of associative learning need not adopt his metaphysics. To determine whether the second book is worth reading, one would need information about that book itself.",
     "keywords": [
       "resemblance",
       "association",
@@ -452,14 +452,14 @@
       "appearance",
       "recognition"
     ],
-    "bridgePrompt": "When might a familiar feature give useful evidence about something new, and when might it merely recall an unrelated experience?",
+    "bridgePrompt": "What feature might remind you of an earlier pleasure without causing the same pleasure itself?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What possibility does this proposition describe?",
+      "question": "What possibility does Spinoza describe about emotions?",
       "options": [
-        "An emotional response requires the two objects to share the original effective cause.",
-        "An emotional response to a new object is necessarily independent of familiar appearances.",
-        "The response to an object can arise from a resemblance unrelated to the original cause of the feeling."
+        "A new object evokes feelings only if it shares their cause",
+        "Familiar appearances cannot affect feelings about new objects",
+        "A new object can evoke emotion through an incidental resemblance"
       ],
       "answerIndex": 2
     }
@@ -469,13 +469,13 @@
     "book": "Ethics",
     "author": "Baruch Spinoza",
     "category": "Philosophy",
-    "headline": "Another's feeling can become our own",
-    "insight": "Spinoza proposes a form of emotional imitation: perceiving a being like oneself as affected by a feeling can elicit a similar feeling in the observer. The proposition distinguishes this from a preexisting personal preference for the individual. It is a historical philosophical claim, not a universal account of how empathy operates.",
-    "takeaway": "Notice whether a response during a shared experience began with the event itself or with noticing another participant's response.",
+    "headline": "Another’s feeling can become our own",
+    "insight": "Imagining someone similar to oneself experiencing an emotion can produce a like feeling even without a previous emotional attachment, according to Spinoza. He identifies a possible source of our feelings in the way we understand what other people are experiencing.",
+    "takeaway": "Notice how your enjoyment of an event changes around other people who are enjoying it, before judging the experience for yourself.",
     "sourceQuote": "By the very fact that we conceive a thing, which is like ourselves, and which we have not regarded with any emotion, to be affected with any emotion, we are ourselves affected with a like emotion (affectus).",
     "sourceCitation": "Ethics, Part III, Proposition XXVII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap03",
-    "deepDive": "Among the many propositions about emotions, this one considers the effect of imagining somebody similar to oneself undergoing an emotion. The author specifies that the observer has not previously regarded the person with a particular emotion. For him, the experience of the other can itself provide a source of a similar feeling. One illustration might be seeing other participants delight in a performance before understanding quite what they find enjoyable. The proposition focuses on an emotional relation that need not begin with a direct judgment of the object or a longstanding attachment to another person. It belongs to a sequence concerned with imitation and the ways feelings can spread among people. Not everyone responds to other people's emotions in the same way; interpretation, prior experience, the surrounding circumstances and many other conditions can matter. The claim should therefore be read as part of Spinoza's method of explaining possible emotional connections, not as evidence that feelings are inevitably copied or that one can infer another person's emotional state from outward behavior alone.",
+    "deepDive": "The proposition specifies an important circumstance: the observer has not previously regarded the other person with a particular emotion. In Spinoza’s account, conceiving someone similar to oneself experiencing a feeling can itself be the source of a similar feeling in the observer.\n\nImagine watching strangers enjoy a performance before understanding quite why they find it enjoyable. Someone might already begin to share their pleasure. Spinoza makes this sort of relation part of his broader account of imitation and of the ways emotions can arise among people without a preexisting attachment to one another or a direct judgment about the object.\n\nPeople do not all experience the emotions of others in the same way. Their interpretations, histories, surroundings, and relationships can shape responses, and outward behavior alone does not establish how another person feels. Spinoza’s proposition is best read within his explanatory system rather than as evidence that emotions must inevitably be copied.",
     "keywords": [
       "emotions",
       "imitation",
@@ -483,16 +483,16 @@
       "response",
       "similarity"
     ],
-    "bridgePrompt": "How might someone distinguish a response to an event from a response to the people sharing it?",
+    "bridgePrompt": "When have you felt differently about a situation because of someone else’s response?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which source of an emotion is described here?",
+      "question": "What does Spinoza identify as a source of emotion?",
       "options": [
-        "Conceiving another being similar to oneself experiencing that emotion.",
-        "Discovering that the other person has the same preexisting opinion.",
-        "Recognizing an object as independently useful before observing anyone else."
+        "Judging an object independently of other observers",
+        "Discovering another person shares a familiar opinion",
+        "Imagining a similar being experiencing the emotion"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -501,12 +501,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Reassigning causes can alter an impression",
-    "insight": "Spinoza argues that an emotion directed toward one person may lessen if its cause is understood differently. An apparent sole cause may turn out to be one factor among several. His claim belongs to his model of emotions; it does not imply that changing an explanation necessarily changes every feeling.",
-    "takeaway": "Before assigning an outcome entirely to one person, map which other conditions were involved.",
+    "insight": "In Spinoza’s account, feelings directed toward a person may change when we understand that the person was not the sole cause of the original pleasure or pain. Recognizing additional causes does not require ignoring the part that person actually played.",
+    "takeaway": "Identify another relevant cause when assigning someone credit or blame, without ignoring the person’s own conduct.",
     "sourceQuote": "Love or hatred towards, for instance, Peter is destroyed, if the pleasure involved in the former, or the pain involved in the latter emotion, be associated with the idea of another cause: and will be diminished in proportion as we conceive Peter not to have been the sole cause of either emotion.",
     "sourceCitation": "Ethics, Part III, Proposition XLVIII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap03",
-    "deepDive": "The proposition uses Peter as an example of a person associated with pleasure or pain. Spinoza asks what occurs when the imagined cause of that experience changes. If a result is associated exclusively with Peter, the feeling may be directed strongly toward him. If other influences on the experience become evident, then the relation between the person and the emotion can change. He even proposes that the relevant feeling toward that person diminishes in proportion as the person is no longer treated as its sole cause. This is a strong claim within his theory and cannot be inferred merely from the possibility that causal interpretations change. It would also be misleading to read it as an instruction to excuse someone for something they actually did. Recognizing additional causes and evaluating particular contributions are compatible. The useful distinction is between attributing an entire outcome to a single participant and understanding the participant's role within a wider combination of circumstances. A better explanation may change whom or what the observer regards as responsible.",
+    "deepDive": "The proposition uses Peter as an example of a person associated with pleasure or pain. Spinoza asks what happens when the view of what caused an experience changes. If an observer regards Peter as the sole cause, the feeling may be directed exclusively toward him. If more causes become evident, that exclusive association can weaken.\n\nSpinoza makes a strong claim within his theory: the relevant feeling toward Peter diminishes in proportion as the observer no longer sees him as the sole cause. That precise relationship is more than can be established by noticing that a changed explanation sometimes changes a feeling.\n\nThe insight does not require excusing someone for conduct for which they were responsible. Recognizing additional causes and evaluating each contribution are compatible. In an ordinary inquiry, identifying what a person did along with other conditions of the outcome can lead to a fairer account of whom or what the observer regards as responsible.",
     "keywords": [
       "attribution",
       "causes",
@@ -514,16 +514,16 @@
       "outcomes",
       "context"
     ],
-    "bridgePrompt": "What new information would help establish whether someone was the sole cause or only one contributor to an outcome?",
+    "bridgePrompt": "What could change when you learn that several influences contributed to an experience?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does the passage say may diminish a feeling directed toward Peter?",
+      "question": "What may diminish the feeling directed toward Peter?",
       "options": [
-        "Learning that Peter had a stronger intention to produce the result.",
-        "Understanding that the cause of the experience was not Peter alone.",
-        "Learning that the original result mattered more than previously thought."
+        "Recognizing that Peter was not the sole cause of the feeling",
+        "Recognizing a stronger intention behind Peter’s conduct",
+        "Recognizing that the result mattered more than we thought"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -532,12 +532,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Wonder begins where connections are absent",
-    "insight": "Spinoza defines wonder as a kind of conception at which the mind stops because the object has not been connected to other conceptions. He treats the interruption of accustomed associations differently from a judgment that the object itself is admirable. This is a historical account of wonder's place in thought.",
-    "takeaway": "When something unfamiliar arrests your attention, look for a concept that could help make it intelligible.",
+    "insight": "For Spinoza, wonder arises when the mind cannot connect a particular conception with others and comes to a stand. Something may attract attention in this way before the observer knows whether the thing itself is useful, beautiful, important, or true.",
+    "takeaway": "Find something unfamiliar that catches your attention and look for the connection to what you already understand.",
     "sourceQuote": "Wonder is the conception (imaginatio) of anything, wherein the mind comes to a stand, because the particular concept in question has no connection with other concepts (cf. III. lii. and note).",
     "sourceCitation": "Ethics, Part III, Definitions of the Emotions, IV (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap03",
-    "deepDive": "In his definitions of emotions, Spinoza gives a specific account of wonder. It arises when a conception has no established connection with other conceptions and the mind comes to a stand. The description does not primarily concern the value of the object. A reader encountering an unfamiliar construction, technical expression, or artistic form may be unable to connect it immediately to anything that is already understood. This can hold attention even before the reader has decided whether the thing is beautiful, important, useful, or true. In the subsequent explanation, Spinoza describes why he does not include wonder among emotions in the same way as other states defined there. The novelty of the conception involves an absence of the connections by which the mind would otherwise continue from one image to another. Other philosophical accounts may emphasize awe, pleasure, or curiosity in considering wonder. The particular insight here concerns a gap in understanding and how recognition of such a gap can be distinguished from an evaluation of the importance of what has attracted attention.",
+    "deepDive": "In his definitions of the emotions, Spinoza describes wonder as a moment when the mind encounters an image that it does not connect to its other conceptions. The mind comes to a stand because the usual connection that would carry it from one thought or image to another is absent.\n\nImagine encountering an unfamiliar construction, technical expression, or artistic form. It can hold attention because the viewer cannot immediately connect it to anything already understood. Spinoza’s definition locates the experience in the absence of connections; it does not begin by assigning a high value to the object. His subsequent explanation is why he does not include wonder among emotions in quite the same way as other states.\n\nOther philosophers understand wonder differently, emphasizing experiences of awe, pleasure, or curiosity. His particular account lets us distinguish the experience of having our attention arrested by an unfamiliar thing from a considered judgment of that thing’s importance.",
     "keywords": [
       "wonder",
       "novelty",
@@ -545,16 +545,16 @@
       "recognition",
       "understanding"
     ],
-    "bridgePrompt": "How can you tell the difference between something being remarkable and something seeming remarkable because it is unfamiliar?",
+    "bridgePrompt": "When has an unfamiliar object seemed striking before you knew much about it?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does the mind come to a stand in this definition?",
+      "question": "Why does the mind come to a stand in Spinoza’s definition of wonder?",
       "options": [
-        "The object has already been established as exceptionally valuable.",
-        "The observer has completed an adequate account of the object's causes.",
-        "The particular conception has no connection with other conceptions."
+        "The mind has already established the causes of the object",
+        "The conception has no connection with other conceptions",
+        "The object has been recognized as exceptionally valuable"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -563,12 +563,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Several cues can reinforce one feeling",
-    "insight": "Spinoza proposes that an emotion becomes stronger when a greater number of simultaneous causes arouse it. The focus is not solely the intensity of any one stimulus, but the convergence of multiple influences. This is his general philosophical proposition and does not establish a quantitative modern measure of emotion.",
-    "takeaway": "When a reaction feels especially strong, notice whether several features of the situation may be working together.",
+    "insight": "Several circumstances can contribute to the strength of a single emotional experience. Spinoza proposes that as more causes arouse a feeling together, it becomes stronger. The strength of the whole experience differs from the significance of any one contributing cause.",
+    "takeaway": "Name three different things that contributed to your enjoyment of a recent outing instead of crediting only one of them.",
     "sourceQuote": "An emotion is stronger in proportion to the number of simultaneous concurrent causes whereby it is aroused.",
     "sourceCitation": "Ethics, Part V, Proposition VIII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap05",
-    "deepDive": "Part V concerns the power of the understanding and human freedom within Spinoza's theory. The eighth proposition makes a claim about how the causes of an emotion relate to its strength. A performance might be pleasing partly because of the music, partly because of the setting, and partly because of the company of familiar people. The illustration shows how several circumstances can coincide without any one of them having to explain the entire experience. Spinoza's proposition states that more concurrent causes yield a stronger emotion, considered within his conceptual system. It would be too strong to use this as a universal empirical law: different influences can oppose one another, and the significance of particular causes varies among people and contexts. The following proposition considers how attribution to many causes also changes the way a person is affected toward each of them. Read together, the propositions invite a distinction between the strength of an overall experience and the significance of each particular condition contributing to it.",
+    "deepDive": "The eighth proposition of Part V concerns the relation between the causes of an emotion and its strength. Imagine a concert that is pleasing partly because of the music, partly because of the setting, and partly because of the company of familiar people. Different circumstances can occur together without any one of them needing to explain the entire experience.\n\nSpinoza argues in his account of emotion that more concurrent causes yield a stronger feeling. The following proposition considers how attribution to several causes can also alter our feelings toward each particular cause. Reading the propositions together suggests that the strength of an experience and the significance of any one contributing factor are separate questions.\n\nIt would be too strong to use this as a universal empirical law: influences may oppose one another, and particular causes vary in importance according to the situations and people involved. The concert example illustrates Spinoza’s proposed relationship rather than proving it.",
     "keywords": [
       "cues",
       "convergence",
@@ -576,16 +576,16 @@
       "intensity",
       "circumstances"
     ],
-    "bridgePrompt": "When might several individually modest features of an experience contribute to a particularly strong response?",
+    "bridgePrompt": "What experience might feel less intense if one of its several contributing conditions were absent?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which relation does Spinoza propose?",
+      "question": "What relation between an emotion and its causes does Spinoza propose?",
       "options": [
-        "Multiple simultaneous causes can strengthen the emotion they jointly arouse.",
-        "A feeling is strongest when its cause can be reduced to one event.",
-        "An emotion's intensity is independent of the number of causes involved."
+        "An emotion becomes stronger when its cause is just one event",
+        "Emotional strength stays the same regardless of its causes",
+        "More concurrent causes can strengthen the emotion they arouse"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -594,12 +594,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "A finished work needs its own brief",
-    "insight": "Spinoza observes that judging whether an unfamiliar work is complete requires knowing what its maker intended. A work could look incomplete according to a viewer’s expectations yet fulfill a very different plan. The distinction concerns one meaning of perfection in artifacts, not every possible criterion of artistic or functional quality.",
-    "takeaway": "Before calling a design incomplete, ask what its intended objective was.",
+    "insight": "A feature apparently missing from an unfamiliar work may never have been intended by its maker. Spinoza distinguishes judging whether the work fulfills the maker’s plan from evaluating it against a different standard that the observer happens to prefer.",
+    "takeaway": "Ask what an unfamiliar household object was designed to do before deciding that a feature is missing or unnecessary.",
     "sourceQuote": "But if a man sees a work, the like whereof he has never seen before, and if he knows not the intention of the artificer, he plainly cannot know, whether that work be perfect or imperfect.",
     "sourceCitation": "Ethics, Part IV, Preface (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap04",
-    "deepDive": "The preface to Part IV examines the origin and use of the words perfection and imperfection. An ordinary example involves a building under construction. Someone acquainted with the maker's intended design can judge whether the building has reached the state intended for it. But when an observer encounters an unfamiliar work without knowing its aim, judging its completion relative to that aim becomes difficult. The apparent absence of an expected feature may reflect a different plan rather than an unfinished task. Spinoza later complicates the distinction by considering how people form general types of things and judge particular works against their own preferred models. These judgments can diverge from the intentions of their makers. This is not a claim that creators always establish the only legitimate standard for evaluating a work. A building may be complete according to its maker and still fail an independent test of usefulness. The point is to recognize different questions: whether the intended plan is complete, whether that plan was suitable, and whether the result meets an observer's preferred standard.",
+    "deepDive": "In the preface to Part IV, Spinoza examines how words like perfection and imperfection acquire their ordinary meaning. A person familiar with the design of a building under construction can judge whether the building has reached the state intended by its maker. An observer unfamiliar with the plan cannot necessarily identify whether that intended state has been achieved.\n\nSpinoza then considers how people form their own general models of things and evaluate particular examples against them. A feature they expect to find may be absent from an unfamiliar work, but that absence might reflect the maker’s different purpose rather than an unfinished task.\n\nThis does not mean that makers always establish the only legitimate standard for assessing their work. A building may be complete according to its original design and yet fail an independent assessment of how well it serves its users. Identifying the intended plan, evaluating whether it is complete, and judging its suitability are different inquiries.",
     "keywords": [
       "design",
       "intention",
@@ -607,16 +607,16 @@
       "criteria",
       "evaluation"
     ],
-    "bridgePrompt": "How would knowing the original objective change your assessment of an unfamiliar finished object?",
+    "bridgePrompt": "When might something appear incomplete only because you assumed it had a different purpose?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Spinoza identify as important when judging completion in this example?",
+      "question": "What does Spinoza say an observer needs to assess a work’s completion?",
       "options": [
-        "The observer's preferred type of finished work.",
-        "The aim of the person who undertook the work.",
-        "The amount of material used relative to a similar object."
+        "Knowledge of the maker’s intended purpose for the work",
+        "Knowledge of the material used in similar completed works",
+        "Knowledge of the observer’s preferred model for the work"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -625,12 +625,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Good and bad depend on comparison",
-    "insight": "Spinoza argues that good and bad, as terms of evaluation, do not name qualities considered in things entirely by themselves. Instead, the judgments arise from comparing things and their effects. His later ethical definitions employ this framework; the claim does not alone establish what particular values or duties should govern people.",
-    "takeaway": "When comparing two objects, specify what outcome or relationship makes one more useful than the other.",
+    "insight": "Things are called good or bad because of comparisons we make, rather than qualities they possess in complete isolation, Spinoza argues. His ethical account of the distinction then turns on what helps or obstructs people in the pursuit of human flourishing.",
+    "takeaway": "Choose a tool for the job it needs to perform rather than assuming the one you usually prefer is always best.",
     "sourceQuote": "As for the terms good and bad, they indicate no positive quality in things regarded in themselves, but are merely modes of thinking, or notions which we form from the comparison of things one with another.",
     "sourceCitation": "Ethics, Part IV, Preface (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap04",
-    "deepDive": "Spinoza's preface to Part IV investigates how ordinary evaluative language acquires its meaning. He argues that good and bad indicate notions formed in comparing things, rather than positive qualities of things taken apart from all relationships. In the sentences that follow, the same object can have different significance for different people. His example uses music to illustrate the dependence of an evaluation on its relation to the listener. The argument prepares the definitions of the fourth part, in which good is described through what is known to be useful and bad through what obstructs the attainment of good. It is important not to substitute indifference for this approach. Spinoza continues to make ethical judgments, and his subsequent arguments use a particular account of human nature and flourishing. The philosophical controversy concerns what such judgments describe and how they are justified. A practical way of recognizing the comparison is to state explicitly the purpose, context, or criterion involved in an evaluation. Agreement on the object itself does not necessarily mean agreement on its significance.",
+    "deepDive": "The preface to Part IV examines the meaning of words used to evaluate things. Spinoza argues that good and bad express ways of thinking formed by comparison. His subsequent example is music, whose significance can differ from one listener to another. The object can remain the same even when the relation between the object and the person changes.\n\nThis argument prepares the definitions of what is good and bad that follow. He uses the notion of something known to be useful and of something that obstructs the attainment of good. His broader account of ethics gives a specific role to usefulness, human nature, and human flourishing.\n\nSpinoza’s theory should not be mistaken for indifference to how people act. The philosophical issue is what ethical judgments describe and whether their grounds are sound. When reading his claims, and making ordinary judgments ourselves, naming the purpose or circumstances of an evaluation helps clarify what is actually being compared.",
     "keywords": [
       "evaluation",
       "comparison",
@@ -638,16 +638,16 @@
       "preferences",
       "criteria"
     ],
-    "bridgePrompt": "What information would make it easier to understand why two people evaluate the same object differently?",
+    "bridgePrompt": "How might the same thing be beneficial in one circumstance and unwelcome in another?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How does Spinoza describe the terms good and bad?",
+      "question": "What do good and bad describe, according to Spinoza?",
       "options": [
-        "As permanent properties that can be examined independently of all relations.",
-        "As qualities that only apply to objects deliberately created by a person.",
-        "As notions formed from comparisons rather than isolated qualities of things."
+        "Permanent qualities existing apart from all relations",
+        "Notions formed by comparing things with one another",
+        "Qualities applying only to objects made by people"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -656,12 +656,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Approval can come from reason",
-    "insight": "Spinoza rejects a contrast in which approval must necessarily oppose rational thought. In his terminology, approval can be consistent with reason and can arise from it. The proposition does not establish that every approving feeling is well founded, and it belongs to a wider account of emotions and rational action.",
-    "takeaway": "When approving a decision, name the feature of it you find worthy of approval rather than relying on enthusiasm alone.",
+    "insight": "For Spinoza, approval can be consistent with reason and may even arise from rational understanding. The fact of having a favorable feeling about another person’s conduct, however, is not by itself evidence that the act was beneficial or that the judgment was sound.",
+    "takeaway": "Identify one concrete benefit someone’s decision produced for another person before praising it.",
     "sourceQuote": "Approval is not repugnant to reason, but can agree therewith and arise therefrom.",
     "sourceCitation": "Ethics, Part IV, Proposition LI (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap04",
-    "deepDive": "The proposition comes after a series discussing particular emotions in relation to rational life. Spinoza's technical definition of approval earlier in the work connects it with pleasure in contemplating the action of somebody else who has benefited another. He asks whether the emotion, understood in this way, must be inconsistent with reason. His answer is that it need not be: the approval can agree with rational understanding and can arise from it. The contrast is not between an entirely emotionless thinker and somebody who likes particular actions. Spinoza's own philosophy allows a person's understanding of an action to be part of the cause of a feeling about it. His proposition also does not say that the mere existence of approval establishes that somebody acted beneficially or properly. The grounds of the judgment can still be mistaken or incomplete. A reader can notice the difference between a considered response to a feature of conduct and an unexamined favorable impression. Both may be experienced as approval, but their grounds need not be the same.",
+    "deepDive": "Part IV discusses particular emotions and their relation to rational life. Earlier, Spinoza defines approval in terms of the pleasure someone experiences in contemplating a person who has benefited another. He asks whether an emotion of this kind must be inconsistent with reason. His answer is that it need not be: approval can agree with rational understanding and arise from it.\n\nHis account is not a contrast between completely emotionless thinkers and people capable of feeling positively about a choice. Rather, a person’s reasoned understanding of an action can in some cases be part of the cause of the emotion they experience in regarding it.\n\nFeeling approval does not establish that the conduct really benefited someone or that the observer has understood it correctly. A considered response to evidence about an act may feel quite similar to an unexamined favorable impression. The fact that both reactions feel like approval tells us little about their different grounds.",
     "keywords": [
       "approval",
       "reason",
@@ -669,16 +669,16 @@
       "conduct",
       "evaluation"
     ],
-    "bridgePrompt": "What could help establish whether a favorable response reflects an understanding of an action rather than a first impression?",
+    "bridgePrompt": "What might distinguish considered approval from a favorable impression?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How does Spinoza relate approval and reason?",
+      "question": "What relation between approval and reason does Spinoza allow?",
       "options": [
-        "Approval may agree with reason and may arise from it.",
-        "Approval can only arise before rational reflection begins.",
-        "Approval and reason can agree but cannot originate together."
+        "Approval and reason can agree but not arise together",
+        "Approval may agree with reason and also arise from it",
+        "Approval can only arise before reason is applied"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -687,12 +687,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "The same action can have different grounds",
-    "insight": "Spinoza argues that actions produced through passive emotion could also be determined by reason without that emotion. He gives the grounds of an action a role distinct from its visible form. This claim belongs to his account of rational conduct, rather than proving that all practical motives are readily interchangeable.",
-    "takeaway": "Choose a familiar action and ask how two different reasons for doing it could alter its meaning.",
+    "insight": "Two people may perform the same action for different reasons. In Spinoza’s account, actions that arise from passive emotions can also be undertaken through the guidance of reason. The outward form of the action need not tell us what caused it.",
+    "takeaway": "Identify a reason for keeping a small promise this week that does not depend on winning anyone’s approval.",
     "sourceQuote": "To all the actions, whereto we are determined by emotion wherein the mind is passive; we can be determined without emotion by reason.",
     "sourceCitation": "Ethics, Part IV, Proposition LIX (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap04",
-    "deepDive": "In Part IV, Spinoza contrasts actions determined by emotions in which the mind is passive with actions determined by reason. This proposition draws attention to a distinction a reader may overlook if judging only what someone does. Two people might keep an appointment, for instance, with one motivated by an unexamined desire for somebody's approval and the other acting from an understanding of the agreement and its effects. The outward action can be much the same. From Spinoza's perspective, the difference concerns the causes and the degree of understanding involved in the conduct. His claim that reason can determine the corresponding actions is a broad commitment in his system, rather than an empirical guarantee that a person can easily replace any motivation. Circumstances, competing concerns, and resources can affect which actions someone can actually undertake. The important point is that identifying the outward form of conduct does not completely identify its relation to a person's understanding. Evaluating a choice may therefore require attention to its grounds as well as its visible result.",
+    "deepDive": "Part IV of the Ethics contrasts conduct determined by emotions in which the mind is passive with conduct determined by reason. This proposition addresses the relationship between the action itself and its causes, rather than describing two entirely separate sets of actions.\n\nImagine two people keeping appointments. One keeps the appointment out of an unexamined wish to win approval, while the other acts from understanding the agreement made and the consequences of ignoring it. The outward action appears much the same. In Spinoza’s system, the causes and the degree of understanding involved in the two choices are different.\n\nHis claim that rational understanding can determine all corresponding actions is a broad commitment in his philosophy, not an empirical guarantee that a person can easily substitute one motivation for another. Available resources, circumstances, competing needs, and restrictions can all influence someone’s capacity to act. The distinction invites an inquiry into the grounds of conduct as well as what it looks like.",
     "keywords": [
       "motivation",
       "actions",
@@ -700,16 +700,16 @@
       "conduct",
       "intention"
     ],
-    "bridgePrompt": "How might knowing why someone made a decision change your interpretation of the decision itself?",
+    "bridgePrompt": "How might two people perform identical actions for different kinds of reasons?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What distinction does the proposition make?",
+      "question": "What does the proposition maintain about actions and their causes?",
       "options": [
-        "An action becomes reasonable only after its outward appearance changes.",
-        "The same action may arise from rational understanding rather than passive emotion.",
-        "Actions driven by reason must differ visibly from actions arising from emotion."
+        "The same action can arise from either reason or passive emotion",
+        "An action becomes rational only if its appearance changes",
+        "Reason determines only acts we have never undertaken before"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -717,13 +717,13 @@
     "book": "Ethics",
     "author": "Baruch Spinoza",
     "category": "Philosophy",
-    "headline": "Distance in time needn't settle importance",
-    "insight": "Spinoza asserts that when reason governs the conception of something, the mind is affected equally whether the object is future, past, or present. The proposition contrasts rational judgment with the differing force of imagined temporal circumstances. It is a statement within his model, not a claim that people never discount future events.",
-    "takeaway": "When comparing a consequence today with one later, identify its importance separately from how immediate it feels.",
+    "headline": "Distance in time needn’t settle importance",
+    "insight": "A rational conception, according to Spinoza, does not change its force simply because its object is past, present, or future. The temporal position of something is a separate matter from its importance in a considered judgment about it.",
+    "takeaway": "Give equal attention to a distant commitment and an immediate temptation before deciding what matters more to you this week.",
     "sourceQuote": "In so far as the mind conceives a thing under the dictates of reason, it is affected equally, whether the idea be of a thing future, past, or present.",
     "sourceCitation": "Ethics, Part IV, Proposition LXII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap04",
-    "deepDive": "Spinoza discusses the effects of time on the way people conceive and desire objects. In ordinary experience, something close at hand can occupy attention more strongly than an otherwise comparable prospect in a distant future. The quoted proposition specifies a different relation under the dictates of reason. The philosopher claims that a rational conception does not change its force simply because the object is represented as past, present, or future. The argument helps prepare his comparisons of present and future goods in subsequent propositions. It does not establish that every future event is as certain as a present one or that waiting for an outcome has no cost. Timing can matter in an evaluation for many reasons beyond the immediacy of an image. Nor is the proposition a measurement of actual human decisions. Its useful distinction concerns the difference between an object's temporal position and the value attributed to it in a considered judgment. A reader can ask whether a changed judgment reflects genuinely different circumstances or merely the relative vividness of a present prospect.",
+    "deepDive": "Spinoza examines the effect of time on what people conceive and want. A prospect close at hand can occupy someone’s thoughts more strongly than an otherwise comparable prospect in a distant future. The proposition describes a different relation when a thing is conceived under the dictates of reason.\n\nSpinoza claims that the strength of the rational conception does not change merely because something is represented as past, present, or future. This claim prepares for subsequent propositions that compare different goods and their relation to time. He is not supplying a measured description of the way people actually reason about events they anticipate.\n\nThe proposition does not establish that a future event is as certain as a present one or that waiting has no cost. Timing may be relevant to an evaluation for many reasons other than the vividness of a present image. Spinoza’s distinction invites us to consider whether a change of judgment rests on a genuine difference in conditions or only on relative immediacy.",
     "keywords": [
       "timing",
       "judgment",
@@ -731,14 +731,14 @@
       "comparison",
       "consequences"
     ],
-    "bridgePrompt": "How might the assessment of an outcome change when it is brought nearer in time without any other change?",
+    "bridgePrompt": "When might something feel less important merely because it is further away in time?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does the proposition claim about a rational conception?",
+      "question": "What does Spinoza claim about rationally conceiving a thing?",
       "options": [
-        "It necessarily gives a greater weight to whatever is immediately present.",
-        "It necessarily values future events more because they can still be changed.",
-        "Its effect does not differ merely because its object is past, present, or future."
+        "It gives greater importance to events still to take place",
+        "It gives greater importance to whatever is immediately present",
+        "Its effect does not change merely because its time differs"
       ],
       "answerIndex": 2
     }
@@ -749,12 +749,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Clear understanding offers more usable links",
-    "insight": "Spinoza holds that images are more readily associated with images of things understood clearly and distinctly. The point concerns the connection between comprehension and the organization of thoughts. It belongs to his philosophical account of mind; it does not establish a universal learning technique or an experimental finding about memory.",
-    "takeaway": "Connect an unfamiliar example to a concept you understand well, and see whether the relationship makes it clearer.",
+    "insight": "A new example may connect with a principle we already understand rather than remain another isolated item to remember. Spinoza argues that images are more readily associated with things that are clearly and distinctly understood than with others.",
+    "takeaway": "Connect a new household skill to a principle you already understand and see whether the connection helps you remember the steps.",
     "sourceQuote": "The mental images of things are more easily associated with the images referred to things which we clearly and distinctly understand, than with others.",
     "sourceCitation": "Ethics, Part V, Proposition XII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap05",
-    "deepDive": "In the final part of the Ethics, Spinoza develops propositions concerning the associations among mental images. Here the claim is not simply that a vivid impression stays in the mind for longer. It concerns the ease with which images of things are associated with things that are clearly and distinctly understood. A student learning a new mathematical application might recognize it more readily if a relevant general principle has already become intelligible. The application can then be related to an understood connection, rather than appearing as an unrelated example to be remembered separately. This illustrates one way to read Spinoza's distinction without treating the example as a test of his metaphysics. He uses these propositions in the wider argument for the power of the understanding over emotions and the organization of mental life. Readers need not accept every conclusion of that argument to ask whether a difficult new item can be placed in a coherent set of relations. The nature of the topic and the learner's prior knowledge will influence whether any particular association is genuinely helpful.",
+    "deepDive": "In the final part of the Ethics, Spinoza presents propositions about how mental images relate to one another. He is not simply asserting that a vivid impression stays longer in the mind. Here he argues that images are more easily associated with images referred to things we already understand clearly and distinctly.\n\nImagine someone learning a new mathematical application. Once they understand a relevant general principle, the new application can be recognized in relation to that principle instead of memorized as a separate example. The example illustrates one way to understand the difference Spinoza describes, but is not a test of his metaphysics.\n\nHe uses these propositions in his wider account of the power of the understanding over emotions and the organization of mental life. Readers need not accept all of those claims to recognize a difference between an isolated impression and one connected to a coherent body of understanding. Whether a connection is helpful depends on prior knowledge and the particular topic.",
     "keywords": [
       "understanding",
       "images",
@@ -762,16 +762,16 @@
       "concepts",
       "learning"
     ],
-    "bridgePrompt": "What might make a new example easier to understand when it is linked to a principle already known?",
+    "bridgePrompt": "What new task made more sense once you connected it to something you knew?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which images does Spinoza say are more readily associated with others?",
+      "question": "Which things are more easily associated with mental images, according to Spinoza?",
       "options": [
-        "Images related to things understood clearly and distinctly.",
-        "Images encountered without any prior concepts or associations.",
-        "Images selected solely for their unusual appearance."
+        "Things we encounter without any associations",
+        "Things we select for their unusual appearance",
+        "Things we clearly and distinctly understand"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -780,12 +780,12 @@
     "author": "Baruch Spinoza",
     "category": "Philosophy",
     "headline": "Virtue is not a later payment",
-    "insight": "Spinoza identifies blessedness with virtue itself rather than a reward that follows from it. In his view the order of explanation is reversed: the enjoyment involved in blessedness makes restraint possible. This is the conclusion of his distinctive philosophical account of rational life and not a universal religious doctrine.",
-    "takeaway": "Compare accounts that treat flourishing as a reward for conduct with accounts that find it in the conduct itself.",
+    "insight": "Blessedness is not a later payment for doing virtuous things, in Spinoza’s account. He identifies it with virtue itself and reverses the order someone might expect: enjoying that fulfillment enables the control of desires, rather than being the reward for it.",
+    "takeaway": "Choose one worthwhile activity you find satisfying in itself and give it some time without expecting a separate reward.",
     "sourceQuote": "Blessedness is not the reward of virtue, but virtue itself; neither do we rejoice therein, because we control our lusts, but, contrariwise, because we rejoice therein, we are able to control our lusts.",
     "sourceCitation": "Ethics, Part V, Proposition XLII (1883; R. H. M. Elwes; Project Gutenberg #3800)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/3800/pg3800-images.html#chap05",
-    "deepDive": "The final proposition of the Ethics brings together themes introduced through the earlier five parts. Throughout the work, Spinoza has connected virtue, human power and understanding, and in Part V he develops what he calls blessedness in relation to intellectual love and the highest kind of knowledge. The quoted passage rejects an interpretation in which someone first undertakes restraint and subsequently receives blessedness as separate recompense. The relation he proposes runs differently: blessedness is virtue itself, and the enjoyment involved in it is what allows control of desires. This conclusion depends on Spinoza's earlier technical definitions and on his particular metaphysical understanding of the mind. It cannot be reduced to a general instruction that happiness automatically follows any conduct considered admirable by others. Other ethical systems assign a different role to discipline, merit, future reward or spiritual devotion. The final proposition offers a clearly specified contrast for comparing them: is fulfillment external to the activity being valued, or is it understood as inseparable from what that activity consists in?",
+    "deepDive": "The final proposition brings together themes that Spinoza has developed through the previous parts of the Ethics. He connects virtue with human power and understanding, and in Part V he relates blessedness to intellectual love and the highest kind of knowledge. The closing proposition rejects the idea that a person first exercises restraint and then earns blessedness as separate recompense.\n\nHe says instead that blessedness is virtue itself, and that enjoying it is what enables the control of desires. This conclusion depends on the meanings he has given to virtue and knowledge throughout the work, rather than a general instruction that doing anything others admire will automatically produce happiness.\n\nOther ethical and religious traditions understand discipline, merit, future reward, and spiritual devotion in different ways. The final proposition sets out a specific contrast for comparing them: is fulfillment external to the activity valued, or is it part of what that activity consists in?",
     "keywords": [
       "virtue",
       "blessedness",
@@ -793,16 +793,16 @@
       "ethics",
       "fulfillment"
     ],
-    "bridgePrompt": "How does an account of good conduct change if fulfillment is part of that conduct rather than something awarded afterward?",
+    "bridgePrompt": "What kind of fulfillment could be part of an activity rather than a prize for doing it?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What relation between blessedness and virtue does Spinoza propose?",
+      "question": "How does Spinoza relate blessedness to virtue?",
       "options": [
-        "Blessedness is a benefit earned by first mastering one's desires.",
-        "Blessedness is virtue itself, not a separate subsequent reward.",
-        "Blessedness and virtue have different causes that depend on each other afterward."
+        "Blessedness is virtue itself, rather than a separate reward",
+        "Blessedness and virtue are obtained independently of each other",
+        "Blessedness is a later reward earned by controlling desires"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   }
 ]
