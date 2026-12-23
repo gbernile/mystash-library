@@ -2,6 +2,7 @@
 """Translating a book's ideas, in two steps.
 
   work.py prepare <lang> <book>   cuts decks/<book>.json into small files to translate, in /tmp/i18n/<lang>/<book>/
+  work.py unpack  <lang> <book>   for a review: the same small files, with the existing translation beside them
   work.py finish  <lang> <book>   joins the translated files, checks them, and writes decks/<lang>/<book>.json
 
 A translated file holds only the words a visitor reads, by idea id. Everything else (links, the right answer,
@@ -57,6 +58,18 @@ def prepare(lang, book):
                 for c in cards[i:i + PER_FILE]]
         (out / f'en-{n}.json').write_text(json.dumps(part, ensure_ascii=False, indent=1))
     print(f'{out}: en-0.json (title and author) and en-1.json to en-{n}.json, {len(cards)} ideas. Write {lang}-0.json to {lang}-{n}.json beside them.')
+
+
+def unpack(lang, book):
+    """For a reviewer: the English and the translation side by side again, from the file already in decks/<lang>/."""
+    prepare(lang, book)
+    done = json.loads((ROOT / 'decks' / lang / f'{book}.json').read_text())
+    out, cards = WORK / lang / book, deck(book)
+    (out / f'{lang}-0.json').write_text(json.dumps({'title': done['title'], 'author': done['author']}, ensure_ascii=False, indent=1))
+    for n, i in enumerate(range(0, len(cards), PER_FILE), 1):
+        part = [{'id': c['id'], **done['cards'][c['id']]} for c in cards[i:i + PER_FILE]]
+        (out / f'{lang}-{n}.json').write_text(json.dumps(part, ensure_ascii=False, indent=1))
+    print(f'The translation is unpacked beside the English, as {lang}-0.json to {lang}-{n}.json.')
 
 
 def tidy(text):
@@ -145,4 +158,4 @@ def finish(lang, book):
 
 
 if __name__ == '__main__':
-    {'prepare': prepare, 'finish': finish}[sys.argv[1]](sys.argv[2], sys.argv[3])
+    {'prepare': prepare, 'finish': finish, 'unpack': unpack}[sys.argv[1]](sys.argv[2], sys.argv[3])
