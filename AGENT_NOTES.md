@@ -40,6 +40,10 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-23] [CLAUDE] — "Novels and stories" split in two shelves`
+
+- **"Novels":** 20 books. **"Short stories":** 7 books, with *A Christmas Carol* and *Jekyll and Hyde* among them. In January, *Crime and Punishment* and *The Time Machine* go to "Novels".
+
 ### `[2026-12-23] [CLAUDE] — Style rewrite finished: every deck is in the house style`
 
 - **Accepted:** the last 30 decks from `[GPT]` (807 cards). Ids, quotations, links and keywords are unchanged, and every question was read with its marked answer.
