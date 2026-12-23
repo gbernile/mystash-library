@@ -3,7 +3,7 @@ import bundledArt from './bundled/art.json';
 import bundledCatalog from './bundled/catalog.json';
 import bundledContributions from './bundled/contributions.json';
 import bundledTalks from './bundled/talks.json';
-import { visitorIdeasIn, type VisitorIdea } from './contributions';
+import { contributionsIn, type VisitorIdea, type VisitorStory } from './contributions';
 import { builtInDeck, builtInPainting } from './builtIn';
 import { readCached, writeCached } from './deviceCache';
 import { isVersion } from './isVersion';
@@ -12,13 +12,13 @@ import { debatesIn, talksIn, type Debate, type Talk } from './talks';
 import { typeset } from './typography';
 import type { ArtManifest, Book, Card, Catalog } from './types';
 
-export type Shelf = { catalog: Catalog; art: ArtManifest; talks: Map<string, Talk>; debates: Debate[]; visitorIdeas: VisitorIdea[] };
+export type Shelf = { catalog: Catalog; art: ArtManifest; talks: Map<string, Talk>; debates: Debate[]; visitorIdeas: VisitorIdea[]; visitorStories: VisitorStory[] };
 
 export const bundledShelf: Shelf = {
   catalog: bundledCatalog as Catalog,
   art: bundledArt as unknown as ArtManifest,
   ...hallIn(bundledTalks),
-  visitorIdeas: visitorIdeasIn(bundledContributions),
+  ...contributionsIn(bundledContributions),
 };
 
 const builtInVersions = new Map(bundledShelf.catalog.books.map((b) => [b.id, b.deckVersion]));
@@ -52,7 +52,7 @@ function parseHall(text: string | null) {
 /** Null when the list is missing or damaged. An empty one is fine: ideas can be taken down. */
 function parseWall(text: string | null) {
   try {
-    return text ? visitorIdeasIn(JSON.parse(text)) : null;
+    return text ? contributionsIn(JSON.parse(text)) : null;
   } catch {
     return null;
   }
@@ -63,7 +63,7 @@ function parseShelf(catalogText: string | null, artText: string | null, talksTex
     if (!catalogText || !artText) return null;
     const catalog = JSON.parse(catalogText) as Catalog;
     const art = JSON.parse(artText) as ArtManifest;
-    return isCatalog(catalog) && art.works ? { catalog, art, ...parseHall(talksText), visitorIdeas: parseWall(wallText) ?? bundledShelf.visitorIdeas } : null;
+    return isCatalog(catalog) && art.works ? { catalog, art, ...parseHall(talksText), ...(parseWall(wallText) ?? contributionsIn(bundledContributions)) } : null;
   } catch {
     return null;
   }

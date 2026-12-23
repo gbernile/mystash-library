@@ -44,7 +44,7 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
         <LinearGradient colors={['rgba(8,5,4,0)', 'rgba(8,5,4,0.86)', colors.night]} locations={[0, 0.2, 0.7]} style={[styles.words, { paddingBottom: insets.bottom + 24 }]}>
           {story && card && (
             <>
-              <Small>From {story.source} · matched automatically</Small>
+              <Small>From {story.source} · {story.by ? `brought by ${story.by}, museum contributor` : 'matched automatically'}</Small>
               <Title style={styles.title}>{story.title}</Title>
               <View style={styles.why}>
                 <Body delta={-0.5}>{card.bridgePrompt}</Body>
@@ -72,16 +72,22 @@ export function WindowScreen({ route }: StaticScreenProps<Routes['Window']>) {
               )}
             </>
           )}
-          {ready && view?.state === 'dark' && features.guide && card && book && (
+          {ready && view?.state === 'dark' && card && book && (
             <>
               <Title style={styles.title}>Nothing here today</Title>
-              <Body delta={-0.5}>No story we follow truly fits this idea. If your AI app can search the web, it can look further.</Body>
+              <Body delta={-0.5}>No story we follow truly fits this idea.{features.guide ? ' If your AI app can search the web, it can look further.' : ''}</Body>
               <View style={styles.why}>
                 <Body delta={-0.5} style={{ color: colors.amber }}>
                   {card.headline}
                 </Body>
-                <AskGuide card={card} book={book} atWindow />
+                {features.guide && <AskGuide card={card} book={book} atWindow />}
               </View>
+              {features.contributors && (
+                <View style={styles.why}>
+                  <Body delta={-0.5}>Know a story that fits?</Body>
+                  <Go label="Offer it to the museum" onPress={() => nav.navigate('OfferStory', { id: card.id })} />
+                </View>
+              )}
             </>
           )}
           <Go label="Back to the idea" onPress={() => (nav.canGoBack() ? nav.goBack() : back())} />

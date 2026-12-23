@@ -9,7 +9,9 @@ const PLAIN = {
   hall: 'Hall',
   debates: 'Debates',
   wall: 'Wall',
+  'my-content': 'MyContent',
   contribute: 'Contribute',
+  'bring-classic': 'Classic',
   collection: 'Collection',
   reception: 'Reception',
   topics: 'Topics',
@@ -53,6 +55,8 @@ export function hashFor(place: { name: string; params?: unknown }): string {
       return `debate-${p.id}`;
     case 'VisitorIdea':
       return `${p.id}`;
+    case 'OfferStory':
+      return p.id ? `offer-${p.id}` : 'offer';
     case 'Window':
       return `window-${p.id}`;
     default:
@@ -63,6 +67,7 @@ export function hashFor(place: { name: string; params?: unknown }): string {
 export function placeFor(hash: string, rooms: string[]): Place {
   const text = hash.replace(/^#/, '');
   if (text in PLAIN) return { name: PLAIN[text as keyof typeof PLAIN], params: undefined };
+  if (text === 'offer') return { name: 'OfferStory', params: {} };
   const cut = text.indexOf('-');
   const kind = text.slice(0, cut);
   const rest = text.slice(cut + 1);
@@ -83,6 +88,7 @@ export function placeFor(hash: string, rooms: string[]): Place {
   if (kind === 'passage') return { name: 'Read', params: { bookId: rest.replace(/-\d+$/, ''), card: rest } };
   if (kind === 'contents') return { name: 'Contents', params: { bookId: rest } };
   if (kind === 'edition') return { name: 'Edition', params: { bookId: rest } };
+  if (kind === 'offer') return { name: 'OfferStory', params: { id: rest } };
   if (kind === 'window') return { name: 'Window', params: { id: rest } };
   return { name: 'Entrance', params: undefined };
 }

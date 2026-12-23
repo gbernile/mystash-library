@@ -1,5 +1,5 @@
-// Ideas sent by visitors who want to become museum contributors. Like testers' notes, they wait in private storage on Cloudflare.
-// Only the ideas the museum chooses are copied to contributions.json, which everyone can read.
+// What visitors offer the museum: a classic idea, or a news story for a dark window. Like testers' notes, it waits in private storage on Cloudflare.
+// Only what the museum chooses are copied to contributions.json, which everyone can read.
 import { answer, clientOf, hasKey, isOwnPage, readBody, words } from './private.mjs';
 
 export const ROOMS = ['Philosophy', 'Strategy', 'Psychology', 'Economics', 'Literature', 'History', 'Science'];
@@ -8,18 +8,23 @@ export const MOST_PER_DAY = { sender: 5, all: 300 };
 const LARGEST = 20_000;
 const isCode = (x) => typeof x === 'string' && /^[a-z0-9]{16,40}$/.test(x);
 
-/** Only the fields the page says it sends, at sensible lengths. Null when it can't be hung as it is. */
+/** A classic idea: every field the page asks for, and the most it may hold. All are needed. */
+const CLASSIC = {
+  headline: 90, insight: 900, author: 90, died: 40, work: 160, edition: 200, year: 40, quote: 1200, place: 160, link: 500,
+  today: 1800, takeaway: 300, question: 200, right: 200, wrong1: 200, wrong2: 200, room: 20, name: 60,
+};
+/** A news story for one idea, by the idea's id. */
+const STORY = { card: 100, link: 500, why: 300, name: 60 };
+
+/** Only the fields the page says it sends, at sensible lengths. Null when something is missing. */
 export function cleanIdea(body) {
-  const idea = {
-    headline: words(body?.headline, 90),
-    insight: words(body?.insight, 900),
-    takeaway: words(body?.takeaway, 300),
-    room: ROOMS.includes(body?.room) ? body.room : '',
-    spark: words(body?.spark, 120),
-    name: words(body?.name, 60),
-  };
-  const whole = idea.headline && idea.insight && idea.room && idea.name && body?.agreed === true;
-  return whole && isCode(body.ref) && isCode(body.key) ? { ref: body.ref, key: body.key, idea } : null;
+  const fields = { classic: CLASSIC, story: STORY }[body?.kind];
+  if (!fields || body.agreed !== true || !isCode(body.ref) || !isCode(body.key)) return null;
+  const idea = { kind: body.kind };
+  for (const [field, longest] of Object.entries(fields)) idea[field] = words(body[field], longest);
+  if (Object.values(idea).some((text) => !text) || !/^https:\/\//i.test(idea.link)) return null;
+  if (idea.kind === 'classic' ? !ROOMS.includes(idea.room) : !/^[a-z0-9-]+-\d+$/.test(idea.card)) return null;
+  return { ref: body.ref, key: body.key, idea };
 }
 
 /** `box` keeps the ideas: addIdea(sent, now, most, sender), withdraw(ref, key), listIdeas(after), hang(n), removeIdeas(numbers). */

@@ -248,7 +248,7 @@ function WindowPane({ card }: { card: Card }) {
   if (view.state === 'off' || !ready) return null;
   const open = view.state === 'open';
   // A dark window still leads somewhere: the reader's own AI can look further
-  const leads = open || features.guide;
+  const leads = open || features.guide || features.contributors;
   return (
     <Pressable accessibilityRole={leads ? 'button' : undefined} disabled={!leads} onPress={() => nav.navigate('Window', { id: card.id })} style={styles.pane}>
       <View>
@@ -260,7 +260,7 @@ function WindowPane({ card }: { card: Card }) {
         <Small>
           {open ? 'Something in the news fits this idea.' : 'Nothing in the news fits this idea, so the window stays dark.'}
         </Small>
-        {!open && leads && <Small style={{ color: colors.amber }}>Ask your AI to look further</Small>}
+        {!open && leads && <Small style={{ color: colors.amber }}>{features.guide ? 'Ask your AI to look further' : ''}{features.guide && features.contributors ? ', or offer a story' : features.contributors ? 'Offer a story' : ''}</Small>}
       </View>
     </Pressable>
   );

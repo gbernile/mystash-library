@@ -2,6 +2,7 @@ import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, 
 import { AppState } from 'react-native';
 
 import { useLibrary } from '../content/LibraryProvider';
+import { withStories } from '../content/contributions';
 import type { Card } from '../content/types';
 import { isSensitive, storiesFor } from '../matcher/match';
 import { useProgress } from '../progress/ProgressProvider';
@@ -23,7 +24,7 @@ type Stories = {
 const StoriesContext = createContext<Stories | null>(null);
 
 export function StoriesProvider({ children }: { children: ReactNode }) {
-  const { features, catalog } = useLibrary();
+  const { features, catalog, visitorStories } = useLibrary();
   const { settings } = useProgress();
   const [news, setNews] = useState<News | null>(null);
   const [visit, setVisit] = useState(0);
@@ -36,21 +37,24 @@ export function StoriesProvider({ children }: { children: ReactNode }) {
     return () => listener.remove();
   }, []);
 
-  // As text, so that a refreshed catalogue with the same list changes nothing
+  // As text, so that a refreshed catalogue with the same lists changes nothing
   const never = JSON.stringify(catalog.neverMatch ?? []);
+  const offered = JSON.stringify(visitorStories);
   useEffect(() => {
     // With the window off, the news is never fetched
     if (!on) return;
     let current = true;
-    loading.current = loadNews().then(
-      (all) => ({ ...all, stories: all.stories.filter((story) => !isSensitive(story, JSON.parse(never))) }),
-      () => NO_NEWS,
-    );
+    loading.current = loadNews()
+      .then(
+        (all) => ({ ...all, stories: all.stories.filter((story) => !isSensitive(story, JSON.parse(never))) }),
+        () => NO_NEWS,
+      )
+      .then((all) => withStories(all, JSON.parse(offered)));
     loading.current.then((found) => current && setNews(found));
     return () => {
       current = false;
     };
-  }, [on, never, visit]);
+  }, [on, never, offered, visit]);
 
   const windowFor = useCallback(
     (card: Card): WindowView => {

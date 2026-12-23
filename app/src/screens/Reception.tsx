@@ -97,7 +97,7 @@ export function ReceptionScreen() {
 
   const lines = [
     features.guide && { label: 'AI guide', hint: 'AI guide: ask a question', open: () => nav.navigate('Guide') },
-    features.match && { label: 'Match my content', hint: 'Match my content: find ideas that fit your own text', open: () => nav.navigate('Match') },
+    (features.match || features.contributors) && { label: 'My content', hint: 'My content: analyze a text of your own, or contribute to the museum', open: () => nav.navigate('MyContent') },
   ].filter((line) => !!line);
 
   const lift = Math.max(0, Math.min(CEILING * width, DESK_FOOT * width - height));

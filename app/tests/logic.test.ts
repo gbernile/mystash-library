@@ -16,8 +16,8 @@ import type { Book, Card, Catalog } from '../src/content/types.ts';
 import { AI_APPS, deskMessageFor, deskNewsOpener, linkInto, messageFor, MUSEUM_NEWS_OPENER, NEWS_OPENER, openersFor } from '../src/guide/question.ts';
 import { answerContribute, cleanIdea, ROOMS } from '../hosting/contribute.mjs';
 import { answerNotes, cleanNotes } from '../hosting/notes.mjs';
-import { visitorIdeasIn } from '../src/content/contributions.ts';
-import { BLANK, LONGEST, missing, newCodes } from '../src/contribute/draft.ts';
+import { contributionsIn, withStories } from '../src/content/contributions.ts';
+import { BLANK, classicMessage, LONGEST, missing, missingOffer, newCodes, readAnswer, ROOM_NAMES, samePassage, type Classic } from '../src/contribute/draft.ts';
 import { asText, deliver, screenName, withSpeech, type Note } from '../src/notes/outbox.ts';
 import { hashFor, placeFor } from '../src/navigation/hash.ts';
 import { curly } from '../src/content/typography.ts';
@@ -517,29 +517,65 @@ test('every idea was read again after its words last changed', () => {
   }
 });
 
-test('an idea is whole before it is sent, and the letter box keeps only what was promised', async () => {
-  const draft = { ...BLANK, headline: 'Ask before you help', insight: 'x'.repeat(80), room: 'Psychology', name: 'Ann' };
-  assert.equal(missing(draft, true), null);
-  assert.ok(missing(draft, false));
-  for (const field of ['headline', 'insight', 'room', 'name'] as const) assert.ok(missing({ ...draft, [field]: '' }, true), field);
+const WHOLE: Classic = {
+  headline: 'Friendship needs no reason', insight: 'x'.repeat(80), author: 'Michel de Montaigne', died: '1592', work: 'Essays', edition: 'Translated by Charles Cotton (died 1687)', year: '1877',
+  quote: 'Because it was he, because it was I.', place: 'Book 1, chapter 27', link: 'https://www.gutenberg.org/files/3600/3600-h/3600-h.htm', today: 'y'.repeat(80), takeaway: 'Call an old friend.',
+  question: 'Why were they friends?', right: 'For no reason but each other', wrong1: 'For money', wrong2: 'For fame', room: 'Philosophy', name: 'Ann',
+};
+
+test('a classic idea is whole and free to use before it is sent, and the letter box keeps only what was promised', () => {
+  assert.equal(missing(WHOLE, true), null);
+  assert.ok(missing(WHOLE, false));
+  for (const field of Object.keys(BLANK) as (keyof Classic)[]) assert.ok(missing({ ...WHOLE, [field]: '' }, true), field);
+  for (const wrong of [{ died: '1946' }, { died: 'still alive' }, { year: '1931' }, { year: '1877, reprinted 1999' }, { link: 'http://a.org/b' }, { link: 'page 7' }]) assert.ok(missing({ ...WHOLE, ...wrong }, true), JSON.stringify(wrong));
+  for (const fine of [{ died: '1945' }, { died: 'about 135' }, { died: '43 BC' }, { year: '1930' }]) assert.equal(missing({ ...WHOLE, ...fine }, true), null, JSON.stringify(fine));
 
   const codes = newCodes();
   assert.notEqual(codes.ref, codes.key);
-  const body = { ...draft, ...codes, agreed: true, email: 'ann@example.org' };
+  const body = { kind: 'classic', ...WHOLE, ...codes, agreed: true, email: 'ann@example.org' };
   const kept = cleanIdea(body)!;
-  assert.deepEqual(Object.keys(kept.idea).sort(), Object.keys(BLANK).sort());
-  assert.ok(!JSON.stringify(kept).includes('example.org'));
-  assert.equal(cleanIdea({ ...body, insight: 'x'.repeat(5000) })!.idea.insight.length, LONGEST.insight);
-  for (const wrong of [{ agreed: false }, { agreed: 'true' }, { name: '' }, { room: 'Kitchen' }, { ref: 'short' }, { key: undefined }]) assert.equal(cleanIdea({ ...body, ...wrong }), null, JSON.stringify(wrong));
+  assert.deepEqual(kept.idea, { kind: 'classic', ...WHOLE });
+  for (const field of Object.keys(LONGEST) as (keyof Classic)[]) {
+    if (field !== 'room' && field !== 'link') assert.equal((cleanIdea({ ...body, [field]: 'x'.repeat(5000) })!.idea as unknown as Classic)[field].length, LONGEST[field], field);
+  }
+  for (const wrong of [{ agreed: false }, { agreed: 'true' }, { name: '' }, { room: 'Kitchen' }, { ref: 'short' }, { key: undefined }, { kind: 'original' }, { kind: 'constructor' }, { link: 'javascript:alert(1)' }]) assert.equal(cleanIdea({ ...body, ...wrong }), null, JSON.stringify(wrong));
   for (const nonsense of [null, undefined, 3, []]) assert.equal(cleanIdea(nonsense), null);
   assert.deepEqual([...new Set(catalog.books.map((b: { category: string }) => b.category))].sort(), [...ROOMS].sort());
+  assert.deepEqual(ROOM_NAMES, ROOMS);
+});
+
+test('a story is offered for one idea, with a link and a reason', () => {
+  const offer = { card: 'walden-004', link: 'https://www.bbc.com/news/1', why: 'Both are about seeing through other eyes.', name: 'Ann' };
+  assert.equal(missingOffer(offer, true), null);
+  for (const wrong of [{ card: '' }, { link: 'bbc.com' }, { why: 'fits' }, { name: ' ' }]) assert.ok(missingOffer({ ...offer, ...wrong }, true));
+  const body = { kind: 'story', ...offer, ...newCodes(), agreed: true };
+  assert.deepEqual(cleanIdea(body)!.idea, { kind: 'story', ...offer });
+  assert.equal(cleanIdea({ ...body, card: '../x' }), null);
+});
+
+test('the AI’s answer fills the card, however the app dresses it up', () => {
+  const asked = classicMessage('Montaigne on friendship', true, 'https://museum.test');
+  assert.ok(asked.includes('Montaigne on friendship') && asked.includes('search the museum') && !classicMessage('x', false).includes('search the museum'));
+  const read = readAnswer(
+    ['Here is your card:', '**HEADLINE:** Friendship needs no reason', '- **IDEA**: One line.', 'Author died: 1592', 'AUTHOR: Michel de Montaigne', 'QUOTATION: “Because it was he, because it was I.”', 'LINK: [Gutenberg](https://www.gutenberg.org/files/3600)', 'WHY IT MATTERS TODAY: First.', '', 'Second: still the same part.', 'ROOM: Philosophy.', 'WRONG ANSWER 2: For fame'].join('\r\n'),
+  );
+  assert.deepEqual(read, { headline: 'Friendship needs no reason', insight: 'One line.', died: '1592', author: 'Michel de Montaigne', quote: 'Because it was he, because it was I.', link: 'https://www.gutenberg.org/files/3600', today: 'First.\n\nSecond: still the same part.', room: 'Philosophy', wrong2: 'For fame' });
+  assert.deepEqual(readAnswer('I couldn’t open that page.'), {});
+});
+
+test('a passage that already hangs in the museum is recognized', () => {
+  const deck = JSON.parse(readFileSync(new URL('../../decks/walden.json', import.meta.url), 'utf8')) as Card[];
+  const known = deck[3]!;
+  assert.equal(samePassage(known.sourceQuote.toUpperCase().replace(/[.,?]/g, ' '), deck)?.id, known.id);
+  assert.equal(samePassage(known.sourceQuote.split(' ').slice(3, 24).join(' '), deck)?.id, known.id);
+  assert.equal(samePassage(WHOLE.quote, deck), undefined);
 });
 
 test('ideas come only from the museum’s page, and only the key or their own code opens them', async () => {
   let taken: unknown[] = [];
   const box = { addIdea: () => true, withdraw: (...codes: unknown[]) => void (taken = codes), listIdeas: () => ['secret'], hang: () => 1, removeIdeas: () => 1 };
   const codes = newCodes();
-  const body = JSON.stringify({ headline: 'A', insight: 'B', room: 'History', name: 'C', agreed: true, ...codes });
+  const body = JSON.stringify({ kind: 'classic', ...WHOLE, agreed: true, ...codes });
   const ask = async (init?: RequestInit, query = '') => (await answerContribute(new Request(`https://museum.test/contribute${query}`, init), box)).status;
   const headers = { origin: 'https://museum.test' };
   assert.equal(await ask({ method: 'POST', body, headers }), 200);
@@ -556,9 +592,17 @@ test('ideas come only from the museum’s page, and only the key or their own co
   }
 });
 
-test('the visitors’ wall shows whole ideas only, the newest first', () => {
-  const idea = { id: 'visitor-001', ref: 'a', headline: 'H', insight: 'I', room: 'History', name: 'N' };
-  assert.deepEqual(visitorIdeasIn({ ideas: [idea, { ...idea, id: 'visitor-002' }, { ...idea, id: '../x' }, { ...idea, name: '' }, null] }).map(({ id }) => id), ['visitor-002', 'visitor-001']);
-  for (const damaged of [null, {}, { ideas: 3 }]) assert.deepEqual(visitorIdeasIn(damaged), []);
-  for (const hash of ['wall', 'contribute', 'visitor-001', 'visitors']) assert.equal(hashFor(placeFor(hash, [])), hash);
+test('the visitors’ wall shows whole ideas only, the newest first, and a visitor’s story opens its window', () => {
+  const idea = { id: 'visitor-001', ref: 'a', headline: 'H', insight: 'I', takeaway: 'T', author: 'A', work: 'W', quote: 'Q', citation: 'C', link: 'https://a.org', today: 'D', room: 'History', name: 'N' };
+  const story = { ref: 'b', card: 'walden-004', title: 'T', source: 'S', url: 'https://a.org/s', day: '2026-12-20', name: 'Ann' };
+  const { visitorIdeas, visitorStories } = contributionsIn({ ideas: [idea, { ...idea, id: 'visitor-002' }, { ...idea, id: '../x' }, { ...idea, name: '' }, null], stories: [story, { ...story, url: 'javascript:1' }, null] });
+  assert.deepEqual(visitorIdeas.map(({ id }) => id), ['visitor-002', 'visitor-001']);
+  assert.deepEqual(visitorStories, [story]);
+  for (const damaged of [null, {}, { ideas: 3, stories: 3 }]) assert.deepEqual(contributionsIn(damaged), { visitorIdeas: [], visitorStories: [] });
+
+  const news = { stories: [{ id: 'x', title: 'X', source: 'S', url: 'https://a.org/x' }], matches: { 'walden-004': ['x'] } };
+  const card = { id: 'walden-004', echoEnabled: true };
+  assert.deepEqual(storiesFor(card, withStories(news, visitorStories, Date.parse('2026-12-23'))).map(({ id, by }) => [id, by]), [['b', 'Ann'], ['x', undefined]]);
+  assert.deepEqual(withStories(news, visitorStories, Date.parse('2027-03-01')), news);
+  for (const hash of ['wall', 'my-content', 'contribute', 'bring-classic', 'offer', 'offer-walden-004', 'visitor-001', 'visitors']) assert.equal(hashFor(placeFor(hash, [])), hash);
 });

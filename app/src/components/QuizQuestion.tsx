@@ -7,7 +7,7 @@ import { useProgress } from '../progress/ProgressProvider';
 import { colors } from '../theme';
 import { Body } from './ui';
 
-export function QuizQuestion({ card }: { card: Card }) {
+export function QuizQuestion({ card }: { card: Pick<Card, 'id' | 'quiz'> }) {
   const { answerQuiz, quizzes } = useProgress();
   const [picked, setPicked] = useState<number | null>(null);
   const { quiz } = card;

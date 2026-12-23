@@ -3,39 +3,44 @@ import { useEffect, useRef, useState } from 'react';
 import { Platform } from 'react-native';
 
 import { today } from '../progress/days';
-import { BLANK, newCodes, sendIdea, takeBack, type Draft, type Sent } from './draft';
+import { BLANK, newCodes, NO_OFFER, sendIdea, sendOffer, takeBack, type Classic, type Offer, type Sent } from './draft';
 
 const KEY = 'mystash.contributions.v1';
 /** Phones follow once the app itself is built; its requests come from no web page, and the letter box takes only those. */
 const LETTER_BOX = Platform.OS === 'web' ? '/contribute' : undefined;
 export const canContribute = !!LETTER_BOX;
 
-type Saved = { draft: Draft; codes: { ref: string; key: string }; sent: Sent[] };
+type Codes = { ref: string; key: string };
+type Saved = { idea: Classic; offer: Offer; codes: { idea: Codes; offer: Codes }; sent: Sent[] };
+const nothing = (): Saved => ({ idea: BLANK, offer: NO_OFFER, codes: { idea: newCodes(), offer: newCodes() }, sent: [] });
 
-/** The idea being written and those already sent, kept on this device. */
+/** What is being written for the museum and what was already sent, kept on this device. */
 export function useContributions() {
-  const [draft, setDraft] = useState(BLANK);
-  const [sent, setSent] = useState<Sent[]>([]);
-  // The codes belong to the draft, so an idea sent twice after a lost answer arrives once
+  const [shown, setShown] = useState(nothing);
+  // The codes belong to the draft, so one sent twice after a lost answer arrives once
   const now = useRef<Saved | null>(null);
   const keep = (next: Partial<Saved>) => {
-    const all = { ...(now.current ?? { draft: BLANK, codes: newCodes(), sent: [] }), ...next };
+    const all = { ...(now.current ?? shown), ...next };
     now.current = all;
-    setDraft(all.draft);
-    setSent(all.sent);
+    setShown(all);
     AsyncStorage.setItem(KEY, JSON.stringify(all)).catch(() => {});
   };
 
   useEffect(() => {
     let current = true;
     AsyncStorage.getItem(KEY)
-      .then((saved) => {
+      .then((text) => {
         // Words typed in the meantime win
-        if (!current || !saved || now.current) return;
-        const { draft: words, codes, sent: before } = JSON.parse(saved) as Saved;
-        now.current = { draft: { ...BLANK, ...words }, codes: codes ?? newCodes(), sent: before ?? [] };
-        setDraft(now.current.draft);
-        setSent(now.current.sent);
+        if (!current || !text || now.current) return;
+        const saved = JSON.parse(text) as Partial<Saved>;
+        const fresh = nothing();
+        now.current = {
+          idea: { ...BLANK, ...saved.idea },
+          offer: { ...NO_OFFER, ...saved.offer },
+          codes: saved.codes?.idea && saved.codes.offer ? saved.codes : fresh.codes,
+          sent: saved.sent ?? [],
+        };
+        setShown(now.current);
       })
       .catch(() => {});
     return () => {
@@ -43,20 +48,30 @@ export function useContributions() {
     };
   }, []);
 
+  const { idea, offer, sent } = shown;
+  const remember = (codes: Codes, headline: string) => [{ ...codes, headline, day: today() }, ...(now.current?.sent ?? sent)];
   return {
-    draft,
+    idea,
+    offer,
     sent,
-    write: (change: Partial<Draft>) => keep({ draft: { ...draft, ...change } }),
+    write: (change: Partial<Classic>) => keep({ idea: { ...(now.current ?? shown).idea, ...change } }),
+    writeOffer: (change: Partial<Offer>) => keep({ offer: { ...(now.current ?? shown).offer, ...change } }),
+    // The name stays for the next one
     send: async () => {
-      const { codes, sent: before } = now.current!;
-      const answer = await sendIdea(LETTER_BOX!, draft, codes);
-      // The name stays for the next idea
-      if (answer === 'arrived') keep({ draft: { ...BLANK, name: draft.name }, codes: newCodes(), sent: [{ ...codes, headline: draft.headline.trim(), day: today() }, ...before] });
+      const { codes } = now.current ?? shown;
+      const answer = await sendIdea(LETTER_BOX!, idea, codes.idea);
+      if (answer === 'arrived') keep({ idea: { ...BLANK, name: idea.name }, codes: { ...codes, idea: newCodes() }, sent: remember(codes.idea, idea.headline.trim()) });
       return answer;
     },
-    withdraw: async (idea: Sent) => {
-      const answer = await takeBack(LETTER_BOX!, idea);
-      if (answer === 'arrived') keep({ sent: now.current!.sent.filter(({ ref }) => ref !== idea.ref) });
+    sendOffer: async (card: { id: string; headline: string }) => {
+      const { codes } = now.current ?? shown;
+      const answer = await sendOffer(LETTER_BOX!, { ...offer, card: card.id }, codes.offer);
+      if (answer === 'arrived') keep({ offer: { ...NO_OFFER, name: offer.name }, codes: { ...codes, offer: newCodes() }, sent: remember(codes.offer, `A story for “${card.headline}”`) });
+      return answer;
+    },
+    withdraw: async (gone: Sent) => {
+      const answer = await takeBack(LETTER_BOX!, gone);
+      if (answer === 'arrived') keep({ sent: (now.current ?? shown).sent.filter(({ ref }) => ref !== gone.ref) });
       return answer;
     },
   };

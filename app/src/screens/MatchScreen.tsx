@@ -39,7 +39,7 @@ function MatchRow({ match: { card, book, passage } }: { match: Match }) {
   );
 }
 
-/** Match my content: the visitor's own text or an article's link goes in, and the closest ideas in the museum come out. */
+/** Analyze my content: the visitor's own text or an article's link goes in, and the closest ideas in the museum come out. */
 export function MatchScreen() {
   const { byId, getDeck, catalog } = useLibrary();
   const { settings } = useProgress();
@@ -98,7 +98,7 @@ export function MatchScreen() {
   const close = outcome?.matches.filter((match) => match.close) ?? [];
   const further = outcome?.matches.filter((match) => !match.close) ?? [];
   return (
-    <DimPage title="Match my content">
+    <DimPage title="Analyze my content">
       <View style={{ gap: 12 }}>
         <Body>Bring anything you’ve read or written, on any subject, and see which classic ideas it meets here. It’s private: only you see it.</Body>
         {canMatch ? (
