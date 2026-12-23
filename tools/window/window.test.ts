@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { tokenizer } from './embed.ts';
 import { FEEDS, parseFeed } from './feeds.ts';
 import { quoted } from './judge.ts';
-import { candidates, closeness, isWelcome, publish, spread, type IdeaCard } from './pair.ts';
+import { candidates, closeness, isWelcome, publish, type IdeaCard } from './pair.ts';
 
 const RSS = `<rss><channel><title>BBC News</title><item>
   <title><![CDATA[Bakers &amp; makers: it's back]]></title><description><![CDATA[A <b>small</b> revival.]]></description>
@@ -86,23 +86,9 @@ test('a story that is a little close to everything loses part of its head start'
   assert.ok(first![0]! > first![1]!);
 });
 
-test('the closest five stories of each idea are judged, closest first', () => {
-  const pairs = candidates([row(0.5, 0.37, 0.41, 0.36, 0.34, 0.33), row(0.2, 0.29, 0.45, 0.3)], ['A', 'B', 'C', 'D', 'E', 'F']);
-  assert.deepEqual(pairs.map(({ card, story }) => [card, story]), [[0, 0], [1, 2], [0, 2], [0, 1], [0, 3], [0, 4], [1, 3]]);
-});
-
-test("an idea's candidates come from different sources", () => {
-  const pairs = candidates([row(0.6, 0.55, 0.5, 0.4)], ['A', 'A', 'A', 'B']);
-  assert.deepEqual(pairs.map(({ story }) => story), [0, 3]);
-});
-
-test('a source over its share first loses pairs of ideas with another story, then the least sure', () => {
-  const pair = (id: string, source: string) => ({ card: { id }, source });
-  const pairs = [pair('x-1', 'A'), pair('x-2', 'A'), pair('x-3', 'A'), pair('x-4', 'A'), pair('x-1', 'B'), pair('x-5', 'C'), pair('x-6', 'D')];
-  const kept = (share: number) => spread(pairs, (p) => p.source, share).map((p) => p.card.id + p.source);
-  assert.deepEqual(kept(0.5), ['x-2A', 'x-3A', 'x-4A', 'x-1B', 'x-5C', 'x-6D']);
-  assert.deepEqual(kept(0.4), ['x-2A', 'x-3A', 'x-1B', 'x-5C', 'x-6D']);
-  assert.deepEqual(kept(0.8).length, pairs.length);
+test('the closest three stories of each idea are judged, closest first', () => {
+  const pairs = candidates([row(0.5, 0.37, 0.41, 0.36), row(0.2, 0.29, 0.45, 0.3)]);
+  assert.deepEqual(pairs.map(({ card, story }) => [card, story]), [[0, 0], [1, 2], [0, 2], [0, 1], [1, 3]]);
 });
 
 test('text from a feed cannot end its turn in the conversation with the judge', () => {

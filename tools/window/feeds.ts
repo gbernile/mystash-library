@@ -37,10 +37,6 @@ const OTHERS: Feed[] = [
   { source: 'Psychology Today', url: 'https://www.psychologytoday.com/us/front/feed' },
   { source: 'Association for Psychological Science', url: 'https://www.psychologicalscience.org/feed' },
   { source: 'Blog of the APA', url: 'https://blog.apaonline.org/feed/' },
-  // Researchers writing for everyone
-  { source: 'OUPblog', url: 'https://blog.oup.com/feed/' },
-  { source: '360info', url: 'https://360info.org/feed/' },
-  { source: 'Monash Lens', url: 'https://lens.monash.edu/feed' },
   // Work, economics and education
   { source: 'VoxEU', url: 'https://cepr.org/rss/vox-content' },
   { source: 'Knowledge at Wharton', url: 'https://knowledge.wharton.upenn.edu/feed/' },
@@ -61,26 +57,20 @@ const OTHERS: Feed[] = [
   { source: 'Mongabay', url: 'https://news.mongabay.com/feed/' },
   { source: 'Universe Today', url: 'https://www.universetoday.com/feed/' },
   { source: 'NASA', url: 'https://www.nasa.gov/feed/' },
-  { source: 'ZME Science', url: 'https://www.zmescience.com/feed/' },
-  { source: 'Live Science', url: 'https://www.livescience.com/feeds/all' },
   // Universities
   { source: 'MIT News', url: 'https://news.mit.edu/rss/feed' },
   { source: 'Harvard Gazette', url: 'https://news.harvard.edu/gazette/feed/' },
   { source: 'Yale News', url: 'https://news.yale.edu/news-rss' },
   { source: 'Yale News', url: 'https://news.yale.edu/topics/arts-humanities/rss' },
   { source: 'University of Cambridge', url: 'https://www.cam.ac.uk/news/feed' },
-  { source: 'Berkeley News', url: 'https://news.berkeley.edu/feed/' },
-  { source: 'University of Washington', url: 'https://www.washington.edu/news/feed/' },
-  { source: 'University of Michigan', url: 'https://news.umich.edu/feed/' },
   // Arts, books and history
-  { source: 'World History Encyclopedia', url: 'https://www.worldhistory.org/rss/' },
   { source: 'The Paris Review', url: 'https://www.theparisreview.org/blog/feed/' },
   { source: 'Electric Literature', url: 'https://electricliterature.com/feed/' },
   { source: 'The Public Domain Review', url: 'https://publicdomainreview.org/rss.xml' },
   { source: 'Colossal', url: 'https://www.thisiscolossal.com/feed/' },
   { source: 'Dezeen', url: 'https://www.dezeen.com/feed/' },
   { source: 'Medievalists.net', url: 'https://www.medievalists.net/feed/' },
-  ...['loc', 'headlinesandheroes', 'folklife'].map((blog) => ({ source: 'Library of Congress', url: `https://blogs.loc.gov/${blog}/feed/` })),
+  { source: 'Library of Congress', url: 'https://blogs.loc.gov/loc/feed/' },
   { source: 'RTÉ Culture', url: 'https://www.rte.ie/feeds/rss/?index=/culture/' },
   { source: 'RTÉ Brainstorm', url: 'https://www.rte.ie/feeds/rss/?index=/brainstorm/' },
   ...['history', 'science-nature', 'arts-culture', 'innovation'].map((section) => ({

@@ -73,10 +73,7 @@ const ask = async (list: Record<string, number>, key: string, question: () => Pr
   return list[key];
 };
 
-const pairs = candidates(
-  close,
-  stories.map((s) => s.source),
-);
+const pairs = candidates(close);
 const accepted: Parameters<typeof publish>[2] = [];
 let unread = 0;
 for (const { card, story } of pairs) {
@@ -100,8 +97,4 @@ if (earlier) {
 const list = publish(cards, stories, accepted, earlier, neverMatch);
 writeFileSync(output, JSON.stringify(list));
 console.log(`${stories.length} of ${all.size} stories used; ${Object.keys(list.matches).length} of ${cards.length} ideas have a story (${list.stories.length} different ones)`);
-const sourceOf = new Map(list.stories.map((s) => [s.id, s.source]));
-const bySource = Map.groupBy(Object.values(list.matches).flat(), (id) => sourceOf.get(id)!);
-const most = [...bySource].sort(([, a], [, b]) => b.length - a.length).slice(0, 10);
-console.log(`Pairs by source: ${most.map(([source, { length }]) => `${source} ${length}`).join(', ')}`);
 process.exit();
