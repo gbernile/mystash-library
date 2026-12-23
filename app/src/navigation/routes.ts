@@ -32,7 +32,11 @@ export type Routes = {
   Classic: undefined;
   /** A news story for an idea whose window is dark. Without an id, the visitor chooses one. */
   OfferStory: { id?: string };
+  /** The private collection: the way into the two rooms below. */
   Collection: undefined;
+  /** What this visitor contributed, and what they kept. */
+  Bring: undefined;
+  Take: undefined;
   /** Something this visitor sent, kept on this device. */
   Brought: { ref: string };
   Desk: undefined;

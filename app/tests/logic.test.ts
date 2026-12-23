@@ -604,7 +604,7 @@ test('the visitors’ wall shows whole ideas only, the newest first, and a visit
   const card = { id: 'walden-004', echoEnabled: true };
   assert.deepEqual(storiesFor(card, withStories(news, visitorStories, Date.parse('2026-12-23'))).map(({ id, by }) => [id, by]), [['b', 'Ann'], ['x', undefined]]);
   assert.deepEqual(withStories(news, visitorStories, Date.parse('2027-03-01')), news);
-  for (const hash of ['wall', 'my-content', 'contribute', 'bring-classic', 'offer', 'offer-walden-004', 'visitor-001', 'brought-0a1b', 'visitors']) assert.equal(hashFor(placeFor(hash, [])), hash);
+  for (const hash of ['wall', 'my-content', 'contribute', 'bring-classic', 'offer', 'offer-walden-004', 'visitor-001', 'brought-0a1b', 'collection', 'what-you-bring', 'what-you-take', 'visitors']) assert.equal(hashFor(placeFor(hash, [])), hash);
 });
 
 test('a contribution stays its visitor’s own until the museum shows it', () => {

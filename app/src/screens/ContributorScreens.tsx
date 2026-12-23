@@ -12,6 +12,7 @@ import { NotHere } from '../components/NotHere';
 import { Plaque } from '../components/Plaque';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { useScrollArrows } from '../components/ScrollArrows';
+import { TwoDoors } from '../components/TwoDoors';
 import { BackButton, Body, DimPage, Fold, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { asBook } from '../content/contributions';
 import { useLibrary } from '../content/LibraryProvider';
@@ -20,52 +21,19 @@ import { useContributions } from '../contribute/useContributions';
 import { useNav, type Routes } from '../navigation/routes';
 import { colors, fonts, useStage } from '../theme';
 
-/** Height of the picture divided by its width. */
-const PICTURE = 1.18;
-
 /** Two niches in the wall: Analyze my content, and Contribute to the museum. */
 export function MyContentScreen() {
   const nav = useNav();
-  const insets = useSafeAreaInsets();
-  const { width, height } = useStage();
-  const { watch, arrows } = useScrollArrows();
   const { features } = useLibrary();
-  const doors = [
-    features.match && { label: 'Analyze my content', line: 'Bring any text, article, video or recording, and see which classic ideas it meets. Only you see it.', left: 0, open: () => nav.navigate('Match') },
-    features.contributors && { label: 'Contribute to the museum', line: 'Bring a classic idea, or a story for a dark window, and earn a plaque with your name.', left: 0.5, open: () => nav.navigate('Contribute') },
-  ].filter((door) => !!door);
   return (
-    <Stage>
-      <ScrollView {...watch} bounces={false} contentContainerStyle={{ minHeight: height, paddingBottom: insets.bottom + 26 }}>
-        <View style={{ width, height: width * PICTURE }}>
-          <Image
-            source={require('../../assets/museum/my-content.jpg')}
-            accessibilityLabel="My content: two marble niches. In one, a reading glass over an open book. In the other, a painting above a blank bronze plaque"
-            style={StyleSheet.absoluteFill}
-          />
-          <LinearGradient colors={['rgba(8,5,4,0)', colors.night]} locations={[0.86, 1]} style={StyleSheet.absoluteFill} />
-          {doors.map(({ label, left, open }) => (
-            <Pressable key={label} accessibilityRole="button" accessibilityLabel={label} onPress={open} style={{ position: 'absolute', left: left * width, top: width * 0.3, width: width / 2, bottom: 0 }} />
-          ))}
-        </View>
-        <View style={styles.doors}>
-          {doors.map(({ label, line, open }) => (
-            <Pressable key={label} accessibilityRole="button" onPress={open} style={styles.door}>
-              <View style={{ flex: 1 }}>
-                <Text style={styles.name}>{label}</Text>
-                <Small>{line}</Small>
-              </View>
-              <Icon name="next" size={22} />
-            </Pressable>
-          ))}
-        </View>
-      </ScrollView>
-      {arrows}
-      <TopBar>
-        <BackButton dark />
-        <PlanButton />
-      </TopBar>
-    </Stage>
+    <TwoDoors
+      picture={require('../../assets/museum/my-content.jpg')}
+      description="My content: two marble niches. In one, a reading glass over an open book. In the other, a painting above a blank bronze plaque"
+      doors={[
+        features.match && { label: 'Analyze my content', line: 'Bring any text, article, video or recording, and see which classic ideas it meets. Only you see it.', side: 'left', open: () => nav.navigate('Match') },
+        features.contributors && { label: 'Contribute to the museum', line: 'Bring a classic idea, or a story for a dark window, and earn a plaque with your name.', side: 'right', open: () => nav.navigate('Contribute') },
+      ]}
+    />
   );
 }
 
@@ -175,7 +143,7 @@ export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
     if (!loaded) return <Stage>{null}</Stage>;
     return (
       <NotHere title="This one isn’t here" line="What you bring to the museum is kept only on the device you sent it from.">
-        <Go label="Your collection" onPress={() => nav.navigate('Collection', undefined, { pop: true })} />
+        <Go label="Your private collection" onPress={() => nav.navigate('Collection', undefined, { pop: true })} />
       </NotHere>
     );
   }
@@ -185,7 +153,7 @@ export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
   const mine = stands === 'yours';
   const act = async () => {
     if (mine) {
-      nav.navigate('Collection', undefined, { pop: true });
+      nav.navigate('Bring', undefined, { pop: true });
       return forget(item);
     }
     setFailed((await withdraw(item)) !== 'arrived');
@@ -242,8 +210,8 @@ export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
                   {mine
                     ? 'This is the only copy. It can’t be brought back.'
                     : stands === 'checking'
-                      ? 'The museum will delete it. It stays here in your collection.'
-                      : 'It will be taken down, usually within a few days. It stays here in your collection.'}
+                      ? 'The museum will delete it. It stays here in your private collection.'
+                      : 'It will be taken down, usually within a few days. It stays here in your private collection.'}
                 </Small>
                 <View style={styles.two}>
                   <Go label={mine ? 'Remove it' : 'Take it back'} onPress={act} />
@@ -251,7 +219,7 @@ export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
                 </View>
               </Animated.View>
             ) : (
-              <Go quiet label={mine ? 'Remove it from your collection' : 'Take it back from the museum'} onPress={() => setAsking(true)} />
+              <Go quiet label={mine ? 'Remove it from your private collection' : 'Take it back from the museum'} onPress={() => setAsking(true)} />
             ))}
           {failed && <Small style={{ color: colors.amber }}>That didn’t work. Check your connection and try again.</Small>}
         </View>
@@ -355,7 +323,6 @@ export function VisitorIdeaScreen({ route }: StaticScreenProps<Routes['VisitorId
 }
 
 const styles = StyleSheet.create({
-  doors: { paddingHorizontal: 24, marginTop: 4 },
   door: { flexDirection: 'row', alignItems: 'center', gap: 16, paddingVertical: 16, borderTopWidth: 1, borderTopColor: colors.line },
   page: { paddingHorizontal: 24, paddingTop: 26, gap: 18 },
   way: { flexDirection: 'row', gap: 18, alignItems: 'center', paddingVertical: 16, borderTopWidth: 1, borderTopColor: colors.line },

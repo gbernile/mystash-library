@@ -31,7 +31,7 @@ import { MatchScreen } from './screens/MatchScreen';
 import { PlanScreen } from './screens/PlanScreen';
 import { ContentsScreen, EditionScreen, ReadScreen } from './screens/ReadScreen';
 import { ReceptionScreen } from './screens/Reception';
-import { CollectionScreen, RoomScreen, TopicsScreen } from './screens/Rooms';
+import { BringScreen, CollectionScreen, RoomScreen, TakeScreen, TopicsScreen } from './screens/Rooms';
 import { ClosingScreen, EntranceScreen } from './screens/Scenes';
 import { WindowScreen } from './screens/WindowScreen';
 import { StoriesProvider } from './sources/StoriesProvider';
@@ -119,10 +119,12 @@ function Museum() {
             <Stack.Screen name="Contribute" component={ContributeScreen} />
             <Stack.Screen name="Classic" component={ClassicScreen} />
             <Stack.Screen name="OfferStory" component={OfferStoryScreen} />
+            <Stack.Screen name="Bring" component={BringScreen} />
             <Stack.Screen name="Brought" component={BroughtScreen} />
           </>
         )}
         <Stack.Screen name="Collection" component={CollectionScreen} />
+        <Stack.Screen name="Take" component={TakeScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
         {features.guide && <Stack.Screen name="Guide" component={GuideScreen} />}
         {features.match && <Stack.Screen name="Match" component={MatchScreen} />}

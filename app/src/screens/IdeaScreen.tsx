@@ -151,9 +151,9 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
                   <Go label={nextLabel} onPress={() => go(1)} />
                 ) : (
                   <Go
-                    label={walk === 'kept' ? 'Back to your collection' : `Back to ${book.category}`}
+                    label={walk === 'kept' ? 'Back to what you took' : `Back to ${book.category}`}
                     onPress={() =>
-                      walk === 'kept' ? nav.navigate('Collection', undefined, { pop: true }) : nav.navigate('Room', { room: book.category }, { pop: true })
+                      walk === 'kept' ? nav.navigate('Take', undefined, { pop: true }) : nav.navigate('Room', { room: book.category }, { pop: true })
                     }
                   />
                 )}
@@ -169,7 +169,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
           <PlanButton />
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={isKept ? 'Take this idea out of your collection' : 'Keep this idea'}
+            accessibilityLabel={isKept ? 'Take this idea out of your private collection' : 'Keep this idea'}
             aria-selected={isKept}
             onPress={() => {
               thud();

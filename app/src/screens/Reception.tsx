@@ -173,10 +173,16 @@ export function ReceptionScreen() {
       >
         {stuck && <Small style={styles.stuck}>Today’s ideas need a connection. Try again when you’re online.</Small>}
         <View style={styles.links}>
-          <Go quiet label="Floor plan" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Plan')} />
-          <Go quiet label="Audio guide" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={listen} />
-          <Go quiet label="Collection" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Collection')} />
-          <Go quiet label="Settings" style={{ fontSize: Math.min(15, width * 0.0415) }} onPress={() => nav.navigate('Desk')} />
+          {(
+            [
+              ['Floor\nplan', () => nav.navigate('Plan')],
+              ['Audio\nguide', listen],
+              ['Private\ncollection', () => nav.navigate('Collection')],
+              ['Settings', () => nav.navigate('Desk')],
+            ] as const
+          ).map(([label, open]) => (
+            <Go key={label} quiet label={label} style={styles.link} onPress={open} />
+          ))}
         </View>
       </LinearGradient>
     </Stage>
@@ -192,6 +198,7 @@ const styles = StyleSheet.create({
   line: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   panelTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 32, color: colors.ivory },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 34, paddingHorizontal: 20 },
-  links: { flexDirection: 'row', justifyContent: 'space-between' },
+  links: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  link: { fontSize: 15, lineHeight: 18, textAlign: 'center' },
   stuck: { textAlign: 'center', marginBottom: 4 },
 });

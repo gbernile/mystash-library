@@ -13,6 +13,8 @@ const PLAIN = {
   contribute: 'Contribute',
   'bring-classic': 'Classic',
   collection: 'Collection',
+  'what-you-bring': 'Bring',
+  'what-you-take': 'Take',
   reception: 'Reception',
   topics: 'Topics',
   desk: 'Desk',
