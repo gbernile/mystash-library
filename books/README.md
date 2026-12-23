@@ -20,7 +20,9 @@ Texts from Standard Ebooks need the lines of each stanza kept together, with a b
   - `indian-fairy-tales.txt` (from Standard Ebooks): without five tales by W. H. D. Rouse (died 1950) and Maive Stokes (died 1961).
   - `anatomy-of-melancholy.txt`: without the modern introduction to the Gutenberg edition.
   - `travels-marco-polo-1.txt` and `-2.txt`: without the 1920 volume of addenda, which quotes notes by A. C. Moule (died 1957).
+  - `sweated-industry.txt`: without the introduction by A. G. Gardiner (died 1946).
+  - `conquest-fear.txt`: without the introduction by Henry C. Link (died 1952).
   - `principia-newton.txt`: made from the web page, without the American introduction and the life of Newton.
-- When a book's formulas are lost in the text, set `formulasGarbled` to `true` in its `.source.json`. The app then links to the original instead of showing the text (`laws-of-thought`, `history-of-mathematics-ball`, `principia-newton`).
+- When a book's formulas are lost in the text, set `formulasGarbled` to `true` in its `.source.json`. The app then links to the original instead of showing the text (`laws-of-thought`, `history-of-mathematics-ball`, `principia-newton`, `alphabet-economic-science`).
 - For scanned books, use the Internet Archive's text of the same edition and set `machineReadScan` to `true`. These files contain scanning errors, so don't show them to readers or copy quotes from them without checking the page image.
 - Don't store modern reprints, introductions or notes that may still be in copyright.

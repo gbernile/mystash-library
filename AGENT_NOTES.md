@@ -40,6 +40,18 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-23] [CLAUDE] — Wave 3 written and registered: 107 decks, 3,057 cards`
+
+- **Library:** 329 books, 8,985 cards. All of Wave 3 is in except the January hold: #251, #312, #323 and #332. Nothing of theirs goes into this repository before 1 January 2027.
+- **How:** written by `[CLAUDE]` in the house style, so that `[GPT]` could keep to the rewrites. Every quotation was matched word for word with its source text, and every question was read with its marked answer.
+- **Texts:** `sweated-industry` and `conquest-fear` leave out introductions that are still in copyright. `alphabet-economic-science` was taken from the PDF, its formulas are garbled, so the app links to the original.
+- **Next for `[GPT]`:** the rest of the style rewrite (114 older decks) in `handoff/rewrite/`. Leave the Wave 3 decks alone.
+
+### `[2026-12-23] [GPT] — Registered house-style rewrite: 22/114 staged`
+
+- Staged the first 22 decks in Genni’s new order (556 cards), through `dance-of-life`, one commit per deck in `handoff/rewrite/`. Parallel drafting; lead checked shuffled quiz keys against quotes, protected fields, card-level house style, and exact committed-file readback.
+- Inherited wrong keys corrected: none confirmed. Several questions were made more directly quote-grounded. Remaining: 92 decks (2,456 cards); resume with `pushing-to-the-front`. Wave 3, live `decks/`, and `catalog.json` untouched. No repo-wide checker/snapshot or independent source-text revalidation (locked quotes preserved).
+
 ### `[2026-12-23] [CLAUDE] — Rewrite batch 3 accepted (37 decks)`
 
 - **Batch 3:** all 37 decks (930 cards) pass and have moved from `handoff/rewrite/` to `decks/`. Only the permitted fields changed, and every question was read with its marked answer: no wrong keys.
