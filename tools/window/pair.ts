@@ -14,6 +14,8 @@ export const LEAVE_OUT = 0.35;
 const PER_CARD = 3;
 /** Ideas one story can stand beside, so that readers don't keep meeting the same one. */
 const PER_STORY = 5;
+/** The most of all pairs that one source can supply, so that the window doesn't seem to belong to it. */
+const PER_SOURCE = 0.15;
 
 export type Published = {
   schemaVersion: 1;
@@ -61,17 +63,44 @@ export function closeness(cards: Float32Array[][], stories: Float32Array[][]): F
 
 export type Candidate = { card: number; story: number; closeness: number };
 
-/** The pairs worth reading, closest first. */
-export function candidates(scores: Float32Array[]): Candidate[] {
+/** The pairs worth reading, closest first. An idea's candidates each come from a different source, so that one that publishes a lot doesn't crowd out the others. */
+export function candidates(scores: Float32Array[], sources: string[]): Candidate[] {
   return scores
-    .flatMap((row, card) =>
-      [...row]
-        .map((closeness, story) => ({ card, story, closeness }))
-        .filter((pair) => pair.closeness >= WORTH_JUDGING)
-        .sort((a, b) => b.closeness - a.closeness)
-        .slice(0, JUDGED_PER_CARD),
-    )
+    .flatMap((row, card) => {
+      const closest = new Map<string, Candidate>();
+      row.forEach((closeness, story) => {
+        const source = sources[story]!;
+        if (closeness >= WORTH_JUDGING && closeness > (closest.get(source)?.closeness ?? 0)) closest.set(source, { card, story, closeness });
+      });
+      return [...closest.values()].sort((a, b) => b.closeness - a.closeness).slice(0, JUDGED_PER_CARD);
+    })
     .sort((a, b) => b.closeness - a.closeness);
+}
+
+/**
+ * Leaves out pairs of a source that supplies more than its share: first those of ideas that have another
+ * story, then the least sure. `pairs` come surest first, and stay in that order.
+ */
+export function spread<T extends { card: { id: string } }>(pairs: T[], sourceOf: (pair: T) => string, share = PER_SOURCE): T[] {
+  const bySource = Map.groupBy(pairs, sourceOf);
+  if (bySource.size < 2) return pairs;
+  // With only a few sources, an equal part each is the best there is
+  const most = Math.max(share, 1 / bySource.size);
+  const kept = new Set(pairs);
+  const stories = new Map<string, number>();
+  for (const { card } of pairs) stories.set(card.id, (stories.get(card.id) ?? 0) + 1);
+  const drop = (pair: T) => {
+    kept.delete(pair);
+    stories.set(pair.card.id, stories.get(pair.card.id)! - 1);
+  };
+  for (const own of [...bySource.values()].sort((a, b) => b.length - a.length)) {
+    const others = kept.size - own.length;
+    let over = own.length - Math.max(1, Math.floor((others * most) / (1 - most) + 1e-9));
+    const surestLast = [...own].reverse();
+    for (const pair of surestLast) if (over > 0 && stories.get(pair.card.id)! > 1) (drop(pair), over--);
+    for (const pair of surestLast) if (over > 0 && kept.has(pair)) (drop(pair), over--);
+  }
+  return pairs.filter((pair) => kept.has(pair));
 }
 
 /** The new list: today's pairs, plus earlier ones whose story is still recent. */
@@ -96,16 +125,25 @@ export function publish(
       if (known.has(id) && !current.has(id)) pairs.push({ card, id, score: earlier.scores[card.id]?.[i] ?? 0 });
     });
 
+  const used = new Map<string, number>();
+  const perCard = new Map<string, number>();
+  // The surest pairs choose first
+  const chosen = pairs
+    .sort((a, b) => b.score - a.score)
+    .filter(({ card, id }) => {
+      const [times, stories] = [used.get(id) ?? 0, perCard.get(card.id) ?? 0];
+      if (card.echoEnabled !== true || times === PER_STORY || stories === PER_CARD) return false;
+      used.set(id, times + 1);
+      perCard.set(card.id, stories + 1);
+      return true;
+    });
+
   const matches: Published['matches'] = {};
   const kept: Published['scores'] = {};
-  const used = new Map<string, number>();
-  // The surest pairs choose first
-  for (const { card, id, score } of pairs.sort((a, b) => b.score - a.score)) {
-    const times = used.get(id) ?? 0;
-    if (card.echoEnabled !== true || times === PER_STORY || matches[card.id]?.length === PER_CARD) continue;
-    used.set(id, times + 1);
+  for (const { card, id, score } of spread(chosen, (pair) => known.get(pair.id)!.source)) {
     (matches[card.id] ??= []).push(id);
     (kept[card.id] ??= []).push(Math.round(score * 1000) / 1000);
   }
-  return { schemaVersion: 1, updatedAt: new Date(now).toISOString(), stories: [...known.values()].filter(({ id }) => used.has(id)), matches, scores: kept };
+  const shown = new Set(Object.values(matches).flat());
+  return { schemaVersion: 1, updatedAt: new Date(now).toISOString(), stories: [...known.values()].filter(({ id }) => shown.has(id)), matches, scores: kept };
 }
