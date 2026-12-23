@@ -5,12 +5,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Induction responds to change",
-    "insight": "Faraday found that the effect of one electric current on a neighboring circuit was momentary in the circumstances he described. The discovery redirected attention from maintaining a steady current to understanding changes in electromagnetic conditions. In modern terms, electromagnetic induction depends on change in magnetic flux rather than the mere presence of a constant field.",
-    "takeaway": "Look for the change that produces a brief signal rather than the condition that remains afterward.",
+    "insight": "A current in one wire can start another in a wire beside it, but only for an instant. Faraday found that the second current appears when the first begins or ends, and vanishes while the first flows steadily. The effect answers to a change, so a strong but unchanging current produces nothing.",
+    "takeaway": "Stay in the kitchen until the fridge stops humming, and notice how the change catches you more than the hum did.",
     "sourceQuote": "The result is the production of other currents, (but which are only momentary,) parallel, or tending to parallelism, with the inducing current.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 26, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 26 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_3",
-    "deepDive": "In his first series of electrical researches, Faraday distinguishes the current that is supplied by a voltaic source from a second current that appears by induction. The distinction in time is central to the observation. The presence of the first current does not imply the continuous presence of the second, even when the arrangement of the conductors remains unchanged. This helps explain why someone expecting a sustained response could have overlooked an effect that depends on a transition. The language of modern electromagnetic theory describes induced electromotive force in terms of changing magnetic flux. A constant magnetic field in an unchanged configuration is not sufficient to produce a sustained induced current by itself. Faraday's description here does not amount to that later mathematical formulation, but it captures an important characteristic of the effect it describes. It also distinguishes a stimulus that continues from a response that lasts only during the stimulus's variation. The timing is part of the phenomenon, not merely an incidental feature of the measurement.",
+    "deepDive": "This comes from the First Series of Faraday’s researches, first read to the Royal Society in 1831. He had wound two long wires side by side, connected one to a battery and the other to a galvanometer, an instrument with a needle that shows a current. The needle jumped when the battery was joined, fell back to rest, and jumped the other way when the battery was cut off.\n\nFaraday and others had searched for such an effect for years, and it had been easy to miss. They expected something steady, and a brief twitch of a needle does not look like a discovery.\n\nToday we say that a changing magnetic field drives the current, and the effect is called electromagnetic induction. It lies behind the generators in power stations, where magnets and coils are kept moving so that the change never stops. Faraday wrote almost no equations. James Clerk Maxwell later put his ideas into mathematical form.",
     "keywords": [
       "induction",
       "magnetism",
@@ -18,16 +18,16 @@
       "flux",
       "change"
     ],
-    "bridgePrompt": "Where else can a response to a transition tell us something that a steady observation cannot?",
+    "bridgePrompt": "What do I only notice at the moment it changes?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What feature distinguishes Faraday's induced current in this observation?",
+      "question": "When does the second current appear in Faraday’s experiment?",
       "options": [
-        "It appears momentarily rather than continuing with the primary current.",
-        "It continues steadily as long as the primary current continues.",
-        "It appears only after both conductors have returned to equilibrium."
+        "All the time, as long as the first current is flowing",
+        "For a moment, when the first current starts or stops",
+        "After a while, when the first current has grown strong"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -36,12 +36,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "A magnet and current act alike",
-    "insight": "Faraday compares the effects of ordinary magnets with those of currents and electromagnets. He takes their resemblance as evidence supporting Ampère's explanation of magnetism. Although he retains different labels for the sources, similar behavior points toward a common explanation. Today magnetism is understood through electromagnetic fields and microscopic magnetic moments, including electron spin.",
-    "takeaway": "Ask whether two distinctly named effects behave alike under comparable conditions.",
+    "insight": "Two things that act the same way may well be the same thing. Faraday saw ordinary magnets and electric currents produce nearly identical effects, and he took this as strong support for the idea that magnetism comes from electricity. He kept two names for convenience, while suspecting a single cause.",
+    "takeaway": "Taste two brands of the same food with your eyes closed, and see whether they differ in more than the name.",
     "sourceQuote": "The similarity of action, almost amounting to identity, between common magnets and either electro-magnets or volta-electric currents, is strikingly in accordance with and confirmatory of M. Ampère's theory, and furnishes powerful reasons for believing that the action is the same in both cases; but, as a distinction in language is still necessary, I propose to call the agency thus exerted by ordinary magnets, magneto-electric or magnelectric induction (26).",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 58, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 58 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_4",
-    "deepDive": "Faraday uses his experiments on induction to compare electrically produced magnetic effects with the properties of ordinary magnets. The significance of the comparison is more than their superficial resemblance. If the behavior observed when a magnet changes its relation to a conductor is comparable to the behavior produced by an electric current, it favors an account in which the two phenomena are related. Ampère had argued for an interpretation of magnetism in terms of currents. Faraday regards his own findings as consistent with that theory rather than as an independent proof of its every detail. In contemporary physics permanent magnetism depends on microscopic magnetic moments and the ordering of those moments, including contributions from intrinsic electron spin and orbital motion. The nineteenth century picture of ordinary magnets as comprising tiny circulating electric currents is therefore not a complete account. What endures in Faraday's argument is his comparison of effects across differently named physical sources, and the evidential significance he assigns to their agreement.",
+    "deepDive": "Faraday had just shown that moving a plain magnet near a coil produces a current, much as switching a battery on and off had done. No battery was needed. He compares the results and calls the likeness almost an identity.\n\nThe theory he mentions belongs to the French scientist André-Marie Ampère, who had proposed that a magnet is full of tiny electric currents going around. Faraday was careful with theories in general, and he says only that his findings agree with this one and give powerful reasons for it.\n\nAmpère was close. Magnetism in a bar of iron does come from the electrons in its atoms, partly from their motion and partly from a built-in property called spin, which nobody could have guessed at in the 1830s. So the picture of little loops of current is not the full story, but the central idea, that magnets and currents belong together, has held up completely.",
     "keywords": [
       "magnetism",
       "ampère",
@@ -49,16 +49,16 @@
       "electromagnetism",
       "magnets"
     ],
-    "bridgePrompt": "What similarities would make a common explanation of two differently named effects worth considering?",
+    "bridgePrompt": "Which two things in my life have different names but work the same way?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does the likeness of magnetic effects suggest to Faraday?",
+      "question": "What did the likeness of magnets and currents suggest to Faraday?",
       "options": [
-        "It establishes that ordinary magnets need no microscopic physical explanation.",
-        "It supports a connection between ordinary magnetism and electrical currents.",
-        "It distinguishes the effects of ordinary magnets from electrical currents."
+        "That the same kind of action is at work in both",
+        "That each has a power which the other one lacks",
+        "That magnets must lose their power near a current"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -67,12 +67,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Motion can add an unwanted signal",
-    "insight": "Faraday notes that moving conductive material in a magnetic environment can generate signals unrelated to the intended object of inquiry. His concern extends to the magnetic influence of Earth, which is present in otherwise ordinary surroundings. A measurement can therefore reflect the movement of the measuring arrangement as well as the effect that it is supposed to isolate.",
-    "takeaway": "Check whether motion or the surrounding field might account for a signal.",
+    "insight": "Your own movements can end up in your results. Faraday found that metal moving near a magnet produces a small current by itself, and even the earth is a magnet. So anyone testing metals and magnets has to guard against signals that come from the moving and not from the thing being tested.",
+    "takeaway": "Switch off the fan and shut the window before deciding where an odd noise at home is coming from.",
     "sourceQuote": "The facility with which electric currents are produced in metals when moving under the influence of magnets, suggests that henceforth precautions should always be taken, in experiments upon metals and magnets, to guard against such effects.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 180, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 180 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_8",
-    "deepDive": "This passage follows Faraday's research on magnetic induction involving motion. He observes that electrical effects can arise from the relation between the motion of conductors and a magnetic field, including the terrestrial field. That knowledge changes the interpretation of other investigations in which conductors and magnets are present. A reading that appears to arise from one part of an electrical arrangement could include a contribution arising from movement elsewhere. Faraday's caution is particularly interesting because it does not concern an obvious additional source of electricity. The terrestrial magnetic field is an ordinary part of the environment and would easily have been regarded as irrelevant before magnetic induction was understood. The modern concept of motional electromotive force accounts for induced effects in appropriate circumstances involving movement through magnetic fields. Not every piece of moving metal will display a detectable current; the geometry and conductivity of its surroundings matter. The passage identifies a particular physical origin of potentially misleading signals rather than simply advising a general form of experimental care.",
+    "deepDive": "The warning comes at the end of a series of experiments with the magnetism of the earth. Faraday had turned coils and spun metal plates with no magnet nearby, and still found currents. The planet itself was enough.\n\nHe draws a surprising conclusion. Hardly any piece of metal can be moved while touching another without some current arising. He even suspects that steam engines and other machinery may be full of odd little currents that nobody had noticed or understood.\n\nMost of these effects are extremely small, and a moving spoon does nothing anyone would feel. In delicate measurements they matter a great deal. Engineers today still shield their cables and fix them in place, because a wire that shakes in a magnetic field adds noise to the signal. Faraday’s advice was new because the cause was new. Before his discovery, nobody would have thought of movement as something that could spoil an electrical reading.",
     "keywords": [
       "magnetism",
       "motion",
@@ -80,14 +80,14 @@
       "measurement",
       "interference"
     ],
-    "bridgePrompt": "Which aspects of an instrument's surroundings might contribute to its readings without being the intended subject of study?",
+    "bridgePrompt": "How do my own actions change what I am trying to observe?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What possible source of misleading electrical effects does Faraday identify?",
+      "question": "What does Faraday warn experimenters to guard against?",
       "options": [
-        "An unchanged resting conductor outside any magnetic field.",
-        "The mere use of different labels for conducting material.",
-        "Movement of conductive material in a magnetic field."
+        "Magnets that weaken each time the metal is moved",
+        "Metals that turn into magnets when they are moved",
+        "Currents that arise just because the metal is moved"
       ],
       "answerIndex": 2
     }
@@ -98,12 +98,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Faraday lets an explanation go",
-    "insight": "Faraday had suggested that a conductor near a current might enter a special state. On reviewing his findings, he concluded that his earlier reasons for proposing it had disappeared, although he remained dissatisfied with the alternative picture. The passage separates a physical possibility from the specific observations that would warrant treating it as established.",
-    "takeaway": "Separate the state you suspect from the evidence that actually demonstrates it.",
+    "insight": "Faraday had believed that a wire near a steady current must be in some special state. Now he reports that his reasons have disappeared. He still finds it hard to think that the wire feels nothing, but he has no facts to show for it, so he gives up the claim and keeps only the hunch.",
+    "takeaway": "Tell a friend about one opinion you have dropped, and what made you drop it.",
     "sourceQuote": "Thus the reasons which induce me to suppose a particular state in the wire (60.) have disappeared; and though it still seems to me unlikely that a wire at rest in the neighbourhood of another carrying a powerful electric current is entirely indifferent to it, yet I am not aware of any distinct facts which authorize the conclusion that it is in a particular state.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 242, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 242 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_9",
-    "deepDive": "Faraday had raised the possibility of a particular electrical condition in a conductor placed near a current, subsequently revisiting this proposal under the idea of an electro-tonic state. In the quoted paragraph he does not deny that some relation might exist between the two conductors. Rather, he acknowledges that the observations on which his earlier inference rested no longer supply adequate reasons for it. He states both his remaining intuition and the absence of a distinct experimental foundation. This is a more precise distinction than announcing that the whole possibility is disproved or continuing to present it as confirmed. Modern electromagnetism uses fields and potentials to characterize the physical situation, but those concepts are not identical to the particular historical proposal being withdrawn here. The passage records a change in the evidential status of an explanation within Faraday's developing theory of induction. His judgment is made without claiming that every question about the inactive conductor has consequently been resolved.",
+    "deepDive": "In his first series Faraday had given this supposed condition a name, the electro-tonic state. It seemed to explain why a current appears for an instant when a nearby current starts, and again when it stops: the wire was entering the state and leaving it. A few months later he had found a simpler account. The current arises when a wire cuts across the lines of magnetic force.\n\nWith that, the old reasons were no longer needed. He says so in print, beside the very work that had made him known, and he separates what he feels from what he can prove.\n\nThe story has a twist. Faraday never quite let the idea go and returned to it in later years. After him, Maxwell found a place for something like it in his mathematical theory of the field. A hunch without evidence can still turn out to be worth something. Faraday’s rule was only that it should not be presented as a finding.",
     "keywords": [
       "fields",
       "hypotheses",
@@ -111,16 +111,16 @@
       "evidence",
       "conductors"
     ],
-    "bridgePrompt": "How can confidence in a specific proposed explanation change even when the underlying phenomenon remains interesting?",
+    "bridgePrompt": "What do I still believe although my reasons for it are gone?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Faraday conclude about the proposed particular state?",
+      "question": "What does Faraday say about the special state of the wire?",
       "options": [
-        "The reasons for asserting it are no longer sufficient.",
-        "Its existence follows directly from every observation of induction.",
-        "The observations establish that no relation between conductors exists."
+        "He has now found the facts that prove it exists",
+        "He no longer has any facts that prove it exists",
+        "He has now found facts that prove it impossible"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -129,12 +129,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Two classes, not two electricities",
-    "insight": "Faraday temporarily groups electrical phenomena into effects associated with electrical tension and with electrical movement. He calls the distinction convenient rather than philosophical. It allows a comparison of different behaviors without prematurely committing to a division in the underlying nature of electricity. Modern voltage and current are related but distinct quantities, not independent kinds of electricity.",
-    "takeaway": "Treat a useful division as a way to organize observations, not proof of two separate substances.",
+    "insight": "Sorting things is useful even when the sorting says nothing deep. Faraday puts electrical effects into two groups, those of electricity at rest and those of electricity in motion, and adds at once that he does it for convenience only. He wants to compare them, without claiming that nature draws the same line.",
+    "takeaway": "Rearrange your spice rack or bookshelf in a new way for one week, simply to see if it is handier.",
     "sourceQuote": "The various phenomena exhibited by electricity may, for the purposes of comparison, be arranged under two heads; namely, those connected with electricity of tension, and those belonging to electricity in motion. This distinction is taken at present not as philosophical, but merely as convenient.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 267, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 267 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_11",
-    "deepDive": "Faraday introduces this grouping in the course of comparing electricity obtained from different sources. The division is between phenomena associated with electricity of tension and those involving electricity in motion. Effects such as attraction and repulsion are described in one context, while effects of currents are discussed in another. He explicitly tells the reader that the grouping is made for convenience. This qualification matters because the inquiry is concerned with establishing whether apparently different electrical phenomena belong to a single physical account. To make the grouping itself a claim about fundamentally separate electrical substances would prejudice that inquiry. In modern electrical language, potential difference, charge and current are separately defined but intimately related physical quantities. Faraday's historical vocabulary does not coincide perfectly with those definitions, yet his distinction between a classification of observable effects and a division in fundamental nature is recognizable. A careful reader can use his two categories to follow his comparisons without inferring an ontological separation that he has not established.",
+    "deepDive": "The paragraph opens a long comparison in the Third Series. At that time people spoke of several kinds of electricity: from rubbing, from batteries, from magnets, from heat and from animals such as the electric eel. Faraday wanted to know whether these were really different.\n\nSo he made a list to check each one against. Electricity at rest attracts and repels. Electricity in motion can heat things, act on magnets, break up chemicals, affect living bodies and make sparks. If every kind can do everything on the list, the case for separate kinds collapses.\n\nHis word tension is close to what we call voltage, though not exactly the same. Today the two headings match two chapters of any physics book, static electricity and electric current, and students learn that both are about the same electric charge. The care he takes here is easy to skip over. A handy label often hardens into a belief that the things under it must be different by nature.",
     "keywords": [
       "electricity",
       "voltage",
@@ -142,16 +142,16 @@
       "classification",
       "measurement"
     ],
-    "bridgePrompt": "How might a classification aid comparison without telling us what the classified things ultimately are?",
+    "bridgePrompt": "Which of my categories are just handy, and which do I treat as real?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Faraday divide these electrical phenomena into two groups?",
+      "question": "Why does Faraday divide electrical effects into two groups?",
       "options": [
-        "To establish that tension and motion are unrelated substances.",
-        "To make different observed effects easier to compare.",
-        "To exclude the actions of currents from electrical research."
+        "Because he believes they have two separate causes",
+        "Because one group was already explained in full",
+        "Because it makes the effects easier to set side by side"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -160,12 +160,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "What makes an electrical current?",
-    "insight": "Faraday distinguishes a progressive effect, which he calls a current, from a local arrangement that is not progressive. He deliberately leaves open whether the moving effect involves fluids, vibrations or forces. The terminology identifies a pattern to be explained without requiring an answer to every question about electricity's physical constituents.",
-    "takeaway": "Use Faraday's distinction to ask whether a description involves transfer or merely a local condition.",
+    "insight": "Say what you mean by a word before you argue over it. Faraday calls anything that moves forward a current, whether it turns out to be a fluid, two fluids, a vibration or something else. A mere rearranging on the spot does not count. This lets him study the flow before knowing what is flowing.",
+    "takeaway": "Agree with the people you live with on what counts as clean before you divide the chores.",
     "sourceQuote": "By current, I mean anything progressive, whether it be a fluid of electricity, or two fluids moving in opposite directions, or merely vibrations, or, speaking still more generally, progressive forces. By arrangement, I understand a local adjustment of particles, or fluids, or forces, not progressive.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 283, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 283 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_12",
-    "deepDive": "In his comparison of different forms of electricity, Faraday explains what he intends the words current and arrangement to convey. A current refers to something progressive; an arrangement refers to local adjustment rather than progression. His list of possible accounts of a current makes clear that he is not defining electricity as a particular hypothetical fluid merely through the choice of a word. This matters when comparing effects from sources whose underlying relations are still under investigation. Modern physics generally defines electric current as the rate of flow of electric charge, and distinguishes conduction current from effects such as changing electric fields represented by displacement current. The older possibilities mentioned by Faraday were part of the historical theoretical landscape, not equally accepted contemporary descriptions. Nevertheless, his distinction identifies the characteristic that he wants to investigate, progression as opposed to a solely local configuration. The terminology keeps the observed behavior available for discussion while theoretical questions concerning the mechanism remain open.",
+    "deepDive": "Faraday gives this definition while discussing electricity from a battery. Scholars of his time disagreed about what electricity was. Some spoke of one fluid, others of two fluids passing in opposite directions, and others of vibrations. Faraday lists all these possibilities and refuses to choose.\n\nHe does choose one thing, that something travels. The effects in the wire and in the liquid of a battery look to him like progress from place to place and not like particles that turn and stay put.\n\nWe now know that an electric current is moving charge. In a metal wire the moving things are electrons, discovered in 1897, and in a salty liquid they are charged atoms, some of which really do go in opposite directions. So several of the old guesses had a piece of truth in them. Because his definition was open, Faraday’s results did not have to be thrown away when the answer finally came.",
     "keywords": [
       "currents",
       "charge",
@@ -173,16 +173,16 @@
       "arrangement",
       "definitions"
     ],
-    "bridgePrompt": "What can distinguishing transfer from local arrangement help explain in a physical system?",
+    "bridgePrompt": "Do my friends and I mean the same thing when we use the same word?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which characteristic does Faraday use to distinguish a current?",
+      "question": "What counts as a current, in Faraday’s definition?",
       "options": [
-        "A local adjustment rather than any form of progression.",
-        "A material fluid that has already been conclusively identified.",
-        "A progressive effect rather than a merely local adjustment."
+        "A movement forward, whatever it is that moves",
+        "A fluid that has been shown to run in the wire",
+        "A change in how particles sit without traveling"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -191,12 +191,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Many sources, one electricity",
-    "insight": "Electrical phenomena were historically distinguished according to their origin, including friction, chemical action and magnetism. Faraday compares their effects and concludes that electricity is identical in nature regardless of source. The implication is that differences in appearance or intensity can reflect differences in conditions rather than the existence of fundamentally different electricities.",
-    "takeaway": "Compare the range of effects before treating their origins as evidence of different physical agents.",
+    "insight": "Electricity is electricity, wherever you get it. Rubbing glass, a battery, a magnet and an electric fish seem to give very different things, yet Faraday finds that each can do what the others do. They differ in amount and in strength, and he concludes that by nature they are all one.",
+    "takeaway": "Make tea with water from a kettle and from a pan, and see whether you can taste where it was boiled.",
     "sourceQuote": "The general conclusion which must, I think, be drawn from this collection of facts is, that electricity, whatever may be its source, is identical in its nature.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 360, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 360 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_16",
-    "deepDive": "Faraday's third series of researches considers the relation between several named kinds of electricity. Electricity produced by friction, cells, magnets and other sources was discussed using distinctions that could suggest different underlying agencies. Faraday instead compares what these sources can do. Common characteristics of their chemical, magnetic and other electrical effects give him reasons to conclude that their differences concern degree and conditions rather than fundamental identity. This is a more demanding argument than claiming that all electrical sources produce identical readings in every setting. Their voltage and capacity for delivering charge may differ considerably, and different physical processes can produce or sustain an electrical effect. His conclusion concerns the nature of the electricity, not the equivalence of the devices producing it. Modern electrical physics describes these phenomena within a unified electromagnetic framework, while maintaining distinctions between mechanisms such as electrostatic charging, electrochemical generation and induction. Faraday's comparison is a historical step toward treating previously separate experimental traditions as parts of the same subject.",
+    "deepDive": "This is the result of the long comparison that fills the Third Series, from 1833. Faraday went through five kinds of electricity and asked of each whether it could attract, heat, magnetize, break up chemicals, give a shock and make a spark. He put the answers into a table, and nearly every space was filled. A few gaps remained, and he expected them to be closed.\n\nHe explains the apparent differences by quantity and intensity. A spark from rubbed glass is very strong but contains very little electricity. A battery gives far more, at much lower strength. These can be changed at will, so they cannot mark separate kinds.\n\nThe conclusion is now basic to physics. It says nothing about the sources being equally good for every job, and a battery and a power station are plainly different machines. What passes through the wire is the same. The finding joined several branches of study that had been treated as strangers to each other.",
     "keywords": [
       "electricity",
       "electromagnetism",
@@ -204,14 +204,14 @@
       "charge",
       "physics"
     ],
-    "bridgePrompt": "What kinds of shared behavior would justify grouping phenomena that originate in different ways?",
+    "bridgePrompt": "What have I been treating as different things that are really one?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Faraday conclude from comparing different sources?",
+      "question": "What does Faraday conclude about electricity from different sources?",
       "options": [
-        "The electricity produced has the same underlying nature.",
-        "The sources deliver precisely the same electrical values.",
-        "The origins establish several distinct forms of electrical matter."
+        "It is one and the same in nature whatever the source",
+        "It is the same in strength and amount from any source",
+        "It is of a separate kind for each of the five sources"
       ],
       "answerIndex": 0
     }
@@ -222,12 +222,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "A brief impulse can measure charge",
-    "insight": "Faraday investigates whether the magnetic response of a galvanometer can be related to a quantity of electricity transferred. His observation concerns an impulse, rather than a needle's sustained response to steady current. Modern ballistic galvanometers use the relationship between a brief current pulse and the charge that passes during that pulse.",
-    "takeaway": "Identify whether a measurement represents a rate or an accumulated quantity.",
+    "insight": "The same amount can arrive in a rush or in a trickle. Faraday sent equal charges of electricity through an instrument, sometimes at once and sometimes over several seconds. The needle swung just as far each time. What it recorded was the total that passed, and the speed of its passing made no difference.",
+    "takeaway": "Fill a jug once with the tap full on and once at a trickle, and see both reach the same line.",
     "sourceQuote": "The current therefore must have varied extremely in intensity in these different cases, and yet the deflection of the needle was sensibly the same in all of them.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 365, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 365 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_17",
-    "deepDive": "Faraday's comparison of electrical quantities involves the deflection of a galvanometer, an instrument in which electrical and magnetic effects can be related. His statement concerns the quantity of electricity passing through the instrument even when the intensity differs. The important distinction is between a brief impulse and a current maintained long enough that the measuring needle responds differently. The modern relation between electric charge and current makes the distinction precise: the charge passing through a specified cross section is the current accumulated over time. In suitable circumstances the throw of a ballistic galvanometer can represent that transferred charge. This does not imply that every galvanometer reading depends solely on the total charge, or that different sustained currents produce identical deflections. The physical response depends on the instrument and the duration of the signal relative to its movement. Faraday's observation helps establish a comparison of electrical quantities from their measured effects, but the meaning of that comparison depends on the type of response being observed.",
+    "deepDive": "In this part of the Third Series Faraday is looking for a way to measure electricity from a rubbing machine. He counted the turns of the machine so that each charge was the same, and then let it pass through a thick wet string, a thin one or a single wet thread. The thick string let it through at once. The thread took two or three seconds.\n\nThe strength of the current must have been extremely different in these cases. The needle hardly noticed. From this he took his rule that the swing of the needle measures the whole quantity of electricity, as long as it passes quickly compared with the swing.\n\nThat condition matters. Under a steady current the needle behaves differently and shows how strong the flow is. The rule gave Faraday a common yardstick, and he used it at once to compare the electricity of a machine with that of a battery. Charge and current are now defined as separate quantities in every physics book.",
     "keywords": [
       "galvanometer",
       "charge",
@@ -235,14 +235,14 @@
       "current",
       "impulse"
     ],
-    "bridgePrompt": "How can the timing of an instrument's response change what its readings mean?",
+    "bridgePrompt": "When does the total matter more to me than the speed?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What quantity is Faraday relating to the brief magnetic response?",
+      "question": "What stayed almost the same when the charge passed at different speeds?",
       "options": [
-        "The highest sustained potential of the electrical source.",
-        "The total electricity transferred during the impulse.",
-        "The resistance of the instrument without any current."
+        "The time the charge took to run through the string",
+        "The distance that the needle of the instrument moved",
+        "The strength of the current that ran in the instrument"
       ],
       "answerIndex": 1
     }
@@ -253,12 +253,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "A setback reveals a conduction law",
-    "insight": "Faraday was investigating chemical effects of electricity when another pattern prevented him from obtaining the condition he had sought. He redirected attention toward the unexpected behavior instead of treating it merely as an obstacle. The passage introduces his discovery of striking changes in electrical conduction under certain changes of physical state.",
-    "takeaway": "Record the behavior that repeatedly interferes with your original question.",
+    "insight": "Being stopped can be the best thing that happens to a piece of work. Faraday was chasing one result when something kept getting in his way. He looked at the obstacle itself and found a general law about what carries electricity. The disappointment lasted a moment, and the new subject was far larger.",
+    "takeaway": "Write down what interrupted you most this week, and what it may be trying to tell you.",
     "sourceQuote": "It was during the progress of investigations relating to electro-chemical decomposition, which I still have to submit to the Royal Society, that I encountered effects due to a very general law of electric conduction not hitherto recognised; and though they prevented me from obtaining the condition I sought for, they afforded abundant compensation for the momentary disappointment, by the new and important interest which they gave to an extensive part of electrical science.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 380, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 380 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_20",
-    "deepDive": "The fourth series of Faraday's researches introduces a study of electrical conduction that grew from a different inquiry. He had hoped to produce a particular condition in an investigation of electrochemical decomposition. Certain effects frustrated that intention, but they also pointed toward a relation between the physical state of materials and their ability to conduct electricity. Faraday describes the discovery not as something anticipated by his initial plan but as compensation for being temporarily unable to carry it out. His next question was therefore about the regularity of the interfering behavior itself. That inquiry must be distinguished from simply deciding that every mishap is significant. The interest in this case rests on the possibility of a law that accounts for repeated effects and that may have implications extending beyond the original material. His account gives the reader a particular example of how a new research question can emerge from a physical impediment, when the impediment is itself patterned and open to comparison.",
+    "deepDive": "The Fourth Series opens with this confession. In the next paragraph Faraday explains what went wrong. He was using ice in an experiment on breaking up chemicals with electricity, hoping to catch certain substances on their way through. Suddenly everything stopped. Even a thin film of ice blocked the current from a powerful battery, although water let it pass.\n\nHe could have replaced the ice and gone on. Instead he asked why freezing should make such a difference, and whether other substances behaved in the same way. Many did, and that became the subject of the whole series.\n\nThis is a story told by the winner, so it needs a little caution. Most obstacles in a laboratory are only a loose wire or a dirty glass, and following each one would leave no time for anything else. This one kept coming back in the same form, and that was the hint that it had something to teach.",
     "keywords": [
       "conduction",
       "research",
@@ -266,14 +266,14 @@
       "anomalies",
       "materials"
     ],
-    "bridgePrompt": "What would help distinguish a recurring physical effect from an incidental obstacle in an investigation?",
+    "bridgePrompt": "Which obstacle keeps coming back, and what could it teach me?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What prompted Faraday's study of the new conduction law?",
+      "question": "What led Faraday to a new law about conducting electricity?",
       "options": [
-        "An earlier calculation provided the complete explanation in advance.",
-        "The intended chemical result occurred without any interfering effects.",
-        "An unexpected effect frustrated the condition he initially sought."
+        "A result that came out just as he had planned it",
+        "A request from the Royal Society to study metals",
+        "An effect that blocked what he was trying to do"
       ],
       "answerIndex": 2
     }
@@ -284,12 +284,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Conduction can change with physical state",
-    "insight": "Faraday found that certain substances that conducted poorly when solid conducted more readily in liquid form. He asked whether the effect extended beyond the material where he first observed it. Modern ionic conduction explains many examples through the mobility of charge carriers, although the relation between phase and conductivity differs across materials.",
-    "takeaway": "Compare the same kind of property across different physical states and materials.",
+    "insight": "Water carries electricity and ice does not. Faraday doubted that this could be special to water, so he tried other substances that are solid when cold and melt when heated. Again and again they blocked the current as solids and let it through as liquids. One odd fact had become a general rule.",
+    "takeaway": "Spread cold butter on one slice of bread and soft butter on another, and feel how state changes behavior.",
     "sourceQuote": "As it did not seem likely that this law of the assumption of conducting power during liquefaction, and loss of it during congelation, would be peculiar to water, I immediately proceeded to ascertain its influence in other cases, and found it to be very general.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 394, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 394 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_20",
-    "deepDive": "In his inquiry into a new law of conduction, Faraday examines changes associated with liquefaction and congelation, the transition to a solid state. A material that is a poor conductor while solid may be much more conductive in the liquid state. Repetition across different substances broadens the question from a peculiarity of one example to a possible relationship between phase and electrical behavior. Modern physical chemistry explains many cases involving ionic compounds by distinguishing mobile ions from ions constrained within an ordered solid structure. Melting can enable charge carriers to move more freely, allowing electrical current to pass. That account is not a universal rule that all liquids conduct better than their solid forms. Metals, for example, conduct in their solid state, and some solids support appreciable ionic mobility. Faraday's description reflects the materials and phenomena with which he was working. The value of the comparison is recognizing that the measurable electrical property of a material is not necessarily independent of the organization and motion of its constituents.",
+    "deepDive": "Faraday had been stopped by a film of ice, and here he shows how he followed that up. He picked solids that melt easily and that seemed likely, for chemical reasons, to stand in for water. The first one he describes, a compound of lead and chlorine, let the current through as soon as it had melted. When it cooled and hardened, the current stopped.\n\nThe reason is now well understood. Such substances are built of charged particles called ions. In the solid they are locked in place, and in the liquid they are free to move and carry the charge along. Faraday did not know this, but his later work helped others to find it.\n\nThe rule is general and not universal, and he soon met exceptions himself. Metals conduct very well as solids, because their electrons move freely. Oil and melted sugar conduct badly even as liquids. Impurities matter as well, since very pure water is a rather poor conductor.",
     "keywords": [
       "conduction",
       "materials",
@@ -297,14 +297,14 @@
       "ions",
       "conductivity"
     ],
-    "bridgePrompt": "What changes in physical organization might account for a change in a material's measured properties?",
+    "bridgePrompt": "What changes completely in me when my circumstances change?",
     "echoEnabled": true,
     "quiz": {
-      "question": "In which circumstance did Faraday find increased conduction?",
+      "question": "What did Faraday find when certain solids melted?",
       "options": [
-        "When certain substances passed from solid to liquid.",
-        "When every liquid substance passed into its solid state.",
-        "When he classified substances only by their chemical names."
+        "They began to let the electric current through",
+        "They began to block the electric current fully",
+        "They began to produce a current of their own"
       ],
       "answerIndex": 0
     }
@@ -315,12 +315,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Conduction does not classify chemical substances",
-    "insight": "Faraday warns that electrical conduction cannot provide a reliable division between substances regarded as elementary and those recognized as compounds. Conductivity concerns how charge can move through a material, not simply how many kinds of atoms the material contains. His observation limits the conclusions that a particular electrical test can support.",
-    "takeaway": "Before drawing a compositional conclusion from an electrical property, check whether it is diagnostic.",
+    "insight": "A single test will not always sort things the way you hope. Faraday checked whether the ability to carry electricity separates the simple chemical elements from the compounds made out of them. It does not. Some of each conduct and some of each do not, so the test cannot tell you which kind you hold.",
+    "takeaway": "Sort one kitchen drawer by color, and notice how little color tells you about what each thing is for.",
     "sourceQuote": "There is no strict electrical distinction of conduction which can, as yet, be drawn between bodies supposed to be elementary, and those known to be compounds.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 449, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 449 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_21",
-    "deepDive": "Faraday is assessing what the electrical behavior of various materials can tell him about their nature. His observation that a strict division based on conductivity cannot separate elements from chemical compounds limits the use of conduction as a means of identifying composition. This is distinct from recognition that the conductivity of a single substance may change with physical state. Here the problem is that two broad chemical categories do not correspond to distinct classes of electrical conductors. Modern materials provide numerous illustrations of that distinction. Elements include both metallic conductors and substances with quite different electrical properties. Compounds likewise range from insulators to semiconductors and conductors, depending on their structure and available charge carriers. Measuring one of these properties can supply useful information, but it does not by itself determine whether the substance is chemically elementary. Faraday's phrasing, which leaves open the limits of present knowledge, is a warning against making a classification depend entirely on a characteristic that does not distinguish its members.",
+    "deepDive": "This sentence is the very last of the Fourth Series, dated April 1833. Faraday had tried a long list of materials, as solids and as liquids, and had hoped for some order among them. He ends by saying plainly that the line between elements and compounds cannot be found this way.\n\nThe question was important because chemists were still deciding which substances were truly elementary. They had no picture of the inside of an atom and relied on whether a thing could be broken down. An easy electrical test would have been very welcome.\n\nHe protects himself with the words as yet, which leave room for later work. The result has stood. Copper is an element and conducts well, sulfur is an element and hardly conducts at all. Among compounds, some let current pass and others are used to block it. Today conduction is explained by how freely electrons or ions can move, and that depends on how a material is put together.",
     "keywords": [
       "conductivity",
       "elements",
@@ -328,16 +328,16 @@
       "materials",
       "chemistry"
     ],
-    "bridgePrompt": "What additional evidence could establish a chemical classification when electrical behavior alone does not distinguish its members?",
+    "bridgePrompt": "Which quick test do I rely on that does not tell me what I think?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Faraday reject a strict chemical division by conduction?",
+      "question": "What can a test of conduction not do, according to Faraday?",
       "options": [
-        "Chemical compounds never conduct electricity in their ordinary forms.",
-        "Electrical behavior does not uniquely separate compounds from elements.",
-        "Conductivity identifies a material only when its name is known."
+        "Show that a metal carries a current better than ice",
+        "Show whether a solid will carry a current once melted",
+        "Show whether a substance is an element or a compound"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -346,12 +346,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "A collection point explains nothing by itself",
-    "insight": "Faraday questions the inference that products collecting at an interface prove an attractive power at that location. Collection is the phenomenon requiring explanation, and simply naming the surface as an attractive pole does not independently establish the proposed mechanism. His argument asks for evidence that differentiates physical explanations of the observed products.",
-    "takeaway": "Ask what independently supports a proposed cause rather than repeating the result it is meant to explain.",
+    "insight": "Saying that things gather somewhere because the place attracts them may sound like an explanation. Faraday points out that the gathering is the only evidence offered for the attraction, so the argument goes in a circle. The thing you want explained cannot also serve as the proof of your explanation.",
+    "takeaway": "Ask a friend who arrives late what happened on the way, before deciding they are just a late person.",
     "sourceQuote": "It may be said that the surfaces of air or of water in these cases become the poles, and exert attractive powers; but what proof is there of that, except the fact that the matters evolved collect there, which is the point to be explained, and cannot be justly quoted as its own explanation?",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 498, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 498 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_26",
-    "deepDive": "Faraday's argument occurs within his investigation of electrochemical decomposition. The prevailing language of poles suggested that substances were attracted to particular places. The difficulty with simply applying that account to the observed collection of material at a surface is that the observation itself was what needed a physical explanation. Faraday asks what other reason there is for attributing attractive powers to those locations. The passage does not assert that nothing important happens at an interface, nor that physical forces are absent. It challenges an inference that treats the result as its own evidence for a particular causal mechanism. Modern electrochemistry describes the role of electric potentials, ion transport and reactions occurring at interfaces, all of which require independent physical characterizations. Faraday's own historically developed account does not anticipate all of these details. His question nevertheless identifies a specific explanatory gap: knowing the place at which a product appears does not establish that the place acts upon distant material in the manner that a proposed theory describes.",
+    "deepDive": "In the Fifth Series Faraday studies what happens when electricity breaks up a chemical. The parts appear at two places, and most writers said that the metal ends, the poles, pull them there like magnets. Faraday tried setups in which the current passed out through air or through plain water, with no metal in contact at that point. The parts gathered there all the same.\n\nSomeone might answer that the air or the water had become the pole. This is where he objects. If any place where things collect is called a pole, and a pole is what attracts them, then nothing has been learned.\n\nHis own explanation was only partly right. Electrical forces do pull charged particles along, though in a more complex way than the old theory said. The logic of the paragraph does not depend on that. A real explanation has to risk something: it has to predict a fact beyond the one it was made for.",
     "keywords": [
       "electrochemistry",
       "interfaces",
@@ -359,16 +359,16 @@
       "evidence",
       "causality"
     ],
-    "bridgePrompt": "What would count as independent evidence for a physical attraction rather than the mere observation that material collects somewhere?",
+    "bridgePrompt": "When do I explain something by just saying it again in other words?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What is the weakness of the attraction account Faraday identifies?",
+      "question": "What is wrong with the attraction story, in Faraday’s view?",
       "options": [
-        "It compares observations with several independently justified physical accounts.",
-        "It treats collection as unrelated to any question of mechanism.",
-        "It infers the proposed force directly from what needs explaining."
+        "It rests on facts that no one else has ever seen",
+        "It uses the fact to be explained as its own proof",
+        "It fails to say in which place the parts collect"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -377,12 +377,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Faraday puts the forces inside matter",
-    "insight": "Faraday proposes that electrochemical decomposition arises from forces within the material rather than attractions exerted at a distance by the poles. His specific nineteenth-century model was incomplete, but it shifted attention toward the material undergoing change. Modern electrochemistry accounts for decomposition through electrical fields, ion transport and chemical reactions at electrode interfaces.",
-    "takeaway": "Track where a proposed mechanism says the forces and transformations actually occur.",
+    "insight": "Look for the cause inside the thing that changes. Many people thought that the metal ends of a battery reached into a liquid and pulled its parts away. Faraday argued that the forces work within the liquid, from particle to particle, so the ends are just the places where the parts finally come out.",
+    "takeaway": "Watch bread dough rise under a cloth, and notice that all the pushing comes from inside it.",
     "sourceQuote": "I conceive the effects to arise from forces which are internal, relative to the matter under decomposition—and not external, as they might be considered, if directly dependent upon the poles.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 524, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 524 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_26",
-    "deepDive": "This statement presents Faraday's proposed account of electrochemical decomposition, not an experimentally settled verdict on its every theoretical detail. A major issue in the work is whether the poles attract particular substances directly, or whether the behavior arises through relationships within the material filling the region in which the current passes. Faraday favors the latter description. The shift matters because more of the explanatory work must then be done by analyzing the medium and its constituents instead of assigning the whole phenomenon to points at its boundaries. In modern accounts, interactions inside the electrolyte do indeed matter, as do reactions and changes in electrical potential at electrode interfaces. Faraday's historical interpretation in terms of particular internal forces should not be equated with the modern account of charge transfer and ionic transport. His experimental work contributed to a change in the questions that researchers asked, even as the theory of the relevant microscopic mechanisms continued to develop. This passage captures the specific redistribution of explanatory attention that he proposes.",
+    "deepDive": "Faraday introduces this as the clearest statement he can give of his view, as far as the cause can be traced at present. He pictures the current as changing the pull between neighboring particles. Each one lets go of one partner and takes the next, and so the parts pass along in two opposite directions until they reach the edge and have nowhere else to go.\n\nThe shift had consequences. If the ends do not attract, then the old name of pole is misleading. Soon afterward he brought in a new word, electrode, meaning a way or door for the electricity.\n\nLater science agrees with part of this and changes part of it. The liquid does matter, and charged particles do travel through it. But they are already free before the current is switched on, as Svante Arrhenius argued in the 1880s, and what happens right at the metal surface is important too. Faraday moved the question to a better place, and others completed the answer.",
     "keywords": [
       "electrochemistry",
       "fields",
@@ -390,16 +390,16 @@
       "interfaces",
       "mechanisms"
     ],
-    "bridgePrompt": "What would help distinguish a mechanism distributed through a material from one acting only at its boundaries?",
+    "bridgePrompt": "Do I blame outside forces for changes that come from within?",
     "echoEnabled": false,
     "quiz": {
-      "question": "Where does Faraday locate the forces in his proposed account?",
+      "question": "Where does Faraday place the forces that break up the liquid?",
       "options": [
-        "Within the matter undergoing electrochemical decomposition.",
-        "Exclusively at the external source of the electricity.",
-        "At the poles independently of the intervening matter."
+        "Inside the metal ends that touch the liquid",
+        "Inside the liquid that is being broken up",
+        "Inside the battery that supplies the current"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -408,12 +408,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Faraday flags his uncertain reading",
-    "insight": "Faraday summarizes an account by Dr. Fusinieri while acknowledging two specific limits: he cannot clearly picture the mechanism being proposed, and his command of the memoir's language is imperfect. His recommendation that readers consult the original distinguishes his effort to represent another researcher fairly from his confidence in his own interpretation.",
-    "takeaway": "Mark whether uncertainty in a summary arises from the argument itself or from the interpretation of its language.",
+    "insight": "Faraday does something rare when he sums up a rival’s idea. He warns that his summary may be wrong. He cannot quite picture the power the other man describes, and he reads the man’s language poorly. So he tells readers to go to the original, which protects both them and his rival.",
+    "takeaway": "Say which part you are unsure of when you next retell an article, and send the link along with it.",
     "sourceQuote": "I have been the more anxious to give a correct abstract of Dr. Fusinieri's view, both because I cannot form a distinct idea of the power to which he refers the phenomena, and because of my imperfect knowledge of the language in which the memoir is written. I would therefore beg to refer those who pursue the subject to the memoir itself.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 615, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 615 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_27",
-    "deepDive": "In his discussion of earlier explanations for certain chemical effects at surfaces, Faraday presents the views of another investigator, Dr. Fusinieri. The quoted qualification concerns the accuracy of that presentation. It is not simply a statement that Faraday disagrees with the theory. He notes a difficulty in forming a clear conception of the proposed power and another difficulty concerning his reading of the language in which the memoir was written. These are distinct from the question of whether the phenomenon described in the memoir actually occurs. The two obstacles may compound one another, because uncertainty about technical language can make it harder to reconstruct a physical account, while unfamiliar theoretical assumptions make ambiguous words harder to interpret. Faraday accordingly directs interested readers to the original memoir. This is especially important in scientific debates where a proposed mechanism may be evaluated through someone else's description. The passage alerts the reader to the limited status of Faraday's abstract without dismissing Fusinieri's interpretation merely on the basis of that difficulty.",
+    "deepDive": "The subject is a strange fact about platinum. A clean plate of it makes hydrogen and oxygen gas join together at ordinary temperatures, while the metal itself stays unchanged. In the Sixth Series, from 1834, Faraday goes through the explanations offered by others. One came from Ambrogio Fusinieri, an Italian scientist, whose work was written in Italian.\n\nFaraday, the son of a blacksmith, had left school early and learned most of what he knew by reading and listening. He was used to admitting the edges of his knowledge, and mathematics was another of them.\n\nAfter this he gives his own view, saying modestly that he does not feel the problem has been solved. He thought the metal’s surface holds the gases close together so that they can react. Chemists now call this kind of help catalysis, and the way he pictured it was partly right. Platinum still does such work today in the exhaust systems of cars.",
     "keywords": [
       "translation",
       "chemistry",
@@ -421,16 +421,16 @@
       "memoirs",
       "language"
     ],
-    "bridgePrompt": "What would you need to consult before evaluating a scientific account whose summary involves uncertain technical translation?",
+    "bridgePrompt": "How do I pass on an idea fairly when I do not fully understand it?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Faraday direct readers to Fusinieri's own memoir?",
+      "question": "Why does Faraday send his readers to Fusinieri’s own text?",
       "options": [
-        "He considers his own abstract a final demonstration of the mechanism.",
-        "His grasp of its language and proposed mechanism is imperfect.",
-        "He concludes that the original description contains no relevant observations."
+        "He thinks his own summary has made the matter clear",
+        "He believes that the text contains a serious mistake",
+        "He is not sure that he has understood it correctly"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -439,12 +439,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Names serve science, not the reverse",
-    "insight": "Faraday introduces technical language intended to reduce ambiguity in accounts of electrolysis. He emphasizes that the vocabulary should be used only as needed and that names themselves are not scientific knowledge. The passage puts precision of communication in its place: a useful word can help investigators describe findings but does not prove a physical explanation.",
-    "takeaway": "Check whether a technical term clarifies the observation or merely replaces it with a label.",
+    "insight": "A good word saves time and prevents confusion, and that is all it does. Faraday has just invented several new terms, and he promises to use them only where they help. Names are one thing and science another, he says. Giving something a name does not mean you have understood it.",
+    "takeaway": "Learn the name of one tree on your street, then find something about it that the name does not tell you.",
     "sourceQuote": "These terms being once well-defined, will, I hope, in their use enable me to avoid much periphrasis and ambiguity of expression. I do not mean to press them into service more frequently than will be required, for I am fully aware that names are one thing and science another.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 666, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 666 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_28",
-    "deepDive": "Faraday introduces several terms for electrochemical phenomena in this part of his researches. His discussion is motivated by problems with inherited language, including the possibility that familiar words carry theoretical assumptions about how matter travels and reacts. The new vocabulary provides a more precise means of referring to the relevant positions, substances and effects. The quoted paragraph sets a limit to its role. Once expressions are clearly defined, they can make descriptions less cumbersome and enable investigators to compare what they mean. Defining and using them does not by itself provide experimental support for the physical accounts in which they occur. Terms such as electrode and ion became established parts of later scientific language, although modern theory supplies meanings and distinctions not available in Faraday's time. His remarks indicate the purpose of the linguistic change in his own work: it helps investigators communicate without requiring them to settle every theoretical question in advance. The resulting efficiency of language should not be confused with the explanatory achievement of science.",
+    "deepDive": "The terms he introduces in this part of the Seventh Series are still in daily use: electrode, anode, cathode, electrolyte and ion. Faraday did not make them up alone. He asked learned friends for help with the Greek, and the most useful advice came from William Whewell of Cambridge, who also gave English the word scientist.\n\nHe wanted new words because the old ones carried a theory inside them. To say pole was to suggest a pull, and Faraday no longer believed in one. A fresh word could describe the place and leave the cause open.\n\nThere is a gentle irony here. The words lasted far longer than some of his explanations, and what we mean by an ion today is not quite what he meant. That proves his point rather well. The name stayed the same while the science behind it changed. It is still easy to mistake a label for an answer.",
     "keywords": [
       "electrolysis",
       "terminology",
@@ -452,16 +452,16 @@
       "electrodes",
       "language"
     ],
-    "bridgePrompt": "What makes a new technical term useful without making it evidence for an explanation?",
+    "bridgePrompt": "When did learning a name make me stop asking questions?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What role does Faraday assign to the terms he introduces?",
+      "question": "What are Faraday’s new terms meant to do?",
       "options": [
-        "Proving the correct physical explanation through their definitions.",
-        "Replacing ordinary descriptive language throughout electrical investigations.",
-        "Reducing ambiguity where precise expression is actually needed."
+        "Make his meaning short and clear where needed",
+        "Show that his explanation is the correct one",
+        "Replace plain words wherever that is possible"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -469,13 +469,13 @@
     "book": "Experimental Researches in Electricity, Volume I",
     "author": "Michael Faraday",
     "category": "Science",
-    "headline": "A mixture's property needs its own explanation",
-    "insight": "Faraday distinguishes a substance's ability to alter the electrical and chemical behavior of water from its own behavior in isolation. He cautions against attributing the resulting effects to the added material alone. The chemistry of a mixture can introduce relations among constituents that do not characterize them separately.",
-    "takeaway": "Ask whether a reported property belongs to one constituent or to the system formed by their combination.",
+    "headline": "A mixture’s property needs its own explanation",
+    "insight": "Helping something happen is different from doing it yourself. A little acid makes water carry electricity and break up far more easily. Faraday warns that this does not show that the acid would do the same alone. What an ingredient does in a mixture can be quite unlike what it does by itself.",
+    "takeaway": "Sprinkle a tiny pinch of salt on a slice of melon, and notice that the fruit tastes sweeter.",
     "sourceQuote": "That these mineral acids should confer facility of conduction and decomposition on water, is no proof that they are competent to favour and suffer these actions in themselves.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 686, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 686 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_29",
-    "deepDive": "Faraday is investigating what should be considered an electrolyte and how substances affect the decomposition and conduction of water. One piece of reasoning under scrutiny is the inference that an added substance must undergo a particular action because its presence makes that action easier in the water. Faraday rejects that inference as insufficient evidence. The two questions are whether the combined material supports conduction and decomposition, and what specifically happens to the constituent whose presence alters that behavior. Modern understanding of solutions recognizes the contributions of ion concentration, mobility, chemical equilibria and interactions among dissolved substances and solvents. These are properties of the system, and cannot necessarily be reconstructed simply from measurements of its isolated constituents. Faraday's experiments belong to an earlier period in the development of this theory. His point here remains narrower than a complete account of the mixture: observe that the presence of a substance facilitates a process, but do not assume that the substance itself experiences precisely the transformation that the mixture permits.",
+    "deepDive": "In the Seventh Series Faraday is trying to find out which substances electricity can really break up. Several common acids were on the list of suspects, because water that contains them gives off gas readily when a current passes. It was tempting to say that the acid was being broken up.\n\nHe offers a counterexample at once. Boracic acid also helps water in this way, though it cannot itself be broken up by the current. Another scientist had pointed out that chlorine has the same power, and chlorine is an element, so there is nothing in it to break. The helper and the thing changed must be kept apart.\n\nThe modern explanation is that such substances form charged particles in water, and these carry the current. The effect belongs to acid and water together. In detail Faraday’s list of what can and cannot be broken up needed correcting later. The warning against judging a part by what the whole can do was sound.",
     "keywords": [
       "solutions",
       "chemistry",
@@ -483,16 +483,16 @@
       "conduction",
       "constituents"
     ],
-    "bridgePrompt": "In what kinds of material systems might a constituent's effect on the whole differ from its properties in isolation?",
+    "bridgePrompt": "Who around me makes things easier without getting noticed for it?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What inference is Faraday cautioning against here?",
+      "question": "What does the effect of acid on water fail to prove?",
       "options": [
-        "That aiding a process proves the additive itself undergoes it.",
-        "That a constituent's presence may change a mixture's properties.",
-        "That the behavior of a combination requires individual investigation."
+        "That the water changes when the acid is added",
+        "That the mixture carries a current more easily",
+        "That the acid alone would act in the same way"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -501,12 +501,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "A product can conceal its route",
-    "insight": "Faraday distinguishes primary results of an electrochemical process from secondary results formed by subsequent change. The identity of a substance found at the end can be suggestive, but it is not sufficient by itself to establish which process produced it. The causal order of transformations requires evidence beyond the final composition.",
-    "takeaway": "Trace how a product could have formed, rather than assuming it appeared directly.",
+    "insight": "Seeing what came out does not tell you how it got there. Faraday says that a substance released by a current may come straight from the electricity, or from a second reaction that follows. Its identity gives a good hint. It cannot settle the matter, because two routes can lead to the same product.",
+    "takeaway": "Ask the cook how a dish you liked was made before you guess the method from the taste.",
     "sourceQuote": "The nature of the substances evolved will often lead to a correct judgement of their primary or secondary character, but is not sufficient alone to establish that point.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 746, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 746 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_31",
-    "deepDive": "Faraday's discussion of electrolytic products differentiates substances that are separated by the immediate electrical action from those that arise through further chemical changes. The distinction concerns the route by which a substance appears, not an inherent classification of the product itself as primary or secondary in every possible setting. A particular substance may be consistent with a proposed sequence, while still being obtainable through another sequence of changes. Consequently, its identity can guide a judgment without conclusively determining the mechanism. In modern chemical reasoning, competing reaction pathways are often assessed through several kinds of evidence, including intermediate species and temporal relationships. Faraday's distinction predates much of the detailed vocabulary now available for describing such pathways. His passage gives a concrete reason why chemical analysis at the endpoint of a process may leave an important explanatory question unanswered. The issue is not whether the product has been correctly identified, but whether the finding establishes how directly it resulted from the electrical action that initiated the changes.",
+    "deepDive": "Faraday calls the direct products primary and the later ones secondary. In the Seventh Series he needs this difference badly, because he wants to measure exactly how much a current breaks up. If a product has reacted again before it is collected, the count will be off.\n\nHis example is honest, since he includes himself among those misled. When a current passes through a solution of copper or silver, the metal appears at one end. Chemists, among them Humphry Davy and Faraday, had taken this as proof that the metal was drawn there directly. Now he expects to show that the metal is a secondary result, set free by hydrogen that got there first.\n\nOn that example later chemistry is not on his side. In most such cases the metal is thought to form directly, as its charged particles pick up electrons. So the case he chose turned out to illustrate his rule against himself: the product alone does not tell you the route, and it takes other evidence to decide.",
     "keywords": [
       "chemistry",
       "products",
@@ -514,16 +514,16 @@
       "electrolysis",
       "mechanisms"
     ],
-    "bridgePrompt": "What kinds of observations could distinguish a direct product from an identical product formed through another transformation?",
+    "bridgePrompt": "When have I guessed how something happened just from how it ended?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why is identifying an electrochemical product insufficient by itself?",
+      "question": "Why is it not enough to know which substance appeared?",
       "options": [
-        "Each identified substance always determines a single reaction sequence.",
-        "It may arise directly or through subsequent chemical changes.",
-        "Primary and secondary products are distinguished only by their names."
+        "It may have come directly or by a second reaction",
+        "It may be too small in amount to be weighed well",
+        "It may have a different name in another language"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -532,12 +532,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Charge governs the amount transformed",
-    "insight": "Faraday concludes that the chemical effect of a current is proportional to the quantity of electricity transferred. For a specified electrochemical transformation, it is the accumulation of charge, not the mere intensity of a current considered alone, that determines the corresponding amount of substance transformed. This relationship became known as Faraday's first law of electrolysis.",
-    "takeaway": "Notice whether a physical relationship depends on the total transferred quantity rather than its rate alone.",
+    "insight": "Count the electricity that passes and you know how much chemistry it has done. Faraday tested many substances and found the same rule in each: twice the quantity of electricity breaks up twice as much. A weak current running for a long time can match a strong one running briefly.",
+    "takeaway": "Drop a coin in a jar every day this week, and count the whole on Sunday instead of judging by one day.",
     "sourceQuote": "All these facts combine into, I think, an irresistible mass of evidence, proving the truth of the important proposition which I at first laid down, namely, that the chemical power of a current of electricity is in direct proportion to the absolute quantity of electricity which passes (377. 783.).",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 821, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 821 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_32",
-    "deepDive": "Faraday draws together observations of electrolytic decomposition involving different chemical substances. He asserts a quantitative relationship: the chemical action depends directly on the total amount of electricity that passes. The claim is not that every substance is transformed in equal mass by the same transferred charge. The amount obtained also depends on the chemical identity and the particular transformation in question. Modern chemistry formulates this relationship using charge, the molar charge of electrons and the number of electrons associated with a reaction. For a specified reaction and the charge devoted to that reaction, doubling the charge corresponds to doubling the theoretical amount chemically transformed. Competing reactions or losses can complicate the interpretation of collected products. Faraday's insight identifies the conserved electrical quantity that chemical measurements can reveal and makes an experimentally testable relation out of what might otherwise have been described qualitatively. It is a historical bridge between the study of electric currents and the study of definite quantities of matter.",
+    "deepDive": "Faraday had first put this idea forward in an earlier series. Now, in the Seventh, he brings the evidence together and calls it an irresistible mass. He had changed the strength of the battery, the size of the metal plates and the liquid between them. The amount broken up followed the total electricity and nothing else that he could find.\n\nHe made good use of it. If the chemistry keeps count so faithfully, it can serve as a meter. He built an instrument that collected the gas released from water and used the volume to measure electricity.\n\nThe rule is now called Faraday’s first law of electrolysis, and industry relies on it for plating metal and making aluminum. He allows that exceptions may turn up. In practice some of the electricity can go into side reactions, so the amount collected may be a bit less than the rule predicts. Equal electricity also does not mean equal weights for different substances. That is the subject of his second law.",
     "keywords": [
       "charge",
       "electrolysis",
@@ -545,16 +545,16 @@
       "chemistry",
       "proportionality"
     ],
-    "bridgePrompt": "Why might an accumulated quantity be more informative about a transformation than the instantaneous rate of its input?",
+    "bridgePrompt": "What have I built up slowly that I could never have done in one rush?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which electrical quantity determines the proportional chemical effect?",
+      "question": "What decides how much a current breaks up?",
       "options": [
-        "The largest current regardless of how long it passes.",
-        "The strongest potential regardless of the charge transferred.",
-        "The total charge passing in the specified transformation."
+        "How strong the current is at its highest point",
+        "How much electricity passes through all together",
+        "How large the metal plates are inside the liquid"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -563,12 +563,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "A chemical equivalent survives a comparison",
-    "insight": "Faraday states that an electrochemical equivalent for a particular substance can remain consistent across its separation from different partners. This points toward a quantitative connection between chemical identity and transferred charge. Modern equivalents depend on the specified reaction and the number of electrons exchanged, so a substance's equivalent is not invariably fixed across every possible reaction.",
-    "takeaway": "Specify the chemical transformation when comparing electrical quantities across different compounds.",
+    "insight": "Each substance has its own number, and it keeps that number in whatever company it is found. Faraday saw that a given amount of electricity releases the same share of oxygen whether oxygen is leaving hydrogen, tin or lead. That steadiness suggested that electricity and chemical matter are linked by fixed amounts.",
+    "takeaway": "Measure rice, oats and flour with the same mug this week, and notice that the mug itself never changes.",
     "sourceQuote": "Electro-chemical equivalents are always consistent; i.e. the same number which represents the equivalent of a substance A when it is separating from a substance B, will also represent A when separating from a third substance C.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 835, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 835 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_32",
-    "deepDive": "Faraday uses his findings on electrolysis to compare the equivalent quantities assigned to different substances. He claims that the value for a substance obtained in certain electrochemical separations is consistent even when the substance is associated with different partners. In the context of his work, this consistency is evidence that chemical proportions and electrical quantities are systematically related. The comparison extends beyond his first law, which concerns the proportionality of chemical change to total transferred charge in a specified transformation. Here attention is directed to the proportional quantities of different materials involved. Modern electrochemistry expresses equivalent mass in relation to the molar mass of the species and the electron stoichiometry of the reaction. Different oxidation states or reaction pathways may therefore entail different equivalents for the same element. Faraday's broad historical wording must be read with that qualification. The agreement he seeks helps connect quantitative accounts of chemical composition with the amount of electricity associated with particular chemical transformations, rather than suggesting that every aspect of a substance is unchanged in every compound.",
+    "deepDive": "This is one of a list of numbered statements near the end of the Seventh Series, in which Faraday sums up what he has found. He gives examples: the number for oxygen is 8, and for lead 103.5, whatever they are being separated from. The next statement says that these electrical numbers are the same as the ones chemists had already found by weighing.\n\nThat match was remarkable. Two very different ways of working, one with a balance and one with a battery, had led to the same table. It is now known as Faraday’s second law of electrolysis.\n\nThe word always is a bit too strong. We now know that the number depends on how many electrons each atom gains or loses, and some elements can do this in more than one way. Iron and copper, for example, have different numbers in different compounds. For the cases that Faraday had tested the rule held, and it later helped to show that electric charge comes in fixed units.",
     "keywords": [
       "equivalents",
       "stoichiometry",
@@ -576,16 +576,16 @@
       "electrolysis",
       "chemistry"
     ],
-    "bridgePrompt": "What must remain comparable when a chemical quantity is being compared across different reactions?",
+    "bridgePrompt": "What stays the same about me in whatever company I keep?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What consistency is Faraday highlighting in his comparison?",
+      "question": "What does Faraday say about the number that belongs to a substance?",
       "options": [
-        "A substance's electrochemical equivalent can agree across different associations.",
-        "Every chemical reaction yields the same mass for equal charge.",
-        "Equivalent values depend only on the name of the partner."
+        "It changes each time the partner substance is changed",
+        "It is the same number for each substance in the table",
+        "It stays the same when the partner substance changes"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -594,12 +594,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "He credits the measurements behind his table",
-    "insight": "Faraday presents a table of chemical equivalents while disclosing that the numerical values are not intended as exact and largely come from other investigators. This separates the electrical relationship he is discussing from the particular estimates used to express it. His explicit acknowledgment also identifies where his confidence in the listed quantities comes from.",
-    "takeaway": "Read a numerical table for both its stated precision and the provenance of its values.",
+    "insight": "Faraday prints a table of numbers and tells the reader straight away that they are not exact and mostly not his. He took them from chemists whose measurements he trusted more than his own. The reader learns how firm the figures are and whose work stands behind them.",
+    "takeaway": "Say where it comes from when you next pass on a number, such as a price, a distance or a score.",
     "sourceQuote": "The equivalent numbers do not profess to be exact, and are taken almost entirely from the chemical results of other philosophers in whom I could repose more confidence, as to these points, than in myself.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 846, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 846 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_32",
-    "deepDive": "As Faraday discusses quantitative electrochemical action, he makes use of numbers representing chemical equivalents. The quoted qualification concerns the accuracy and origin of those numbers. He deliberately distinguishes the experimental relation he has investigated from the numerical values adopted from chemical research by others. His choice to rely on investigators whose work in that particular matter he trusts is not an assertion that the numbers are errorless. It puts the numbers within a network of findings to which different investigations have contributed. If estimates of chemical quantities change, the numerical presentation of the results may require revision, even if the underlying relation continues to hold. This is a distinction between the support for a general quantitative law and the precision of the constants or representative numbers used to characterize individual examples. Faraday's language also matters to readers who might otherwise assume that every entry is a measurement made in his own research. He identifies both the limited precision and the dependence on findings from other work.",
+    "deepDive": "The table lists the ions, the parts into which substances split under a current, with a number beside each. Chemists of the time disagreed about many of these values. Weighing gases and purifying samples was slow and difficult, and small errors crept in easily.\n\nFaraday’s own discovery did not depend on the exact digits. He wanted to show that the electrical numbers and the chemical numbers go together, and for this he needed the best chemical values around. So he borrowed them and said so. His word philosophers means scientists, as it usually did in his day.\n\nSome of the figures look odd now. He gives fluorine as 18.7, close to today’s value of 19, and bromine as 78.3, where we would say about 80. The general law survived all these corrections. A table without such a note invites people to trust each decimal. The note also gives credit to patient workers whose names are otherwise easy to forget.",
     "keywords": [
       "tables",
       "measurement",
@@ -607,16 +607,16 @@
       "precision",
       "attribution"
     ],
-    "bridgePrompt": "How does knowing the origin of numbers in a scientific table change the way you assess their precision?",
+    "bridgePrompt": "Do I know where the numbers that I rely on come from?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What qualification does Faraday attach to his equivalent numbers?",
+      "question": "What does Faraday tell readers about the numbers in his table?",
       "options": [
-        "They are exact values established entirely by his electrical investigations.",
-        "They are approximate and largely drawn from other researchers' measurements.",
-        "They are arbitrary values chosen without reference to chemical measurements."
+        "They are inexact and mostly come from other chemists",
+        "They are exact and are the result of his own weighing",
+        "They are inexact because no chemist would help him"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -625,12 +625,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Chemical proportions hint at electrical structure",
-    "insight": "Faraday sees definite quantitative relations in electrochemistry as possible evidence about the electrical powers associated with matter itself. His proposal belongs to an era before the discovery of the electron and the modern theory of atomic structure. The measured proportions suggested a deeper connection without yet establishing the particles or forces responsible.",
-    "takeaway": "Keep the measured quantitative relationship distinct from the microscopic account it motivates.",
+    "insight": "If a fixed amount of matter always goes with a fixed amount of electricity, then electricity must belong to matter in some deep way. Faraday sees this and says so carefully. His measurements seem to touch the question of how much electric power each body holds within itself.",
+    "takeaway": "Weigh a small pile of equal coins on a kitchen scale, and work out what a single coin must weigh.",
     "sourceQuote": "The theory of definite electrolytical or electro-chemical action appears to me to touch immediately upon the absolute quantity of electricity or electric power belonging to different bodies.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 852, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 852 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_33",
-    "deepDive": "Faraday's discussion of definite electrochemical action leads him to ask a question about the electrical properties of the constituent particles of matter. If fixed chemical quantities are associated with corresponding transferred quantities of electricity, then the relationship may reveal something about the constitution of the materials involved. He is careful elsewhere in the paragraph to acknowledge how little is known about the physical nature of atoms and electricity. The modern account of atomic structure incorporates particles with elementary electric charge, and chemical reactions can involve the rearrangement or transfer of electrons. These discoveries give a more precise framework for relating electrical quantities to chemical changes, but that framework was not Faraday's established theory in 1839. The passage is important as an example of a measured proportionality informing a question at a different explanatory level. The observed relation between charge and quantity transformed can be quantitatively reliable even before the microscopic constitution and interaction of the relevant entities are completely understood.",
+    "deepDive": "The next lines show how torn he was. It is impossible to speak of this without going beyond the facts, he writes, and equally impossible not to think about it. We know nothing of what an atom is, and we are just as ignorant about electricity. Yet a great many facts suggest that atoms are somehow endowed with electrical powers and owe their chemical attraction to them.\n\nHe then tries some sums, and guesses that the electricity bound up in a single grain of water is enormous, comparable to a powerful flash of lightning.\n\nThe guess pointed in the right direction. In 1881 the German scientist Hermann von Helmholtz argued from Faraday’s laws that electricity itself must come in tiny units, and the electron was found in 1897. Faraday did not take that step. He was wary of atoms and preferred to speak of forces. It is a fine case of someone seeing where the evidence leads and saying how far he is willing to go.",
     "keywords": [
       "atoms",
       "charge",
@@ -638,16 +638,16 @@
       "structure",
       "proportions"
     ],
-    "bridgePrompt": "What can a fixed relationship between measured quantities suggest about underlying structure, and what remains to be demonstrated?",
+    "bridgePrompt": "What small sign has hinted to me at something much larger?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What deeper question does Faraday connect to definite electrochemical action?",
+      "question": "What deeper matter do Faraday’s results seem to touch on?",
       "options": [
-        "The precise location of electrons in a previously established model.",
-        "The independence of chemical properties from all electrical properties.",
-        "The electrical powers associated with the constituents of matter."
+        "How old the matter in the different bodies must be",
+        "How much electricity belongs to the different bodies",
+        "How quickly electricity can move from body to body"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -656,12 +656,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "A current can resist its change",
-    "insight": "Faraday describes electrical effects that occur when a current itself increases or decreases. The passage concerns self-induction, in which changing current is accompanied by an induced electrical effect in the same circuit. Modern theory describes that effect as opposing the change in current, rather than as an additional independent source of electrical energy.",
-    "takeaway": "Account for a system's response to changes in its own state.",
+    "insight": "A current gets in its own way when it changes. Faraday found that it is weaker than expected at the moment it starts, and stronger than expected at the moment it stops. The changing current acts back on its own wire, holding back the rise and dragging out the fall.",
+    "takeaway": "Stir a pot of soup in one direction, then reverse the spoon and feel how the liquid resists the change.",
     "sourceQuote": "Thus the case, under the circumstances, is, that the intensity and quantity of electricity moving in a current are smaller when the current commences or is increased, and greater when it diminishes or ceases, than they would be if the inductive action occurring at these moments did not take place; or than they are in the original current wire if the inductive action be transferred from that wire to a collateral one (1090.).",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1107, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1107 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_42",
-    "deepDive": "Faraday's ninth series extends his research on induction from the effects associated with neighboring currents to effects associated with variation of current in the same conductor. His account contrasts the electrical behavior at the beginning or increase of a current with that at its diminution or cessation. In contemporary terms, a circuit has inductance, and a change of current produces an induced electromotive force that opposes that change. The effect belongs to the electromagnetic behavior of the system, rather than to an unexplained additional supply of energy. Energy associated with the magnetic field can be exchanged as the current varies. Faraday's historical references to intensity and quantity should not be read as if they were already the standard vocabulary of modern circuit analysis. The conceptual advance is his recognition that a current participates in the conditions affecting its own variation. A model treating the electrical source as the sole influence upon the changing behavior of the circuit would therefore omit an important part of the phenomenon.",
+    "deepDive": "The Ninth Series began with a puzzle that a young man named Jenkin had brought to him. When someone broke a circuit with a long coil of wire in it, there was a surprising jolt, although the battery was weak. Faraday set out to discover where the extra strength came from.\n\nHe showed that it was his own discovery of induction again, seen from a new side. A changing current affects wires near it, and it affects its own wire as well. If a second wire lies alongside, the effect can pass over into that one, and the first wire loses it.\n\nThe American Joseph Henry found the same thing independently, and the unit for it is named after him. The effect is now called self-induction. It does not create energy from nothing. The energy is stored around the wire while the current grows and is given back when it stops. Electrical devices of many kinds use coils to smooth out sudden changes.",
     "keywords": [
       "inductance",
       "currents",
@@ -669,16 +669,16 @@
       "fields",
       "change"
     ],
-    "bridgePrompt": "How does understanding a system's own response to changing conditions influence the interpretation of its behavior?",
+    "bridgePrompt": "Why is starting or stopping so much harder than carrying on?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Faraday's account of self-induction bring into view?",
+      "question": "How does a current differ from what one might expect as it starts?",
       "options": [
-        "Changes in a current influence the electrical conditions affecting itself.",
-        "Only currents in physically separate circuits influence electromagnetic conditions.",
-        "The current remains unchanged regardless of the conditions producing it."
+        "It is stronger than it would be in a short wire",
+        "It is as steady as it would be after some time",
+        "It is weaker than it would be without induction"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -687,12 +687,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "The insulator is part of the phenomenon",
-    "insight": "Faraday investigates whether insulating substances differ in the extent to which electrical induction takes place through them. This treats the surrounding material as physically significant rather than an indifferent separation between charged bodies. Modern permittivity describes how a medium responds to an electric field and helps determine the electrical behavior of systems containing that medium.",
-    "takeaway": "Include the intervening material when interpreting an electrical effect across space.",
+    "insight": "Things that block electricity still have a part to play. Faraday asks whether different insulators, such as air, glass or shellac, let electrical influence through to different degrees. If they do, then the stuff in between is not empty filler. It helps to decide how strongly one charged body affects another.",
+    "takeaway": "Wrap one glass of ice water in a towel, leave another bare, and see in which one the ice lasts longer.",
     "sourceQuote": "I now proceed to examine the great question of specific inductive capacity, i.e. whether different dielectric bodies actually do possess any influence over the degree of induction which takes place through them.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1252, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1252 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_51",
-    "deepDive": "Faraday's inquiry into what he calls specific inductive capacity asks whether changing a dielectric substance changes the extent of electrostatic induction. The distinction matters because a material that does not readily conduct electric current can nevertheless participate in electrical phenomena. If different dielectrics have different effects, electrostatic induction cannot be fully characterized by the disposition of conducting bodies alone. Faraday sees this as support for his developing account of action through the intervening medium. Modern physics describes dielectric polarization and uses permittivity to characterize a material's response under appropriate conditions. This does not imply that fields require a material substance to exist; electric fields can also occur in vacuum. It does mean that a dielectric's electrical response can alter the behavior of a system in which it is present. The significance of Faraday's question is therefore not simply that insulators and conductors have different properties, but that insulating materials themselves differ in ways relevant to the resulting electric field and electrical capacity.",
+    "deepDive": "This is the start of a new inquiry in the Eleventh Series. Faraday pictures one charged metal plate hanging between two others. With air on both sides, it affects them equally. What if a slab of shellac is put on one side? He built a pair of metal globes, one inside another, with a space between that could be filled with different materials.\n\nThe answer was yes. Shellac, glass and sulfur all let more of the influence through than air does. This surprised people who believed that electric force simply leaps across space and ignores what lies there. It encouraged Faraday in his own view, that the force is handed on by the material in between.\n\nThe word dielectric was his, and the property has kept its importance. Engineers choose such materials for capacitors, which store charge in nearly every electronic device. The unit of capacitance, the farad, is named in his honor. Electric force does also cross empty space, so the material changes the effect and is not required for it.",
     "keywords": [
       "dielectrics",
       "permittivity",
@@ -700,16 +700,16 @@
       "polarization",
       "fields"
     ],
-    "bridgePrompt": "How can a material that blocks charge transport still influence an electrical phenomenon?",
+    "bridgePrompt": "What in my surroundings affects me while seeming to do nothing?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does the question of specific inductive capacity concern?",
+      "question": "What does Faraday want to know about insulating materials?",
       "options": [
-        "The division of all conducting substances into chemical elements.",
-        "The differences among dielectrics in their influence on induction.",
-        "The independence of an electric field from every material."
+        "Whether they differ in how much influence they let through",
+        "Whether any of them could be turned into a conductor",
+        "Whether they can hold on to a charge longer than a metal"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -718,12 +718,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Gas differences may escape detection",
-    "insight": "Faraday recognizes that an apparent similarity of the specific inductive capacities of gases does not establish exact equality. Differences could be too small for his apparatus to distinguish. Today gases do indeed vary in permittivity, usually by small amounts under ordinary conditions. His conclusion marks the limits of the particular comparison rather than an absolute equivalence.",
-    "takeaway": "State how small an undetected difference could plausibly be before treating two results as identical.",
+    "insight": "Finding no difference is not the same as proving that none exists. Faraday compared one gas with another and they all seemed to behave alike. Then he adds that they may still differ, by amounts too small for his apparatus to show. The limit belongs to the instrument as much as to the gases.",
+    "takeaway": "Say you could not taste a difference, and avoid saying there is none, when you next compare two brands.",
     "sourceQuote": "It is just possible that the gases may differ from each other in their specific inductive capacity, and yet by quantities so small as not to be distinguished in the apparatus I have used.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1293, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1293 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_51",
-    "deepDive": "Faraday's comparison of dielectric properties includes an investigation of gases. A crucial distinction emerges between the failure to observe a difference and the demonstration that no difference exists. He considers it possible for the specific inductive capacities of the gases to differ by amounts below the resolving power of his apparatus. The passage makes sense within the particular context of dielectric measurements rather than as an admission that his findings have no value. A comparison may rule out readily observable differences while remaining unable to resolve smaller ones. Contemporary physics distinguishes gases by their relative permittivities and the factors, such as composition, density and frequency, that influence their response. Under many ordinary conditions the differences are indeed rather small. Faraday does not have those modern values available to him, but his description makes room for them by restricting the conclusion to what his experiment can distinguish. The negative observation has a measurable scope, not the force of a declaration of absolute equality.",
+    "deepDive": "Faraday had just found clear differences among solid insulators. With gases he tried pair after pair: air, oxygen, hydrogen, carbon dioxide and others, thin and dense, warm and cold. His divided charges came out nearly equal each time. He concluded that gases agree, and that even the density makes no visible difference.\n\nHe does not leave the reader with a bare admission. He adds that, because of the way the apparatus was filled, the tests on gases were twice as sensitive as those on solids. So we know roughly how well he had looked.\n\nHe was right to be careful. Later instruments showed that gases do differ, though by far less than one part in a hundred under ordinary conditions, much too little for his equipment. When a report says that no effect was found, the next thing worth knowing is how large an effect the test could have caught. A weak test that finds nothing tells us very little.",
     "keywords": [
       "gases",
       "permittivity",
@@ -731,16 +731,16 @@
       "dielectrics",
       "measurement"
     ],
-    "bridgePrompt": "What does an instrument's smallest detectable difference imply about a claim that two measured properties are equal?",
+    "bridgePrompt": "When have I said there was nothing there because I could not see it?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How does Faraday qualify the observed similarity among gases?",
+      "question": "What does Faraday admit about the gases he compared?",
       "options": [
-        "The similarity proves all gases possess exactly equal electrical properties.",
-        "The comparison excludes any meaningful conclusions about dielectric behavior.",
-        "Smaller differences could remain below his instrument's detection ability."
+        "They are alike in every way that could be measured",
+        "They may differ by too little for his tools to show",
+        "They are too much alike to be worth further study"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -749,12 +749,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Must induction pass through particles?",
-    "insight": "Faraday proposed that electrostatic induction involved an action transmitted through contiguous particles, rather than a direct interaction between separated bodies. This was his historical model of the transmission of electric force. Modern electromagnetic theory does not require intervening material particles: fields can exist and electromagnetic disturbances can propagate through a vacuum.",
-    "takeaway": "Separate evidence for the influence of a medium from claims that a material medium is necessary.",
+    "insight": "Electric influence, for Faraday, travels like a push along a row of people. Each particle acts on its neighbor, and so a charge in one place brings out an equal and opposite charge somewhere else. He would not accept a force that jumps across a gap with nothing in between to carry it.",
+    "takeaway": "Line up five coins so that they touch, flick another coin into one end, and watch which coin moves.",
     "sourceQuote": "Thus induction appears to be essentially an action of contiguous particles, through the intermediation of which the electric force, originating or appearing at a certain place, is propagated to or sustained at a distance, appearing there as a force of the same kind exactly equal in amount, but opposite in its direction and tendencies (1164.).",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1295, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1295 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_52",
-    "deepDive": "Faraday's account of induction develops around the idea that the forces observed at separated locations may be understood through a relation of the intervening particles. His interest in dielectric properties is one source of support for this conception. Rather than attributing everything to acts of attraction across empty space, he wants to describe a distributed physical condition. In the quoted paragraph this is framed as an action involving contiguous particles. This historical model should not be equated with the modern theory of the electromagnetic field. Electric fields can exist in a vacuum, and electromagnetic waves propagate through a vacuum without a material medium. Dielectric materials nevertheless respond to fields and can modify the relation between the electrical quantities observed. Faraday's description is important because of the change in explanatory focus it represents, not because his detailed material account is now accepted without revision. It shows how taking intermediate physical conditions seriously can redirect investigation while leaving open what those conditions actually consist in.",
+    "deepDive": "This is his conclusion after many experiments in the Eleventh Series. Two facts had impressed him. The material between charged bodies makes a difference, and the influence can bend around corners, which a straight pull across space should not do. Both made sense if the action is passed along from particle to particle.\n\nThe view went against the leading opinion of his time. Most mathematical physicists, following the example of Newton’s gravity, worked with forces acting directly at a distance, and their formulas gave correct results.\n\nFaraday was half right. Electric force does work through something spread out in space, which we call the field, and Maxwell built his theory on this insight. But no particles are needed to carry it. The field exists in a perfect vacuum, and light, which is an electromagnetic wave, reaches us through almost empty space from the stars. His picture of the carrier was wrong, and his demand that there be one changed physics.",
     "keywords": [
       "fields",
       "induction",
@@ -762,14 +762,14 @@
       "vacuum",
       "electromagnetism"
     ],
-    "bridgePrompt": "How would evidence that an intervening material changes an effect differ from evidence that the effect cannot exist without material?",
+    "bridgePrompt": "How does influence reach me from people I have never met?",
     "echoEnabled": false,
     "quiz": {
-      "question": "How does modern physics qualify Faraday's proposed account?",
+      "question": "How does electric influence reach a distant place, for Faraday?",
       "options": [
-        "Electromagnetic fields do not require contiguous material particles.",
-        "Induction is possible only inside solid conducting material.",
-        "All electric fields disappear in the absence of matter."
+        "It is handed on from each particle to the next",
+        "It jumps over the gap with nothing to carry it",
+        "It is carried across by a stream of loose fluid"
       ],
       "answerIndex": 0
     }
@@ -780,12 +780,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Where excess charge settles",
-    "insight": "Faraday connects surface charge on conductors with the electrical state of the adjoining medium. In modern electrostatics, excess charge in a conductor at equilibrium resides on its surfaces; cavity surfaces can also carry induced charge when a charge is enclosed inside. The statement concerns equilibrium, not the instantaneous state of every moving current.",
-    "takeaway": "Specify equilibrium conditions before applying a claim about how charge is distributed.",
+    "insight": "Charge that settles on a metal object sits on the outside, and none is spread through the inside. Faraday explains it by looking past the metal to the air around it. The charge is held by a strained state in the insulator, he thinks, so it can only appear where the metal ends and the insulator begins.",
+    "takeaway": "Peel an orange slowly, and notice how much of the scent sits in the skin and how little in the fruit.",
     "sourceQuote": "All charge of conductors is on their surface, because being essentially inductive, it is there only that the medium capable of sustaining the necessary inductive state begins.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1301, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1301 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_52",
-    "deepDive": "Faraday is considering the disposition of charge on conducting bodies, including bodies with enclosed spaces. The distinction between the conductor and the adjacent dielectric belongs to his general effort to account for induction through the intervening medium. In modern electrostatic theory, the electric field inside the conducting material of a conductor at equilibrium is zero, while excess charge resides at its surfaces. The distribution is affected by the shape of the conductor and its surroundings. If a cavity in a conductor contains a charge, charge can be induced on its inner surface. Faraday's broader discussion of hollow conductors must therefore be read with attention to the physical circumstances he considers; an empty cavity is not equivalent to a cavity enclosing a charge. His explanation of the medium's inductive condition also reflects his own theory rather than the full contemporary account. The enduring point is the importance of the boundary of the material in determining the observable distribution under electrostatic equilibrium conditions.",
+    "deepDive": "Others had already found that charge gathers at the surface. Faraday’s contribution was to test it on a grand scale and to give a reason. He had a twelve-foot cube built, covered it with metal wire and foil, and went inside with his instruments while it was strongly charged. Inside, he could detect nothing at all.\n\nThat experiment is the origin of the Faraday cage. The metal body of an airplane protects its passengers in a similar way when lightning strikes, because the current keeps to the outside.\n\nThe rule needs its conditions stated. It holds for charge at rest. An ordinary current in a wire runs through the whole of the metal. And if a charged object is hung inside a hollow conductor without touching it, charge does appear on the inner wall, as Faraday himself later showed with an ice pail. The usual explanation today is that like charges repel and move as far apart as they can.",
     "keywords": [
       "electrostatics",
       "conductors",
@@ -793,16 +793,16 @@
       "charge",
       "equilibrium"
     ],
-    "bridgePrompt": "What conditions would you want specified before interpreting a statement about the distribution of charge on a conductor?",
+    "bridgePrompt": "What do people see on my surface that tells them nothing of the inside?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Under which condition does the modern surface-charge statement apply?",
+      "question": "Where is the charge of a conductor found, according to Faraday?",
       "options": [
-        "Every conducting material during all changing electrical conditions.",
-        "A conductor that is in electrostatic equilibrium.",
-        "An insulating cavity independently of its enclosed charges."
+        "Spread evenly through the whole of the metal",
+        "In the center, away from the air around it",
+        "On the surface, where the insulator begins"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -811,12 +811,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "Visible light does not map every charge",
-    "insight": "Faraday cautions that a visible electrical phenomenon does not necessarily reveal the full extent of the electrical effects accompanying it. Regions that do not glow can still contain electrical charge. The observation matters because the boundaries of what is detectable by sight need not be the boundaries of every physical quantity involved.",
-    "takeaway": "Ask what a visible pattern actually represents and which accompanying properties it leaves unmeasured.",
+    "insight": "The part that glows is not the whole of what is going on. Faraday describes a brush of electric light in air and insists that he never claimed the charge stops where the light stops. There may be charged air all around it that gives no light. What we see marks only the busiest region.",
+    "takeaway": "Look past the edge of a street lamp’s glow on an evening walk, and name three things standing in the dark.",
     "sourceQuote": "I have nowhere said, nor does it follow, that the air is charged only where the luminous brush appears.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1444, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1444 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_59",
-    "deepDive": "While discussing the form of electrical phenomena in air, Faraday cautions against inferring the full distribution of electrical charge from the regions made visible by light. The luminous figure represents certain processes in the surrounding material, but Faraday explicitly rejects the suggestion that only the visibly luminous region is electrified. In modern terms, light emitted from electrically excited matter reflects particular interactions and transitions, rather than furnishing a direct and exhaustive picture of all local charges or electromagnetic fields. The extent of a visible effect can differ from the spatial extent of quantities that are not immediately detectable by the eye. This distinction also prevents a diagram of the visible form from being mistaken for a comprehensive map of the entire electrical situation. Faraday has not rejected visual observation as a source of evidence. He is identifying what it cannot establish on its own and requiring the reader to distinguish the physical processes responsible for illumination from the distribution of electrical properties across the surrounding region.",
+    "deepDive": "A brush discharge is a faint, branching glow that can appear at the tip of a strongly charged object. Sailors knew something similar at the tops of masts and called it Saint Elmo’s fire. In the Twelfth Series Faraday studied its shape closely and made drawings of it.\n\nHere he answers a possible misreading. The bright lines are bright, he explains, because a lot of electricity is passing along them to other places. Air to the left and right may take up charge without passing much on, and so stay dark. He imagines the visible shape clothed in an invisible layer.\n\nLater work showed that the light comes from atoms of gas that have been excited and then give off energy. That needs a certain violence, and weaker electrical effects leave no trace for the eye. Observing carefully was one of Faraday’s great strengths, and it included asking what the eye would miss. The same question is worth putting to any picture that shows only the brightest part of a scene.",
     "keywords": [
       "luminosity",
       "charge",
@@ -824,16 +824,16 @@
       "visibility",
       "electromagnetism"
     ],
-    "bridgePrompt": "What could a visible electrical phenomenon tell us about the surrounding physical conditions, and what would remain uncertain?",
+    "bridgePrompt": "What am I missing because I look only at the brightest part?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Faraday deny about the luminous region?",
+      "question": "What does Faraday say about the air around the glowing brush?",
       "options": [
-        "That its appearance is related to electrical phenomena.",
-        "That visual evidence can contribute to electrical investigations.",
-        "That it necessarily contains the entire region of charge."
+        "It must be free of charge because it stays dark",
+        "It may be charged as well although it stays dark",
+        "It must be glowing too faintly for people to see"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -842,12 +842,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "The same current can produce different effects",
-    "insight": "Faraday compares different sections of an electrical current and argues for consistency in the amount involved, even when different kinds of effects occur along its path. Modern charge conservation means that, in steady state, current is equal through components connected in one unbranched path. The effects of that current need not be identical.",
-    "takeaway": "Distinguish a conserved quantity passing through successive components from the different effects it produces.",
+    "insight": "Follow a current along its path and you will find the same amount at every point. Faraday says that any slice across it matches any other slice. The effects can look quite different, heat here, chemical change there, a spark somewhere else, yet each is worth as much as the others and could be traded for them.",
+    "takeaway": "Follow a stream on a walk, and notice how the same water runs fast in the narrow parts and slow in the wide.",
     "sourceQuote": "Hence, the section of a current compared with other sections of the same current must be a constant quantity, if the actions exerted be of the same kind; or if of different kinds, then the forms under which the effects are produced are equivalent to each other, and experimentally convertible at pleasure.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1634, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1634 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_66a",
-    "deepDive": "Faraday discusses the electrical current in terms of comparisons among sections of the same conducting path. His argument is that whatever measurable form the electrical action takes at a location, a quantitative relation can connect it to corresponding action elsewhere in the path. This is compatible with distinguishing conserved electrical transfer from differences in the physical effects through which that transfer can be detected. Modern circuit theory states that under appropriate steady-state conditions, the current through components in series is the same. Different materials or components can nevertheless have different potential differences, electrical energy transfers and responses. Branching paths and transient charge accumulation require additional qualifications. Faraday's phrasing concerns his investigations of the comparable chemical and other effects of electric currents rather than a complete statement of modern circuit laws. The useful distinction is between the electrical quantity transferred across successive sections of a path and the particular way in which its passage is manifested at each section. Similarity of current does not require identity of the resulting observable effects.",
+    "deepDive": "The statement belongs to the Thirteenth Series, where Faraday tries to say what a current is in general. He had always found the two electricities together in equal amounts, never one without the other. So a current must be one undivided thing along its whole length, and it cannot be stronger at one end.\n\nHe goes on to use this as a test for other people’s claims. Some believed in bodies that would conduct only one kind of electricity. In his view that could not be right, because it would break the balance.\n\nPhysics books still teach that a steady current is equal at every point of a single unbranched path. It is a consequence of charge never being lost. Two conditions apply. If the path divides, the current is shared among the branches. And at the very moment of switching on, it need not be equal everywhere. The effects differ because the materials differ, so a thin filament glows while the thick cable leading to it stays cool.",
     "keywords": [
       "currents",
       "charge",
@@ -855,16 +855,16 @@
       "circuits",
       "measurement"
     ],
-    "bridgePrompt": "How could a conserved quantity give rise to visibly different behavior in different parts of a system?",
+    "bridgePrompt": "What stays constant in my day while everything around it looks different?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What is the modern qualification of Faraday's comparison of sections?",
+      "question": "What is true of any two sections across the same current?",
       "options": [
-        "Steady current is equal along one unbranched conducting path.",
-        "Every component in a path has the same electrical effects.",
-        "Different effects establish that charge is lost between sections."
+        "They are equal only where their effects match",
+        "They grow smaller the farther the current runs",
+        "They are equal even where their effects differ"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -872,13 +872,13 @@
     "book": "Experimental Researches in Electricity, Volume I",
     "author": "Michael Faraday",
     "category": "Science",
-    "headline": "One crystal isn't a general law",
-    "insight": "Faraday observed suggestive electrical behavior in one crystal but failed to establish the same pattern through investigations of further specimens. He therefore declined to assign the result to crystallization itself. Differences among specimens could arise from other characteristics, so reproducibility of the specific effect matters before attributing it to a whole category of materials.",
-    "takeaway": "Check whether a property follows the category across specimens or belongs to one particular sample.",
+    "headline": "One crystal isn’t a general law",
+    "insight": "One exciting result proves something about one object. Faraday tested a cube of crystal and thought he had found that electricity acts differently along different directions. Then further cubes failed to do the same. He still trusted what he had seen in the first, but he would not call it a law about crystals.",
+    "takeaway": "Buy a second box of strawberries from the same stall before you tell friends that it is the best in town.",
     "sourceQuote": "For though the experiments with the first cube raised great expectation, they have not been generalized by those which followed.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1696, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1696 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_68",
-    "deepDive": "Faraday's investigation of the relation between electrical and magnetic forces includes observations of crystalline material that appear promising at first. The quoted sentence records the limited success of the comparison. The first cube produced results that raised his expectations, but further observations did not generalize those results. He continues to regard the observations on the first specimen as genuine while distinguishing their reliability from the explanation he had hoped they would support. The accompanying discussion acknowledges additional characteristics of the material that might matter, including faintly colored layers. This gives a particular reason not to infer the cause solely from the presence of crystalline structure. In contemporary materials research, direction-dependent electrical properties can indeed occur in crystals, but that possibility does not establish the mechanism of this particular anomalous specimen. Faraday's passage shows how the explanatory scope of a finding changes when additional samples fail to confirm it. A real observation in one sample remains different from a general claim about the class of samples to which it belongs.",
+    "deepDive": "In the Fourteenth Series Faraday is asking whether the arrangement of particles in a crystal affects how electrical influence passes through it. It was a natural idea, since crystals split and bend light differently in different directions. The first cube of rock crystal seemed to say yes, and he admits to great hopes.\n\nWhen the others did not agree, he looked for something special about the first one. It had some faintly colored layers. Could those be the reason? He considers it, sees that the explanation does not fit well either, and leaves the matter open.\n\nIt is worth knowing that the idea was reasonable. Later and finer measurements showed that many crystals, quartz among them, do respond a little differently along different directions. So Faraday’s hope was close to the truth, and yet he was right not to claim it on the evidence he had. Being correct by luck and having shown something are different achievements, and he reported only what he could show.",
     "keywords": [
       "crystals",
       "anisotropy",
@@ -886,16 +886,16 @@
       "replication",
       "specimens"
     ],
-    "bridgePrompt": "How would you distinguish a property of a material category from one specific to a particular specimen?",
+    "bridgePrompt": "How many times must something happen before I call it a rule?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Faraday limit his conclusion about crystallization?",
+      "question": "Why does Faraday not turn his first result into a general law?",
       "options": [
-        "The initial result was conclusively shown to be imagined.",
-        "Later samples did not generalize the first specimen's results.",
-        "The category was established as independent of all electrical effects."
+        "The other cubes he tested did not give the same result",
+        "The first cube broke before he had finished the work",
+        "The first cube gave a result he believed was an error"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -904,12 +904,12 @@
     "author": "Michael Faraday",
     "category": "Science",
     "headline": "An equal endpoint can hide different timings",
-    "insight": "Faraday distinguishes what his galvanometer establishes about the final amount of an effect from what it cannot establish about the time taken to reach that result. Two responses might give indistinguishable readings even if they evolve differently. A measurement adequate for comparing totals may be inadequate for detecting the shape of the preceding changes.",
-    "takeaway": "Match the time resolution of the evidence to the temporal difference you want to understand.",
+    "insight": "Two runners can finish level after running very different races. Faraday’s instrument told him that two electrical effects reached the same final strength, but it was too slow to show whether they got there equally fast. Equal results at the end say nothing about what happened on the way.",
+    "takeaway": "Melt an ice cube in cool water and another in warm, and look in halfway as well as at the end.",
     "sourceQuote": "Although I think the galvanometer used as I have described it (1711. 1720.) is quite sufficient to prove that the final amount of action on each of the two coils or the two cores A and B (1713. 1719.) is equal, yet there is an effect which may be consequent on the difference of action of two interposed bodies which it would not show.",
-    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1730, 1839, Project Gutenberg #14986.",
+    "sourceCitation": "Experimental Researches in Electricity, Volume I, paragraph 1730 (1839; Project Gutenberg #14986)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html#toc_69",
-    "deepDive": "In considering the relation of electrical and magnetic forces, Faraday compares induced effects under different physical circumstances. He acknowledges that the instrument he uses can establish agreement in the final amount of action without distinguishing whether that action develops in the same time. The distinction follows from the dynamics of the measuring instrument itself. If two phenomena develop on different time scales that are both short compared with the instrument's motion, the final observable response may be much the same. This gives a specific limitation to the inference from equal readings. Their equality supplies evidence about one quantity but not necessarily about the full histories of the electrical effects giving rise to those readings. Modern instrumentation similarly distinguishes measurements of cumulative quantities from time-resolved signals, which can retain information about the evolution of a phenomenon. Faraday's point is more than uncertainty concerning small differences in magnitude. Even a substantial difference in two temporal profiles may escape a measurement that responds mainly to their final integrated effect.",
+    "deepDive": "This remark closes a set of comparisons in the Fourteenth Series. Faraday had put different materials, such as copper, shellac or plain air, between coils, to see whether they changed the magnetic influence passing through. The needle said no: the final amount was equal on both sides.\n\nThen he thinks about the needle. It takes a while to swing, and the effects he is studying rise in a tiny fraction of that time. If one rose more slowly than the other, the needle would not show it. So he marks this as a possibility that his experiments cannot rule out.\n\nHe had good reason to wonder. A sheet of copper does delay a changing magnetic effect, because currents arise within it, and this could be shown when faster instruments came along. Today an engineer would watch the signal on an oscilloscope, which draws its whole course from moment to moment. Many measurements still give just a total, though, and a total hides its own history.",
     "keywords": [
       "measurement",
       "timing",
@@ -917,16 +917,16 @@
       "signals",
       "resolution"
     ],
-    "bridgePrompt": "What kinds of differences might measurements that record only final amounts fail to capture?",
+    "bridgePrompt": "What do I miss when I look only at how things turned out?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What possible difference does Faraday say his instrument may not reveal?",
+      "question": "What might Faraday’s instrument have failed to show?",
       "options": [
-        "A difference in the final amounts it can already resolve.",
-        "A difference in the names of the two compared materials.",
-        "A difference in the timing of otherwise equal final effects."
+        "That the two effects ended with different strengths",
+        "That the two effects took different times to build",
+        "That the two effects had come from separate causes"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   }
 ]
