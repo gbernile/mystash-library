@@ -5,12 +5,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Tool design can shorten the learning curve",
-    "insight": "Babbage describes a glass-cutting tool whose guide maintains the angle previously learned through extensive practice. He sees the improvement as reducing both training time and wasted materials. The example illustrates how incorporating a particular skill into equipment can change the requirements for completing a precise task.",
-    "takeaway": "When evaluating a repetitive task, examine whether better tool design could reduce the difficulty of learning its essential movements.",
+    "insight": "Cutting glass once took years to learn, and a lot of glass was broken along the way. Then someone built the hardest part of the skill, holding the diamond at the right angle, into the tool itself. A beginner could now do on the first day what used to come only with long practice.",
+    "takeaway": "Use a simple template to mark repeated shapes on wrapping paper before cutting them.",
     "sourceQuote": "Almost the whole of the time consumed and of the glass destroyed in acquiring the art of cutting glass, may now be saved by the use of an improved tool.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 1: Sources of the Advantages arising from Machinery and Manufactures (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00029",
-    "deepDive": "Babbage compares two historical ways of using a diamond to cut glass. In the older method, apprentices had to discover and maintain the necessary orientation through practice, with unsuccessful attempts using up glass. The newer tool incorporates a guide arranged by someone who already knows how to obtain the desired effect. A beginner can then use the tool without independently mastering every adjustment required by the older method. The advantage concerns the distribution of expertise: the knowledge needed to prepare the tool remains important, but the operation performed by each subsequent user becomes easier. This may reduce the time required to train additional workers and the material used during training. It does not imply that workers need no instruction or that the tool will perform correctly under every condition. Equipment still needs to be selected, adjusted, checked, and maintained. The economic significance of Babbage's example lies in recognizing that some design improvements change the cost of acquiring a skill, rather than merely increasing the speed of an already expert operator.",
+    "deepDive": "Babbage opens his book with the advantages of tools, and the glazier’s diamond is one of his first examples. In the old method the stone sat in a round holder. Apprentices had to find the exact cutting angle by feel and then keep to it. After seven years, he says, many were still only fairly good at it.\n\nThe new version set the diamond in a small square of brass. One skilled person filed the brass until the stone cut cleanly when pressed against a ruler. After that, anyone could press the brass to a ruler and get the same angle, even with an unsteady hand.\n\nThe skill did not vanish. It moved from every user to the one person who prepared the tool. Someone still had to know what a good cut was, and a tool like this still needs care and checking. The gain Babbage points to is in learning time and broken glass, more than in the speed of an expert.",
     "keywords": [
       "glass",
       "tools",
@@ -18,16 +18,16 @@
       "design",
       "precision"
     ],
-    "bridgePrompt": "How might the design of a tool change the time and materials required to learn a particular operation?",
+    "bridgePrompt": "Which part of a task could a good guide make easier?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What advantage does Babbage identify in the improved glass-cutting tool?",
+      "question": "What does the improved glass-cutting tool save?",
       "options": [
-        "It incorporates guidance that reduces time and material spent learning the operation",
-        "It chiefly increases the strength required to perform a given cut",
-        "It allows apprentices to practise for longer using the original equipment"
+        "Time and glass spent preparing the sheet for sale",
+        "Time and glass spent learning the skill of cutting",
+        "Time and glass spent producing each cutting blade"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -36,12 +36,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Needle shape helps needles sort themselves",
-    "insight": "Babbage explains a workshop method in which a large collection of randomly oriented needles is arranged in parallel using a tray. The process takes advantage of the elongated shape of the needles and their tendency to align. It illustrates how a useful mechanism can exploit properties already present in its materials.",
-    "takeaway": "Look for features of a material that could make a repetitive handling or sorting task easier.",
+    "insight": "Lining up twenty thousand tangled needles one by one would take many hours. Shaken in a shallow tray, they do it themselves in minutes, because long thin things tend to settle side by side. A simple tool can beat a lot of patient handwork when it lets the shape of the material do the job.",
+    "takeaway": "Sort a drawer of utensils by their shapes before trying to organize every item by hand.",
     "sourceQuote": "Yet this is an operation which must be performed many times in the manufacture of needles; and it is accomplished in a few minutes by a very simple tool",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 1: Sources of the Advantages arising from Machinery and Manufactures (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00029",
-    "deepDive": "The author describes the apparently tedious task of arranging many thousands of needles that have been mixed in a container. Individually handling each needle would consume considerable time, especially when the operation needs to occur repeatedly. Babbage reports that the operation can be carried out in minutes using a simple tray. Its shape and movement work with the tendency of slender objects to settle alongside one another. The approach is significant because it does not depend on a complex machine individually identifying and repositioning each object. It instead creates conditions in which the objects can settle into a useful arrangement. The process exploits a characteristic of the objects themselves, which means that the same device might not work equally well on items of a very different shape or weight. Even within one product type, handling requirements can differ. The example offers a practical way to think about machinery and organization: sometimes a process can be improved by studying how materials naturally respond to a common treatment, instead of treating every item as a separate task.",
+    "deepDive": "Babbage picks this as one of the simplest tools he knows. The needles lie jumbled in a box, pointing every way. A worker puts them in a small sheet-iron tray, slightly hollow at the bottom, and shakes it with a slight lengthwise motion. When two needles cross, they fall and come to rest next to each other. Three or four minutes are enough.\n\nThe example comes early in the first chapter, right after he explains the difference between a tool and a machine. A tool is usually simpler and worked by hand. This one has no moving parts at all.\n\nIt works because needles are smooth, thin and have nothing sticking out to catch on. Objects of another shape would need another trick. The useful habit is to look at how a thing behaves when it is tipped, shaken or poured before handling every piece separately.",
     "keywords": [
       "needles",
       "sorting",
@@ -49,16 +49,16 @@
       "materials",
       "design"
     ],
-    "bridgePrompt": "What properties of an item could help a batch of such items reach a useful arrangement without being handled one by one?",
+    "bridgePrompt": "What could you sort more easily using its shape or size?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What makes the needle-arranging process economical in Babbage’s example?",
+      "question": "Why is the simple needle-sorting tool useful?",
       "options": [
-        "It requires an operator to place each needle into a separate compartment",
-        "It uses the needles’ own shape in a simple batch operation",
-        "It achieves the desired result chiefly by manufacturing each needle individually"
+        "It can turn all the needles eye-end first",
+        "It can straighten many bent needles at once",
+        "It can align many needles in a single batch"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -67,12 +67,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Steady operation matters more than speed alone",
-    "insight": "Babbage emphasizes maintaining a consistent operating rate rather than merely maximizing the speed of machinery. He treats control of movement as part of preserving effective performance and useful life. The benefits of a given operating pattern depend on the equipment, the task, and the circumstances under which it is used.",
-    "takeaway": "When comparing equipment performance, examine consistency of operation as well as the maximum speed achieved.",
+    "insight": "A machine that races and slows does worse work and wears out sooner. Keeping an even pace protects both the result and the equipment. That is why engineers built parts whose only job is to hold the speed steady, adding no power at all and still making the whole machine more useful.",
+    "takeaway": "Set your mixer at a steady speed suited to the batter instead of repeatedly turning it up and down.",
     "sourceQuote": "Uniformity and steadiness in the rate at which machinery works, are essential both for its effect and its duration.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 3: Regulating Power (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00098",
-    "deepDive": "The chapter on regulating power describes mechanisms intended to keep moving equipment operating within suitable limits. Babbage mentions the governor of a steam engine and devices used with water wheels and windmills. Their significance in this argument lies in regulating motion rather than supplying additional power. Machinery that moves irregularly may produce inconsistent results even if its average output appears satisfactory. Sudden variations can also increase strain on components or create additional requirements for adjustment. A regulator addresses a separate dimension of performance from the total amount of power supplied. The ideal operating pattern varies with the process: some activities demand carefully controlled variation rather than an unchanging speed, while others require a steady rate. Babbage's nineteenth-century examples should not be treated as operational guidance for modern industrial equipment. They instead clarify a general economic issue in comparing equipment. Effective output, durability, and the resources required to maintain acceptable performance can be more informative measures than the greatest speed a machine can temporarily reach.",
+    "deepDive": "This sentence opens Babbage’s short chapter on regulating power. His first example is the governor of the steam engine, a device that keeps the engine from running too fast. The same idea, he says, controlled the water wheels that drove spinning machines and the windmills that drained the English fens.\n\nHe adds a case from the dockyard at Chatham, where a heavy platform used to raise timber came down under the control of a governor. The weight was so great that the governor itself was slowed by making it turn in water.\n\nSteam engines, mills and dockyards needed this badly, because sudden changes in speed strained the parts and could be dangerous. Not every job wants one fixed speed, and some work depends on careful changes of pace. Babbage’s point is about control: a speed that suits the work and does not wander. His machines are nearly two centuries old, so the examples are history, and the principle is what remains.",
     "keywords": [
       "machinery",
       "regulation",
@@ -80,16 +80,16 @@
       "stability",
       "performance"
     ],
-    "bridgePrompt": "How might an equipment comparison change if consistency of performance matters alongside peak output?",
+    "bridgePrompt": "Where does a steady pace give you a better result than rushing?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What feature of machinery does Babbage emphasize in discussing regulation?",
+      "question": "What aids both a machine’s performance and its useful life?",
       "options": [
-        "Keeping the machine at its greatest sustainable operating speed",
-        "Ensuring the power supply rises with each increase in workload",
-        "Maintaining a suitable and steady operating rate"
+        "A steady speed that is suited to the work",
+        "A regular rise in speed during the work",
+        "A very high speed for each given task"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -98,12 +98,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "News can reach a port before its ships",
-    "insight": "Babbage describes a signaling arrangement that allowed merchants in Liverpool to communicate with their ships before arrival. Faster information can enable preparation to begin while goods are still in transit. Its value depends not only on the speed of the signal but also on the reliability and usefulness of the information conveyed.",
-    "takeaway": "Identify what preparations become possible when reliable information arrives before the goods or people it concerns.",
+    "insight": "News can travel faster than the goods it is about. In Liverpool, merchants could exchange signals with their own ships long before the ships reached port. The cargo came no sooner, but the people waiting for it had time to get ready, and that head start was worth paying for.",
+    "takeaway": "Send your estimated arrival time before a visit so your host can make any necessary arrangements.",
     "sourceQuote": "At Liverpool a system of signals is established for the purposes of commerce, so that each merchant can communicate with his own vessel long before she arrives in the port.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 4: Increase and Diminution of Velocity (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00107",
-    "deepDive": "Babbage includes commercial communication among the applications of rapid transmission. His example refers to ships that are still approaching Liverpool and merchants who can exchange signals with them before they reach the port. Information about an anticipated arrival can help the people awaiting it prepare the facilities, workers, paperwork, or onward arrangements that may be needed. The signal has value not because it moves the goods faster, but because it can change what recipients know while the movement of goods is still taking place. That value is conditional on the accuracy of the message, whether arrangements can be adjusted in time, and the costs of maintaining the communication system. A message received early may be less useful if conditions change substantially before arrival. Conversely, even brief notice may matter where preparations require coordination among numerous participants. Babbage's historical example illustrates how information flows can influence the operation of commerce separately from the physical speed of transport, allowing improvements in one kind of transmission to complement rather than replace improvements in another.",
+    "deepDive": "Babbage tells this at the end of a chapter on speed. He has been describing the telegraphs of his day, which were not electric. They were lines of stations that passed visible signals from one to the next, set up mostly to carry news in wartime. He expected growing needs to turn them to peaceful uses.\n\nOne of his examples is personal. A comet had been discovered at Marseilles, and the news reached Paris by telegraph during a meeting of scientists. The note was handed to the great astronomer Laplace while Babbage was sitting beside him.\n\nThe passage says only that merchants could communicate with their ships early. What they did with the time is left to the reader, though finding workers, storage or buyers are likely uses. Early news also has limits. It helps only when it is right, and when there is still something you can change before the ship comes in.",
     "keywords": [
       "signals",
       "ports",
@@ -111,14 +111,14 @@
       "logistics",
       "information"
     ],
-    "bridgePrompt": "What kinds of preparation become possible when information about a shipment can reach its destination before the shipment itself?",
+    "bridgePrompt": "What information would you rather receive in advance of a delivery?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What advantage does the Liverpool signaling system illustrate?",
+      "question": "What is the advantage of contacting a ship before it arrives?",
       "options": [
-        "Useful information can arrive before the vessel and enable preparations",
-        "Signals reduce the physical time required for a vessel to travel its route",
-        "Signals eliminate the need for merchants to adjust any arrangements after arrival"
+        "A merchant can begin preparing for the ship’s arrival",
+        "A merchant can add to its cargo during the voyage",
+        "A merchant can shorten its journey to Liverpool"
       ],
       "answerIndex": 0
     }
@@ -129,12 +129,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Measure production while it is happening",
-    "insight": "Babbage describes textile finishing in which manually measuring each length of cloth would consume a substantial portion of the margin earned on a low-priced operation. A measuring mechanism records length as goods pass through the process. The improvement combines measurement with production rather than requiring a separate counting task.",
-    "takeaway": "Look for opportunities to record useful process information without requiring a distinct operation after each item is completed.",
+    "insight": "When a job pays very little per yard, even the time spent measuring can eat up the profit. The answer Babbage describes is to measure while the work is being done. A device records the length as the cloth runs through the worker’s hands, so the count costs almost nothing and nobody has to do it twice.",
+    "takeaway": "Put a measuring jug beside the ingredients so you can record quantities while making the recipe.",
     "sourceQuote": "A machine has, therefore, been contrived for measuring and registering the length of the goods as they pass rapidly through the hands of the operator",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 8: Registering Operations (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00165",
-    "deepDive": "In his chapter on instruments for registering operations, Babbage examines the finishing of large quantities of patterned textiles. Payments for the service depend on the lengths treated, but the price for each unit is small. A separate manual measurement of every completed length could therefore represent a considerable expense relative to the earnings from the activity. The measuring mechanism he describes records length while the goods pass through the operator's hands. This illustrates how information collection can be incorporated into an existing workflow, potentially reducing interruption and the resources needed to establish an accurate account. However, the instrument itself must remain suitable for the range and characteristics of the material, and its readings may require calibration or checks. The cost of the instrument, errors that occur under unusual operating conditions, and the value of the information all affect whether the arrangement is worthwhile. Babbage's emphasis on measurement alongside production helps explain why even a relatively small administrative task can matter when a manufacturing activity is conducted at high volume and low unit margins.",
+    "deepDive": "The setting is a workshop that pressed and embossed cloth. Many hundreds of thousands of yards went through every week, and the price for each piece was small. Stopping to measure it all by hand would have taken a real share of the earnings. The machine also removed the chance of a counting mistake, Babbage says.\n\nThe chapter is about instruments that keep records. Others in it count the strokes of a steam engine or the coins struck by a press. One, called a tell-tale, showed an owner whether the night watchman had pulled his string once every hour.\n\nThe same thinking is everywhere now, from the odometer in a car to the counter on a printer. An automatic count still has to be right, though. A meter that drifts will repeat its mistake all day without complaint, so an occasional check by hand remains worth the trouble.",
     "keywords": [
       "measurement",
       "production",
@@ -142,16 +142,16 @@
       "recording",
       "costs"
     ],
-    "bridgePrompt": "When might recording a measurement during production be more useful than measuring each item after completion?",
+    "bridgePrompt": "What could you measure as you go rather than returning to measure later?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why is integrated measurement useful in Babbage’s textile example?",
+      "question": "Why measure cloth as it passes through the operator’s hands?",
       "options": [
-        "Separating measurement from production would make the cloth itself more expensive to acquire",
-        "Separate measurement would consume significant time relative to the small charge per unit",
-        "Counting the finished items individually would make it unnecessary to establish their lengths"
+        "To reduce the amount of cloth required for the work",
+        "To keep separate measurements for each kind of cloth",
+        "To avoid the time and cost of a separate measuring step"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -160,12 +160,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Meters connect charges to actual use",
-    "insight": "Babbage considers the use of a gas meter to record the quantity supplied to an individual consumer. He hopes that charging by actual consumption rather than less precise arrangements will reduce waste. The effects depend on metering costs, pricing structure, reliability of readings, and how consumers respond to measured charges.",
-    "takeaway": "When comparing service charges, examine how usage is recorded and how different payment arrangements affect incentives.",
+    "insight": "A gas meter shows how much each household has actually used. Babbage hoped that paying for the real amount would make people stop wasting gas. The gas maker could then charge less and still earn the same profit, so the careful customer would no longer be paying for the careless one.",
+    "takeaway": "Read the usage figures on your latest utility bill to see whether you consumed more or less than last month.",
     "sourceQuote": "They are of various forms, but all of them intended to register the number of cubic feet of gas which has been delivered.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 8: Registering Operations (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00165",
-    "deepDive": "Babbage discusses the gas meter as a device that records the quantity of a service provided. He believes that if consumers are charged according to actual use, they have a reason to consider how much they consume, whereas a charge unrelated to volume may give them less reason to limit it. He hopes this will benefit both customers and suppliers. The prediction is conditional. Installing, reading, and maintaining meters has a cost, and changes in prices may influence different groups of users differently. Flat-rate charging can offer predictability and reduce administrative requirements, while charging for measured consumption can reflect differences in usage more closely. A meter also does not by itself determine the price per unit or identify the efficient level of consumption. Those decisions depend on the objectives and circumstances of the utility. Babbage's example identifies the role played by measurement in making a consumption-based pricing arrangement feasible, allowing it to be compared with other forms of charging without assuming that one is best for every service.",
+    "deepDive": "Gas lighting was still new when Babbage wrote in 1832, and he had often seen gas used with great waste. His remedy was simple: make meters cheap and put one in every home. They came in different forms, but all of them recorded the cubic feet delivered.\n\nHe puts the gas meter in his chapter on machines that count and record. A few lines later he suggests the same for London’s water companies. Metered water, he thought, would save much that was running to waste and end unfair differences between the rates charged to different houses.\n\nWhat he offers is a prediction, with no figures to back it. Meters cost money to install and read, and people do not all respond to a bill in the same way. A meter also does not say what a fair price is. It gives both sides a number they can check, and the argument about price can start from there.",
     "keywords": [
       "meters",
       "utilities",
@@ -173,16 +173,16 @@
       "pricing",
       "measurement"
     ],
-    "bridgePrompt": "How might different methods of charging for a shared service influence how people use it?",
+    "bridgePrompt": "What does an actual usage figure tell you that a flat charge cannot?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What economic role does the gas meter have in Babbage’s argument?",
+      "question": "What does the gas meter record?",
       "options": [
-        "It calculates an appropriate price for every individual unit of consumption",
-        "It reduces consumption independently of the system of charging for gas",
-        "It records delivered quantity so that charges can reflect measured consumption"
+        "The pressure of the gas that is delivered",
+        "The amount of gas that has been delivered",
+        "The cost of the gas that has been delivered"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -191,12 +191,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Accurate cuts leave more usable wood",
-    "insight": "Babbage compares cutting a tree into boards with an axe or adze and with a saw. He argues that a narrow, controlled cut can leave much more of the original material available for use. The material saved depends on the thickness of the boards and the method employed.",
-    "takeaway": "When assessing a manufacturing improvement, compare the amounts of usable material recovered rather than considering its operating speed alone.",
+    "insight": "Exact work wastes less. When every cut is clean and every piece comes out the same, more of the raw material ends up in the finished product and less on the floor. Machines do more than save time, then. With costly material, a precise tool can pay for itself in what it leaves unspoiled.",
+    "takeaway": "Plan your cuts on a sheet of wrapping paper before cutting so the largest possible offcuts remain useful.",
     "sourceQuote": "The precision with which all operations by machinery are executed, and the exact similarity of the articles thus made, produce a degree of economy in the consumption of the raw material which is, in some cases, of great importance.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 9: Economy of the Materials Employed (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00191",
-    "deepDive": "Babbage includes the conservation of raw material among the economic advantages that machinery may offer. His illustration is the conversion of a trunk into planks. If a trunk is split into sections and the sections then shaped with an axe or adze, much of the material can be removed while forming reasonably even surfaces. The relative loss may be particularly large for thin planks. A saw produces a comparatively narrow passage through the wood and can produce boards of more uniform thickness. Babbage argues that this permits more of a given trunk to be converted into the intended product. This is a different consideration from merely completing the work more quickly. Material yield matters whenever the raw material represents a substantial part of production costs or is difficult to obtain. The exact benefit remains particular to the equipment, the desired dimensions, and the quality of the timber. Equipment costs and the possibility of finding other uses for the removed material also affect the overall comparison.",
+    "deepDive": "Babbage opens a chapter on saving materials with this claim and proves it with a tree. In the earliest days, he says, a trunk was split into a few parts and each was hewn flat with a hatchet or adze. At least as much wood was probably wasted as was turned into planks. With thin planks the loss was larger still.\n\nThe saw reversed this. Cutting thick planks wasted very little. Even at one inch thick, the loss was no more than an eighth of the wood.\n\nHe is fair about the limit. When wood is cut into very thin sheets for veneer, the sawdust once again takes a big share, because each cut is wide compared with the sheet it makes. So the benefit depends on the job. How much a better tool saves is something to work out for each case, with the price of the tool and of the material both in view.",
     "keywords": [
       "wood",
       "cutting",
@@ -204,16 +204,16 @@
       "materials",
       "precision"
     ],
-    "bridgePrompt": "How could two methods producing identical boards differ in the amount of wood they require?",
+    "bridgePrompt": "Which material could you use more carefully by marking it before cutting?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which economy does Babbage identify in this comparison?",
+      "question": "What material saving does precise cutting offer in this example?",
       "options": [
-        "More of the original timber can become usable boards",
-        "More uniform boards permit timber to be purchased at a lower price",
-        "A thinner board requires fewer manufacturing operations than a thicker one"
+        "More of the finished boards become uniform",
+        "More of the timber becomes usable boards",
+        "Less care is needed in selecting the timber"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -222,12 +222,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Any lid can fit any box",
-    "insight": "Babbage describes setting a cutting tool against a fixed stop so that a series of circular boxes and lids have matching dimensions. A single careful adjustment can replace repeated fitting of individual pairs. The result is not merely similar objects, but parts that can be used interchangeably.",
-    "takeaway": "Consider whether standard dimensions would allow individually produced parts to work together without laborious custom fitting.",
+    "insight": "Set the tool once, with care, and the next thousand boxes need no extra care at all. The cutter always stops at the same place, so every box fits every lid. Matching pairs by hand becomes unnecessary, and a lost or broken lid can be replaced with any other from the same run.",
+    "takeaway": "Store containers and their compatible lids together so you can find matching ones quickly.",
     "sourceQuote": "After this adjustment, if a thousand boxes are made, no additional care is required; the tool is always carried up to the stop, and each box will be equally adapted to every lid.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 10: Of the Identity of the Work When It is of the Same Kind, and its Accuracy when of Different Kinds (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00199",
-    "deepDive": "In Babbage’s account of identical articles, the example is an ordinary circular box with a lid that must fit snugly over its lower part. The operator first advances the cutting tool and finds the desired fit by trial. Once the appropriate position has been established, the stop allows the tool to return to the same position for each succeeding piece. Babbage emphasizes the resulting relationship between pieces: any lid from the series should fit any lower part. A manufacturer need not retain the exact pair originally made together or repeat the trial adjustment for every box. The principle depends on holding relevant dimensions within a suitable range, not on all details of the finished objects being completely identical. Materials may change shape, tools may wear, and the setup itself may require occasional checking. Babbage's example helps explain the practical significance of controlled repetition. Standardized dimensions can affect assembly, inspection, replacement, and the usefulness of goods after sale, as well as the immediate cost of producing them.",
+    "deepDive": "Babbage’s example is a plain round box turned on a lathe. The maker moves the cutting tool forward little by little and tries the lid until it closes snugly. That position is then fixed with a stop. From there on the tool simply goes up to the stop every time.\n\nHe calls the sameness of things made by one tool remarkable and yet no surprise. Printing works in the same way: every impression from one copper plate carries the same tiny marks, and a careless worker cannot leave any out.\n\nParts that fit one another without being matched became a foundation of modern industry, from screws to car parts. In practice no two pieces are perfectly identical. Tools wear down and wood swells with damp, so makers check now and then and allow a small margin. What counts is that the pieces are close enough to swap.",
     "keywords": [
       "boxes",
       "fitting",
@@ -235,16 +235,16 @@
       "standards",
       "assembly"
     ],
-    "bridgePrompt": "When does the ability to exchange parts between objects matter more than making each object individually?",
+    "bridgePrompt": "Which objects become easier to use when their parts are interchangeable?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What is distinctive about the result of the fixed tool adjustment?",
+      "question": "What can a maker achieve by cutting every box up to the fixed stop?",
       "options": [
-        "Each lid can be made to fit a uniquely shaped lower part",
-        "Lids from different boxes can fit the other lower parts",
-        "Different box sizes can be made without changing the tool position"
+        "Every box can fit any one of the lids",
+        "Every box can use lids of several sizes",
+        "Every box can be cut to a different size"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -253,12 +253,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "More copies can justify a better master",
-    "insight": "Babbage observes that making numerous copies from one original changes what manufacturers can spend on the original itself. An expensive, carefully prepared master may be economical if many objects inherit its features. The quality advantage depends on the copying process transmitting those features accurately to subsequent specimens.",
-    "takeaway": "Compare the effort spent perfecting a reusable master with the cumulative effort needed to create each instance separately.",
+    "insight": "The more copies you plan to make, the more care the original deserves. Extra hours spent on the master are shared out over every copy, so the cost for each one becomes tiny. Any improvement in the original also shows up again in every piece that comes from it.",
+    "takeaway": "Make one well-designed invitation template before preparing individual copies for a large guest list.",
     "sourceQuote": "Almost unlimited pains are, in some instances, bestowed on the original, from which a series of copies is to be produced; and the larger the number of these copies, the more care and pains can the manufacturer afford to lavish upon the original.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 11: Of Copying (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00204",
-    "deepDive": "Babbage treats copying as a general principle behind many different kinds of manufacture. When the same device, pattern, or original is used to produce many objects, careful work on the original can influence all the copies rather than just one. That gives the maker more reason to invest in getting its dimensions, markings, or other relevant properties right. A tool whose preparation costs far more than an individual item can therefore be worth constructing when its cost is distributed across a sufficiently large number of specimens. Quantity alone is not the whole argument: the original also needs to contribute to the quality or usefulness of the resulting copies. Errors in the original can be transmitted just as effectively as desirable features. The number of copies eventually required, the life of the equipment, and the precision of the copying process all influence the decision. This reasoning helps explain why Babbage considers the preparation of a master to be a distinct economic decision, rather than evaluating it against the selling price of only one finished item.",
+    "deepDive": "This is the opening of the longest chapter in Babbage’s book. He sees copying at work across most of industry, and he means it in the widest sense: printing, casting, molding, stamping and punching all repeat one original many times. Much of the low price of factory goods, he believes, comes from this.\n\nThe numbers can look strange. A tool, he says, may cost five or even ten thousand times as much as one of the objects it makes, and still be a sensible purchase. A steel punch or an engraved copper plate earns its cost back over a very long run.\n\nThe same rule works against a careless maker, because a flaw in the master is copied just as faithfully. And if only a few copies are needed, all that polish may never pay. The number of copies is what decides how much care is worthwhile, so it helps to guess it honestly before starting.",
     "keywords": [
       "copies",
       "masters",
@@ -266,14 +266,14 @@
       "reproduction",
       "investment"
     ],
-    "bridgePrompt": "How should expected reuse influence the amount of care spent preparing an original?",
+    "bridgePrompt": "Which item would benefit from a carefully prepared template?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why might a manufacturer spend heavily on a master object?",
+      "question": "Why might a maker lavish more care on an original used to make many copies?",
       "options": [
-        "A more expensive master makes each later copy individually more valuable by definition",
-        "A large series of copies requires the master to be replaced after each use",
-        "A large series of copies can share the benefits and cost of preparing it"
+        "Each copy requires a separate version of the master",
+        "Each copy increases the sale price of the master",
+        "Each copy shares the cost and benefits of the master"
       ],
       "answerIndex": 2
     }
@@ -284,12 +284,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Bring blank forms to a factory visit",
-    "insight": "Babbage wants investigators visiting workshops to record facts promptly without interrupting their observations. He recommends preparing questions before a visit and leaving spaces for numerical answers. The form directs attention to useful details and reduces the effort of taking notes during a brief examination of unfamiliar machinery.",
-    "takeaway": "Prepare a short record sheet for recurring observations, leaving room for unexpected information and follow-up questions.",
+    "insight": "You can learn far more from a short visit if you write your questions down first. Leave a blank after each one, and most answers can be filled in with a single number. Your eyes stay on the machines, and the facts are on paper before you have time to forget them.",
+    "takeaway": "Bring a short list of questions with space for notes the next time you view a rental property.",
     "sourceQuote": "In such cases, therefore, it is advisable to have prepared beforehand the questions to be asked, and to leave blanks for the answers, which may be quickly inserted, as, in a multitude of cases, they are merely numbers.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 12: On the Method of Observing Manufactories (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00324",
-    "deepDive": "In his chapter on observing manufactories, Babbage advises investigators to commit information to writing as soon as possible. Numbers are especially easy to forget or confuse after a busy visit. At the same time, writing a complete account of everything heard during a tour can interrupt the investigator's examination of the operations or equipment. A prepared list of questions with spaces for short answers offers a way to manage these competing demands. For information such as quantities, measurements, or expense figures, a number may be all that needs recording immediately. Babbage also says that different manufactures require their own lists, and that observing a factory can help improve the questions. This makes the list an adaptable aid rather than a universal checklist imposed on every situation. Its usefulness depends on asking relevant questions and understanding what each recorded figure means. An investigator also needs to notice matters not anticipated on the form, and should not mistake a conveniently written response for a verified measurement or complete account.",
+    "deepDive": "Babbage had toured a great many workshops, and here he passes on his method to curious readers. Information should be written down as soon as possible, he says, above all when it includes numbers. Yet writing while someone is talking interrupts the looking, which is the reason for being there.\n\nSo he prints his own list of questions in the chapter. He even suggests binding a hundred blank forms into a pocket book to carry around. Each trade needs its own list, and the list gets better after the first visit, once you know what matters.\n\nA form has a weakness that is easy to miss. It catches what you thought of beforehand and says nothing about the surprise in the corner. A number given by a guide is also only that person’s word. The blanks save time, and the visitor still needs to look around and ask one more question.",
     "keywords": [
       "observation",
       "forms",
@@ -297,16 +297,16 @@
       "records",
       "factories"
     ],
-    "bridgePrompt": "What questions would be worth writing down before observing an unfamiliar process?",
+    "bridgePrompt": "Where would a prepared list of questions help you make better observations?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Babbage suggest carrying a prepared list of questions?",
+      "question": "Why bring a prepared sheet of questions on a factory visit?",
       "options": [
-        "It helps record precise information with less interruption to observation",
-        "It allows one identical set of questions to establish all useful facts about every factory",
-        "It removes the need to examine machinery once the questions have been answered"
+        "It helps the visitor limit the inquiry to a single process",
+        "It helps the visitor record details with less interruption",
+        "It helps the visitor dispense with further written notes"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -315,12 +315,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "A large order can change the equipment",
-    "insight": "Babbage describes a manufacturer who initially made an iron tank on trial but adopted equipment specifically for its production after receiving a much larger order. He distinguishes making a small number of articles from manufacturing many. The prospect of recurring work changes whether a purpose-built tool is worth the investment.",
-    "takeaway": "Before buying specialized equipment, assess how reliably enough work will arrive to justify making that commitment.",
+    "insight": "Making one of something and making thousands are two different jobs. For a single iron tank, ordinary tools were good enough. An order for two thousand made it worth building special tools, and those tools then cut the cost of every tank. The size of the order changed the way the work was done.",
+    "takeaway": "Compare the cost of a cookie cutter with cutting every piece by hand before baking dozens of cookies.",
     "sourceQuote": "The magnitude of the order made it worth his while to commence manufacture, and to make tools for the express business.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 13: Distinction Between Making and Manufacturing (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00370",
-    "deepDive": "Babbage illustrates the difference between making individual articles and manufacturing them in large numbers through evidence provided by Mr Maudslay about an order for iron tanks. The first tank was a trial, and the work could be undertaken using less specialized equipment. When a continuing order was proposed, Maudslay had reason to design tools expressly for the work. The proposed quantity changed the available economic options. Instead of asking only how the tank could be produced with tools already on hand, the manufacturer could ask which equipment would be appropriate if the activity became frequent. A customer commitment can therefore affect the cost of each item by making a change in production methods worth considering. The calculation still depends on the reliability of the order, the expense and useful life of the new tools, and how much work they actually save. Equipment designed for a narrow purpose may have little use if demand disappears. Babbage's example places expected orders alongside technical feasibility when explaining a manufacturer's investment decision.",
+    "deepDive": "Babbage takes the story from evidence given to Parliament by Henry Maudslay, a famous London engineer. The Navy Board asked him for iron water tanks for ships. He was unwilling, since it was not his line of work, but he made one as a trial. Punching its 1,680 rivet holes cost seven shillings.\n\nThen the Navy offered a large, steady order. Maudslay made tools for the purpose, and the cost of the holes fell to ninepence a tank. He delivered ninety-eight tanks a week for six months, and the price of each dropped from seventeen pounds to fifteen.\n\nFor Babbage this shows the line between a maker and a manufacturer. The maker thinks about doing the job well, and the manufacturer must also arrange the whole system to keep the cost low. Special tools are a bet, however. If the orders stop, a machine built for one product may have nothing else to do.",
     "keywords": [
       "orders",
       "equipment",
@@ -328,16 +328,16 @@
       "investment",
       "production"
     ],
-    "bridgePrompt": "What would change your choice of equipment if a trial order became a reliable continuing contract?",
+    "bridgePrompt": "What tool becomes worthwhile when you repeat the same job often enough?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What changed between the trial tank and the larger contract?",
+      "question": "What did the larger order for tanks make worthwhile?",
       "options": [
-        "The continuing order justified purchasing more existing general-purpose tools",
-        "The continuing order justified investment in tools made specifically for the work",
-        "The continuing order made it preferable to contract out production of the tanks"
+        "Making new tools specially for producing tanks",
+        "Buying additional tanks to test the original design",
+        "Purchasing finished tanks from another factory"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -346,12 +346,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Some quality is hidden beneath the surface",
-    "insight": "Babbage notes that purchasers cannot always inspect the underlying materials or construction of finished hardware without damaging it. This creates a distinction between the qualities a buyer can readily observe and those that matter during later use. Surface appearance alone may provide inadequate grounds for comparing products.",
-    "takeaway": "Look for reliable ways to establish important hidden properties of a purchase without assuming that an attractive finish proves them.",
+    "insight": "Some things cannot be checked without ruining them. A buyer can look at a shiny piece of hardware from every side and still not know what lies underneath, because finding out would mean scraping it. The buyer has to rely on something other than the eye, and a poor product can pass for a good one.",
+    "takeaway": "Look for independent durability tests when choosing appliances whose internal construction you cannot inspect.",
     "sourceQuote": "There are many articles of hardware which it is impossible for the purchaser to verify at the time of purchase, or even afterwards, without defacing them.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 15: On the Influence of Verification on Price (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00406",
-    "deepDive": "In discussing the quality of manufactured goods, Babbage points to finished articles of hardware whose underlying construction is not readily visible to a buyer. The example concerns items with a surface coating, where the material beneath the coating contributes to properties that matter during use. Scraping or otherwise removing part of the finished surface may reveal information, but it can also spoil the product. The buyer therefore faces a difficulty that may not be solved by inspecting the outside more carefully. Comparing prices or appearances is easier than comparing a property that cannot be observed directly. Independently established specifications, suitable testing, knowledge of production methods, and credible guarantees may provide other kinds of evidence, depending on the particular article. Their usefulness depends on whether they relate to the properties the purchaser actually needs and can be trusted. Babbage's observation does not establish that inexpensive goods are necessarily inferior or that all makers conceal defects. It identifies a limitation of inspection that matters when significant differences in quality are hidden within apparently similar finished products.",
+    "deepDive": "Babbage’s example is the metal fittings of horse harness and coaches. Good ones were strong wrought iron covered with silver, firmly attached with hard solder. Cheaper ones used weaker cast iron, and a very thin silver sheet stuck on with soft solder that a little heat could loosen. In the shop they looked alike.\n\nThe difference mattered. Babbage says serious accidents often happened when harness gave way on the road.\n\nThis belongs to a chapter on how the trouble of checking goods affects their price. If quality is hard to verify, that trouble becomes part of what the buyer pays. He is not saying that every seller cheats or that every cheap thing is bad. The gap he describes is one that tests, guarantees and a maker’s good name try to fill today, and each of them is only as good as the people behind it.",
     "keywords": [
       "hardware",
       "quality",
@@ -359,14 +359,14 @@
       "materials",
       "verification"
     ],
-    "bridgePrompt": "What kinds of evidence can help compare products when their important qualities are not visible?",
+    "bridgePrompt": "Which quality matters to you in a product but cannot be judged by looking at it?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What difficulty does the finished hardware example illustrate?",
+      "question": "What problem does the purchaser of finished hardware face?",
       "options": [
-        "Differences in surface appearance directly establish which underlying materials were used",
-        "Knowing the raw material prices establishes the quality of every finished item",
-        "Important properties may be impossible to establish through an ordinary nondestructive inspection"
+        "Its finish may need comparing with similar products",
+        "The cost of buying it may exceed the cost of testing",
+        "Certain qualities may require damaging the item to test"
       ],
       "answerIndex": 2
     }
@@ -377,12 +377,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "One factory’s product is another’s raw material",
-    "insight": "Babbage notes that manufacturers ordinarily call certain already processed substances raw materials. Iron ready for a toolmaker has already required considerable transformation from ore. The boundary between material and labor in a maker’s accounts therefore depends on which stage of the production chain is being examined.",
-    "takeaway": "When evaluating costs or resource use, identify the production stages already embodied in materials obtained from suppliers.",
+    "insight": "What counts as raw material depends on where you stand. To the person who smelts ore, a bar of iron is a finished product. To the toolmaker who buys it, the same bar is where the work begins. Most things we call raw have already passed through someone else’s hands.",
+    "takeaway": "Look at the ingredient list on a packaged meal and notice which ingredients arrive already processed.",
     "sourceQuote": "Thus iron, when reduced from the ore and rendered malleable, is in a state fitted for application to a multitude of useful purposes, and is the raw material out of which most of our tools are made.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 18: Of Raw Materials (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00486",
-    "deepDive": "Babbage begins his examination of the expense of manufactures by distinguishing labor from what is commonly treated as raw material. The distinction does not mean that raw materials, in this particular accounting sense, have never been changed by human work. His example is malleable iron obtained by processing ore. The iron is already a manufactured substance from one point of view, but a toolmaker can treat it as the starting material for further production. Together with the labor and other resources used at the next stage, it enters the cost of the new product. The example explains why divisions between material purchases and labor costs may depend on the boundaries of a particular enterprise. A business purchasing processed material and another carrying out the earlier transformation itself might report their activities quite differently while participating in similar chains of production. Babbage also introduces a broader theory about labor and costs, which is not established by this illustration alone. The useful distinction here is the practical one between stages of transformation and the point at which a manufacturer acquires an input.",
+    "deepDive": "Babbage begins this chapter with an idea common among economists of his time: that the cost of anything can finally be traced back to the labor that made it. In everyday business, he notes, people stop earlier. At some stage they simply call the substance raw material and count their own work from there.\n\nHe then looks at how much of a price is material and how much is labor. In gold leaf, the gold is worth almost two thirds of the finished article. In silver leaf, the labor costs considerably more than the silver.\n\nThe view that all value comes down to labor was argued over for the rest of the century, and most economists today do not hold it. The plainer observation survives without it. Flour is a product to the miller and an ingredient to the baker, and each price carries the work of the people before.",
     "keywords": [
       "iron",
       "materials",
@@ -390,14 +390,14 @@
       "production",
       "accounts"
     ],
-    "bridgePrompt": "What earlier processes are included in something that a business calls a raw material?",
+    "bridgePrompt": "What everyday material has already undergone a lot of work before you use it?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Babbage count malleable iron as a raw material?",
+      "question": "Why can processed iron be called a raw material?",
       "options": [
-        "It serves as a starting input for toolmaking despite having already been processed",
-        "The work required to transform ore into iron does not contribute to its expense",
-        "The iron industry treats only completely unprocessed ore as a manufactured product"
+        "The toolmaker can use it as an input for making tools",
+        "The toolmaker can exclude the earlier labor costs",
+        "The toolmaker can extract pure metal from its ore"
       ],
       "answerIndex": 0
     }
@@ -408,12 +408,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Check calculations without redoing every step",
-    "insight": "Babbage recounts an organization of large mathematical calculations in which experts prepare methods, intermediate staff translate them into computational tasks, and others perform the arithmetic. The intermediate group can check results without repeating every calculation. He illustrates how verification can be built into the organization of complex intellectual work.",
-    "takeaway": "When organizing extensive calculations, examine whether reliable checks can detect errors without requiring every operation to be repeated.",
+    "insight": "Checking a big calculation does not have to mean doing it all again. The mathematicians in this project had ways to test the finished figures without even looking through the whole of the work. When checking is planned from the start, a few people can vouch for what many others have done.",
+    "takeaway": "Check two items on a long receipt against their shelf prices rather than assuming a correct total proves every price is right.",
     "sourceQuote": "The members of this second section had certain means of verifying the calculations without the necessity of repeating, or even of examining, the whole of the work done by the third section.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 20: On the Division of Labour (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00572",
-    "deepDive": "Babbage describes a project led by Gaspard de Prony for producing mathematical tables. The work was arranged in three groups: the first identified mathematical formulae, the second prepared the numerical work from those formulae, and the third carried out a large amount of relatively elementary calculation. Babbage highlights the second group's ability to check calculations without simply performing the entire work of the third group again. This is a distinction between the effort needed to generate a result and that required to establish confidence in it. Some mathematical structures allow consistency checks or related calculations that would be unavailable in other kinds of task. The source does not establish that every error must have been detected or that all mathematical work can be verified as efficiently. The value of the checking procedure depends on the nature of the results and the kinds of mistakes that could occur. Babbage's example shows that a method for organizing calculation can include a deliberate structure for quality control as well as a structure for assigning the calculations themselves.",
+    "deepDive": "Babbage is describing a huge French project led by Gaspard de Prony to produce new mathematical tables. The work was split into three sections. A few leading mathematicians chose the formulas. Seven or eight skilled people turned these into numbers and handed them on. Sixty to eighty others then did the sums, using only addition and subtraction.\n\nMost of that last group knew no other arithmetic, and Babbage says they were usually more accurate than people who knew more. Their results filled seventeen large volumes, and it was the second section that checked them.\n\nBabbage admired this because he was trying to build a machine that would do the same work, his Difference Engine. The passage does not explain how the checks worked or claim that they caught every slip. Many tasks have no such shortcut, and then the only safe test is to do the work a second time.",
     "keywords": [
       "calculation",
       "mathematics",
@@ -421,16 +421,16 @@
       "tables",
       "accuracy"
     ],
-    "bridgePrompt": "When could an independent consistency check be more useful than repeating an entire calculation?",
+    "bridgePrompt": "Which result could you check without repeating every step?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What role does the intermediate group play in the account?",
+      "question": "What could the second section do in the numerical project?",
       "options": [
-        "It duplicates every calculation carried out by the third group to guarantee agreement",
-        "It prepares numerical tasks and can verify the returned calculations efficiently",
-        "It delegates the selection of mathematical formulae to the elementary calculators"
+        "Choose formulas without consulting the leading experts",
+        "Teach the calculators without preparing numerical tasks",
+        "Check calculations without repeating all the arithmetic"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -439,12 +439,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "The biggest time saving may save little money",
-    "insight": "Using his cost breakdown for making pins, Babbage compares two possible improvements in production. A smaller percentage improvement in an expensive operation can save much more overall than a larger improvement in a cheap one. He recommends deciding where to direct effort by examining how individual costs contribute to the whole.",
-    "takeaway": "Before prioritizing efficiency improvements, estimate how much each activity contributes to the total cost or effort.",
+    "insight": "Before you improve something, find out where the money goes. In pin making, saving a quarter of the time on one costly step would cut the total by about thirteen percent. Halving the time on a cheap step would hardly be noticed. A small gain in the right place beats a big gain in the wrong one.",
+    "takeaway": "Review the largest expenses in your monthly spending before trying to shave pennies off many small purchases.",
     "sourceQuote": "If a method could be contrived of diminishing by one fourth the time required for fixing on the heads of pins, the expense of making them would be reduced about thirteen per cent; whilst a reduction of one half the time employed in spinning the coil of wire out of which the heads are cut, would scarcely make any sensible difference in the cost of manufacturing of the whole article.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 21: On the Cost of Each Separate Process in a Manufacture (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00617",
-    "deepDive": "Babbage presents the example of pin manufacture to show how quantitative analysis can influence decisions about improvement. Instead of assuming that an ingenious change to any operation is equally valuable, he compares the costs of particular steps. In his calculation, saving a quarter of the time used for attaching pin heads would make a considerable difference to the whole expense, whereas halving the time used for spinning wire for the heads would scarcely affect it. The comparison depends on each operation's share of the total cost, not just its potential percentage improvement. This is why a dramatic local change may matter less than a modest improvement elsewhere. His figures relate to the method, wages, and conditions used in his particular analysis, rather than establishing a universal ranking of manufacturing activities. Time saved in an operation might also have benefits not captured by its direct cost, such as allowing other operations to proceed sooner. Babbage's method invites a manufacturer to identify the actual consequences for the entire production system before prioritizing one proposed change.",
+    "deepDive": "Babbage has just gone through the making of a pin, step by step, with the cost of each. Pins were then made by hand by several workers. Fixing on the heads was slow and expensive, while spinning the wire for those heads cost next to nothing.\n\nHe says this is one of the first benefits of knowing your costs: it tells you where improvement should be directed. The pin was already famous in economics, since Adam Smith had used it to explain the division of labor in 1776. Babbage went further by putting a price on every step.\n\nHis figures belong to one trade, with the wages and methods of the time. A cheap step can also matter for other reasons, for instance if it holds up everything after it. Still, the sum is easy to do for a household or a shop, and the answer often surprises people.",
     "keywords": [
       "pins",
       "costs",
@@ -452,16 +452,16 @@
       "operations",
       "priorities"
     ],
-    "bridgePrompt": "How would you decide which of two possible process improvements deserved more attention?",
+    "bridgePrompt": "Which large cost deserves attention before several smaller ones?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Babbage favor improving the pin-head attachment operation?",
+      "question": "Why would saving a quarter of the pin-head attachment time matter more than halving the winding time?",
       "options": [
-        "It offers greater savings in material even though labor time is less important",
-        "It offers more potential to increase the speed of the entire production sequence",
-        "It contributes more to the total expense, so a modest improvement matters more"
+        "Attaching heads accounts for many more stages in production",
+        "Attaching heads accounts for much more of the total cost",
+        "Attaching heads accounts for much more of the wire used"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -470,12 +470,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Printing charges can jump at batch boundaries",
-    "insight": "Babbage explains a pricing convention for press work that counts any incomplete group of 250 sheets as a whole group. Its simplicity makes charges easy to calculate but can make a short experimental printing disproportionately expensive. A unit price quoted by batch does not imply that the cost changes smoothly with quantity.",
-    "takeaway": "When comparing prices, check whether minimum charges or block sizes change the actual cost of the quantity needed.",
+    "insight": "A price can go up in steps. Babbage’s printers charged by the batch of 250 sheets, and any part of a batch counted as a full one. Ordering 251 could therefore cost like 500, while ordering three cost the same as ordering 250. The rule is simple, but it is hard on anyone who wants only a few.",
+    "takeaway": "Price your next bulk print order at two nearby quantities to see if crossing a batch limit costs more.",
     "sourceQuote": "The press work, or printing off, is charged at a price agreed upon for each two hundred and fifty sheets; and any broken number is still considered as two hundred and fifty.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 21: On the Cost of Each Separate Process in a Manufacture (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00617",
-    "deepDive": "Babbage analyzes the cost of making a printed book and describes an arrangement for charging for the press work. A price applies to each group of two hundred and fifty sheets, and any remainder is treated as an additional whole group. He recognizes that a simple charging convention can reduce disagreements over the bill. However, the same arrangement can frustrate someone who only wants a few copies for an experiment, since the charge need not fall in proportion to the reduced quantity. He considers a possible modification to the arrangement. The example illustrates how the structure of a quoted price matters alongside the stated numerical rate. Increasing a quantity within an already charged group can have a different effect on the bill from moving just beyond the boundary into another group. A supplier may also face costs of preparation that do not change much with the size of a small order. Babbage's discussion therefore distinguishes the economic problem of pricing irregular quantities from the technical act of printing copies.",
+    "deepDive": "He knew this from his own book, and he uses its costs as his example. He tells readers what the printing of the volume in their hands was charged at. A sheet cost 5s. 10d. for each 250 copies because the edition was large. For 250 copies alone it would have been eleven shillings.\n\nHe sees the good side of the rule: it leaves nothing to argue about. What bothers him is that workmen would not bend it even for three or four copies made as an experiment. He suggests charging half for anything under fifty, which he thinks would help both sides.\n\nPart of the rule makes sense from the printer’s side, since setting up the press takes time however few sheets are run. The same kind of step shows up today in shipping weights, parking hours and bulk packs, and it is worth finding where the next one begins.",
     "keywords": [
       "printing",
       "batches",
@@ -483,16 +483,16 @@
       "quantities",
       "charges"
     ],
-    "bridgePrompt": "How might minimum order charges change the way a small experiment or print run is planned?",
+    "bridgePrompt": "When has a minimum order or batch charge affected how much you bought?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What disadvantage does Babbage see in the charging convention?",
+      "question": "How is an incomplete batch of printed sheets charged?",
       "options": [
-        "A small or incomplete batch can attract the charge for an entire group of sheets",
-        "An incomplete batch is charged less per sheet than every full batch regardless of preparation",
-        "The printed sheets must all have unique content to count toward a charged group"
+        "As a smaller batch priced according to its actual size",
+        "As a batch of 250 sheets even when fewer are printed",
+        "As a test batch with a separate printing charge"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -501,12 +501,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Factories need the right mix of workers",
-    "insight": "Babbage reasons that production divided into several processes requires suitable proportions of workers in each one. An awkward proportion can leave some capacity underused. Yet he explicitly qualifies his mathematical reasoning: the ideal balance may change with the overall size of a factory, and small departures may have little impact.",
-    "takeaway": "Estimate how staffing and capacity need to fit together before extrapolating a small operation directly to a much larger one.",
+    "insight": "The best mix of workers for a shop of a hundred may be wrong for one of five hundred. Growing is more than multiplying. Babbage also admits that the exact mix is not sacred: a factory can depart from it a little without its goods becoming much more expensive.",
+    "takeaway": "Adjust the number of people preparing and serving food at a busy family event when one station falls behind.",
     "sourceQuote": "That exact ratio which is more profitable for a factory employing a hundred workmen, may not be quite the best where there are five hundred; and the arrangements of both may probably admit of variations, without materially increasing the cost of their produce.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 22: On the Causes and Consequences of Large Factories (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00646",
-    "deepDive": "In his discussion of the number of people employed in factories, Babbage considers a manufacturing activity divided into several distinct processes. If each process requires a particular amount of work, expanding one part of the arrangement without expanding the others appropriately may fail to achieve the intended increase in output. He develops a general principle about advantageous multiples of a workforce of a given composition. However, this passage qualifies the result in two ways. A hundred-person establishment may operate most advantageously with a different proportion of skills from a much larger one, and arrangements somewhat different from the calculated optimum may not appreciably increase costs. The latter observation matters when an apparently precise staffing calculation depends on uncertain estimates of work or productivity. Workers may also have overlapping skills, processes may be reorganized, and equipment may have different capacities at different scales. Babbage acknowledges that his mathematical reasoning cannot be followed rigidly in actual establishments. His conclusion concerns the relationships between activities in a production system rather than prescribing a fixed number of workers for any enterprise.",
+    "deepDive": "Just before this he has laid down a strict-sounding rule. If a job divides best into certain steps that need a certain number of people, a factory should employ that number, or two or three times that number. Anything in between leaves someone partly idle and raises the cost.\n\nThen he loosens it. No real workplace can follow the rule rigidly, he says, though it should be kept in view. The most skilled workers should be counted first, because they are the hardest to keep fully busy at the work they do best.\n\nThe passage is part of his answer to a question people were asking in 1832: why were factories getting so big? His reasoning treats workers as numbers in a sum, and it leaves out their own wishes. It also assumes the work itself stays the same. Reorganizing a job, or training people to do two of them, can change the whole calculation.",
     "keywords": [
       "staffing",
       "capacity",
@@ -514,16 +514,16 @@
       "ratios",
       "processes"
     ],
-    "bridgePrompt": "How might the best proportion of people assigned to different tasks change as a team grows?",
+    "bridgePrompt": "Why might an arrangement that works for three people fail with ten?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What qualification does Babbage make about his staffing calculation?",
+      "question": "How does Babbage qualify his rule about staffing proportions?",
       "options": [
-        "The same proportion must remain optimal at every possible scale of production",
-        "The most advantageous proportions can change with scale and tolerate modest variation",
-        "The relative number of workers in each process ceases to matter in a larger factory"
+        "They may vary by factory size without much extra cost",
+        "They must increase equally in every department as it grows",
+        "They should remain fixed regardless of the factory’s size"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -532,12 +532,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "One workshop’s leftovers can feed another",
-    "insight": "Babbage explains that using all parts of a raw material may encourage two trades to operate together. Residues of one activity can provide useful inputs for another. He treats the possible combination as a way to reduce waste, subject to the commercial value and practical handling requirements of those materials.",
-    "takeaway": "Look at the materials leaving a process and ask whether another activity could use them in their actual condition.",
+    "insight": "What one trade throws away, another can use. When a factory takes care to waste nothing, it sometimes makes sense to bring two trades under one roof that would otherwise have stayed apart. The leftover then has a use a few steps away, and the finished goods can be sold for less.",
+    "takeaway": "Save clean vegetable trimmings suitable for making stock and refrigerate them promptly.",
     "sourceQuote": "An attention to this circumstance sometimes causes the union of two trades in one factory, which otherwise might have been separated.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 22: On the Causes and Consequences of Large Factories (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00646",
-    "deepDive": "Babbage discusses the economy of raw materials as one possible advantage of expanding a manufacturing establishment. Consideration of wasted material may cause two kinds of production to take place together, even though each could otherwise be conducted independently. He illustrates the argument through the ways different portions of animal horn can be directed toward different products. Separating the trades might require extra handling and make using certain portions less convenient. Bringing suitable activities together can create an opportunity to use material that would otherwise have little apparent worth to the first maker. However, there must be a workable use for the residual material and demand for the resulting product. Handling, cleaning, storage, and the equipment required for the second activity can impose additional costs. Sometimes selling the material to a separate specialist may be more advantageous than bringing both activities under one management. Babbage's observation is that flows of material can affect the organization of production itself: the composition of a factory may depend on how the output from one operation relates to the inputs of another.",
+    "deepDive": "Babbage’s example is cattle horn, and he follows one horn through several hands. The tanner buys hides and sells the horns on. A blow against a block of wood knocks out the bony core. The outer horn is sawed into three. The lowest part is flattened into combs. The middle is split into thin, clear sheets that served in cheap lanterns instead of glass.\n\nThe passage comes from his chapter on why large factories exist. Avoiding waste is one of several reasons he gives, together with better use of skilled people and less carrying about.\n\nHe says it happens “sometimes,” and that word matters. In his own example the horns are sold to other makers, so sharing a building is only one way to do it. Combining trades also takes space, equipment and people who know both. The leftover has to be worth more than the trouble of using it.",
     "keywords": [
       "byproducts",
       "materials",
@@ -545,14 +545,14 @@
       "factories",
       "integration"
     ],
-    "bridgePrompt": "When might combining different production activities make better use of their materials?",
+    "bridgePrompt": "What do you tend to discard that could become useful somewhere else?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why might two otherwise separate trades be combined in Babbage’s example?",
+      "question": "Why might two trades benefit from operating in the same factory?",
       "options": [
-        "The two trades necessarily require exactly the same labor and equipment",
-        "Combining any two trades ensures that neither needs to purchase raw material",
-        "Material left by one trade may have a useful role in the other trade"
+        "The trades can do without buying fresh raw materials",
+        "Each trade already uses the same tools for making goods",
+        "One trade can use material left behind by the other"
       ],
       "answerIndex": 2
     }
@@ -563,12 +563,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Factories build roots they cannot easily move",
-    "insight": "Babbage observes that relocating a manufacture involves more than finding a new building. Machinery, suitable premises, and accumulated knowledge among nearby workers all connect an operation to its established location. He nevertheless notes that relocation occurs and can affect wages, so understanding its causes is important to those employed.",
-    "takeaway": "When assessing a possible relocation, distinguish what can travel readily from the facilities and expertise tied to a particular place.",
+    "insight": "A factory that has stood in one place for years is hard to move. Its money is tied up in machines and in buildings made to hold them. The people living around it have learned how the work is done, and that knowledge cannot be packed. Only a strong reason will outweigh all of this.",
+    "takeaway": "List the useful services, equipment, and local contacts you would lose before deciding to move house.",
     "sourceQuote": "When capital has been invested in machinery, and in buildings for its accommodation, and when the inhabitants of the neighbourhood have acquired a knowledge of the modes of working at the machines, reasons of considerable weight are required to cause their removal.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 23: On the Position of Large Factories (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00678",
-    "deepDive": "Babbage’s chapter on the local position of manufactories considers why an industry may remain in an established district even when conditions elsewhere appear attractive. Machinery has to be housed and operated; buildings may have been designed with the production process in mind; and people living nearby have developed knowledge of how to work with the equipment. Such circumstances mean that moving may sacrifice advantages acquired over time or require substantial expenditure recreating them elsewhere. Babbage does not contend that a factory can never move. He refers to evidence about fluctuations in manufacturers' employment and notes the importance of relocation for workers' wages. The economic comparison from the perspective of the owner may therefore differ from the experience of people whose acquired skills and lives are tied to the district. Whether relocation occurs depends on the available alternatives and the value of the combined advantages of the established location. His observation helps explain why the current distribution of manufactures cannot always be understood by examining today's prices and conditions alone, without considering how those productive arrangements developed.",
+    "deepDive": "Babbage is asking why industries gather in certain districts and stay there. Earlier he has noted that a cluster of factories draws buyers from far away and helps to create a regular market. News spreads, and prices become steadier.\n\nMoves did happen. The wool trade had largely left the south of England for the north, where coal for steam engines was much cheaper. He quotes a parliamentary report on this, which also blames some workers for driving employers away by refusing what it calls reasonable terms. That was the view of a committee, and workers of the time would often have told it differently.\n\nHe adds that workers have most to gain from understanding why industries leave, because their wages depend on it. The passage says nothing about what a town should do when the reasons for staying run out, a question many places have faced since.",
     "keywords": [
       "location",
       "factories",
@@ -576,16 +576,16 @@
       "buildings",
       "investment"
     ],
-    "bridgePrompt": "Which advantages of an established workplace would need to be recreated after a move?",
+    "bridgePrompt": "What local knowledge or connection would be hard to replace after a move?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What makes an established factory difficult to relocate in Babbage’s account?",
+      "question": "What makes it difficult to relocate an established factory?",
       "options": [
-        "Its machinery, premises, and locally accumulated knowledge represent existing advantages",
-        "Its existing customer relationships depend primarily on the local market",
-        "Its raw materials can be acquired on better terms only in its original district"
+        "Its reliance on raw materials found near the original site",
+        "Its reliance on customers who live close to the premises",
+        "Its reliance on special buildings, equipment, and local skills"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -594,12 +594,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "How many customers need this new item?",
-    "insight": "Babbage advises someone contemplating a new manufacture to investigate how many articles might actually be consumed. A small or seemingly insignificant component can have a large market when many products require it. The likely volume is an important consideration in assessing a new production activity, though estimates remain uncertain.",
-    "takeaway": "Examine possible quantity demanded and patterns of use before committing resources to producing a new article.",
+    "insight": "Before you start making something new, find out how much of it people will use. The smallest object can support a large business if it is needed in great numbers, and an impressive one can fail if few want it. How many you can expect to sell should shape the plan from the beginning.",
+    "takeaway": "Ask a few potential customers what they would actually use before buying supplies for a homemade product.",
     "sourceQuote": "The quantity of any new article likely to be consumed is a most important subject for the consideration of the projector of a new manufacture.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 25: Enquiries Previous to Commencing any Manufactory (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00735",
-    "deepDive": "Babbage treats the likely quantity consumed as an important question when considering a new branch of manufacture. He introduces testimony by practical manufacturers to show that objects which seem insignificant in isolation can nevertheless be consumed in surprisingly large quantities. For a prospective maker, the relevant question is not simply whether the article is useful or difficult to make. The amount of likely business can influence the appropriate organization, equipment, and expense of a manufacturing operation. Estimating consumption may require considering how often the object is used, how many objects it accompanies, and whether others already supply the demand. Neither the size of the article nor its individual price necessarily gives a reliable indication of the extent of its market. Actual demand may differ substantially from expectations, particularly for something not yet widely sold. The passage does not offer a formula guaranteeing the success of a new manufacture. Babbage presents the question of quantity as one of the practical subjects a prospective manufacturer ought to investigate before judging what form of production is worthwhile.",
+    "deepDive": "This is one of the questions Babbage says to settle before opening a factory. He has already named the cost of tools, the price of raw material and whether the supply can be relied on. Then he comes to demand.\n\nHe lets a practical man explain. Mr. Ostler, a maker of glass beads and toys from Birmingham, had told a committee of Parliament about his trade. Babbage quotes him to show how large the trade in seemingly trifling things could be. A glass bead looks like nothing until you count how many are sold.\n\nHe gives no formula, and says openly that his book is meant as a general view and not as a manual for manufacturers. Demand for something truly new is hard to guess, because nobody has bought it yet. What people say they would buy and what they later pay for can be quite different.",
     "keywords": [
       "demand",
       "quantity",
@@ -607,16 +607,16 @@
       "manufacturing",
       "estimates"
     ],
-    "bridgePrompt": "What information would help establish the likely demand for a small component used in other products?",
+    "bridgePrompt": "How would you find out whether people would use something you want to make?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which practical question does Babbage emphasize for a proposed manufacture?",
+      "question": "What should someone who wants to start making a new product investigate?",
       "options": [
-        "How many existing production methods must be replaced regardless of the demand",
-        "How many of the articles customers or other manufacturers are likely to consume",
-        "How inexpensive the raw material is without considering potential sales volumes"
+        "How many units people are likely to need",
+        "How many production methods they can replace",
+        "How many hours the machinery is likely to run"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -625,12 +625,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Quiet periods can become time for repairs",
-    "insight": "In a proposed manufacturing arrangement, Babbage suggests using a reserve fund to support repairing and improving tools when the market is oversupplied. Production would temporarily slow while equipment receives attention that could help later work. The idea depends on maintaining sufficient reserves and identifying improvements worth undertaking.",
-    "takeaway": "When demand slows, evaluate whether postponed maintenance or preparation would be a useful alternative use of available capacity.",
+    "insight": "When goods pile up unsold, making more of them helps nobody. Babbage suggests using part of the workers’ time to repair and improve the tools instead, paid from money put aside earlier. Output drops while the market is full, and the factory is better prepared when orders return.",
+    "takeaway": "Schedule time for bicycle maintenance during a period when you expect to ride it less.",
     "sourceQuote": "When any circumstance produced a glut in the market, more skill would be directed to diminishing the cost of production; and a portion of the time of the men might then be occupied in repairing and improving their tools, for which a reserved fund would pay, thus checking present, and at the same time facilitating future production.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 26: On a New System of Manufacturing (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00760",
-    "deepDive": "Babbage proposes several expected advantages of a manufacturing system in which workers have a more direct interest in the results of the factory. One concerns the response to an oversupply of goods in the market. Instead of continuing to produce at the same rate when additional output may be hard to sell, some time could be diverted toward work on the equipment itself. Repairs, experiments, and improvements would potentially reduce the cost or improve the reliability of later production. Babbage explicitly envisages a reserve fund for paying for such activity. This matters because maintenance may require labor and materials even while receipts from sales decline. The proposal depends on adequate resources having been set aside and on the prospective value of the work. A long downturn can exhaust a reserve, and some tasks may not be conveniently advanced merely because demand is weak. Babbage is not claiming that maintenance eliminates market fluctuations. He identifies an alternative allocation of time during periods of excess supply, with a connection between reducing current output and improving conditions for future work.",
+    "deepDive": "This is one of several benefits he expects from a new way of running factories. In his plan, part of everyone’s pay would depend on the profits of the business. Each worker would then feel a good or bad week directly, and would have a reason to prevent waste and suggest improvements.\n\nHe believed this would also end the bitter disputes between owners and workers, since both would share one interest. He admits that owners might fear giving away too large a share. His answer is that the total would grow enough for everyone to gain.\n\nIt was a proposal, written in 1832, and he does not show it working in a factory. Profit sharing has been tried many times since, with mixed results. The piece about slow periods stands on its own, and it has one firm condition: the money must be saved in good times, because a long slump can empty any fund.",
     "keywords": [
       "maintenance",
       "reserves",
@@ -638,16 +638,16 @@
       "tools",
       "production"
     ],
-    "bridgePrompt": "Which repair or improvement activities might be easier to undertake during a period of low demand?",
+    "bridgePrompt": "What useful maintenance could you fit into a quieter part of the year?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How does Babbage propose responding to an oversupplied market?",
+      "question": "What does Babbage suggest doing when the market is oversupplied?",
       "options": [
-        "Keep present output unchanged and fund all maintenance from immediate sales",
-        "Replace the reserve with larger inventories and undertake repairs only when demand is strongest",
-        "Use a reserve to support tool improvements while temporarily reducing current production"
+        "Use reserved funds to increase output and postpone any repairs",
+        "Use reserved funds to pay for repairs while reducing output",
+        "Use earnings from new sales to maintain output and equipment"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -656,12 +656,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "An abandoned invention may deserve another trial",
-    "insight": "Babbage argues that an invention rejected at one stage of technical development may become practical later. Earlier tests may have been imperfect, or the tools required to realize the idea may not yet have been adequate. He treats the changing technical conditions around an invention as important to judging its prospects.",
-    "takeaway": "Before reconsidering a rejected idea, identify what prevented success previously and whether relevant conditions have changed.",
+    "insight": "An idea that failed once may still be a good idea. Perhaps the first test was badly done, or the tools of the time could not make the parts well enough. As workmanship improves, some inventions that were given up become great successes, so an old failure is worth a second look.",
+    "takeaway": "Revisit an unfinished craft idea if you now have the equipment needed to get past the original problem.",
     "sourceQuote": "It is partly owing to the imperfection of the original trials, and partly to the gradual improvements in the art of making machinery, that many inventions which have been tried, and given up in one state of art, have at another period been eminently successful.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 27: On Contriving Machinery (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00787",
-    "deepDive": "Babbage examines why inventions often fail despite the effort invested in them. One possibility is that the state of manufacturing technology prevents an otherwise promising idea from being executed successfully. An early trial may also have been carried out imperfectly and thus may give poor evidence about the idea's prospects. He discusses movable type as an illustration of how difficulty preparing and arranging the necessary components could affect the practicality of a conception. He suggests that analogous ideas might be considered long before they can be executed in an economical and useful manner. This is an argument about possible circumstances, not a demonstration that every abandoned invention awaits eventual success. A failure caused by the absence of suitable tools differs from one caused by a fundamental defect or lack of a useful application. Better tools also do not guarantee that the inventor's original design is the best one. Babbage's passage invites a distinction between the merit of a proposal under the conditions of its original trial and its prospects when pertinent methods or equipment have subsequently changed.",
+    "deepDive": "Babbage uses printing as his example. Stamps with whole words have been found in the ruins of Pompeii. Surely, he says, someone thought of cutting the letters apart and arranging them into new words. But the craftsmen of that age could never have made thousands of tiny pieces that fitted together so evenly.\n\nHe gives a second case. The principle behind Bramah’s press, which uses water to create enormous force, was known about a century and a half before anyone built the machine.\n\nHe spoke from hard experience, because his own calculating engine strained the best workshops in London. His advice is to try sound ideas again whenever the art of making machines has taken a big step. The condition is that the idea was sound. Plenty of inventions failed because they were wrong or because nobody needed them, and better tools do not change that.",
     "keywords": [
       "inventions",
       "trials",
@@ -669,16 +669,16 @@
       "technology",
       "feasibility"
     ],
-    "bridgePrompt": "What evidence of changed conditions might justify revisiting a previously abandoned idea?",
+    "bridgePrompt": "What old attempt would be easier with the tools you have now?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why might an invention rejected earlier succeed at a later time?",
+      "question": "Why might a previously rejected invention work at a later date?",
       "options": [
-        "Later tools or better trials may permit an idea to work under changed conditions",
-        "The earlier rejection itself establishes that customers will eventually want the invention",
-        "The original design necessarily becomes more accurate even when the methods remain unchanged"
+        "The original rejection may have helped create more demand",
+        "The original design may have become simpler over the years",
+        "Later tests or tools may overcome the earlier difficulties"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -687,12 +687,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "A working machine may not catch on",
-    "insight": "Babbage separates technical success from widespread adoption. A machine may be well designed, accurately constructed, and capable of producing the anticipated article while still costing more to use than an available alternative. The quality of its output alone is therefore not sufficient evidence that the invention will enter general practice.",
-    "takeaway": "Compare the full costs and benefits of a working invention with the actual alternatives available to potential users.",
+    "insight": "A machine can be well drawn, well built and do exactly what was promised, and still end up unused. The usual reason is cost: the same work can be done more cheaply another way. Proving that an invention works answers one question, and whether people will take it up is another.",
+    "takeaway": "Compare the running costs of a new kitchen appliance with your current method rather than judging by its features alone.",
     "sourceQuote": "When the drawings of a machine have been properly made, and the parts have been well executed, and even when the work it produces possesses all the qualities which were anticipated, still the invention may fail; that is, it may fail of being brought into general practice.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 27: On Contriving Machinery (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00787",
-    "deepDive": "In examining unsuccessful inventions, Babbage considers a case where the inventor has achieved what initially seems to constitute success. The machine is accurately drawn, well built, and produces work possessing the expected properties. Nevertheless, it may fail to enter general use because its output is more expensive than the same or comparable work obtained by existing means. This distinction matters because a trial proving that a device can perform an operation answers a different question from whether users have reason to adopt it. That further question involves expenses of making, installing, running, and maintaining the device, as well as the value and quantity of its output. Costs of alternative methods can also change over time. Some technically successful inventions may be worth using in special circumstances even if widespread adoption is unlikely, especially where their benefits cannot be captured by a comparison of production costs alone. Babbage's argument concerns the additional economic test faced by an invention intended for general manufacturing practice, rather than a denial that achieving technical success is an important accomplishment.",
+    "deepDive": "The point comes from Babbage’s chapter on designing machinery. He has been urging inventors to make careful drawings and proper trials. Here he warns them that even perfect results at that stage are not enough.\n\nSo the full cost of running a machine should be worked out before it is built, he says, though he admits this is almost always very difficult. The more complicated the machine, the harder the estimate. He passes on a rough rule that the first machine of a new kind costs about five times as much as the second.\n\nThere is some irony here. Babbage’s own Difference Engine was never finished in his lifetime, and its cost was one of the reasons. His argument is about goods made to be sold at a price. A costly machine can still be right where nothing else will do the job, and he says so himself a chapter later.",
     "keywords": [
       "machines",
       "inventions",
@@ -700,16 +700,16 @@
       "adoption",
       "alternatives"
     ],
-    "bridgePrompt": "What additional questions need answering after a prototype has demonstrated that it works as intended?",
+    "bridgePrompt": "Which promising device loses its appeal once you compare the cost with your existing method?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why might a technically successful invention fail to enter general use?",
+      "question": "Which cost comparison can explain why a successful machine goes unused?",
       "options": [
-        "The invention may need a more extensive trial to prove its technical reliability",
-        "Available methods may produce comparable work at a lower overall expense",
-        "Users may need time to become familiar with the machine before purchasing it"
+        "The new machine makes an equally good product more expensively",
+        "The new machine makes an equally good product more cheaply",
+        "The new machine makes a better product for the old price"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -718,12 +718,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "Sometimes accuracy matters more than cost",
-    "insight": "Babbage qualifies his emphasis on the economy of machines by noting that certain parts must be produced with exceptional accuracy even if very few examples are needed. Purpose-built equipment can cost more to make than the pieces it produces. Its justification lies in meeting an essential specification, rather than reducing unit expense.",
-    "takeaway": "Identify any indispensable quality requirements before evaluating a proposed production method solely by its cost per item.",
+    "insight": "Saving money is not always the main reason to build a machine. Some parts must be made with extreme accuracy, or be exactly alike, and even the best hands can hardly manage that. A special tool is then worth making, though it may cost more than the few pieces it produces.",
+    "takeaway": "Choose correctly fitting replacement parts for home repairs instead of settling for cheaper parts that are the wrong size.",
     "sourceQuote": "There are, however, many cases in which machines or tools must be made, in which economical production is not the most important object.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 28: Proper Circumstances for the Application of Machinery (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00805",
-    "deepDive": "Babbage considers instances in which a machine or special tool is needed even though economical production is not the primary objective. A very small number of components might have to agree so closely in their dimensions that ordinary manual production, however skilled, cannot readily satisfy the requirement. In such circumstances the construction of equipment expressly for making the components may cost more than the components themselves. The expense can nevertheless be justified because acquiring parts that meet the required standard is the objective. Babbage's example demonstrates why the lowest measured production cost is not necessarily a meaningful comparison unless the alternative methods deliver results suitable for the same purpose. In practice, the necessary degree of accuracy and the likelihood of achieving it with simpler methods would need careful assessment. Other circumstances may allow a less demanding tolerance and less specialized equipment. His qualification clarifies the role of constraints in manufacturing decisions: a method may first have to meet an essential technical condition before its economic merits can be compared with the merits of other feasible methods.",
+    "deepDive": "Until this point Babbage has been explaining when machines pay. Someone who needs one pair of stockings should use knitting needles, and someone who needs thousands should build a frame. A few copies of a letter are cheapest by pen, and hundreds of thousands need a printing house. It all depends on numbers.\n\nHere he marks an exception. For certain machine parts, the first question is whether they are good enough to work at all, and price comes second. Next he adds another exception: speed. Newspapers printed debates in Parliament that had ended only hours before, and a slow, cheap method would have made the news worthless.\n\nThe rule is easy to misuse, since “it has to be perfect” can excuse almost any expense. Babbage’s test is stricter than that. The accuracy must be something the job truly needs, and it must be out of reach by simpler means.",
     "keywords": [
       "accuracy",
       "specifications",
@@ -731,16 +731,16 @@
       "components",
       "costs"
     ],
-    "bridgePrompt": "When might satisfying a precise quality requirement be more important than minimizing the expense of making an item?",
+    "bridgePrompt": "When is it worth spending more to get exactly the right fit?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why might very expensive tools be constructed for only a few components?",
+      "question": "What does Babbage acknowledge about making certain tools?",
       "options": [
-        "The higher cost of the tool may establish a more valuable product in the market",
-        "The tool may make later production economical if demand eventually expands",
-        "The components must meet a degree of accuracy that simpler methods may not achieve"
+        "Making the tool must reduce the price of each item",
+        "Low production cost need not be the main objective",
+        "Making the tool necessarily involves a large order"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -749,12 +749,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "An obsolete machine can find another buyer",
-    "insight": "Babbage imagines a manufacturer selling existing equipment at half its former price to adopt an improvement. The buyer of the older machine may still operate it profitably because less capital has been invested to produce the former level of output. This possible advantage is conditional and may disappear as improved equipment spreads.",
-    "takeaway": "Compare equipment using its current acquisition cost, likely productivity, operating expenses, and expected remaining usefulness.",
+    "insight": "An old machine can be a bargain for its next owner. Someone who pays fifty pounds for an engine that cost a hundred gets the same output from half the money invested. With less capital tied up, the profit is larger, even though a newer and better design already exists.",
+    "takeaway": "Compare the cost and condition of used household equipment with newer models before buying a replacement.",
     "sourceQuote": "But the purchaser who gives only fifty pounds for the old engines, has not so large a fixed capital invested in his factory, as the person from whom he purchased them; and as he produces the same quantity of the manufactured article, his profits will be larger.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 29: On the Duration of Machinery (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00840",
-    "deepDive": "Babbage examines a hypothetical manufacturer who has devised an improvement to machines that cannot be adapted to incorporate it. On the assumptions in his example, the inventor can benefit from selling the existing machines cheaply and replacing them. Their purchaser, meanwhile, acquires machines capable of producing as much as they could before, but at a lower initial capital cost. Babbage reasons that this can increase the attractiveness of establishing or extending production using the older equipment. The comparison depends on his assumptions about output, costs, and the prices at which the manufactured goods can be sold. The older equipment may be less economical than the improved design, and the advantage of obtaining it at a discounted price may not survive wider adoption of the improvement. Additional expenses for maintenance, installation, or training can also change the result. Babbage's example suggests why a new invention need not immediately make all existing equipment worthless and how technological change may create intermediate opportunities for people with different capital requirements or production circumstances.",
+    "deepDive": "Babbage imagines a manufacturer with several machines worth a hundred pounds each. The owner invents a better model, but the old ones cannot be adapted. New machines would repay their cost in three years, before most competitors catch up. So it pays to sell the old ones at half price and build again. Both seller and buyer gain, and he expects the price of the goods to fall.\n\nHe is careful to add that this cannot last. A time comes when the old machine, though in good repair, is worth nothing. In the lace-net trade, he reports, a machine that had cost 1,200 pounds sold a few years later for 60. Some were abandoned before they were even finished.\n\nThe numbers are invented to make the reasoning clear, and they leave out repairs and running costs. Anyone buying used equipment today has to add those in, since a low price is only the first part of what it costs.",
     "keywords": [
       "equipment",
       "resale",
@@ -762,14 +762,14 @@
       "machines",
       "investment"
     ],
-    "bridgePrompt": "How might a lower purchase price change whether older equipment remains practical for a different user?",
+    "bridgePrompt": "When has a well-maintained older product made more sense than a newer one?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What possible advantage does the purchaser of the older machines obtain?",
+      "question": "How could the buyer of the old engines gain an advantage?",
       "options": [
-        "The same previous output can be obtained with a smaller investment in the equipment",
-        "The older machines may be easier to adapt to the buyer’s particular product",
-        "The discount may allow the buyer to acquire machinery with greater output"
+        "By producing the same output with less money invested",
+        "By paying the original purchase price in smaller amounts",
+        "By receiving more output for the original purchase price"
       ],
       "answerIndex": 0
     }
@@ -780,12 +780,12 @@
     "author": "Charles Babbage",
     "category": "Economics",
     "headline": "New jobs may require different workers",
-    "insight": "Babbage compares employment before and after the adoption of power looms and acknowledges that newly created roles are not necessarily filled by the people who lost their previous occupations. He distinguishes a change in the overall number of jobs from the distribution of opportunities among people with different circumstances and skills.",
-    "takeaway": "When evaluating a change in employment, examine which roles disappear, which emerge, and what transitions are realistically available.",
+    "insight": "New machines can create more jobs than they destroy and still leave people behind. When power looms spread, the total number of workers rose, but the weavers who lost their living were mostly not the ones hired. A growing total can hide the fact that some people lose and others gain.",
+    "takeaway": "Ask which new skills an automation change requires before assuming your current experience will meet the requirements.",
     "sourceQuote": "In considering this increase of employment, it must be admitted, that the two thousand persons thrown out of work are not exactly of the same class as those called into employment by the power-looms.",
     "sourceCitation": "On the Economy of Machinery and Manufactures, Chapter 32: On the Effect of Machinery in Reducing the Demand for Labour (1832; Project Gutenberg #4238)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html#id00984",
-    "deepDive": "In his discussion of the employment effects of power looms, Babbage identifies a qualification to a comparison based on aggregate numbers. People who formerly worked at hand looms are not necessarily the same people suited to, or able to obtain, the roles that arise with mechanized weaving. He describes changes in the physical demands of the work and notes the historical employment of young people and women in factories. These examples reflect the labor arrangements of his period and should not be read as recommendations about employing children or allocating work according to sex. He also considers opportunities connected with the construction and operation of new equipment and buildings. His calculation does not establish that total employment will always increase after a new technology is introduced or that displaced workers can readily move into new roles. Different skills, locations, and access to training may affect the transition. Babbage's own qualification is an important distinction within his argument about machinery: a reported change in overall employment is not a sufficient account of its consequences for individual workers.",
+    "deepDive": "Babbage uses a count made in 65 factories at Stockport, near Manchester, in 1822 and 1832. The number of hand weavers fell from 2,800 to 800. Jobs at the power looms and in preparing the thread grew by almost 2,700. Overall there were 692 more workers, and they made about three and a half times as much cloth.\n\nThen he makes this admission. Hand weaving needed bodily strength and the power loom did not, so factories hired women and young people from fifteen to seventeen. He also counts the skilled jobs in building factories, engines and looms.\n\nOn the whole he is hopeful about machinery, and his numbers cover only one town over ten years. He does not say what became of the two thousand. Hand-loom weavers in England suffered badly in those decades. The question of who gains and who pays returns with each new technology, and a single total does not settle it.",
     "keywords": [
       "employment",
       "technologies",
@@ -793,14 +793,14 @@
       "occupations",
       "transition"
     ],
-    "bridgePrompt": "What additional information about workers would be useful alongside a count of the jobs created and lost?",
+    "bridgePrompt": "What could prevent someone who loses a job from taking one newly created?",
     "echoEnabled": false,
     "quiz": {
       "question": "What qualification does Babbage make about increased employment from power looms?",
       "options": [
-        "Everyone displaced from weaving has the same access to the newly established factory jobs",
-        "The people obtaining new jobs may differ from those displaced from earlier occupations",
-        "A change in the types of available work necessarily prevents any increase in total employment"
+        "New jobs may lead to the reopening of older occupations",
+        "New jobs may go to different people from those displaced",
+        "New jobs may pay the same rates as the earlier occupations"
       ],
       "answerIndex": 1
     }

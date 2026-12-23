@@ -5,12 +5,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Some principles support all the rest",
-    "insight": "Boole distinguishes the general truths that serve as foundations of a science from those derived from them. He argues that a science requires more than a collection of accurate statements. It must identify their dependencies, including which laws can be used to establish others instead of being established by them.",
-    "takeaway": "Trace a result back through its supporting principles until you reach the assumptions the explanation takes as starting points.",
+    "insight": "Every science is full of true statements, but they do not all carry the same weight. A few are basic, and the rest can be worked out from them. Knowing which is which turns a pile of facts into a structure, because you can see what holds up everything else.",
+    "takeaway": "Pick one of your household rules and tell your family the basic reason it rests on.",
     "sourceQuote": "All sciences consist of general truths, but of those truths some only are primary and fundamental, others are secondary and derived.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter I, p. 3 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "At the start of his investigation of logic, Boole asks what makes the development of a science difficult when people can recognize many of its individual truths. He distinguishes collecting statements from determining the relations between them. Astronomy illustrates his point: Kepler's laws of planetary motion express general truths, but a deeper account can derive them from more fundamental principles under suitable assumptions. Boole wants to do something analogous for logic by discovering a small number of governing laws that explain a much larger body of valid reasoning. The distinction matters because a list of rules may work for familiar examples without showing how those rules relate or whether they will extend to unfamiliar examples. A foundational account aims to supply that structure. The choice of foundations in mathematical systems is not necessarily unique, and determining which assumptions to adopt can itself be a substantial undertaking. Boole's proposal directs attention toward relations of derivation and not merely the number of correct results a system contains.",
+    "deepDive": "Boole opens his book by asking what makes a science of logic hard to build. His answer is that the materials are easy to find. Everyone recognizes good reasoning when they see it. The hard part is sorting the truths and seeing how they depend on one another.\n\nHis example comes from astronomy. Kepler found that planets move in ellipses, which is a general truth, but it is not a basic one. It follows from deeper laws of motion and gravity. Mathematics works in a similar way: an endless number of theorems rests on a few simple axioms. Boole wanted to find the same kind of short foundation for reasoning itself.\n\nLater mathematicians learned that the starting points are partly a matter of choice. The same body of results can sometimes be built from different sets of basic assumptions. That makes the foundation less fixed than Boole suggests here, though the difference between a starting point and a result still holds within any one system.",
     "keywords": [
       "axioms",
       "proof",
@@ -18,16 +18,16 @@
       "principles",
       "derivation"
     ],
-    "bridgePrompt": "How might organizing facts by their dependencies differ from simply arranging them by subject?",
+    "bridgePrompt": "How can I tell which of my beliefs the others depend on?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What distinguishes a fundamental truth in Boole's discussion?",
+      "question": "How does Boole sort the general truths of a science?",
       "options": [
-        "Other general truths can be derived from it",
-        "It is the result of applying every other general truth",
-        "It happens to be the earliest truth taught to students"
+        "Some are certain, and others are only good guesses",
+        "Some are basic, and others are worked out from them",
+        "Some are old, and others were found by later workers"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -36,12 +36,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Borrowed symbols need their own rules",
-    "insight": "Boole warns that transferring mathematical notation to logic does not establish that the algebraic rules associated with it remain valid. The rules must be justified independently for the new use. His project therefore seeks genuine correspondence between operations in different fields rather than assuming that similar writing guarantees similar behavior.",
-    "takeaway": "Check whether an operation imported from another subject preserves its meaning and follows the same rules in the new setting.",
+    "insight": "Borrowing the signs of arithmetic for a new subject does not bring the rules of arithmetic along with them. Boole wanted to write logic in algebra’s plus and times signs, so he had to check each rule again. Assuming that everything still works in the new place would only be a guess.",
+    "takeaway": "Taste as you go when you swap one ingredient for another in a recipe you know well.",
     "sourceQuote": "To borrow the notation of the science of Number, and then assume that in its new application the laws by which its use is governed will remain unchanged, would be mere hypothesis.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter I, p. 4 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole's work applies symbols familiar from algebra to logical expressions. He anticipates the objection that such a transfer is arbitrary and addresses it by distinguishing the appearance of a notation from the evidence that establishes its rules. A symbol can be used to represent a variety of things, and the operations appropriate to it depend on what it represents. A familiar sign might denote combining classes rather than adding numerical quantities, for example. It does not follow that everything permitted in ordinary arithmetic is also permitted for classes. Boole therefore insists on deriving and comparing the laws in each field independently. That approach can establish real similarities without obscuring important differences. The principle is relevant beyond his particular historical calculus. A model imported from another discipline may offer helpful ways of expressing a problem, but it does not automatically transfer the justification of every rule attached to its original application. Precisely identifying the operations in use makes the comparison meaningful and testable.",
+    "deepDive": "Boole’s great move was to write reasoning in the style of algebra. In the first chapter he answers an obvious worry: is he simply dressing up logic in borrowed clothes? He says the laws of algebra and the laws of thought must be worked out separately. Only then can anyone compare them and see how far they agree.\n\nThey turn out to agree closely, with one famous exception. In Boole’s logic, picking out the white things and then picking out the white things again leaves you with the same white things. So x times x equals x, which is true of ordinary numbers only for 0 and 1.\n\nThat difference proves his point. Someone who carried over every rule of arithmetic without checking would have gone wrong. The same care is useful whenever a method moves from one field to another. A familiar look says nothing about whether the old rules still apply.",
     "keywords": [
       "notation",
       "algebra",
@@ -49,16 +49,16 @@
       "operations",
       "models"
     ],
-    "bridgePrompt": "What would justify using an established mathematical operation to describe a different kind of relationship?",
+    "bridgePrompt": "How do I know whether what worked in one place will work in another?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Boole reject simply assuming the borrowed notation preserves its laws?",
+      "question": "What does Boole call a mere hypothesis?",
       "options": [
-        "The signs become unusable whenever they are assigned a different subject",
-        "The behavior of the symbols depends on what they mean in the new application",
-        "The original rules can be established solely by comparing the written signs"
+        "That borrowed number signs will keep their old rules in a new use",
+        "That the signs of number could ever be used outside of arithmetic",
+        "That reasoning and algebra might turn out to share some of their laws"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -66,13 +66,13 @@
     "book": "An Investigation of the Laws of Thought",
     "author": "George Boole",
     "category": "Science",
-    "headline": "Keep a symbol's meaning steady",
-    "insight": "Boole allows scientists freedom in assigning meanings to symbols, but insists that the assignments remain fixed throughout an individual argument. The operations performed with the symbols must also depend on those meanings. Conventional notation is therefore flexible at the point of definition without allowing arbitrary changes during the reasoning that follows.",
-    "takeaway": "Write the definition of a recurring symbol or term where you can consult it while evaluating the successive steps.",
+    "headline": "Keep a symbol’s meaning steady",
+    "insight": "You may choose any meaning you like for a sign, as long as you then stick to it. Boole adds a second condition: the steps you take must rest on that chosen meaning and nothing else. Freedom at the start is fine, but a meaning that shifts halfway through ruins the argument.",
+    "takeaway": "Agree with your family on what “clean” means before you hand out this weekend’s chores.",
     "sourceQuote": "But this permission is limited by two indispensable conditions,—first, that from the sense once conventionally established we never, in the same process of reasoning, depart; secondly, that the laws by which the process is conducted be founded exclusively upon the above fixed sense or meaning of the symbols employed.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter I, p. 4 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In explaining the principles governing scientific language, Boole distinguishes the freedom to choose a sign from the obligation to use it consistently. There is generally no natural necessity that a particular written mark must have one particular meaning. Mathematical notation can employ simple letters for quite different objects in different problems. Once a problem specifies what a letter signifies, however, changing its meaning without acknowledgment can make an apparent inference invalid. Boole also emphasizes that the laws under which the signs are manipulated must follow from their specified interpretation. The two conditions work together. Consistency alone does not justify performing arbitrary operations, and a valid operation on one interpretation cannot be applied automatically to another. An example in an ordinary discussion is using a word for available time at the beginning of a calculation and treating it as completed work at a later stage. Maintaining clearly defined meanings helps reveal whether the argument's successive steps actually address the same quantities or objects.",
+    "deepDive": "Boole is explaining how scientific language works. No natural law says that the letter x must stand for one thing. In one problem it can mean “men,” in the next “white things.” Signs are a matter of agreement, and we may use them in whatever sense we please.\n\nThe two conditions come right after that freedom. First, the meaning must not change during one piece of reasoning. Second, the rules for moving the signs around must come from that meaning alone. Boole needs both, because his whole book consists of symbols being shifted about on the page. Without the conditions, the result would be a game with marks.\n\nEveryday arguments often break the first condition without anyone noticing. Two people can debate whether a job is “finished” while one means “written” and the other means “checked.” Word meanings in ordinary talk are looser than symbols and will never be perfectly fixed, so the rule works best for the few words that carry the argument.",
     "keywords": [
       "definition",
       "symbols",
@@ -80,14 +80,14 @@
       "meaning",
       "consistency"
     ],
-    "bridgePrompt": "How might an otherwise persuasive argument change if a central term means something different midway through it?",
+    "bridgePrompt": "How can I notice when a word changes its meaning during an argument?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What conditions does Boole place on freedom in choosing signs?",
+      "question": "What must happen once a symbol has been given a meaning?",
       "options": [
-        "Their chosen meanings may shift provided the written notation remains unchanged",
-        "Their meanings must be conventional but the rules can be chosen independently",
-        "Their chosen meanings stay fixed and the operations depend on those meanings"
+        "The meaning may shift so long as the written sign stays the same",
+        "The meaning must be replaced by the one most people already use",
+        "The meaning must stay the same through that piece of reasoning"
       ],
       "answerIndex": 2
     }
@@ -97,13 +97,13 @@
     "book": "An Investigation of the Laws of Thought",
     "author": "George Boole",
     "category": "Science",
-    "headline": "Knowing operations isn't enough",
-    "insight": "Boole argues that describing the elementary procedures of a science is merely the first task of its method. A further task is deciding how those procedures should be ordered to reach a specified result. He uses arithmetic to illustrate why an account of reasoning must address sequences as well as individual valid operations.",
-    "takeaway": "Map the order in which the known operations would have to be performed to produce the result you need.",
+    "headline": "Knowing operations isn’t enough",
+    "insight": "Knowing what each step does is only the first half of a method. The higher skill is putting the steps in the right order. Arithmetic shows it well: adding and dividing are easy to learn one at a time, but a real problem also asks which comes first.",
+    "takeaway": "Write out the order of the steps before you cook a meal with three dishes this week.",
     "sourceQuote": "To assign their nature is the first business of its method, but to arrange their succession is its subsequent and higher function.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter I, p. 7 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole compares his proposed study of logic with the familiar organization of arithmetic. Learning elementary operations makes it possible to perform individual calculations, but it leaves another question unanswered: which operations should be used in a particular problem, and in what sequence? A method that directs their use can connect the individual rules into a procedure capable of addressing more complex tasks. Boole regards this directive role as central to method, particularly when reasoning involves many propositions and it is not immediately apparent how to obtain the desired relation between particular elements. His claim is not that every task has exactly one acceptable ordering. Several mathematically valid approaches can lead to the same answer, and some may be more convenient than others. The important point is that mastery of the separate operations does not by itself establish the means of applying them systematically. Recognizing the remaining need for a procedure clarifies why an organized method can contribute something beyond a collection of individual skills.",
+    "deepDive": "Boole is describing what he wants from a science of logic. It should list the basic operations of reasoning, and it should also guide them. Given a set of premises, his method ought to lead you to any relation you ask for between the things they mention.\n\nHe points to mathematics as the best model of method. Adding, subtracting, multiplying and dividing are, he says, only “the elements of a possible science.” What makes them powerful is a procedure that tells you how to combine them. He thought hard questions in probability could not be solved without this kind of guidance.\n\nSeen from today, the idea looks familiar. A computer program is exactly that: simple operations arranged in a useful order. Boole did not foresee computers, and he does not claim that there is only one good order. Many problems can be solved by several routes. His point is that skill with the single steps does not supply the plan.",
     "keywords": [
       "procedure",
       "sequence",
@@ -111,14 +111,14 @@
       "operations",
       "method"
     ],
-    "bridgePrompt": "What problem remains after someone learns every individual operation needed for a complex task?",
+    "bridgePrompt": "How can I plan a big task when I already know the single steps?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Boole identify as the further function of mathematical method?",
+      "question": "What does Boole call the higher function of a method?",
       "options": [
-        "Arranging elementary operations in an appropriate succession",
-        "Replacing all elementary operations with a single memorized result",
-        "Establishing the nature of each operation without organizing them"
+        "Arranging the basic operations in the right order",
+        "Describing exactly what each basic operation does",
+        "Reducing the basic operations to as few as possible"
       ],
       "answerIndex": 0
     }
@@ -128,13 +128,13 @@
     "book": "An Investigation of the Laws of Thought",
     "author": "George Boole",
     "category": "Science",
-    "headline": "A sign needn't be a word",
-    "insight": "Boole observes that spoken and written words are only some of the means people use to represent things. His larger category of signs includes other forms of representation. Distinguishing the meaning conveyed from any particular medium lets him investigate more general conditions under which symbols can serve intellectual operations.",
-    "takeaway": "Compare a sentence and a nonverbal representation of the same relationship to see what each makes easier to understand.",
+    "headline": "A sign needn’t be a word",
+    "insight": "Words are one kind of sign, and there are many others. A mark on paper, a sound or a gesture can stand for a thing just as well, provided people agree on what it means. That opens the door to thinking with symbols that nobody has to say aloud.",
+    "takeaway": "Leave a drawn note with no words on the fridge and see whether your family understands it.",
     "sourceQuote": "But words, although in this and in other ways they fulfil the office of signs, or representative symbols, are not the only signs which we are capable of employing.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter II, p. 18 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole begins his discussion of signs by examining the connection between language and reasoning. Although words serve important representative purposes, their status as signs does not make them the only means of representing things. Other communicative forms can convey meanings that people interpret through understood associations or conventions. A drawing can indicate a relationship between places without spelling it out in words; a mark in a table can represent a category through an explained key. Boole later narrows his technical investigation to written signs, since that provides an appropriate basis for the particular analysis he undertakes. His broader distinction is still important for understanding the role of notation. A system of signs need not reproduce the grammatical form of everyday speech in order to express part of its meaning. At the same time, a different medium cannot communicate successfully merely by being concise; participants must understand what its elements represent. The issue is the relation between the representation and what it enables someone to recognize or infer.",
+    "deepDive": "In his second chapter Boole looks at signs in general before he introduces his own. Language, he says, is made up of signs. Words can stand for things, for actions of the mind, for relations and for feelings. Then comes this short sentence, which widens the view.\n\nThe lines that follow give examples. Marks that speak only to the eye count as signs, and so do sounds or actions that speak to another sense. The one condition is that their meaning has been “defined and understood.” Mathematics already works this way, with letters for things and signs such as + and = for operations and relations. Boole is preparing readers for a logic written in the same manner.\n\nThe condition matters as much as the freedom. A road sign or a musical note works only for people who have learned the key. A new symbol can be short and exact and still tell a stranger nothing until somebody explains it.",
     "keywords": [
       "signs",
       "words",
@@ -142,14 +142,14 @@
       "notation",
       "communication"
     ],
-    "bridgePrompt": "When might a picture or mark represent a relationship more clearly than a sentence?",
+    "bridgePrompt": "When does a picture or gesture say something better than words?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What general distinction does Boole make about signs?",
+      "question": "What does Boole say about words as signs?",
       "options": [
-        "Words are the only signs whose meanings can be understood",
-        "Words belong to a larger category of representative signs",
-        "Only written words count as signs in any form of reasoning"
+        "They are the only signs that carry an exact meaning",
+        "They are signs, but people can use other kinds too",
+        "They are weaker signs than the marks used in algebra"
       ],
       "answerIndex": 1
     }
@@ -160,12 +160,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "What actually belongs to the inquiry?",
-    "insight": "Boole distinguishes a science's aim of establishing laws and relations from speculative questions that accompany it. He argues that related questions may be interesting without forming essential parts of the scientific investigation. His distinction helps clarify the specific intellectual task without requiring the rejection of other kinds of inquiry.",
-    "takeaway": "Name the question your investigation can actually address before pursuing broader issues associated with its subject.",
+    "insight": "Science looks for laws and relations. Many fascinating questions travel alongside that search without being part of it. Telling the two apart helps an inquiry move ahead, because it can make progress on its own question before the bigger puzzles around it are solved.",
+    "takeaway": "Start your next hard family talk by naming the one question you want to settle today.",
     "sourceQuote": "To be able to distinguish what is essential to this end, from what is only accidentally associated with it, is one of the most important conditions of scientific progress.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter III, p. 28 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In discussing the laws and signs of scientific language, Boole considers the proper scope of scientific inquiry. He defines the object of science as knowledge of laws and relations, and distinguishes that task from some metaphysical questions often linked to scientific investigations. Examples in the surrounding passage include questions about the ultimate grounds of natural phenomena and the nature of causation. He acknowledges that such issues can have genuine interest and significance. The distinction is methodological rather than a verdict that everything outside a particular scientific task is worthless. An investigation can make progress in describing a regular relationship without resolving every philosophical question that the relationship raises. Conversely, an interesting philosophical interpretation may require arguments that cannot be supplied by the particular investigation alone. Boole's distinction belongs to his own account of science, but it illustrates a general problem of defining the scope of a question. Identifying which claims have been established by the methods at hand helps prevent related issues from being mistaken for results of the same inquiry.",
+    "deepDive": "This is how Boole opens his third chapter, where he derives the laws of logic from the way the mind works. He first says what science is for: “the knowledge of laws and relations.” Then he separates that aim from the questions that tend to gather around it.\n\nHis examples are large ones. Does something lie behind the things we see? Is cause real, or only our way of speaking? He does not call such questions worthless. He says a person devoted to science need not turn away from them altogether. They are simply a different task, and his laws of logic can be found without answering them first.\n\nWhere to draw this line is itself disputed. Some philosophers argue that every science rests on assumptions about what is real, so the bigger questions cannot be fully set aside. Boole’s advice works best as a way to keep one inquiry on course.",
     "keywords": [
       "scope",
       "science",
@@ -173,14 +173,14 @@
       "relations",
       "method"
     ],
-    "bridgePrompt": "How can an inquiry recognize interesting related questions without treating all of them as part of its immediate task?",
+    "bridgePrompt": "How can I stay with one question when other interesting ones keep appearing?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What distinction does Boole regard as important to scientific progress?",
+      "question": "What does Boole see as an important condition of scientific progress?",
       "options": [
-        "The difference between an interesting speculative question and anything worthy of study",
-        "The difference between laws of nature that are known and those deemed impossible to investigate",
-        "The difference between conditions essential to scientific inquiry and associated speculative questions"
+        "Settling the deepest questions first, before looking for any laws",
+        "Giving up every question that cannot be answered by measurement",
+        "Telling what belongs to the aim from what merely comes along with it"
       ],
       "answerIndex": 2
     }
@@ -191,12 +191,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "A cue word can mislead",
-    "insight": "Boole notes that words such as if, either and or often identify propositions expressing relations between other propositions. Yet he denies that their presence establishes the logical type in every case. Proper analysis must therefore attend to what a sentence actually asserts, not merely locate a familiar verbal signal.",
-    "takeaway": "Restate what a sentence asserts before using its conjunctions to determine its logical form.",
+    "insight": "Words like “if” and “or” usually signal a statement about other statements, such as “if it rains, the game is off.” Boole points out that they do not prove it. The same small word can do different jobs, so the meaning of the whole sentence has to decide.",
+    "takeaway": "Ask “Do you mean one or both?” the next time a friend offers you a choice with “or.”",
     "sourceQuote": "It will usually happen, that the particles if, either, or, will indicate that a proposition is secondary; but they do not necessarily imply that such is the case.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter IV, p. 38 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In distinguishing kinds of propositions, Boole attends to whether language expresses a relation among things or among assertions. The words if, either and or often provide clues, but he observes that such words can be employed in different ways. A sentence may use if to introduce a condition under which two assertions are connected, whereas or may join class names within a statement about things. Their presence does not necessarily reveal the level at which the asserted relationship operates. Boole needs to establish the type of assertion before representing it with mathematical notation. The distinction is particularly important because a symbol representing a collection of objects is interpreted differently from a symbol representing an assertion's truth. A reader who relies exclusively on particular conjunctions can overlook these structural differences. This does not make grammatical cues unhelpful; they can be quick indications of a likely construction. Their significance must nevertheless be confirmed by examining the relationship expressed in the particular sentence.",
+    "deepDive": "Boole divides statements into two kinds. Primary ones are about things, such as “The sun shines.” Secondary ones are about statements, such as “If the sun shines, the earth is warmed.” He needs the difference because he writes the two kinds in symbols that must be read in different ways.\n\nThe little joining words look like an easy test, and most of the time they work. Then he gives the warning. “Animals are either rational or irrational” contains “either” and “or,” yet it is still about animals. It sorts things into groups and does not link two separate claims.\n\nThe lesson reaches past logic. A signal word gives a quick first guess, and quick guesses are useful, but the job is finished only by reading what the sentence says. Modern logic draws its lines a little differently from Boole. It still treats the “or” that joins groups and the “or” that joins claims as separate things.",
     "keywords": [
       "syntax",
       "conjunctions",
@@ -204,16 +204,16 @@
       "propositions",
       "logic"
     ],
-    "bridgePrompt": "When could a familiar connecting word express a different relationship from the one a reader first expects?",
+    "bridgePrompt": "How can I avoid jumping to conclusions from a single word?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Boole qualify his account of words such as if and or?",
+      "question": "What do words such as “if” and “or” tell us about a statement?",
       "options": [
-        "They suggest a proposition type without necessarily establishing that type",
-        "They establish the proposition type regardless of any differences in meaning",
-        "They cannot provide even a preliminary clue to the proposition's structure"
+        "They always show that it is about things and not about statements",
+        "They usually show it is about other statements, but not always",
+        "They show that the speaker is not sure whether it is really true"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -221,13 +221,13 @@
     "book": "An Investigation of the Laws of Thought",
     "author": "George Boole",
     "category": "Science",
-    "headline": "Shared properties aren't separate groups",
-    "insight": "Boole uses an economic definition of wealth to distinguish between one collection possessing multiple properties and a combination of distinct collections. The characteristics in his example must belong together to qualify the things being described. Logical analysis must preserve whether a definition requires simultaneous characteristics or membership in alternative groups.",
-    "takeaway": "Check whether the criteria in a definition must all apply to the same object or identify separate eligible groups.",
+    "headline": "Shared properties aren’t separate groups",
+    "insight": "A list of qualities can describe one thing or several, and the difference matters. Wealth, in the definition Boole borrows, is whatever has all the listed qualities at once. Read the same list as three separate groups, and you end up counting many things that are not wealth.",
+    "takeaway": "Say “it needs all three” or “any one will do” when you send someone out with a shopping list.",
     "sourceQuote": "Wealth is really defined by its possession of three properties or qualities, not by its composition out of three classes or collections of objects.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter IV, p. 42 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole illustrates the logical analysis of definitions through an account of wealth by the economist Nassau Senior. The definition he examines specifies things that possess several characteristics, including being transferable and limited in supply. Boole's interest is not in settling the merits of Senior's economic theory but in determining the mathematical expression appropriate to the definition. It would be a mistake to treat the specified properties as describing three collections whose members simply happen to belong to one or another of them. Rather, the definition identifies the objects possessing the required characteristics together. The difference is between combining criteria and combining collections. A catalog of books that are illustrated and bilingual, for instance, differs from a catalog that accepts illustrated books as well as bilingual books. Boole's example shows why translating verbal definitions into symbols requires determining the relationship among their component descriptions first. If a reader misidentifies that relationship, later calculations can be correct as calculations yet express the wrong original condition.",
+    "deepDive": "Boole is practicing how to turn a definition into symbols. He takes one from the economist Nassau Senior: wealth consists of things that can be transferred, are limited in supply, and either give pleasure or prevent pain. Boole does not ask whether Senior was right. He wants to know what the sentence says.\n\nThe trouble is the word “and.” In “men and women” it adds one group to another. In Senior’s definition it does something else, because one and the same object must meet every condition. Boole says the “and” is not needed at all. In his symbols, qualities that belong together are multiplied, while separate groups are added.\n\nThe same confusion appears in ordinary rules. “Open to students and residents” may welcome two groups, or it may demand people who are both. The word alone cannot settle it. Someone has to know, or ask, what the writer meant before the rule can be applied.",
     "keywords": [
       "definitions",
       "criteria",
@@ -235,16 +235,16 @@
       "properties",
       "intersection"
     ],
-    "bridgePrompt": "How would an instruction change if it required an object to satisfy every listed criterion instead of at least one?",
+    "bridgePrompt": "How can I tell whether a rule wants all its conditions or just one?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What feature of the definition does Boole emphasize?",
+      "question": "According to Boole, how is wealth defined in this example?",
       "options": [
-        "The objects belong to any one of three unrelated collections",
-        "The objects are described by joint possession of the specified properties",
-        "The three properties must describe three entirely different kinds of object"
+        "By adding together three different groups of things",
+        "By showing at least one of three possible qualities",
+        "By having three qualities together in the same thing"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -253,12 +253,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "A rule can identify forbidden cases",
-    "insight": "Boole shows how a primary proposition can be represented through denials that certain precisely described classes contain members. The original assertion can then be reconstructed from those denials. His approach translates a positive statement into constraints on the combinations that are compatible with it, rather than treating negative expressions as less informative.",
-    "takeaway": "Look for the combinations explicitly ruled out by a statement before deciding which combinations the statement permits.",
+    "insight": "A statement about things can be turned into a list of what does not exist. “All ravens are black” says that there are no ravens that fail to be black. Put all such denials together and you get the original statement back, so nothing has been lost along the way.",
+    "takeaway": "Describe a dish to a friend only by what it never contains, and let them guess it.",
     "sourceQuote": "Every primary proposition can thus be resolved into a series of denials of the existence of certain defined classes of things, and may, from that system of denials, be itself reconstructed.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter VI, p. 62 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole investigates how logical assertions can be expressed in a form that lends itself to mathematical analysis. A statement that every member of one class also belongs to another can be represented by denying that any members of the first class lack membership in the second. That denial expresses the same relation despite its different wording. More complicated propositions can likewise exclude several combinations of characteristics. Identifying these exclusions can make it easier to determine which configurations are consistent with multiple statements. The method is central to the idea that an apparently complicated assertion can sometimes be broken into simpler conditions on precisely defined classes. It is not necessary to assume that every remaining class actually has members; absence of a prohibition does not establish existence. Boole's concern here is representing the logical information carried by the original assertion. By separating what it excludes from what it leaves open, one can avoid adding unsupported claims when reconstructing its meaning from the constraints.",
+    "deepDive": "Boole’s worked example is a definition from Jewish law: clean beasts are those that both divide the hoof and chew the cud. From it he draws four denials. There are, for instance, no clean beasts that divide the hoof but do not chew the cud. Together the four say exactly what the definition said.\n\nHe then asks how a positive statement can come out of nothing but denials. His answer is that the mind already assumes a world of things to talk about. Once the forbidden combinations are crossed out, whatever exists must fall into the places that are left.\n\nOne limit is easy to miss. A place that has not been crossed out may still be empty. “No ravens fail to be black” does not promise that there are any ravens. The list tells you what is ruled out, and leaves open what is really there.",
     "keywords": [
       "classes",
       "negation",
@@ -266,16 +266,16 @@
       "logic",
       "representation"
     ],
-    "bridgePrompt": "How might a list of impossible combinations communicate the same rule as a positive description?",
+    "bridgePrompt": "What does a rule tell me if I look only at what it forbids?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Boole demonstrate about primary propositions?",
+      "question": "What can be done with every statement about things, according to Boole?",
       "options": [
-        "They become incomplete whenever they are represented in negative language",
-        "They establish that every class not explicitly excluded contains members",
-        "They can be expressed and reconstructed through exclusions of specified classes"
+        "It can be split into denials and then rebuilt from them",
+        "It can be tested by looking for one example that breaks it",
+        "It can be shortened to a single denial that says the same"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -284,12 +284,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Inference establishes only what follows",
-    "insight": "Boole cautions that logical analysis determines the relations necessitated by the terms and connections of the original proposition. Its results cannot be expected to settle every related question about the things discussed. Keeping that boundary clear prevents a formally obtained conclusion from being mistaken for a broader empirical determination.",
-    "takeaway": "Label what follows from the supplied proposition separately from claims still requiring information from outside it.",
+    "insight": "Logic has one job: to find what must follow from the way a statement connects its terms. It does not tell you everything about the things named. Whatever else you happen to know about them comes from somewhere else, and it is worth keeping the two apart.",
+    "takeaway": "Tell a friend one piece of news using only what you were told, adding none of your own guesses.",
     "sourceQuote": "In examining, these results, the reader must bear in mind, that the sole province of a method of inference or analysis, is to determine those relations which are necessitated by the connexion of the terms in the original proposition.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter VI, p. 71 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In presenting applications of his logical method, Boole reminds readers what such an analysis is meant to accomplish. The purpose is to determine relationships that must obtain if the information in the original statement is accepted. It is not to discover every attribute of the objects mentioned in the statement or to validate facts that the statement simply assumes. For instance, knowing that each member of a particular club has a membership number tells us a relation between memberships and numbers. It tells us nothing by itself about the ages or occupations of the members. The definition or assertion may also need independent checking before someone accepts it as a description of the world. Boole's warning concerns the scope of an inference method, not a denial that further inquiry can reveal useful information. It makes the distinction between conclusions supported by the specified premises and separate conclusions for which those premises do not provide adequate grounds.",
+    "deepDive": "The remark follows a worked example about responsible beings, freedom, and people who have given their freedom up by choice. Boole’s method has just produced several true sentences from one definition. He stops to warn readers not to expect more from it than it can give.\n\nHe notes that we might feel something is missing. It seems obvious that people who gave up their freedom are not free. But that comes from what the words mean, and the original statement never said how those terms were connected. The method works only with stated connections. If you want such a fact included, you must write it down as another premise.\n\nComputers have the same strictness today. A program will not use the things “everybody knows” unless somebody has entered them. Boole’s limit applies in the other direction too: a conclusion that follows perfectly is only as true as the statement it came from. Logic does not check that part.",
     "keywords": [
       "inference",
       "analysis",
@@ -297,16 +297,16 @@
       "premises",
       "scope"
     ],
-    "bridgePrompt": "What further evidence would be needed to answer a question left open by an otherwise informative definition?",
+    "bridgePrompt": "How can I separate what I was told from what I assumed?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Boole say a method of inference should determine?",
+      "question": "What is the only job of a method of inference, according to Boole?",
       "options": [
-        "Relationships necessitated by the terms and connections present in the original proposition",
-        "All factual properties of the things to which the original proposition refers",
-        "Whether the proposition was established through reliable external observation"
+        "To find everything that is true about the things it names",
+        "To find out whether the original statement was really true",
+        "To find what must follow from how the terms are connected"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -315,12 +315,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "An intermediate step can disappear",
-    "insight": "Boole observes that reasoning often involves elements that are useful in the premises but are not wanted in the conclusion. Eliminating such elements requires retaining the relationships that their presence establishes between the remaining ones. This is a central task of his method rather than merely shortening the written argument.",
-    "takeaway": "Identify which elements a conclusion must retain and which are relevant only in establishing the connection between them.",
+    "insight": "Reasoning often needs a helper that vanishes at the end. If all bakers rise early and Anna is a baker, then Anna rises early, and the word “baker” is no longer needed. It served to connect the other two, and once it has done so it can go.",
+    "takeaway": "Introduce two friends who share a hobby, then step back and let them talk without you.",
     "sourceQuote": "But it more usually happens in common reasoning, and especially when we have more than one premiss, that some of the elements are required not to appear in the conclusion.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter VII, p. 74 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In introducing his theory of elimination, Boole recognizes that the terms used to express the information available at the start of an argument need not all appear in the final statement. The aim might be to determine how two classes are connected despite the original premises also mentioning a third category. For example, an account establishes that members of an archive's specialist group can use certain facilities and that everyone in a particular training group belongs to that specialist group. The resulting relation between the training group and the facilities can be expressed without repeating the intermediate category in the conclusion. That category still performs a necessary role in explaining the inference. Boole develops a general method for reasoning of this kind across more complicated combinations of premises, extending beyond the limited forms of traditional syllogistic logic. The objective is to obtain a relationship among the selected elements that remains supported by the full initial information. Removing a reference alone, without preserving that support, is not valid elimination.",
+    "deepDive": "This is the start of Boole’s chapter on elimination. In his earlier examples every element of the premise came back in the conclusion, only in a new arrangement. In ordinary reasoning, he says, that is unusual. Some parts are there only to link the others.\n\nLogicians since Aristotle have called such a link a “middle term.” In the old syllogism there was always one of them, and it always dropped out. Boole goes further in two ways. He gives a general method for removing any number of elements from any number of premises. He also denies that dropping the middle term is what reasoning consists of, since his earlier examples removed nothing.\n\nLeaving a step out of the conclusion does not make it unimportant. If the link is false, the conclusion loses its support. When a result surprises you, the missing middle is often the first place to look.",
     "keywords": [
       "elimination",
       "conclusion",
@@ -328,14 +328,14 @@
       "logic",
       "relationships"
     ],
-    "bridgePrompt": "How can an argument establish a connection through an intermediate category without naming that category in its final conclusion?",
+    "bridgePrompt": "How can I explain how I got from one idea to another?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Boole mean by elements not appearing in the conclusion?",
+      "question": "Why do some elements of the premises drop out of the conclusion?",
       "options": [
-        "They can be ignored altogether before the relationships are determined",
-        "They may establish connections among other elements while not being needed in the final expression",
-        "They become irrelevant to whether the premises actually support the conclusion"
+        "They turned out to be false once the reasoning was checked",
+        "They were there only to connect the elements that remain",
+        "They repeat what the other elements have already told us"
       ],
       "answerIndex": 1
     }
@@ -346,12 +346,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "An analogy still needs independent testing",
-    "insight": "Boole limits scientific analogy to suggesting relationships that further inquiry has to confirm or reject. A similar structure in two contexts may make a particular extension worth pursuing, but does not establish that it is true. He insists that using an analogy does not replace the requirement to consult relevant facts.",
-    "takeaway": "Use an analogy to generate a question, then specify how evidence from the new situation could answer it.",
+    "insight": "A likeness between two things can suggest where to look, but it cannot tell you what you will find. Boole lets analogy offer ideas and nothing more. The facts then have to be examined on their own, and they may confirm the hint or throw it out.",
+    "takeaway": "Taste a new fruit that looks like one you know, after guessing aloud how it will taste.",
     "sourceQuote": "The necessity of a final appeal to fact is not thus set aside, nor is the use of analogy extended beyond its proper sphere,—the suggestion of relations which independent inquiry must either verify or cause to be rejected.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XI, p. 124 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "At a transition in his discussion of logical method, Boole addresses the value and limitations of parallels between different kinds of scientific inquiry. Recognizing a resemblance can make a new subject easier to approach because it suggests which relations might be investigated. It can also provide a familiar language for discussing questions that are not yet fully understood. The danger lies in treating that resemblance as sufficient evidence that the suggested relationship holds. A parallel between the circulation of goods and the circulation of information, for instance, might motivate inquiry into the structure of each network. Differences in the relevant objects and their behavior might then invalidate part of the resemblance. Boole's requirement of independent inquiry allows analogy and rigorous examination to play complementary roles. The analogy supplies an idea worth considering, while observations or appropriate demonstrations determine which consequences of that idea deserve acceptance. It is the latter step, not the attractiveness of the parallel, that settles the claim under investigation.",
+    "deepDive": "Boole is about to use the same algebra for two different kinds of statement, those about things and those about other statements. The parallel is striking, and he stops to say how much such parallels are worth. They must never become the main rule of an inquiry, or take the place of patient research into how things really are.\n\nHe leaves room for them all the same. Once a likeness has been properly established, it is fair to think it through and follow the hints it gives. The history of science has many examples. Thinking of sound as waves helped people think about light, though light turned out to behave differently in important ways.\n\nThat is the pattern to keep in mind. A good comparison can be right on one point and wrong on the next. How attractive it feels is no measure of how far it holds, so each suggested likeness needs a test of its own.",
     "keywords": [
       "analogy",
       "evidence",
@@ -359,16 +359,16 @@
       "hypothesis",
       "comparison"
     ],
-    "bridgePrompt": "How could someone test whether a useful analogy captures a relationship that really holds in a new setting?",
+    "bridgePrompt": "How do I know when a comparison is leading me astray?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What task does Boole assign to analogy?",
+      "question": "What is the proper use of analogy, according to Boole?",
       "options": [
-        "Establishing relationships conclusively through resemblance alone",
-        "Describing only relationships already established in both settings",
-        "Suggesting relationships for independent inquiry to verify or reject"
+        "To suggest relations that separate inquiry must then test",
+        "To replace the appeal to fact where the facts are hard to get",
+        "To prove relations in one field from those known in another"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -376,13 +376,13 @@
     "book": "An Investigation of the Laws of Thought",
     "author": "George Boole",
     "category": "Science",
-    "headline": "Two true statements needn't mean the same",
-    "insight": "Boole distinguishes the relations between propositions from substantive equivalence between the things they concern. Propositions can stand in relations of simultaneous truth or falsehood without expressing identical content. His mathematical treatment of these connections therefore requires an interpretation different from that of equations describing membership or identification of actual things.",
-    "takeaway": "Separate whether two statements are true together from whether they express the same fact.",
+    "headline": "Two true statements needn’t mean the same",
+    "insight": "Two statements can be true at the same moment without saying the same thing. “The shop is open” and “the lights are on” may always go together, yet one is about business and the other about lamps. Linking statements means linking their truth, and leaves their meanings separate.",
+    "takeaway": "Notice two things that always happen together on your street, and say aloud how they differ.",
     "sourceQuote": "Again, the relations among these subject propositions are relations of coexistent truth or falsehood, not of substantive equivalence.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XI, p. 126 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "As Boole moves from primary propositions to secondary ones, he explains why the interpretation of his notation must be adapted. In the first kind of reasoning, statements describe relations among collections of things. In the second, the objects of the inquiry are propositions, and the relevant relationships concern their truth or falsehood. Two assertions might hold together in a given circumstance without identifying the objects referred to by their respective words. For example, the statements that a classroom is open and that a lecture is scheduled can both be true, though opening a classroom is not the same event as arranging a lecture. A logical relation between these statements may express a condition under which each holds, without implying equivalence in the meaning of the underlying descriptions. Boole's distinction is important because formal procedures may have an analogous structure while the objects interpreted through them differ. Understanding which objects or assertions are connected allows the result to be stated without collapsing two distinct kinds of relation.",
+    "deepDive": "Boole has been writing equations about things. An equation such as “men = rational animals” says that two groups are one and the same. Now he turns to statements about statements, and warns that the equals sign must be read differently there.\n\nWhen we join two whole statements, he says, we do not claim that one is the other. We say that either X or Y is true, or that if X is true then Y is true, or that both are true together. In the pages that follow he explains such links by thinking of the times at which each statement holds.\n\nLater logicians dropped his appeal to time and spoke simply of true and false. The distinction itself has lasted. Today people say that two statements are “equivalent” in logic when they are always true together, even if they mean different things. The word can mislead anyone who hears it in its everyday sense.",
     "keywords": [
       "propositions",
       "truth",
@@ -390,14 +390,14 @@
       "logic",
       "interpretation"
     ],
-    "bridgePrompt": "What additional information might establish whether two statements that are true together actually express equivalent conditions?",
+    "bridgePrompt": "How can I tell things that go together from things that are the same?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What distinction is central to Boole's discussion of secondary propositions?",
+      "question": "What kind of relation joins the statements Boole discusses here?",
       "options": [
-        "Coexistence of truth or falsehood differs from substantive equivalence of the things described",
-        "Coexistence of truth establishes that the statements describe the same object",
-        "Substantive equivalence is the only relationship that can occur between assertions"
+        "Being true or false together, without being the same thing",
+        "Being the same thing, described in two different wordings",
+        "Being true one after the other, as a cause and its effect"
       ],
       "answerIndex": 0
     }
@@ -408,12 +408,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Find the premises nobody proved",
-    "insight": "Boole defines an argument's actual premises as the propositions it assumes without proving and then uses as a foundation for its conclusion. He directs attention beyond the explicit structure of a presentation toward the assumptions that perform this role in its reasoning, even where an author has not clearly identified them.",
-    "takeaway": "List the statements that the argument relies on but does not itself establish.",
+    "insight": "Every argument stands on something it does not prove. Boole calls these unproved supports the actual premises, whether or not the author states them. Finding them comes first, because the conclusion can be no stronger than the ground it is built on.",
+    "takeaway": "Finish the sentence “I am taking for granted that” the next time you defend an opinion at dinner.",
     "sourceQuote": "By the actual premises I mean whatever propositions are assumed in the course of the argument, without being proved, and are employed as parts of the foundation upon which the final conclusion is built.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XIII, p. 143 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Before using symbolic procedures to analyze complex reasoning, Boole distinguishes the actual premises from other assertions occurring within an argument. An author may announce conclusions, offer explanatory remarks, establish intermediate propositions, and introduce foundational claims in a variety of orders. What matters for logical analysis is identifying those statements on which later steps depend but for which the argument does not supply a proof. These might be stated plainly or embedded within a passage that does not label them as premises. Boole describes locating this material as an important practical challenge because the formal method can only operate on the propositions presented to it. Identifying an assumption does not amount to deciding that it is unjustified in every context. It may have adequate independent evidence or have been established elsewhere. Recognizing its role makes that separate question visible. A clean account of an argument can then distinguish its assumed starting points, the relations inferred from them, and the evidence offered for accepting those starting points.",
+    "deepDive": "The definition opens a chapter in which Boole tests his method on two famous works: Samuel Clarke’s proof of the existence of God and Spinoza’s Ethics. Both authors tried to argue as strictly as geometers. Boole wants to see what their reasoning really rests on.\n\nHe says he will look for premises “expressed or implied,” since a writer may lean on an idea without noticing it. Only after collecting them does he turn them into symbols and work out what follows. He found the collecting harder than the calculating. His target in the chapter is how the arguments are built, and he does not use it to settle the religious questions.\n\nAn unproved premise is not a mistake. Every argument has to begin somewhere, and a starting point may have good support outside the argument. Finding it simply shows where to look if you doubt the result, and where two people who disagree really part ways.",
     "keywords": [
       "premises",
       "assumptions",
@@ -421,14 +421,14 @@
       "analysis",
       "arguments"
     ],
-    "bridgePrompt": "How can readers distinguish a starting assumption from a conclusion that an argument has already established?",
+    "bridgePrompt": "How can I find out what I am assuming in an argument?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which statements does Boole classify as actual premises?",
+      "question": "What does Boole mean by the actual premises of an argument?",
       "options": [
-        "Every statement in the argument that appears before its final sentence",
-        "Statements assumed without proof and used to support the final conclusion",
-        "Only conclusions already demonstrated using other statements in the argument"
+        "The opening statements that the author has labeled as premises",
+        "The unproved statements that the final conclusion is built on",
+        "The proved statements that come just before the last conclusion"
       ],
       "answerIndex": 1
     }
@@ -439,12 +439,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "A longer method can answer more",
-    "insight": "Boole explains that his derivation of the rules of syllogistic inference is deliberately more involved than a direct route to particular rules. He is seeking a general and exhaustive analysis rather than the shortest demonstration. The choice of procedure therefore depends partly on what the inquiry is designed to establish.",
-    "takeaway": "Decide whether you need a single answer quickly or an account of all the relevant cases.",
+    "insight": "The best route depends on where you want to go. Boole admits that his way to the rules of the syllogism is longer than it had to be, and says the length does not matter. He was after a complete and general account, and a shortcut would have missed most of it.",
+    "takeaway": "Take the long way home once this week and look for one thing the short way never shows you.",
     "sourceQuote": "With this end in view, the brevity or prolixity of the method employed is a matter of indifference.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XV, p. 184 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole acknowledges that the familiar results he derives in studying syllogisms could be reached by simpler means. His investigation has a different purpose: he wants to show how the results arise as part of a general analysis of possible combinations of propositions. Although taking the longer route can appear needlessly elaborate when measured against an individual result, it offers the possibility of examining a wider range of cases within one framework. That difference is important in the evaluation of methods. A short demonstration that a particular inference is valid does not necessarily reveal what happens when its premises are modified or which other patterns behave similarly. A comprehensive analysis may supply information that would need many separate demonstrations to recover. Boole's remarks do not make length intrinsically desirable; excess complexity could still obstruct the investigation. Rather, they explain why brevity is not the decisive criterion when the intended result concerns the full structure of a type of reasoning rather than a single instance.",
+    "deepDive": "The rules in question are the ancient ones for arguments such as “All men are mortal; Socrates is a man; so Socrates is mortal.” Logicians had known them for more than two thousand years. Boole reaches them through pages of algebra, and he grants that many readers will find this needlessly complicated.\n\nHis defense is that he wanted an analysis “thoroughly exhaustive.” The usual syllogism is only one small case in a much wider family of possible arguments. His equations cover the whole family at once. He follows with an example about pieces of striped cloth that the old rules were never made to handle.\n\nLength has no value of its own, and Boole does not say it has. If all you need is one answer, the short method is the better one. A longer method pays off when the same kind of question will come back in many forms.",
     "keywords": [
       "method",
       "completeness",
@@ -452,14 +452,14 @@
       "reasoning",
       "cases"
     ],
-    "bridgePrompt": "What might a more exhaustive method reveal that a shortcut to a single correct answer would leave unknown?",
+    "bridgePrompt": "When is it worth doing something the long way?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Boole accept a potentially longer derivation of familiar rules?",
+      "question": "Why does Boole say the length of his method does not matter?",
       "options": [
-        "He believes a derivation is valid only when it involves more steps than competing methods",
-        "He intends to avoid using previously established logical relationships",
-        "He wants a general examination of the relevant cases, not merely an efficient individual proof"
+        "He believes a longer proof is always more certain than a short one",
+        "He could not find any shorter way to reach these familiar rules",
+        "He wanted a complete and general analysis more than a quick result"
       ],
       "answerIndex": 2
     }
@@ -470,12 +470,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Letters recur in recognizable patterns",
-    "insight": "Boole includes the recurrence of sounds and written characters within language among the phenomena that can be studied through probability. A sequence of signs can display regularities independently of a reader's judgment about its subject. His example illustrates why the frequency of combinations, as well as of single events, deserves attention.",
-    "takeaway": "Compare counts of individual characters with counts of adjacent pairs in a sample of writing.",
+    "insight": "Every language has its own habits. Certain letters and sounds, and certain runs of them, come back again and again at a steady rate. Because the rate is steady, it can be counted, and the counts say something about a text even when nobody can read a word of it.",
+    "takeaway": "Count the letter E in one paragraph of a newspaper, then guess the count for the next one.",
     "sourceQuote": "In a given language, or family of languages, the same sounds, and successions of sounds, and, if it be a written language, the same characters and successions of characters recur with determinate frequency.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVI, p. 189 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In introducing the theory of probabilities, Boole discusses events that tend to recur with characteristic frequencies under specified circumstances. Language provides a particularly accessible illustration. The occurrence of a letter or sound may be counted, but one can also count sequences of letters or sounds. The patterns observed for sequences need not follow from the frequency of their individual parts alone. Boole includes written and spoken forms, recognizing that language provides events of varying complexity to which frequency-based inquiry can be applied. Results depend on the material examined: a sample drawn from a particular kind of writing may differ from one drawn from another, and a count for one language need not describe another. Carefully defining the collection and the units counted therefore matters. The example reveals one way qualitative material can become susceptible to quantitative study while retaining the distinction between the regularities of its signs and the content or value of the communication those signs convey.",
+    "deepDive": "Boole is introducing probability, and he gives examples of things that vary one by one but settle into a pattern in large numbers. Court records and registers of births and deaths look much the same from year to year. Then he turns to language.\n\nHe adds a real use. The old Ogham inscriptions of Ireland, carved without any visible breaks between words, were deciphered by strict use of this principle. He had heard that the same method was being tried on the cuneiform tablets newly dug up at Nineveh. Code breakers had long used the trick as well: in a simple cipher for English, the most common sign is probably E.\n\nThe pattern shows itself only when the sample is large enough, as Boole says of such regularities in general. A short note may break every rule. Counts also differ between languages and kinds of writing, so a table made from novels fits a telegram poorly.",
     "keywords": [
       "language",
       "frequency",
@@ -483,14 +483,14 @@
       "sequences",
       "patterns"
     ],
-    "bridgePrompt": "What differences might appear when counts of adjacent letters are compared across different samples of writing?",
+    "bridgePrompt": "What hidden patterns could I find by counting everyday things?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What feature of language does Boole identify as relevant to probability?",
+      "question": "What does Boole say recurs at a steady rate in a language?",
       "options": [
-        "Individual sounds or characters and their sequences recur with characteristic frequencies",
-        "Written characters recur only at rates fixed by the meanings of individual words",
-        "Sequences of characters can be studied only after their recurrence is shown to be random"
+        "The same letters and sounds, and the same runs of them",
+        "The same words and ideas, whatever the subject may be",
+        "The same errors in spelling, copied by one from another"
       ],
       "answerIndex": 0
     }
@@ -501,12 +501,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "A combination can count as an event",
-    "insight": "Boole emphasizes that probability can address not only individual occurrences but also combinations and occurrences under specified conditions. Such a combination can itself be treated as an event. This broad understanding allows probability questions to express more complex relationships without needing a separate category for every kind of occurrence.",
-    "takeaway": "Specify the entire condition you want to count, including any combination of circumstances it involves.",
+    "insight": "An event can be bigger than a single happening. Rain and wind together count as one event, and so does rain on a day that began with fog. Taking the word this widely lets one theory deal with almost any question about chance, however tangled it looks.",
+    "takeaway": "Guess with a friend whether two things will both happen tomorrow, such as sun and a late bus.",
     "sourceQuote": "The simultaneous occurrence of two or more events, or the occurrence of an event under given conditions, or in any conceivable connexion with other events, is still an event.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVI, p. 190 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole develops a general conception of probabilistic problems in which the objects of inquiry need not be limited to what everyday language calls simple events. Several occurrences together, or a particular occurrence accompanied by a specified condition, can supply a well-defined event for counting and comparison. A record of products arriving on a given day, for example, might allow separate counts of early arrivals and of packages meeting a particular requirement. It could also allow a count of the packages satisfying both descriptions. The third count addresses a compound event rather than the occurrence of either attribute in isolation. Treating the combination as a single object of inquiry does not imply that the occurrences composing it are independent or that their joint frequency follows directly from their separate frequencies. Those are additional mathematical and empirical questions. Boole's point is that the object whose probability is sought can incorporate a variety of specified relationships while still belonging to the general framework of events.",
+    "deepDive": "The sentence belongs to Boole’s description of what the theory of probability is for. We start with the chances of some events. We want the chance of another event that is connected with them. Since combinations count as events too, that one sentence covers a very large number of problems.\n\nThis is where his logic becomes useful. His symbols were made to combine things with “and,” “or” and “not,” and events can be combined in the same way. If x stands for rain and y for wind, then xy stands for both together. Boole thought his logic would give probability a more general method than it had before.\n\nModern probability follows the same plan, and builds events out of simpler ones by the same operations. Calling a combination one event does not tell you its chance, though. Knowing how often it rains and how often it blows is not enough to know how often both happen at once.",
     "keywords": [
       "events",
       "probability",
@@ -514,14 +514,14 @@
       "conditions",
       "counting"
     ],
-    "bridgePrompt": "How would a count change if it required several conditions to be met together instead of counting each one separately?",
+    "bridgePrompt": "How likely is it that several things I hope for will all happen?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Which occurrences can be treated as events in Boole's account?",
+      "question": "What does Boole count as an event?",
       "options": [
-        "Only individual occurrences that can be described without mentioning another",
-        "Individual occurrences and combinations of occurrences under specified conditions",
-        "Only combinations whose components have already been established as independent"
+        "Only single happenings that cannot be split any further",
+        "Single happenings, and also any combination of them",
+        "Only combinations whose separate chances are known"
       ],
       "answerIndex": 1
     }
@@ -532,12 +532,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Weight each possible source of an outcome",
-    "insight": "Boole summarizes a principle for calculating the probability of a future event from a set of possible causes. Each cause contributes according to its likelihood and the chance of the outcome if that cause operates. The method requires the alternatives to cover the possibilities without overlapping, rather than treating every cause as equally likely.",
-    "takeaway": "For each mutually exclusive scenario, pair its probability with the conditional chance of the outcome, then combine the contributions.",
+    "insight": "A future event can come about in several ways, and each way adds its share to the chance. Take how likely the cause is, multiply by how likely it is to bring the event about, and add up the results. Common causes count for more, and rare ones for less.",
+    "takeaway": "Guess your chance of a late arrival by adding up the ways it could happen, then see how it goes.",
     "sourceQuote": "The probability of a future event is the sum of the products formed by multiplying the probability of each cause by the probability that if that cause exist, the said future event will take place.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVI, p. 192 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In a summary of established probability principles, Boole states a rule that helps compute an overall probability from the different circumstances under which the event might arise. Suppose a workshop produces items through two distinct processes. The first accounts for three quarters of its items and meets a quality specification in four fifths of cases. The second accounts for the remaining quarter and meets the specification in two fifths of cases. The overall rate is seven tenths, calculated by weighting each process's success rate according to its share of total production. Averaging the two success rates without considering how frequently each process is used would give a different result. The calculation works when the alternatives are mutually exclusive and cover all the relevant cases. If several contributing causes can occur together, the model needs to account for those combinations rather than count them twice. Boole later discusses that complication, which highlights the importance of specifying the structure of the scenarios.",
+    "deepDive": "Boole lists the rules of probability that were already well known, and this is the seventh. The French mathematician Laplace had given them their standard form. A small example shows how it works. Suppose you cycle on three days out of four and take the bus on the fourth. You are on time on four fifths of cycling days and two fifths of bus days.\n\nMultiply and add: three quarters of four fifths is six tenths, and one quarter of two fifths is one tenth. Overall you are on time seven tenths of the time. Simply averaging the two rates would give six tenths, which is wrong, because you cycle more often than you take the bus.\n\nThe rule needs causes that do not overlap and that together cover every case. Boole says soon afterward that real causes are seldom so tidy. The sum can be correct while the list of causes is not.",
     "keywords": [
       "probability",
       "weights",
@@ -545,14 +545,14 @@
       "conditions",
       "alternatives"
     ],
-    "bridgePrompt": "Why might the average of two conditional rates give a misleading overall rate when the conditions occur with very different frequencies?",
+    "bridgePrompt": "How can I judge the odds when something could happen in several ways?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How is the probability of the future event calculated under the stated rule?",
+      "question": "How do you find the chance of an event with several possible causes?",
       "options": [
-        "Add the conditional probabilities without weighing the frequency of each possible cause",
-        "Average the probabilities of the possible causes without considering their respective effects",
-        "Add the products of each exclusive cause's probability and the conditional probability of the event"
+        "Take the most likely cause and use the chance it gives the event",
+        "Add up the chances that each cause gives, and divide by their number",
+        "Multiply each cause’s chance by the chance it gives, and add these"
       ],
       "answerIndex": 2
     }
@@ -563,12 +563,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Joint chances depend on conditional chances",
-    "insight": "Boole explains that for two dependent events, their probability of occurring together can be found through the probability of one event and the conditional probability of the other given the first. This distinguishes the calculation from simply multiplying the two events' overall probabilities regardless of the relationship between them.",
-    "takeaway": "Identify which probability is measured under a condition before multiplying factors to find a joint probability.",
+    "insight": "When one event affects another, you cannot treat their chances as separate. Take the chance of the first, then ask how likely the second becomes once the first has happened, and multiply those two. The second number is the one people often get wrong.",
+    "takeaway": "Draw two cards from a deck without putting the first back, and guess the odds of two hearts.",
     "sourceQuote": "The probability of the concurrence of two dependent events is equal to the product of the probability of one of them by the probability that if that event occur, the other will happen also.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVI, p. 192 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole reviews principles of probability used to establish the chances of combinations of events. The rule here addresses the simultaneous occurrence of two dependent events. It uses the probability of one event together with the probability that the other occurs among the cases satisfying the first condition. Suppose a language class reports that one half of its activities involve group work, and that one fifth of those group activities use a particular type of exercise. The fraction of all activities satisfying both conditions is one tenth. This calculation does not require the assumption that group work and the exercise type occur independently. It uses information about the exercise within the specified group of cases, rather than a rate across all activities. The mathematical distinction matters because a rate conditional on an event may differ considerably from the general rate of the same outcome. Identifying which population or collection of cases is represented by each factor allows the result to be interpreted accurately.",
+    "deepDive": "This is one of the standard rules Boole sets out before he offers his own method. Two draws from a deck of cards show why it is needed. The chance that the first card is a heart is one in four. If it was a heart, only 12 hearts are left among 51 cards, so the chance for the second has dropped a little. The answer is one quarter times 12/51, or 1/17.\n\nIf the first card had been put back and the deck shuffled, the second draw would not depend on the first. Then one quarter times one quarter would be right. Boole gives that simpler rule for independent events as well.\n\nThe mathematics is easy once the numbers are known. In real life the hard part is finding out how much one event changes the other. Two rates measured separately do not tell you that, and somebody has to look at the cases where the first event really happened.",
     "keywords": [
       "probability",
       "dependence",
@@ -576,14 +576,14 @@
       "multiplication",
       "events"
     ],
-    "bridgePrompt": "How might multiplying two overall rates go wrong if one event substantially changes the chance of the other?",
+    "bridgePrompt": "How does one thing going wrong change the odds of the next?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What factors does Boole's formula for two dependent events combine?",
+      "question": "For two dependent events, what do you multiply the first chance by?",
       "options": [
-        "One event's probability and the other's probability conditioned on the first",
-        "The two events' separate overall probabilities regardless of their relationship",
-        "The probability that either event occurs and the probability that neither occurs"
+        "The chance of the second, given that the first one happens",
+        "The chance of the second, measured on its own over all cases",
+        "The chance of the second, given that the first one fails"
       ],
       "answerIndex": 0
     }
@@ -594,12 +594,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Separate possibilities can be added",
-    "insight": "Boole explains a probability rule for two events that cannot occur together: the probability of either event occurring is the sum of their individual probabilities. The restriction is essential because it prevents one occurrence from being included twice when combining the probabilities. The rule concerns mutually exclusive possibilities rather than every pair of events.",
-    "takeaway": "Check whether the two categories share any cases before adding their frequencies or probabilities.",
+    "insight": "Chances can simply be added when two events can never happen together. One roll of a die cannot be both a two and a five, so the chance of either one is a sixth plus a sixth. If the events could overlap, adding would count some cases twice.",
+    "takeaway": "Roll a die thirty times with a child and see how often a two or a five comes up.",
     "sourceQuote": "The probability of the occurrence of one or the other of two events which cannot concur is equal to the sum of their separate probabilities.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVI, p. 192 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In his review of the principles of probability, Boole specifies that the addition rule applies directly to events that cannot concur. If a single object is assigned exclusively to one of two categories, the counts in those categories can be combined without counting any particular object twice. If a person instead examines two attributes that may belong to the same object, simply adding the separate frequencies would count some observations more than once. One would need to account for the intersection in order to obtain the probability of at least one of the attributes. For a simple example, a single draw from a collection of distinct numbered markers cannot yield both the marker numbered one and the marker numbered two. The probabilities of either individual marker can therefore be added. Boole's wording emphasizes why the relationship among possible events is a necessary part of the calculation. Arithmetic alone cannot determine whether the categories being combined overlap; their definitions and the circumstances described establish that condition.",
+    "deepDive": "This is another entry in Boole’s list of accepted rules for probability. It is short, and its weight lies in a few words: “which cannot concur.” They tell you when the rule may be used.\n\nTry it without that condition. In a deck of cards, a quarter are hearts and 12 of 52 are face cards. Adding the two chances counts the jack, queen and king of hearts twice, once as hearts and once as face cards. To get the right answer you have to take those three away again.\n\nBoole’s own logic had the same rule built in. He allowed himself to add two groups only if they had nothing in common. Later logicians dropped that limit and let “or” include both, and that is how Boolean searches work today. The check itself has not changed. Before adding shares or percentages, find out whether anything is being counted in both.",
     "keywords": [
       "probability",
       "addition",
@@ -607,16 +607,16 @@
       "categories",
       "overlap"
     ],
-    "bridgePrompt": "How can clearly defining the categories prevent double counting in a combined probability?",
+    "bridgePrompt": "How can I tell whether I am counting the same thing twice?",
     "echoEnabled": true,
     "quiz": {
-      "question": "When can the two probabilities be added directly under this rule?",
+      "question": "When can you add the chances of two events to get either one?",
       "options": [
-        "Whenever the events have distinct names or descriptions",
-        "When the events cannot occur together",
-        "Whenever the events have different individual probabilities"
+        "When the two events are equally likely to happen",
+        "When the two events have no effect on each other",
+        "When the two events can never happen together"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -625,12 +625,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Causes often work in combination",
-    "insight": "Boole warns that a formal probability model based on distinct and mutually exclusive causes may represent real phenomena poorly when several causes can operate together. He distinguishes a simplifying mathematical condition from the actual circumstances of an event. The relation among possible causes is part of the substantive problem, not an incidental detail.",
-    "takeaway": "Ask whether the proposed causes exclude one another or could contribute together to the same outcome.",
+    "insight": "The world rarely offers one cause at a time. Boole notes that probability problems are often set up as if only one cause could be at work, and that this is seldom true. Most things come from several causes acting together, and we usually do not know how much each one adds.",
+    "takeaway": "Name three things that helped the next time you praise a friend for a success.",
     "sourceQuote": "And, viewing the subject in its material rather than its formal aspect, it is evident, that the hypothesis of exclusive causation is one which is not often realized in the actual world, the phænomena of which seem to be, usually, the products of complex causes, the amount and character of whose co-operation is unknown.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVI, p. 193 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole reviews probability principles that allow outcomes to be analyzed through the probabilities of possible causes and the chances of the outcomes under those causes. Some applications of the principles treat the causes as mutually exclusive alternatives. Boole questions how often that condition is actually realized in nature, where multiple influences may combine in ways not yet known. Consider an example in which the quality of a printed illustration depends both on the paper and the suitability of the ink. If both influences can act together, a model that treats them as alternatives may leave out genuine possibilities. The mathematical convenience of an arrangement does not establish that it describes the actual structure of the causes involved. Boole places this issue among the reasons for pursuing a more general logical treatment of probability. Recognizing possible combinations is not itself proof that any particular influence caused the result. It helps identify an assumption that must be investigated before a formal solution is interpreted as an account of the world.",
+    "deepDive": "Boole has just listed the accepted rules of probability. Some of them assume that an event springs from exactly one cause on a list, with the others ruled out. The rules are correct as mathematics. He asks how often the world fits them, and answers: not often.\n\nHe adds that this holds in “nearly all departments of natural or social inquiry” where probability promises new uses. That is his argument for a wider method. He wanted a calculus that could handle causes in any combination, and he believed his logic of “and,” “or” and “not” could provide it.\n\nHis own solution did not become the standard one, and later mathematicians found gaps in it. The problem he named is still with us. Statistics has many tools for untangling joint causes, and they need careful data and assumptions of their own. A single neat cause is easy to remember, which is part of why it is so easily believed.",
     "keywords": [
       "causes",
       "models",
@@ -638,16 +638,16 @@
       "interaction",
       "conditions"
     ],
-    "bridgePrompt": "How would a model differ if two apparent causes of an outcome could operate together rather than exclude one another?",
+    "bridgePrompt": "How do I explain something that has more than one cause?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What limitation of an exclusive-cause model does Boole identify?",
+      "question": "What does Boole say about events in the actual world?",
       "options": [
-        "Naming the possible causes separately establishes that their effects are independent",
-        "Several contributing factors cannot be represented in any mathematical inquiry",
-        "Real phenomena can result from several interacting causes rather than a single alternative"
+        "They usually come from one cause that rules out the others",
+        "They usually come from several causes working in combination",
+        "They usually have no cause that we could ever hope to find"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -656,12 +656,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "A short name can hide complexity",
-    "insight": "Boole argues that describing events as simple or compound often depends on the way language expresses them rather than on their underlying characteristics. Their linguistic form therefore cannot decide whether they are probabilistically dependent on other events. The relationship must be considered separately from the convenience of using short or elaborate descriptions.",
-    "takeaway": "Unpack a familiar single-word outcome into the conditions it might involve before analyzing its relationships.",
+    "insight": "A short name can make a complicated thing look simple. Whether we call an event by one word or need a whole sentence depends on our language, and says little about the event. So the length of the name cannot tell us whether one event depends on another.",
+    "takeaway": "Break the word “dinner” into every small job it hides, and share those jobs out tonight.",
     "sourceQuote": "Now if this distinction of events, as simple or compound, is not founded in their real nature, but rests upon the accidents of language, it cannot affect the question of their mutual dependence or independence.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVII, p. 197 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole examines the customary distinction between simple and compound events in probability theory. One event may be indicated by a single familiar expression, while another requires a longer phrase that lists several circumstances. That difference does not show that the underlying events have corresponding degrees of complexity. Language often assigns convenient names to combinations of circumstances that people frequently discuss. Finishing a project, for instance, may sound like a single action but involve several separate tasks and conditions. Boole's concern is the logical significance of such descriptions. The compactness of an event's name cannot establish whether its probability is connected with that of another event. Similarly, a lengthy description does not automatically make an event probabilistically dependent on every other complex occurrence. His distinction directs attention to the actual information supplied about relations among events, rather than assuming that a grammatical classification accomplishes the mathematical analysis. The usefulness of a familiar name and the complexity of what it denotes are different matters.",
+    "deepDive": "Books on probability divided events into simple and compound. Boole looks at how the line is drawn and finds that it follows grammar. We call an event simple when one verb is enough to express it. Whether a language has one word for a combination of things or needs several is, he says, a matter of choice.\n\nFrom this he draws a practical result. Suppose all we know about two events is how likely each one is. The way we reason about them must be the same whether their names are short or long. What counts is the information we have about their connection, and the wording gives none.\n\nThe point is easy to test. “Wedding” is one word for a day with hundreds of parts, while “the red cup on the second shelf fell” is a long phrase for something quite small. Languages differ in this as well, since one may have a single word where another needs a sentence.",
     "keywords": [
       "language",
       "events",
@@ -669,16 +669,16 @@
       "dependence",
       "complexity"
     ],
-    "bridgePrompt": "When can a compact name make a complex event appear simpler than it is?",
+    "bridgePrompt": "What am I overlooking when I describe a big job in one word?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Boole reject linguistic simplicity as a guide to probabilistic dependence?",
+      "question": "What does the split between simple and compound events rest on?",
       "options": [
-        "A simple description may represent a complex occurrence without resolving its relationships",
-        "A simple description always refers to a mathematically independent event",
-        "A compound description necessarily establishes dependence on other compound events"
+        "The number of causes that lie behind each of the events",
+        "The chance of each event, high for some and low for others",
+        "The accidents of language, not the nature of the events"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -686,13 +686,13 @@
     "book": "An Investigation of the Laws of Thought",
     "author": "George Boole",
     "category": "Science",
-    "headline": "An assumption isn't evidence of independence",
-    "insight": "Boole describes a convention of treating events as independent when their individual probabilities are supplied without information about dependence. His claim reveals a foundational choice in his treatment. Modern probability keeps that modeling assumption distinct from a demonstrated fact about the events, since missing information does not establish that no dependency exists.",
-    "takeaway": "Mark independence as an assumption whenever a calculation needs it and the data have not established it.",
+    "headline": "An assumption isn’t evidence of independence",
+    "insight": "If you know how likely two events are and nothing about how they are linked, your mind treats them as separate. Boole takes this as the natural starting point for a calculation. It describes what we do with missing information, and does not show that no link exists.",
+    "takeaway": "Ask a neighbor whether two odd noises in the building could have the same source.",
     "sourceQuote": "When the probabilities of events are given, but all information respecting their dependence withheld, the mind regards them as independent.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVII, p. 197 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole discusses how to proceed when a probabilistic problem provides the individual probabilities of events without explicitly describing how they are connected. He proposes treating them as independent absent further information about their relationship. Within his framework, this gives a mathematical means of continuing the problem. Modern readers should distinguish this simplifying convention from an empirical conclusion. If two workshops report their separate frequencies of late deliveries but say nothing about shared suppliers, the reports do not establish that their deliveries occur independently. A common supplier could affect both even though its role is not mentioned in the data. A prediction obtained through assuming independence would need to be identified as dependent on that assumption. Additional information could require a quite different calculation. The passage remains useful because it reveals an important choice that can be obscured when probability rules are applied mechanically. One must recognize whether the conditions for the calculation are supplied by the problem or introduced to make a definite answer possible.",
+    "deepDive": "Boole imagines knowing only two facts: one event has the chance p, another has the chance q. He then says the chance of both is p times q. His reason is that the data “afford no information whatever” about a connection. It has nothing to do with how simple the events are.\n\nIn the next lines he turns to cases where we do know something, for example that certain combinations cannot happen. Then the calculation has to change. So his rule applies only where knowledge is missing, and it gives way as soon as more is known.\n\nMany later writers on probability are more careful at this point. Not knowing about a link is different from knowing there is none, and treating the two as equal can go badly wrong. Two trains may each be late one day in ten, yet a single storm delays both. Today, independence counts as an assumption that should be stated openly and checked where possible.",
     "keywords": [
       "independence",
       "probability",
@@ -700,16 +700,16 @@
       "dependence",
       "data"
     ],
-    "bridgePrompt": "What extra evidence could reveal a dependence that separate probability estimates fail to show?",
+    "bridgePrompt": "When do I treat two things as unrelated just because nobody mentioned a link?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What happens under the convention Boole describes?",
+      "question": "What does the mind do when nothing is known about how events are linked?",
       "options": [
-        "Omission of information demonstrates conclusively that the events cannot affect one another",
-        "Events with no dependence information are treated as independent, though that treatment is an assumption",
-        "Events with unknown relationships must be assumed to occur together in every case"
+        "It treats the events as independent of each other",
+        "It waits for more information before it assigns any chances",
+        "It treats the events as likely to happen together"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -717,13 +717,13 @@
     "book": "An Investigation of the Laws of Thought",
     "author": "George Boole",
     "category": "Science",
-    "headline": "A requirement isn't a guarantee",
-    "insight": "Boole calls an event conditioned when it is understood to occur only in conjunction with another specified event. The condition places a restriction on when the event is possible. Its presence does not establish that the conditioned event must always happen whenever the required circumstance is present.",
-    "takeaway": "Write a necessary condition in both directions to check whether reversing it introduces a stronger and unsupported claim.",
+    "headline": "A requirement isn’t a guarantee",
+    "insight": "Some things can happen only when something else is there too. A ripe tomato needs a tomato plant, but a plant does not promise a ripe tomato. Boole’s word for this is conditioned. The condition opens the door, and does not say whether anyone will walk through it.",
+    "takeaway": "Thank someone whose quiet help made one of your good days possible in the first place.",
     "sourceQuote": "Any compound event is similarly said to be conditioned if it is assumed that it can only occur under a certain condition, that is, in combination with some other event constituting, by its presence, that condition.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XVII, p. 199 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole defines a conditioned compound event while investigating combinations of possibilities. If an event can occur only under a certain condition, every case of its occurrence also contains that condition. This creates a directional relationship. The definition does not require that every case containing the condition should contain the event as well. A simple example is a library that permits checkouts only to people with a valid membership card. Possession of a card is required in that arrangement but does not mean every holder will check out a book. Confusing the required circumstance with a guarantee reverses the direction of the original connection. The distinction influences reasoning about both logical implications and probability, since the permissible combinations of events help establish which probability expressions are appropriate. Boole's formulation clarifies the content assigned to the word conditioned in the inquiry. Determining the actual probability of the event would require additional information beyond identifying a necessary circumstance for its occurrence.",
+    "deepDive": "Boole is sorting out how to describe events before he calculates with them. Some events are free to combine in any way. Others are tied: we know that certain combinations never occur. He calls a compound event “conditioned” if it is assumed to happen only together with some other event.\n\nThe word “only” sets the direction. Wherever the event is found, the condition is found as well. The reverse does not follow. A library may lend books only to people with a card, and many who hold a card borrow nothing for months. Turning the sentence around is one of the most common slips in reasoning.\n\nFor probability the knowledge is useful, because it removes some combinations from the list. It still leaves the main question open. Knowing that the event needs the condition does not tell you how often the event follows when the condition is met. That has to come from counting cases or from some other source.",
     "keywords": [
       "conditions",
       "requirement",
@@ -731,16 +731,16 @@
       "events",
       "logic"
     ],
-    "bridgePrompt": "How could a rule specifying what must happen first be mistaken for a promise about what always happens next?",
+    "bridgePrompt": "Have I mistaken a first requirement for a promise of success?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does a conditioned event require in Boole's account?",
+      "question": "When is a compound event “conditioned” in Boole’s sense?",
       "options": [
-        "It occurs whenever the specified condition is present",
-        "It occurs independently of whether the condition is present",
-        "It occurs only in conjunction with the specified condition"
+        "When it must happen every time the other event happens",
+        "When it can happen only together with some other event",
+        "When it is made less likely by some other event nearby"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -749,12 +749,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Figures must fit together",
-    "insight": "Boole defines statistical conditions as the restrictions numerical data must satisfy if they are to be consistent with one another and capable of originating in actual observations. His inquiry separates the task of calculating a result from checking whether the starting figures can coexist under the relationships the problem specifies.",
-    "takeaway": "Look for simple bounds implied by your data before relying on a calculation based on them.",
+    "insight": "Numbers about the same thing have to fit together before they can be true. If ten people came to dinner, twelve of them cannot have eaten soup. Boole calls such limits statistical conditions. Figures that break them could never have come from real counting, whatever the source claims.",
+    "takeaway": "Add up one restaurant or grocery receipt by hand and see whether the figures agree.",
     "sourceQuote": "By the term statistical conditions, I mean those conditions which must connect the numerical data of a problem in order that those data may be consistent with each other, and therefore such as statistical observations might actually have furnished.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XIX, p. 228 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole devotes a chapter to mathematical conditions that connect statistical data. Some constraints arise directly from the logical relations among events, independently of any complex theory. If a set of objects possesses a given characteristic, for example, the number possessing that characteristic together with some other cannot exceed the number possessing the first characteristic. If a table describes twenty rooms with windows, it cannot consistently describe twenty-five of those same rooms as both having windows and being on the ground floor. Such a discrepancy would call for checking definitions, counts or the scope of the observations before using them to draw further conclusions. Boole seeks a general way of determining restrictions of this kind for more complicated combinations. Passing a consistency check does not imply that the data have been collected reliably or that the proposed model is appropriate. It establishes a narrower necessary condition: the numerical claims must at least be capable of coexisting in the circumstances and categories they describe.",
+    "deepDive": "This is the opening definition of a whole chapter on the subject. Boole wants to know what must hold between the numbers in a problem for them to be possible at all. He gives a simple case: the chance that A happens can never be smaller than the chance that A and B both happen, since the second is part of the first.\n\nSuch simple limits can be seen by common sense. With many events and many overlaps, common sense gives out, and Boole works out a general method for finding all the limits. The limits he studied are still used in statistics and are linked with his name.\n\nPassing the test is only a first step. Figures can agree with one another perfectly and still be wrong, because the counting was careless or the wrong people were asked. The check can show that a set of numbers is impossible. It cannot show that a possible set is true.",
     "keywords": [
       "statistics",
       "bounds",
@@ -762,16 +762,16 @@
       "counts",
       "data"
     ],
-    "bridgePrompt": "What relationships among categories would allow you to detect impossible numbers without observing every individual case?",
+    "bridgePrompt": "How can I spot numbers that cannot be right?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What are statistical conditions in Boole's discussion?",
+      "question": "What do Boole’s statistical conditions make sure of?",
       "options": [
-        "Restrictions making the numerical claims mutually consistent and possible as observations",
-        "Procedures guaranteeing that every internally consistent observation is accurate",
-        "Rules determining numerical answers without reference to how data are connected"
+        "That the numbers in a problem were counted with care",
+        "That the numbers in a problem could be true together",
+        "That the numbers in a problem are enough to solve it"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -780,12 +780,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Observed frequency is an approximation",
-    "insight": "Boole describes a probability derived from repeated experience as the result of approximation. The ratio observed among finite cases is an estimate rather than a complete expression of a limiting regularity. His view draws attention to the relationship between the number of observations and the reliability of an empirical probability estimate.",
-    "takeaway": "Record the number of cases alongside an observed percentage so readers can see the amount of evidence underlying it.",
+    "insight": "A probability learned from experience is always a little rough. You count how often something happened, and the more cases you see, the closer your figure is likely to come to the true rate. It gets nearer and nearer, and there is no moment when counting makes it exact.",
+    "takeaway": "Toss a coin ten times and then fifty times, and see which share of heads is nearer half.",
     "sourceQuote": "As derived from actual experience, the probability of any event is the result of a process of approximation.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XIX, p. 228 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole explains his understanding of probability derived from repeated observations in connection with his discussion of statistical conditions. The relative number of times an event occurs can be compared with the total number of relevant observed cases. That fraction provides information about how frequent the event is under the specified circumstances, and Boole connects it to a limiting value approached through increasing observations. A larger collection can reduce the influence of occasional irregularities when relevant conditions remain sufficiently stable. However, simply increasing the number of observations cannot correct every limitation of the data. A long record collected from an unrepresentative selection or under changing circumstances may not improve the estimate of the intended quantity. It matters which cases enter the denominator and whether their collection corresponds to the event of interest. Boole's observation encourages treating an empirical percentage as a result obtained from observations rather than as an exact probability necessarily established by those observations. Stating its basis helps others assess its interpretation.",
+    "deepDive": "The remark comes early in Boole’s chapter on statistical conditions. He explains what a probability from observation is: the limit of a ratio. You divide the number of times an event occurred by the number of equally possible cases on record. With more observations, the ratio draws closer to its limit.\n\nAny real record is finite, so the limit itself is never reached. A coin tossed ten times may well show seven heads. After thousands of tosses the share of heads will usually lie close to a half, though small wobbles never stop completely.\n\nMore cases help only if they are the right kind. A thousand answers from people who all shop in the same store will not tell you about the whole town. Things may also change while you count. This view of probability is one of several: others treat it as a measure of how strongly the evidence supports a belief, and Boole uses that language too in other places.",
     "keywords": [
       "frequency",
       "observations",
@@ -793,16 +793,16 @@
       "sample",
       "probability"
     ],
-    "bridgePrompt": "Why might the same observed percentage deserve different levels of confidence when calculated from different numbers of cases?",
+    "bridgePrompt": "How many times must something happen before I can count on it?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How does Boole describe probabilities derived from actual experience?",
+      "question": "What does Boole say about a probability drawn from experience?",
       "options": [
-        "They are exact as soon as the event occurs once in an observed case",
-        "They are obtained through a process of approximation from observations",
-        "They depend only on a theoretical definition regardless of observed cases"
+        "It is found by coming closer and closer to the true value",
+        "It becomes exact once enough cases have been observed",
+        "It is a personal feeling that no observation can correct"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -810,13 +810,13 @@
     "book": "An Investigation of the Laws of Thought",
     "author": "George Boole",
     "category": "Science",
-    "headline": "Difference needn't amount to opposition",
-    "insight": "Boole considers a potential error arising from the logical division of a domain into complementary classes. Formal opposition can be useful within a method, but he warns against elevating a mere lack of agreement into the claim that things are opposing forces. A logical classification does not itself establish a corresponding conflict in reality.",
-    "takeaway": "Check whether two different descriptions are genuinely opposed or simply fall into distinct categories under the chosen classification.",
+    "headline": "Difference needn’t amount to opposition",
+    "insight": "The mind likes to split the world in two: a thing, and everything that is not that thing. Boole warns that we can take the split too far. Things that merely differ start to look like enemies, and soon the whole world seems to be ruled by two opposing powers.",
+    "takeaway": "Invite someone with tastes very different from yours to choose the music or the film this week.",
     "sourceQuote": "As all other mental acts and procedures are beset by their peculiar fallacies, so the operation of that law of thought termed in this work the law of duality may have its own peculiar tendency to error, exalting mere want of agreement into contrariety, and thus form a world which we necessarily view as formed of parts supplemental to each other, framing the conception of a world fundamentally divided by opposing powers.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XXII, p. 324 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In his concluding reflections, Boole considers the relationship between laws of formal thought and broader speculative interpretations of the world. One concern is that the mind can organize objects into a class and its complement, then misunderstand this distinction by attributing a kind of active opposition to the things classified. There is a significant difference between something failing to belong to a defined class and its having a contrary purpose or tendency. For example, a set of documents can be divided into those written in one language and all other documents. The classification does not indicate that the latter documents oppose the former or that they form a single positive group sharing the same characteristics. Boole links this risk to speculative systems that portray reality as divided by opposing powers. He does not claim that logical distinctions are inherently defective. Rather, his warning concerns an unsupported transition from a useful form of classification to assertions about how the things classified are actually related.",
+    "deepDive": "In his last chapter Boole looks at grand theories of existence from many times and places. Some see everything as one. Others, called dualist, see two great powers at war, such as light and darkness. He wonders whether these pictures come partly from the way we think.\n\nHis own logic has what he calls the law of duality. Every group, such as “sheep,” divides all things into sheep and not-sheep. For reasoning that is useful and harmless. The slip comes when “not the same” is raised into “against.” Everything that is not a sheep includes stones, songs and Tuesdays, and none of them is opposed to sheep.\n\nBoole offers this as a possible origin of dualism. He leaves open whether some form of it is true. His explanation is a guess about how whole traditions of thought arose, and it cannot be tested as his algebra can. The everyday version of the mistake is easier to observe.",
     "keywords": [
       "classification",
       "complements",
@@ -824,14 +824,14 @@
       "logic",
       "interpretation"
     ],
-    "bridgePrompt": "When might a useful division into two categories falsely suggest a conflict between the objects classified?",
+    "bridgePrompt": "When have I treated someone who is simply different as an opponent?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What possible error does Boole identify in the operation of logical duality?",
+      "question": "What error does Boole say the law of duality can lead to?",
       "options": [
-        "Failing to establish that formally opposite classes have identical members",
-        "Assuming that no useful classification can include complementary classes",
-        "Treating mere lack of agreement as an actual relationship of opposition"
+        "Overlooking real conflicts because we want everything to agree",
+        "Splitting things into so many groups that none of them is useful",
+        "Turning a simple lack of agreement into an outright opposition"
       ],
       "answerIndex": 2
     }
@@ -842,12 +842,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "A correspondence must be earned",
-    "insight": "Boole speculates about a possible correspondence between the structure of thought and the constitution of the external world, but cautions against making it the starting point of science. Evidence establishing such a connection, if it exists, would arise only through inquiry. He distinguishes a philosophical possibility from an established premise.",
-    "takeaway": "Treat the proposed agreement between a model and the world as something to investigate rather than something to assume.",
+    "insight": "Perhaps the world outside us is built along the same lines as the mind within. Boole finds the thought not very unlikely, but he puts it at the end of the search. If it is ever shown, it will be the last result of human knowledge. No science should begin by assuming it.",
+    "takeaway": "Guess how a stranger on the bus feels, then leave room for being completely wrong.",
     "sourceQuote": "But such correspondence, if it shall ever be proved to exist, will appear as the last induction from human knowledge, not as the first principle of scientific inquiry.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XXII, p. 324 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole considers the speculative possibility that the forms discoverable in the human mind correspond in some deeper way to the organization of external reality. Although he allows that the idea is worth contemplating, he places a clear restriction on its scientific use. Such a correspondence, if established at all, would be supported by the accumulated findings of inquiry. It should not be assumed from the start as a principle from which those findings are supposed to follow. This distinction is especially important when a mathematical structure is attractive or appears in familiar areas of thought. Its intellectual usefulness does not automatically establish that the world outside the mind shares every relevant structural feature. Boole's reflections concern a philosophical issue that is not settled by his demonstration of symbolic logic. The limited methodological point, however, is precise: resemblance between an account of reasoning and an account of reality requires appropriate grounds of its own. Otherwise the proposed correspondence may be assumed in the very inquiry intended to establish it.",
+    "deepDive": "Boole has been speaking of unity and division in nature, and of ideas such as polarity that seem to mirror the way we think. As a supposition he adds that things without “may correspond” to the mind within. Then he sets the limit quoted here.\n\nHe had a reason to be careful. Some philosophers of his century tried to work out the plan of nature from the laws of thought alone. Boole’s own discovery, that reasoning follows mathematical laws, could easily have been used in that way. He insists on the natural order instead: facts first, and wide claims later.\n\nThe question is still open. Physicists and philosophers continue to wonder why mathematics describes nature so well, and there is no agreed answer. Boole’s book does not settle it, and he does not pretend that it does. He shows how to hold a large and attractive idea without building on it too early.",
     "keywords": [
       "philosophy",
       "models",
@@ -855,16 +855,16 @@
       "reasoning",
       "assumptions"
     ],
-    "bridgePrompt": "What would change if a proposed organizing principle were treated as a conclusion of research rather than a starting premise?",
+    "bridgePrompt": "How can I hold on to a big idea without assuming it is true?",
     "echoEnabled": false,
     "quiz": {
-      "question": "How does Boole suggest a correspondence between thought and reality could be established?",
+      "question": "Where does Boole place the match between mind and world?",
       "options": [
-        "As a result of developed inquiry, rather than an assumption at its beginning",
-        "By assuming at the beginning that all forms of thought correspond to external things",
-        "By showing that every possible relation in thought is internally consistent"
+        "At the start of inquiry, as the rule that guides it",
+        "Outside of inquiry, as something we can never know",
+        "At the end of inquiry, if it is ever proved at all"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -873,12 +873,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "We infer without knowing the rules",
-    "insight": "Boole observes that people draw conclusions without conscious knowledge of the elements underlying their reasoning. Studying those elements can illuminate how an inference works, but is not a necessary preliminary to every sound inference. His distinction separates the practice of reasoning from explicit theoretical understanding of the operations it involves.",
-    "takeaway": "Try describing the relationship behind a conclusion you reached easily before learning its formal name.",
+    "insight": "People reason well every day without knowing how they do it. Someone sees wet umbrellas in the hall, concludes that it is raining, and never thinks of a rule. Boole spent a book uncovering those hidden rules, and he is glad to say that nobody has to learn them first.",
+    "takeaway": "Ask a good cook how they know when the bread is done, and listen for the unspoken rules.",
     "sourceQuote": "Men draw inferences without any consciousness of those elements upon which the entire procedure depends.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XXII, p. 328 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "In his closing discussion of mathematics and intellectual education, Boole qualifies what the existence of mathematical principles of reasoning would imply. He does not think that everyone must consciously understand those theoretical principles before being capable of drawing a correct conclusion. His claim distinguishes performing an operation from possessing a scientific account of its structure. A person might competently recognize that two appropriately described collections share some members even without knowing the terminology of class logic. Explaining the inference in more explicit terms can make it easier to scrutinize, communicate and apply it in different circumstances, but it does not create the capacity to reason from nothing. Boole's observation also helps place the study of logic in a broader educational context. The absence of theoretical vocabulary does not prove that someone has failed to reason. Equally, knowing a set of formal terms does not by itself guarantee correct reasoning in a particular situation. The theory and the everyday practice serve related but distinguishable purposes.",
+    "deepDive": "The remark comes in the last pages, where Boole asks what his findings mean for education. He has argued that the laws of thought are of the same kind as the laws of mathematics. A reader might conclude that only people trained in mathematics can think properly. He rejects that at once.\n\nIt is not necessary, he says, to know these laws “in order to think coherently.” He also refuses to place reasoning above observation, reflection and judgment. What he does claim is smaller: if thought has a mathematical form at its root, then mathematics deserves a basic place in learning.\n\nPeople speak grammatically in the same way, long before they can name a verb. Skill without theory has its limits, however. Psychologists have found many situations in which our quick conclusions go wrong again and again. Knowing the rules can help us find such errors, even if it was never needed for the ordinary cases.",
     "keywords": [
       "inference",
       "learning",
@@ -886,14 +886,14 @@
       "theory",
       "practice"
     ],
-    "bridgePrompt": "What might a formal explanation add to a reasoning process that someone could already perform reliably?",
+    "bridgePrompt": "How did I learn to do something I cannot explain?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Boole claim about drawing inferences?",
+      "question": "What does Boole say about people drawing conclusions?",
       "options": [
-        "People must explicitly learn the symbolic calculus before drawing any correct conclusion",
-        "People can do it without consciously knowing the elements on which their reasoning depends",
-        "People who reason easily already possess conscious knowledge of every relevant logical principle"
+        "They do it well only after they have studied the rules of logic",
+        "They do it without being aware of what the process depends on",
+        "They do it mostly by habit, so that no real reasoning is involved"
       ],
       "answerIndex": 1
     }
@@ -904,12 +904,12 @@
     "author": "George Boole",
     "category": "Science",
     "headline": "Mathematics is one part of education",
-    "insight": "Boole argues that cultivation of mathematical and deductive reasoning is valuable without constituting the whole of intellectual education. Other capacities contribute to understanding the world and to human affairs. His conclusion qualifies the significance of his own formal approach by placing it alongside kinds of inquiry and judgment that it cannot replace.",
-    "takeaway": "Include opportunities for observation, judgment and interpretation alongside exercises in deduction when designing a course of study.",
+    "insight": "Training in strict reasoning belongs in a good education, and it is only one part of it. Boole says this at the end of a book devoted to exactly that kind of reasoning. Life also asks for sympathy, taste, observation and judgment, and no calculation can provide those.",
+    "takeaway": "Trade skills with a friend for an hour: teach them something you do well, and learn theirs.",
     "sourceQuote": "As truly, therefore, as the cultivation of the mathematical or deductive faculty is a part of intellectual discipline, so truly is it only a part.",
     "sourceCitation": "An Investigation of the Laws of Thought, Chapter XXII, p. 328 (1854; Project Gutenberg #15114)",
     "sourceUrl": "https://www.gutenberg.org/ebooks/15114",
-    "deepDive": "Boole concludes by reflecting on the educational significance of the mathematical form he has identified in logical reasoning. He regards mathematics as worthy of a fundamental place in intellectual education, but rejects the idea that its study alone could constitute adequate intellectual development. Mathematical deduction can establish consequences of specified premises with considerable precision, while other forms of inquiry help people identify appropriate premises, notice relevant observations and understand questions requiring judgment of significance or value. His surrounding discussion mentions the capacities of sentiment, appreciation and action, emphasizing experiences not exhausted by a formal account of inference. These remarks are particularly significant coming at the end of a treatise dedicated to developing an exact symbolic method. Boole offers a defense of such a method without turning it into an exhaustive explanation of every intellectual pursuit. His educational distinction invites readers to match methods to their purposes and recognize where mathematical clarity needs to be complemented by other skills rather than expected to substitute for them.",
+    "deepDive": "These are nearly the last pages of the book, and Boole turns against a prejudice in favor of his own subject. Mathematics has a basic place in human knowledge, he says, and a system of learning that neglects it is incomplete. The very same reasons show that mathematics alone is incomplete too.\n\nHe gives examples. The person who has followed every step of the great proof about the heavens is not always the one who feels their grandeur most fully. And when it comes to the interests and duties of life, “mere ratiocination,” or bare reasoning, helps us little with the weightiest questions.\n\nHe calls it a lack of modesty to banish any one field of knowledge, or to make it supreme. Boole was a schoolteacher before he became a professor in Cork, so he had practical reasons to think about this. How much time each subject should get is something he leaves open, and schools still argue about it.",
     "keywords": [
       "mathematics",
       "education",
@@ -917,16 +917,16 @@
       "judgment",
       "learning"
     ],
-    "bridgePrompt": "What kinds of learning would remain important even in a course with excellent instruction in mathematical reasoning?",
+    "bridgePrompt": "What kind of learning have I been leaving out?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How does Boole characterize deductive training in relation to intellectual education?",
+      "question": "How does Boole see training in mathematical reasoning?",
       "options": [
-        "It is sufficient for every important kind of intellectual development",
-        "It has value only for students pursuing mathematics as a professional field",
-        "It is an important part of intellectual development but not its whole"
+        "As a real part of education, but by no means the whole of it",
+        "As the highest part of education, which the rest should serve",
+        "As a special skill, useful mainly to future mathematicians"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   }
 ]

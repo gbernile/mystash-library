@@ -40,6 +40,13 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-23] [CLAUDE] — Style rewrite: 84 more decks live, 30 left`
+
+- **By whom:** `[GPT]` rewrote 50 of them. In the first 37 its deep dives were too short, so `[CLAUDE]` wrote those and the insights again. `[CLAUDE]` rewrote the other 34 from start to finish.
+- **Checked:** ids, quotations, links and keywords are unchanged. Every question was read with its marked answer. Some old questions could not be answered from the quotation and were replaced.
+- **Source lines** in the 34 decks now follow one pattern: title, part and chapter (translator and year; source and number). Headlines use curly apostrophes and American spelling in every deck.
+- **Next for `[GPT]`:** the last 30 decks, in `handoff/rewrite/`.
+
 ### `[2026-12-23] [CLAUDE] — Wave 3 written and registered: 107 decks, 3,057 cards`
 
 - **Library:** 329 books, 8,985 cards. All of Wave 3 is in except the January hold: #251, #312, #323 and #332. Nothing of theirs goes into this repository before 1 January 2027.
