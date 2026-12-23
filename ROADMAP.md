@@ -66,7 +66,7 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
 | Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). 107 books (3,057 cards) were written by `[CLAUDE]` and registered on 23 December 2026; the four January books wait |
-| Next for `[GPT]` | The style rewrite of the 114 older decks, staged in `handoff/rewrite/`, authorized by Genni on the night of 22 December 2026. Then stop for the audit. No Wave 3 decks: they are done |
+| Next for `[GPT]` | Nothing. The style rewrite is finished: every deck follows the house style |
 | Expo app | First prototype in `app/`: museum rooms, card reader, window with sample stories, saved progress. Pictures for the books after the first 27 are provisional until Genni reviews them (`art/art.json`, `approved: false`) |
 | Version 1 features | Built: audio guide, live news window, "Ask the guide" (hand-over to the reader's own AI app), reminders, vibration. Phone-only parts are tested after the prototype is frozen |
 | Google Play | New account → 14-day closed test with 12+ testers required |

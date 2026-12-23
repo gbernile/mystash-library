@@ -5,12 +5,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Two conversions can be one too many",
-    "insight": "Tesla argues that some conventional generating and motor systems of the 1880s converted electrical current twice to accommodate their external circuits. The mechanical complexity of commutation was an argument for alternatives. His claim concerns the machines of his time, not a universal rule that alternating current is always preferable in every electrical system.",
-    "takeaway": "Trace where a system changes the form of its input before delivering its output.",
+    "insight": "Tesla points to a strange detour. The machines of his day made alternating current, turned it into direct current for the wires, and then turned it back again inside the motor. Both changes needed a fussy part called a commutator, the cause of most breakdowns. If the current ends up as it began, the detour deserves a second look.",
+    "takeaway": "Follow one piece of laundry from basket to drawer, and drop any step where it is only moved and moved back.",
     "sourceQuote": "In our dynamo machines, it is well known, we generate alternate currents which we direct by means of a commutator, a complicated device and, it may be justly said, the source of most of the troubles experienced in the operation of the machines. Now, the currents so directed cannot be utilized in the motor, but they must—again by means of a similar unreliable device—be reconverted into their original state of alternate currents.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter III, The Tesla Rotating Magnetic Field (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter III, The Tesla Rotating Magnetic Field (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_III",
-    "deepDive": "Tesla's lecture makes the case for changing the design of an entire electrical system rather than improving one troublesome component in isolation. He began with the fact that electrical currents inside certain generating machines alternated in direction. To obtain a current of one direction in the external circuit required a mechanical means of switching connections. The motor at the receiving end performed a further transformation. Tesla considered this roundabout arrangement unnecessary when the characteristics of alternating current could be made useful directly. His historical generalization should not be extended to every electrical machine or every technology available today. Modern electrical and electronic systems use both alternating and direct currents, and conversions often have sound engineering purposes. The point here is conceptual: the apparent need for a component may depend on the architecture that surrounds it. The difficulty with a device might reflect an inherited choice about how the system is organized. This passage demonstrates why a system can benefit from being evaluated as a whole, with particular attention to the transformations its several parts demand.",
+    "deepDive": "This comes from the opening of the 1888 lecture in which Tesla presented his alternating current motors to American electrical engineers. Before showing anything new, he reminds them of something they know and “frequently disregard.” Inside every dynamo the current already swings back and forth. A commutator, a set of rubbing contacts, switches it so that it flows one way along the line. A second commutator in the motor undoes the work.\n\nSo, he says, all machines are really alternating current machines, and direct current exists only on the trip between them. That made his own proposal sound natural: leave the current as it is and build a motor that can use it.\n\nHis argument fits the machines of the 1880s and is no rule for all time. Many devices today run on direct current, including phones, computers and LED lights, and electronic converters do the changing without rubbing contacts. A conversion is worth its cost when it brings some benefit. Tesla saw two of them that mostly canceled each other out.",
     "keywords": [
       "design",
       "conversion",
@@ -18,16 +18,16 @@
       "systems",
       "engineering"
     ],
-    "bridgePrompt": "What useful transformation might a familiar system be repeating unnecessarily?",
+    "bridgePrompt": "Which step in my daily routine only undoes an earlier step?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What gave Tesla an argument for the alternative system?",
+      "question": "What does Tesla find odd about the electrical machines of his time?",
       "options": [
-        "Certain machines required two awkward current conversions.",
-        "Direct current could never provide useful mechanical power.",
-        "Alternating current eliminated all sources of mechanical loss."
+        "They lose the current on the long way to the motor",
+        "They change the current one way and then change it back",
+        "They use two kinds of current that work against each other"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -36,12 +36,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "The magnetic field itself can turn",
-    "insight": "Tesla describes his rotating magnetic field in the 1888 lecture. A magnetic pattern can travel around a stationary arrangement even though the objects that generate it do not have to turn bodily in the same way. The changing pattern creates a distinction between the motion of the field and the motion of solid machinery.",
-    "takeaway": "Separate the movement of a pattern from the movement of the objects producing it.",
+    "insight": "A magnet’s pull can travel in a circle while the iron ring it runs through stays still. Tesla feeds the ring with currents that rise and fall in turn, so its north and south poles move around it. Nothing solid has to spin to make this happen, and the turning pull can then drag a motor around.",
+    "takeaway": "Watch a crowd do “the wave” in a stadium video, and notice that nobody leaves their seat.",
     "sourceQuote": "A reference to the diagrams will make it clear that during one revolution of the armature the poles of the ring are shifted once around its periphery, and, each revolution producing like effects, a rapid whirling of the poles in harmony with the rotation of the armature is the result.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter III, The Tesla Rotating Magnetic Field (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter III, The Tesla Rotating Magnetic Field (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_III",
-    "deepDive": "An important distinction in Tesla's account of alternating current motors is that a pattern of magnetic influence can move without requiring an entire magnetic assembly to move in the same fashion. His description refers to a sequence of diagrams in which the position of the magnetic poles shifts around a ring. The point is not that magnetic poles have become little independent physical objects travelling in a circle. It is that the distribution of magnetic influence around the space changes with time. The turning pattern can interact with a part of a motor capable of turning mechanically. This makes the rotating field a useful intermediate concept between electrical changes and mechanical motion. A similar distinction is familiar in a non-electrical setting: a ripple moves across water even though the appearance of a crest at one place does not imply the same body of water has travelled all the way there. The analogy illustrates the distinction between a moving physical pattern and material motion, not the workings of a motor. Tesla's description invites readers to name precisely what is moving in their explanation.",
+    "deepDive": "Tesla walks his 1888 audience through a row of diagrams. Two pairs of coils sit on an iron ring. When one pair has its full current, the other has none, and then they trade. Step by step the poles shift an eighth of the way around, then a quarter, then a half, until one turn of the generator has carried them once around the ring.\n\nThen he describes what the whirling poles do. A steel disc on a fine pivot, brought near the ring, starts to spin quickly. That is the heart of his motor: the field turns, and the metal follows, with no electrical contact between them.\n\nThe rotating field made Tesla famous, and motors built on it still drive pumps, fans and factory machines. He was not alone. The Italian physicist Galileo Ferraris worked out the same principle independently and published it in the same year. Tesla’s strength was in seeing how to turn it into a complete system of generators, lines and motors.",
     "keywords": [
       "magnetism",
       "patterns",
@@ -49,16 +49,16 @@
       "fields",
       "engineering"
     ],
-    "bridgePrompt": "Where else does a pattern travel without all its supporting material travelling along with it?",
+    "bridgePrompt": "What around me moves only as a pattern, while its parts stay where they are?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What is rotating in the ring described in the passage?",
+      "question": "What turns around the ring in Tesla’s design?",
       "options": [
-        "The entire ring together with the surrounding equipment.",
-        "The position of the magnetic poles around it.",
-        "The original particles of the generator's rotating armature."
+        "The iron ring, while the magnetic poles stay put",
+        "The ring and its poles, joined firmly to each other",
+        "The magnetic poles, while the ring itself stays put"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -67,12 +67,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Starting torque and steady speed differ",
-    "insight": "Tesla's lecture distinguishes two historical forms of motor. One can maintain a steady operating speed but has a relatively weak starting torque; another has greater starting torque but a speed that varies with load. The comparison illustrates different design objectives, not a promise of uniform speed at every conceivable load.",
-    "takeaway": "Name both the starting requirement and the running requirement when judging performance.",
+    "insight": "Getting going and keeping going are two different skills. Tesla describes one motor that starts weakly but then holds a perfectly even speed, and another that starts with great force but slows down as its load grows. Which one is better depends on the job. No single word such as “powerful” covers both.",
+    "takeaway": "Ask yourself whether starting or continuing is harder for a chore you avoid, and fix only that part.",
     "sourceQuote": "In applying this principle to the construction of motors, two typical forms of motor have been developed. First, a form having a comparatively small rotary effort at the start but maintaining a perfectly uniform speed at all loads, which motor has been termed synchronous. Second, a form possessing a great rotary effort at the start, the speed being dependent on the load.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter III, The Tesla Rotating Magnetic Field (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter III, The Tesla Rotating Magnetic Field (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_III",
-    "deepDive": "In his lecture Tesla presents the demands made on a motor at the moment it starts as different from the demands made once it is working. Starting torque is the turning effort available as the machine begins to move. A motor that offers great effort at that point may be especially useful in an application that resists the beginning of motion. In another situation a stable running speed may matter more. Tesla's two forms represent these separate objectives rather than a single ranking from inferior to superior. His historical claim about uniform speed at all loads must be read within the limits of a working motor; an excessive load can defeat such an expectation. Later designs and the means available for control also change the relationship between these performance characteristics. Nevertheless, the comparison is helpful because it gives a name to qualities that a statement such as good motor might conceal. The same product can be excellent on one dimension and poorly suited to a task that places greater weight on another.",
+    "deepDive": "In the 1888 lecture Tesla has explained the turning magnetic field and now shows what can be built with it. Two typical motors come out of the same principle. He calls the first kind synchronous, because it keeps in step with the current. The second has no special name here. Engineers now speak of it as an induction motor.\n\nThe difference mattered to buyers. A machine that has to start under a heavy weight needs a strong first push. One that drives something which must run evenly needs a steady speed. Tesla offers both and ranks neither above the other.\n\nHis phrase “at all loads” is generous. If the load on a synchronous motor becomes too great, it falls out of step and stalls. Modern electronic controls have also narrowed the gap, since they can give one motor a good start and a well-held speed. The plain division between starting effort and running speed is still one of the first things an engineer asks about.",
     "keywords": [
       "motors",
       "starting",
@@ -80,16 +80,16 @@
       "performance",
       "design"
     ],
-    "bridgePrompt": "What two distinct performance qualities might be hidden in a single rating?",
+    "bridgePrompt": "Am I better at starting things or at keeping them going?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What difference does Tesla draw between the two historical motor forms?",
+      "question": "How do Tesla’s two kinds of motor differ?",
       "options": [
-        "One is made for speed, the other supplies electricity.",
-        "One depends on load, the other changes direction continuously.",
-        "One favors steady speed, the other greater starting effort."
+        "One holds its speed, and the other has a strong start",
+        "One runs on direct current, and the other on alternating",
+        "One is made for heavy loads, and the other for no load"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -98,12 +98,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Synchrony need not mean equal speed",
-    "insight": "Martin explains that a motor may be described as synchronous with its generator even when the mechanical speeds of the two machines differ. What matters in this account is a particular fixed relationship between their motions. Treating the word synchronous as meaning identical speed would leave the technical claim misunderstood.",
-    "takeaway": "Look for the specific relationship behind any claim that two things are in step.",
+    "insight": "Two machines can be in step without moving equally fast. Martin explains that a motor counts as synchronous when its speed keeps a fixed relation to that of the generator. It may turn faster or slower than the generator, so long as that relation holds. Being in step is about a steady ratio, and equal speed is only one case of it.",
+    "takeaway": "Clap once for every two steps on a short walk, and keep the two in step for a full minute.",
     "sourceQuote": "Its actual speed, therefore, may be faster or slower than that of the generator; but it is said to be synchronous so long as it preserves the same relative speed.",
     "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter VIII, Single Circuit, Self-Starting Synchronizing Motors (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_VIII",
-    "deepDive": "Thomas Commerford Martin's explanation distinguishes ordinary language from the meaning of synchronism in the engineering discussion of the book. A reader might reasonably imagine two shafts rotating side by side at the same rate when told they are synchronized. But the passage makes clear that the technical relationship depends on the way their electrical and mechanical cycles correspond. A fixed repeating relationship can exist between two processes without each completing the same number of cycles in a given time. The word synchronous thus does not refer solely to equal revolutions per minute. This is easiest to grasp by picturing two wheels in a mechanical clock with different numbers of teeth. They turn at different rates, yet their movements preserve an orderly relationship. That image is an analogy for the idea of relative motion, not a description of the electrical machinery. Martin's clarification also shows why the definition of a technical term should be understood before making an inference from its everyday meaning. The relationship, rather than a superficial resemblance, determines whether the label applies.",
+    "deepDive": "Thomas Commerford Martin, the engineer and editor who put this book together, is describing a motor that starts in one way and then switches over to run in step with its generator. He stops to clear up a word. “Synchronous” sounds as if both shafts must make the same number of turns. In fact the relation depends on how many magnetic poles each machine has and how often the current changes direction.\n\nClockwork gives a homely picture. The hour hand and the minute hand turn at very different rates, yet they never drift apart, because gears hold one to a twelfth of the speed of the other.\n\nThis is a technical meaning, and Martin gives it because everyday language could mislead his readers. In ordinary talk “in sync” often does mean doing the same thing at the same moment. For the motors in question, a fixed ratio is enough, and it has to be exact. A motor that slips even slightly behind that ratio is no longer synchronous.",
     "keywords": [
       "synchrony",
       "ratios",
@@ -111,14 +111,14 @@
       "coordination",
       "motors"
     ],
-    "bridgePrompt": "Where do different rates of activity still maintain a meaningful fixed relationship?",
+    "bridgePrompt": "How can two people stay in step when they work at different speeds?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Martin's term synchronous require in this context?",
+      "question": "When is a motor synchronous, as Martin explains it?",
       "options": [
-        "The two machines preserve a particular relative speed.",
-        "The two machines always rotate at identical speeds.",
-        "The two machines start and stop simultaneously."
+        "When its speed keeps a fixed relation to the generator’s",
+        "When its speed is exactly equal to that of the generator",
+        "When it is switched on at the same moment as the generator"
       ],
       "answerIndex": 0
     }
@@ -129,12 +129,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "New designs face old networks",
-    "insight": "Martin describes adaptation to the alternating current circuits already in use as a major issue for the developing motor technology. A design that performs well on its preferred supply may be less useful if it cannot operate effectively within the established network. The existing infrastructure therefore becomes an engineering constraint in addition to the design itself.",
-    "takeaway": "Include compatibility with existing infrastructure in the comparison between new products.",
+    "insight": "A new machine has to work with what is already there. Martin says that a good alternating current motor must run well on the circuits people have, even if those circuits were built with other uses in mind. A brilliant design that needs a new network first will wait a long time for customers.",
+    "takeaway": "Measure the doorway and find the nearest outlet before you bring home a new piece of furniture or a lamp.",
     "sourceQuote": "One of the most important features in alternating current motors is, however, that they should be adapted to and capable of running efficiently on the alternating circuits in present use, in which almost without exception the generators yield a very high number of alternations.",
     "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XII, \"Magnetic Lag\" Motor (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XII",
-    "deepDive": "Martin's account places Tesla's motor within an electrical system that is already being used for other purposes. He does not evaluate the motor as though every surrounding component could be replaced to suit it. Generating stations, circuits, and connected devices impose conditions that a proposed innovation must take into account. In this late nineteenth-century context, the characteristics of available alternating currents had consequences for motor design. It does not follow that the arrangements Martin describes should govern the choices of engineers today. Electrical networks and motor-control equipment have changed greatly. What remains instructive is the relationship between an innovation and the infrastructure required for it to be valuable. Technical merits that can be demonstrated in isolation may not tell us how easily a device will fit into an established system. Equally, compatibility does not mean that no new infrastructure should ever be introduced. Sometimes it is reasonable to change a surrounding network. But that tradeoff is part of the assessment and cannot be left out simply because the new device works on its own.",
+    "deepDive": "In this chapter Martin describes one of Tesla’s several types of motor. After explaining how it works, he turns to a practical matter. The generators then in service gave current that changed direction very quickly, because that suited lighting with transformers. Tesla’s early motors preferred slower changes. So Tesla designed a version with many poles, which could run at a sensible speed on the fast current already in the wires.\n\nThe mismatch was a real obstacle. The Westinghouse company, which bought Tesla’s patents, used a rate of about 133 cycles a second at first. The motors worked better at lower rates, and 60 cycles later became the American standard.\n\nSo in the end both sides moved. Tesla adapted a motor to the network, and the network later changed to suit motors. Fitting in is a strong advantage at the start, and it does not mean that old arrangements must stay forever. Someone still has to pay for changing them.",
     "keywords": [
       "compatibility",
       "infrastructure",
@@ -142,16 +142,16 @@
       "adoption",
       "engineering"
     ],
-    "bridgePrompt": "What existing arrangements might determine whether a new design is useful outside a demonstration?",
+    "bridgePrompt": "How can I introduce something new without changing everything around it?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why did Martin emphasize the circuits already in use?",
+      "question": "What does Martin say a new motor must be able to do?",
       "options": [
-        "An existing supply guaranteed identical motor operating speeds.",
-        "A motor needed to work efficiently with existing supplies.",
-        "A successful motor could replace the entire existing network."
+        "Run well enough to justify putting in entirely new circuits",
+        "Run at the same speed on whatever circuit it is given",
+        "Run well on the circuits that people are already using"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -160,12 +160,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "One principle reaches two kinds of machine",
-    "insight": "Martin reports that Tesla applied the same broad polyphase principle to transformers as well as motors. The machines serve different functions: a transformer changes electrical conditions, while a motor provides mechanical motion. A common electrical idea can therefore belong to several kinds of equipment rather than being tied to one purpose.",
-    "takeaway": "Ask which principle a design embodies, separately from the job the product does.",
+    "insight": "One idea can serve two very different machines. Tesla first used currents that rise and fall in turn to drive motors. Then he used the same trick in transformers, which have no moving parts and only change the voltage. An idea that works in one place is worth trying in another.",
+    "takeaway": "Borrow one trick you use at the stove, such as laying everything out first, for your next repair at home.",
     "sourceQuote": "Applying the polyphase principle to the construction of transformers as well to the motors already noticed, Mr. Tesla has invented some very interesting forms, which he considers free from the defects of earlier and, at present, more familiar forms.",
     "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXIII, Tesla Polyphase Transformer (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXIII",
-    "deepDive": "Martin's chapter on the polyphase transformer follows a considerable discussion of motors, so the passage is an example of a principle crossing a boundary in a classification of machines. A motor and a transformer are often grouped separately because their intended outputs differ. Yet Tesla's work with alternating currents that have relative differences in timing suggested ways of thinking about both. The historical claim that the new transformers avoided certain defects is reported as Tesla's assessment; the passage does not itself justify a universal claim of superiority. What it more clearly demonstrates is the portability of a principle. The designer is not defining the principle solely by the first device in which it was useful. Nor does transferring a principle mean that the physical constructions or performance requirements of the two kinds of machine are identical. In everyday technology, classifying objects by purpose is convenient for users. For an engineer or historian, however, classifying them by their underlying ideas can reveal connections that those familiar categories conceal.",
+    "deepDive": "Up to this point the book has been mostly about motors. With the polyphase transformer Martin shows the same principle crossing over. In both machines, sets of coils sit on an iron ring and are fed by currents that are out of step with each other, so that the magnetic poles move around. In the motor this turns a shaft. In the transformer it stirs up new currents in a second set of coils.\n\nA transformer raises or lowers voltage. That makes it possible to send electricity a long way at high voltage, with small losses, and then bring it down for use in a home.\n\nMartin is careful in one respect: he writes that Tesla “considers” these forms free from earlier defects. He reports the inventor’s opinion and does not test it. This ring-shaped version did not become the usual one. The idea of sending several currents in turn did, and three-phase power is how most of the world’s electricity is generated and carried today.",
     "keywords": [
       "transformers",
       "motors",
@@ -173,16 +173,16 @@
       "principles",
       "engineering"
     ],
-    "bridgePrompt": "Which objects with different purposes share a less obvious underlying principle?",
+    "bridgePrompt": "Which skill from one part of my life could I use in another?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What transfer of an idea does Martin report?",
+      "question": "What did Tesla do with the polyphase idea?",
       "options": [
-        "From industrial transformers to a single mechanical motor.",
-        "From changes in electrical supply to the measurement of time.",
-        "From the principle of polyphase motors to transformers."
+        "He gave it up in motors and saved it for transformers",
+        "He carried it over from motors to transformers",
+        "He used it to turn transformers into a sort of motor"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -191,12 +191,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Show how you reached the result",
-    "insight": "Tesla opens his lecture of 1891 by explaining why he will discuss his theoretical convictions. He wants his listeners to understand how he reasoned and where he departed from familiar approaches. A scientific lecture that omits its guiding assumptions may conceal an important part of how an experiment was conceived.",
-    "takeaway": "When explaining a result, distinguish your starting assumptions from what the evidence establishes.",
+    "insight": "Tesla says he will share his beliefs so that his listeners can follow his reasoning, and he does not ask them to agree. How someone came to a result helps us understand it. Showing your starting ideas openly also lets other people see where those ideas end and the evidence begins.",
+    "takeaway": "Tell a friend how you chose your last big purchase, including the hunch you started from.",
     "sourceQuote": "It is not with the object of advancing an opinion, but with the desire of acquainting you better with some of the results, which I will describe, to show you the reasoning I have followed, the departures I have made—that I venture to express, in a few words, the views and convictions which have led me to these results.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVI, Experiments With Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVI, Experiments With Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVI",
-    "deepDive": "Tesla's introduction prepares the audience for a lecture that combines experimental observations with his interpretation of electrical phenomena. He is not merely presenting a sequence of surprising results. He is also trying to explain how he came to undertake the investigations and why he pursued particular directions. These are separately valuable kinds of information. An assumption may make a line of investigation intelligible even when the assumption later turns out to be wrong. Some of Tesla's own physical language in these lectures reflects contemporary ideas about an ether that are not accepted in modern physics. Knowing about those ideas helps a historical reader understand the path of reasoning; it does not oblige the reader to accept them as established facts. The passage is particularly useful in a work that collects public lectures because listeners who see the success of an experiment may otherwise mistake its theoretical motivation for something that the experiment has conclusively proved. Explicitly separating conviction, method, and result gives the reader a much more useful account of discovery.",
+    "deepDive": "These lines come from near the start of his 1891 lecture in New York. Tesla is about to show glowing tubes and streams of light made with very fast alternating currents. First he spends some time on a question nobody could answer yet: what is electricity? He has just warned that a theory that explains the facts well “is not necessarily true,” and that clever people will always invent theories to fit what they see.\n\nHis own view follows. He thinks that electricity is closely tied to the ether, an invisible substance then supposed to fill all space and carry light.\n\nPhysics later dropped the ether, so that part of his thinking has not lasted. The electron was identified only in 1897, six years after he spoke. His experiments did not depend on the theory being right, and because he laid the theory out openly, we can separate the two. That is a good argument for telling people what we assumed as well as what we found.",
     "keywords": [
       "assumptions",
       "reasoning",
@@ -204,16 +204,16 @@
       "transparency",
       "research"
     ],
-    "bridgePrompt": "What background assumption would help someone understand why a result was investigated in the first place?",
+    "bridgePrompt": "How can I explain my thinking so that others are free to disagree?",
     "echoEnabled": true,
     "quiz": {
-      "question": "Why does Tesla discuss his convictions before presenting results?",
+      "question": "Why does Tesla tell his audience about his own views?",
       "options": [
-        "To explain the reasoning behind his research directions.",
-        "To establish that each theoretical conviction was proven.",
-        "To set aside the results in favor of opinion."
+        "To win them over to his opinion before the experiments",
+        "To show them that his results have proved his views right",
+        "To let them see the reasoning that led to his results"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -222,12 +222,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Industry helps set research priorities",
-    "insight": "In his 1891 lecture, Tesla justifies studying electrical current phenomena by pointing to their growing industrial importance. This is his argument for directing research toward one field at a particular historical moment. He links the pursuit of understanding to what people increasingly rely upon, rather than to novelty alone.",
-    "takeaway": "Identify the practical dependencies that make a research question timely.",
+    "insight": "Tesla puts one subject first, the study of electric currents, and gives a plain reason. Factories and cities were using more current every year. When many people start to rely on something, understanding it properly becomes urgent. Need can move an old scientific question to the top of the list.",
+    "takeaway": "List three things at home you rely on daily, and learn where the shutoff or the spare for one of them is.",
     "sourceQuote": "Of all these phenomena the most important to study are the current phenomena, on account of the already extensive and ever-growing use of currents for industrial purposes.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVI, Experiments With Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVI, Experiments With Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVI",
-    "deepDive": "The quoted sentence tells us why Tesla considered one set of electrical phenomena especially worth investigating. The history recounted in the following sentences was a history of growing practical use accompanied by a great deal of scientific work. Established knowledge was particularly good at accounting for currents of a steady character, while further questions arose when the conditions under discussion differed from those familiar cases. Industrial reliance and gaps in understanding could therefore make the same subject important for more than one reason. Tesla's emphasis reflects his position as an inventor addressing electrical researchers in 1891. It is not a general rule that industrial applications always deserve more attention than basic research or scientific questions with no immediate utility. Other researchers may reasonably rank their priorities differently. The passage nevertheless shows how a change in the circumstances outside a laboratory can affect the importance of a scientific problem inside it. A question may have an old theoretical history and still acquire fresh urgency as more people depend on its subject.",
+    "deepDive": "In his 1891 lecture Tesla sorts electrical effects into groups: charges at rest, magnetism and currents. Then he explains why currents deserve the most attention. A century had passed since the first practical source of current, he says, and the simple laws had been found. But they held good only for steady currents. When a current changes quickly, “quite different laws hold good,” and these were not yet fully known.\n\nSo there were two reasons to study the subject. People were using it, and part of it was poorly understood. Tesla’s own work lay in exactly that gap.\n\nHis ranking is the choice of an inventor speaking to engineers. Another scientist could fairly answer that research with no use in sight often pays off later. The study of electricity is itself an example, since it was a parlor curiosity for much of the 1700s. Usefulness is one good reason to look at something closely. It has never been the only one.",
     "keywords": [
       "research",
       "industry",
@@ -235,14 +235,14 @@
       "infrastructure",
       "innovation"
     ],
-    "bridgePrompt": "What changing practical dependency could make an established research subject more important?",
+    "bridgePrompt": "How do I decide which of many problems deserves my attention first?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What reason does Tesla give for prioritizing current phenomena?",
+      "question": "Why does Tesla call current phenomena the most important to study?",
       "options": [
-        "The complete absence of an established science of currents.",
-        "The growing industrial use of electrical currents.",
-        "The availability of only one kind of electrical experiment."
+        "Scientists still knew nothing about how currents behave",
+        "Industry already relies on currents and will do so more",
+        "Currents are the easiest of the phenomena to explain"
       ],
       "answerIndex": 1
     }
@@ -253,12 +253,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "A research goal can narrow the view",
-    "insight": "Tesla argues that some researchers pursuing electromagnetic waves had become so focused on electromagnetic effects that they neglected electrostatic phenomena. This was his historical assessment of a research direction, not evidence that electrostatics is superior to electromagnetism. He highlights how the initial goal of an investigation can shape which aspects receive attention.",
-    "takeaway": "Ask which aspect of a problem the usual research goal leaves less visible.",
+    "insight": "What we set out to find decides what we notice. Tesla thought that researchers eager to produce electromagnetic waves had looked so hard at one kind of effect that they missed another. A goal gives our attention a direction. It also leaves something in the dark that a different goal would have lit up.",
+    "takeaway": "Take a familiar walk looking only at rooftops, and count what you had never noticed before.",
     "sourceQuote": "Starting with the idea of producing electro-magnetic waves, they turned their attention, perhaps, too much to the study of electro-magnetic effects, and neglected the study of electrostatic phenomena.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVI, Experiments With Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVI, Experiments With Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVI",
-    "deepDive": "The 1891 lecture treats the work of earlier investigators with appreciation for their achievements, while also questioning the path some of their successors had followed. Tesla thought that efforts to investigate electromagnetic waves increasingly favored one type of electrical effect. He was interested in the possibilities of other electrical phenomena, particularly in relation to illumination. An important nuance is that he specifically says perhaps; the passage contains a judgment about the emphasis of research, not a demonstration that everyone else was mistaken. Modern electromagnetism describes electric and magnetic fields within a unified theoretical framework. The historical categories in the lecture should therefore not be treated as an argument that one branch can replace the other. The conceptual value of the passage lies in how a research objective establishes a hierarchy of relevant observations. A choice that is appropriate for the first question may make a different question harder to recognize. It is useful to distinguish the properties selected for attention from the complete set of properties a phenomenon possesses.",
+    "deepDive": "Tesla is talking about lighting in his 1891 lecture. He calls the lamps of the day brilliant advances that are still very wasteful, and he wants something better. Many researchers had been inspired by Heinrich Hertz, who had shown in the late 1880s that electromagnetic waves exist. In their enthusiasm, Tesla says, “some have been misled.” They copied the same apparatus, and that apparatus gave strong magnetic effects and weak electrostatic ones.\n\nElectrostatic effects are those of electric charge, such as the pull that makes a balloon stick to a wall. Tesla believed they held the key to a new kind of lamp, and so he built equipment that made them strong.\n\nHe says “perhaps,” and he had his own favorite to promote. Those who followed Hertz were not wasting their time, since their road led to radio. In modern physics electric and magnetic effects belong to a single theory. The criticism is about where people were looking, and it could be turned on Tesla too.",
     "keywords": [
       "electrostatics",
       "questions",
@@ -266,16 +266,16 @@
       "fields",
       "research"
     ],
-    "bridgePrompt": "What properties might be overlooked when a whole field pursues one kind of result?",
+    "bridgePrompt": "What might I be missing because I am so set on one goal?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What imbalance did Tesla see in some contemporary electrical research?",
+      "question": "What did Tesla think some researchers had neglected?",
       "options": [
-        "Electromagnetic effects received less attention than electrostatic effects.",
-        "Both sets of effects received equal but insufficient attention.",
-        "Electrostatic effects received less attention than electromagnetic effects."
+        "Electrostatic effects, because they were chasing waves",
+        "Electromagnetic waves, because they were hard to produce",
+        "Practical lamps, because pure theory interested them more"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -284,12 +284,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "A laboratory success is not a product",
-    "insight": "At the close of the 1891 lecture, Tesla treats the practical application of the results he demonstrated as an open question. He was optimistic about efficient lighting but separated the experimental achievements of the lecture from the possibility of achieving a usable improvement. A demonstration alone cannot establish commercial or practical viability.",
-    "takeaway": "Look beyond the demonstration to the conditions under which an invention would be useful.",
+    "insight": "Showing that something works is one step. Finding out whether it is useful is another, and only time can settle it. Tesla has just amazed his audience, yet he leaves the practical value of his results open. An honest inventor can be proud of a demonstration and still say that the main test lies ahead.",
+    "takeaway": "Borrow a gadget from a neighbor for a few days before you decide whether to buy one yourself.",
     "sourceQuote": "How far the results here borne out are capable of practical applications will be decided in the future.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVI, Experiments With Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVI, Experiments With Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVI",
-    "deepDive": "Tesla has spent much of his lecture describing surprising phenomena in electrical investigations. At the end he turns from what the participants have been shown to what it might mean for the future of lighting. He expresses considerable confidence about the direction of his work, but the quoted sentence does not imply that the practical problem has been solved. A device in a research setting can have interesting properties even if it is difficult to manufacture, unreliable in ordinary use, or inefficient when supporting equipment is taken into account. To say that these practical questions require further investigation is not to deny the experimental result. They are additional questions about the relationship between the result and an intended application. Tesla's wider closing remarks in this lecture also include highly speculative ideas about energy that were not established by the demonstrations. Modern readers should not treat his confidence as evidence for those ideas. The historical lesson is to read a prototype demonstration, a forecast, and proof of practical application as three different things.",
+    "deepDive": "We are at the end of the 1891 lecture. Tesla calls the field wide and unexplored, with “a novel fact observed” at every step. Then comes this short sentence. He adds that some results on lighting are encouraging, and that he is confident the solution lies in the direction he has shown.\n\nBoth parts deserve notice. He keeps what he has shown separate from what he expects. A lamp that glows in a lecture hall still has to be cheap to make, safe in a home, easy to repair and thrifty with power, including the power used by the equipment behind it.\n\nHistory gave a mixed answer. The particular lamps he showed that evening did not become household products. Gas-filled tubes and fluorescent lamps, developed by others over the following decades, did light shops and offices around the world. Later in the same closing pages Tesla speculates about drawing energy from the space around us. Nothing he demonstrated supported that, and it has not come true.",
     "keywords": [
       "prototypes",
       "lighting",
@@ -297,16 +297,16 @@
       "feasibility",
       "research"
     ],
-    "bridgePrompt": "What additional evidence would turn an impressive demonstration into a credible practical advance?",
+    "bridgePrompt": "How can I tell whether an exciting new thing will really be useful?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What distinction does Tesla make in his closing remarks?",
+      "question": "What does Tesla say about using his results in practice?",
       "options": [
-        "Demonstrated results and proven practical usefulness are different.",
-        "Practical usefulness always follows successful electrical demonstrations.",
-        "Demonstrated effects are irrelevant unless already in commercial use."
+        "The lecture has already shown that they can be put to use",
+        "The results are too strange ever to be of practical use",
+        "The future will show how far they can be put to use"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -315,12 +315,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "A book can begin years of work",
-    "insight": "Tesla recalls that reading about William Crookes's experiments as a student was the beginning of a long intellectual journey. He credits the work with prompting the direction of his own later investigations. His recollection suggests that the influence of a publication can operate through prolonged reflection rather than immediate imitation.",
-    "takeaway": "Trace one longstanding intellectual interest back to the work that first provoked it.",
+    "insight": "A small book can start years of work. Tesla tells his London audience that his research began with one account of experiments, which he read as a student. A long time of constant thinking lay in between. The book did not hand him answers. It gave him a world he wanted to explore.",
+    "takeaway": "Thank the person who gave you a book you still think about, in a short note or message.",
     "sourceQuote": "For what I have to tell you and to show you this evening concerns, in a large measure, that same vague world which Professor Crookes has so ably explored; and, more than this, when I trace back the mental process which led me to these advances—which even by myself cannot be considered trifling, since they are so appreciated by you—I believe that their real origin, that which started me to work in this direction, and brought me to them, after a long period of constant thought, was that fascinating little book which I read many years ago.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVII",
-    "deepDive": "In his lecture of 1892 Tesla pays tribute to the scientist William Crookes. He had previously described reading a translation of Crookes's account of experiments on radiant matter during his student days. The present passage credits the book as an origin of the line of investigation he would eventually undertake himself. This is not a claim that the earlier text contained Tesla's subsequent discoveries or that reading alone produced them. Tesla expressly refers to the long period of thought that intervened between that reading and the results he is now describing. The distinction matters when reconstructing an inventor's influences. A publication may present a scientific question so memorably that another investigator continues to approach the question from new angles long after the first encounter. And someone who takes a fresh direction may still owe much to the earlier person who made it seem worth exploring. The passage is an unusually personal acknowledgment within a technical lecture and calls attention to the intellectual origins of its experiments, rather than only their material equipment.",
+    "deepDive": "In February 1892 Tesla spoke in London before leading British scientists. William Crookes was among the best known of them. Tesla says that he read a translation of Crookes’s experiments on “radiant matter” when he was at college, before he knew English well. He read it only once and could still recall every detail.\n\nCrookes had sent electricity through glass tubes from which almost all the air had been pumped out. The glowing effects inside looked like a new state of matter. Tesla’s own bulbs, shown that evening, belonged to the same “vague world.”\n\nA speaker naturally says kind things about his hosts, and people often tell the story of their own beginnings more neatly than it happened. The debt still seems real, since Tesla’s experiments followed Crookes’s closely in style. What Crookes thought of as radiant matter turned out later to be streams of electrons, which neither man could have known then. A book can point in a fruitful direction even when its explanation is replaced.",
     "keywords": [
       "reading",
       "influences",
@@ -328,14 +328,14 @@
       "mentors",
       "research"
     ],
-    "bridgePrompt": "Which piece of writing has continued to generate questions for you years after you first encountered it?",
+    "bridgePrompt": "Which book or teacher set me on the path I am on now?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How does Tesla describe the influence of Crookes's work?",
+      "question": "What did Tesla say the little book had done for him?",
       "options": [
-        "It directly supplied all the outcomes he later demonstrated.",
-        "It gave direction to years of his own investigation.",
-        "It persuaded him to abandon the subject of electrical phenomena."
+        "It had given him the experiments he was going to show",
+        "It had started him thinking in the direction he took",
+        "It had taught him that this field was already explored"
       ],
       "answerIndex": 1
     }
@@ -346,12 +346,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "A useful condition may not be essential",
-    "insight": "Tesla acknowledges that he cannot confidently say how necessary very high frequency is to all the effects exhibited in his lecture. Frequency may play different roles in enabling observations and in the arrangements used to produce them. His uncertainty distinguishes a convenient experimental condition from a proven essential condition of a phenomenon.",
-    "takeaway": "Separate what made an observation possible from what is known to cause it.",
+    "insight": "Tesla has used very fast currents in all his experiments, yet he admits that he cannot say how much the speed really matters. Something can be handy in a setup without being the cause of what we see. Saying “I don’t know” at that point keeps a convenient habit from turning into a false rule.",
+    "takeaway": "Leave out one step or ingredient you have always included in a familiar recipe, and taste whether it mattered.",
     "sourceQuote": "Just in how much a very high frequency is essential for the production of the results presented is a question which, even with my present experience, would embarrass me to answer.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVII",
-    "deepDive": "Tesla introduces a lecture in which a particular property of alternating currents is repeatedly prominent: frequency, or rate of repetition. He nevertheless cautions the audience against assuming that this feature is essential to every result he will describe. Conditions can be desirable for an experiment for several reasons. They may enter into the phenomenon being investigated, or they may make an apparatus better suited to producing another condition that is important. This distinction is especially relevant when several properties change together in a complex experimental arrangement. Tesla is not withdrawing the reported observations. He is identifying a limitation on what can yet be concluded about them. Scientific reports are more informative when they preserve this kind of distinction rather than describing every conspicuous feature of an apparatus as a necessary cause. The experiments of these historical lectures involve hazardous electrical equipment and are not material for imitation. As a historical reader, one can still appreciate the care involved in admitting that a convenient condition may not be a necessary one.",
+    "deepDive": "The confession comes early in the 1892 London lecture. Its very title promises currents of “high frequency,” meaning currents that reverse direction many thousands of times a second. The audience would expect the speaker to say that this is the secret. Tesla says that the question “would embarrass me to answer.”\n\nHe then explains what he does know. Some of the experiments can be done at low frequencies. High ones are desirable for two separate reasons: they produce certain effects themselves, and they are a convenient way of reaching the high voltages that most of the demonstrations need. If the voltage is doing the work, the frequency is only a helper.\n\nPulling such things apart is a large part of science. When two conditions always change together, no amount of watching will show which one counts. You have to change one and keep the other fixed. Tesla had not finished doing that, and he said so in front of the most expert audience he could have found.",
     "keywords": [
       "frequency",
       "conditions",
@@ -359,16 +359,16 @@
       "causation",
       "experiments"
     ],
-    "bridgePrompt": "How would you distinguish a necessary feature of a process from one that merely makes studying it convenient?",
+    "bridgePrompt": "Which of my habits really help, and which are simply always there?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What uncertainty does Tesla acknowledge in the passage?",
+      "question": "What does Tesla say he cannot answer?",
       "options": [
-        "Whether any of the reported effects had actually occurred.",
-        "Whether alternating current differed from a steady electrical current.",
-        "Whether great frequency was essential to all reported effects."
+        "How far his results truly depend on high frequency",
+        "How far his results will prove useful in daily life",
+        "How his results came about without any high voltage"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -377,12 +377,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Old equipment can reveal unfamiliar behavior",
-    "insight": "Tesla reminds his 1892 audience that the induction coil used in his lecture is a familiar instrument. He presents observations of electrical phenomena in a different aspect rather than claiming that the apparatus is wholly unprecedented. A change in the question or conditions can give an established research instrument a new purpose.",
-    "takeaway": "Look for the unfamiliar questions a familiar instrument could help answer in a suitable professional setting.",
+    "insight": "New discoveries do not always need new equipment. Tesla stands before experts with an induction coil, an instrument all of them know well. He runs it a little differently, and familiar effects show another side. A tool that seems used up may simply have been asked the same questions for too long.",
+    "takeaway": "Use an ordinary kitchen tool for a new job this week, such as a muffin tin for sorting screws or beads.",
     "sourceQuote": "Here in reality is the same apparatus, and here are the same phenomena, only the apparatus is operated somewhat differently, the phenomena are presented in a different aspect.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVII",
-    "deepDive": "In introducing his demonstrations Tesla acknowledges that many of those listening already have considerable experience with induction coils. He even expresses uncertainty about whether it is bold to devote a lecture to an appliance so familiar to electrical investigators. The passage then gives the reason he believes the subject is still worthwhile. Familiarity with a piece of apparatus need not imply that every way of understanding its effects has been exhausted. Some of the things he observed matched his expectations; some surprised him. The contrast is between novelty in tools and novelty in what those tools offer to a particular investigation. It is not a claim that every variation is scientifically important or that changing the operation of high-voltage equipment is an appropriate activity for an untrained reader. His lecture describes hazardous laboratory technology. As a more general historical observation, the passage shows why the age of an instrument is a poor measure of whether an investigation conducted with it is intellectually fresh.",
+    "deepDive": "The induction coil turns a low voltage into a very high one. It grew out of Michael Faraday’s discovery of induction in 1831, and Tesla nods to him as “the greatest experimenter who lectured in this hall.” By 1892 it stood in every laboratory and had even been sold as a toy. Tesla says his courage almost fails him when he thinks of offering this audience “that same old subject.”\n\nHis answer is the sentence quoted here. The apparatus is the same and the phenomena are the same, but it is run in another way. Some results came out as expected, he adds, and others were a surprise.\n\nHe is being modest. “Somewhat differently” covers a lot of careful design, and his fast-running coils needed new insulation and new ways of making sparks. The remark still describes how much of science moves forward. The equipment in these lectures was dangerous, and it is something to read about and not to copy.",
     "keywords": [
       "instruments",
       "investigation",
@@ -390,16 +390,16 @@
       "observations",
       "research"
     ],
-    "bridgePrompt": "What familiar research tool might be overlooked because it is not itself a new invention?",
+    "bridgePrompt": "What could I do with something I own that I have never tried?",
     "echoEnabled": false,
     "quiz": {
-      "question": "Where does Tesla locate the novelty of his presentation?",
+      "question": "What does Tesla say is new in what he is showing?",
       "options": [
-        "In a different aspect of familiar phenomena and apparatus.",
-        "In an apparatus unlike anything known to electrical researchers.",
-        "In replacing the subject of earlier research with another subject."
+        "A coil of a kind that no one in the room has yet seen",
+        "A different way of running a coil that everyone knows",
+        "A set of effects that have no link with earlier work"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -408,12 +408,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Spectacle does not establish a discovery",
-    "insight": "Tesla explains that his selection of demonstrations is guided by scientific novelty rather than visual appeal. Some effects available within the same field would be more striking to the observer without teaching anything particularly new. This is a distinction between the audience's experience of a demonstration and the result's scientific contribution.",
-    "takeaway": "Ask what an impressive display adds to what was already understood.",
+    "insight": "A dazzling show and a new discovery are different things. Tesla says he could easily produce effects that look even more beautiful than the ones on his table. He left them out because they teach nothing new. What pleases the eye can be old news, and a plain-looking result may be the one that matters.",
+    "takeaway": "Ask what is actually new the next time a friend shows you an amazing video, and look for the answer together.",
     "sourceQuote": "One will not find it at all difficult to produce in the laboratory, by means of it, many other phenomena which appeal to the eye even more than these here shown, but present no particular feature of novelty.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVII",
-    "deepDive": "Tesla spends these lectures describing effects that would have looked extraordinary to audiences of his period. But when explaining how he selected them for this lecture, he makes an explicit distinction between their attractiveness and the conclusions of interest that they reveal. A demonstration can be memorable because it is vivid, surprising, or unusual to someone seeing it for the first time. None of those features alone establishes that it contributes a new observation to the field. Conversely, an investigation of modest appearance may make a substantial contribution because its results help settle a question that has not been resolved. Tesla does not reject the value of appealing demonstrations, which can plainly help audiences engage with scientific subjects. He regards that appeal as different from the criterion governing scientific novelty. The historical lecture thus offers a useful way to evaluate accounts of research where an impressive image or display is given much more prominence than a description of the actual finding. The two forms of appeal do not necessarily coincide.",
+    "deepDive": "Tesla has been running a coil that sends misty white streams and sparks into the air. He tells his London audience in 1892 how he chose what to show. Out of many beautiful effects he picked only those with “some features of novelty” that lead to “conclusions of interest.” Then he admits how easy it would be to put on a grander display. A single coil could cover a plate a yard wide with sparks.\n\nThe remark is amusing coming from Tesla, who was one of the great showmen of science. Newspapers loved his glowing tubes and his calm way of letting current pass through his own body.\n\nHe did not despise the show, and a striking demonstration can draw people into a subject for life. He only refuses to count applause as evidence. The equipment he used was dangerous, and none of it is meant for trying at home. The question he put to himself travels well: apart from being beautiful, what does this tell us that we did not know?",
     "keywords": [
       "novelty",
       "demonstrations",
@@ -421,16 +421,16 @@
       "communication",
       "research"
     ],
-    "bridgePrompt": "How can an audience distinguish a new discovery from an unfamiliar presentation of known behavior?",
+    "bridgePrompt": "How can I tell something truly new from something merely impressive?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What makes an effect worth presenting as research in Tesla's account?",
+      "question": "How did Tesla choose which effects to show his audience?",
       "options": [
-        "A more impressive appearance than demonstrations already familiar.",
-        "A novel feature that helps support conclusions of interest.",
-        "An appearance that observers find entirely unexpected at first."
+        "He kept those that were the most beautiful to look at on a stage",
+        "He kept those that earlier experimenters had shown to be safe",
+        "He kept those with something new in them that led to a conclusion"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -439,12 +439,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "One label can hide different light effects",
-    "insight": "Tesla notes uncertainty about whether all the phenomena called phosphorescence arise from the same causes. His concern is historically significant because similarities in visible appearance do not establish that the underlying mechanisms are identical. Modern science distinguishes types of light emission that were not yet sharply separated in the terminology of his lecture.",
-    "takeaway": "Check whether a shared descriptive term points to a shared mechanism.",
+    "insight": "Things that look alike may have different causes. Many substances were said to phosphoresce because they glowed without being hot. Tesla doubts that one name means one explanation. A shared word can make a puzzle seem solved when all we have done is put several puzzles in the same box.",
+    "takeaway": "Ask everyone at dinner what they mean by “tired,” and count how many different causes come up.",
     "sourceQuote": "Considerable doubt still exists as to what really is phosphorescence, and as to whether the various phenomena comprised under this head are due to the same causes.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVII",
-    "deepDive": "In this lecture Tesla encounters a problem of scientific classification. In the late nineteenth century very different luminous effects might be loosely described as phosphorescence. He asks whether a common name has been applied to phenomena that arise in different ways. To a person watching a substance glow, the resemblance between such effects may seem compelling. A physical explanation, however, requires knowing something about the mechanisms responsible for the light, not merely describing the visible outcome. Modern science distinguishes among several processes of light emission. For instance, fluorescence and phosphorescence differ in the nature of the transitions involved and in their characteristic persistence. The distinction was not available to Tesla's audience in its current form, and his suggested physical explanations should be read in their historical setting rather than repeated as contemporary instruction. What the passage clearly recognizes is the risk of mistaking a classification based on observable qualities for a classification based on causes. A shared label can be useful descriptively while still leaving important scientific questions unanswered.",
+    "deepDive": "Tesla is speaking in 1892 about bulbs that light up when electrified. He wonders whether even a metal could be made to glow like this. Suppose, he says, that the surface of a metal were struck so hard by atoms that it shone while the rest stayed cool. Would we call that phosphorescence? The eye would see the same thing, and the cause would be quite different.\n\nHis doubt was well placed. Scientists now separate several kinds of cold light. In fluorescence the glow stops almost at once when the source is removed. In phosphorescence it lingers, as in glow-in-the-dark stickers. Fireflies make light by a chemical reaction. Explaining these differences took quantum physics, which came decades after this lecture.\n\nTesla’s own explanations, built on colliding atoms and the ether, are out of date in many details. What stands is his refusal to let a label close the question. Names based on appearance are useful for talking about things. They do not tell us why those things happen.",
     "keywords": [
       "luminescence",
       "phosphorescence",
@@ -452,16 +452,16 @@
       "mechanisms",
       "light"
     ],
-    "bridgePrompt": "What familiar descriptive category might include things that operate for very different reasons?",
+    "bridgePrompt": "What do I call by one name that might really be several problems?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What doubt does Tesla express about phosphorescence?",
+      "question": "What does Tesla doubt about phosphorescence?",
       "options": [
-        "Whether luminous matter can ever be investigated scientifically.",
-        "Whether phosphorescence occurs in only one kind of material.",
-        "Whether similarly named phenomena arise from identical causes."
+        "That all the effects called by this name share one cause",
+        "That any of the glowing effects he describes are real",
+        "That a glowing body can ever stay cool while it shines"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -470,12 +470,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "A strong material needs a strong binder",
-    "insight": "Tesla reports favorable properties of carborundum in experimental lamps, but he identifies the difficulty of finding a binding material that withstands the same conditions. The performance of a composite component depends not just on its most remarkable constituent, but also on the material that holds its separate parts together.",
-    "takeaway": "Check the material holding a component together as well as the material giving it its main properties.",
+    "insight": "A strong part is only as good as what holds it in place. Tesla had a new material that stood up to fierce heat inside his lamps. The trouble was the glue. He could find nothing to bind the crystals that would last as long as the crystals did. The weak spot sat in the joint.",
+    "takeaway": "Check the screws, stitching or glue on one favorite item at home and fix the weakest spot before it gives way.",
     "sourceQuote": "The only difficulty which I have experienced in its use in connection with these experiments was to find some binding material which would resist the heat and the effect of the bombardment as successfully as carborundum itself does.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVII",
-    "deepDive": "Tesla's discussion of carborundum, now known as silicon carbide, concerns materials investigated for historical electrical lighting devices. He believed it exhibited useful properties under severe conditions, but drew attention to a problem introduced by the way it was incorporated into a larger part. A collection of crystals must be held together if it is to serve as a coherent component. A suitable binding material must therefore be able to tolerate the relevant working environment as well as the material that it binds. If the binder loses its integrity, the favorable properties of the crystals may not be sufficient for the component as a whole to perform its function. Tesla describes the limits of his experience and does not establish that the combination is a practical solution. His research involved hazardous equipment and gives no basis for modern fabrication guidance. The conceptual significance of the passage is that a promising material property cannot be considered in isolation from the characteristics of the material needed to make it useful in a larger structure.",
+    "deepDive": "The material is carborundum, now called silicon carbide. The American inventor Edward Acheson had made it only shortly before this 1892 lecture, and Tesla had worked with samples for a few weeks. He praises it: it withstands great heat, wears away slowly and does not blacken the glass of the bulb as ordinary carbon does.\n\nThen comes the difficulty. The stuff arrives as small crystals, and to make a button for a lamp they have to be stuck together. Tesla used tar, baked hard, to hold them. He tells his listeners plainly that he has not found a binder equal to the crystals.\n\nHe also says that the time was “too short” for a proper study, so his praise is a first report and no final verdict. Carborundum lamps did not catch on, but the material became important as an abrasive for grinding and polishing, and much later in electronics. The problem he met is a common one. In anything made of parts, heat, wear and stress tend to find the place where the parts meet.",
     "keywords": [
       "materials",
       "binders",
@@ -483,16 +483,16 @@
       "composites",
       "design"
     ],
-    "bridgePrompt": "What material holding parts together might determine the performance of an otherwise promising component?",
+    "bridgePrompt": "Where is the weak joint in something I rely on every day?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What difficulty did Tesla report in using carborundum?",
+      "question": "What problem did Tesla have with carborundum?",
       "options": [
-        "Finding a binder as resilient as the carborundum itself.",
-        "Finding a crystal that would not bind to other material.",
-        "Identifying whether carborundum possessed any interesting properties at all."
+        "He found that it melted too soon in the heat of the lamp",
+        "He found that it blackened the glass as carbon used to do",
+        "He found no binder that stood the heat as well as it did"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -501,12 +501,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Future lamps need not resemble old ones",
-    "insight": "Tesla asks which physical form an efficient future source of light might take. He considers several possibilities rather than treating an improvement to an incandescent lamp as the only way forward. His question is historically useful because it defines the aim in terms of an outcome, not a particular inherited technology.",
-    "takeaway": "Define the desired outcome before settling on a particular sort of device.",
+    "insight": "Tesla looks at the lamps of 1892 and calls their waste barbarous. Then he asks what the light of the future will be, and lets the answer stay open: a hot solid, a hot gas, a glowing powder, or some far better burner. Asking for the result, light without waste, leaves room for something nobody has built.",
+    "takeaway": "Light one corner of a room in a new way tonight, with a mirror, a moved lamp or an open curtain.",
     "sourceQuote": "Every thinker, when considering the barbarous methods employed, the deplorable losses incurred in our best systems of light production, must have asked himself, What is likely to be the light of the future? Is it to be an incandescent solid, as in the present lamp, or an incandescent gas, or a phosphorescent body, or something like a burner, but incomparably more efficient?",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVII, Experiments with Alternate Currents of High Potential and High Frequency (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVII",
-    "deepDive": "This passage belongs to Tesla's reflections on ways to improve the production of light. In the late nineteenth century electric lamps and earlier sources of illumination already offered important benefits, but a great part of the energy they consumed could be devoted to effects other than useful visible light. Tesla asks what kind of luminous body or mechanism might form the basis of an improved device. His list includes possibilities that were prominent lines of inquiry at the time, rather than an exhaustive inventory of future technologies. It should not be read as a detailed prediction of modern light-emitting diodes or as evidence that his favored physical theories of light production were correct. Instead, the historically revealing aspect of the question is that different kinds of apparatus could be candidates for meeting the same basic objective. An innovation may come from changing the physical means of providing a result, not simply perfecting the component that already provides it. This way of defining the problem leaves several directions available for research.",
+    "deepDive": "Tesla has just shown bulbs, some lent to him by William Crookes, that glow brightly enough to read by. In no branch of the electric industry, he says, is progress more wanted than in making light. The ordinary lamp of the time heated a thin carbon thread until it shone, and most of the energy went off as heat.\n\nSo he lists the possible kinds of light source, one after another. He soon gives reasons against the gas burner, and leans toward glowing gases and phosphorescent bodies excited by fast currents.\n\nHis list turned out to be a fair map. Glowing gas and phosphor powder came together in the fluorescent tube, which was common by the middle of the twentieth century. But the light that has now replaced most others, the LED, is not on it. It shines by the movement of electrons in a solid crystal that does not have to be hot. A well-put question may outlast every answer its author can think of.",
     "keywords": [
       "lighting",
       "design",
@@ -514,16 +514,16 @@
       "invention",
       "alternatives"
     ],
-    "bridgePrompt": "What other means might produce a desired result now closely associated with one familiar technology?",
+    "bridgePrompt": "What do I really want when I say I need a better version of something?",
     "echoEnabled": true,
     "quiz": {
-      "question": "How does Tesla frame the question of better illumination?",
+      "question": "How does Tesla approach the question of better light?",
       "options": [
-        "As a problem confined to refining the existing filament lamp.",
-        "As a goal that different physical mechanisms might satisfy.",
-        "As a choice of brightness without regard to efficiency."
+        "He names several quite different ways in which it might be made",
+        "He explains how the lamp of his day can be brought to perfection",
+        "He argues that a gas burner is the light with the best prospects"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     }
   },
   {
@@ -532,12 +532,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Light makes more sense alongside physics",
-    "insight": "Tesla argues that understanding light requires more than studying it as an isolated subject. He invites his listeners to connect optical phenomena with broader physical ideas. The particular theories he considered modern in 1893 were not all correct, but the passage emphasizes the value of connecting a specialized topic to its theoretical context.",
-    "takeaway": "Identify which wider concepts make sense of the facts within a specialized subject.",
+    "insight": "Whole books about light may help a student less than a few larger ideas from physics. Tesla thinks that a subject studied by itself stays a pile of facts. Once you know the ideas that connect it to everything around it, the same facts begin to explain each other.",
+    "takeaway": "Pick one fact you know about a hobby of yours and find out the reason behind it from someone who practices it.",
     "sourceQuote": "It is more important for the student, who takes up the study of light phenomena, to make himself thoroughly acquainted with certain modern views, than to peruse entire books on the subject of light itself, as disconnected from these views.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, Introductory.—Some Thoughts on the Eye (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, Introductory.—Some Thoughts on the Eye (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVIII",
-    "deepDive": "Tesla's introduction to the 1893 lecture tells us something about how he intended to teach a subject that involved several areas of physical investigation. Observations of light could be recorded and catalogued, but for his purposes it was especially important to place them in relation to more general ideas about physical phenomena. Those ideas could help students understand why an observation was relevant and how a new experiment might fit within a larger body of knowledge. The passage must also be read as a historical statement. Tesla's wider discussion includes conjectures associated with nineteenth-century physical theories that do not provide the modern explanation of light. In contemporary physics optical phenomena belong within a framework of electromagnetism and quantum physics, not the hypothetical mechanical ether of earlier discussions. Reading the lecture therefore requires separating its teaching strategy from the particular content of the framework it advocates. The useful distinction is between accumulating isolated details about a subject and learning the general concepts by which the details become related to one another.",
+    "deepDive": "Tesla opens his 1893 lecture in a thoughtful mood. He has spoken of the eye, and of a future in which coal runs out and people draw power from waterfalls and tides. Then he turns to teaching. If he were lecturing to students, he says, he would above all try to impress certain “modern views” on them, and he imagines starting with a simple device, a jar that stores electric charge.\n\nThe modern views he means are that light and electricity belong together. James Clerk Maxwell had worked out the theory in the 1860s, and Hertz had confirmed it by experiment only a few years before Tesla spoke.\n\nThat link was right, and it is still the basis of the physics of light. Other parts of his modern views were not. He explained the connection through the ether, which physicists later gave up. This is the risk in his advice. A big idea makes facts easier to hold together, and it can also hold them together wrongly. It works best when the facts are allowed to talk back.",
     "keywords": [
       "optics",
       "physics",
@@ -545,16 +545,16 @@
       "frameworks",
       "concepts"
     ],
-    "bridgePrompt": "Which general ideas have helped you understand facts that once seemed disconnected within a subject?",
+    "bridgePrompt": "Which big idea finally made a confusing subject clear to me?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Tesla think students studying light especially need?",
+      "question": "What does Tesla advise a student of light to do first?",
       "options": [
-        "More specialized descriptions that deliberately exclude wider theory.",
-        "A complete collection of historical demonstrations without interpretation.",
-        "A grasp of broader ideas that connect light with physics."
+        "To read every important book on light before anything else",
+        "To learn the broader modern ideas that light is connected with",
+        "To repeat the best-known experiments on light with great care"
       ],
-      "answerIndex": 2
+      "answerIndex": 1
     }
   },
   {
@@ -563,12 +563,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Changing currents meet different opposition",
-    "insight": "Tesla draws attention to impedance as a phenomenon encountered with currents varying rapidly. His historical lectures helped place this aspect of electrical behavior in the discussion of alternating current technology. Opposition to varying current cannot generally be represented by an account of steady electrical resistance alone; the variation is relevant to the physical behavior.",
-    "takeaway": "Check whether a description of a system's behavior assumes a steady or changing input.",
+    "insight": "A thick metal bar lets a steady current through with ease. Let the current change very fast, and the same bar starts to hold it back. This opposition is called impedance, and Tesla found it the most interesting current effect of all. How a thing behaves depends on how you push it as well as on what it is.",
+    "takeaway": "Pull a sheet of paper slowly from under a cup, then quickly, and notice how differently the cup behaves.",
     "sourceQuote": "Among the various current phenomena observed, perhaps the most interesting are those of impedance presented by conductors to currents varying at a rapid rate.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, Impedance Phenomena (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, Impedance Phenomena (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVIII",
-    "deepDive": "Tesla's lecture treats a familiar class of material, electrical conductors, in a context that differs from the steady-current conditions that dominated many earlier treatments of electricity. He draws particular attention to impedance, the opposition to alternating electrical current that in modern electrical theory includes more than ordinary resistance. The response of an electrical system can also depend on how its currents and fields change in time. This general idea does not make resistance irrelevant; resistance remains one contribution to impedance. It instead shows why a useful account of electrical behavior under one set of conditions may be insufficient under another. No operating rule for high-voltage or high-frequency equipment follows from the historical passage. Such equipment requires specialized knowledge, standards, and controls and should not be approached on the basis of the old demonstrations. The conceptual value of Tesla's observation for a historical reader is that material properties and electrical behavior must be understood together with the circumstances in which the materials are used. A familiar conductor can present a different kind of opposition when the character of the current changes.",
+    "deepDive": "The sentence opens a section of the 1893 lecture. Tesla recalls a demonstration from his earlier talk in New York. He sent sudden electrical discharges through a heavy metal bar. Between two points only inches apart there was enough voltage to light an ordinary lamp. With a steady current that would be impossible, since a copper bar has almost no resistance over such a distance.\n\nThe reason is that a changing current creates a changing magnetic field, which pushes back against the change. The faster the change, the stronger the push. Engineers put this effect together with ordinary resistance and call the total impedance, a word introduced by the English physicist Oliver Heaviside in the 1880s.\n\nThe idea is now part of basic electrical engineering, from loudspeakers to phone antennas. Tesla’s demonstrations were done with dangerous voltages by an expert, and are worth reading about only. For the rest of us the general point is enough: a test made under calm, steady conditions may not tell you what happens when things move fast.",
     "keywords": [
       "impedance",
       "frequency",
@@ -576,16 +576,16 @@
       "currents",
       "physics"
     ],
-    "bridgePrompt": "How can a system's response to a changing input differ from its response to a steady one?",
+    "bridgePrompt": "What in my life works well at a slow pace but resists sudden change?",
     "echoEnabled": false,
     "quiz": {
-      "question": "Why does Tesla single out impedance in this passage?",
+      "question": "What does Tesla find most interesting about rapidly changing currents?",
       "options": [
-        "Rapidly varying currents reveal forms of electrical opposition.",
-        "Rapidly varying currents remove all opposition from conductors.",
-        "Steady and changing currents must meet identical opposition."
+        "The ease with which they pass through any thick conductor",
+        "The way they leave a conductor just as it was before them",
+        "The opposition they meet in conductors they pass through"
       ],
-      "answerIndex": 0
+      "answerIndex": 2
     }
   },
   {
@@ -594,12 +594,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Real vibrations cannot grow without limit",
-    "insight": "Tesla explains that an idealized resonant oscillation would keep increasing, but real systems lose energy in their vibrating bodies and surrounding media. These losses check its growth. The historical account distinguishes the powerful effect of resonance from an imaginary lossless system, rather than suggesting that unlimited energy can be produced.",
-    "takeaway": "Ask what losses or limits a simplified picture of resonance leaves out.",
+    "insight": "A swing pushed at the right moment goes higher and higher, but never without end. As the motion grows, so do the losses to friction and to the air, until they eat up everything each push adds. Tesla says that this is true of all vibration in nature. Growth carries its own brake.",
+    "takeaway": "Push a swing in the park with the same gentle push each time, and notice when it stops going higher.",
     "sourceQuote": "Theory and experiment both show that such is impossible in Nature, for as the oscillation becomes more and more vigorous, the losses in the vibrating bodies and environing media rapidly increase and necessarily check the vibration which otherwise would go on increasing forever.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, On Electrical Resonance (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, On Electrical Resonance (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVIII",
-    "deepDive": "In discussing electrical resonance Tesla contrasts an ideal case with real systems. Resonance occurs when a system responds particularly strongly to repeated influence at or near one of its natural frequencies. An ideal mathematical account with no energy losses can predict an ever-increasing response under continuing perfectly matched excitation. But this idealization does not describe the behavior of an actual system in all circumstances. Real vibrating systems lose energy to their surroundings or within the materials of which they are made. They can also depart from the linear behavior assumed by simple theories. Tesla makes the same conceptual point in his discussion of mechanical and electrical oscillations. Resonance nevertheless remains an important physical phenomenon and can produce large, potentially hazardous effects; the existence of limits is not a guarantee of safety. The passage is useful because it shows an idealized physical model and identifies a reason for its breakdown in nature. Including losses changes the conclusion: what seemed to imply limitless growth becomes a question about a finite physical response.",
+    "deepDive": "Tesla is explaining resonance, the strong response of a body when it is pushed in time with its own natural beat. He asks whether pure resonance can exist, one that builds up forever. Theory and experiment both say no. That is fortunate, he adds, since otherwise “there is no telling what dangers might not lie in wait for the innocent experimenter.”\n\nHe gives examples from ordinary mechanics. Drops of water falling at the right moments can set a stout steel bar trembling. A glass can be broken by singing its note into it. The smaller the losses, the more striking the effect.\n\nSo limits are certain, but they may lie very high. Resonance can still damage machines and buildings, which is why engineers work to avoid it or add material that soaks up the motion. The passage also deals with a common mistake about Tesla himself. He is sometimes said to have found a way to get endless energy from vibration. Here he says, in plain words, that nature does not allow it.",
     "keywords": [
       "resonance",
       "oscillations",
@@ -607,14 +607,14 @@
       "models",
       "physics"
     ],
-    "bridgePrompt": "What limits a response that a simplified ideal model would allow to grow indefinitely?",
+    "bridgePrompt": "What naturally slows things down when something in my life grows fast?",
     "echoEnabled": false,
     "quiz": {
-      "question": "Why does Tesla say actual resonance does not increase forever?",
+      "question": "Why does a real vibration not keep growing forever?",
       "options": [
-        "The surrounding media always supply energy with each vibration.",
-        "Energy losses prevent continual unlimited growth of vibration.",
-        "The natural frequency necessarily disappears when vibration begins."
+        "The body stops responding after a set number of pushes",
+        "The losses grow along with it and hold it in check",
+        "The pushes can never be timed to match its natural beat"
       ],
       "answerIndex": 1
     }
@@ -625,12 +625,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Sending signals without wires became thinkable",
-    "insight": "Tesla expresses his conviction that wireless transmission of signals, and perhaps power, was an engineering problem worth pursuing. The optimism is historically revealing but is not evidence that his proposed mechanisms could achieve either outcome at arbitrary distances. Modern wireless communication exists, while his vision of universal wireless power remains unfulfilled.",
-    "takeaway": "Separate the outcome an inventor imagines from the mechanism proposed to achieve it.",
+    "insight": "Tesla is convinced that messages, and perhaps even power, will one day travel without wires. He no longer treats this as a dream. He calls it a serious engineering problem. The change of label matters, because people admire a dream from a distance, while a problem is something they sit down and work on.",
+    "takeaway": "Turn one “someday” wish into a job by writing its first step on your kitchen calendar with a date.",
     "sourceQuote": "My conviction has grown so strong, that I no longer look upon this plan of energy or intelligence transmission as a mere theoretical possibility, but as a serious problem in electrical engineering, which must be carried out some day.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, On Electrical Resonance (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, On Electrical Resonance (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVIII",
-    "deepDive": "Tesla's discussion of resonance turns toward a prospect that he says occupies much of his thought: communication over distance without a wire. He extends the vision to the possibility of transmitting energy in quantities useful as power. These are related aims, but they are not the same engineering problem. A receiver can extract information from a signal carrying little energy, whereas delivering useful power requires providing energy to operate a load. Tesla's particular ideas about exploiting electrical disturbances of the earth did not become the general basis of modern wireless communication. Radio communication developed through electromagnetic waves and the work of many investigators. There are also limited applications of wireless power, but these do not amount to universal delivery of power over arbitrary distances. It is important to read Tesla's conviction in the quoted sentence as his forecast rather than as evidence of accomplishment. The passage gives historical access to the ambition behind his later research, while leaving its individual technical claims open to scientific evaluation.",
+    "deepDive": "In the 1893 lecture Tesla says this subject “constantly fills” his thoughts. He knows that most scientists will not believe it can be done soon. His plan was to disturb the electrical state of the whole earth with powerful machines and to pick up the disturbance far away.\n\nRadio arrived within a few years, through the work of many people, Guglielmo Marconi and Tesla among them. It travels mainly as electromagnetic waves, which is not quite how Tesla pictured it. He spent years and a great deal of money on a tower at Wardenclyffe, on Long Island, meant to send messages and later power around the world. The money ran out and it never went into service.\n\nSo one half of the forecast came true in a different way, and the other half has not. A message needs very little energy to be understood, while a lamp or a motor needs a lot. Wireless charging exists today, but it works over short distances. Strong conviction can start a great effort. It cannot tell us which half of the idea will work.",
     "keywords": [
       "wireless",
       "communication",
@@ -638,16 +638,16 @@
       "invention",
       "technology"
     ],
-    "bridgePrompt": "What distinction matters between a vision of a useful outcome and a proposal for the way to achieve it?",
+    "bridgePrompt": "Which of my dreams would change if I treated it as a problem to solve?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What status does Tesla give wireless transmission in this passage?",
+      "question": "How does Tesla now regard sending energy or messages without wires?",
       "options": [
-        "An established commercial service already available over any distance.",
-        "A theoretical impossibility that did not warrant further inquiry.",
-        "A serious engineering challenge that merited future investigation."
+        "As a real engineering task that will have to be carried out one day",
+        "As a beautiful theory that engineers will never be able to use",
+        "As a finished invention that only needs money to be put to work"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -656,12 +656,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "The most intense result is not necessarily efficient",
-    "insight": "Tesla's account of historical light-producing devices distinguishes producing visible light from producing it economically. He says the conditions for the best result depend on several factors and need further investigation. His claim concerns a particular line of electrical research; its conceptual lesson is that intensity, efficiency, and energy expenditure are different measurements.",
-    "takeaway": "Compare useful output with energy expenditure rather than rating a device by intensity alone.",
+    "insight": "More power does not always bring more light. Tesla found that each glowing bulb had a best setting. Above it, extra energy was wasted, and below it the light was poor value as well. Finding that point depends on many things at once, and he leaves the full answer to those who come after him.",
+    "takeaway": "Try your favorite soup with a little less salt than usual, then add pinches until more stops making it better.",
     "sourceQuote": "The exact condition under which the best result is obtained seems to depend on many things of a different nature, and it is to be yet investigated by other experimenters, but it will certainly have to be observed when such phosphorescent bulbs are operated, if the best results are to be obtained.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, On the Light Phenomena Produced by High-Frequency Currents of High Potential and General Remarks Relating to the Subject (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXVIII, On Light and Other High Frequency Phenomena, On the Light Phenomena Produced by High-Frequency Currents of High Potential and General Remarks Relating to the Subject (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXVIII",
-    "deepDive": "In his discussion of light phenomena Tesla tries to account for the relationship between energy consumed and light produced under particular experimental conditions. He describes situations in which additional energy did not give additional useful light. He also rejects the idea that the opposite extreme would necessarily provide the best use of energy. The quoted sentence acknowledges the complexity of the conditions and leaves their precise determination to further investigation. This is a question of efficiency: how much useful output is obtained in relation to expenditure, not how dramatic the effect is when viewed in isolation. Different technologies provide light in different ways, and Tesla's account of historical phosphorescent bulbs should not be read as a general law for the operation of modern lighting. His electrical experiments also involved dangerous equipment; there is no practical instruction to be drawn from them. For the historical reader, the important distinction is between a large visible effect and a favorable balance between the intended effect and its energy cost.",
+    "deepDive": "This is a passage from the 1893 lecture about bulbs coated with phosphorescent material, which glows when tiny particles strike it. Tesla reports what he calls the most important fact in this line of work. Whatever the frequency, the vacuum or the material, there is always one voltage that gives the most light for the energy spent.\n\nThe quoted sentence follows. He knows that such a point exists, but he does not know exactly what fixes it. “Many things of a different nature” play a part, and it is “to be yet investigated by other experimenters.” Whoever wants good results will have to respect it.\n\nTwo measures are easy to mix up here. Brightness is how much light you get. Efficiency is how much you get for what you put in. The brightest setting and the thriftiest setting are often not the same, which is also true of cars and of many machines. His remarks concern experimental bulbs and dangerous voltages, so they are no guide to modern lamps.",
     "keywords": [
       "efficiency",
       "lighting",
@@ -669,16 +669,16 @@
       "output",
       "measurement"
     ],
-    "bridgePrompt": "What useful performance measures can reveal that greater input has stopped improving a result?",
+    "bridgePrompt": "Where in my life have I passed the point where more effort helps?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What distinction is central to Tesla's lighting discussion?",
+      "question": "What did Tesla learn about running his phosphorescent bulbs?",
       "options": [
-        "Maximum useful light output need not mean maximum efficiency.",
-        "Maximum electrical input necessarily means maximum useful light.",
-        "A device's efficiency is independent of every operating condition."
+        "There is no best condition, since each bulb behaves by pure chance",
+        "There is a best condition, and it depends on many different things",
+        "There is one best condition, and he has already worked it out in full"
       ],
-      "answerIndex": 0
+      "answerIndex": 1
     }
   },
   {
@@ -687,12 +687,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "An ingenious meter still needs users",
-    "insight": "Martin argues that an electrolytic meter requires practical advantages beyond ingenuity in its construction if it is to become permanently popular. His discussion includes characteristics relevant to people needing to measure electrical consumption. The device's success depends on a combination of measurement performance, economy, convenience, and other features.",
-    "takeaway": "Evaluate a measuring tool by the experience of using it, not just its cleverness.",
+    "insight": "Cleverness alone does not keep an invention alive. Martin says that a certain kind of electric meter needs every extra advantage it can get, however ingenious its design. People keep a tool because it is easy to read, small, cheap and reliable. The bright idea inside is only one part of the reason.",
+    "takeaway": "Give away one clever kitchen gadget you never use, and name what made the plain one win.",
     "sourceQuote": "Electrolytic meters seem to need every auxiliary advantage to make them permanently popular and successful, no matter how much ingenuity may be shown in their design.",
     "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XXXV, Electrolytic Registering Meter (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XXXV",
-    "deepDive": "In Martin's description of an electrolytic registering meter, the technical idea is accompanied by a list of claimed advantages. They concern not just the accuracy of indications, but the way a person can obtain a reading and the size and expense of the instrument. A meter has a particular relationship with its users because it must turn a physical quantity into information people can readily interpret. Ingenious principles may lie behind the reading, but inconvenience or excessive cost can reduce the practical value of such ingenuity. Martin regards these additional advantages as especially important if the historical device is to gain lasting acceptance. The book reports claims about the particular meter, rather than demonstrating that it will perform better than every competing technology. Modern electrical meters also operate on different principles from the device under discussion. The wider insight lies in the distinction between inventing a way to make a measurement and providing a practical instrument for measuring. A successful scientific principle does not by itself settle all the questions involved in the latter task.",
+    "deepDive": "Early electricity companies needed a fair way to bill their customers. One answer was the electrolytic meter, in which the current slowly deposits metal, and the amount shows how much electricity has been used. Edison’s company had used such meters. Someone had to take out the metal plates and weigh them.\n\nMartin describes Tesla’s improved version. The user reads the result directly from an instrument, with no weighing. The whole current passes through, and changes of temperature hardly matter. It is also said to be compact and cheap. After listing these merits he closes the short chapter with the dry remark quoted here.\n\nHe seems to have sensed the future. Meters with a turning disc, driven by the current itself, soon took over. They needed no chemistry and could be read at a glance, and they stayed in homes for about a century. Tesla’s meter had real advantages, but Martin reports them mostly as claims, and the design is now a footnote. Even a good solution can lose to one that is simpler to live with.",
     "keywords": [
       "meters",
       "measurement",
@@ -700,16 +700,16 @@
       "design",
       "adoption"
     ],
-    "bridgePrompt": "What features besides technical sophistication make a measuring tool useful to people over time?",
+    "bridgePrompt": "Which of my tools do I love in theory but hardly ever use?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What does Martin identify as necessary for lasting acceptance of the meter?",
+      "question": "What does Martin say about electrolytic meters?",
       "options": [
-        "Novel construction regardless of the usability of its readings.",
-        "Practical advantages beyond the cleverness of its construction.",
-        "Technical measurement accuracy regardless of all other features."
+        "However cheap to build, they need a much cleverer design",
+        "However well they work, they are too hard for most to read",
+        "However cleverly designed, they need every practical advantage"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     }
   },
   {
@@ -718,12 +718,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "One effect can eventually reverse",
-    "insight": "In his note about a unipolar dynamo, Tesla predicts that an electrical effect initially strengthening the field in a particular arrangement would reach a maximum and ultimately become a weakening effect. The historical reasoning describes a possible change in the direction of an effect, not only its magnitude, as conditions vary.",
-    "takeaway": "Allow for a reversal when judging how an effect changes across different conditions.",
+    "insight": "An effect can grow, level off, shrink and then turn into its opposite. Tesla describes currents in a spinning disc that at first strengthen a machine’s magnetic field. Spin it faster and faster, and the help fades to nothing, then begins to do harm. What is true at one speed may be false at another.",
+    "takeaway": "Turn the shower or a radio up in small steps, and stop at the point where more stops being pleasant.",
     "sourceQuote": "For a certain speed there would be a maximum energizing action; then at higher speeds, it would gradually fall off to zero and finally reverse, that is, the resultant eddy current effect would be to weaken the field.",
-    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XLI, Improvement in \"Unipolar\" Generators, Notes on a Unipolar Dynamo (Nikola Tesla; 1894; Project Gutenberg #39272)",
+    "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XLI, Improvement in \"Unipolar\" Generators, Notes on a Unipolar Dynamo (1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XLI",
-    "deepDive": "Tesla's note concerns the behavior of a particular type of dynamo and the interaction of electrical currents with its magnetic field. In the quoted passage he describes an effect that depends on the circumstances rather than varying simply in one direction. For a particular range it would help strengthen the field. The character of the response could subsequently change until it contributed to weakening the field instead. His prediction depends on the physical arrangement he is analyzing and must not be generalized to all electrical machines. Nor is the passage an instruction to operate or modify a dynamo: the apparatus in these historical accounts requires professional handling and contemporary safety standards. Conceptually, a change of sign is different from the mere weakening of an effect. It means that a contribution that acts in one direction at some conditions can act in the opposite direction at others. This is why a description based on the behavior observed across one small part of a range may not give an accurate picture of what happens outside that range.",
+    "deepDive": "This note deals with a unipolar dynamo, a simple generator made of a metal disc turning between magnets. Faraday had built the first one in 1831. As the disc turns, currents swirl inside it. Tesla shows that in one arrangement, where the current can choose between two paths, these swirling currents partly feed the magnet and help to keep it strong.\n\nThe help depends on timing. The currents lag slightly behind the motion, and the lag matters more as the speed goes up. At a certain speed the benefit is greatest. Beyond it the benefit falls to zero and then reverses, so that the currents weaken the field.\n\nHe adds that he had seen a similar reversal in motors, where the turning force changed direction at high speed. The passage is about one particular machine, and Tesla does not claim that everything behaves so. It does warn against drawing a straight line through a few measurements and extending it as far as we like. Between “more helps” and “more hurts” there is often a peak, and it can only be found by looking.",
     "keywords": [
       "dynamos",
       "fields",
@@ -731,16 +731,16 @@
       "conditions",
       "physics"
     ],
-    "bridgePrompt": "Where might a relationship change direction rather than merely become weaker outside its familiar range?",
+    "bridgePrompt": "Which good habit of mine turns harmful when I take it too far?",
     "echoEnabled": false,
     "quiz": {
-      "question": "What form of response does Tesla predict for the specific arrangement?",
+      "question": "What happens to the helpful effect as the speed keeps rising?",
       "options": [
-        "A strengthening effect rises indefinitely without a maximum.",
-        "A weakening effect stays constant despite changed conditions.",
-        "A strengthening effect eventually becomes a weakening effect."
+        "It reaches a peak, fades away and then works the other way",
+        "It grows quickly at first and then remains at its peak",
+        "It fades a little at a time but always goes on helping"
       ],
-      "answerIndex": 2
+      "answerIndex": 0
     }
   },
   {
@@ -749,12 +749,12 @@
     "author": "Nikola Tesla and Thomas Commerford Martin",
     "category": "Science",
     "headline": "Economical motion can still keep uneven time",
-    "insight": "Martin separates two requirements of Tesla's oscillator: maintaining motion economically and keeping the period of oscillation constant. Neither requirement automatically follows from achieving the other. The distinction reveals how a single engineering project can contain separate challenges concerning resource use and the consistency of its behavior over time.",
-    "takeaway": "List the accuracy requirements separately from the efficiency requirements of any design.",
+    "insight": "Doing something cheaply and doing it evenly are two separate achievements. Tesla first had to build a machine that kept shaking back and forth without wasting energy. Then he had to make every swing take exactly the same time. Solving the first problem did not solve the second. Success in one respect tells us little about the other.",
+    "takeaway": "Tap a steady beat on the table for a minute with a clock ticking nearby, and notice when you drift.",
     "sourceQuote": "To perfect the mechanical part of the apparatus so that oscillations are maintained economically was one thing, and Mr. Tesla hinted in his lecture at the great difficulties he had first encountered to accomplish this. But to produce oscillations which would be of constant period was another task of no mean proportions.",
     "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Chapter XLIII, The Tesla Mechanical and Electrical Oscillators (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/39272/pg39272-images.html#CHAPTER_XLIII",
-    "deepDive": "Martin's chapter on mechanical and electrical oscillators emphasizes that Tesla's challenge was not simply to arrange for repeated motion. The inventor was also concerned with how much energy maintaining that motion would cost and whether the motion would have sufficiently consistent timing. An oscillator is a useful conceptual example because it performs a repetitive action. The amount of energy needed to maintain repetition and the regularity of the intervals are different characteristics of that repetition. A design might reduce losses without thereby making its period sufficiently stable. Conversely, regular timing could be obtained in an arrangement that consumed more energy than desired. Martin's historical account comments on particular means of addressing both questions, but modern readers do not need operating knowledge of the historical equipment to appreciate the separate requirements. A broad claim that an invention performs well should therefore be examined in the light of which property has actually been achieved. Martin's formulation makes the two dimensions explicit and avoids allowing success on one to stand as evidence of success on the other.",
+    "deepDive": "Martin is writing about the oscillators Tesla showed in Chicago in 1893, at the time of the World’s Fair. A piston, driven by compressed air or steam, moved very quickly to and fro, sometimes with a quiver that could scarcely be seen. Coils of wire attached to it moved through a magnetic field and made electric current. It was an engine and a generator in one.\n\nThe even beat mattered because the current took its rhythm from the piston. Tesla used three methods to hold it steady: chambers of carefully chosen size, a cushion of air acting as a spring, and the electrical circuit itself, tuned to the same beat so that it pulled the piston back into time.\n\nMartin admired Tesla and says little about the drawbacks. The machine did not replace steam turbines, which became the standard way of driving generators. Clockmakers know the same double problem. A clock may run for a year on one battery and still lose a minute a week, and curing the one fault does nothing for the other.",
     "keywords": [
       "oscillators",
       "efficiency",
@@ -762,14 +762,14 @@
       "timing",
       "design"
     ],
-    "bridgePrompt": "Which task demands both low resource use and consistent timing, with each needing its own evaluation?",
+    "bridgePrompt": "Where am I efficient but not consistent, or the other way around?",
     "echoEnabled": true,
     "quiz": {
-      "question": "What separate challenges does Martin identify?",
+      "question": "Which two tasks does Martin keep apart?",
       "options": [
-        "Economical oscillation and a constant oscillation period.",
-        "Mechanical oscillation and freedom from any electrical influence.",
-        "Regular oscillation and matching another machine's physical size."
+        "Keeping the motion going cheaply and keeping its beat constant",
+        "Starting the motion by hand and stopping it at the right time",
+        "Making the motion as strong as possible and making it silent"
       ],
       "answerIndex": 0
     }

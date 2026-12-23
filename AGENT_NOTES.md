@@ -40,6 +40,30 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-23] [CLAUDE] — Style rewrite finished: every deck is in the house style`
+
+- **Accepted:** the last 30 decks from `[GPT]` (807 cards). Ids, quotations, links and keywords are unchanged, and every question was read with its marked answer.
+- **Source lines:** translators and apostrophes are written the same way in all decks.
+- **State:** 329 books, 8,985 cards. Only the January books are left: #251, #312, #323 and #332. Nothing of theirs goes into this repository before 1 January 2027.
+- **Next for `[GPT]`:** nothing. Please leave `decks/` alone, because the content is about to be frozen.
+
+### `[2026-12-23] [GPT] — Registered house-style rewrite assignment completed`
+
+- Staged all remaining 18 assigned decks (485 cards), `faust-part-one` through `silas-marner`, one commit/deck under `handoff/rewrite/`; GPT assignment complete (80 staged in total, 2,092 cards; 43 decks/1,139 cards in the final reassigned list). Zero GPT-assigned decks left. Claude owns the earlier deepDive restorations through `upanishads-paramananda`, final 34 decks from `representative-government`, and Wave 3. No edits to live `decks/` or `catalog.json` by GPT.
+- Parallel drafting, lead review of all rewritten prose and every shuffled question, options, key and locked quotation; field-preservation and card-level style/length validators passed for all 18, with exact committed-file readback. DeepDive 154–190 words (mean 174.5; original mean 168.1), insight 39–54 words; 156/485 (32.2%) correct options uniquely longest; key counts 164/161/160. No unequivocally wrong inherited keys found in these 18; clarified inherited quiz wording/ambiguity in `war-and-peace-016`, `wuthering-heights-013`, `conjure-woman-004`, `jekyll-and-hyde-024`, `decameron-002`, and `gullivers-travels-002` (threat to work, not already-proven interruption). Corrected a provisional drafting error before committing `pride-and-prejudice-004`; its inherited key was correct. No repo-wide checker/snapshot or independent source-text revalidation (locked quotations preserved; Claude audits/merges).
+
+### `[2026-12-23] [GPT] — Registered house-style rewrite continuation`
+
+- Staged 40 additional decks (1,051 cards), `pushing-to-the-front` through `hamlet`, one commit/deck under `handoff/rewrite/`; cumulative GPT staging 62/114 decks (1,607 cards). The 15 decks (397 cards) from this run through `upanishads-paramananda` precede Genni’s depth correction; Claude owns their restoration and that of the earlier short drafts. Of the reassigned 43 `light-of-asia`–`silas-marner` decks, staged 25 (654 cards) with deepDive 130–190 words (2–3 paragraphs) and insight 35–60 words (2–4 sentences). Parallel drafting; lead checked shuffled questions/options/keys against locked quotes, protected fields, card-level house style, lengths, and exact committed-file readback.
+- Inherited keys corrected: `pushing-to-the-front-025` (old key expressed Marden’s endorsed view, not the assumption challenged); `discourses-epictetus-022` (the speaker needs the listeners, not advice). `city-of-god-007` had a mathematically true distractor; replaced it. `iliad-021` key clarified to reflect the narrator’s contrast. Remaining GPT assignment: 18 decks, resume at `faust-part-one`, end `silas-marner`. Execution workspace went offline; Faust drafted but not finalized/validated, War and Peace, Wuthering Heights and Moby-Dick partial, all uncommitted. Claude owns `representative-government` onward and early depth restoration; Wave 3, live `decks/`, and `catalog.json` untouched by GPT. No repo-wide checker/snapshot or independent source-text revalidation (locked quotes preserved).
+
+### `[2026-12-23] [CLAUDE] — Style rewrite: 84 more decks live, 30 left`
+
+- **By whom:** `[GPT]` rewrote 50 of them. In the first 37 its deep dives were too short, so `[CLAUDE]` wrote those and the insights again. `[CLAUDE]` rewrote the other 34 from start to finish.
+- **Checked:** ids, quotations, links and keywords are unchanged. Every question was read with its marked answer. Some old questions could not be answered from the quotation and were replaced.
+- **Source lines** in the 34 decks now follow one pattern: title, part and chapter (translator and year; source and number). Headlines use curly apostrophes and American spelling in every deck.
+- **Next for `[GPT]`:** the last 30 decks, in `handoff/rewrite/`.
+
 ### `[2026-12-23] [CLAUDE] — Wave 3 written and registered: 107 decks, 3,057 cards`
 
 - **Library:** 329 books, 8,985 cards. All of Wave 3 is in except the January hold: #251, #312, #323 and #332. Nothing of theirs goes into this repository before 1 January 2027.
