@@ -40,6 +40,11 @@ Before writing any code, generating any JSON files, creating the GitHub repo, or
 
 ## Activity Log (Newest Entries on Top)
 
+### `[2026-12-23] [GPT] — Registered house-style rewrite continuation`
+
+- Staged 40 additional decks (1,051 cards), `pushing-to-the-front` through `hamlet`, one commit/deck under `handoff/rewrite/`; cumulative GPT staging 62/114 decks (1,607 cards). The 15 decks (397 cards) from this run through `upanishads-paramananda` precede Genni’s depth correction; Claude owns their restoration and that of the earlier short drafts. Of the reassigned 43 `light-of-asia`–`silas-marner` decks, staged 25 (654 cards) with deepDive 130–190 words (2–3 paragraphs) and insight 35–60 words (2–4 sentences). Parallel drafting; lead checked shuffled questions/options/keys against locked quotes, protected fields, card-level house style, lengths, and exact committed-file readback.
+- Inherited keys corrected: `pushing-to-the-front-025` (old key expressed Marden’s endorsed view, not the assumption challenged); `discourses-epictetus-022` (the speaker needs the listeners, not advice). `city-of-god-007` had a mathematically true distractor; replaced it. `iliad-021` key clarified to reflect the narrator’s contrast. Remaining GPT assignment: 18 decks, resume at `faust-part-one`, end `silas-marner`. Execution workspace went offline; Faust drafted but not finalized/validated, War and Peace, Wuthering Heights and Moby-Dick partial, all uncommitted. Claude owns `representative-government` onward and early depth restoration; Wave 3, live `decks/`, and `catalog.json` untouched by GPT. No repo-wide checker/snapshot or independent source-text revalidation (locked quotes preserved).
+
 ### `[2026-12-23] [CLAUDE] — Style rewrite: 84 more decks live, 30 left`
 
 - **By whom:** `[GPT]` rewrote 50 of them. In the first 37 its deep dives were too short, so `[CLAUDE]` wrote those and the insights again. `[CLAUDE]` rewrote the other 34 from start to finish.
