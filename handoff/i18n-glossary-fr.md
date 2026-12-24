@@ -113,3 +113,9 @@ Use the established French forms consistently in titles, citations and body text
 | The Man Versus the State — Herbert Spencer | L’Individu contre l’État — Herbert Spencer |
 | Toryism (Spencer) | torysme |
 | The Coming Slavery (Spencer) | L’Esclavage futur |
+| The Art of Money Getting — P. T. Barnum | L’Art de gagner de l’argent — P. T. Barnum |
+| endorsement / promissory note (Barnum, financing) | endossement / billet à ordre |
+| conspicuous leisure / conspicuous consumption (Veblen) | loisir ostentatoire / consommation ostentatoire |
+| pecuniary emulation (Veblen) | émulation pécuniaire |
+| instinct of workmanship (Veblen) | instinct du travail bien fait |
+| Narrative of the Life of Frederick Douglass — Frederick Douglass | Récit de la vie de Frederick Douglass — Frederick Douglass (editorial title variants exist) |
