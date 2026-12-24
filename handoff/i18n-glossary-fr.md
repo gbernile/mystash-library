@@ -178,3 +178,5 @@ Use the established French forms consistently in titles, citations and body text
 | Sufism / ecstasy / Brethren of Purity | soufisme / ravissement / Frères de la pureté |
 | The Guide for the Perplexed — Moses Maimonides | Le Guide des égarés — Moïse Maïmonide |
 | Mutakallimun / Sabeans (Maimonides) | Motécallemîn / Sabéens |
+| The Varieties of Religious Experience — William James | L’Expérience religieuse — William James |
+| ineffability / noetic quality / overbelief (James) | ineffabilité / qualité noétique / surcroyance |
