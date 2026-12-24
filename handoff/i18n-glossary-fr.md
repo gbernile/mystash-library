@@ -1,5 +1,7 @@
 # Glossaire français — Museum of Human Ideas
 
+**Headline rule:** when the English headline is an instruction, use the French *tu* imperative, never the infinitive (e.g. « Compare les faits avant de décider », not « Comparer les faits avant de décider »). Keep statements and questions in their original mode.
+
 Use the established French forms consistently in titles, citations and body text. The English edition remains the authority for the quoted passage. Add entries only when they help avoid inconsistent terminology.
 
 | English | Français |
@@ -102,3 +104,5 @@ Use the established French forms consistently in titles, citations and body text
 | prescription (Proudhon, legal acquisition) | prescription |
 | sociability (Proudhon) | sociabilité |
 | community (Proudhon, historical communism) | communauté |
+| daemon (Marcus Aurelius, inner guiding spirit) | génie (not démon; evil spirits remain démons) |
+| self-love (Adam Smith, Wealth of Nations 002) | égoïsme |
