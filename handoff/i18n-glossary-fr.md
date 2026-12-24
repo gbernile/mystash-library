@@ -174,3 +174,5 @@ Use the established French forms consistently in titles, citations and body text
 | Psychology: Briefer Course — William James | Précis de psychologie — William James |
 | knowledge by acquaintance / social self (James) | connaissance directe / moi social |
 | A Confession — Leo Tolstoy | Ma confession — Léon Tolstoï (alternative French titles exist) |
+| The Confessions of Al Ghazzali — Al-Ghazali | La Délivrance de l’erreur — Al-Ghazali |
+| Sufism / ecstasy / Brethren of Purity | soufisme / ravissement / Frères de la pureté |
