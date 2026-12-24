@@ -1,0 +1,384 @@
+{
+ "language": "it",
+ "book": "preliminary-dissertation-mechanisms-heavens",
+ "title": "Preliminary Dissertation on the Mechanisms of the Heavens",
+ "author": "Mary Somerville",
+ "reviewed": false,
+ "cards": {
+  "preliminary-dissertation-mechanisms-heavens-001": {
+   "headline": "Capire una scoperta richiede altre capacità",
+   "insight": "Per seguire una scoperta serve molta meno matematica che per farla. Molte persone si allontanano dall’astronomia perché si misurano con chi ha fatto le scoperte. Somerville dice loro che il disegno generale del sistema, e il ragionamento dietro i suoi risultati più sorprendenti, sono alla loro portata, e non più difficili dei primi passi in altre materie.",
+   "takeaway": "Guarda un video di dieci minuti su un tema scientifico che un tempo ti spaventava, e racconta a un amico una cosa che hai capito.",
+   "sourceQuote": "Ciononostante, una capacità nell’analisi sufficiente a seguire le linee generali, a vedere la dipendenza reciproca delle diverse parti del sistema e a comprendere con quali mezzi si sia giunti ad alcune delle conclusioni più straordinarie, è alla portata di molti che si ritraggono dall’impresa, sgomenti di fronte a difficoltà che forse non sono più formidabili di quelle connesse allo studio degli elementi di ogni ramo del sapere, e che forse sopravvalutano perché non distinguono abbastanza tra il grado di preparazione matematica necessario per fare scoperte e quello richiesto per capire ciò che altri hanno fatto.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla preparazione matematica (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville lo dice quasi all’inizio del suo saggio. Ha appena ammesso che solo chi ha studiato la matematica superiore può conoscere fino in fondo l’astronomia fisica. Poi si rivolge a tutti gli altri. Con una certa abilità matematica, dice, possono comunque vedere come le parti del sistema dipendono l’una dall’altra e come si è arrivati alle grandi conclusioni.\n\nIl saggio era stato scritto per introdurre il suo libro più ampio, Mechanism of the Heavens, che spiegava ai lettori inglesi l’opera dell’astronomo francese Laplace. Quel libro era pieno di equazioni. Questa introduzione non ne usa quasi nessuna, e così mette alla prova la sua stessa affermazione.\n\nSomerville non promette che la materia sia facile. Chiede comunque un po’ di abilità matematica, e dice che la piena bellezza dei risultati appartiene a chi sa fare i calcoli. Il punto riguarda la paura: spesso si sopravvaluta una difficoltà perché si sono confusi due obiettivi diversi.",
+   "bridgePrompt": "Quale materia ho evitato pensando di dover essere un esperto?",
+   "question": "Perché, secondo Somerville, molti lettori si ritraggono dall’astronomia?",
+   "options": [
+    "Trovano i risultati meno entusiasmanti di quanto speravano",
+    "Confondono il capire i risultati con lo scoprirli",
+    "Credono che gli scopritori abbiano nascosto i loro metodi"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-002": {
+   "headline": "Un pianeta si può trattare come punto",
+   "insight": "Un pianeta è un oggetto enorme e irregolare, eppure gli astronomi possono spesso fare come se tutta la sua massa stesse in un solo punto al centro. Funziona perché i pianeti sono quasi rotondi e molto lontani tra loro. La scorciatoia tralascia dettagli che a quelle distanze contano pochissimo, e rende molto più facile calcolare i loro moti.",
+   "takeaway": "Disegna una mappa del percorso a piedi fino al negozio usando solo punti e linee, poi seguila fin lì.",
+   "sourceQuote": "Questo però non vale per uno sferoide, ma i corpi celesti sono così vicini alla forma sferica, e a distanze così grandi l’uno dall’altro, che attraggono e sono attratti come se ciascuno fosse un punto denso situato nel suo centro di gravità, circostanza che facilita grandemente l’indagine dei loro moti.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla gravitazione delle sfere (1832; Project Gutenberg #67386)",
+   "deepDive": "Newton aveva dimostrato che una sfera perfetta attrae ciò che sta fuori di essa come se tutta la sua materia fosse concentrata nel centro. Somerville fa notare che questo non è esattamente vero per uno sferoide, cioè una palla un po’ schiacciata. I pianeti sono leggermente schiacciati, quindi a rigore la regola non dovrebbe valere. In pratica sono abbastanza rotondi, e abbastanza lontani tra loro, perché la regola funzioni molto bene.\n\nQuesto passo compare presto nel saggio, dove l’autrice espone le regole di base della gravità prima di passare a pianeti e lune. Senza la scorciatoia, ogni calcolo dovrebbe sommare l’attrazione di ogni parte di ogni corpo.\n\nLa scorciatoia ha dei limiti, e Somerville ci torna più avanti. La Luna è abbastanza vicina da sentire il rigonfiamento intorno all’equatore terrestre, e il suo percorso ne mostra l’effetto. Se un pianeta si possa trattare come un punto dipende da quanto sei vicino e da quanto esatta deve essere la risposta.",
+   "bridgePrompt": "Quando mi basta un’idea approssimativa di una cosa?",
+   "question": "Perché gli astronomi possono trattare i pianeti come punti nel calcolarne i moti?",
+   "options": [
+    "Sono quasi rotondi e molto lontani l’uno dall’altro",
+    "Sono tutti solidi e ugualmente pesanti in ogni parte",
+    "Sono troppo piccoli perché il loro peso conti molto"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-003": {
+   "headline": "Una spinta decentrata può far ruotare",
+   "insight": "Spingi una palla ferma esattamente attraverso il suo centro di gravità e scivolerà via in linea retta. Spingila fuori centro e si allontanerà girando anche su se stessa. La stessa spinta può dare due risultati diversi, perché il punto in cui arriva conta quanto la sua forza.",
+   "takeaway": "Spingi un libro su un tavolo dal centro di un lato, poi da un angolo, e guardalo ruotare.",
+   "sourceQuote": "Se una sfera in quiete nello spazio riceve un impulso che passa per il suo centro di gravità, tutte le sue parti si muoveranno con uguale velocità in linea retta; ma se l’impulso non passa per il centro di gravità, le sue particelle, avendo velocità disuguali, le daranno un moto rotatorio nello stesso tempo in cui essa trasla nello spazio.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione su rotazione e traslazione (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville ci chiede di immaginare una sfera ferma nello spazio vuoto. Una spinta attraverso il centro di gravità muove ogni parte alla stessa velocità e nella stessa direzione. Una spinta di lato dà ad alcune parti più velocità che ad altre, e quella differenza fa girare la sfera mentre viaggia.\n\nAggiunge che i due moti sono indipendenti. Una successiva spinta attraverso il centro, in direzione opposta, potrebbe rallentare il viaggio della sfera senza toccarne la rotazione. Da qui passa a un’ipotesi sul Sole. Dato che ruota, probabilmente si muove anche nello spazio, portando con sé i pianeti.\n\nQuesta meccanica si insegna ancora oggi, di solito parlando di momento di una forza. Diverso è il discorso per la sua immagine di un’unica spinta che avvia un corpo celeste. Oggi gli astronomi spiegano la rotazione del Sole e dei pianeti con la nube rotante di gas e polveri da cui si sono formati. Il Sole viaggia davvero nello spazio, come lei supponeva.",
+   "bridgePrompt": "Quando un piccolo cambiamento nel punto in cui ho spinto ha fatto tutta la differenza?",
+   "question": "Che cosa succede a una sfera ferma spinta fuori centro?",
+   "options": [
+    "Gira su se stessa senza muoversi dal suo posto",
+    "Parte in linea retta senza girare su se stessa",
+    "Si muove nello spazio e intanto gira su se stessa"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-004": {
+   "headline": "I corpi piccoli subiscono grandi disturbi",
+   "insight": "I pianeti più piccoli conosciuti ai tempi di Somerville disturbano appena gli altri, ma le loro orbite sono sballottate da Giove e Saturno. La gravità tira sempre in entrambi i sensi, eppure gli effetti possono essere molto diseguali. Un corpo leggero viene spostato facilmente da un gigante, e il gigante non mostra alcun segno di essere stato attratto.",
+   "takeaway": "Lascia cadere un sassolino in un lavandino pieno e poi un grosso cucchiaio, e osserva come reagisce un tappo di sughero che galleggia.",
+   "sourceQuote": "Questi piccoli pianeti non hanno alcun effetto sensibile nel disturbare gli altri, sebbene i loro moti siano resi molto irregolari dalla vicinanza di Giove e Saturno.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sui piccoli pianeti (1832; Project Gutenberg #67386)",
+   "deepDive": "I piccoli pianeti di cui si parla qui sono corpi come Cerere, Pallade, Giunone e Vesta, che viaggiano tra Marte e Giove. Erano stati trovati nei primi anni dell’Ottocento, quindi quando Somerville scriveva erano ancora un enigma piuttosto nuovo. Oggi chiamiamo quasi tutti asteroidi, e Cerere un pianeta nano.\n\nLi cita mentre spiega come i pianeti disturbano le orbite gli uni degli altri. Ogni pianeta seguirebbe un semplice ovale se fosse solo con il Sole. Poiché si attraggono tutti a vicenda, ogni percorso è un po’ irregolare, e quelli dei corpi più piccoli sono i più irregolari di tutti.\n\n“Nessun effetto sensibile” indica un effetto troppo piccolo per essere notato, che è diverso da nessun effetto. Nella meccanica di Newton l’attrazione tra due corpi è uguale da entrambe le parti. Semplicemente, il più leggero reagisce molto di più. Oggi, con strumenti assai migliori, gli astronomi riescono a rilevare perfino il lieve strattone che gli asteroidi più grandi danno ai pianeti.",
+   "bridgePrompt": "Chi intorno a me risente delle mie azioni più di quanto io noti?",
+   "question": "Come si influenzano a vicenda i piccoli pianeti e quelli giganti?",
+   "options": [
+    "I giganti sono disturbati dai piccoli che passano vicino",
+    "I due tipi si disturbano l’un l’altro in ugual misura",
+    "I piccoli sono disturbati molto più dei giganti"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-005": {
+   "headline": "Anche le orbite intere cambiano lentamente",
+   "insight": "Un pianeta gira intorno al Sole ogni volta quasi sullo stesso percorso, ma il percorso stesso sta cambiando piano piano. La sua forma e la sua posizione nello spazio si spostano di pochissimo nel corso di periodi immensi. È un cambiamento facile da non vedere, perché un giro sembra identico a quello precedente.",
+   "takeaway": "Trova una vecchia foto della tua strada e mettiti nello stesso punto per vedere che cosa è cambiato.",
+   "sourceQuote": "Le ineguaglianze dell’altro tipo, benché causate anch’esse dall’energia perturbatrice dei pianeti, sono del tutto indipendenti dalle loro posizioni relative; dipendono soltanto dalle posizioni relative delle orbite, le cui forme e i cui luoghi nello spazio sono alterati di quantità minutissime in periodi di tempo immensi, e sono perciò chiamate Ineguaglianze Secolari.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulle ineguaglianze secolari (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville divide le irregolarità dei pianeti in due tipi. Alcune dipendono da dove si trovano i pianeti quando si incrociano, e vanno e vengono nel giro di mesi, anni o secoli. Le altre dipendono solo da come le orbite sono disposte l’una rispetto all’altra. Queste si accumulano così lentamente da avere un nome tutto loro, ineguaglianze secolari.\n\nLa parola secolare qui non ha niente a che fare con la religione. Viene da un termine latino che indica un’epoca o un secolo. Per mostrare quanto siano lenti questi cambiamenti, dice che l’asse maggiore dell’orbita terrestre impiega più di 109.000 anni a compiere un giro completo tra le stelle.\n\nCome Laplace, credeva che il sistema solare fosse stabile e che questi lenti cambiamenti sarebbero sempre tornati indietro entro limiti stretti. Gli astronomi venuti dopo ne sono meno sicuri. Su miliardi di anni i moti dei pianeti non si possono prevedere con esattezza, anche se su scala umana non ci si aspetta niente di drammatico.",
+   "bridgePrompt": "Che cosa nella mia vita sta cambiando troppo lentamente perché io lo noti?",
+   "question": "Da che cosa dipendono i cambiamenti chiamati ineguaglianze secolari?",
+   "options": [
+    "Da dove si trovano i pianeti quando si incrociano",
+    "Da come le orbite dei pianeti sono disposte tra loro",
+    "Da quanto in fretta ogni pianeta gira sul proprio asse"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-006": {
+   "headline": "Orbite mobili richiedono un riferimento fisso",
+   "insight": "Quando tutto si muove, serve qualcosa di fermo su cui misurare. I percorsi dei pianeti si inclinano e vanno alla deriva, ma Laplace trovò un piano, appartenente all’intero sistema, che mantiene la sua direzione. Gli astronomi possono confrontare osservazioni fatte a secoli di distanza misurandole tutte rispetto a quel piano.",
+   "takeaway": "Segna su uno stipite l’altezza di un bambino o di una pianta di casa, e tra un mese misurala di nuovo dallo stesso pavimento.",
+   "sourceQuote": "Questo piano di massima inerzia, niente affatto proprio del solo sistema solare, ma esistente in ogni sistema di corpi soggetti unicamente alle loro attrazioni reciproche, rimane sempre parallelo a se stesso e conserva una posizione fissa, onde le oscillazioni del sistema si possono valutare per un tempo illimitato.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sul piano invariabile (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville ha appena descritto come le orbite dei pianeti cambino lentamente. Questo creava un problema pratico. Se i percorsi, e perfino il piano dell’orbita terrestre, si stanno spostando, come si possono confrontare osservazioni separate da lunghi periodi? La risposta di Laplace fu cercare una caratteristica dell’intero sistema, qualcosa che le attrazioni tra i suoi membri non potessero alterare.\n\nDimostrò che un piano del genere esiste in qualsiasi gruppo di corpi soggetti solo alla reciproca attrazione. Somerville colloca quello del nostro sistema solare più o meno tra le orbite di Giove e Saturno, i due pianeti più pesanti, e dice che è inclinato solo di poco rispetto al piano del percorso della Terra.\n\nL’idea si usa ancora, e gli astronomi lo chiamano tuttora piano invariabile. Le parole “tempo illimitato” descrivono un caso ideale in cui niente dall’esterno disturba mai il sistema. Il vero sistema solare non è perfettamente isolato, ma le stelle sono così lontane che il piano resta quasi immobile.",
+   "bridgePrompt": "Che cosa uso come punto fermo quando tutto il resto cambia?",
+   "question": "Perché il piano trovato da Laplace è così utile agli astronomi?",
+   "options": [
+    "Mantiene la sua posizione mentre le orbite si spostano",
+    "Impedisce ai pianeti di inclinarsi troppo col tempo",
+    "Mostra il percorso esatto che la Terra seguirà sempre"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-007": {
+   "headline": "Tre lune tengono il tempo insieme",
+   "insight": "Le tre grandi lune più interne di Giove mantengono tra loro un ritmo fisso. La teoria mostra che non serviva una partenza perfetta. Se all’inizio i loro tempi fossero stati giusti solo all’incirca, l’attrazione reciproca le avrebbe messe al passo e tenute così. L’ordine può nascere da tanti piccoli strattoni reciproci.",
+   "takeaway": "Fai il giro dell’isolato con un amico senza parlare dell’andatura, e nota quando i vostri passi prendono lo stesso ritmo.",
+   "sourceQuote": "È dimostrato dalla teoria che, se queste relazioni fossero state soltanto approssimative quando i satelliti furono per la prima volta lanciati nello spazio, le loro attrazioni reciproche le avrebbero stabilite e conservate.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sui satelliti di Giove (1832; Project Gutenberg #67386)",
+   "deepDive": "Oggi queste lune si chiamano Io, Europa e Ganimede. Somerville esprime lo schema come una regola sulle loro velocità medie: il moto della prima luna più il doppio di quello della terza è uguale al triplo di quello della seconda. In cifre tonde, Io gira quattro volte intorno a Giove mentre Europa ne fa due e Ganimede uno.\n\nLa scoperta si deve a Laplace, la cui opera il libro di Somerville voleva spiegare. Contava anche in modo pratico. Lo schema influisce sul momento in cui le lune entrano nell’ombra di Giove, e i viaggiatori potevano usare quelle eclissi come un orologio in cielo per calcolare quanto si trovassero a est o a ovest.\n\nGli astronomi chiamano ancora lo schema risonanza di Laplace. L’espressione di Somerville sulle lune “lanciate nello spazio” è un’immagine del suo tempo, e non descrive come si sono formate. Oggi i ricercatori pensano che anche le maree sollevate su Giove e sulle lune abbiano contribuito a mettere le tre al passo, una causa che questo brano non menziona.",
+   "bridgePrompt": "Con quali persone mi viene naturale andare allo stesso passo?",
+   "question": "Che cosa sarebbe successo se le lune fossero partite solo all’incirca al passo?",
+   "options": [
+    "La loro attrazione reciproca avrebbe stabilizzato il ritmo",
+    "La loro attrazione reciproca avrebbe rovinato il ritmo",
+    "L’attrazione di Giove avrebbe reso uguali le loro orbite"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-008": {
+   "headline": "Chi si muove vede le stelle spostate",
+   "insight": "In cielo tutto è un po’ fuori posto. La Terra si muove mentre la luce arriva, così la luce delle stelle sembra provenire da una direzione un po’ più avanti di quella vera. La stella non si è spostata affatto. Ciò che vediamo dipende in parte dal nostro stesso moto.",
+   "takeaway": "Cammina in fretta sotto la pioggia o tra le foglie che cadono e nota come sembrano venirti incontro.",
+   "sourceQuote": "In conseguenza dell’aberrazione, nessuno dei corpi celesti si trova nel luogo in cui sembra essere.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sull’aberrazione (1832; Project Gutenberg #67386)",
+   "deepDive": "L’effetto si chiama aberrazione. Somerville lo spiega con un telescopio. La luce impiega un istante a percorrere il tubo, e in quell’istante la Terra ha trascinato avanti il tubo. L’osservatore deve quindi inclinarlo leggermente nella direzione del moto per catturare la stella. L’inclinazione è minuscola, al massimo circa venti secondi d’arco, decisamente troppo poco per l’occhio nudo.\n\nL’astronomo inglese James Bradley l’aveva scoperta circa un secolo prima, mentre cercava altro. Sperava di misurare la distanza di una stella. Lo strano ondeggiamento annuale che trovò risultò dovuto al moto della Terra e alla velocità della luce.\n\nGli astronomi correggono ancora l’aberrazione ogni volta che servono posizioni esatte. La relatività di Einstein ne ha poi dato una spiegazione più completa, ma l’immagine quotidiana regge: chi cammina sotto una pioggia che cade dritta se la sente venire incontro. La parola “nessuno” va presa alla lettera, anche se lo scarto è piccolissimo.",
+   "bridgePrompt": "Quando il mio punto di vista ha fatto sembrare qualcosa fuori posto?",
+   "question": "Perché le stelle appaiono un po’ lontane dalla loro posizione vera?",
+   "options": [
+    "Le stelle si muovono un po’ mentre la loro luce viaggia",
+    "Il telescopio piega la luce mentre scende lungo il tubo",
+    "La Terra si muove mentre la luce delle stelle arriva"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-009": {
+   "headline": "Due fenomeni celesti misurarono la luce",
+   "insight": "Due spettacoli del cielo molto diversi davano la stessa velocità della luce. Uno era il leggero spostamento delle posizioni delle stelle, l’altro i tempi delle eclissi della grande luna di Giove più vicina al pianeta. Quando strade separate portano alla stessa risposta, quella risposta merita molta più fiducia di quanta ciascuna strada potrebbe guadagnarsi da sola.",
+   "takeaway": "Prima di infornare, controlla il tempo di cottura di una ricetta su un secondo libro di cucina e vedi se i due concordano.",
+   "sourceQuote": "La velocità della luce dedotta dall’aberrazione osservata delle stelle fisse corrisponde perfettamente a quella data dalle eclissi del primo satellite. Lo stesso risultato, ottenuto da fonti così diverse, non lascia alcun dubbio sulla sua verità.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla velocità della luce (1832; Project Gutenberg #67386)",
+   "deepDive": "Quando Giove è lontano dalla Terra, le eclissi della sua luna Io sembrano avvenire in ritardo, perché la luce ha più strada da fare. L’astronomo danese Ole Rømer lo aveva notato nel Seicento. Più tardi arrivò l’aberrazione, il piccolo spostamento nella direzione della luce stellare causato dal moto della Terra. Ciascun effetto offre un modo autonomo di calcolare quanto va veloce la luce.\n\nA Somerville questi incontri piacciono. Scrive che nell’astronomia fisica si presentano molte coincidenze di questo genere, spesso dai luoghi meno promettenti, e che rivelano legami che altrimenti potrebbero restare nascosti. Nelle righe successive prende l’accordo come un segno che la luce viaggia a una sola velocità costante.\n\n“Perfettamente” è generoso, perché le misure del suo tempo erano grossolane per i nostri criteri. Poco lontano suppone anche che la luce possa essere una vibrazione in un fluido sottile chiamato etere, un’idea che i fisici hanno poi abbandonato. Il valore delle prove indipendenti non dipendeva da quella.",
+   "bridgePrompt": "Dove potrei cercare una seconda fonte, separata, prima di credere a qualcosa?",
+   "question": "Che cosa convinse Somerville che la velocità della luce fosse giusta?",
+   "options": [
+    "Una sola misura molto accurata era stata ripetuta spesso",
+    "Due tipi di osservazione senza legami davano lo stesso valore",
+    "Il risultato concordava con le attese di lunga data"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-010": {
+   "headline": "La Luna svela la struttura della Terra",
+   "insight": "Possiamo scoprire com’è fatta dentro la Terra osservando la Luna. Durante un’eclissi l’ombra tonda della Terra cade su di essa, e piccole irregolarità nel suo percorso rivelano il rigonfiamento terrestre e come la materia è distribuita all’interno. Una cosa che non possiamo aprire si può comunque conoscere dall’effetto che ha su un’altra.",
+   "takeaway": "Picchietta lungo una parete di casa e ascolta dove il suono vuoto diventa pieno e si nasconde un montante.",
+   "sourceQuote": "Così le eclissi della luna mostrano che la terra è rotonda, e le ineguaglianze di quella determinano non solo la forma, ma la struttura interna del nostro pianeta; risultati dell’analisi che non si sarebbero potuti prevedere.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla figura e la densità della Terra (1832; Project Gutenberg #67386)",
+   "deepDive": "La Luna non segue un percorso perfettamente regolare. Una parte dell’irregolarità viene dalla forma della Terra, che è un po’ rigonfia all’equatore e attrae in modo diseguale. Dall’entità di quell’effetto gli astronomi potevano calcolare quanto è schiacciata la Terra. Il risultato non si accordava con un pianeta fatto dello stesso materiale dappertutto, quindi l’interno doveva essere più denso dell’esterno.\n\nSomerville dice che queste scoperte sono qualcosa che “non si sarebbe potuto prevedere”. Nessuno si era messo a studiare le profondità della Terra guardando in alto. Aggiunge che le lune di Giove mostrano, con lo stesso metodo, che nemmeno Giove è uguale in ogni sua parte.\n\nLa conclusione ha retto bene. La Terra ha un nucleo denso, e la materia diventa più pesante verso il centro. La Luna però dà solo un’indicazione generale, e non può disegnare una mappa degli strati. Quasi tutto ciò che ne sappiamo oggi viene dal modo in cui le onde dei terremoti attraversano il pianeta.",
+   "bridgePrompt": "Che cosa posso scoprire su ciò che è nascosto osservando i suoi effetti?",
+   "question": "Che cosa aiutarono a rivelare le irregolarità nel moto della Luna?",
+   "options": [
+    "Com’è fatta la Luna, nella forma e al suo interno",
+    "Com’è fatta la Terra, nella forma e al suo interno",
+    "Quanto era lontana la Luna quando si è formata"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-011": {
+   "headline": "La Luna aiutava a localizzare le navi",
+   "insight": "La Luna poteva dire ai marinai dove si trovavano. I suoi moti erano stati calcolati così bene che gli orari dei suoi fenomeni a Greenwich venivano stampati in anticipo in apposite tabelle. Un marinaio che ne osservava uno e annotava l’ora locale poteva confrontare le due, e la differenza dava la longitudine della nave con un errore di poche miglia.",
+   "takeaway": "Chiama qualcuno che vive in un altro fuso orario, chiedigli dove si trova il Sole nel suo cielo e guarda dov’è nel tuo.",
+   "sourceQuote": "La teoria lunare è portata a tale perfezione che i tempi di questi fenomeni, osservati sotto qualsiasi meridiano, se confrontati con quello calcolato per Greenwich nel Nautical Almanack, danno la longitudine dell’osservatore con un’approssimazione di poche miglia.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla teoria lunare e la longitudine (1832; Project Gutenberg #67386)",
+   "deepDive": "Trovare la latitudine in mare è abbastanza semplice, perché la dà l’altezza del Sole a mezzogiorno o della Stella Polare. La longitudine è più difficile. La Terra fa un giro al giorno, quindi una differenza di longitudine è in realtà una differenza di tempo. Un navigatore deve conoscere nello stesso momento l’ora locale e l’ora di un luogo fisso.\n\nLa Luna faceva da orologio. Si muove in fretta rispetto alle stelle e a volte passa davanti a una di esse. Il Nautical Almanac, pubblicato in Gran Bretagna, elencava quando sarebbero avvenute cose simili secondo l’ora di Greenwich. Somerville dice che l’esattezza di quel libro è di estrema importanza per una nazione di marinai, e spera che stia per arrivare un’edizione migliore.\n\nIl metodo richiedeva cieli limpidi, misure accurate e parecchi calcoli. Orologi di bordo affidabili offrivano già una via più facile, e radio e satelliti sono venuti dopo. La navigazione satellitare si basa ancora sulla stessa idea di fondo: confrontare orari esatti.",
+   "bridgePrompt": "Come mi oriento quando mi sento perso?",
+   "question": "In che modo la Luna aiutava un navigatore a trovare la longitudine?",
+   "options": [
+    "I suoi fenomeni legavano l’ora locale all’ora di Greenwich",
+    "La sua altezza a mezzanotte indicava la distanza da Greenwich",
+    "La sua fase indicava da quanti giorni la nave era in viaggio"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-012": {
+   "headline": "Il livello del mare: una superficie immaginata",
+   "insight": "La forma della Terra si misura da una superficie che nessuno può vedere. Immagina che il mare continui sotto i continenti, in piano dappertutto e ad angolo retto con un filo a piombo. Le montagne sono minuscole rispetto all’intero pianeta, quindi questa superficie liscia descrive la Terra meglio dei suoi rilievi.",
+   "takeaway": "Appendi una chiave a uno spago accanto a un quadro e usala per vedere se la cornice è dritta.",
+   "sourceQuote": "I corsi dei grandi fiumi, che in generale sono navigabili per un tratto considerevole, dimostrano che la curvatura della terraferma differisce ben poco da quella dell’oceano; e poiché le altezze delle montagne e dei continenti sono in ogni caso del tutto trascurabili rispetto alla grandezza della terra, si intende che la sua figura sia determinata da una superficie in ogni punto perpendicolare alla direzione della gravità, ossia del filo a piombo, ed è la stessa che avrebbe il mare se fosse prolungato tutto intorno alla terra al di sotto dei continenti.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla figura della Terra (1832; Project Gutenberg #67386)",
+   "deepDive": "Prima di poter misurare la forma della Terra, bisogna mettersi d’accordo su che cosa conti come sua superficie. Somerville parte dai fiumi. Quelli grandi si possono navigare per lunghe distanze, quindi la terra lungo il loro corso deve curvare quasi esattamente come l’oceano. Le montagne sono più alte, ma rispetto alle dimensioni del pianeta contano pochissimo.\n\nPrende perciò il livello del mare e lo prolunga con la mente sotto la terraferma. In ogni punto questa superficie è ad angolo retto con un filo a piombo, un peso appeso a uno spago, che mostra la direzione della gravità. Nelle righe successive spiega come quella figura sia stata effettivamente misurata.\n\nI topografi di oggi usano quasi la stessa idea e chiamano quella superficie geoide. Quando una carta dice che un monte ha una certa altezza sul livello del mare, occorre un livello del mare anche lontano da qualsiasi mare. Il geoide risulta un po’ bitorzoluto, perché la gravità non è uguale dappertutto, quindi è meno liscio di quanto la descrizione di Somerville lasci pensare.",
+   "bridgePrompt": "Rispetto a che cosa mi misuro, ed è un livello di partenza sensato?",
+   "question": "Quale superficie usa Somerville per descrivere la forma della Terra?",
+   "options": [
+    "La terraferma com’è, con le sue montagne e le valli",
+    "Il fondo dell’oceano prolungato sotto la terraferma",
+    "Il mare in piano, come se continuasse sotto la terra"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-013": {
+   "headline": "Un grado non copre sempre uguale distanza",
+   "insight": "Se la Terra fosse una palla perfetta, un grado di latitudine coprirebbe dappertutto la stessa lunghezza di terreno. Non è così. Un grado è più lungo dove la superficie curva meno, e quindi misurando i gradi in paesi diversi si poteva ricavare la vera forma e grandezza dell’intero pianeta senza mai lasciarlo.",
+   "takeaway": "Premi una striscia di carta sul fianco e poi sulla punta di un uovo, e senti dove curva meno.",
+   "sourceQuote": "Se si conoscessero le lunghezze e le curvature dei diversi meridiani, si potrebbe determinare la figura della terra; ma la lunghezza di un grado è sufficiente a dare la figura della terra, se lo si misura su meridiani diversi e a varie latitudini; infatti, se la terra fosse una sfera, tutti i gradi avrebbero la stessa lunghezza, ma se non lo è, le lunghezze dei gradi saranno maggiori dove la curvatura è minore; un confronto tra le lunghezze dei gradi in diverse parti della superficie terrestre ne determinerà dunque la grandezza e la forma.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulle misure degli archi di meridiano (1832; Project Gutenberg #67386)",
+   "deepDive": "Un meridiano è una linea che va da un polo all’altro. Un grado è un piccolo passo lungo di esso, che si individua osservando di quanto le stelle sembrano salire o scendere nel cielo mentre viaggi. Somerville spiega che la lunghezza di quel passo sul terreno dipende dalla curva. Dove il suolo è più piatto, devi andare più lontano prima che il cielo si sia spostato di un grado.\n\nNel Settecento, spedizioni francesi andarono in Lapponia, nell’estremo nord, e sulle Ande, vicino all’equatore, per misurare quei passi. Il grado settentrionale risultò più lungo. La Terra è quindi un po’ schiacciata ai poli, come la teoria di Newton aveva portato ad aspettarsi.\n\nOggi i satelliti fanno questo lavoro con molta più esattezza, e mostrano anche piccole irregolarità. Il ragionamento vale ancora. Quella che sembrava una fastidiosa discordanza tra due misure accurate era proprio ciò che rivelava la risposta.",
+   "bridgePrompt": "Quando una discordanza mi ha insegnato più di una coincidenza esatta?",
+   "question": "Che cosa significherebbe se i gradi avessero lunghezze diverse in luoghi diversi?",
+   "options": [
+    "La Terra è una palla perfetta dalla superficie molto ruvida",
+    "La Terra curva di più in certi luoghi che in altri",
+    "La Terra gira più in fretta in certi luoghi che in altri"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-014": {
+   "headline": "Il transito di Venere misurò il Sistema solare",
+   "insight": "A volte Venere attraversa il disco del Sole, e il passaggio dura di più da alcuni luoghi della Terra che da altri. Quella piccola differenza di tempo si può trasformare in una distanza. Confrontando gli orologi in stazioni molto lontane tra loro, gli astronomi calcolarono quanto dista il Sole, cosa che nessuno poteva misurare direttamente.",
+   "takeaway": "Alza il pollice col braccio teso, chiudi un occhio e poi l’altro, e guardalo saltare sullo sfondo della parete.",
+   "sourceQuote": "Questa differenza di tempo, essendo interamente l’effetto della parallasse, fornisce il mezzo per calcolarla dai moti noti della terra e di Venere, con lo stesso metodo usato per le eclissi di sole.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla parallasse solare e il transito di Venere (1832; Project Gutenberg #67386)",
+   "deepDive": "Osservatori in luoghi diversi vedono Venere seguire linee leggermente diverse sul disco del Sole, e così il passaggio richiede per loro più o meno tempo. Le proporzioni tra le orbite dei pianeti si conoscevano già. Mancava una sola distanza reale, e la differenza di tempo la fornì.\n\nSomerville porta l’esempio del 1769. Gli osservatori seguirono il transito dalla Lapponia e da Tahiti, e l’osservazione di Tahiti era lo scopo del primo viaggio del capitano Cook. A Tahiti il passaggio durò circa sei ore, e la differenza tra le due stazioni fu di soli otto minuti. Da quegli otto minuti venne la scala del Sistema solare.\n\nI risultati furono meno netti della teoria. Gli osservatori faticavano a giudicare l’istante esatto in cui Venere toccava il bordo del Sole. Oggi il radar dà la distanza con molta più precisione. I transiti di Venere sono rari; l’ultima coppia è stata nel 2004 e nel 2012. Guardare direttamente il Sole danneggia gli occhi, quindi nessuno dovrebbe provarci senza una protezione adeguata.",
+   "bridgePrompt": "Che cosa potrei scoprire confrontando appunti con qualcuno lontano?",
+   "question": "Che cosa confrontarono gli astronomi per calcolare la distanza del Sole?",
+   "options": [
+    "Quanto durava il passaggio in luoghi diversi",
+    "Quanto grande appariva Venere da due luoghi diversi",
+    "Quanto brillava il Sole prima e dopo il passaggio"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-015": {
+   "headline": "La luce delle stelle è notizia passata",
+   "insight": "La luce è veloce, ma le stelle sono così lontane che le servono anni per arrivare. Una stella vicina potrebbe essersi accesa o spenta più di tre anni fa senza che lo sappiamo. Quando guardiamo il cielo di notte, vediamo com’erano le cose quando la luce è partita.",
+   "takeaway": "Esci in una notte serena, scegli una stella luminosa e immagina che cosa stavi facendo quando la sua luce è partita.",
+   "sourceQuote": "La luce, volando alla velocità di 200000 miglia al secondo, impiegherebbe tre anni e sette giorni a percorrere quello spazio; una delle stelle più vicine può dunque essersi accesa o spenta più di tre anni prima che potessimo accorgerci di un evento così grandioso.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulle distanze delle stelle fisse (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville cerca di rendere comprensibile una distanza enorme. Le miglia non aiutano, perché i numeri diventano troppo grandi per significare qualcosa. Così trasforma la distanza in tempo. Perfino la luce avrebbe bisogno di più di tre anni per superare il vuoto fino a una stella posta alla distanza minima che lei ritiene ragionevole.\n\nLavorava in parte al buio. Nel 1832 nessuno aveva ancora misurato con certezza la distanza di una stella, e lo dice subito prima di questo brano. Le prime misure accettate arrivarono solo pochi anni dopo. Poi aggiunge che la luce di stelle lontanissime della Via Lattea deve impiegare migliaia di anni per arrivare.\n\nLa sua velocità della luce è un po’ alta; il valore moderno è di circa 186.000 miglia al secondo. Anche la stella più vicina dopo il Sole è un po’ più lontana che nel suo esempio, a poco più di quattro anni luce. La sua conclusione resta valida. Con i grandi telescopi gli astronomi vedono oggi luce che ha lasciato la sua sorgente miliardi di anni fa.",
+   "bridgePrompt": "Quale vecchia notizia sto ancora trattando come se fosse attuale?",
+   "question": "Che cosa deriva dal tempo che la luce delle stelle impiega a raggiungerci?",
+   "options": [
+    "Vediamo ogni stella esattamente com’è in questo momento",
+    "Vediamo le stelle vicine più tardi di quelle lontane",
+    "Vediamo ogni stella com’era in un momento del passato"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-016": {
+   "headline": "Gli anelli di Saturno sembrano linee",
+   "insight": "Gli anelli di Saturno sembrano cambiare forma di anno in anno, a volte un ovale largo e a volte una linea sottile. Gli anelli in sé restano uguali. Sono inclinati, e li vediamo da un’angolazione che cambia. Un cambiamento in ciò che vediamo può dipendere del tutto da dove ci troviamo.",
+   "takeaway": "Tieni un piatto all’altezza degli occhi e inclinalo lentamente finché la forma rotonda si riduce a una linea.",
+   "sourceQuote": "Il loro piano è inclinato sull’eclittica di un angolo di 31°; e in conseguenza di questa obliquità di posizione ci appaiono sempre ellittici, ma con un’eccentricità così variabile da essere perfino, talvolta, simili a una linea retta tracciata attraverso il pianeta.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sugli anelli di Saturno (1832; Project Gutenberg #67386)",
+   "deepDive": "Gli anelli stanno su un piano inclinato rispetto al percorso della Terra intorno al Sole. Per questo non li vediamo mai come cerchi completi. Vediamo ovali, e l’ovale si apre e si chiude man mano che Saturno avanza lungo la sua orbita. Quando gli anelli sono rivolti esattamente di taglio, sembrano una linea retta tracciata attraverso il pianeta.\n\nSomerville aveva un esempio fresco da offrire. Fa notare che nel settembre 1832, l’anno in cui uscì il suo saggio, il piano degli anelli sarebbe passato per la Terra, e che allora solo strumenti ottimi avrebbero permesso di vederli. Questo aveva disorientato i primi osservatori. Galileo vide le strane forme ai lati di Saturno apparentemente sparire.\n\nOggi sappiamo che gli anelli sono estremamente sottili rispetto alla loro larghezza, ed è per questo che di lato quasi svaniscono. Succede più o meno ogni quindici anni, circa due volte in ciascuno dei lunghi giri di Saturno intorno al Sole. Il suo angolo e la sua spiegazione sono ancora buoni.",
+   "bridgePrompt": "Quando ho creduto che fosse cambiata una cosa, ma era cambiata solo la mia visuale?",
+   "question": "Perché a volte gli anelli di Saturno sembrano una linea retta?",
+   "options": [
+    "Si restringono quando Saturno è più lontano dal Sole",
+    "Sono inclinati e in quel momento li vediamo di taglio",
+    "Si richiudono e più tardi si allargano di nuovo"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-017": {
+   "headline": "L’anello solido aveva un difetto",
+   "insight": "Un anello liscio e uniforme intorno a Saturno sembra perfetto, ma non potrebbe durare. Secondo il ragionamento che Somerville riporta, la più piccola spinta sbilancerebbe un anello del genere, che si sposterebbe sempre di più fino a cadere sul pianeta. Una forma può sembrare giusta e non essere comunque capace di reggersi.",
+   "takeaway": "Metti in equilibrio una matita sulla punta, poi appoggiala sul fianco, e dai a entrambe un colpetto.",
+   "sourceQuote": "È un risultato singolare della teoria che gli anelli non potrebbero mantenere la stabilità della loro rotazione se fossero ovunque di spessore uniforme; infatti la più piccola perturbazione distruggerebbe l’equilibrio, che si guasterebbe sempre di più, finché alla fine essi verrebbero precipitati sulla superficie del pianeta.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla stabilità degli anelli di Saturno (1832; Project Gutenberg #67386)",
+   "deepDive": "Laplace aveva studiato che cosa succederebbe a un anello solido dello stesso spessore tutto intorno. Finché restava esattamente centrato su Saturno, andava tutto bene. Una volta disturbato, però, il lato più vicino sarebbe stato attratto con più forza, e l’errore sarebbe cresciuto. Somerville lo chiama un risultato singolare, cioè notevole.\n\nNe trae una conclusione che si rivelò sbagliata. Scrive che gli anelli devono essere solidi irregolari, più larghi in certi punti che in altri, così da mantenere l’equilibrio. Era un’ipotesi sensata per il suo tempo, quando un anello solido sembrava ancora il modo naturale di spiegare ciò che mostrava il telescopio.\n\nAlcuni decenni dopo il fisico James Clerk Maxwell dimostrò che anelli solidi non potevano funzionare e che devono essere fatti di moltissimi pezzi separati. Le sonde spaziali l’hanno poi confermato. Sono per lo più blocchi e granelli di ghiaccio, ciascuno sulla propria orbita. La prima metà del ragionamento di Somerville aiutò ad arrivarci.",
+   "bridgePrompt": "Quale mio piano sembra buono ma fallirebbe al primo piccolo problema?",
+   "question": "Che cosa succederebbe a un anello perfettamente uniforme se venisse disturbato?",
+   "options": [
+    "Si sposterebbe sempre di più fino a cadere su Saturno",
+    "Oscillerebbe un poco per poi tornare di nuovo a posto",
+    "Si spezzerebbe in uno sciame di piccole lune"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-018": {
+   "headline": "La Luna ha una propria longitudine",
+   "insight": "Per fare una mappa serve una linea di partenza concordata. La Luna fornisce la sua, perché ci mostra sempre la stessa faccia e la linea che passa per il centro di quella faccia resta al suo posto. Gli osservatori possono misurare ogni punto a partire da lì, e così descrivere i luoghi della Luna quasi con la stessa esattezza di quelli della Terra.",
+   "takeaway": "Spiega a un ospite come trovare il tuo posto preferito in città partendo da un punto di riferimento che tutti conoscono.",
+   "sourceQuote": "Nella curva che passa per i poli e per quel diametro della luna che punta sempre verso la terra, la natura ha fornito un meridiano permanente, al quale sono state riferite le diverse macchie della sua superficie, e le loro posizioni determinate con la stessa accuratezza di quelle di molti dei luoghi più notevoli sulla superficie del nostro globo.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla cartografia lunare (1832; Project Gutenberg #67386)",
+   "deepDive": "Sulla Terra la linea di partenza per la longitudine è una scelta. I lettori britannici di Somerville usavano Greenwich, e altri paesi avevano linee proprie. La Luna è diversa. Gira su se stessa nello stesso tempo che impiega a girare intorno alla Terra, quindi ci mostra sempre la stessa faccia. Questo dà una naturale linea mediana da un polo all’altro.\n\nL’autrice ha appena immaginato che cosa vedrebbe un viaggiatore sulla Luna, con la Terra sospesa enorme nel cielo, uno spettacolo splendido. Poi passa al lato pratico. Le macchie scure della Luna erano state localizzate con tale cura che le loro posizioni si conoscevano bene quanto quelle di molti luoghi famosi del nostro globo.\n\nVista dalla Terra, la Luna oscilla leggermente, quindi all’occhio la linea non è perfettamente ferma, e chi disegna le mappe deve tenerne conto. La longitudine lunare si conta ancora dal centro della faccia rivolta verso di noi, ora con l’aiuto delle sonde spaziali.",
+   "bridgePrompt": "Quali punti di riferimento uso per spiegare a che punto sono nella vita?",
+   "question": "Perché la Luna ha una linea di partenza naturale per le mappe?",
+   "options": [
+    "I suoi poli si vedono sempre chiaramente dalla Terra",
+    "Le sue macchie sono disposte lungo un’unica linea retta",
+    "Rivolge sempre la stessa faccia verso la Terra"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-019": {
+   "headline": "Un giorno potrebbe avere dieci ore",
+   "insight": "Un giorno non ha ore naturali; sono le persone a decidere come suddividerlo. L’Inghilterra usava ventiquattro ore, mentre gli astronomi francesi usavano dieci ore di cento minuti ciascuna, perché con le decine è più facile calcolare. Il giorno dura lo stesso comunque lo si divida. I numeri sull’orologio sono una convenzione.",
+   "takeaway": "Organizza un pomeriggio libero senza orari, usando solo i pasti, la luce del giorno e come ti senti, e vedi come va.",
+   "sourceQuote": "In Inghilterra è diviso in ventiquattro ore, che si contano per dodici e dodici; ma in Francia gli astronomi, adottando la divisione decimale, dividono il giorno in dieci ore, l’ora in cento minuti e il minuto in cento secondi, per la facilità di calcolo e in conformità con il loro sistema di pesi e misure.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulle divisioni del giorno (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville ha appena spiegato come si misura il giorno. Gli astronomi del suo tempo, dice, lo facevano cominciare a mezzogiorno, mentre tutti gli altri cominciavano a mezzanotte. Poi arriva al modo in cui è diviso. I francesi avevano introdotto il metro e altre misure decimali all’epoca della loro Rivoluzione, e il tempo decimale faceva parte dello stesso progetto.\n\nUn’ora decimale era molto più lunga di una normale, quasi due ore e mezza delle nostre. Lavorare con decine e centinaia rendeva semplici i conti, perché non c’era bisogno di trasformare i minuti in ore a gruppi di sessanta. L’autrice aggiunge subito che il sistema non si usava nella vita comune e che nessun altro paese l’aveva adottato.\n\nIl metro si è diffuso in tutto il mondo e il giorno di dieci ore no. La gente era profondamente abituata ai suoi orologi, e la vecchia divisione funzionava abbastanza bene. L’idea sopravvive ancora nella scienza, dove gli astronomi scrivono spesso un’ora del giorno come frazione decimale.",
+   "bridgePrompt": "Quali mie abitudini quotidiane sono solo una convenzione che si potrebbe cambiare?",
+   "question": "Perché gli astronomi francesi dividevano il giorno in dieci ore?",
+   "options": [
+    "Rendeva un po’ più corta ogni giornata di lavoro",
+    "Rendeva i loro calcoli più facili da eseguire",
+    "Corrispondeva al modo in cui il Sole attraversa il cielo"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-020": {
+   "headline": "Gli anni bisestili correggono un resto",
+   "insight": "Un anno non contiene un numero intero di giorni. L’avanzo è vicino a un quarto di giorno, quindi aggiungere un giorno ogni quattro anni sistema quasi del tutto il calendario. Siccome l’avanzo è un po’ meno di un quarto, resta un piccolo errore, e con i secoli va corretto anche quello.",
+   "takeaway": "Cerca il tuo compleanno nel calendario del prossimo anno e guarda di quanto si è spostato il giorno della settimana.",
+   "sourceQuote": "Poiché la frazione è quasi la quarta parte di un giorno, quattro anni sono quasi uguali a quattro rivoluzioni del sole, sicché l’aggiunta di un giorno soprannumerario ogni quarto anno compensa quasi la differenza; ma col passare del tempo sarà necessaria un’ulteriore correzione, perché la frazione è minore della quarta parte di un giorno.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sul calendario (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville spiega che, se il giro della Terra durasse esattamente 365 giorni, ogni anno comincerebbe nello stesso punto del viaggio e non ci sarebbe niente da correggere. Ma il giorno e l’anno sono moti separati, e nessuno dei due sta nell’altro un numero esatto di volte. Qualsiasi calendario fatto di giorni interi prima o poi deve scivolare.\n\nIl giorno bisestile ogni quattro anni risale a Giulio Cesare. Nel Cinquecento il piccolo errore era arrivato a circa dieci giorni, e per correggerlo fu introdotto il calendario gregoriano. Questo salta il giorno bisestile nella maggior parte degli anni che finiscono con due zeri, ma lo mantiene quando l’anno è divisibile per 400. Ecco perché il 2000 è stato bisestile e il 1900 no.\n\nAnche questa regola è solo molto vicina al vero, e resta una minuscola differenza. Ci vorranno migliaia di anni perché arrivi a un giorno. Il punto di Somerville vale per ogni versione: il calendario è un compromesso pratico con il cielo.",
+   "bridgePrompt": "Quali piccoli errori ripetuti nella mia vita si accumulano se non li correggo mai?",
+   "question": "Perché un giorno in più ogni quattro anni non è una soluzione perfetta?",
+   "options": [
+    "L’avanzo è un po’ meno di un quarto di giorno",
+    "La parte di anno che avanza cambia a caso",
+    "L’avanzo è un po’ più di un quarto di giorno"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-021": {
+   "headline": "Le stagioni hanno durate diverse",
+   "insight": "Le quattro stagioni non durano tutte uguali. Il percorso della Terra è un cerchio un po’ allungato, e il pianeta si muove più in fretta in certi tratti che in altri, così alcune stagioni passano più velocemente. Anche questo equilibrio sta cambiando, ma così piano che nessuno potrebbe accorgersene nell’arco di una vita.",
+   "takeaway": "Conta sul calendario i giorni dal primo di primavera al primo d’estate, poi fai lo stesso con l’autunno.",
+   "sourceQuote": "Se l’orbita della terra fosse circolare, le stagioni sarebbero uguali; le loro differenze nascono dall’eccentricità dell’orbita terrestre, per piccola che sia; ma i cambiamenti sono così graduali da essere impercettibili nel breve spazio della vita umana.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla durata delle stagioni (1832; Project Gutenberg #67386)",
+   "deepDive": "Gli astronomi segnano le stagioni con gli equinozi e i solstizi, i punti di svolta del percorso annuale del Sole. Su un’orbita perfettamente circolare questi quattro intervalli sarebbero uguali. La Terra è un po’ più vicina al Sole all’inizio di gennaio e allora si muove più in fretta, il che rende breve l’inverno boreale.\n\nSomerville fornisce delle cifre. Nel suo secolo primavera ed estate insieme erano circa sette giorni più lunghe di autunno e inverno. Calcola anche che le due metà sarebbero state uguali intorno all’anno 6485, perché l’ovale dell’orbita ruota lentamente rispetto alle stagioni. Poi arriva la pacata osservazione che la vita umana è troppo breve per vederne qualcosa.\n\nQui è facile confondere due cose. Questo brano riguarda quanto durano le stagioni. Non riguarda perché siano calde o fredde, cosa che dipende dall’inclinazione dell’asse terrestre. Inoltre descrive la metà settentrionale del mondo, dove lei viveva; a sud i nomi delle stagioni sono invertiti.",
+   "bridgePrompt": "Che cosa do per uguale solo perché non ho mai contato?",
+   "question": "Che cosa rende le stagioni diverse per durata?",
+   "options": [
+    "Il tempo atmosferico, che ogni anno ne frena alcune",
+    "La lunghezza dei giorni, che cresce andando verso l’estate",
+    "La forma dell’orbita terrestre, non proprio circolare"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-022": {
+   "headline": "Il cielo antico aiuta a datare documenti",
+   "insight": "Il cielo ha un suo calendario, e lo si può far scorrere all’indietro. Gli astronomi possono calcolare dove si trovavano il Sole, la Luna e i pianeti in tempi antichi e confrontarlo con ciò che dice un vecchio documento. Se i due concordano, la data del documento ne esce rafforzata. Se no, viene alla luce un errore.",
+   "takeaway": "Data una vecchia foto di famiglia dagli indizi che contiene, come un’auto, un cappotto o un calendario.",
+   "sourceQuote": "L’antico stato dei cieli si può ora calcolare con grande accuratezza; e confrontando i risultati del calcolo con le antiche osservazioni, il periodo esatto in cui furono fatte può essere verificato se è vero, o, se è falso, se ne può scoprire l’errore.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulla cronologia astronomica (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville presenta questa come la parte dell’astronomia che interessa di più alla gente. Cita Laplace a proposito di intere nazioni scomparse, che hanno lasciato rovine e pochi racconti incerti, mentre le loro osservazioni del cielo ci dicono ancora quando vissero. I moti che seguono leggi fisse si possono ricostruire all’indietro come in avanti.\n\nL’aveva visto fare. Un papiro egizio, trovato nella cassa di una mummia e studiato dallo studioso Thomas Young, risultò essere un oroscopo. La sua età fu calcolata dalle posizioni dei corpi celesti che vi erano scritte. Il metodo funziona che si creda o no agli oroscopi. Gli serve solo una descrizione veritiera del cielo.\n\nLa verifica vale nei due sensi, aggiunge, perché un buon documento antico mette alla prova anche le tabelle moderne. Occorre un po’ di cautela. Una descrizione vaga può adattarsi a più date, e alcuni esempi del suo saggio, come la grande antichità attribuita a uno zodiaco egizio, sono poi stati corretti.",
+   "bridgePrompt": "Quale indizio in una vecchia lettera o foto potrebbe dirmi quando è stata fatta?",
+   "question": "In che modo calcolare il cielo antico può aiutare con i vecchi documenti?",
+   "options": [
+    "Può sostituirli quando i vecchi documenti sono andati persi",
+    "Può confermarne la data o mostrare che è sbagliata",
+    "Può provare che gli antichi credevano nelle stelle"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-023": {
+   "headline": "Le maree nascono da attrazioni diseguali",
+   "insight": "Se la Luna attraesse allo stesso modo ogni parte della Terra, mare e terraferma si muoverebbero insieme e non ci sarebbero maree. Le maree nascono dalle differenze. La Luna attrae il lato vicino più del centro e il centro più del lato opposto, e l’acqua si sposta. Un’attrazione uguale lascia tutto al suo posto.",
+   "takeaway": "Fai scivolare piano un bicchiere pieno sul tavolo, poi fermalo di colpo e guarda che cosa fa l’acqua.",
+   "sourceQuote": "Se la luna attraesse il centro di gravità della terra e tutte le sue particelle con forze uguali e parallele, l’intero sistema della terra e delle acque che la ricoprono cederebbe a queste forze con un moto comune, e l’equilibrio dei mari resterebbe indisturbato.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulle forze che generano le maree (1832; Project Gutenberg #67386)",
+   "deepDive": "Molti direbbero che la Luna causa le maree attirando l’acqua. Somerville mostra perché quella risposta è incompleta. Immagina un’attrazione identica per forza e direzione dappertutto. L’intera Terra, con i suoi oceani, le cederebbe come un corpo solo, e la superficie del mare resterebbe in piano. Solo la disuguaglianza di intensità e direzione delle forze, dice subito dopo, turba l’equilibrio.\n\nCosì si apre la sua trattazione delle maree, che definisce di gran lunga il problema più difficile e meno soddisfacente dell’astronomia. Anche il Sole solleva maree. È molto più pesante della Luna, ma così distante che la sua attrazione varia meno da un lato all’altro della Terra, e il suo effetto è minore.\n\nLa spiegazione è ancora quella accettata. Dà la causa delle maree ma non il loro orario su una determinata spiaggia. Per quello servono anche la forma della costa e la profondità del mare, di cui si occupa più avanti.",
+   "bridgePrompt": "Quando trattare tutti allo stesso modo mantiene la calma, e quando no?",
+   "question": "Che cosa succederebbe se la Luna attraesse ugualmente tutte le parti della Terra?",
+   "options": [
+    "I mari si alzerebbero dappertutto alla stessa altezza",
+    "I mari verrebbero trascinati via dalla Terra solida",
+    "I mari si muoverebbero con la Terra restando calmi"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-024": {
+   "headline": "Le coste rimodellano le maree",
+   "insight": "Se calcoli le maree per un globo liscio interamente coperto d’acqua, i risultati sono sbagliati. Il mare vero ha rive, bassi fondali, bacini profondi e correnti, e ognuno di questi cambia il modo in cui l’acqua si muove. Una legge generale dà la causa, ma è il luogo a decidere che cosa succede lì davvero.",
+   "takeaway": "Chiedi a un vicino che fa giardinaggio che cosa cresce bene nella tua via, quello che la bustina dei semi non ti direbbe mai.",
+   "sourceQuote": "I moti periodici delle acque dell’oceano, nell’ipotesi di un ellissoide di rivoluzione interamente coperto dal mare, sono ben lontani dall’accordarsi con l’osservazione; ciò deriva dalle grandissime irregolarità nella superficie della terra, che è solo in parte coperta dal mare, dalla varietà delle profondità dell’oceano, dal modo in cui esso è distribuito sulla terra, dalla posizione e dall’inclinazione delle rive, dalle correnti, dalla resistenza che le acque incontrano, tutte cause che è impossibile valutare, ma che modificano le oscillazioni della grande massa dell’oceano.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sulle maree oceaniche (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville ha spiegato come la Luna e il Sole disturbano il mare. La teoria semplice immagina un oceano di profondità uniforme su tutta la Terra. L’autrice ammette apertamente che i suoi risultati sono “ben lontani dall’accordarsi con l’osservazione”. Poi elenca ciò che la teoria lascia fuori: terre in mezzo, profondità diseguali, rive in pendenza, correnti e attrito.\n\nDefinisce queste cause impossibili da valutare. Era una dichiarazione onesta del punto in cui si trovava la scienza. Marinai e capitani di porto si affidavano a lunghe registrazioni delle alte e basse maree nel proprio porto, perché nessuna teoria poteva dire loro ciò che serviva.\n\nQuesto è cambiato. Oggi le maree si prevedono molto bene combinando l’attrazione della Luna e del Sole con le misure di ogni porto e con modelli al computer del fondo oceanico. Le differenze locali che lei descrive sono grandi come sempre. In alcune baie strette l’acqua sale di oltre quaranta piedi, mentre in certe zone del Mediterraneo quasi non si muove.",
+   "bridgePrompt": "Che cosa trascurano i consigli generali riguardo al posto in cui vivo?",
+   "question": "Perché la teoria semplice delle maree non corrispondeva al mare vero?",
+   "options": [
+    "Ignorava coste, profondità diseguali, correnti e attrito",
+    "Dava troppa forza alla Luna e troppo poca al Sole",
+    "Si basava su vecchi registri tenuti male dai marinai"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-025": {
+   "headline": "Anche altri soli potrebbero avere pianeti",
+   "insight": "Le stelle sono così lontane che non potremmo vederle se non producessero luce propria, quindi è ragionevole chiamarle soli. Se sono soli, sostiene Somerville, probabilmente hanno pianeti che girano loro intorno, come il nostro. L’autrice passa da ciò che può vedere a ciò che è probabile, un passo alla volta.",
+   "takeaway": "Stasera trova una stella luminosa e racconta a qualcuno di casa che tipo di pianeta ti piacerebbe che avesse.",
+   "sourceQuote": "Così numerosi sono gli oggetti che si offrono alla nostra vista nei cieli, che non possiamo immaginare una parte dello spazio dove qualche luce non colpisca l’occhio: ma poiché le stelle fisse non sarebbero visibili a simili distanze se non brillassero di luce propria, è ragionevole inferire che siano soli; e se è così, sono con ogni probabilità accompagnate da sistemi di corpi opachi, che ruotano attorno a esse come i pianeti attorno al nostro.",
+   "sourceCitation": "Preliminary Dissertation on the Mechanisms of the Heavens, trattazione sui possibili sistemi planetari intorno alle stelle (1832; Project Gutenberg #67386)",
+   "deepDive": "L’argomento ha due passaggi. Il primo è solido: un corpo che si limitasse a riflettere la luce sarebbe invisibile a una distanza simile, quindi le stelle devono brillare da sé. Il secondo è una somiglianza. Il nostro Sole ha corpi oscuri che gli girano intorno, quindi probabilmente li hanno anche gli altri soli. Somerville li chiama corpi opachi perché, come la Terra, non emettono luce propria.\n\nIl brano arriva verso la fine del saggio, dopo gli ammassi stellari e le nubi luminose del cielo. Già nella frase successiva concede che non c’è “nessuna prova” che pianeti del genere esistano. Offre una probabilità e la presenta come tale.\n\nPer oltre un secolo e mezzo nessuno poté controllare. I primi pianeti intorno ad altre stelle furono confermati negli anni Novanta del Novecento, e oggi se ne conoscono migliaia, quindi i pianeti risultano comuni. Lei ci arrivò con un buon paragone, anche se paragoni di questo genere possono anche trarre in inganno. Molti dei sistemi trovati finora sembrano assai diversi dal nostro.",
+   "bridgePrompt": "Come distinguo una buona ipotesi da un fatto provato?",
+   "question": "Quanto è sicura Somerville che le altre stelle abbiano pianeti?",
+   "options": [
+    "Lo ritiene certo perché erano già stati visti",
+    "Lo ritiene dubbio perché le stelle sono troppo lontane",
+    "Lo ritiene molto probabile perché le stelle sono soli"
+   ]
+  }
+ }
+}
