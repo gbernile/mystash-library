@@ -3,7 +3,7 @@
  "book": "principles-political-oeconomy",
  "title": "Investigación sobre los principios de la economía política",
  "author": "James Steuart",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "principles-political-oeconomy-001": {
    "headline": "Muchos desacuerdos son solo por las palabras",
@@ -13,7 +13,7 @@
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 1, Prefacio (1767; Project Gutenberg #60411)",
    "deepDive": "Steuart da un ejemplo en su prefacio. Una persona dice que el lujo arruina a un Estado, y otra dice que es la fuente del bienestar de una nación. La primera quizá piensa en la moral y en el comercio exterior perdido. La segunda quizá piensa en la gente que se gana la vida haciendo cosas finas. Si cada una hubiera mirado lo que la otra tenía en mente, las dos habrían hablado de forma menos tajante.\n\nÉl usa esto para explicar sus propios modales como escritor. Dice que ha evitado condenar a los autores que comenta, y a lo largo del libro se detiene a definir palabras como demanda, dinero y crédito antes de construir sobre ellas.\n\nSu esperanza de que la mayoría de las disputas políticas terminarían pronto si se entendieran los términos es generosa. La gente también difiere en sus intereses y valores, y ninguna definición elimina eso. Aun así, revisar primero las palabras muestra qué parte de una pelea es real.",
    "bridgePrompt": "¿Cómo sé si de verdad no estamos de acuerdo o solo usamos las palabras de otra forma?",
-   "question": "¿Por qué la gente suele parecer más en desacuerdo de lo que está?",
+   "question": "¿Por qué la gente a menudo parece estar más en desacuerdo de lo que está?",
    "options": [
     "Se ocultan unos a otros sus verdaderas opiniones",
     "Les cuesta poner en palabras sus ideas exactas",
@@ -36,22 +36,22 @@
    ]
   },
   "principles-political-oeconomy-003": {
-   "headline": "Los locales olvidan explicar las reglas obvias",
+   "headline": "La gente del lugar olvida explicar reglas obvias",
    "insight": "Las costumbres que más desconciertan a quien acaba de llegar son las que nadie menciona. Quienes crecieron con ellas dan por hecho que todo el mundo las conoce, así que nunca se les ocurre decir nada. Una persona extranjera puede aprender las leyes y el idioma y aun así tropezar con cosas pequeñas. Los buenos anfitriones tienen que fijarse en lo que ellos mismos dan por sentado.",
-   "takeaway": "Cuéntale a un nuevo vecino o compañero de trabajo una pequeña costumbre local que nadie escribe nunca.",
+   "takeaway": "Cuéntale a un nuevo vecino o compañero de trabajo una pequeña costumbre local que nadie pone nunca por escrito.",
    "sourceQuote": "Todos en el país suponen que ciertas circunstancias relativas a las costumbres son tan bien conocidas, y tan generalmente seguidas y observadas, que rara vez se le ocurre a alguien informar de ellas a un extranjero.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 1, libro I, capítulo II: Del espíritu de un pueblo (1767; Project Gutenberg #60411)",
-   "deepDive": "Al principio del libro I, Steuart pregunta cómo se puede llegar a conocer a un pueblo. Nombra tres cosas que hay que observar: la moral, el gobierno y las costumbres. La primera se puede aprender de lo que se enseña, y la segunda, de la historia y de las conversaciones con funcionarios. Las costumbres están a la vista de cualquiera y, sin embargo, dice que son con mucho lo más difícil de aprender.\n\nHablaba por experiencia. En el prefacio menciona la vida errante que había llevado, y en sus notas señala Francia, Alemania y España. Añade que la gente suele perder el acento extranjero antes que la rareza de sus modales.\n\nSu lección práctica era para los gobernantes, que deberían conocer los hábitos de un pueblo antes de cambiar sus leyes. Sus retratos de naciones enteras son muy generales, como era común en su siglo, y cualquier país tiene muchas formas distintas de vivir. La observación sobre las reglas no dichas vale tanto para una familia, una oficina o una calle como para un país.",
+   "deepDive": "Al principio del libro I, Steuart se pregunta cómo se puede llegar a conocer a un pueblo. Nombra tres cosas que hay que observar: la moral, el gobierno y las costumbres. La primera se puede aprender de lo que se enseña, y la segunda, de la historia y de las conversaciones con funcionarios. Las costumbres están a la vista de cualquiera y, sin embargo, dice que son con mucho lo más difícil de aprender.\n\nHablaba por experiencia. En el prefacio menciona la vida errante que había llevado, y en sus notas se remite a Francia, Alemania y España. Añade que la gente suele perder el acento extranjero antes que la rareza de sus modales.\n\nSu lección práctica era para los gobernantes, que deberían conocer los hábitos de un pueblo antes de cambiar sus leyes. Sus retratos de naciones enteras son muy generales, como era común en su siglo, y cualquier país tiene muchas formas distintas de vivir. La observación sobre las reglas no dichas vale tanto para una familia, una oficina o una calle como para un país.",
    "bridgePrompt": "¿Cómo puedo ayudar a alguien nuevo a sentirse en casa donde vivo?",
    "question": "¿Por qué los extranjeros oyen tan poco sobre las costumbres de un país?",
    "options": [
     "La gente de allí se avergüenza de sus propios hábitos",
-    "La gente de allí cree que a los de fuera no les importan",
+    "La gente de allí cree que a los de fuera no les importarían",
     "La gente de allí supone que todo el mundo las conoce"
    ]
   },
   "principles-political-oeconomy-004": {
-   "headline": "Las máquinas exigen abrir un nuevo cauce",
+   "headline": "Máquinas nuevas, nuevo cauce para los trabajadores",
    "insight": "Una presa es útil, pero el agua que detiene tiene que ir a alguna parte. Steuart ve las máquinas del mismo modo. Ayudan a todo el público, y también dejan a algunas personas de repente sin trabajo. Como todos comparten la ganancia, le da al Estado la tarea de abrir nuevos caminos para quienes han visto desaparecer su antiguo trabajo.",
    "takeaway": "Despeja primero un estante para las cosas viejas antes de llevar un aparato nuevo a tu cocina.",
    "sourceQuote": "Las máquinas detienen el río; es asunto del Estado abrir el nuevo cauce, así como es el público quien ha de recoger el beneficio de la compuerta",
@@ -101,7 +101,7 @@
    "takeaway": "Compra algunas cosas para un vecino ocupado la próxima vez que vayas a la tienda.",
    "sourceQuote": "En lugar de que un fabricante de alfileres cambie sus alfileres con cincuenta personas distintas, cuyo trabajo necesita, se los vende todos al comerciante por dinero o a crédito; y, según se presenta la ocasión, compra todo lo que le hace falta, ya sea directamente a quienes lo proveen, o a otros comerciantes que tratan con los fabricantes de la misma manera en que su comerciante trató con él.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 1, libro II, capítulo III: De los primeros principios del trueque, y cómo este se convierte en comercio (1767; Project Gutenberg #60411)",
-   "deepDive": "Steuart construye el comercio paso a paso. Primero viene el trueque, en el que dos personas intercambian. Luego llega el dinero, porque hacer coincidir lo que quiere uno con lo que quiere otro se vuelve complicado. Por último llega el comerciante, que se sitúa entre quien fabrica y quien compra. Para el comprador, es como todos los fabricantes juntos, y para los fabricantes, como todos los compradores.\n\nDice que el comercio es la abreviación de un largo proceso, que los comerciantes ponen en marcha para ganar dinero y que se mantiene porque es útil para todos. También transporta noticias. Las ventas lentas o rápidas les dicen a los fabricantes si hay demasiada gente, o muy poca, en su rubro.\n\nLa fabricación de alfileres se hizo famosa nueve años después, cuando Adam Smith la usó en La riqueza de las naciones para mostrar cómo dividir una tarea aumenta la producción. El fabricante de alfileres de Steuart sirve para decir otra cosa, sobre la venta. Él admite que el servicio eleva el precio, y la gente todavía pregunta cuánto de eso debería quedarse un intermediario.",
+   "deepDive": "Steuart construye el comercio paso a paso. Primero viene el trueque, en el que dos personas intercambian. Luego llega el dinero, porque hacer coincidir lo que quiere uno con lo que quiere otro se vuelve complicado. Por último llega el comerciante, que se sitúa entre quien fabrica y quien compra. Para el comprador, es como todos los fabricantes juntos, y para los fabricantes, como todos los compradores.\n\nDice que el comercio es la abreviación de un largo proceso, que los comerciantes ponen en marcha para ganar dinero y que se mantiene porque es útil para todos. También lleva noticias. Las ventas lentas o rápidas les dicen a los fabricantes si hay demasiada gente, o muy poca, en su ramo.\n\nLa fabricación de alfileres se hizo famosa nueve años después, cuando Adam Smith la usó en La riqueza de las naciones para mostrar cómo dividir una tarea aumenta la producción. El fabricante de alfileres de Steuart sirve para decir otra cosa, sobre la venta. Él admite que el servicio eleva el precio, y la gente todavía pregunta cuánto de eso debería quedarse un intermediario.",
    "bridgePrompt": "¿Qué hacen las tiendas por mí que casi nunca noto?",
    "question": "¿Qué le ahorra el comerciante al fabricante de alfileres?",
    "options": [
@@ -122,13 +122,13 @@
    "options": [
     "Los mantiene en alza a medida que llegan más compradores",
     "Los mantiene tan bajos que los vendedores no ganan nada",
-    "Impide que suban o bajen demasiado"
+    "Evita que lleguen a ser demasiado altos o demasiado bajos"
    ]
   },
   "principles-political-oeconomy-009": {
    "headline": "El comienzo es la parte más cara",
    "insight": "Todo proyecto nuevo empieza con errores y pérdidas. Es lo normal, y dice poco sobre cómo irán las cosas más adelante. El peligro está en el desánimo, porque más gente se rinde ante un comienzo difícil que en cualquier otro momento. Saber que los problemas del principio son normales ayuda a seguir adelante a pesar de ellos.",
-   "takeaway": "Hornea un pan que nunca hayas probado a hacer, y planea un segundo intento antes de probar el primero.",
+   "takeaway": "Hornea un pan que nunca hayas hecho, y planea un segundo intento antes de probar el primero.",
    "sourceQuote": "en todas las empresas nuevas hay mala gestión y pérdidas considerables; y nada desalienta más a los hombres de emprender cosas nuevas que los comienzos difíciles.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 1, libro II, capítulo XII: De la competencia entre naciones (1767; Project Gutenberg #60411)",
    "deepDive": "La observación aparece en un capítulo sobre la rivalidad entre naciones comerciantes. Steuart pregunta por qué es tan difícil alcanzar a un productor ya establecido. La práctica ha hecho rápidos a sus trabajadores, y el trabajo rápido es barato. Un país que empieza debe pasar primero por una dolorosa etapa de desperdicio y errores, e incluso una pequeña baja en los precios del productor antiguo puede acabar con los recién llegados.\n\nPor eso creía que las industrias jóvenes necesitan protección al principio, una idea que retoma en otra parte del libro. Los economistas la discuten desde entonces. Los críticos responden que las empresas protegidas pueden seguir siendo débiles y que los compradores pagan la cuenta.\n\nLa frase también vale a menor escala, para un primer huerto o un instrumento nuevo. No promete que todo comienzo difícil lleve a algo bueno. Algunos proyectos merecen abandonarse, y las pérdidas iniciales por sí solas no te dicen cuáles.",
@@ -143,8 +143,8 @@
   "principles-political-oeconomy-010": {
    "headline": "Las comodidades extra pronto parecen necesidades",
    "insight": "Es fácil acostumbrarse a subir y difícil bajar. Después de un tiempo con un poco más, lo extra deja de sentirse extra, y la gente se esfuerza por conservarlo. Steuart lo toma como parte de la naturaleza humana. Lo que llamamos necesario depende de la comida y el techo, y también de aquello a lo que nos hemos acostumbrado.",
-   "takeaway": "Prescinde de un pequeño gusto diario, como el café comprado, durante tres días y fíjate en qué echas de menos.",
-   "sourceQuote": "Un hombre se somete con dificultad a descender de un modo de vida más alto a uno más bajo; y cuando una circunstancia accidental lo ha elevado por un tiempo por encima del nivel de aquel rango en que su nacimiento o su educación lo habían colocado, su ambición lo mueve a sostenerse en su elevación.",
+   "takeaway": "Prescinde de un pequeño gusto diario, como el café comprado, durante tres días y fíjate en qué extrañas.",
+   "sourceQuote": "Un hombre se somete con dificultad a descender de un modo de vida más alto a uno más bajo; y cuando una circunstancia accidental lo ha elevado por un tiempo por encima del nivel de aquel rango en que su nacimiento o su educación lo habían colocado, su ambición lo mueve a mantenerse en su elevación.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 1, libro II, capítulo XXI: De lo necesario físico y lo necesario político (1767; Project Gutenberg #60411)",
    "deepDive": "Steuart divide las necesidades en dos clases. Lo necesario físico es comida, ropa y techo suficientes para mantenerse bien. Lo necesario político es lo que una persona precisa para conservar su lugar entre los demás, y está hecho de cosas sin las que el cuerpo podría pasar. El hábito y la educación convierten esas cosas en necesidades.\n\nNota algo curioso: la gente es capaz de comer menos de lo que necesita con tal de guardar las apariencias. No se burla de ella por eso. Los deseos de la mente, dice, pueden ser tan fuertes como el hambre, y por eso nadie puede decir exactamente cuánto requiere un ser humano.\n\nDa por sentados los rangos sociales de su siglo y habla de personas que vuelven a caer al lugar que les corresponde, algo que muchos lectores de hoy rechazarían. Su pregunta sobre qué cuenta como suficiente sigue viva en los debates sobre la pobreza, donde la respuesta habitual también depende de la sociedad que nos rodea.",
    "bridgePrompt": "¿Cuánto necesito en realidad para vivir bien?",
@@ -167,13 +167,13 @@
    "options": [
     "Su valor crece cuanto más se aleja de su lugar de origen",
     "Su valor está más seguro mientras descansa en un bolsillo",
-    "Su utilidad depende de cuánto pasa de unas personas a otras"
+    "Su utilidad depende de cuántas veces cambia de manos"
    ]
   },
   "principles-political-oeconomy-012": {
    "headline": "Lo que nadie vende no tiene precio",
-   "insight": "Pregúntale a un granjero que bebe su propia leche cuánto cuesta un litro, y no sabrá qué responder. El precio nace de la venta, y solo se fija cuando la gente compra y vende a menudo. Muchas cosas útiles nunca van al mercado, así que no llevan ningún número. Eso no dice nada sobre cuánto importan en el hogar.",
-   "takeaway": "Agradece a alguien en casa una tarea sin paga, como cocinar o remendar, que ninguna factura muestra jamás.",
+   "insight": "Pregúntale a un granjero que bebe su propia leche cuánto cuesta un cuarto de galón, y no sabrá qué responder. El precio nace de la venta, y solo se fija cuando la gente compra y vende a menudo. Muchas cosas útiles nunca van al mercado, así que no llevan ningún número. Eso no dice nada sobre cuánto importan en el hogar.",
+   "takeaway": "Agradécele a alguien en casa una tarea sin paga, como cocinar o remendar, que ninguna factura muestra jamás.",
    "sourceQuote": "¿Qué respuesta le habría dado un montañés de Escocia, hace cincuenta años, a quien le hubiera preguntado por cuánto vendía un cuarto de galón de su leche, una docena de sus huevos o una carga de su turba? En muchas provincias, ajenas al comercio y a la industria, hay muchas cosas que no tienen un precio determinado, porque rara vez o nunca se venden.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 1, libro II, capítulo XXVIII: La circulación considerada en relación con el alza y la baja del precio de los víveres y las manufacturas (1767; Project Gutenberg #60411)",
    "deepDive": "Steuart era escocés, y toma su ejemplo de cerca de casa. En las Tierras Altas de una generación anterior, las familias vivían de sus propias vacas, gallinas y turba. Él busca qué es lo que fija el precio de los alimentos, y empieza por un lugar donde la comida no tenía precio alguno.\n\nApunta contra una teoría popular. Montesquieu y Hume habían vinculado los precios con la cantidad de dinero de un país. Steuart admiraba la idea y dice que la abandonó con pesar. Descubrió que los precios dependen ante todo de cuántas personas tienen que comprar su comida y de cuánto pueden ganar.\n\nEl vacío que notó sigue existiendo. Las cifras del ingreso nacional dejan fuera en gran medida la cocina, los cuidados y la jardinería que se hacen en casa. Los economistas han ideado formas de estimar su valor, y no se ponen de acuerdo sobre cuál es la mejor.",
@@ -187,11 +187,11 @@
   },
   "principles-political-oeconomy-013": {
    "headline": "Si los hechos discrepan, revisa tu razonamiento",
-   "insight": "Una conclusión puede verse perfecta en el papel y aun así chocar con lo que ocurre. En ese caso, es muy probable que algo se haya quedado fuera en el camino. Steuart toma ese choque como una noticia útil. Te manda a buscar la pieza que falta, e impide que un argumento prolijo pese más que la simple experiencia.",
+   "insight": "Una conclusión puede verse perfecta en el papel y aun así chocar con lo que ocurre. En ese caso, es muy probable que algo se haya quedado fuera en el camino. Steuart toma ese choque como una noticia útil. Te manda a buscar la pieza que falta, e impide que un argumento bien armado pese más que la simple experiencia.",
    "takeaway": "Calcula cuánto dura tu caminata habitual, mídela una vez y averigua qué dejó fuera tu cálculo.",
    "sourceQuote": "Por muy justa que parezca la conclusión, si, al compararla con la experiencia, aparece un desacuerdo, hay diez probabilidades contra una de que hayamos pasado por alto alguna circunstancia que debió haber entrado en la combinación.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 1, libro II, capítulo XXX: Cuestiones y observaciones diversas relativas al comercio y la industria (1767; Project Gutenberg #60411)",
-   "deepDive": "Cerca del final del libro II, Steuart abre un largo capítulo de cuestiones sueltas con un consejo sobre el método: avanza a pasos cortos y no pierdas de vista la experiencia. Luego se pone él mismo como ejemplo. En un capítulo anterior había afirmado con seguridad que cierta forma de recaudar impuestos era corta de miras. Más tarde descubrió que se había equivocado mucho, y dejó el error impreso a propósito.\n\nExplica cómo ocurrió. La afirmación era cierta para los casos que tenía en mente, y él la había estirado a todos los casos. Advierte a los lectores que esperen más deslices de este tipo en cada página, y recibe con gusto sus correcciones como la manera en que el conocimiento se vuelve sólido.\n\nLa experiencia también puede engañar. Un caso aislado puede ser raro, y la gente ve lo que espera ver. Un desajuste es una buena razón para mirar de nuevo los dos lados, el razonamiento y la observación.",
+   "deepDive": "Cerca del final del libro II, Steuart abre un largo capítulo de cuestiones sueltas con un consejo sobre el método: avanza a pasos cortos y no pierdas de vista la experiencia. Luego se pone él mismo como ejemplo. En un capítulo anterior había afirmado con seguridad que cierta forma de recaudar impuestos era corta de miras. Más tarde descubrió que se había equivocado mucho, y dejó el error impreso a propósito.\n\nExplica cómo ocurrió. La afirmación era cierta para los casos que tenía en mente, y él la había extendido a todos los casos. Advierte a los lectores que esperen más deslices de este tipo en cada página, y recibe con gusto sus correcciones como la manera en que el conocimiento se vuelve sólido.\n\nLa experiencia también puede engañar. Un caso aislado puede ser raro, y la gente ve lo que espera ver. Un desajuste es una buena razón para mirar de nuevo los dos lados, el razonamiento y la observación.",
    "bridgePrompt": "¿Cómo puedo notar que mi propia teoría está equivocada?",
    "question": "¿Qué suele significar un choque con la experiencia?",
    "options": [
@@ -203,10 +203,10 @@
   "principles-political-oeconomy-014": {
    "headline": "Cada época cree que antes todo era sencillo",
    "insight": "Cada generación mira atrás y ve una vida más simple y más pura. Steuart señala que la gente de aquel tiempo miraba hacia atrás exactamente igual. Supone que su propio siglo, tan agitado, algún día les parecerá noble y sencillo a otros. La sencillez se mide desde donde estamos, así que sigue retrocediendo a medida que avanzamos.",
-   "takeaway": "Pregúntale a un familiar mayor qué cosas criticaba la gente por demasiado modernas cuando él o ella era joven.",
+   "takeaway": "Pregúntale a un familiar mayor qué cosas criticaba la gente por demasiado modernas en su juventud.",
    "sourceQuote": "Nuestros padres consideraban sencillas las costumbres de sus antepasados, estos a su vez admiraban la sencillez de los patriarcas; y quizá llegue el tiempo en que las costumbres del siglo dieciocho puedan llamarse la noble sencillez de los antiguos.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 1, libro II, capítulo XXX: Cuestiones y observaciones diversas relativas al comercio y la industria (1767; Project Gutenberg #60411)",
-   "deepDive": "La frase aparece en una discusión sobre el lujo. Algunos escritores querían volver a una vida austera y a las obras públicas útiles, como en los primeros tiempos de Roma. Steuart pregunta qué significaría una sencillez perfecta. Todos tendrían que vivir de su propio trabajo y no intercambiar nada, y entonces la gente apenas dependería unos de otros.\n\nPor eso trata la sencillez como una cuestión de más o menos. Sugiere una regla práctica: los bienes superfluos son bienvenidos mientras sirvan más para mantener a los pobres que para corromper a los ricos.\n\nSu suposición se cumplió. Hoy la gente mira el siglo dieciocho, con sus velas y sus muebles hechos a mano, como una época más lenta. Parte de la nostalgia por el pasado tiene fundamento, ya que en el camino se pierden cosas reales. Pero en los buenos viejos tiempos también había hambre, trabajo duro y esclavitud, que la memoria suele dejar fuera.",
+   "deepDive": "La frase aparece en una discusión sobre el lujo. Algunos escritores querían volver a una vida austera y a las obras públicas útiles, como en los primeros tiempos de Roma. Steuart pregunta qué significaría una sencillez perfecta. Todos tendrían que vivir de su propio trabajo y no intercambiar nada, y entonces las personas apenas dependerían unas de otras.\n\nPor eso trata la sencillez como una cuestión de más o menos. Sugiere una regla práctica: los bienes superfluos son bienvenidos mientras sirvan más para mantener a los pobres que para corromper a los ricos.\n\nSu suposición se cumplió. Hoy la gente mira el siglo dieciocho, con sus velas y sus muebles hechos a mano, como una época más lenta. Parte de la nostalgia por el pasado tiene fundamento, ya que en el camino se pierden cosas reales. Pero en los buenos viejos tiempos también había hambre, trabajo duro y esclavitud, que la memoria suele dejar fuera.",
    "bridgePrompt": "¿De verdad la vida era más sencilla cuando mis abuelos eran jóvenes?",
    "question": "¿Qué espera Steuart de las generaciones posteriores?",
    "options": [
@@ -261,7 +261,7 @@
    ]
   },
   "principles-political-oeconomy-018": {
-   "headline": "La confianza basada en la opinión se esfuma",
+   "headline": "La confianza basada solo en la opinión se esfuma",
    "insight": "Cierta confianza se apoya en algo sólido, como una propiedad o un largo historial de pagos. Otra existe solo porque todos los demás parecen tenerla. Las dos se ven iguales mientras las cosas van bien. Cuando llega la duda, la segunda no tiene nada debajo y desaparece más rápido de lo que llegó.",
    "takeaway": "Compara una reseña entusiasta en internet con una segunda fuente antes de pedir lo que elogia.",
    "sourceQuote": "La causa de la confianza no ha tenido en sí más que opinión, y cuando este es el caso, el crédito no es sino una sombra; un vapor tenue, que puede disiparse con el más leve soplo de viento.",
@@ -309,7 +309,7 @@
    "headline": "La destreza multiplica un préstamo pequeño",
    "insight": "Un artesano con un poco de dinero prestado compra madera, lana o cuero y los convierte en algo que vale mucho más. El interés es diminuto al lado de esa ganancia. Lo que crea el valor son la destreza y el tiempo, y el préstamo solo los pone en marcha. Por eso una ayuda modesta, dada a una persona capaz, puede llegar muy lejos.",
    "takeaway": "Regálale a una amistad con talento una cosita que le haga falta, como hilo, pinceles o semillas.",
-   "sourceQuote": "¿No vemos todos los días que obreros ingeniosos, que obtienen crédito por sumas muy pequeñas, pronto son capaces, por medio de su propia industria, de producir un valor sorprendente en manufacturas, y no solo de subsistir, sino de aumentar en riquezas?",
+   "sourceQuote": "¿No vemos todos los días que obreros ingeniosos, que obtienen crédito por sumas muy pequeñas, pronto son capaces, por medio de su propia industria, de producir un valor sorprendente en manufacturas, y no solo de subsistir, sino de aumentar sus riquezas?",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 2, libro IV, parte I, capítulo VIII: ¿Es la tasa de interés el barómetro seguro del estado del comercio? (1767; Project Gutenberg #66710)",
    "deepDive": "Steuart responde a escritores que afirmaban que se puede leer el comercio de un país en su tasa de interés, como se lee el tiempo en un barómetro. A él la afirmación le parece demasiado simple. Un interés bajo ayuda, pero quien comercia depende también de los materiales, del pago puntual y, sobre todo, de la destreza.\n\nSu prueba es el pequeño obrero. Compara la materia prima con el artículo terminado, dice, y la diferencia muestra cuánto vale el trabajo de una persona. Añade que un obrero rápido en una ciudad cara puede vender más barato que rivales que viven con menos gasto en el campo.\n\nDos siglos después, la idea de préstamos muy pequeños para trabajadores por cuenta propia se extendió por el mundo como microcrédito. Estudios cuidadosos hallaron que ayudó mucho a algunos prestatarios, mientras que el efecto promedio fue modesto. La frase de Steuart describe a los que triunfan. La destreza todavía necesita clientes, buena salud y algo de suerte.",
    "bridgePrompt": "¿Qué pequeña ayuda haría llegar más lejos mis habilidades?",
@@ -326,7 +326,7 @@
    "takeaway": "Echa un papelito en un frasco por cada pago pequeño con tarjeta esta semana y cuéntalos el domingo.",
    "sourceQuote": "tienen una casa de moneda propia, que no requiere más que papel y tinta para crear millones. Pero si consideran los principios de la banca, verán que cada billete emitido por un valor consumido, en lugar de un valor recibido y conservado, no es ni más ni menos que un gasto parcial de su capital o de las ganancias del banco.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 2, libro IV, parte II, capítulo IV: De los bancos de circulación sobre hipoteca o crédito privado (1767; Project Gutenberg #66710)",
-   "deepDive": "En tiempos de Steuart, muchos bancos emitían sus propios billetes y prometían cambiarlos por monedas. Él había estudiado de cerca los bancos escoceses y quería aclarar un enigma común: ¿cómo puede un negocio que fabrica dinero quedarse sin dinero?\n\nResponde con un banquero honrado que empieza sin un chelín. Si cada billete se presta contra una propiedad sólida, todos los billetes podrían volver en un día y el banquero aún tendría las prendas para cubrirlos. El problema empieza cuando los billetes se usan para gastar. Añade que hasta un banco sano puede verse obligado a detenerse si demasiadas personas piden monedas a la vez.\n\nHoy la mayoría de los países dejan la impresión de billetes a un banco central, con otras reglas. Aun así, los bancos comunes crean depósitos cuando prestan, y la garantía contra la que prestan importa tanto como entonces.",
+   "deepDive": "En tiempos de Steuart, muchos bancos emitían sus propios billetes y prometían cambiarlos por monedas. Él había estudiado de cerca los bancos escoceses y quería aclarar un enigma común: ¿cómo puede un negocio que fabrica dinero quedarse sin dinero?\n\nResponde con un banquero honrado que empieza sin un chelín. Si cada billete se presta contra una propiedad sólida, todos los billetes podrían volver en un día y el banquero aún tendría las garantías para cubrirlos. El problema empieza cuando los billetes se usan para gastar. Añade que hasta un banco sano puede verse obligado a detenerse si demasiadas personas piden monedas a la vez.\n\nHoy la mayoría de los países dejan la impresión de billetes a un banco central, con otras reglas. Aun así, los bancos comunes crean depósitos cuando prestan, y la garantía contra la que prestan importa tanto como entonces.",
    "bridgePrompt": "¿Por qué un banco no puede simplemente fabricar todo el dinero que necesita?",
    "question": "¿Qué pasa cuando un banco imprime billetes para pagar sus propios gastos?",
    "options": [
@@ -366,7 +366,7 @@
    ]
   },
   "principles-political-oeconomy-025": {
-   "headline": "Las deudas que se cruzan se cancelan solas",
+   "headline": "Las deudas cruzadas pueden cancelarse sin efectivo",
    "insight": "A alguien en Londres le deben cien libras desde París, y otra persona en Londres le debe lo mismo a París. Mandar oro en ambos sentidos sería un desperdicio. Con un solo papel, los dos de Londres arreglan cuentas entre sí, y lo mismo hacen los dos de París. Las deudas desaparecen, y ninguna moneda cruza el mar.",
    "takeaway": "Intercambia favores con un vecino, como regar las plantas a cambio de pasear al perro, y queden a mano.",
    "sourceQuote": "Por la operación de la letra de cambio, el acreedor de Londres es pagado por el deudor de Londres, y el acreedor de París es pagado por el deudor de París; por consiguiente, las dos deudas quedan pagadas, y no se envía dinero de Londres a París, ni de París a Londres.",
@@ -384,9 +384,9 @@
    "headline": "Quien necesita el trato paga más",
    "insight": "En cualquier trato, quien llega pidiendo pisa un terreno más débil. La otra parte puede esperar, y esperar vale dinero. Steuart lo vio entre los comerciantes, que ocultaban cuánto les urgía pagar una deuda en el extranjero. La ventaja es de quien puede irse, así que conviene pedir temprano, antes de que la necesidad se vuelva urgente.",
    "takeaway": "Busca un abrigo de invierno o un paraguas en un día seco, cuando todavía puedes decir que no.",
-   "sourceQuote": "quien es el demandante en cualquier trato tiene constantemente la desventaja al tratar con aquel a quien demanda.",
+   "sourceQuote": "quien es el que pide en cualquier trato tiene constantemente la desventaja al tratar con aquel a quien le pide.",
    "sourceCitation": "Investigación sobre los principios de la economía política, volumen 2, libro IV, parte III, capítulo I: De los primeros principios del cambio (1767; Project Gutenberg #66710)",
-   "deepDive": "La escena es la bolsa de cambio, donde los comerciantes de Londres se reunían para comprar y vender letras pagaderas en París. Los corredores iban de uno a otro, averiguando qué lado tenía más ganas. Cuando Londres debía más que París, todos los que tenían un pago que hacer trataban de ocultarlo, por miedo a que subiera el precio.\n\nLos comerciantes que tenían letras para vender eran igual de reservados cuando la balanza se inclinaba al otro lado. Alguien apurado por tener efectivo aceptaba un poco menos del valor completo. Steuart lo cuenta sin culpar a nadie, como el simple funcionamiento de la demanda y la competencia que había descrito en el libro II.\n\nUna palabra como “constantemente” hace la regla más estricta que la vida. Donde compiten muchos vendedores, un comprador en apuros igual consigue un precio justo. Y entre amigos o socios que volverán a verse, ser franco sobre una necesidad suele traer más ayuda que ocultarla.",
+   "deepDive": "La escena es la bolsa de cambio, donde los comerciantes de Londres se reunían para comprar y vender letras pagaderas en París. Los corredores iban de uno a otro, averiguando qué lado tenía más interés. Cuando Londres debía más que París, todos los que tenían un pago que hacer trataban de ocultarlo, por miedo a que subiera el precio.\n\nLos comerciantes que tenían letras para vender eran igual de reservados cuando la balanza se inclinaba al otro lado. Alguien apurado por tener efectivo aceptaba un poco menos del valor completo. Steuart lo cuenta sin culpar a nadie, como el simple funcionamiento de la demanda y la competencia que había descrito en el libro II.\n\nUna palabra como “constantemente” hace la regla más estricta que la vida. Donde compiten muchos vendedores, un comprador en apuros consigue de todos modos un precio justo. Y entre amigos o socios que volverán a verse, ser franco sobre una necesidad suele traer más ayuda que ocultarla.",
    "bridgePrompt": "¿Cómo puedo negociar bien cuando de verdad necesito algo?",
    "question": "¿Quién está en la posición más débil en un trato?",
    "options": [
@@ -396,7 +396,7 @@
    ]
   },
   "principles-political-oeconomy-027": {
-   "headline": "Ningún interés solo debe dominar un país",
+   "headline": "Ningún interés debe dominar por sí solo un país",
    "insight": "Un país reúne muchos intereses, como la agricultura, el comercio, el trabajo y las finanzas. Cada uno merece apoyo, y cada uno presionará para conseguir más. Steuart advierte que cuando uno se vuelve demasiado fuerte, el bienestar de todos se tambalea. El remedio que ofrece tiene dos mitades: proteger cada interés y mantener cada interés dentro de límites.",
    "takeaway": "Deja que la persona más callada de la mesa elija la película o la comida este fin de semana.",
    "sourceQuote": "Cuando un interés cualquiera llega a ser demasiado predominante, la prosperidad del Estado descansa sobre una base precaria. Todo interés debe ser alentado, protegido y mantenido dentro de los debidos límites.",
@@ -411,7 +411,7 @@
    ]
   },
   "principles-political-oeconomy-028": {
-   "headline": "Los pagos pequeños y constantes duelen menos",
+   "headline": "Pagar poco a poco duele menos que de golpe",
    "insight": "La misma suma puede ser liviana o aplastante, según cuándo se pida. Cobrada poco a poco, casi no se nota. Exigida toda de golpe, encuentra a la gente con el dinero ya gastado y sin nada apartado. Steuart ve el apuro como una cuestión de momento, y pide pagos que lleguen gradualmente.",
    "takeaway": "Divide una limpieza grande en diez minutos al día esta semana, y ahórrate el sábado agotador.",
    "sourceQuote": "este, en lugar de pagarse gradualmente, como en un impuesto proporcional, se recauda al final del año, cuando no han hecho provisión alguna para él, y en consecuencia quedan en apuros.",
@@ -426,7 +426,7 @@
    ]
   },
   "principles-political-oeconomy-029": {
-   "headline": "Un impuesto oculto en el precio se olvida",
+   "headline": "Un impuesto oculto en el precio pronto se olvida",
    "insight": "Cóbrale a un hombre cada año un impuesto por su carruaje, y se quejará. Pon el mismo impuesto a las ruedas cuando se fabrican, y paga un poco más, refunfuña una vez y lo olvida. La cantidad no ha cambiado. Lo que cambió es que el costo se esconde en un precio, donde pronto parece normal.",
    "takeaway": "Mira hoy un recibo de tienda y busca la línea que muestra cuánto fue de impuesto.",
    "sourceQuote": "El precio subiría de inmediato; pero esta subida pronto se volvería familiar para el hombre que tiene el carruaje; y entonces este gasto adicional no le dolería más que si hubiera procedido de alguna moda de ruedas nueva y costosa",
