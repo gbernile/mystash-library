@@ -186,3 +186,6 @@ Use the established French forms consistently in titles, citations and body text
 | Histories — Herodotus | Histoires — Hérodote |
 | schoenus / parasang (Herodotus) | schène / parasange |
 | Lake Moeris / Borysthenes / Ister | lac Moéris / Borysthène / Istros |
+| Space, Time and Gravitation — Arthur Stanley Eddington | Espace, temps et gravitation — Arthur Stanley Eddington |
+| proper time / inertial frame / geodesic (Eddington) | temps propre / référentiel inertiel / géodésique |
+| momentum / four-vector (Eddington) | quantité de mouvement / quadrivecteur |
