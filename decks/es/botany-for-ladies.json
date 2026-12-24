@@ -3,7 +3,7 @@
  "book": "botany-for-ladies",
  "title": "Botany for Ladies",
  "author": "Jane Loudon",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "botany-for-ladies-001": {
    "headline": "Aprende una familia de plantas a la vez",
@@ -11,7 +11,7 @@
    "takeaway": "Elige un tipo de pájaro, de pan o de árbol y encuentra tres ejemplos distintos mientras haces tus mandados.",
    "sourceQuote": "Mi atención quedó mejor despertada y, aprendiendo un orden tras otro, pronto adquirí un conocimiento de la Botánica suficiente para todos los fines por los que deseaba aprenderla, sin recurrir a las palabras difíciles que tanto me habían alarmado al principio.",
    "sourceCitation": "Botany for Ladies, Prefacio (1842; Project Gutenberg #47039)",
-   "deepDive": "Loudon abre su libro con sus propios fracasos. De niña no lograba recordar las clases del sistema de Linneo y, ya casada, perdió toda esperanza ante los largos nombres del Sistema Natural, más nuevo. Entonces vio un macizo de Malope en los jardines de Chiswick y le dijeron, sin darle importancia, que era “alguna planta malvácea”.\n\nEsa respuesta le dio un hilo que seguir. Reconoció la forma de la malva, preguntó por un hibisco del invernadero y siguió hasta encontrar todas las plantas de la familia de las malvas que estaban en flor aquel día. El libro copia este recorrido: su primera parte describe con detalle unas pocas familias grandes.\n\nSu método se ajustaba a su objetivo, que era reconocer las plantas de jardín. Quien quiera dedicarse a la ciencia todavía tiene que aprender los términos técnicos, y la propia Loudon usa muchos más adelante.",
+   "deepDive": "Loudon abre su libro con sus propios fracasos. De niña no lograba recordar las clases del sistema de Linneo y, ya casada, perdió toda esperanza ante los largos nombres del Sistema Natural, más nuevo. Entonces vio un macizo de Malope en los jardines de Chiswick y le dijeron, sin darle importancia, que era “alguna planta malvácea”.\n\nEsa respuesta le dio un hilo que seguir. Reconoció la forma de la malva, preguntó por un hibisco del invernadero y siguió hasta encontrar todas las plantas de la familia de las malvas que estaban en flor aquel día. El libro copia este recorrido: su primera parte describe con detalle unas pocas familias grandes.\n\nSu método se ajustaba a su objetivo, que era reconocer las plantas de jardín. Quien quiera dedicarse a la ciencia todavía tiene que aprender los términos técnicos, y la propia Loudon usa muchos en las páginas que siguen.",
    "bridgePrompt": "¿Cómo puedo empezar a aprender un tema que siempre me ha parecido demasiado difícil?",
    "question": "¿Cómo llegó Loudon finalmente a saber de botánica?",
    "options": [
@@ -23,7 +23,7 @@
   "botany-for-ladies-002": {
    "headline": "Los expertos olvidan lo que ignora un principiante",
    "insight": "A quienes conocen un tema desde la infancia les cuesta imaginar una mente sin él. Por eso, hasta sus libros más sencillos se saltan el paso que un recién llegado necesita, y un maestro tiene que llenar el hueco. Loudon acababa de cruzar ese hueco, y por eso creía que podía escribir para quienes seguían del otro lado.",
-   "takeaway": "Pídele a alguien que nunca haya cocinado tu platillo favorito que lea tu receta y te señale cada paso confuso.",
+   "takeaway": "Pídele a alguien que nunca haya cocinado tu plato favorito que lea tu receta y te señale cada paso confuso.",
    "sourceQuote": "Es tan difícil para los hombres cuyo saber ha crecido con su crecimiento y se ha fortalecido con su fuerza imaginar el estado de profunda ignorancia en que se halla un principiante, que hasta sus libros elementales son como la antigua gramática de Eton cuando estaba escrita en latín: requieren un maestro que los explique.",
    "sourceCitation": "Botany for Ladies, Prefacio (1842; Project Gutenberg #47039)",
    "deepDive": "En el prefacio, Loudon explica por qué escribió el libro. Las obras de botánica habían sido para ella “libros sellados”. Incluso Ladies’ Botany, de John Lindley, el único que podía seguir en parte, omitía la mitad de lo que quería saber y contenía mucho que no lograba entender.\n\nSu comparación es muy aguda. La famosa gramática latina de Eton estuvo escrita en latín, así que un niño necesitaba saber el idioma antes de poder leer el libro que debía enseñárselo. El título Botany for Ladies (botánica para damas) refleja su época, cuando las mujeres estaban casi siempre excluidas de las universidades y las sociedades científicas, y los editores les vendían introducciones aparte.\n\nQuienes acaban de aprender algo suelen explicarlo bien, porque recuerdan dónde tropezaron. También pueden transmitir errores, así que un buen libro para principiantes suele necesitar tanto una memoria fresca como un lector experto.",
@@ -37,11 +37,11 @@
   },
   "botany-for-ladies-003": {
    "headline": "Conocer plantas vuelve interesantes los caminos aburridos",
-   "insight": "Loudon regresó a lugares que ya había visitado y los encontró cambiados, aunque la única que había cambiado era ella. Los bordes de los caminos que antes pasaba sin mirar ahora estaban llenos de cosas que ver. El conocimiento aumentaba su placer porque cada hierba se había vuelto algo que podía reconocer, ubicar y sobre lo que hacerse preguntas.",
-   "takeaway": "Recorre una calle que usas todos los días y encuentra tres plantas silvestres en sus grietas, muros u orillas.",
+   "insight": "Loudon regresó a lugares que ya había visitado y los encontró cambiados, aunque la única que había cambiado era ella. Los bordes de los caminos que antes pasaba sin mirar ahora estaban llenos de cosas que ver. El conocimiento aumentaba su placer porque cada hierba se había vuelto algo que podía reconocer, clasificar y mirar con curiosidad.",
+   "takeaway": "Recorre una calle por la que pasas todos los días y encuentra tres plantas silvestres que crezcan en sus grietas, muros u orillas.",
    "sourceQuote": "Siempre que voy a alguna región que he visitado antes, siento como si estuviera dotada de un nuevo sentido. Hasta los mismos taludes a orillas de los caminos, que antes me parecían sosos y sin interés, ahora se muestran cargados de belleza.",
    "sourceCitation": "Botany for Ladies, Prefacio (1842; Project Gutenberg #47039)",
-   "deepDive": "Esto aparece casi al final del prefacio, donde Loudon les cuenta a sus lectoras lo que pueden ganar. Añade que a menudo se dice que el conocimiento es poder, y que ella está muy segura de que también contribuye al disfrute.\n\nLuego compara a dos viajeros. Uno no sabe nada de historia natural y puede cruzar un país entero sin hallar nada que lo entretenga. El botánico no puede andar una docena de yardas por un camino trillado sin detenerse ante una planta en un seto, una mata de musgo o los líquenes de una piedra. Como muchos autores de su tiempo que escribían sobre la naturaleza, veía en todo esto la obra de un Creador bondadoso.\n\nMucha gente ama los paisajes sin saber el nombre de una sola planta, así que su contraste es bastante exagerado. Lo que cuenta de sí misma es más fácil de aceptar: aprender le dio más cosas que notar en los mismos lugares.",
+   "deepDive": "Esto aparece casi al final del prefacio, donde Loudon les cuenta a sus lectoras lo que pueden ganar. Añade que a menudo se dice que el conocimiento es poder, y que ella está muy segura de que también contribuye al disfrute.\n\nLuego compara a dos viajeros. Uno no sabe nada de historia natural y puede cruzar un país entero sin hallar nada que lo entretenga. El botánico no puede andar una docena de yardas por un camino trillado sin detenerse ante una planta en un seto, una mata de musgo o los líquenes de una piedra. Como muchos autores de su tiempo que escribían sobre la naturaleza, veía en todo esto la obra de un Creador bondadoso.\n\nMucha gente ama los paisajes sin saber el nombre de una sola planta, así que con ese contraste Loudon carga un poco las tintas. Lo que cuenta de sí misma es más fácil de aceptar: aprender le dio más cosas que notar en los mismos lugares.",
    "bridgePrompt": "¿Cómo puedo disfrutar más de los lugares por los que paso cada día?",
    "question": "¿Qué había cambiado cuando Loudon volvió a lugares que conocía?",
    "options": [
@@ -54,7 +54,7 @@
    "headline": "Empieza por unas pocas diferencias grandes",
    "insight": "Unas pocas divisiones muy claras se quedan mejor en la memoria que muchas sutiles. Quien es nuevo en un tema todavía no ve las pequeñas distinciones, así que una larga lista de ellas solo se vuelve borrosa. Por eso Loudon empieza con un puñado de familias de plantas muy distintas entre sí y deja el sistema completo para después.",
    "takeaway": "Ordena un cajón revuelto de la cocina en solo tres grupos amplios antes de preocuparte por otros más pequeños.",
-   "sourceQuote": "Mi razón es mi convicción de que un estudiante siempre recordará con más facilidad unas pocas divisiones fuertemente marcadas que un número de otras más pequeñas, cuyas diferencias son apenas perceptibles.",
+   "sourceQuote": "Mi razón es mi convicción de que un estudiante siempre recordará con más facilidad unas pocas divisiones fuertemente marcadas que cierto número de divisiones más pequeñas, cuyas diferencias son apenas perceptibles.",
    "sourceCitation": "Botany for Ladies, Introducción (1842; Project Gutenberg #47039)",
    "deepDive": "Loudon usa su breve introducción para explicar por qué el libro tiene dos partes. La primera describe unas cuantas familias de plantas importantes y muy diferentes. La segunda recorre rápidamente todo el sistema natural, más de doscientos órdenes, y devuelve aquellas primeras familias a su lugar.\n\nNo es que le disgusten los detalles. En un estado más avanzado del saber, dice, es un deleite seguir los diminutos matices que unen los órdenes en un gran todo. Lo que le importa es el momento, porque los mismos pasos graduales que agradan a un experto confunden a un principiante.\n\nEl precio de este enfoque es cierta simplificación. En varios puntos mantiene unidas familias grandes que otros botánicos de su época ya habían separado, y le dice abiertamente a quien lee que lo hace para no cargar la memoria.",
    "bridgePrompt": "¿Cómo puedo organizar información nueva para recordarla?",
@@ -67,7 +67,7 @@
   },
   "botany-for-ladies-005": {
    "headline": "Los pétalos importan menos de lo que crees",
-   "insight": "La parte vistosa de una flor es sobre todo una envoltura. Las partes que hacen el verdadero trabajo son los estambres y el pistilo del centro, porque producen la semilla, y muchas flores completas no tienen pétalos de color. Loudon admite que esto la sorprendió, y lo usa para enseñar a mirar primero donde se debe.",
+   "insight": "La parte vistosa de una flor es sobre todo una envoltura. Las partes que hacen el verdadero trabajo son los estambres y el pistilo del centro, porque producen la semilla, y muchas flores completas no tienen pétalos de color. Loudon admite que esto la sorprendió, y lo aprovecha para enseñar dónde hay que mirar primero.",
    "takeaway": "Mira más allá de los pétalos de una flor en casa o en una tienda y busca las pequeñas partes del centro.",
    "sourceQuote": "Sin embargo, quienes me leen quizá se sorprendan tanto como yo al saber que las partes bellamente coloreadas de las flores son las menos importantes; y que, como solo sirven de cubierta a los estambres y al pistilo, destinados a la producción de la semilla, pueden faltar, y de hecho faltan, en muchísimas de las que se consideran flores perfectas.",
    "sourceCitation": "Botany for Ladies, Parte I, Órdenes diversos: Observaciones preliminares (1842; Project Gutenberg #47039)",
@@ -91,7 +91,7 @@
    "question": "¿Qué impidió que Loudon reconociera de inmediato la flor del estanque?",
    "options": [
     "Su color blanco, pues esperaba un ranúnculo amarillo",
-    "Sus tallitos, pues envolvían el tallo de la planta",
+    "Los tallitos de sus hojas, pues envolvían el tallo",
     "Sus pétalos, pues tenía menos que un ranúnculo"
    ]
   },
@@ -112,11 +112,11 @@
   },
   "botany-for-ladies-008": {
    "headline": "La fresa es la base hinchada de una flor",
-   "insight": "Dos flores pueden verse casi iguales y acabar siendo cosas muy distintas. La Potentilla y la fresa llevan sus diminutos estuches de semillas sobre un cojincito elevado. En una, el cojín se marchita. En la otra sigue creciendo, separa los estuches y se convierte en la parte roja y dulce que comemos.",
+   "insight": "Dos flores pueden verse casi iguales y acabar siendo cosas muy distintas. La Potentilla y la fresa llevan sus diminutos estuches de semillas sobre un cojincito elevado. En una, el cojín se marchita. En la otra sigue hinchándose, separa los estuches y se convierte en la parte roja y dulce que comemos.",
    "takeaway": "Observa de cerca una fresa antes de comértela y fíjate en cómo las diminutas semillas quedan por fuera.",
    "sourceQuote": "Aquí, sin embargo, cesa el parecido, pues a medida que maduran las semillas de Potentilla, el receptáculo se marchita en proporción al engrosamiento de los carpelos, hasta quedar oculto por ellos; mientras que en la fresa el receptáculo se dilata poco a poco cada vez más, hinchándose y separando los carpelos óseos cada vez más unos de otros, hasta que al fin forma lo que llamamos el fruto maduro.",
    "sourceCitation": "Botany for Ladies, Parte I, Capítulo III: El orden Rosaceæ (1842; Project Gutenberg #47039)",
-   "deepDive": "Loudon supone que a sus lectoras les sorprenderá que la fresa esté junto a la Potentilla de jardín en la familia de las rosas. Les pide comparar las flores: diez sépalos, cinco pétalos y un anillo de estambres alrededor de un centro elevado. Solo después de florecer las dos plantas toman caminos distintos.\n\nLa parte que marca la diferencia es el receptáculo, la base sobre la que se asienta la flor. Quienes no son botánicos rara vez se fijan en él, dice, pero adopta más formas que cualquier otra parte. En la rosa recubre por dentro el escaramujo, y en la frambuesa es el centro blanco que tiramos.\n\nLos botánicos todavía explican así la fresa. Las pequeñas motas duras de su piel son los verdaderos frutos, cada uno con una sola semilla dentro, y la pulpa jugosa es la base de la flor agrandada.",
+   "deepDive": "Loudon supone que a sus lectoras les sorprenderá que la fresa esté junto a la Potentilla de jardín en la familia de las rosas. Les pide comparar las flores: diez sépalos, cinco pétalos y un anillo de estambres alrededor de un centro elevado. Solo después de florecer las dos plantas toman caminos distintos.\n\nLa parte que marca la diferencia es el receptáculo, la base sobre la que se asienta la flor. Quienes no son botánicos rara vez se fijan en él, dice, pero adopta más formas que cualquier otra parte. En la rosa recubre por dentro el escaramujo, y en la frambuesa es el centro blanco que tiramos.\n\nLos botánicos todavía explican así la fresa. Las pequeñas motas duras de su piel son los verdaderos frutos, cada uno con una sola semilla dentro, y la pulpa jugosa es la base agrandada de la flor.",
    "bridgePrompt": "¿Qué otros alimentos cotidianos no son lo que parecen?",
    "question": "¿Qué se convierte en la parte jugosa de la fresa?",
    "options": [
@@ -142,7 +142,7 @@
   },
   "botany-for-ladies-010": {
    "headline": "Una margarita es una multitud de flores",
-   "insight": "Lo que parece una sola flor puede ser una reunión de muchas. Una margarita o un diente de león llevan decenas de florecillas sobre una base común, cada una una pequeña flor por derecho propio, todas envueltas en un solo collar verde. Loudon lo compara con una hoja formada por hojuelas: las partes están completas, pero juntas pasan por una sola cosa.",
+   "insight": "Lo que parece una sola flor puede ser una reunión de muchas. Una margarita o un diente de león llevan decenas de florecillas sobre una base común, cada una de ellas una pequeña flor completa, y todas envueltas en un solo collar verde. Loudon lo compara con una hoja formada por hojuelas: cada parte está completa, pero juntas pasan por una sola cosa.",
    "takeaway": "Desarma con cuidado una margarita, un diente de león o un girasol y cuenta cuántas florecillas tiene.",
    "sourceQuote": "Así como la hoja compuesta está formada por varios foliolos o pinnas unidos por un pecíolo común, así una flor compuesta está formada por varios flósculos, unidos por un receptáculo común, rodeado por un involucro semejante a un cáliz, de modo que da a todo el conjunto la apariencia de una flor simple.",
    "sourceCitation": "Botany for Ladies, Parte I, Capítulo VI: El orden Compositæ (1842; Project Gutenberg #47039)",
@@ -152,7 +152,7 @@
    "options": [
     "Muchas florecillas comparten una base dentro de un collar verde",
     "Una sola flor divide sus pétalos en muchas piezas separadas",
-    "Varias plantas crecen tan juntas que sus pétalos se enciman"
+    "Varias plantas crecen tan juntas que sus pétalos se superponen"
    ]
   },
   "botany-for-ladies-011": {
@@ -172,11 +172,11 @@
   },
   "botany-for-ladies-012": {
    "headline": "Una hierba despreciada ofrece un espectáculo",
-   "insight": "Las ortigas son conocidas por su picor, así que casi nadie mira sus flores. Loudon sí. Los estambres se mantienen doblados como resortes y, al soltarse de golpe, lanzan tanto polen que en un día despejado una nube pálida se levanta sobre las matas. El rechazo había estado ocultando uno de los espectáculos más vivos del verano.",
+   "insight": "Las ortigas tienen fama de picar, así que casi nadie mira sus flores. Loudon sí. Los estambres se mantienen doblados como resortes y, al soltarse de golpe, lanzan tanto polen que en un día despejado una nube pálida se levanta sobre las matas. El rechazo había estado ocultando uno de los espectáculos más vivos del verano.",
    "takeaway": "Dedica un minuto entero a mirar de cerca algo que sueles ignorar, como una paloma, una mala hierba o el musgo.",
    "sourceQuote": "tienen cuatro estambres, cuyas anteras se abren con elasticidad, y cuando saltan hacia atrás, el polen, que es muy abundante, sale despedido con tal fuerza que en un bello día de verano puede verse elevarse como una neblina o una nube ligera sobre las plantas.",
    "sourceCitation": "Botany for Ladies, Parte I, Capítulo X: El orden Urticaceæ (1842; Project Gutenberg #47039)",
-   "deepDive": "Loudon elige la ortiga común como modelo de toda su familia, que en su ordenamiento incluye también el lúpulo, la higuera y la morera. Empieza diciendo que estamos tan acostumbrados a verla como una hierba dañina que poca gente sabe lo elegantes que son sus flores colgantes.\n\nSu descripción pasa después al movimiento. Las flores masculinas y femeninas están separadas, y ninguna tiene pétalos. Las masculinas hacen su trabajo en un solo tirón repentino, tras el cual los estambres quedan extendidos e inmóviles. También explica el picor: un pelo hueco que funciona como una jeringa diminuta.\n\nLa ortiga puede permitirse tal derroche porque el viento lleva su polen, y la mayoría de los granos nunca llega a otra ortiga. Para quien tiene alergia al polen, la nube es menos encantadora. Disfruta la escena a cierta distancia, porque las hojas pican tanto como siempre.",
+   "deepDive": "Loudon elige la ortiga común como modelo de toda su familia, que en su ordenamiento incluye también el lúpulo, la higuera y la morera. Empieza diciendo que estamos tan acostumbrados a verla como una hierba dañina que poca gente sabe lo elegantes que son sus flores colgantes.\n\nSu descripción pasa después al movimiento. Las flores masculinas y femeninas están separadas, y ninguna tiene pétalos. Las masculinas hacen su trabajo en un solo tirón repentino, tras el cual los estambres quedan extendidos e inmóviles. También explica por qué pican: tienen un pelo hueco que funciona como una jeringa diminuta.\n\nLa ortiga puede permitirse tal derroche porque el viento lleva su polen, y la mayoría de los granos nunca llega a otra ortiga. Para quien tiene alergia al polen, la nube es menos encantadora. Disfruta la escena a cierta distancia, porque las hojas pican tanto como siempre.",
    "bridgePrompt": "¿Qué me estaré perdiendo porque hace mucho decidí que no me gustaba?",
    "question": "¿Qué hace que se levante una neblina sobre las ortigas un día de verano?",
    "options": [
@@ -186,7 +186,7 @@
    ]
   },
   "botany-for-ladies-013": {
-   "headline": "El higo esconde sus flores por dentro",
+   "headline": "El higo esconde sus flores en su interior",
    "insight": "Las higueras parecen dar fruto sin florecer jamás. Las flores están ahí, pero la base que normalmente queda debajo de ellas se ha cerrado a su alrededor como una bolsa, con una pequeña abertura en el extremo. Cuando muerdes un higo, te comes esa bolsa junto con todo lo que floreció a oscuras en su interior.",
    "takeaway": "Parte por la mitad un higo fresco o seco en el desayuno y busca los hilitos y semillas que lo forran.",
    "sourceQuote": "El receptáculo de esta planta, en vez de estar rodeado por las flores, las encierra, y es, en realidad, el fruto que llamamos higo.",
@@ -221,7 +221,7 @@
    "takeaway": "Pon una bellota o un hueso de aguacate medio sumergido en un vaso de agua junto a la ventana y revísalo a diario.",
    "sourceQuote": "Se puede hacer un curioso experimento suspendiendo una bellota en un vaso de agua, o colocándola en uno de esos recipientes de boca ancha y cuello estrecho que se usan para los ramilletes; si se guarda así en una sala de estar, la bellota se irá abriendo poco a poco, y la raíz y las hojas se desarrollarán",
    "sourceCitation": "Botany for Ladies, Parte I, Capítulo XI: Los árboles con amentos (1842; Project Gutenberg #47039)",
-   "deepDive": "Loudon acaba de describir cómo brota una bellota: se raja un poco en el extremo puntiagudo, saca una raíz y después un brote. Quiere que sus lectoras lo vean por sí mismas, así que recurre a los floreros que ya tenían. De este modo, escribe, se puede observar “el primer comienzo del monarca del bosque”.\n\nDespués del experimento incluye un largo pasaje del poema de William Cowper sobre un viejo roble hueco en Yardley Chase. El poema mira desde el gigante en ruinas hasta la bellota que un arrendajo habría podido tragarse. Puestos uno junto al otro, el vaso y el poema abarcan la vida entera de un árbol.\n\nLas bellotas no siempre cooperan. Algunas están vacías o comidas por larvas de insectos, y muchas especies necesitan una temporada de frío antes de crecer. Varios intentos a la vez dan más posibilidades que uno solo.",
+   "deepDive": "Loudon acaba de describir cómo brota una bellota: se raja un poco en el extremo puntiagudo, saca una raíz y después un brote. Quiere que sus lectoras lo vean por sí mismas, así que recurre a los floreros que ya tenían. De este modo, escribe, se puede observar “el primer comienzo del monarca del bosque”.\n\nDespués del experimento incluye un largo pasaje del poema de William Cowper sobre un viejo roble hueco en Yardley Chase. El poema vuelve la mirada desde el gigante en ruinas hasta la bellota que un arrendajo habría podido tragarse. Puestos uno junto al otro, el vaso y el poema abarcan la vida entera de un árbol.\n\nLas bellotas no siempre cooperan. Algunas están vacías o comidas por larvas de insectos, y muchas especies necesitan una temporada de frío antes de crecer. Varios intentos a la vez dan más posibilidades que uno solo.",
    "bridgePrompt": "¿Cómo puedo traer un poco más de naturaleza a mi casa?",
    "question": "¿Para qué sirve tener la bellota en un vaso dentro de casa?",
    "options": [
@@ -276,7 +276,7 @@
    ]
   },
   "botany-for-ladies-019": {
-   "headline": "Un leve toque hace moverse a esta flor",
+   "headline": "Un leve toque pone en movimiento esta flor",
    "insight": "Los estambres del agracejo común descansan muy apartados del pistilo del centro, así que el polen difícilmente cruzaría solo. Pero están listos para moverse. El más leve toque los hace saltar hacia adelante, empolvar el pistilo y volver a donde estaban. Una planta, que nos parece algo quieto, puede reaccionar en un instante.",
    "takeaway": "Toca suavemente las hojas y tallos de algunas plantas de casa y fíjate en cómo cada una se dobla y regresa.",
    "sourceQuote": "Se mantiene erguido, mientras los estambres están extendidos de modo que quedan muy lejos de él, pero son tan irritables que el más leve toque los hace saltar hacia adelante y descargar su polen sobre el estigma, para luego volver a caer en sus antiguos sitios.",
@@ -316,23 +316,23 @@
    "question": "¿Qué hace Loudon después de probar el experimento del pétalo?",
    "options": [
     "Lo deja fuera, porque no había servido de nada",
-    "Declara que su inventor se lo había inventado",
+    "Declara que el autor del truco se lo inventó",
     "Les dice a sus lectoras que no tuvo éxito"
    ]
   },
   "botany-for-ladies-022": {
    "headline": "Algunas plantas lanzan sus propias semillas",
-   "insight": "Una planta no puede llevar caminando a sus crías a otro sitio, pero la hierba nometoques tiene otra manera. Al madurar la vaina, sus paredes quedan muy tensas. Basta un leve toque para que se enrollen en un destello y lancen las semillas. El nombre de la planta es a la vez una advertencia amistosa y una invitación.",
+   "insight": "Una planta no puede llevar caminando a sus crías a otro sitio, pero la hierba nometoques tiene otra manera. Al madurar la vaina, sus paredes quedan muy tensas. Basta un leve toque para que se enrollen en un instante y lancen las semillas. El nombre de la planta es a la vez una advertencia amistosa y una invitación.",
    "takeaway": "En tu próxima caminata, busca tres maneras en que viajan las semillas, como alas, ganchos o pelusa.",
    "sourceQuote": "la cápsula estalla al más leve contacto, las valvas se enrollan en espiral desde la base hasta el ápice y se desprenden de la planta al mismo tiempo que expulsan las semillas.",
    "sourceCitation": "Botany for Ladies, Parte II, Capítulo I, Orden LII: Balsamineæ, la tribu de las balsaminas (1842; Project Gutenberg #47039)",
-   "deepDive": "Loudon coloca las balsaminas justo después de los geranios porque sus vainas se abren de modo parecido. En el geranio, las partes del estuche de semillas saltan desde una columna central y se curvan. En las balsaminas, las paredes de la vaina se enrollan hacia adentro, y en la nometoques se desprenden por completo de la planta.\n\nEl nombre científico del género, Impatiens, significa impaciente, y el antiguo apodo latino “noli me tangere” quiere decir “no me toques”. Ambos aluden a este estallido repentino, que los niños llevan mucho tiempo disfrutando provocar.\n\nLanzar las semillas les da a las plantas jóvenes un poco más de espacio, aunque solo a unas pocas yardas. Algunas balsaminas han resultado ser muy buenas para propagarse. La balsamina del Himalaya, llevada a Gran Bretaña como flor de jardín más o menos en tiempos de Loudon, hoy invade muchas riberas, así que más vale no tocar sus vainas.",
+   "deepDive": "Loudon coloca las balsaminas justo después de los geranios porque sus vainas se abren de modo parecido. En el geranio, las partes del estuche de semillas saltan desde una columna central y se curvan. En las balsaminas, las paredes de la vaina se enrollan hacia adentro, y en la nometoques se desprenden por completo de la planta.\n\nEl nombre científico del género, Impatiens, significa impaciente, y el antiguo apodo latino “noli me tangere” quiere decir “no me toques”. Ambos aluden a este estallido repentino, que desde hace mucho los niños se divierten en provocar.\n\nLanzar las semillas les da a las plantas jóvenes un poco más de espacio, aunque solo a unas pocas yardas. Algunas balsaminas han resultado ser muy buenas para propagarse. La balsamina del Himalaya, llevada a Gran Bretaña como flor de jardín más o menos en tiempos de Loudon, hoy invade muchas riberas, así que más vale no tocar sus vainas.",
    "bridgePrompt": "¿Cómo logran propagarse las plantas sin poder moverse?",
    "question": "¿Cómo dispersa sus semillas la hierba nometoques?",
    "options": [
     "Su vaina cae al suelo y allí se pudre muy lentamente",
     "Sus semillas se pegan a quien pasa rozando el tallo",
-    "Su vaina se enrolla de golpe y así las lanza lejos"
+    "Las paredes de su vaina se enrollan y las lanzan"
    ]
   },
   "botany-for-ladies-023": {
@@ -341,7 +341,7 @@
    "takeaway": "Deja listas esta noche la ropa, la bolsa y las llaves de mañana para que el día empiece con ventaja.",
    "sourceQuote": "Las semillas tienen la singular propiedad de germinar en la cápsula y echar largas raíces cuando aún cuelgan del árbol, cuyas ramas parecen así, a cierta distancia, cubiertas de largos cordones blancos.",
    "sourceCitation": "Botany for Ladies, Parte II, Capítulo I, Orden LXXIV: Rhizophoreæ (1842; Project Gutenberg #47039)",
-   "deepDive": "Los mangles ocupan apenas unas líneas en la larga marcha de Loudon por los órdenes naturales. Dice que crecen en el lodo blando de los ríos, de modo que con la marea alta los árboles parecen salir directamente de la corriente. Menciona en particular el Níger, y comenta que en Inglaterra esas plantas necesitaban un invernadero con calefacción.\n\nDescribe las plántulas colgantes sin decir para qué sirven. Hoy la explicación habitual es que una plántula ya crecida puede arraigar pronto en un lodo barrido por las mareas, o flotar un tiempo y echar raíces en otro lugar.\n\nGran parte de lo que cuelga es en realidad un tallo largo con la raíz en la punta, y en muchas especies es verde o marrón. Hoy se valora a los manglares porque protegen a los peces jóvenes y frenan las olas en las costas tropicales, un aspecto que Loudon no menciona.",
+   "deepDive": "Los mangles ocupan apenas unas líneas en la larga marcha de Loudon por los órdenes naturales. Dice que crecen en el lodo blando de los ríos, de modo que cuando sube el agua los árboles parecen salir directamente de la corriente. Menciona en particular el Níger, y comenta que en Inglaterra esas plantas necesitaban un invernadero con calefacción.\n\nDescribe las plántulas colgantes sin decir para qué sirven. Hoy la explicación habitual es que una plántula ya crecida puede arraigar pronto en un lodo barrido por las mareas, o flotar un tiempo y echar raíces en otro lugar.\n\nGran parte de lo que cuelga es en realidad un tallo largo con la raíz en la punta, y en muchas especies es verde o marrón. Hoy se valora a los manglares porque protegen a los peces jóvenes y frenan las olas en las costas tropicales, un aspecto que Loudon no menciona.",
    "bridgePrompt": "¿Cómo puedo tomar ventaja antes de un gran cambio?",
    "question": "¿Qué tienen de raro las semillas del mangle?",
    "options": [
@@ -354,9 +354,9 @@
    "headline": "La siempreviva se da su propia sombra",
    "insight": "Las siemprevivas viven sobre tejas y muros desnudos donde parece no haber nada de tierra. La respuesta está en su forma. Sus hojas forman rosetas planas y superpuestas que cubren lo que hay debajo, bloquean el sol y conservan la humedad alrededor de las raíces. La planta construye el refugio que su entorno no le da.",
    "takeaway": "Aparta del sol fuerte una planta de casa sedienta, o junta unas macetas para que se den sombra entre sí.",
-   "sourceQuote": "Las hojas están, sin embargo, dispuestas de tal manera que forman un grupo de círculos planos y escamosos, y así dan sombra y mantienen húmedas las raíces que tienen debajo.",
+   "sourceQuote": "Las hojas están, sin embargo, ideadas de tal manera que forman un grupo de círculos planos y escamosos, y así dan sombra a las raíces que tienen debajo y las mantienen húmedas.",
    "sourceCitation": "Botany for Ladies, Parte II, Capítulo I, Orden XCI: Crassulaceæ, la tribu de la siempreviva (1842; Project Gutenberg #47039)",
-   "deepDive": "Loudon parte de lo que todos podían ver: una planta que vive sobre las tejas “donde no parece haber ni una sola partícula de tierra”. Resuelve el acertijo en una oración y pasa a las flores. El número de pétalos puede ir de seis a veinte, y las demás partes cambian en consonancia.\n\nDurante siglos se habían plantado siemprevivas en los techos de las casas de campo. Una vieja creencia decía que protegían la casa de los rayos, y la segunda mitad del nombre latino, Sempervivum tectorum, significa “de los techos”. La primera significa “siempre viva”.\n\nLa sombra es solo una parte de la historia. Las siemprevivas además almacenan agua en sus gruesas hojas y, como muchas suculentas, pueden absorber dióxido de carbono de noche, cuando se pierde menos agua. La expresión de Loudon “dispuestas de tal manera” refleja su idea de que cada planta fue diseñada para su lugar. Hoy los biólogos explican ese mismo ajuste por la selección natural.",
+   "deepDive": "Loudon parte de lo que todos podían ver: una planta que vive sobre las tejas “donde no parece haber ni una sola partícula de tierra”. Resuelve el acertijo en una oración y pasa a las flores. El número de pétalos puede ir de seis a veinte, y las demás partes cambian a la par.\n\nDurante siglos se habían plantado siemprevivas en los techos de las casas de campo. Una vieja creencia decía que protegían la casa de los rayos, y la segunda mitad del nombre latino, Sempervivum tectorum, significa “de los techos”. La primera significa “siempre viva”.\n\nLa sombra es solo una parte de la historia. Las siemprevivas además almacenan agua en sus gruesas hojas y, como muchas suculentas, pueden absorber dióxido de carbono de noche, cuando se pierde menos agua. La expresión de Loudon “ideadas de tal manera” refleja su idea de que cada planta fue diseñada para su lugar. Hoy los biólogos explican ese mismo ajuste por la selección natural.",
    "bridgePrompt": "¿Cómo puedo hacer más llevadero un lugar difícil?",
    "question": "¿Cómo ayudan las hojas de la siempreviva a la planta en un techo desnudo?",
    "options": [
@@ -367,11 +367,11 @@
   },
   "botany-for-ladies-025": {
    "headline": "Un paracaídas que se desenrolla a tiempo",
-   "insight": "La valeriana empaca temprano su equipo de viaje y lo abre tarde. Mientras la flor está abierta, la parte superior del cáliz permanece enrollada como un borde pulcro. Cuando el fruto se hincha, el borde se desenrolla despacio, y para cuando la semilla madura ya es un penacho plumoso que se la lleva. Cada etapa llega cuando hace falta.",
+   "insight": "La valeriana empaca temprano su equipo de viaje y lo abre tarde. Mientras la flor está abierta, la parte superior del cáliz permanece enrollada y forma un reborde bien parejo. Cuando el fruto se hincha, el borde se desenrolla despacio, y para cuando la semilla madura ya es un penacho plumoso que se la lleva. Cada etapa llega cuando hace falta.",
    "takeaway": "Empaca hoy una cosa para un viaje o salida que tengas planeada y déjala junto a la puerta hasta entonces.",
    "sourceQuote": "Cuando caen las flores, el fruto, que tiene una sola celda y una sola semilla, y que se adhiere estrechamente al tubo del cáliz, empieza a hincharse, y al hacerlo el limbo del cáliz se va desenrollando, hasta que al fin, cuando el fruto está maduro, forma una especie de penacho plumoso que lo lleva por el aire.",
    "sourceCitation": "Botany for Ladies, Parte II, Capítulo I, Orden CV: Valerianeæ, la tribu de la valeriana (1842; Project Gutenberg #47039)",
-   "deepDive": "La valeriana roja crecía tan tupida en las canteras de creta cerca de Greenhithe, en Kent, dice Loudon, que ningún visitante podía pasarla por alto. Usa esta planta conocida para hacer una de sus observaciones favoritas: algo puede ser común y aun así tener una estructura que casi nadie ha notado.\n\nAntes de que se abra, compara el borde enrollado con el rodete que las cargadoras de canastas se ponían en la cabeza para asentar la carga. A menudo elige imágenes así de la vida diaria. En otro capítulo, los pliegues de una flor de solanácea le recuerdan el delantal limpio de una campesina.\n\nEl penacho plumoso funciona de manera muy parecida al vilano de los dientes de león y los cardos, aunque cada una de estas familias lo forma a su modo. Un penacho así ayuda a la semilla a montarse en el viento, pero la mayoría de las semillas igual caen cerca de la planta madre, y solo unas pocas viajan lejos.",
+   "deepDive": "La valeriana roja crecía tan tupida en las canteras de creta cerca de Greenhithe, en Kent, dice Loudon, que ningún visitante podía pasarla por alto. Usa esta planta conocida para hacer una de sus observaciones favoritas: algo puede ser común y aun así tener una estructura que casi nadie ha notado.\n\nLoudon compara el borde, cuando aún está enrollado, con el rodete que las cargadoras de canastas se ponían en la cabeza para asentar la carga. A menudo elige imágenes así de la vida diaria. En otro capítulo, los pliegues de una flor de solanácea le recuerdan el delantal limpio de una campesina.\n\nEl penacho plumoso funciona de manera muy parecida al vilano de los dientes de león y los cardos, aunque cada una de estas familias lo forma a su modo. Un penacho así ayuda a la semilla a montarse en el viento, pero la mayoría de las semillas cae de todos modos cerca de la planta madre, y solo unas pocas viajan lejos.",
    "bridgePrompt": "¿Cómo sé que ha llegado el momento de soltar algo?",
    "question": "¿Qué pasa con el borde enrollado cuando madura el fruto de la valeriana?",
    "options": [
@@ -384,9 +384,9 @@
    "headline": "El ciclamen entierra sus propias semillas",
    "insight": "Mientras muchas plantas envían sus semillas con el viento, el ciclamen hace lo contrario. Cuando caen los pétalos, el tallo de la flor se enrosca como un resorte y baja el estuche de semillas hasta la tierra. La planta actúa como su propio jardinero y acomoda a la siguiente generación en el suelo junto a ella.",
    "takeaway": "Deja una flor marchita en una planta de casa o de jardín y observa qué hace su tallo durante la semana.",
-   "sourceQuote": "El ciclamen, o pan de cerdo, uno de los géneros pertenecientes a este orden, tiene los lóbulos de la corola doblados hacia atrás; y cuando la flor cae, el pedúnculo se enrosca de la manera más curiosa, hasta enterrar en la tierra el recipiente de las semillas.",
+   "sourceQuote": "El ciclamen, o pan de puerco, uno de los géneros pertenecientes a este orden, tiene los lóbulos de la corola doblados hacia atrás; y cuando la flor cae, el pedúnculo se enrosca de la manera más curiosa, hasta enterrar en la tierra el recipiente de las semillas.",
    "sourceCitation": "Botany for Ladies, Parte II, Capítulo I, Orden CXLVIII: Primulaceæ, la tribu de la prímula (1842; Project Gutenberg #47039)",
-   "deepDive": "Este detalle está metido en el breve repaso que hace Loudon de la familia de las prímulas, cerca del final del capítulo más largo del libro. “Pedúnculo” es simplemente la palabra para el tallo de la flor. En las líneas siguientes admira la anagálide, cuyo estuche de semillas parece una cajita redonda con tapa, tan bien empacada que no se pierde nada de espacio.\n\nEl antiguo nombre popular, pan de cerdo, viene de sus gruesos tubérculos, que según se decía comían los cerdos. Loudon señala que son muy acres, y no son seguros para las personas ni para las mascotas.\n\nLos ciclámenes silvestres sí enroscan sus tallos y bajan las vainas al nivel del suelo, aunque a menudo la vaina solo se apoya en la tierra. Luego las hormigas se llevan las semillas por su cubierta pegajosa y así las dispersan más lejos. El ciclamen que más se vende en maceta, Cyclamen persicum, es una excepción y no se enrosca.",
+   "deepDive": "Este detalle está metido en el breve repaso que hace Loudon de la familia de las prímulas, cerca del final del capítulo más largo del libro. “Pedúnculo” es simplemente la palabra para el tallo de la flor. En las líneas siguientes admira la anagálide, cuyo estuche de semillas parece una cajita redonda con tapa, tan bien empacada que no se pierde nada de espacio.\n\nEl antiguo nombre popular, pan de puerco, viene de sus gruesos tubérculos, que según se decía comían los cerdos. Loudon señala que son muy acres, y no son seguros para las personas ni para las mascotas.\n\nLos ciclámenes silvestres sí enroscan sus tallos y bajan las vainas al nivel del suelo, aunque a menudo la vaina solo se apoya en la tierra. Luego las hormigas se llevan las semillas por su cubierta pegajosa y así las dispersan más lejos. El ciclamen que más se vende en maceta, Cyclamen persicum, es una excepción y no se enrosca.",
    "bridgePrompt": "¿Qué pequeñas cosas podría hacer ahora que solo crecerán más adelante?",
    "question": "¿Qué hace un ciclamen cuando ha caído su flor?",
    "options": [
@@ -396,12 +396,12 @@
    ]
   },
   "botany-for-ladies-027": {
-   "headline": "Una planta sumergida que se cita arriba",
-   "insight": "La Vallisneria vive en el fondo del agua, pero su polen debe mantenerse seco. Así que sus dos tipos de flores suben a la superficie. Las femeninas ascienden sobre tallos que se desenroscan, mientras que las masculinas se sueltan y flotan. Cuando el polen ha pasado, los tallos vuelven a enroscarse y las semillas maduran abajo.",
-   "takeaway": "Acuerda un punto a medio camino donde tú y una amistad que vive al otro lado de la ciudad puedan verse fácilmente.",
+   "headline": "Una planta sumergida con citas en la superficie",
+   "insight": "La Vallisneria vive en el fondo del agua, pero su polen debe mantenerse seco. Así que sus dos tipos de flores suben a la superficie. Las femeninas ascienden sobre tallos que se desenroscan, mientras que las masculinas se sueltan y flotan. Una vez entregado el polen, los tallos vuelven a enroscarse y las semillas maduran abajo.",
+   "takeaway": "Acuerda un punto a medio camino donde tú y un amigo o una amiga que viva al otro lado de la ciudad puedan verse fácilmente.",
    "sourceQuote": "Las flores masculinas se producen en plantas separadas, en el fondo, pero antes de abrirse se desprenden del suelo y suben a la superficie, donde flotan hasta que las flores se han abierto y el polen ha caído sobre los estigmas de las flores femeninas",
    "sourceCitation": "Botany for Ladies, Parte II, Capítulo III, Orden CLXXIX: Hydrocharideæ, la tribu del bocado de rana (1842; Project Gutenberg #47039)",
-   "deepDive": "Las plantas acuáticas abren el capítulo de Loudon sobre el segundo gran grupo de plantas con flores, las de venas paralelas. Dice que la Vallisneria es una de las dos plantas de esta familia con una “construcción muy curiosa”, y da la razón con claridad: el polen debe estar seco cuando cae sobre el estigma.\n\nPara entonces la Vallisneria era una maravilla famosa. Erasmus Darwin, abuelo de Charles, la había incluido a finales del siglo XVIII en su popular poema sobre los amores de las plantas. Loudon la cuenta sin romanticismo, como una respuesta práctica a una dificultad práctica.\n\nSu esquema ha resistido bien. En realidad, las flores masculinas se sueltan como diminutos capullos cerrados de un racimo cercano a la base de la planta, suben, se abren y van a la deriva hasta las flores femeninas. Hoy mucha gente tiene Vallisneria en sus acuarios, y hay quienes lo han visto suceder.",
+   "deepDive": "Las plantas acuáticas abren el capítulo de Loudon sobre el segundo gran grupo de plantas con flores, las de venas paralelas. Dice que la Vallisneria es una de las dos plantas de esta familia con una “construcción muy curiosa”, y da la razón con claridad: el polen debe estar seco cuando cae sobre el estigma.\n\nPara entonces la Vallisneria era una maravilla famosa. Erasmus Darwin, abuelo de Charles, la había incluido a finales del siglo XVIII en su popular poema sobre los amores de las plantas. Loudon habla de ella sin romanticismo, como una respuesta práctica a una dificultad práctica.\n\nSu descripción general ha resistido bien. En realidad, las flores masculinas se sueltan como diminutos capullos cerrados de un racimo cercano a la base de la planta, suben, se abren y van a la deriva hasta las flores femeninas. Hoy mucha gente tiene Vallisneria en sus acuarios, y hay quienes lo han visto suceder.",
    "bridgePrompt": "¿Cómo pueden dos personas con vidas muy distintas encontrar un lugar donde verse?",
    "question": "¿Qué hacen las flores masculinas de la Vallisneria antes de abrirse?",
    "options": [
@@ -413,7 +413,7 @@
   "botany-for-ladies-028": {
    "headline": "La lenteja de agua florece si miras bien",
    "insight": "Mucha gente estaba segura de que la lenteja de agua nunca florece, porque solo veía motas verdes en un estanque. La respuesta de Loudon es ir a mirar en junio y julio. Entonces dos diminutas anteras amarillas asoman por el costado de una hoja. Algo que supuestamente nunca ocurre puede ser solo pequeño, breve y poco buscado.",
-   "takeaway": "Usa el zoom de la cámara de tu celular en un parche de musgo, una corteza o la orilla de un estanque y busca algo diminuto.",
+   "takeaway": "Usa el zoom de la cámara de tu celular en un poco de musgo, una corteza o la orilla de un estanque y busca algo diminuto.",
    "sourceQuote": "mucha gente cree que nunca florece. Sin embargo, si se la observa en los meses de junio y julio, se verán dos anteras amarillas asomando por el costado de cada hoja",
    "sourceCitation": "Botany for Ladies, Parte II, Capítulo III, Orden CCV: Fluviales, la tribu de las plantas de estanque (1842; Project Gutenberg #47039)",
    "deepDive": "La lenteja de agua es de lo más sencillo que puede ser una planta: unas cuantas hojas flotando en agua quieta, cada una con una raíz que cuelga. En este capítulo, Loudon le dedica más espacio que a muchas plantas vistosas. Dice cuándo mirar, en qué parte de la hoja y qué se encontrará al agrandar un poco la abertura.\n\nDentro hay una especie de bolsa con dos estambres y un ovario, que es todo lo que una flor necesita. El caso encaja con su regla del comienzo del libro: los pétalos son la parte menos importante.\n\nHace que suene más fácil de lo que es. La lenteja de agua florece de forma irregular, y algunas colonias pasan años sin hacerlo, porque la planta se multiplica sobre todo por brotes. Aun así, las flores son reales, y parientes de la lenteja de agua tienen las flores más pequeñas que se conocen.",
@@ -429,7 +429,7 @@
    "headline": "Los helechos crecen sin flores ni semillas",
    "insight": "Los helechos son tan familiares que casi nadie pregunta cómo funcionan. Loudon señala que rompen las reglas habituales, pues no tienen flores ni semillas verdaderas. Las manchas marrones del reverso de una fronda guardan en cambio un polvo fino, y de él nacen los nuevos helechos. Ver algo a menudo no garantiza que lo hayas entendido.",
    "takeaway": "Voltea una fronda de helecho en un parque o una tienda de plantas y busca las hileras de puntos marrones debajo.",
-   "sourceQuote": "Aunque algunos de los helechos son tan comunes que casi todo el mundo debe de haberlos visto, muy pocas personas saben cuán curiosamente están construidos. En primer lugar, puede decirse que no tienen ni tallos ni hojas, ni tampoco flores ni semillas.",
+   "sourceQuote": "Aunque algunos de los helechos son tan comunes que casi todo el mundo debe de haberlos visto, muy pocas personas saben de qué manera tan curiosa están construidos. En primer lugar, puede decirse que no tienen ni tallos ni hojas, ni tampoco flores ni semillas.",
    "sourceCitation": "Botany for Ladies, Parte II, Capítulo IV, Orden CCXI: Filices, la tribu de los helechos (1842; Project Gutenberg #47039)",
    "deepDive": "El último capítulo se ocupa de las plantas sin flores visibles: helechos, musgos, líquenes, hongos y algas marinas. Loudon describe cómo las manchas marrones del helecho contienen estuches diminutos, cada uno con un anillo elástico que lo ayuda a reventar. Los granos que hay dentro son esporas, que ella distingue con cuidado de las verdaderas semillas, porque no contienen una plantita ya formada.\n\nColoca todas estas plantas más abajo en “la escala de la creación vegetal”, una opinión común entonces. Los biólogos ya no ordenan los seres vivos en una escalera así, y ponen a los hongos en un reino completamente aparte de las plantas.\n\nSu comentario sobre tallos y hojas también se diría hoy de otro modo. El rizoma rastrero cuenta como tallo y la fronda como hoja. Cómo una espora llega a ser un helecho se explicó apenas unos diez años después de este libro: primero crece hasta formar una plantita verde y plana que casi nadie llega a notar.",
    "bridgePrompt": "¿Qué cosa familiar nunca he mirado de verdad?",
