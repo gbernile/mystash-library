@@ -183,3 +183,6 @@ Use the established French forms consistently in titles, citations and body text
 | The Consolation of Philosophy — Boethius | La Consolation de la philosophie — Boèce |
 | divine foreknowledge / free will (Boethius) | prescience divine / libre arbitre |
 | absolute / conditional necessity (Boethius) | nécessité absolue / nécessité conditionnelle |
+| Histories — Herodotus | Histoires — Hérodote |
+| schoenus / parasang (Herodotus) | schène / parasange |
+| Lake Moeris / Borysthenes / Ister | lac Moéris / Borysthène / Istros |
