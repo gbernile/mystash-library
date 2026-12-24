@@ -3,7 +3,7 @@
  "book": "travels-marco-polo",
  "title": "Los viajes de Marco Polo",
  "author": "Marco Polo",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "travels-marco-polo-001": {
    "headline": "Cuenta a tus lectores cómo lo sabes",
@@ -16,7 +16,7 @@
    "question": "¿Qué distinción promete hacer el prólogo?",
    "options": [
     "Lo que el viajero vivió en persona y los relatos recibidos de otras personas",
-    "Las experiencias de viaje anteriores y posteriores a su gran travesía fuera",
+    "Las experiencias de viaje de antes y de después de su gran travesía",
     "Las descripciones recogidas de mercaderes y las recogidas de funcionarios"
    ]
   },
@@ -26,7 +26,7 @@
    "takeaway": "Reconoce la ayuda de quien colaboró contigo en algo que escribiste hace poco.",
    "sourceQuote": "Ahora bien, estando después preso en la Cárcel de Génova, hizo que micer Rusticiano de Pisa, que estaba asimismo en dicha Cárcel, pusiera todo por escrito; y esto ocurrió en el año 1298 del nacimiento de Jesús.",
    "sourceCitation": "Los viajes de Marco Polo, volumen I, Prólogo (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #10636)",
-   "deepDive": "El prólogo sitúa en Génova, en 1298, la transformación de los viajes de Polo en un libro. La persona a la que señala como autor del texto escrito, Rusticiano o Rustichello de Pisa, tenía experiencia en la narración literaria. No hace falta determinar con exactitud qué frases salieron de cada colaborador para ver por qué importa la distinción. Los recuerdos necesitan orden, y un relato pensado para un público exige decidir la secuencia, el énfasis y las explicaciones. Un informe que dice poco a un oyente puede volverse una historia apasionante si se organiza de otra manera.\n\nEse orden también puede ocultar las circunstancias originales de una afirmación. Además, un manuscrito medieval tiene toda una historia de transmisión, y esta edición presenta una traducción al inglés con un trabajo editorial hecho siglos después. Nada de eso vuelve irreal el viaje. Sí significa que un pasaje impreso no es la transcripción directa de lo que vio una persona. El relato sobre cómo se compuso el libro invita a considerar la autoría como parte de las pruebas: ¿quién aportó las observaciones, quién las presentó y qué puso cada uno en la obra que hoy leemos?",
+   "deepDive": "El prólogo sitúa en Génova, en 1298, la transformación de los viajes de Polo en un libro. La persona que, según el prólogo, lo escribió, Rusticiano o Rustichello de Pisa, tenía experiencia en la narración literaria. No hace falta determinar con exactitud qué frases salieron de cada colaborador para ver por qué importa la distinción. Los recuerdos necesitan orden, y un relato pensado para un público exige decidir la secuencia, el énfasis y las explicaciones. Un informe que dice poco a un oyente puede volverse una historia apasionante si se organiza de otra manera.\n\nEse orden también puede ocultar las circunstancias originales de una afirmación. Además, un manuscrito medieval tiene toda una historia de transmisión, y esta edición presenta una traducción al inglés con un trabajo editorial hecho siglos después. Nada de eso vuelve irreal el viaje. Sí significa que un pasaje impreso no es la transcripción directa de lo que vio una persona. El relato sobre cómo se compuso el libro invita a considerar la autoría como parte de las pruebas: ¿quién aportó las observaciones, quién las presentó y qué puso cada uno en la obra que hoy leemos?",
    "bridgePrompt": "¿Quién te ayuda a convertir lo que vives en una historia que se entienda?",
    "question": "¿Qué papel les asigna el prólogo a los dos colaboradores?",
    "options": [
@@ -37,7 +37,7 @@
   },
   "travels-marco-polo-003": {
    "headline": "Un objeto que lleva la autoridad de otro",
-   "insight": "Los viajeros atribuyen la ayuda que recibieron a una tablilla que les entregó su protector. El objeto importaba porque la gente reconocía la autoridad que representaba. El relato ofrece un ejemplo histórico de cómo algo fácil de llevar puede comunicar una relación lejana sin que esté presente quien la concede.",
+   "insight": "Los viajeros atribuyen la ayuda que recibieron a una tablilla que les entregó su protector. El objeto importaba porque la gente reconocía la autoridad que representaba. El relato ofrece un ejemplo histórico de cómo algo fácil de llevar puede mostrar un vínculo con alguien lejano, aunque quien lo concede no esté presente.",
    "takeaway": "Pregunta quién emitió un permiso antes de confiar en él para una tarea próxima.",
    "sourceQuote": "Y esto se debía a aquella Tablilla de Autoridad del Señor que llevaban consigo.",
    "sourceCitation": "Los viajes de Marco Polo, volumen I, Prólogo, capítulo VIII (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #10636)",
@@ -67,16 +67,16 @@
   },
   "travels-marco-polo-005": {
    "headline": "Una tela puede llevar el nombre de un lugar",
-   "insight": "Al describir Yasdi, el libro identifica una tela por el nombre ligado a su ciudad y señala que los mercaderes la venden en otras partes. El detalle muestra una manera en que un producto puede llevar noticias de su origen a lugares muy lejanos. Un nombre les ofrece a compradores distantes un vínculo entre un objeto y su ciudad natal.",
-   "takeaway": "Averigua a qué lugar remite una especialidad con nombre propio en tus próximas compras.",
+   "insight": "Al describir Yasdi, el libro identifica una tela por el nombre ligado a su ciudad y señala que los mercaderes la venden en otras partes. El detalle muestra una manera en que un producto puede llevar noticias de su origen a lugares muy lejanos. Un nombre les ofrece a compradores distantes un vínculo entre un objeto y su ciudad de origen.",
+   "takeaway": "Averigua en tus próximas compras qué lugar hay detrás del nombre de un producto típico.",
    "sourceQuote": "Allí tejen en cantidad cierta tela de seda conocida como Yasdi, que los mercaderes llevan a muchas partes para venderla.",
    "sourceCitation": "Los viajes de Marco Polo, volumen I, libro I, capítulo XVI (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #10636)",
-   "deepDive": "El capítulo dedicado a Yasdi es notablemente breve. Entre sus detalles está la clase de tela de seda llamada Yasdi, que los mercaderes distribuyen por otras regiones. El libro destaca una y otra vez los bienes que pueden interesar a lectores que no conocen el lugar, y los nombres de telas son una forma práctica de hacer memorables esas descripciones. Una tela se transporta: alguien que nunca visitó la comarca donde se tejió puede conocerla por los mercados donde se vende.\n\nComo un mismo nombre puede designar tanto una ciudad como su mercancía, hay que fijarse en lo que hace la palabra en cada frase. Tampoco un nombre de lugar garantiza que todo lo que después se venda con él se haya hecho exactamente allí. Polo cuenta una asociación concreta, no da reglas para identificar el origen en todas las épocas. El pasaje abre una forma de leer la geografía del comercio a través de los nombres de los productos, y no solo por el itinerario del mercader que los lleva.",
+   "deepDive": "El capítulo dedicado a Yasdi es notablemente breve. Entre sus detalles está la clase de tela de seda llamada Yasdi, que los mercaderes distribuyen por otras regiones. El libro destaca una y otra vez los bienes que pueden interesar a lectores que no conocen el lugar, y los nombres de telas son una forma práctica de hacer memorables esas descripciones. Una tela se transporta: alguien que nunca visitó la comarca donde se tejió puede conocerla por los mercados donde se vende.\n\nComo un mismo nombre puede designar tanto una ciudad como su mercancía, hay que fijarse en lo que hace la palabra en cada frase. Un nombre de lugar tampoco garantiza que todo lo que después se venda con él se haya hecho exactamente allí. Polo cuenta una asociación concreta, no da reglas para identificar el origen en todas las épocas. El pasaje abre una forma de leer la geografía del comercio a través de los nombres de los productos, y no solo por el itinerario del mercader que los lleva.",
    "bridgePrompt": "¿Qué objetos comunes conservan el nombre de un lugar?",
    "question": "¿Qué relación señala la descripción de Yasdi?",
    "options": [
     "La tela de una ciudad toma el nombre de quienes la compran",
-    "El nombre de una ciudad va unido a una tela muy comerciada",
+    "El nombre de una ciudad se asocia a una tela muy vendida",
     "El nombre de una ciudad alude a su técnica para tejer telas"
    ]
   },
@@ -97,8 +97,8 @@
   },
   "travels-marco-polo-007": {
    "headline": "¿Quién decide qué gemas llegan al mercado?",
-   "insight": "Polo describe cómo el soberano controla la circulación de las piedras preciosas de cierta montaña: se queda con unas y deja salir otras como regalo, tributo o mercancía. El relato explica el sistema como un intento de conservar su valor. Muestra que la abundancia de un recurso en la naturaleza puede ser muy distinta de su disponibilidad en el mercado.",
-   "takeaway": "Pregunta si la escasez de algo que te tienta comprar viene de la producción o de cómo se vende.",
+   "insight": "Polo describe cómo el soberano controla la circulación de las piedras preciosas de cierta montaña: se queda con unas y deja salir otras como regalo, tributo o mercancía. El relato explica el sistema como un intento de conservar su valor. Muestra que lo que hay de un recurso en la naturaleza puede no coincidir con lo que llega al mercado.",
+   "takeaway": "Pregúntate si la escasez de algo que te tienta comprar viene de la producción o de cómo se vende.",
    "sourceQuote": "Pero el rey las acumula todas, y las envía a otros reyes cuando tiene que pagar tributo, o cuando desea ofrecer un presente amistoso; y solo hace vender las que le place.",
    "sourceCitation": "Los viajes de Marco Polo, volumen I, libro I, capítulo XXIX (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #10636)",
    "deepDive": "En el capítulo sobre Badashán, el narrador sitúa la producción de gemas en una montaña concreta y describe la autoridad del rey sobre la extracción y la circulación de las piedras. La cita elegida trata de lo que pasa una vez que las piedras se han acumulado. Algunas van a otros soberanos como parte de las relaciones diplomáticas y otras salen a la venta. Las frases siguientes explican que la restricción busca evitar que la abundancia de piedras les haga perder valor.\n\nConviene distinguir la explicación que ofrece el viajero de un registro comprobado de cantidades y precios. Tampoco hay que confundir el beneficio que buscaba el soberano con el de los mineros, los comerciantes locales o los compradores, cuyas opiniones no aparecen. Dentro de este relato limitado, la gema es a la vez mercancía y regalo político. Su relativa escasez en un mercado lejano podía depender de quién tenía permiso para ponerla en circulación, y no solo de cuánta había en la roca. Es un ejemplo de por qué la historia de los bienes de lujo exige mirar las instituciones además de la geología.",
@@ -107,11 +107,11 @@
    "options": [
     "Espera mantener el valor de las piedras limitando su venta",
     "Espera elevar la producción prometiendo un precio fijo",
-    "Espera que cada piedra cueste lo mismo en toda ciudad"
+    "Espera que cada piedra cueste lo mismo en todas las ciudades"
    ]
   },
   "travels-marco-polo-008": {
-   "headline": "En la montaña, el fuego se porta distinto",
+   "headline": "El fuego se comporta distinto en la montaña",
    "insight": "El relato observa algo sobre el fuego y la cocina en la alta meseta del Pamir, y atribuye la diferencia al frío. La explicación está incompleta: la menor presión atmosférica de las alturas también cambia la combustión y el punto de ebullición del agua. Su valor está en la observación y en la oportunidad de separarla de la explicación que la acompaña.",
    "takeaway": "Anota un resultado inesperado en una tarea de casa antes de decidir qué lo causó.",
    "sourceQuote": "Y debo señalar también que, a causa de este gran frío, el fuego no arde con tanto brillo ni da tanto calor como de costumbre, ni cuece la comida con tanta eficacia.",
@@ -146,7 +146,7 @@
    "takeaway": "Revisa si algo voluminoso que cargas puede reemplazarse sin riesgo por un equivalente más liviano.",
    "sourceQuote": "Y con todo son tan livianos que el valor de diez bezantes no pesa lo que un bezante de oro.",
    "sourceCitation": "Los viajes de Marco Polo, volumen I, libro II, parte I, capítulo XXIV (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #10636)",
-   "deepDive": "El narrador presenta como una maravilla el papel moneda del imperio que vio en Cambaluc. Explica cómo se fabrica y se acepta, y luego ofrece la comparación física de esta cita. Lectores acostumbrados al peso de las monedas podían entender enseguida por qué otro soporte facilitaba transportar valor. Imagina a un mercader que lleva la cantidad descrita en la cita. En papel, ocuparía apenas una fracción de la carga que asocia con esa suma. Esa comodidad física es lo que el narrador capta con su memorable comparación.\n\nNo debemos leer la cifra como un cambio exacto válido para todos los billetes y monedas. El narrador ilustra lo que le pareció importante de esa forma de dinero. Su elogio del sistema no resuelve las preguntas sobre su gestión, y el relato también describe coacción. Aun así, la observación sobre el peso de un objeto portátil puede separarse de las cuestiones más complejas del sistema monetario. El episodio demuestra cómo una comparación con una experiencia física conocida puede explicar por qué es útil un objeto desconocido.",
+   "deepDive": "El narrador presenta como una maravilla el papel moneda del imperio que vio en Cambaluc. Explica cómo se fabrica y se acepta, y luego ofrece la comparación física de esta cita. Los lectores acostumbrados al peso de las monedas podían entender enseguida por qué otro soporte facilitaba transportar valor. Imagina a un mercader que lleva la cantidad descrita en la cita. En papel, ocuparía apenas una fracción de la carga que asocia con esa suma. Esa comodidad física es lo que el narrador capta con su memorable comparación.\n\nNo debemos leer la cifra como un cambio exacto válido para todos los billetes y monedas. El narrador ilustra lo que le pareció importante de esa forma de dinero. Su elogio del sistema no resuelve las preguntas sobre su gestión, y el relato también describe coacción. Aun así, la observación sobre el peso de un objeto portátil puede separarse de las cuestiones más complejas del sistema monetario. El episodio demuestra cómo una comparación con una experiencia física conocida puede explicar por qué es útil un objeto desconocido.",
    "bridgePrompt": "¿Qué objetos son ahora más fáciles de llevar sin haber cambiado de función?",
    "question": "¿Qué ventaja física ve Polo en el papel moneda?",
    "options": [
@@ -159,9 +159,9 @@
    "headline": "Cada camino con el nombre de su destino",
    "insight": "La descripción de Cambaluc elogia una forma de nombrar los caminos: cada gran vía toma el nombre de la provincia a la que conduce. Así los nombres son información útil sobre la dirección y no etiquetas arbitrarias. El detalle atrae la mirada del viajero porque ayuda a orientarse en una red que apenas se conoce.",
    "takeaway": "Cambia esta semana el nombre de una carpeta o etiqueta confusa para que diga lo que contiene.",
-   "sourceQuote": "Has de saber que de esta ciudad de Cambaluc parten muchos caminos y carreteras que conducen a diversas provincias, uno a una provincia, otro a otra; y cada camino recibe el nombre de la provincia a la que lleva; y es un plan muy sensato.",
+   "sourceQuote": "Has de saber que de esta ciudad de Cambaluc parten muchos caminos y calzadas que conducen a diversas provincias, uno a una provincia, otro a otra; y cada camino recibe el nombre de la provincia a la que lleva; y es un plan muy sensato.",
    "sourceCitation": "Los viajes de Marco Polo, volumen I, libro II, parte I, capítulo XXVI (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #10636)",
-   "deepDive": "El capítulo sobre los caminos y mensajeros del Gran Kan empieza imaginando la capital como un punto desde el que salen grandes vías hacia distintas provincias. Antes de describir los alojamientos y las postas, el narrador se detiene a elogiar cómo se nombran esos caminos. Cada uno, dice, toma el nombre de la provincia a la que lleva. Así, quien estaba en la ciudad tenía un lazo entre el camino desconocido y su destino.\n\nLa aprobación del viajero dice más que la simple noticia de que había caminos. La información sobre cómo se organiza una red se vuelve valiosa en cuanto hay que elegir entre sus ramales. Un nombre no reemplaza un mapa ni garantiza que una ruta llegue directamente a su fin, pero puede dar una pista útil. En cambio, quien ya conoce una red complicada quizá no note lo poco que un nombre arbitrario le dice a un recién llegado. El pasaje aísla una dimensión pequeña pero importante del uso de la infraestructura pública: la información que lleva la forma de identificar sus partes.",
+   "deepDive": "El capítulo sobre los caminos y mensajeros del Gran Kan empieza imaginando la capital como un punto desde el que salen grandes vías hacia distintas provincias. Antes de describir los alojamientos y las postas, el narrador se detiene a elogiar cómo se nombran esos caminos. Cada uno, dice, toma el nombre de la provincia a la que lleva. Así, quien estaba en la ciudad tenía un lazo entre el camino desconocido y su destino.\n\nLa aprobación del viajero dice más que la simple noticia de que había caminos. La información sobre cómo se organiza una red se vuelve valiosa en cuanto hay que elegir entre sus ramales. Un nombre no reemplaza un mapa ni garantiza que una ruta llegue directamente a su fin, pero puede dar una pista útil. En cambio, quien ya conoce una red complicada quizá no note lo poco que un nombre arbitrario le dice a un recién llegado. El pasaje destaca un aspecto pequeño pero importante de usar los caminos públicos: la información que hay en la manera de identificar cada uno.",
    "bridgePrompt": "¿Qué etiquetas hacen más fácil entender un sistema desconocido?",
    "question": "¿Qué forma de nombrar los caminos elogia el narrador?",
    "options": [
@@ -189,9 +189,9 @@
    "headline": "El viajero descubre otro combustible",
    "insight": "Al describir Catay, el narrador explica que la gente extrae piedras negras y las usa como combustible, igual que otros usan la leña. Un recurso natural puede volverse una técnica tan familiar para los habitantes que solo sorprende a los de fuera. El relato hace notar esta diferencia cotidiana.",
    "takeaway": "Averigua de dónde viene un material que usas en casa antes de reemplazarlo.",
-   "sourceQuote": "Es un hecho que por todo el país de Catay hay una especie de piedras negras que se encuentran en vetas en las montañas, que ellos extraen y queman como leña.",
+   "sourceQuote": "Es un hecho que por todo el país de Catay hay una especie de piedras negras que se encuentran en vetas en las montañas, y que extraen y queman como leña.",
    "sourceCitation": "Los viajes de Marco Polo, volumen I, libro II, parte I, capítulo XXX (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #10636)",
-   "deepDive": "El breve capítulo sobre las piedras negras de Catay describe lo que hoy reconocemos como carbón. El narrador las presenta como un material que se saca de yacimientos en las montañas y sirve para quemar. Las frases siguientes elogian sus cualidades como combustible y su costo en comparación con la leña. Alguien de fuera que no conociera el carbón en ese uso podía entender el relato al relacionar el recurso desconocido con otro cuya función ya conocía.\n\nLo interesante de esta descripción no es si Polo fue la primera persona extranjera en toparse con el carbón, algo que el pasaje no demuestra. Es la manera en que una técnica común en un lugar entra en el libro como una observación sorprendente para sus lectores. La familiaridad con un material varía según la geografía, el comercio y las costumbres locales. El uso del carbón tiene además graves consecuencias para el ambiente y la salud que el relato medieval no aborda. El pasaje pertenece a la historia de los materiales y combustibles, no es un consejo sobre cómo usarlos. Nos anima a preguntar por qué una práctica le parece notable a quien la cuenta, aunque sea de lo más normal para la gente descrita.",
+   "deepDive": "El breve capítulo sobre las piedras negras de Catay describe lo que hoy reconocemos como carbón mineral. El narrador las presenta como un material que se saca de yacimientos en las montañas y sirve para quemar. Las frases siguientes elogian sus cualidades como combustible y su costo en comparación con la leña. Alguien de fuera que no conociera el carbón en ese uso podía entender el relato al relacionar el recurso desconocido con otro cuya función ya conocía.\n\nLo interesante de esta descripción no es si Polo fue la primera persona extranjera en toparse con el carbón, algo que el pasaje no demuestra. Es la manera en que una técnica común en un lugar entra en el libro como una observación sorprendente para sus lectores. La familiaridad con un material varía según la geografía, el comercio y las costumbres locales. El uso del carbón tiene además graves consecuencias para el ambiente y la salud que el relato medieval no aborda. El pasaje pertenece a la historia de los materiales y combustibles, no es un consejo sobre cómo usarlos. Nos anima a preguntar por qué una práctica le parece notable a quien la cuenta, aunque sea de lo más normal para la gente descrita.",
    "bridgePrompt": "¿Qué técnica local de todos los días podría sorprender a alguien de fuera?",
    "question": "¿Qué le parece notable a Polo de las piedras negras?",
    "options": [
@@ -218,7 +218,7 @@
   "travels-marco-polo-015": {
    "headline": "Un puente que también es mercado",
    "insight": "El narrador describe un puente cubierto en Sindafu con casetas de madera donde se ejercen el comercio y los oficios. Que se armen y desarmen cada día muestra que un cruce puede servir para otras actividades sin que edificios permanentes ocupen todo su largo. Las tiendas temporales permiten que el uso del puente cambie a lo largo del día.",
-   "takeaway": "Deja margen para arreglos flexibles cuando organices tu próximo espacio compartido.",
+   "takeaway": "Deja margen para reacomodar las cosas cuando organices tu próximo espacio compartido.",
    "sourceQuote": "Y sobre este puente hay casas en las que se ejerce mucho comercio e industria. Pero estas casas son solo de madera, y se levantan por la mañana y se desarman por la tarde.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro II, parte II, capítulo XLIV (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
    "deepDive": "En el relato sobre Sindafu, un gran río atraviesa la ciudad y lo cruza un puente de piedra cubierto. El narrador describe columnas de mármol y un techo, y luego explica que el puente también alberga casetas de madera para la actividad comercial. El pasaje subraya que estas casetas se arman por la mañana y se desarman por la tarde. Ese pequeño detalle sobre el tiempo distingue al puente, un lugar de usos que cambian cada día, de una estructura bordeada de tiendas permanentes.\n\nNo debemos imaginar en todo un mercado callejero actual ni pretender reconstruir el aspecto exacto de las casetas a partir de este breve pasaje. El relato nos dice lo que al narrador le pareció notable, no todo lo necesario para entender el sistema. Pero sí demuestra que un puente puede describirse por algo más que sus medidas y su capacidad para llevar gente al otro lado del agua. Donde la gente pasa y se detiene, una estructura puede convertirse en lugar de intercambio y trabajo. Una instalación desmontable le da a esa actividad una relación con el espacio distinta de la que daría una construcción fija.",
@@ -226,17 +226,17 @@
    "question": "¿Qué distingue a las casas descritas sobre el puente?",
    "options": [
     "Contienen los aposentos permanentes del soberano",
-    "Las llevan hasta allí los mercaderes que visitan",
-    "Se arman y se desarman todos y cada uno de los días"
+    "Las llevan hasta allí los mercaderes de paso",
+    "Se arman y se desarman cada día"
    ]
   },
   "travels-marco-polo-016": {
    "headline": "La sal sirve de cambio menudo",
-   "insight": "En el relato sobre Caindu, el oro pesado se usa junto con piezas de sal moldeada para las compras pequeñas. La descripción muestra cómo dos sustancias muy distintas pueden funcionar juntas en un sistema de intercambio. La equivalencia de valor entre ellas permite hacer transacciones menores sin monedas convencionales.",
+   "insight": "En el relato sobre Caindu, el oro, que se mide por peso, se usa junto con piezas de sal moldeada para las compras pequeñas. La descripción muestra cómo dos sustancias muy distintas pueden funcionar juntas en un sistema de intercambio. La equivalencia de valor entre ellas permite hacer transacciones menores sin monedas convencionales.",
    "takeaway": "Confirma qué unidad se acepta antes de dar o recibir cambio en un mercado que no conoces.",
    "sourceQuote": "Ahora bien, 80 moldes de esta sal valen un saggio de oro fino, que es un peso así llamado. De modo que esta sal les sirve de cambio menudo.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro II, parte II, capítulo XLVII (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
-   "deepDive": "El capítulo sobre Caindu describe el dinero en términos de varillas de oro y piezas de sal. El oro se calcula por peso, mientras que la sal se presenta en piezas hechas en molde. El viajero da una equivalencia concreta entre ambos y concluye que la sal sirve de cambio menudo. La comparación permitía a alguien habituado a las monedas de metal entender por qué eran útiles esas piezas relativamente pequeñas. A diferencia del papel moneda, lo que aquí se llama cambio menudo es en sí mismo un producto material.\n\nEste informe no fija una proporción exacta de precios para todas las épocas ni prueba que la sal se tratara siempre igual en toda la región. Las unidades son las que reproduce un libro de viajes medieval y no deben usarse como si fueran una lista de precios actual. La importancia del relato está en mostrar materiales diferentes con funciones relacionadas dentro de un mismo sistema de intercambio. La gente podía expresar la relación entre una unidad grande y otras pequeñas sin que todos los objetos monetarios fueran de la misma sustancia. Es una observación más precisa que señalar, sin más, que existía una moneda desconocida.",
+   "deepDive": "El capítulo sobre Caindu habla de un dinero hecho de varillas de oro y piezas de sal. El oro se calcula por peso, mientras que la sal se presenta en piezas hechas en molde. El viajero da una equivalencia concreta entre ambos y concluye que la sal sirve de cambio menudo. La comparación permitía a alguien habituado a las monedas de metal entender por qué eran útiles esas piezas relativamente pequeñas. A diferencia del papel moneda, lo que aquí se llama cambio menudo es en sí mismo un producto material.\n\nEste informe no fija una proporción exacta de precios para todas las épocas ni prueba que la sal se tratara siempre igual en toda la región. Las unidades son las que reproduce un libro de viajes medieval y no deben usarse como si fueran una lista de precios actual. La importancia del relato está en mostrar materiales diferentes con funciones relacionadas dentro de un mismo sistema de intercambio. La gente podía expresar la relación entre una unidad grande y otras pequeñas sin que todos los objetos monetarios fueran de la misma sustancia. Es una observación más precisa que señalar, sin más, que existía una moneda desconocida.",
    "bridgePrompt": "¿Por qué son útiles las denominaciones pequeñas en las compras de todos los días?",
    "question": "¿Qué papel cumple la sal en el sistema descrito?",
    "options": [
@@ -257,7 +257,7 @@
    "options": [
     "Las ciudades vecinas surten de sal a los mercados de Changlu",
     "La sal producida allí llega a mercados vecinos para venderse",
-    "La sal producida allí se vende sobre todo en casas cercanas"
+    "La sal producida allí se vende sobre todo en hogares cercanos"
    ]
   },
   "travels-marco-polo-018": {
@@ -276,7 +276,7 @@
    ]
   },
   "travels-marco-polo-019": {
-   "headline": "Una descripción puede tener su intención",
+   "headline": "Una descripción puede tener un propósito",
    "insight": "Antes de describir Quinsay, el narrador menciona un escrito asociado a la reina del reino derrotado. Según el relato, buscaba convencer al nuevo soberano de perdonar a la ciudad. Ese propósito importa: aunque un documento recoja rasgos reales de un lugar, lo que elige y destaca puede estar al servicio de un argumento.",
    "takeaway": "Pregunta a quién quiere convencer el autor cuando recibas un informe promocional.",
    "sourceQuote": "En esto hablaremos según la declaración escrita que la Reina de este Reino envió a Bayan, el conquistador del país, para que la transmitiera al Gran Kan, a fin de que este conociera la insuperable grandeza de la ciudad y se sintiera movido a salvarla de la destrucción o el daño.",
@@ -285,7 +285,7 @@
    "bridgePrompt": "¿Qué preguntarías sobre la intención de una descripción promocional?",
    "question": "¿Qué propósito atribuye el narrador al escrito?",
    "options": [
-    "Persuadir al nuevo soberano de salvar la ciudad de la ruina",
+    "Persuadir al nuevo soberano de no destruir la ciudad",
     "Guiar por las calles a los funcionarios del nuevo soberano",
     "Describir la residencia de la reina a mercaderes visitantes"
    ]
@@ -294,15 +294,15 @@
    "headline": "Un puerto une a mercaderes lejanos",
    "insight": "El relato describe Zaitón como un puerto frecuentado por barcos de la India que traen bienes costosos. Un puerto relaciona lugares no solo por la geografía, sino por las visitas comerciales que se repiten. Por eso el papel de una ciudad en el comercio puede verse mejor si se sabe de dónde viene su tráfico que si se enumeran sus productos.",
    "takeaway": "Busca el origen de un producto importado que uses con frecuencia.",
-   "sourceQuote": "Has de saber que en esta ciudad está el Puerto de Zaitón, frecuentado por todas las naves de la India, que traen allí especias y toda otra clase de mercancías costosas.",
+   "sourceQuote": "Has de saber que en esta ciudad está el Puerto de Zaitón, frecuentado por todas las naves de la India, que llevan allí especias y toda otra clase de mercancías costosas.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro II, parte III, capítulo LXXXII (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
-   "deepDive": "El capítulo sobre Zaitón comienza describiendo la región que el narrador atraviesa para llegar a la ciudad. Luego identifica su puerto por los barcos y las mercancías que llegan de la India. El párrafo pasa a describir cómo se distribuyen después esos bienes y ofrece comparaciones grandiosas con las cantidades que se llevan a los mercados de Occidente. Conviene leer con cautela esas comparaciones: transmiten la impresión de magnitud de un viajero y no son estadísticas de carga medidas por nadie más.\n\nLa frase inicial es interesante aun sin tomar esas cifras al pie de la letra. Define el puerto por las llegadas que lo vuelven notable para el comercio. Una descripción así desplaza la atención geográfica de la posición exacta de la ciudad en un mapa a los lugares unidos a ella por el intercambio. Los lectores medievales, que pensaban sobre todo en las mercancías que acababan llegando a sus mercados, podían vislumbrar así una economía marítima mucho más amplia. Podemos apreciar el papel que el texto asigna a Zaitón y reconocer a la vez que una historia completa del puerto necesita testimonios de los mercaderes y las comunidades locales que participaban en esa economía.",
+   "deepDive": "El capítulo sobre Zaitón comienza describiendo la región que el narrador atraviesa para llegar a la ciudad. Luego identifica su puerto por los barcos y las mercancías que llegan de la India. El párrafo pasa a describir cómo se distribuyen después esos bienes y ofrece comparaciones grandiosas con las cantidades que se llevan a los mercados de Occidente. Conviene leer con cautela esas comparaciones: transmiten la impresión de magnitud de un viajero y no son estadísticas de carga medidas de forma independiente.\n\nLa frase inicial es interesante aun sin tomar esas cifras al pie de la letra. Define el puerto por las llegadas que lo vuelven notable para el comercio. Una descripción así desplaza la atención geográfica de la posición exacta de la ciudad en un mapa a los lugares unidos a ella por el intercambio. Los lectores medievales que pensaban sobre todo en las mercancías que acababan llegando a sus mercados podían vislumbrar así una economía marítima mucho más amplia. Podemos apreciar el papel que el texto asigna a Zaitón y reconocer a la vez que una historia completa del puerto necesita testimonios de los mercaderes y las comunidades locales que participaban en esa economía.",
    "bridgePrompt": "¿Qué lazos comerciales ayudan a explicar por qué crece una ciudad?",
    "question": "¿Qué relación usa la frase citada para describir Zaitón?",
    "options": [
     "Las naves de Zaitón solo distribuyen bienes en la zona",
     "Las naves de la India llevan allí bienes valiosos",
-    "Las naves de la India evitan comerciar allí mismo"
+    "Las naves de la India evitan comerciar allí directamente"
    ]
   },
   "travels-marco-polo-021": {
@@ -322,11 +322,11 @@
   },
   "travels-marco-polo-022": {
    "headline": "Un nombre viejo para un animal desconocido",
-   "insight": "En Basma el viajero describe unos animales a los que llama unicornios, y habla de su pelaje, sus patas y su cuerno. Suele entenderse que el pasaje describe un rinoceronte, no una criatura legendaria. Muestra cómo un nombre antiguo y conocido puede pegarse a un animal en verdad nuevo y ocultar en parte los detalles de lo observado.",
+   "insight": "En Basma el viajero describe unos animales a los que llama unicornios, y habla de su piel, sus patas y su cuerno. Suele entenderse que el pasaje describe un rinoceronte, no una criatura legendaria. Muestra cómo un nombre antiguo y conocido puede aplicarse a un animal realmente desconocido y ocultar en parte los detalles de lo observado.",
    "takeaway": "Comprueba si una etiqueta desconocida se refiere a algo que conoces con otro nombre.",
    "sourceQuote": "Tienen el pelo como el del búfalo, las patas como las del elefante, y un cuerno en medio de la frente, que es negro y muy grueso.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro III, capítulo IX (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
-   "deepDive": "El relato sobre Basma asocia la palabra unicornio con los rasgos físicos de un animal que, se dice, vive allí. Su tamaño, sus patas, su pelo y su cuerno tienen poco en común con la grácil criatura que suele imaginarse en las historias europeas, y el propio narrador señala la diferencia más adelante en el párrafo. Por lo general se entiende que la descripción habla de un rinoceronte, aunque es difícil determinar la especie exacta a partir de una descripción medieval tan breve. Lo importante del pasaje es que presenta un nombre reconocible junto a detalles que complican la imagen que se asocia con él.\n\nQuien se fiara solo del nombre imaginaría algo muy distinto de la criatura que describe el viajero. Las observaciones permiten corregir esa imagen, sin que haya que aceptar como exacto cada detalle anatómico. Es la diferencia entre el vocabulario del que alguien dispone y los rasgos reales de lo que encuentra. Aunque quien habla no tenga un término exacto para algo desconocido, describir sus rasgos físicos puede dar al público algo con sentido para evaluar.",
+   "deepDive": "El relato sobre Basma asocia la palabra unicornio con los rasgos físicos de un animal que, se dice, vive allí. Su tamaño, sus patas, su pelo y su cuerno tienen poco en común con la grácil criatura que suele imaginarse en las historias europeas, y el propio narrador señala la diferencia más adelante en el párrafo. Por lo general se entiende que la descripción habla de un rinoceronte, aunque es difícil determinar la especie exacta a partir de una descripción medieval tan breve. Lo importante del pasaje es que presenta un nombre reconocible junto a detalles que complican la imagen que se asocia con él.\n\nQuien se fiara solo del nombre imaginaría algo muy distinto de la criatura que describe el viajero. Las observaciones permiten corregir esa imagen, sin que haya que aceptar como exacto cada detalle anatómico. Es la diferencia entre el vocabulario del que alguien dispone y los rasgos reales de lo que encuentra. Aunque quien habla no tenga un término exacto para algo desconocido, describir sus rasgos físicos puede dar al público algo concreto que valorar.",
    "bridgePrompt": "¿Qué nombres conocidos pueden darnos una imagen falsa de algo nuevo?",
    "question": "¿Por qué es más útil la descripción del animal que su viejo nombre solo?",
    "options": [
@@ -352,17 +352,17 @@
   },
   "travels-marco-polo-024": {
    "headline": "Un alimento conocido explica uno extraño",
-   "insight": "El narrador explica un alimento hallado en Fansur diciendo que Marco lo comió en forma de pan. Una comparación familiar puede hacer comprensible una experiencia a lectores que nunca conocieron el ingrediente. Pero la descripción también debe explicar la diferencia, para que no confundan una cosa con la otra.",
+   "insight": "El narrador explica un alimento hallado en Fansur diciendo que Marco lo comió en forma de pan. Una comparación con algo conocido puede hacer comprensible una experiencia para lectores que nunca han visto el ingrediente. Pero la descripción también debe explicar la diferencia, para que no confundan una cosa con la otra.",
    "takeaway": "Describe el sabor o la textura de una comida nueva comparándola con algo que la otra persona conozca.",
    "sourceQuote": "Y te digo que micer Marco Polo, que presenció todo esto, contó que él y los suyos comieron varias veces de esta harina hecha pan, y la encontraron excelente.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro III, capítulo XI (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
-   "deepDive": "El capítulo sobre Fansur incluye un relato de árboles que contienen lo que se describe como harina. El narrador acerca la historia a sus lectores al decir que Marco y los suyos comieron pan hecho con esa sustancia. Su opinión sobre el sabor sirve para comunicar una experiencia que buena parte del público del libro no había tenido. Suele entenderse que el relato se refiere al sagú, un almidón que se obtiene de ciertas palmeras, aunque las palabras de la traducción no son una descripción botánica moderna.\n\nEl viajero explica la sustancia relacionándola con un alimento que conoce. Tiene sentido en un libro que busca explicar a otras personas lo que había encontrado. Pero el pan, como forma de alimento, no identifica una sola planta, y lo que el narrador llama harina no es necesariamente igual a la harina de trigo. El vocabulario familiar une una experiencia desconocida con otra que el público ya tiene. Una buena comparación hace comprensible un objeto nuevo sin hacer creer a quien escucha que los dos son exactamente iguales.",
+   "deepDive": "El capítulo sobre Fansur incluye un relato de árboles que contienen lo que se describe como harina. El narrador acerca la historia a sus lectores al decir que Marco y los suyos comieron pan hecho con esa sustancia. Su opinión sobre el sabor sirve para comunicar una experiencia que buena parte del público del libro no había tenido. Suele entenderse que el relato se refiere al sagú, un almidón que se obtiene de ciertas palmeras, aunque las palabras de la traducción no son una descripción botánica moderna.\n\nEl viajero explica la sustancia relacionándola con un alimento que conoce. Tiene sentido en un libro que busca explicar a otras personas lo que había encontrado. Pero el pan, como forma de alimento, no identifica una sola planta, y lo que el narrador llama harina no es necesariamente igual a la harina de trigo. El uso de palabras conocidas une una experiencia desconocida con otra que el público ya tiene. Una buena comparación hace comprensible un objeto nuevo sin hacer creer a quien escucha que los dos son exactamente iguales.",
    "bridgePrompt": "¿Cómo describirías un sabor nuevo a alguien que nunca lo probó?",
    "question": "¿Por qué le sirve al lector el relato de que comieron pan?",
    "options": [
     "Establece qué cereal se usaba para el pan en ambas regiones",
     "Demuestra que el viajero prefería la comida desconocida",
-    "Une un ingrediente desconocido con una forma familiar"
+    "Une un ingrediente desconocido con una forma conocida"
    ]
   },
   "travels-marco-polo-025": {
@@ -382,23 +382,23 @@
   },
   "travels-marco-polo-026": {
    "headline": "El regreso por mar puede tardar más",
-   "insight": "El relato afirma que los barcos hacen mucho más rápido el viaje de ida a Madagascar y Zanzíbar que el de vuelta. Atribuye la diferencia a las corrientes. La afirmación ilustra por qué no siempre se puede deducir la duración de un viaje por la distancia: las condiciones en un sentido pueden ser muy distintas de las del otro.",
+   "insight": "El relato afirma que los barcos hacen mucho más rápido el viaje de ida a Madagascar y Zanzíbar que el de vuelta. Atribuye la diferencia a las corrientes. La afirmación ilustra por qué la distancia por sí sola no siempre permite deducir cuánto durará un viaje: las condiciones en un sentido pueden ser muy distintas de las del otro.",
    "takeaway": "Reserva tiempo extra para el regreso de una salida cuando las condiciones locales sean distintas.",
    "sourceQuote": "En efecto, las naves de Maabar que visitan esta Isla de Madagascar, y aquella otra de Zanzíbar, llegan allí con velocidad maravillosa, pues, siendo tan grande la distancia, la recorren en 20 días, mientras que el viaje de regreso les lleva más de 3 meses.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro III, capítulo XXXIII (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
-   "deepDive": "El capítulo sobre Madagascar describe varios rasgos extraordinarios de las islas y aguas del sur. Entre ellos está el relato de naves que viajan mucho más rápido en un sentido que en el otro, lo que se explica por una fuerte corriente hacia el sur. La frase citada da duraciones muy precisas, pero no conviene tomarlas como registros de viajes medidos y repetibles. Esta parte del libro se basa en noticias sobre lugares lejanos, contiene graves errores geográficos y da una imagen engañosamente simple de las corrientes marinas de la región.\n\nAun contando con esos problemas, es interesante que el narrador explique la diferencia de duración sin afirmar que la distancia geográfica sea distinta. Un barco no se mueve en un medio inmóvil; las corrientes pueden afectar su avance respecto de la tierra, y otras condiciones también cambian lo que dura una travesía. Por eso la historia se lee mejor como un intento antiguo de interpretar lo que los viajeros contaban del mar que como una guía precisa de las rutas oceánicas actuales.",
+   "deepDive": "El capítulo sobre Madagascar describe varios rasgos extraordinarios de las islas y aguas del sur. Entre ellos está el relato de naves que viajan mucho más rápido en un sentido que en el otro, lo que se explica por una fuerte corriente hacia el sur. La frase citada da duraciones muy precisas, pero no conviene tomarlas como registros de viajes medidos y repetibles. Esta parte del libro se basa en noticias sobre lugares lejanos, contiene graves errores geográficos y da una imagen engañosamente simple de las corrientes marinas de la región.\n\nAun teniendo en cuenta esos problemas, es interesante que el narrador explique la diferencia de duración sin afirmar que la distancia geográfica sea distinta. Un barco no se mueve en un medio inmóvil; las corrientes pueden afectar su avance respecto de la tierra, y otras condiciones también cambian lo que dura una travesía. Por eso la historia se lee mejor como un intento antiguo de interpretar lo que los viajeros contaban del mar que como una guía precisa de las rutas oceánicas actuales.",
    "bridgePrompt": "¿Dónde pueden tardar tiempos distintos la ida y la vuelta?",
    "question": "¿Cómo explica el narrador la diferencia en la duración de los viajes?",
    "options": [
     "Las naves visitan varios puertos distintos en cada tramo",
     "Las naves navegan a favor o en contra de las corrientes",
-    "Las naves hallan otro tiempo en el trayecto de regreso"
+    "Las naves encuentran otro clima en el viaje de regreso"
    ]
   },
   "travels-marco-polo-027": {
    "headline": "Un ave prodigiosa frente a las viejas imágenes",
    "insight": "El relato habla de un ave extraordinaria en unas islas al sur de Madagascar y dice que su descripción no coincide con las imágenes que conocía su público. El ave gigante es un rumor, no un descubrimiento zoológico comprobado. Pero el contraste revela algo importante de estos relatos: una versión nueva puede desafiar una imagen aceptada y seguir siendo poco confiable.",
-   "takeaway": "No repitas una historia asombrosa de internet solo porque suena distinta de otra anterior.",
+   "takeaway": "Evita repetir una historia asombrosa de internet solo porque suena distinta de otra anterior.",
    "sourceQuote": "Se dice que en aquellas otras Islas del sur, que las naves no pueden visitar porque esta fuerte corriente les impide regresar, se encuentra el ave Grifo, que aparece allí en ciertas estaciones. La descripción que se da de ella es, sin embargo, enteramente distinta de como la presentan nuestros relatos y pinturas.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro III, capítulo XXXIII (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
    "deepDive": "El capítulo cuenta historias sobre un ave enorme llamada ruc, o grifo en la traducción. Una descripción atribuida a personas que decían haberla visto difiere de las conocidas representaciones en relatos y pinturas. El narrador transmite luego detalles tan extravagantes que no pueden tomarse como medidas zoológicas exactas. El ruc pertenece a un amplio conjunto de historias legendarias, y nada en la frase citada demuestra que la criatura descrita fuera real.\n\nLo más revelador del pasaje es el contraste entre dos relatos, más que la cuestión de qué criatura representa cada uno. A alguien que informa, una historia novedosa puede parecerle convincente porque no se limita a repetir la imagen esperada. Pero un relato que se aparta de una tradición sigue siendo un relato que hay que poner a prueba. La diferencia entre dos narraciones es un dato sobre las narraciones mismas, no la prueba de que alguna sea verdad. Así, el pasaje advierte al lector actual que no confunda una aparente novedad con una confirmación independiente.",
@@ -414,7 +414,7 @@
    "headline": "La carga cambia de transporte en el camino",
    "insight": "La descripción de Adén explica cómo los bienes que traen de la India las grandes naves siguen viaje por otros medios. En lugar de una travesía sin interrupciones, el relato presenta el comercio como una cadena de transportes sucesivos. El detalle destaca los puertos como lugares donde la carga tiene que cambiar de manos o de vehículo.",
    "takeaway": "Revisa los puntos de transbordo de un envío o una entrega que te importe.",
-   "sourceQuote": "Este Adén es el puerto al que llegan con sus cargamentos muchas de las naves de la India; y desde este puerto los mercaderes llevan las mercancías una distancia de siete días más allá en naves pequeñas.",
+   "sourceQuote": "Este Adén es el puerto al que llegan con sus cargamentos muchas de las naves de la India; y desde este puerto los mercaderes llevan las mercancías siete jornadas más allá en naves pequeñas.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro III, capítulo XXXVI (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
    "deepDive": "El capítulo sobre Adén empieza su descripción del comercio con las naves que llegan al puerto desde la India. La frase citada pasa enseguida a las embarcaciones más pequeñas que, según el informe, continúan el viaje. Las frases siguientes describen el traspaso a camellos y la conexión posterior hacia Alejandría. Las etapas y los plazos son la versión del narrador sobre la ruta y no deben tomarse como un itinerario exacto para un viajero actual. Su interés histórico está en describir los cambios sucesivos en los medios para llevar las mercancías.\n\nUn puerto puede ser importante no solo porque allí termina un comercio, sino porque enlaza distintas formas de transporte en un proceso más largo. Mover bienes por una serie de etapas conectadas requiere más gente y más arreglos de lo que sugiere el relato de un mercader sobre su partida y su llegada. Cada transbordo marca además un punto en que los bienes pasan a formar parte de otra red comercial local. El pasaje nos deja ver un viaje no como una sola línea en un mapa, sino como la combinación de varios sistemas de transporte.",
    "bridgePrompt": "¿Dónde cambia de transportista un paquete antes de llegar a tu puerta?",
@@ -427,11 +427,11 @@
   },
   "travels-marco-polo-029": {
    "headline": "El incienso tiene un origen natural",
-   "insight": "El narrador describe el incienso blanco como un material que sale de los árboles, con una resina que, según se dice, fluye sin necesidad de cortar la corteza. La observación une una mercancía conocida con la planta que la produce. Hace que el origen de un bien terminado o procesado forme parte de la geografía del viaje.",
+   "insight": "El narrador describe el incienso blanco como un material que sale de los árboles, incluida una resina que, según se dice, fluye sin necesidad de cortar la corteza. La observación une una mercancía conocida con la planta que la produce. Hace que el origen de un bien terminado o procesado forme parte de la geografía del viaje.",
    "takeaway": "Averigua qué planta da la fragancia de un producto que uses a menudo.",
-   "sourceQuote": "A veces también fluye del árbol sin ninguna incisión; esto se debe al gran calor del sol allí.",
+   "sourceQuote": "A veces también fluye del árbol sin ninguna incisión; esto se debe al gran calor del sol en aquel lugar.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro III, capítulo XXXVIII (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
-   "deepDive": "El relato sobre Dhofar señala el incienso como un producto destacado y describe brevemente los árboles de los que procede. La frase citada se refiere a la afirmación de que el material a veces fluye sin que se abra la corteza a propósito, algo que el narrador atribuye al calor del sol. Suele entenderse que habla del olíbano, una resina de ciertos árboles y no una sustancia creada en un taller. El pasaje por sí solo no demuestra que el factor ambiental que cita el narrador explique toda la exudación natural.\n\nPara quien lee un relato de viajes, su interés está en la conexión entre una sustancia que quizá solo conozca después de que ha viajado por el comercio y el ser vivo del que se obtiene. Esta explicación amplía el significado del producto más allá de su aroma, su precio o su uso. En el relato, el árbol mismo se vuelve un rasgo geográfico importante. El pasaje ofrece un pequeño ejemplo de cómo la historia natural de una mercancía empieza a asomar dentro de una narración ocupada en el comercio.",
+   "deepDive": "El relato sobre Dhofar señala el incienso como un producto destacado y describe brevemente los árboles de los que procede. La frase citada se refiere a la afirmación de que el material a veces fluye sin que se abra la corteza a propósito, algo que el narrador atribuye al calor del sol. Suele entenderse que habla del olíbano, una resina de ciertos árboles y no una sustancia creada en un taller. El pasaje por sí solo no demuestra que el factor ambiental que cita el narrador explique todos los casos en que la resina brota de forma natural.\n\nPara quien lee un relato de viajes, su interés está en la conexión entre una sustancia que quizá solo conozca después de que ha viajado por el comercio y el ser vivo del que se obtiene. Esta explicación amplía el significado del producto más allá de su aroma, su precio o su uso. En el relato, el árbol mismo se vuelve un rasgo geográfico importante. El pasaje ofrece un pequeño ejemplo de cómo la historia natural de una mercancía empieza a asomar dentro de una narración ocupada en el comercio.",
    "bridgePrompt": "¿Qué aromas conocidos vienen de plantas que no sabrías identificar?",
    "question": "¿Qué relación establece el pasaje de Dhofar sobre el incienso?",
    "options": [
@@ -441,12 +441,12 @@
    ]
   },
   "travels-marco-polo-030": {
-   "headline": "Lo conocido necesita menos explicación",
+   "headline": "Los lugares conocidos necesitan menos explicación",
    "insight": "El último capítulo explica por qué dice tan poco sobre lugares que los mercaderes y marineros de su público visitaban con frecuencia. La selección depende en parte de lo que los lectores ya saben. Un relato sobre lugares desconocidos puede moldearse no solo por el itinerario del autor, sino por los intereses y conocimientos de quienes lo escuchan.",
    "takeaway": "Quita de un mensaje una explicación que quien lo recibe ya conozca bien.",
    "sourceQuote": "Pero me parece tarea innecesaria e inútil hablar de lugares que la gente visita todos los días. Pues son tantos los que navegan constantemente por todo ese mar, venecianos, genoveses, pisanos y muchos otros, que todo el mundo lo sabe todo sobre él, y esa es la razón por la que lo paso por alto y nada digo de él.",
    "sourceCitation": "Los viajes de Marco Polo, volumen II, libro IV, capítulo XXXIV (traducción al inglés de Henry Yule, revisión de Henri Cordier, 1903; Project Gutenberg #12410)",
-   "deepDive": "Al cierre del libro, el narrador se detiene a señalar que ha dejado fuera algunos lugares porque, según dice, ya son conocidos. Explica que mucha gente navega habitualmente por las aguas del Mar Mayor y que, por eso, no tiene mucho sentido describir esos lugares en detalle. Esto es distinto de la ocasión anterior en que omite partes de una isla porque Marco no las había visitado. La razón no es una supuesta falta de información, sino una suposición sobre lo que sabe el público.\n\nLa explicación sugiere un criterio de selección que puede haber afectado a toda la obra. Quienes se interesan por lo desconocido no sabrán necesariamente por el itinerario qué regiones fueron más importantes para el viajero ni cuáles eran las más concurridas. Algunos lugares pueden recibir menos descripción justamente porque el narrador espera que los lectores ya hayan oído de ellos por otras personas. Esto hace de la obra no solo un mapa de experiencias, sino una experiencia contada a un público concreto en un momento concreto.",
+   "deepDive": "Al cierre del libro, el narrador se detiene a señalar que ha dejado fuera algunos lugares porque, según dice, ya son conocidos. Explica que mucha gente navega habitualmente por las aguas del Mar Mayor y que, por eso, no tiene mucho sentido describir esos lugares en detalle. Esto es distinto de la ocasión anterior en que omite partes de una isla porque Marco no las había visitado. La razón no es una supuesta falta de información, sino una suposición sobre lo que sabe el público.\n\nLa explicación sugiere un criterio de selección que puede haber afectado a toda la obra. Quienes se interesan por lo desconocido no sabrán necesariamente por el itinerario qué regiones fueron más importantes para el propio viajero ni cuáles eran las más concurridas. Algunos lugares pueden recibir menos descripción justamente porque el narrador espera que los lectores ya hayan oído de ellos por otras personas. Esto hace de la obra no solo un mapa de experiencias, sino una experiencia contada a un público concreto en un momento concreto.",
    "bridgePrompt": "¿Qué información puedes omitir sin problema ante un público que ya conoce el tema?",
    "question": "¿Por qué el narrador pasa por alto el Mar Mayor?",
    "options": [
