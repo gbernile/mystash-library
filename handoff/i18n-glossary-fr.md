@@ -94,3 +94,11 @@ Use the established French forms consistently in titles, citations and body text
 | Hierius (Augustine) | Hiérius |
 | Ambrose (Augustine) | Ambroise |
 | Manichaeism | manichéisme |
+| deism (Paine) | déisme |
+| protectionist duties (Bastiat) | droits de douane protecteurs |
+| spoliation (Bastiat) | spoliation |
+| opportunity cost (economics) | coût d’opportunité |
+| possession / property (Proudhon) | possession / propriété |
+| prescription (Proudhon, legal acquisition) | prescription |
+| sociability (Proudhon) | sociabilité |
+| community (Proudhon, historical communism) | communauté |
