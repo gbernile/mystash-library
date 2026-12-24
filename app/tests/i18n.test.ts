@@ -90,9 +90,9 @@ test('no words reach the screen without going through t()', () => {
   assert.deepEqual(loose, []);
 });
 
-test('Italian has every phrase of the museum', () => {
+test('Italian and Spanish have every phrase of the museum', () => {
   assert.ok(used.phrases.size > 400 && used.counted.size > 20);
-  assert.deepEqual([...used.phrases, ...used.counted].filter((key) => !(key in it)), []);
+  for (const dictionary of [it, es]) assert.deepEqual([...used.phrases, ...used.counted].filter((key) => !(key in dictionary)), []);
 });
 
 test('no dictionary has a phrase the museum doesn’t use, or loses a part of one', () => {
