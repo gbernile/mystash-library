@@ -3,7 +3,7 @@
  "book": "art-of-writing",
  "title": "On the Art of Writing",
  "author": "Arthur Quiller-Couch",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "art-of-writing-001": {
    "headline": "Lee buscando lo que el autor quiere decir",
@@ -26,7 +26,7 @@
    "takeaway": "Escribe una explicación breve de algo que sepas para una persona que nunca haya oído hablar de ello.",
    "sourceQuote": "Sí, les propongo muy en serio que aquí en Cambridge practiquemos la escritura: que la practiquemos no solo para nuestro propio progreso, sino para hacer, o al menos intentar hacer, de la escritura adecuada, diáfana, precisa y persuasiva un sello reconocible de todo lo que salga de nuestra Escuela de Inglés.",
    "sourceCitation": "On the Art of Writing, Conferencia II, La práctica de la escritura (1916; Standard Ebooks)",
-   "deepDive": "La propuesta aparece en su segunda conferencia, y él espera que sorprenda. La literatura inglesa era una materia joven en Cambridge, y casi siempre se estudiaba como algo terminado. Él compara ese enfoque con una colección de plantas secas. Para él, el inglés es un arte vivo al que las personas presentes en la sala todavía pueden aportar.\n\nPone como ejemplo la pintura. A nadie se le ocurriría enseñar a los jóvenes pintores solo a admirar cuadros antiguos, y cita al pintor Joshua Reynolds, que hacía que sus alumnos aprendieran de los maestros para que pudieran crear cosas nuevas.\n\nLas cuatro metas han envejecido bien. Sirven tanto para una carta al dueño de tu casa como para un ensayo. Pero son objetivos, no instrucciones, y el resto del libro intenta completarlos. Además, hablaba a un grupo pequeño y privilegiado de estudiantes, todos ya muy leídos, lo que ayuda a entender su confianza.",
+   "deepDive": "La propuesta aparece en su segunda conferencia, y él espera que sorprenda. La literatura inglesa era una materia joven en Cambridge, y casi siempre se estudiaba como algo terminado. Él compara ese enfoque con una colección de plantas secas. Para él, el inglés es un arte vivo al que las personas presentes en la sala todavía pueden aportar.\n\nPone como ejemplo la pintura. A nadie se le ocurriría enseñar a los jóvenes pintores solo a admirar cuadros antiguos, y cita al pintor Joshua Reynolds, que hacía que sus alumnos aprendieran de los maestros para que pudieran crear cosas nuevas.\n\nLas cuatro metas han envejecido bien. Sirven tanto para una carta a tu arrendador como para un ensayo. Pero son objetivos, no instrucciones, y el resto del libro intenta darles contenido. Además, hablaba a un grupo pequeño y privilegiado de estudiantes, todos ya muy leídos, lo que ayuda a entender su confianza.",
    "bridgePrompt": "¿Cómo cambia la práctica de escribir la manera en que una persona lee literatura?",
    "question": "¿Qué propone Quiller-Couch que hagan los estudiantes de literatura?",
    "options": [
@@ -47,16 +47,16 @@
    "options": [
     "El conocimiento que el alumno tiene de la historia del oficio",
     "La capacidad del alumno para reproducir obras consagradas",
-    "La práctica propia del oficio artístico por parte del alumno"
+    "La práctica del oficio artístico por el propio alumno"
    ]
   },
   "art-of-writing-004": {
    "headline": "Aprovecha al máximo el registro que ya tienes",
    "insight": "Un principiante no necesita muchos estilos, solo usar bien el que tiene a mano. Quiller-Couch lo piensa como la música: con pocas notas ya puedes tocar una melodía agradable. Lo que cuenta es que las palabras le queden bien al tema y a la ocasión, y eso es posible mucho antes de tener un registro amplio.",
    "takeaway": "Escribe una nota corta con palabras sencillas que ya conozcas, en vez de buscar otras que impresionen.",
-   "sourceQuote": "¡Ya ves, oh mi modesto amigo!, que tu gama no necesita ser muy amplia para empezar. Lo importante es que dentro de ella aprendas a tocar con decoro.",
+   "sourceQuote": "Ya ves, ¡oh, mi modesto amigo!, que tu gama no necesita ser muy amplia para empezar. Lo importante es que dentro de ella aprendas a tocar con decoro.",
    "sourceCitation": "On the Art of Writing, Conferencia II, La práctica de la escritura (1916; Standard Ebooks)",
-   "deepDive": "Acaba de leer a sus estudiantes una definición grandiosa del estilo, de Benjamin Jowett, el traductor de Platón. Pide la capacidad de decir cualquier cosa y tocar cualquier nota del sentimiento humano sin un tono falso. Se da cuenta de que esto podría asustar a un estudiante modesto, así que añade estas dos frases amables.\n\nForman parte de lo que dice sobre la adecuación, la primera de sus cuatro metas para escribir bien. Usa una palabra antigua, “becomingly”, que aquí quiere decir de manera apropiada. Una nota de agradecimiento y un discurso fúnebre piden notas distintas, y ninguno las pide todas.\n\nLas palabras “para empezar” importan. Él sí espera que el registro crezca con la lectura y la práctica, y quedarse para siempre en lo que se siente seguro sería no entenderlo. Su consejo trata de por dónde empezar: toca las notas que tienes, tócalas bien y añade otras más tarde.",
+   "deepDive": "Acaba de leer a sus estudiantes una definición grandiosa del estilo, de Benjamin Jowett, el traductor de Platón. Esa definición pide la capacidad de decir cualquier cosa y tocar cualquier nota del sentimiento humano sin un tono falso. Se da cuenta de que esto podría asustar a un estudiante modesto, así que añade estas dos frases amables.\n\nForman parte de lo que dice sobre la adecuación, la primera de sus cuatro metas para escribir bien. Usa una palabra antigua, “becomingly”, que aquí quiere decir de manera apropiada. Una nota de agradecimiento y un discurso fúnebre piden notas distintas, y ninguno las pide todas.\n\nLas palabras “para empezar” importan. Él sí espera que el registro crezca con la lectura y la práctica, y quedarse para siempre en lo que te resulta cómodo sería no entenderlo. Su consejo trata de por dónde empezar: toca las notas que tienes, tócalas bien y añade otras más tarde.",
    "bridgePrompt": "¿Cómo puedo expresarme bien mientras todavía estoy aprendiendo a escribir?",
    "question": "¿Qué recomienda Quiller-Couch a alguien con un registro de expresión limitado?",
    "options": [
@@ -67,12 +67,12 @@
   },
   "art-of-writing-005": {
    "headline": "Comprueba que te entienden",
-   "insight": "Escribir con claridad hace que te entiendan con más facilidad y seguridad. Para Quiller-Couch ese es el primer propósito del habla, así que la claridad va antes que la elegancia. La verdadera prueba ocurre en la mente del lector. Una frase que le parece sencilla a quien la escribió igual ha fallado si el lector la entiende mal.",
+   "insight": "Escribir con claridad hace que te entiendan con más facilidad y seguridad. Para Quiller-Couch ese es el primer propósito del habla, así que la claridad va antes que la elegancia. La verdadera prueba ocurre en la mente del lector. Una frase que le parece sencilla a quien la escribió ha fallado de todos modos si el lector la entiende mal.",
    "takeaway": "Pídele a alguien que te diga qué entendió de un aviso breve que hayas escrito.",
    "sourceQuote": "Cuanto más claramente escribas, con más facilidad y seguridad te entenderán.",
    "sourceCitation": "On the Art of Writing, Conferencia II, La práctica de la escritura (1916; Standard Ebooks)",
-   "deepDive": "La claridad es una de las cuatro metas que fija para la escritura, y a menudo la llama con una palabra antigua, “perspicuity”. En esta conferencia le dedica poco espacio, porque cree que el caso es obvio. La gente habla para que la entiendan, así que cuanto más clara sea, mejor.\n\nLo que es obvio en teoría es difícil de hacer. El autor ya conoce toda la historia y no ve fácilmente lo que falta en la página. Por eso, mostrar un borrador a alguien que no sabe nada del asunto te dice más que releerlo por tu cuenta.\n\nClaro no significa sencillo para todo el mundo. Una nota entre dos médicos puede ser perfectamente clara y aun así desconcertar a los demás. Y cierta poesía gana al ser difícil de atrapar, como sin duda sabía Quiller-Couch, que amaba la poesía. Su regla encaja mejor donde un mensaje tiene que llegar.",
-   "bridgePrompt": "¿Cómo puedo comprobar si un mensaje es tan claro para otros como para mí?",
+   "deepDive": "La claridad es una de las cuatro metas que fija para la escritura, y a menudo la llama con una palabra antigua, “perspicuity”. En esta conferencia le dedica poco espacio, porque le parece algo evidente. La gente habla para que la entiendan, así que cuanto más clara sea, mejor.\n\nLo que es obvio en teoría es difícil de hacer. El autor ya conoce toda la historia y no ve fácilmente lo que falta en la página. Por eso, mostrar un borrador a alguien que no sabe nada del asunto te dice más que releerlo por tu cuenta.\n\nClaro no significa sencillo para todo el mundo. Una nota entre dos médicos puede ser perfectamente clara y aun así desconcertar a los demás. Y cierta poesía gana al ser difícil de atrapar, como sin duda sabía Quiller-Couch, que amaba la poesía. Su regla encaja mejor donde un mensaje tiene que llegar.",
+   "bridgePrompt": "¿Cómo puedo comprobar si un mensaje es tan claro para los lectores como para mí?",
    "question": "¿Por qué es importante para Quiller-Couch escribir con claridad?",
    "options": [
     "Deja los significados poco conocidos más abiertos a interpretación",
@@ -99,14 +99,14 @@
    "headline": "La palabra impresa todavía tiene voz",
    "insight": "Detrás de cada página impresa hay una voz. La escritura nació como una forma de conservar el habla, y los lectores todavía oyen algo mientras sus ojos recorren la línea. Un autor que lo recuerda notará dónde tropieza una frase, dónde necesita un respiro y dónde cae el peso, aunque nadie llegue a leerla en voz alta.",
    "takeaway": "Lee en voz alta un párrafo que hayas escrito para oír dónde sus palabras y pausas suenan naturales.",
-   "sourceQuote": "No olvido que el libro impreso —la palabra escrita— presupone una voz que habla, y siempre debe tener detrás, en nosotros, algún sentido de esa voz.",
+   "sourceQuote": "No olvido que el libro impreso —la palabra escrita— presupone una voz que habla, y siempre debe tener detrás cierta percepción nuestra de esa voz que habla.",
    "sourceCitation": "On the Art of Writing, Conferencia III, Sobre la diferencia entre el verso y la prosa (1916; Standard Ebooks)",
    "deepDive": "El comentario aparece en una conferencia sobre en qué se diferencia el verso de la prosa. Quiller-Couch ha estado explicando que la poesía primero se cantaba o se salmodiaba. Los poemas de Homero se interpretaban con un instrumento de cuerda, y los versos líricos de Safo eran canciones. Recuerda a sus estudiantes que la palabra balada significó alguna vez una canción para bailar.\n\nÉl es realista sobre lo que ha cambiado. Casi ningún poeta de los últimos ciento cincuenta años, dice, escribió principalmente para que lo cantaran. Hoy la mayoría de la gente lee en silencio tanto poemas como prosa, y él no les pide que vuelvan atrás.\n\nTener presente una voz es distinto de escribir como la gente conversa. El habla real está llena de huecos, repeticiones y frases a medias, que se ven raros en letra impresa. Algunos textos útiles, como las tablas y los horarios, casi no tienen voz. En la mayoría de los demás escritos, leer una página en voz alta sigue siendo una forma rápida de encontrar sus puntos débiles.",
    "bridgePrompt": "¿Qué puede revelar leer en voz alta una frase escrita sobre cómo funciona?",
    "question": "¿Qué quiere Quiller-Couch que los escritores recuerden sobre lo impreso?",
    "options": [
     "La palabra escrita debe copiar los hábitos del habla",
-    "La palabra escrita tiene un sentido de la voz que habla",
+    "La palabra escrita lleva detrás una voz que habla",
     "La palabra escrita sigue el ritmo del verso hablado"
    ]
   },
@@ -159,7 +159,7 @@
    "headline": "Cuidado con los sustantivos vacíos en tus borradores",
    "insight": "Algunos sustantivos ocupan espacio sin decirle nada al lector. Quiller-Couch enumera a los sospechosos habituales, entre ellos “case” (caso), “nature” (naturaleza), “character” (carácter) y “degree” (grado), y les dice a los escritores que se detengan cada vez que aparezca uno. A menudo la frase queda más corta y clara sin él. La palabra en sí es solo una señal de que la idea quizá se esté escondiendo.",
    "takeaway": "Encierra en un círculo un sustantivo vago en un mensaje que hayas redactado y, si hace falta, cámbialo por una expresión más precisa.",
-   "sourceQuote": "Siempre que en tus lecturas tropieces con una de estas palabras, “caso”, “instancia”, “carácter”, “naturaleza”, “condición”, “persuasión”, “grado” —siempre que al escribir tu pluma te traicione y caiga en una u otra de ellas—, detente y reflexiona.",
+   "sourceQuote": "Siempre que en tus lecturas tropieces con una de estas palabras, “caso”, “instancia”, “carácter”, “naturaleza”, “condición”, “persuasión”, “grado” —siempre que al escribir tu pluma te traicione y te entregue a una u otra de ellas—, detente y reflexiona.",
    "sourceCitation": "On the Art of Writing, Conferencia V, Interludio: Sobre la jerga (1916; Standard Ebooks)",
    "deepDive": "La regla viene de su conferencia sobre la jerga, probablemente la parte más conocida del libro. Por jerga no se refiere a los términos técnicos. Se refiere al lenguaje inflado de los funcionarios y los periódicos, que dice “en el caso del difunto John Jenkins, el ataúd” cuando quiere decir el ataúd de John Jenkins.\n\nLa jerga tiene dos vicios principales, dice. Toma el camino largo y prefiere los sustantivos abstractos y borrosos a las cosas que se pueden tocar y ver. Llama a “case” el hijo más querido de la jerga y les da a sus estudiantes una página de ejemplos reales para corregir.\n\nAdmite que sus reglas son muy rudimentarias, una especie de primeros auxilios. Cada una de estas palabras tiene un trabajo honesto que hacer. Los médicos tienen casos, las novelas tienen personajes (“characters”) y el agua puede estar en malas condiciones. Así que el consejo es detenerse y pensar, y no le pide a nadie que tache las palabras apenas las vea.",
    "bridgePrompt": "¿Cómo puedo reconocer una palabra que abulta una frase sin aportarle sentido?",
@@ -173,7 +173,7 @@
   "art-of-writing-012": {
    "headline": "Repetir un nombre puede evitar confusiones",
    "insight": "Llamar “Byron” a Byron diez veces es mejor que llamarlo de diez maneras distintas. Quiller-Couch se ríe de un estudiante que era demasiado tímido para repetir el nombre y no paraba de inventar títulos grandiosos. El lector entonces tiene que deducir, una y otra vez, que todas esas personas son un solo hombre. Decir el mismo nombre mantiene las cosas claras.",
-   "takeaway": "Cambia en un mensaje una etiqueta alternativa que confunda por el mismo nombre claro que usaste antes.",
+   "takeaway": "Cambia en un mensaje un nombre alternativo que confunda por el mismo nombre claro que usaste antes.",
    "sourceQuote": "Pero mi estudiante tiene la ruborosa sensación de que llamar Byron a Byron dos veces en una página es una falta de delicadeza.",
    "sourceCitation": "On the Art of Writing, Conferencia V, Interludio: Sobre la jerga (1916; Standard Ebooks)",
    "deepDive": "Es un placer leer sobre el ensayo del estudiante. Byron se convierte en “ese poeta grande pero desigual”, luego en “el sombrío señor de Newstead”, después en “el meteórico niño mimado de la sociedad” y más tarde en “el mártir de Mesolongi”. Quiller-Couch dice que le costó tanto no perderlo de vista como a un dios que cambia de forma.\n\nTambién considera esto jerga, pero con una causa distinta. La mayor parte de la jerga viene de la pereza, dice, y esta viene de la timidez, que le parece peor. El estudiante temía parecer torpe. Muchas personas aprenden en la escuela que repetir una palabra es un error, y el miedo se les queda.\n\nTambién se puede repetir de más. “Él” y “el poeta” están muy bien cuando nadie puede confundirse sobre quién se trata, y una nueva descripción es bienvenida cuando nos dice algo nuevo. El problema empieza cuando la etiqueta cambia solo para no decir la misma palabra, sobre todo en las instrucciones, donde dos nombres sugieren dos cosas.",
@@ -187,9 +187,9 @@
   },
   "art-of-writing-013": {
    "headline": "Cada parte de la frase debe aportar algo",
-   "insight": "Pulir las palabras de una frase no ayuda si la mitad no dice nada nuevo. Quiller-Couch recorta una línea torpe sobre un juego hasta que se lee con fluidez, y entonces ve que sigue diciendo lo mismo dos veces. Si a alguien no le importa quién gana, ya sabemos que le da igual. Una de las dos mitades tiene que irse.",
+   "insight": "Pulir las palabras de una frase no ayuda si la mitad no dice nada nuevo. Quiller-Couch recorta una línea torpe sobre un juego hasta que se lee con fluidez, y entonces ve que sigue diciendo lo mismo dos veces. Si a alguien no le importa quién gana, ya sabemos que le da igual. Hay que quitar una de las dos mitades.",
    "takeaway": "Quita una parte de una frase que hayas escrito si solo repite lo que viene justo antes.",
-   "sourceQuote": "Aun así, la frase sigue siendo absurda: pues la segunda cláusula no hace más que repetir la primera sin añadir una sola jota.",
+   "sourceQuote": "Aun así, la frase sigue siendo absurda: pues la segunda cláusula no hace más que repetir la primera sin añadir ni una jota.",
    "sourceCitation": "On the Art of Writing, Conferencia V, Interludio: Sobre la jerga (1916; Standard Ebooks)",
    "deepDive": "Corrige la frase delante de sus estudiantes, paso a paso. Empieza con un hombre que era “entirely indifferent as to the results of the game, caring nothing at all as to whether I had losses or gains”, algo así como totalmente indiferente en lo referente a los resultados del juego, sin importarle en absoluto en lo referente a si tenía pérdidas o ganancias. Quita el innecesario “as to” (“en lo referente a”) y luego cambia “had losses” (“tenía pérdidas”) por “lose” (“perdía”).\n\nAhora suena a inglés de verdad, y aun así él la llama absurda. Su versión final es “I was careless if I won or lost” (“Me daba igual ganar o perder”). El ejemplo muestra dos tareas distintas al corregir: ordenar las palabras y preguntar qué aporta cada parte.\n\nDecir algo dos veces puede estar bien. Los oradores repiten una idea para que el público la capte, y las oraciones, las canciones y los poemas lo hacen para causar efecto. El propio Quiller-Couch amaba la Biblia, donde muchos versículos dicen una cosa de dos maneras. Su blanco es la repetición que nadie eligió, la que se cuela porque el autor no estaba escuchando.",
    "bridgePrompt": "¿Cómo sé si repito una idea para dar énfasis o solo estoy desperdiciando palabras?",
@@ -234,7 +234,7 @@
    "headline": "Deja que verbos claros lleven la acción",
    "insight": "La prosa vigorosa te dice quién hizo qué. Quiller-Couch aconseja elegir verbos que actúen directamente sobre algo, como en “ella cerró la puerta”, y mantenerlos en voz activa. En una frase pasiva la acción se queda quieta detrás de palabritas como “es” y “fue”, y quien actuó puede perderse de vista.",
    "takeaway": "Pasa a voz activa una frase pasiva de un borrador si decir quién hizo qué aclara su sentido.",
-   "sourceQuote": "En general, usen verbos transitivos, que golpeen su objeto; y úsenlos en voz activa, evitando la pasiva estacionaria, con sus pequeños auxiliares “es” y “fue”, y sus participios que le tapan la luz a los adjetivos, que deberían ser pocos.",
+   "sourceQuote": "En general, usen verbos transitivos, que golpeen su objeto; y úsenlos en voz activa, evitando la pasiva estacionaria, con sus pequeños auxiliares “es” y “fue”, y sus participios que les tapan la luz a los adjetivos, que deberían ser pocos.",
    "sourceCitation": "On the Art of Writing, Conferencia VII, Algunos principios reafirmados (1916; Standard Ebooks)",
    "deepDive": "Esta es una de las reglas de una lista corta que repite en una conferencia posterior, después de su ataque a la jerga. Las otras son preferir la palabra concreta a la abstracta y la palabra directa a la que da rodeos. También quiere pocos adjetivos.\n\nSu propio ejemplo, en la conferencia sobre la jerga, es “They gave him a silver teapot” (“Le dieron una tetera de plata”), que le gusta, frente a “He was made the recipient of a silver teapot” (“Fue hecho destinatario de una tetera de plata”), que no. Consejos parecidos se volvieron después habituales en muchos manuales de inglés.\n\nÉl empieza con “En general”, y la expresión importa. A veces nadie sabe quién lo hizo, o da lo mismo: “El puente fue construido en 1890” es una frase perfectamente válida. Él mismo usa la pasiva de vez en cuando. También elogia el estilo activo como “masculino”, una idea de su época que no tiene nada que ver con la gramática. Lo útil es preguntarse quién actúa y si el lector necesita saberlo.",
    "bridgePrompt": "¿Cuándo la voz activa hace que una frase sea más fácil de entender?",
@@ -246,8 +246,8 @@
    ]
   },
   "art-of-writing-017": {
-   "headline": "El origen de una palabra no decide",
-   "insight": "Dos reglas populares dicen a los escritores que prefieran las palabras cortas a las largas y las del inglés antiguo a las que vienen del latín o del francés. Quiller-Couch cree que ambas están equivocadas. Hacen falta tantas excepciones que no queda nada útil. Una palabra se gana su lugar haciendo su trabajo, y su largo o su historia familiar dicen poco sobre eso.",
+   "headline": "El origen no decide qué palabra elegir",
+   "insight": "Dos reglas populares dicen a los escritores que prefieran las palabras cortas a las largas y las del inglés antiguo a las que vienen del latín o del francés. Quiller-Couch cree que ambas están equivocadas. Hacen falta tantas excepciones que no queda nada útil. Una palabra se gana su lugar haciendo su trabajo, y su longitud o su historia familiar dicen poco sobre eso.",
    "takeaway": "Elige en una frase la palabra que mejor exprese lo que quieres decir, en vez de tomar automáticamente la más corta.",
    "sourceQuote": "Pero estos dos preceptos tendrían ustedes que modificarlos con una sarta tan larga de excepciones que no se los recomiendo. De hecho, los considero falsos en teoría y probablemente fatales en la práctica.",
    "sourceCitation": "On the Art of Writing, Conferencia VII, Algunos principios reafirmados (1916; Standard Ebooks)",
@@ -294,7 +294,7 @@
    "headline": "Pon el énfasis donde corresponde",
    "insight": "Cada frase tiene un punto donde corresponde el acento, y un escritor tiene que aprender a oírlo. La palabra más importante debe estar donde el lector la sienta. Si queda enterrada en el medio, se pierde entre sus vecinas, y la frase pierde el equilibrio junto con su sentido.",
    "takeaway": "Lee una frase en voz alta dos veces, cambiando la palabra que acentúas, y fíjate qué sentido funciona mejor.",
-   "sourceQuote": "Quisiera insistirles en que en cada frase hay un punto justo de énfasis que deben adiestrar sus oídos para detectar.",
+   "sourceQuote": "Quisiera insistirles en que en cada frase hay un punto justo de énfasis, y que deben adiestrar el oído para detectarlo.",
    "sourceCitation": "On the Art of Writing, Conferencia VII, Algunos principios reafirmados (1916; Standard Ebooks)",
    "deepDive": "Empieza con un consejo del maestro romano Quintiliano: una palabra fuerte en medio de una frase se pasa por alto fácilmente, mientras que la misma palabra al final se queda en la mente. Luego pone esto a prueba con un célebre versículo de la Biblia: “Ha caído, ha caído Babilonia, la gran ciudad”.\n\nEn la versión inglesa (“Babylon is fallen, is fallen, that great city”), el acento llega pronto, por la repetición, y los traductores dejan que la frase se cierre suavemente con “that great city” (“la gran ciudad”). Así que el final es un lugar fuerte, aunque no el único. Por eso les dice a sus estudiantes que eduquen el oído y no les entrega una fórmula.\n\nTambién lee un ejemplo espantoso, en el que a una pregunta sencilla sobre el clima de primavera en Japón le sigue una larga lista de franelas, fajas y sombreros. Al final nadie recuerda la pregunta. Su afirmación de que cada frase tiene exactamente un punto justo es una simplificación de profesor, ya que las mismas palabras pueden acentuarse de distintas maneras con distintos fines.",
    "bridgePrompt": "¿Cómo puede un cambio de énfasis alterar lo que comunica una frase?",
@@ -306,7 +306,7 @@
    ]
   },
   "art-of-writing-021": {
-   "headline": "Escucha el dibujo de las vocales",
+   "headline": "Escucha el juego de las vocales",
    "insight": "Escuchar las vocales puede volverse un placer que dura toda la vida. Los mejores versos ingleses pasan de un sonido vocálico a otro casi como una melodía pasa de nota en nota, y la mayoría de los lectores nunca lo nota. Quiller-Couch dice que algo ganas al oírlo, aunque nunca aprendas a hacerlo.",
    "takeaway": "Lee en voz alta un poema corto y fíjate en cómo cambian sus sonidos vocálicos de un verso a otro.",
    "sourceQuote": "Creo que, si tan solo abren los oídos a este hermoso juego de vocales que recorre lo mejor de nuestra prosa y nuestra poesía, lleguen o no a dominarlo, habrán adquirido un nuevo deleite, y uno lo bastante variado para durarles aunque vivan hasta una edad muy avanzada.",
@@ -322,13 +322,13 @@
   },
   "art-of-writing-022": {
    "headline": "Quizá debas cortar tu frase favorita",
-   "insight": "La frase de la que más orgullo sientes puede ser la que haya que cortar. Cuando te den ganas de escribir algo extraordinariamente fino, dice Quiller-Couch, adelante, disfrútalo, y luego quítalo antes de que alguien lo imprima. Escribir para lucirse desvía la atención del lector hacia el autor y la aleja del tema.",
-   "takeaway": "Lee una frase favorita de un borrador y quítala si el texto se comunica mejor sin ella.",
-   "sourceQuote": "Siempre que sientas el impulso de perpetrar un pasaje de escritura excepcionalmente fina, obedécelo —de todo corazón— y bórralo antes de enviar tu manuscrito a la imprenta.",
+   "insight": "La frase de la que más orgullo sientes puede ser la que haya que cortar. Cuando te den ganas de escribir algo extraordinariamente elegante, dice Quiller-Couch, adelante, disfrútalo, y luego quítalo antes de que alguien lo imprima. Escribir para lucirse desvía la atención del lector hacia el autor y la aleja del tema.",
+   "takeaway": "Lee una frase favorita de un borrador y quítala si el texto comunica mejor sin ella.",
+   "sourceQuote": "Siempre que sientas el impulso de perpetrar un pasaje de escritura excepcionalmente elegante, obedécelo —de todo corazón— y bórralo antes de enviar tu manuscrito a la imprenta.",
    "sourceCitation": "On the Art of Writing, Conferencia XII, Sobre el estilo (1916; Standard Ebooks)",
-   "deepDive": "Las siguientes palabras de la conferencia son “Murder your darlings” (“Mata a tus seres queridos”). De aquí viene el famoso consejo, aunque a menudo se atribuye a William Faulkner o a otros. Pertenece a su última conferencia, titulada Sobre el estilo, donde explica primero lo que el estilo no es.\n\nEl estilo, dice, nunca es un adorno añadido desde fuera. Recuerda la historia de un enamorado que pagó a un escribidor profesional de cartas por un juego de frases elegantes para impresionar a una dama. Las palabras relucían, pero no eran suyas. El buen estilo nace de lo que se está diciendo.\n\nSu regla es extrema a propósito, y la da con una sonrisa. Una frase bella que además cumple su función puede quedarse, y sus propias conferencias están llenas de ellas. La palabra “perpetrar”, que usamos para los delitos, muestra a qué clase se refiere: al pasaje vistoso que el autor no pudo resistir. Guardar las líneas cortadas en un archivo aparte hace más llevadera la pérdida.",
-   "bridgePrompt": "¿Cómo sé si una línea favorita ayuda al lector o solo luce mi habilidad?",
-   "question": "¿Qué recomienda Quiller-Couch tras ceder al impulso de escribir un pasaje excepcionalmente fino?",
+   "deepDive": "Las siguientes palabras de la conferencia son “Murder your darlings” (“Mata a tus seres queridos”). De aquí viene el famoso consejo, aunque a menudo se atribuye a William Faulkner o a otros. Pertenece a su última conferencia, titulada Sobre el estilo, donde explica primero lo que el estilo no es.\n\nEl estilo, dice, nunca es un adorno añadido desde fuera. Recuerda la historia de un enamorado que pagó a un escritor profesional de cartas por una serie de frases elegantes para impresionar a una dama. Las palabras relucían, pero no eran suyas. El buen estilo nace de lo que se está diciendo.\n\nSu regla es extrema a propósito, y la da con una sonrisa. Una frase bella que además cumple su función puede quedarse, y sus propias conferencias están llenas de ellas. La palabra “perpetrar”, que usamos para los delitos, muestra a qué clase se refiere: al pasaje vistoso que el autor no pudo resistir. Guardar las frases cortadas en un archivo aparte hace más llevadera la pérdida.",
+   "bridgePrompt": "¿Cómo sé si una frase favorita ayuda al lector o solo luce mi habilidad?",
+   "question": "¿Qué recomienda Quiller-Couch tras ceder al impulso de escribir un pasaje excepcionalmente elegante?",
    "options": [
     "Moverlo a la parte más visible de la obra",
     "Cortarlo antes de enviar el manuscrito a la imprenta",
@@ -336,12 +336,12 @@
    ]
   },
   "art-of-writing-023": {
-   "headline": "La jerga juvenil puede encajar en su momento",
+   "headline": "La jerga puede encajar en un momento dado",
    "insight": "Una palabra inventada puede ser perfecta en una fiesta y totalmente inapropiada en un sermón. Quiller-Couch oye a un alegre estudiante usar jerga universitaria recién acuñada en una cena y la defiende ante cualquier maestro de escuela. Las palabras son buenas cuando encajan con el momento, el lugar y la gente, así que ninguna palabra está bien o mal en todas partes.",
    "takeaway": "Adapta el tono de un mensaje a quien lo va a recibir, en vez de copiar la forma en que hablas con tus amigos cercanos.",
    "sourceQuote": "Pensé entonces, y sigo pensando, y sostendré contra cualquier maestro de escuela, que los neologismos de mi joven vecino, aunque no sean recomendables para ensayos o sermones, se ajustaban admirablemente al momento, al lugar y a la ocasión.",
    "sourceCitation": "On the Art of Writing, Conferencia XII, Sobre el estilo (1916; Standard Ebooks)",
-   "deepDive": "El estudiante, sentado a su lado, le avisó que casi no quedaba tiempo para “langers and godders” antes de la fogata. El profesor necesitó unos segundos para descifrarlo: “Auld Lang Syne”, la canción de despedida, y “God Save the King”, el himno al rey. Era una cena universitaria para celebrar las regatas de remo, y él estaba por dar un discurso.\n\nCuenta la historia en su última conferencia para burlarse de quienes ponen carteles que prohíben las palabras nuevas. Ni siquiera el Oxford English Dictionary, dice, es la sagrada escritura. Lo que justifica una palabra nueva es que tenga éxito.\n\nLa historia también muestra el costo de la jerga, porque al principio él quedó desconcertado. Dentro de un grupo esas palabras son ágiles y amistosas. Para alguien de fuera pueden ser una puerta cerrada, y pasan de moda pronto. Así que su prueba funciona en ambos sentidos: una palabra que queda bien en una cena puede no tener lugar en un ensayo o en unas instrucciones.",
+   "deepDive": "El estudiante, sentado a su lado, le avisó que casi no quedaba tiempo para “langers and godders” antes de la fogata. El profesor necesitó unos segundos para descifrarlo: “Auld Lang Syne”, la canción de despedida, y “God Save the King”, el himno al rey. Era una cena universitaria para celebrar las regatas de remo, y él estaba por dar un discurso.\n\nCuenta la historia en su última conferencia para burlarse de quienes ponen carteles que prohíben las palabras nuevas. Ni siquiera el Oxford English Dictionary, dice, es la Sagrada Escritura. Lo que justifica una palabra nueva es que tenga éxito.\n\nLa historia también muestra el costo de la jerga, porque al principio él quedó desconcertado. Dentro de un grupo esas palabras son ágiles y amistosas. Para alguien de fuera pueden ser una puerta cerrada, y pasan de moda pronto. Así que su criterio funciona en ambos sentidos: una palabra que queda bien en una cena puede no tener lugar en un ensayo o en unas instrucciones.",
    "bridgePrompt": "¿Por qué una frase puede sonar natural entre amigos pero inapropiada en una carta formal?",
    "question": "¿Por qué celebra Quiller-Couch las palabras inventadas en la reunión?",
    "options": [
@@ -351,7 +351,7 @@
    ]
   },
   "art-of-writing-024": {
-   "headline": "El idioma crece con palabras nuevas y útiles",
+   "headline": "El idioma puede crecer con palabras nuevas y útiles",
    "insight": "Los idiomas se mantienen vivos dejando entrar palabras nuevas. Cuando la gente empieza a llamar “wire” (cable) a un telegrama porque es corto y práctico, Quiller-Couch no ve razón para prohibirlo. Una palabra que surge del uso común ya ha demostrado que la gente la necesita. Cerrarle el paso solo dejaría el idioma rígido.",
    "takeaway": "Busca el origen de una palabra de introducción reciente que uses con frecuencia.",
    "sourceQuote": "Considero un pecado contra la luz poner una advertencia contra cualquier palabra que nos llegue por la vía legítima del uso y la costumbre (como “wire”, por ejemplo, para un telegrama)",
@@ -366,7 +366,7 @@
    ]
   },
   "art-of-writing-025": {
-   "headline": "Escribir prosa renueva el vocabulario del poeta",
+   "headline": "Escribir prosa puede renovar el vocabulario del poeta",
    "insight": "Los poetas pueden quedarse atrapados en un pequeño club de palabras que suenan poéticas. Quiller-Couch recomienda escribir también prosa, porque la prosa tiene que ocuparse de todo y así mantiene al escritor en contacto con el habla común. El poeta vuelve al verso con más palabras donde elegir y menos palabras gastadas.",
    "takeaway": "Escribe unas líneas de prosa sencilla sobre un tema que normalmente abordes con escritura creativa.",
    "sourceQuote": "Ahora bien, según nuestra teoría, la práctica de la prosa debería mantener fresco y amplio el vocabulario de un poeta, debería salvarlo de caer en manos de una camarilla exclusiva de palabras poéticas.",
@@ -399,7 +399,7 @@
    "headline": "El lector arma el sentido pieza por pieza",
    "insight": "Un cuadro se muestra entero de una vez, pero la escritura llega gota a gota. El lector recibe una pequeña impresión tras otra y tiene que juntarlas. Por eso el autor tiene el deber especial de elegir bien el orden, porque el lector solo puede usar lo que ya se le ha dado y debe retenerlo en la mente hasta que llegue el resto.",
    "takeaway": "Reordena unas instrucciones que hayas escrito para que el lector reciba cada detalle antes de necesitarlo.",
-   "sourceQuote": "solo podemos producir nuestro efecto mediante una serie de pequeñas impresiones sucesivas, goteando nuestro sentido (por así decirlo) en la mente del lector",
+   "sourceQuote": "solo podemos producir nuestro efecto mediante una serie de pequeñas impresiones sucesivas, vertiendo gota a gota nuestro sentido (por así decirlo) en la mente del lector",
    "sourceCitation": "On the Art of Writing, Conferencia XII, Sobre el estilo (1916; Standard Ebooks)",
    "deepDive": "Quiller-Couch toma el contraste de Gotthold Lessing, el crítico alemán al que también recurrió cuando habló del escudo de Aquiles. Ve una ganancia además de un costo. Un momento pintado queda fijo para siempre, mientras que una imagen hecha de palabras sigue moviéndose.\n\nDespués acumula comparaciones. Una persona es como una botella de cuello estrecho. Un escritor es como un oficial que envía a sus tropas por una puerta que deja pasar a un solo hombre a la vez, y el lector, del otro lado, tiene que volver a formarlas. Es mucho trabajo para pedirle a alguien, así que las tropas deben pasar en buen orden.\n\nHoy sabemos que la gente no capta un cuadro en un solo instante, porque el ojo salta de un punto a otro. El contraste sigue siendo útil. Además, un buen orden no tiene que ser el orden de los hechos. Un relato puede ocultar algo a propósito, siempre que no deje perdido al lector.",
    "bridgePrompt": "¿Cómo puedo ordenar las partes de una explicación para que sea más fácil de seguir?",
@@ -412,7 +412,7 @@
   },
   "art-of-writing-028": {
    "headline": "Una voz propia no necesita acaparar la página",
-   "insight": "Tu personalidad se verá en lo que escribes, quieras o no, así que no hace falta empujarla al frente. Quiller-Couch la compara con los modales en una cena. Un invitado que no para de llamar la atención sobre sí mismo cansa, mientras que un invitado que se interesa por el tema muestra quién es sin proponérselo.",
+   "insight": "Tu personalidad se verá en lo que escribes, quieras o no, así que no hace falta ponerla por delante. Quiller-Couch lo compara con los modales en una cena. Un invitado que no para de llamar la atención sobre sí mismo cansa, mientras que un invitado que se interesa por el tema muestra quién es sin proponérselo.",
    "takeaway": "Revisa una página que hayas escrito y quita un detalle personal si distrae de lo que querías transmitir.",
    "sourceQuote": "Aunque la personalidad impregna el Estilo y no se puede escapar de ella, el primer pecado contra el Estilo, como contra los buenos Modales, es imponer o explotar la personalidad.",
    "sourceCitation": "On the Art of Writing, Conferencia XII, Sobre el estilo (1916; Standard Ebooks)",
