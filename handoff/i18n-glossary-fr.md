@@ -169,3 +169,5 @@ Use the established French forms consistently in titles, citations and body text
 | custom / mitigated skepticism (Hume) | habitude / scepticisme mitigé |
 | Cyropaedia — Xenophon | Cyropédie : L’Éducation de Cyrus — Xénophon |
 | Astyages / Cambyses / Pheraulas / Cyaxares / Sacas | Astyage / Cambyse / Phéraulas / Cyaxare / Sace |
+| The Fairy-Land of Science — Arabella B. Buckley | The Fairy-Land of Science — Arabella B. Buckley (French title to verify) |
+| roches moutonnées / flower constancy / pollinia (Buckley) | roches moutonnées / constance florale / pollinies |
