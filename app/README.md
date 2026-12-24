@@ -41,7 +41,7 @@ Set `EXPO_PUBLIC_LIBRARY_BASE` to read the library from somewhere other than the
 
 ## Languages
 
-The museum is written in English. `t('English words')` finds the words of the visitor's language in `src/i18n/<language>.ts`, with the English as the key; `plural()` does it for numbers. What a dictionary lacks shows in English. `phrase()` marks words kept in a constant, for `t()` to translate when they are shown. `tests/i18n.test.ts` finds words that go through none of them, phrases missing in Italian, and phrases no longer used.
+The museum is written in English. `t('English words')` finds the words of the visitor's language in `src/i18n/<language>.ts`, with the English as the key; `plural()` does it for numbers. What a dictionary lacks shows in English. `phrase()` marks words kept in a constant, for `t()` to translate when they are shown. `tests/i18n.test.ts` finds words that go through none of them, phrases missing in Italian or Spanish, and phrases no longer used.
 
 - **Which language.** What the visitor chose at the desk or the entrance; before that, the language of their device. Only languages in `languages` of `catalog.json` are offered. `?lang=it` in the web address shows any language at once, also one not yet on offer, so it can be tried before it goes public.
 - **Ideas.** `decks/<language>/<book>.json` lies over the English deck, and `decks/<language>/index.json` has the titles and authors. A book without a translation shows in English and says so. Phones carry only the index; they fetch each book's translation when it is opened, and keep it.
