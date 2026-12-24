@@ -18,6 +18,12 @@ const PAINTED: Partial<Record<Language, Record<Sign, number>>> = {
     'my-content': require('../../assets/museum/it/my-content.jpg'),
     'private-collection': require('../../assets/museum/it/private-collection.jpg'),
   },
+  es: {
+    reception: require('../../assets/museum/es/reception.jpg'),
+    desk: require('../../assets/museum/es/desk.jpg'),
+    'my-content': require('../../assets/museum/es/my-content.jpg'),
+    'private-collection': require('../../assets/museum/es/private-collection.jpg'),
+  },
 };
 
 export const sign = (which: Sign): number => PAINTED[language()]?.[which] ?? ENGLISH[which];

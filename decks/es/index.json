@@ -1,6 +1,10 @@
 {
  "language": "es",
  "books": {
+  "a-christmas-carol": {
+   "title": "Canción de Navidad",
+   "author": "Charles Dickens"
+  },
   "aesops-fables": {
    "title": "Fábulas de Esopo",
    "author": "Esopo"
@@ -13,13 +17,25 @@
    "title": "Analectas",
    "author": "Confucio"
   },
+  "art-of-money-getting": {
+   "title": "El arte de hacer dinero",
+   "author": "P. T. Barnum"
+  },
   "art-of-war": {
    "title": "El arte de la guerra",
    "author": "Sun Tzu"
   },
+  "as-a-man-thinketh": {
+   "title": "Como un hombre piensa",
+   "author": "James Allen"
+  },
   "autobiography-benjamin-franklin": {
    "title": "Autobiografía de Benjamin Franklin",
    "author": "Benjamin Franklin"
+  },
+  "book-of-tea": {
+   "title": "El libro del té",
+   "author": "Okakura Kakuzō"
   },
   "capital-volume-1": {
    "title": "El capital, tomo I: Crítica de la economía política",
@@ -29,33 +45,73 @@
    "title": "La historia química de una vela",
    "author": "Michael Faraday"
   },
+  "communist-manifesto": {
+   "title": "Manifiesto comunista",
+   "author": "Karl Marx y Friedrich Engels"
+  },
   "confessions-augustine": {
    "title": "Confesiones",
    "author": "Agustín de Hipona"
+  },
+  "cyropaedia": {
+   "title": "Ciropedia",
+   "author": "Jenofonte"
   },
   "democracy-in-america": {
    "title": "La democracia en América",
    "author": "Alexis de Tocqueville"
   },
+  "devils-dictionary": {
+   "title": "El diccionario del diablo",
+   "author": "Ambrose Bierce"
+  },
+  "discourse-on-method": {
+   "title": "Discurso del método",
+   "author": "René Descartes"
+  },
   "discourses-on-livy": {
    "title": "Discursos sobre la primera década de Tito Livio",
    "author": "Nicolás Maquiavelo"
+  },
+  "economic-sophisms": {
+   "title": "Sofismas económicos",
+   "author": "Frédéric Bastiat"
   },
   "enchiridion": {
    "title": "Enquiridión",
    "author": "Epicteto"
   },
+  "enquiry-human-understanding": {
+   "title": "Investigación sobre el entendimiento humano",
+   "author": "David Hume"
+  },
   "essays-bacon": {
    "title": "Ensayos o consejos civiles y morales",
    "author": "Francis Bacon"
+  },
+  "essays-montaigne": {
+   "title": "Ensayos",
+   "author": "Michel de Montaigne"
   },
   "extraordinary-popular-delusions": {
    "title": "Memorias de extraordinarios delirios populares y la locura de las multitudes",
    "author": "Charles Mackay"
   },
+  "fairy-land-of-science": {
+   "title": "The Fairy-Land of Science",
+   "author": "Arabella Buckley"
+  },
   "federalist-papers": {
    "title": "El Federalista",
    "author": "Alexander Hamilton, James Madison y John Jay"
+  },
+  "flatland": {
+   "title": "Planilandia",
+   "author": "Edwin A. Abbott"
+  },
+  "friendship-and-old-age": {
+   "title": "Tratados sobre la amistad y la vejez",
+   "author": "Cicerón"
   },
   "history-peloponnesian-war": {
    "title": "Historia de la guerra del Peloponeso",
@@ -65,21 +121,69 @@
    "title": "Cómo vivir con 24 horas al día",
    "author": "Arnold Bennett"
   },
+  "humbugs-of-the-world": {
+   "title": "The Humbugs of the World",
+   "author": "P. T. Barnum"
+  },
+  "lombard-street": {
+   "title": "Lombard Street: el mercado monetario de Londres",
+   "author": "Walter Bagehot"
+  },
+  "man-versus-the-state": {
+   "title": "El hombre contra el Estado",
+   "author": "Herbert Spencer"
+  },
   "meditations": {
    "title": "Meditaciones",
    "author": "Marco Aurelio"
+  },
+  "mind-in-the-making": {
+   "title": "The Mind in the Making",
+   "author": "James Harvey Robinson"
   },
   "mutual-aid": {
    "title": "El apoyo mutuo: un factor de la evolución",
    "author": "Piotr Kropotkin"
   },
+  "narrative-frederick-douglass": {
+   "title": "Relato de la vida de Frederick Douglass",
+   "author": "Frederick Douglass"
+  },
   "newer-ideals-of-peace": {
    "title": "Newer Ideals of Peace",
    "author": "Jane Addams"
   },
+  "nicomachean-ethics": {
+   "title": "Ética a Nicómaco",
+   "author": "Aristóteles"
+  },
+  "on-liberty": {
+   "title": "Sobre la libertad",
+   "author": "John Stuart Mill"
+  },
+  "on-war": {
+   "title": "De la guerra",
+   "author": "Carl von Clausewitz"
+  },
   "origin-of-species": {
    "title": "El origen de las especies",
    "author": "Charles Darwin"
+  },
+  "personal-memoirs-grant": {
+   "title": "Memorias personales de Ulysses S. Grant",
+   "author": "Ulysses S. Grant"
+  },
+  "plutarch-lives": {
+   "title": "Vidas paralelas",
+   "author": "Plutarco"
+  },
+  "science-and-hypothesis": {
+   "title": "La ciencia y la hipótesis",
+   "author": "Henri Poincaré"
+  },
+  "self-help": {
+   "title": "Ayúdate",
+   "author": "Samuel Smiles"
   },
   "self-reliance": {
    "title": "La confianza en uno mismo",
@@ -113,6 +217,26 @@
    "title": "El profeta",
    "author": "Khalil Gibran"
   },
+  "theory-leisure-class": {
+   "title": "Teoría de la clase ociosa",
+   "author": "Thorstein Veblen"
+  },
+  "theory-moral-sentiments": {
+   "title": "La teoría de los sentimientos morales",
+   "author": "Adam Smith"
+  },
+  "unto-this-last": {
+   "title": "A este último",
+   "author": "John Ruskin"
+  },
+  "up-from-slavery": {
+   "title": "Ascenso desde la esclavitud",
+   "author": "Booker T. Washington"
+  },
+  "voyage-of-beagle": {
+   "title": "El viaje del Beagle",
+   "author": "Charles Darwin"
+  },
   "walden": {
    "title": "Walden",
    "author": "Henry David Thoreau"
@@ -120,6 +244,10 @@
   "wealth-of-nations": {
    "title": "La riqueza de las naciones",
    "author": "Adam Smith"
+  },
+  "what-is-property": {
+   "title": "¿Qué es la propiedad?",
+   "author": "Pierre-Joseph Proudhon"
   }
  }
 }
