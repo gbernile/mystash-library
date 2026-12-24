@@ -160,3 +160,5 @@ Use the established French forms consistently in titles, citations and body text
 | Lombard Street — Walter Bagehot | Lombard Street ou le marché financier en Angleterre — Walter Bagehot |
 | bill of exchange / discounting (Bagehot) | effet de commerce / escompte |
 | consols / ultimate banking reserve (Bagehot) | fonds consolidés / réserve bancaire ultime |
+| Essays — Michel de Montaigne | Essais — Michel de Montaigne |
+| Étienne de La Boétie / Terence / Lucretius | Étienne de La Boétie / Térence / Lucrèce |
