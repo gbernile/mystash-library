@@ -147,3 +147,5 @@ Use the established French forms consistently in titles, citations and body text
 | beneficence / self-command (Smith) | bienfaisance / maîtrise de soi |
 | invisible hand (Smith) | main invisible |
 | Up from Slavery — Booker T. Washington | Ma vie de nègre — Booker T. Washington (historical published title; alternate titles exist) |
+| Unto This Last — John Ruskin | Jusqu’à ce dernier — John Ruskin (alternative titles exist) |
+| mercantile economy / chaldron (Ruskin) | économie mercantile / chaldron |
