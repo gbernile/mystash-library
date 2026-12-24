@@ -3,7 +3,7 @@
  "book": "laws-of-thought",
  "title": "Indagine sulle leggi del pensiero",
  "author": "George Boole",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "laws-of-thought-001": {
    "headline": "Alcuni principi reggono tutti gli altri",
@@ -38,7 +38,7 @@
   "laws-of-thought-003": {
    "headline": "Non cambiare significato a un simbolo",
    "insight": "A un segno puoi dare il significato che vuoi, purché poi lo mantenga. Boole aggiunge una seconda condizione: i passaggi che fai devono basarsi su quel significato scelto e su nient’altro. All’inizio va bene essere liberi, ma un significato che cambia a metà strada rovina il ragionamento.",
-   "takeaway": "Mettetevi d’accordo in famiglia su che cosa vuol dire “pulito” prima di distribuire le faccende del fine settimana.",
+   "takeaway": "Mettiti d’accordo con la tua famiglia su che cosa vuol dire “pulito” prima di distribuire le faccende del fine settimana.",
    "sourceQuote": "Ma questo permesso è limitato da due condizioni indispensabili: in primo luogo, che dal senso una volta stabilito per convenzione non ci allontaniamo mai, nello stesso processo di ragionamento; in secondo luogo, che le leggi secondo cui il processo è condotto siano fondate esclusivamente sul suddetto senso o significato fisso dei simboli impiegati.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo I, p. 4 (1854; Project Gutenberg #15114)",
    "deepDive": "Boole sta spiegando come funziona il linguaggio scientifico. Nessuna legge di natura dice che la lettera x debba indicare una cosa precisa. In un problema può voler dire “uomini”, in quello dopo “cose bianche”. I segni sono una questione di accordo, e possiamo usarli nel senso che preferiamo.\n\nLe due condizioni arrivano subito dopo questa libertà. Primo, il significato non deve cambiare nel corso di un ragionamento. Secondo, le regole per spostare i segni devono venire soltanto da quel significato. A Boole servono entrambe, perché tutto il suo libro consiste in simboli spostati sulla pagina. Senza le condizioni, il risultato sarebbe un gioco di segni.\n\nNelle discussioni di ogni giorno la prima condizione viene spesso violata senza che nessuno se ne accorga. Due persone possono litigare sul fatto che un lavoro sia “finito” intendendo una “scritto” e l’altra “controllato”. Nel parlare comune le parole hanno significati più elastici dei simboli e non saranno mai fissati alla perfezione, perciò la regola funziona meglio con le poche parole che reggono il ragionamento.",
@@ -66,7 +66,7 @@
    ]
   },
   "laws-of-thought-005": {
-   "headline": "Un segno non dev’essere per forza parola",
+   "headline": "Un segno non è per forza una parola",
    "insight": "Le parole sono un tipo di segno, e ce ne sono molti altri. Un tratto sulla carta, un suono o un gesto possono indicare una cosa altrettanto bene, purché ci si metta d’accordo sul significato. Si apre così la possibilità di pensare con simboli che nessuno deve pronunciare.",
    "takeaway": "Lascia sul frigorifero un biglietto disegnato, senza parole, e guarda se in casa lo capiscono.",
    "sourceQuote": "Ma le parole, sebbene in questo e in altri modi svolgano l’ufficio di segni, o simboli rappresentativi, non sono gli unici segni che siamo capaci di impiegare.",
@@ -98,7 +98,7 @@
   "laws-of-thought-007": {
    "headline": "Una parola spia può ingannare",
    "insight": "Parole come “se” e “o” di solito segnalano un’affermazione su altre affermazioni, per esempio “se piove, la partita salta”. Boole fa notare che però non lo dimostrano. La stessa parolina può avere funzioni diverse, perciò a decidere dev’essere il significato dell’intera frase.",
-   "takeaway": "Chiedi “Intendi una sola o tutte e due?” la prossima volta che un amico ti propone una scelta con “o”.",
+   "takeaway": "Chiedi “Intendi una delle due o tutte e due?” la prossima volta che un amico ti propone una scelta con “o”.",
    "sourceQuote": "Accadrà di solito che le particelle se, o, ovvero indichino che una proposizione è secondaria; ma non implicano necessariamente che sia così.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo IV, p. 38 (1854; Project Gutenberg #15114)",
    "deepDive": "Boole divide le affermazioni in due tipi. Quelle primarie riguardano le cose, come “Il sole splende”. Quelle secondarie riguardano altre affermazioni, come “Se il sole splende, la terra si scalda”. La differenza gli serve perché scrive i due tipi con simboli che vanno letti in modi diversi.\n\nLe paroline che collegano sembrano una prova facile, e il più delle volte funzionano. Poi arriva l’avvertimento. “Gli animali sono o razionali o irrazionali” contiene due volte “o”, eppure parla sempre di animali. Divide delle cose in gruppi e non collega due affermazioni distinte.\n\nLa lezione va oltre la logica. Una parola spia offre una prima ipotesi veloce, e le ipotesi veloci sono utili, ma il lavoro è finito solo quando si legge che cosa dice la frase. La logica moderna traccia i suoi confini in modo un po’ diverso da Boole. Continua però a trattare come cose distinte la “o” che unisce gruppi e la “o” che unisce affermazioni.",
@@ -120,7 +120,7 @@
    "bridgePrompt": "Come faccio a capire se una regola vuole tutte le condizioni o una sola?",
    "question": "Secondo Boole, come è definita la ricchezza in questo esempio?",
    "options": [
-    "Sommando tra loro tre diversi gruppi di cose",
+    "Dal sommare tra loro tre diversi gruppi di cose",
     "Dal mostrare almeno una di tre qualità possibili",
     "Dall’avere tre qualità riunite nella stessa cosa"
    ]
@@ -157,12 +157,12 @@
   },
   "laws-of-thought-011": {
    "headline": "Un passaggio intermedio può sparire",
-   "insight": "Spesso il ragionamento ha bisogno di un aiutante che alla fine scompare. Se tutti i fornai si alzano presto e Anna fa la fornaia, allora Anna si alza presto, e la parola “fornaio” non serve più. È servita a collegare le altre due, e una volta fatto il suo lavoro può andarsene.",
+   "insight": "Spesso il ragionamento ha bisogno di un aiutante che alla fine scompare. Se tutti i fornai si alzano presto e Anna fa la fornaia, allora Anna si alza presto, e la parola “fornai” non serve più. È servita a collegare le altre due, e una volta fatto il suo lavoro può andarsene.",
    "takeaway": "Presenta due amici che hanno un hobby in comune, poi fatti da parte e lasciali parlare senza di te.",
-   "sourceQuote": "Ma accade più di solito nel ragionamento comune, e specialmente quando abbiamo più di una premessa, che si richieda che alcuni degli elementi non compaiano nella conclusione.",
+   "sourceQuote": "Ma più comunemente accade nel ragionamento ordinario, e specialmente quando abbiamo più di una premessa, che alcuni degli elementi non debbano comparire nella conclusione.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo VII, p. 74 (1854; Project Gutenberg #15114)",
    "deepDive": "Così comincia il capitolo di Boole sull’eliminazione. Negli esempi precedenti ogni elemento della premessa tornava nella conclusione, solo disposto in modo nuovo. Nel ragionamento ordinario, dice, questo è insolito. Alcune parti ci sono solo per collegare le altre.\n\nDai tempi di Aristotele i logici chiamano questo anello “termine medio”. Nel vecchio sillogismo ce n’era sempre uno, e usciva sempre di scena. Boole va oltre in due modi. Offre un metodo generale per togliere un numero qualsiasi di elementi da un numero qualsiasi di premesse. E nega che il ragionare consista nel lasciar cadere il termine medio, dato che i suoi esempi precedenti non toglievano nulla.\n\nLasciare un passaggio fuori dalla conclusione non lo rende poco importante. Se l’anello è falso, la conclusione perde il suo sostegno. Quando un risultato ti sorprende, il passaggio intermedio mancante è spesso il primo posto dove guardare.",
-   "bridgePrompt": "Come posso spiegare in che modo sono passato da un’idea a un’altra?",
+   "bridgePrompt": "Come posso spiegare il percorso che mi ha portato da un’idea a un’altra?",
    "question": "Perché alcuni elementi delle premesse escono dalla conclusione?",
    "options": [
     "Si sono rivelati falsi una volta controllato il ragionamento",
@@ -176,7 +176,7 @@
    "takeaway": "Assaggia un frutto nuovo che somiglia a uno che conosci, dopo aver detto ad alta voce che sapore ti aspetti.",
    "sourceQuote": "La necessità di un appello finale ai fatti non viene così messa da parte, né l’uso dell’analogia viene esteso oltre la sua sfera propria: il suggerimento di relazioni che un’indagine indipendente deve verificare oppure far respingere.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XI, p. 124 (1854; Project Gutenberg #15114)",
-   "deepDive": "Boole sta per usare la stessa algebra per due tipi diversi di affermazioni, quelle sulle cose e quelle su altre affermazioni. Il parallelo è sorprendente, e lui si ferma a dire quanto valgono paralleli del genere. Non devono mai diventare la regola principale di un’indagine, né prendere il posto di una ricerca paziente su come stanno davvero le cose.\n\nLascia comunque loro uno spazio. Una volta stabilita a dovere una somiglianza, è giusto ragionarci sopra e seguire le indicazioni che dà. La storia della scienza ne offre molti esempi. Pensare al suono come a un’onda aiutò a ragionare sulla luce, anche se poi la luce si rivelò diversa nel comportamento per aspetti importanti.\n\nÈ lo schema da tenere a mente. Un buon paragone può avere ragione su un punto e torto sul successivo. Il suo fascino non misura fin dove regge, perciò ogni somiglianza suggerita ha bisogno di una sua verifica.",
+   "deepDive": "Boole sta per usare la stessa algebra per due tipi diversi di affermazioni, quelle sulle cose e quelle su altre affermazioni. Il parallelo è sorprendente, e lui si ferma a dire quanto valgono paralleli del genere. Non devono mai diventare la regola principale di un’indagine, né prendere il posto di una ricerca paziente su come stanno davvero le cose.\n\nLascia comunque loro uno spazio. Una volta stabilita a dovere una somiglianza, è giusto ragionarci sopra e seguire le indicazioni che dà. La storia della scienza ne offre molti esempi. Pensare al suono come a un’onda aiutò a ragionare sulla luce, anche se poi, per aspetti importanti, la luce si rivelò diversa.\n\nÈ lo schema da tenere a mente. Un buon paragone può avere ragione su un punto e torto sul successivo. Il suo fascino non misura fin dove regge, perciò ogni somiglianza suggerita ha bisogno di una sua verifica.",
    "bridgePrompt": "Come capisco quando un paragone mi sta portando fuori strada?",
    "question": "Secondo Boole, qual è l’uso corretto dell’analogia?",
    "options": [
@@ -186,10 +186,10 @@
    ]
   },
   "laws-of-thought-013": {
-   "headline": "Due cose vere non significano lo stesso",
+   "headline": "Due affermazioni vere non dicono per forza lo stesso",
    "insight": "Due affermazioni possono essere vere nello stesso momento senza dire la stessa cosa. “Il negozio è aperto” e “le luci sono accese” possono andare sempre insieme, eppure una riguarda gli affari e l’altra le lampade. Collegare due affermazioni significa collegare la loro verità, mentre i loro significati restano distinti.",
    "takeaway": "Osserva due cose che succedono sempre insieme nella tua strada e di’ ad alta voce in che cosa differiscono.",
-   "sourceQuote": "Ancora, le relazioni tra queste proposizioni soggetto sono relazioni di verità o falsità coesistenti, non di equivalenza sostanziale.",
+   "sourceQuote": "Inoltre, le relazioni tra queste proposizioni soggetto sono relazioni di verità o falsità coesistente, non di equivalenza sostanziale.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XI, p. 126 (1854; Project Gutenberg #15114)",
    "deepDive": "Finora Boole ha scritto equazioni sulle cose. Un’equazione come “uomini = animali razionali” dice che due gruppi sono la stessa identica cosa. Ora passa alle affermazioni su altre affermazioni, e avverte che lì il segno di uguale va letto in modo diverso.\n\nQuando uniamo due affermazioni intere, dice, non sosteniamo che una sia l’altra. Diciamo che è vera X oppure Y, o che se è vera X allora è vera Y, o che sono vere tutte e due insieme. Nelle pagine successive spiega questi legami pensando ai momenti in cui ciascuna affermazione vale.\n\nI logici venuti dopo hanno lasciato da parte il richiamo al tempo e hanno parlato semplicemente di vero e falso. La distinzione, invece, è rimasta. Oggi in logica si dice che due affermazioni sono “equivalenti” quando sono sempre vere insieme, anche se significano cose diverse. La parola può trarre in inganno chi la intende nel senso di tutti i giorni.",
    "bridgePrompt": "Come posso distinguere le cose che vanno insieme da quelle che sono la stessa cosa?",
@@ -216,8 +216,8 @@
    ]
   },
   "laws-of-thought-015": {
-   "headline": "Un metodo più lungo può rispondere di più",
-   "insight": "La strada migliore dipende da dove vuoi arrivare. Boole ammette che la sua via per giungere alle regole del sillogismo è più lunga del necessario, e dice che la lunghezza non conta. Cercava un quadro completo e generale, e una scorciatoia ne avrebbe perso gran parte.",
+   "headline": "Un metodo più lungo può dare più risposte",
+   "insight": "La strada migliore dipende da dove vuoi arrivare. Boole ammette che la sua via per giungere alle regole del sillogismo è più lunga del necessario, e dice che la lunghezza non conta. Cercava un quadro completo e generale, e una scorciatoia ne avrebbe lasciato fuori gran parte.",
    "takeaway": "Torna a casa per la strada lunga una volta questa settimana e cerca una cosa che quella corta non ti mostra mai.",
    "sourceQuote": "Con questo fine in vista, la brevità o la prolissità del metodo impiegato è cosa indifferente.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XV, p. 184 (1854; Project Gutenberg #15114)",
@@ -232,15 +232,15 @@
   },
   "laws-of-thought-016": {
    "headline": "Le lettere tornano secondo schemi riconoscibili",
-   "insight": "Ogni lingua ha le sue abitudini. Certe lettere e certi suoni, e certe loro sequenze, tornano di continuo con un ritmo costante. Proprio perché il ritmo è costante si può contare, e i conteggi dicono qualcosa di un testo anche quando nessuno ne sa leggere una parola.",
-   "takeaway": "Conta le lettere E in un paragrafo di giornale, poi indovina quante ce ne saranno nel successivo.",
+   "insight": "Ogni lingua ha le sue abitudini. Certe lettere e certi suoni, e certe loro sequenze, tornano di continuo con una frequenza costante. Proprio perché la frequenza è costante, si può contare, e i conteggi dicono qualcosa di un testo anche quando nessuno ne sa leggere una parola.",
+   "takeaway": "Conta quante E ci sono in un paragrafo di giornale, poi indovina quante ce ne saranno nel successivo.",
    "sourceQuote": "In una data lingua, o famiglia di lingue, gli stessi suoni e successioni di suoni e, se si tratta di una lingua scritta, gli stessi caratteri e successioni di caratteri ricorrono con una frequenza determinata.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XVI, p. 189 (1854; Project Gutenberg #15114)",
-   "deepDive": "Boole sta introducendo la probabilità, e porta esempi di cose che variano una per una ma, in grandi numeri, si assestano in uno schema. Gli atti dei tribunali e i registri delle nascite e delle morti si somigliano molto di anno in anno. Poi passa al linguaggio.\n\nAggiunge un’applicazione concreta. Le antiche iscrizioni ogamiche d’Irlanda, incise senza stacchi visibili tra le parole, furono decifrate applicando con rigore questo principio. Aveva sentito dire che lo stesso metodo si stava provando sulle tavolette cuneiformi appena dissotterrate a Ninive. Anche i decifratori di codici usavano il trucco da molto tempo: in un cifrario semplice per l’inglese, il segno più frequente è probabilmente la E.\n\nLo schema si mostra solo quando il campione è abbastanza grande, come dice Boole di queste regolarità in generale. Un biglietto breve può violare tutte le regole. I conteggi cambiano anche tra lingue e tipi di scrittura, perciò una tabella ricavata dai romanzi si adatta male a un telegramma.",
+   "deepDive": "Boole sta introducendo la probabilità, e porta esempi di cose che variano una per una ma, in grandi numeri, si assestano in uno schema. Gli atti dei tribunali e i registri delle nascite e delle morti si somigliano molto di anno in anno. Poi passa al linguaggio.\n\nAggiunge un’applicazione concreta. Le antiche iscrizioni ogamiche d’Irlanda, incise senza stacchi visibili tra le parole, furono decifrate applicando con rigore questo principio. Aveva sentito dire che lo stesso metodo si stava provando sulle tavolette cuneiformi appena dissotterrate a Ninive. Anche chi decifrava messaggi in codice usava il trucco da molto tempo: in un cifrario semplice per l’inglese, il segno più frequente è probabilmente la E.\n\nLo schema si mostra solo quando il campione è abbastanza grande, come dice Boole di queste regolarità in generale. Un biglietto breve può violare tutte le regole. I conteggi cambiano anche tra lingue e tipi di scrittura, perciò una tabella ricavata dai romanzi si adatta male a un telegramma.",
    "bridgePrompt": "Quali schemi nascosti potrei scoprire contando le cose di ogni giorno?",
-   "question": "Che cosa, secondo Boole, ricorre con ritmo costante in una lingua?",
+   "question": "Che cosa, secondo Boole, ricorre con frequenza costante in una lingua?",
    "options": [
-    "Le stesse lettere e gli stessi suoni, e le stesse loro sequenze",
+    "Le stesse lettere e gli stessi suoni, e le stesse sequenze",
     "Le stesse parole e le stesse idee, qualunque sia l’argomento",
     "Gli stessi errori di ortografia, copiati dall’uno all’altro"
    ]
@@ -248,7 +248,7 @@
   "laws-of-thought-017": {
    "headline": "Una combinazione può contare come evento",
    "insight": "Un evento può essere più grande di un singolo fatto. Pioggia e vento insieme contano come un evento, e così la pioggia in un giorno cominciato con la nebbia. Intendere la parola in senso così ampio permette a una sola teoria di affrontare quasi ogni domanda sul caso, per quanto intricata sembri.",
-   "takeaway": "Scommetti con un amico se domani succederanno due cose insieme, per esempio sole e autobus in ritardo.",
+   "takeaway": "Prova a indovinare con un amico se domani succederanno due cose insieme, per esempio il sole e un autobus in ritardo.",
    "sourceQuote": "Il verificarsi simultaneo di due o più eventi, o il verificarsi di un evento in condizioni date, o in qualsiasi connessione concepibile con altri eventi, è ancora un evento.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XVI, p. 190 (1854; Project Gutenberg #15114)",
    "deepDive": "La frase fa parte della descrizione che Boole dà dello scopo della teoria della probabilità. Si parte dalle probabilità di alcuni eventi. Si vuole la probabilità di un altro evento collegato a quelli. Dato che anche le combinazioni contano come eventi, quell’unica frase copre un numero grandissimo di problemi.\n\nÈ qui che la sua logica diventa utile. I suoi simboli erano fatti per combinare cose con “e”, “o” e “non”, e gli eventi si possono combinare allo stesso modo. Se x sta per la pioggia e y per il vento, allora xy sta per le due cose insieme. Boole pensava che la sua logica avrebbe dato alla probabilità un metodo più generale di quello che aveva avuto fino ad allora.\n\nLa probabilità moderna segue lo stesso schema, e costruisce eventi a partire da altri più semplici con le stesse operazioni. Chiamare una combinazione un solo evento, però, non ti dice quanto è probabile. Sapere quanto spesso piove e quanto spesso tira vento non basta per sapere quanto spesso succedono insieme.",
@@ -271,12 +271,12 @@
    "question": "Come si trova la probabilità di un evento che ha più cause possibili?",
    "options": [
     "Si prende la causa più probabile e la probabilità che dà all’evento",
-    "Si sommano le probabilità date da ogni causa e si divide per il loro numero",
-    "Si moltiplica ogni causa per la probabilità che dà, e si somma il tutto"
+    "Si sommano le probabilità date dalle cause e si divide per il loro numero",
+    "Si moltiplica la probabilità di ogni causa per quella che dà, e si somma"
    ]
   },
   "laws-of-thought-019": {
-   "headline": "Eventi congiunti e probabilità condizionate",
+   "headline": "La probabilità congiunta dipende da quella condizionata",
    "insight": "Quando un evento influisce su un altro, non puoi trattare le loro probabilità come separate. Prendi la probabilità del primo, poi chiediti quanto diventa probabile il secondo una volta avvenuto il primo, e moltiplica i due numeri. È il secondo che spesso si sbaglia.",
    "takeaway": "Pesca due carte da un mazzo senza rimettere la prima e stima la probabilità di avere due cuori.",
    "sourceQuote": "La probabilità del concorso di due eventi dipendenti è uguale al prodotto della probabilità di uno di essi per la probabilità che, se quell’evento si verifica, accada anche l’altro.",
@@ -296,7 +296,7 @@
    "takeaway": "Lancia un dado trenta volte con un bambino e guarda quante volte esce un due o un cinque.",
    "sourceQuote": "La probabilità che si verifichi l’uno o l’altro di due eventi che non possono concorrere è uguale alla somma delle loro probabilità separate.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XVI, p. 192 (1854; Project Gutenberg #15114)",
-   "deepDive": "Questa è un’altra voce dell’elenco di Boole delle regole di probabilità accettate. È breve, e il suo peso sta in poche parole: “che non possono concorrere”. Ti dicono quando si può usare la regola.\n\nProva senza quella condizione. In un mazzo di carte, un quarto sono cuori e 12 su 52 sono figure. Sommando le due probabilità conti due volte il fante, la donna e il re di cuori, una volta come cuori e una come figure. Per avere la risposta giusta devi togliere di nuovo quelle tre carte.\n\nLa logica di Boole aveva la stessa regola incorporata. Si permetteva di sommare due gruppi solo se non avevano nulla in comune. I logici venuti dopo hanno tolto quel limite e hanno lasciato che “o” includesse entrambi, ed è così che funzionano oggi le ricerche booleane. Il controllo, però, è sempre lo stesso. Prima di sommare quote o percentuali, verifica se c’è qualcosa che viene contato in tutte e due.",
+   "deepDive": "Questa è un’altra voce dell’elenco di Boole delle regole di probabilità accettate. È breve, e il suo peso sta in poche parole: “che non possono concorrere”. Ti dicono quando si può usare la regola.\n\nProva senza quella condizione. In un mazzo di carte, un quarto delle carte è di cuori e 12 su 52 sono figure. Sommando le due probabilità conti due volte il fante, la donna e il re di cuori, una volta come cuori e una come figure. Per avere la risposta giusta devi togliere di nuovo quelle tre carte.\n\nLa logica di Boole aveva la stessa regola incorporata. Si permetteva di sommare due gruppi solo se non avevano nulla in comune. I logici venuti dopo hanno tolto quel limite e hanno lasciato che la “o” includesse anche il caso di entrambi, ed è così che funzionano oggi le ricerche booleane. Il controllo, però, è sempre lo stesso. Prima di sommare quote o percentuali, verifica se c’è qualcosa che viene contato in tutte e due.",
    "bridgePrompt": "Come faccio a capire se sto contando due volte la stessa cosa?",
    "question": "Quando si possono sommare le probabilità di due eventi per avere l’uno o l’altro?",
    "options": [
@@ -308,8 +308,8 @@
   "laws-of-thought-021": {
    "headline": "Le cause spesso agiscono insieme",
    "insight": "Il mondo raramente offre una causa alla volta. Boole nota che i problemi di probabilità sono spesso impostati come se potesse agire una sola causa, e che questo è di rado vero. La maggior parte delle cose nasce da più cause che agiscono insieme, e di solito non sappiamo quanto ciascuna contribuisca.",
-   "takeaway": "Nomina tre cose che hanno aiutato, la prossima volta che fai i complimenti a un amico per un successo.",
-   "sourceQuote": "E, considerando l’argomento nel suo aspetto materiale piuttosto che in quello formale, è evidente che l’ipotesi di una causalità esclusiva non si realizza spesso nel mondo reale, i cui fenomeni sembrano essere, di solito, il prodotto di cause complesse, delle quali sono ignoti la misura e il carattere della cooperazione.",
+   "takeaway": "Cita tre cose che l’hanno aiutato quando fai i complimenti a un amico per un successo.",
+   "sourceQuote": "E, considerando l’argomento nel suo aspetto materiale piuttosto che in quello formale, è evidente che l’ipotesi di una causalità esclusiva non si realizza spesso nel mondo reale, i cui fenomeni sembrano essere, di solito, il prodotto di cause complesse, della cui cooperazione sono ignoti l’entità e il carattere.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XVI, p. 193 (1854; Project Gutenberg #15114)",
    "deepDive": "Boole ha appena elencato le regole accettate della probabilità. Alcune presuppongono che un evento nasca da una e una sola causa di un elenco, escluse le altre. Come matematica le regole sono corrette. Lui si chiede quanto spesso il mondo vi si adatti, e risponde: non spesso.\n\nAggiunge che questo vale in “quasi tutti i settori dell’indagine naturale o sociale” dove la probabilità promette nuovi impieghi. È il suo argomento a favore di un metodo più ampio. Voleva un calcolo capace di trattare cause in qualsiasi combinazione, e credeva che la sua logica di “e”, “o” e “non” potesse fornirlo.\n\nLa sua soluzione non è diventata quella classica, e matematici successivi vi hanno trovato delle lacune. Il problema che indicò è ancora con noi. La statistica ha molti strumenti per districare cause congiunte, che richiedono dati accurati e assunti propri. Una sola causa chiara è facile da ricordare, ed è anche per questo che ci si crede così facilmente.",
    "bridgePrompt": "Come spiego una cosa che ha più di una causa?",
@@ -321,9 +321,9 @@
    ]
   },
   "laws-of-thought-022": {
-   "headline": "Un nome breve può nascondere complessità",
+   "headline": "Un nome breve può nascondere una cosa complessa",
    "insight": "Un nome breve può far sembrare semplice una cosa complicata. Che indichiamo un evento con una parola o ci serva un’intera frase dipende dalla nostra lingua, e dice poco dell’evento. Perciò la lunghezza del nome non può dirci se un evento dipende da un altro.",
-   "takeaway": "Scomponi la parola “cena” in tutti i piccoli lavori che nasconde e dividili con gli altri stasera.",
+   "takeaway": "Scomponi la parola “cena” in tutti i piccoli lavori che nasconde e distribuiscili stasera.",
    "sourceQuote": "Ora, se questa distinzione degli eventi in semplici o composti non è fondata sulla loro natura reale, ma poggia sugli accidenti del linguaggio, essa non può incidere sulla questione della loro dipendenza o indipendenza reciproca.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XVII, p. 197 (1854; Project Gutenberg #15114)",
    "deepDive": "I libri sulla probabilità dividevano gli eventi in semplici e composti. Boole guarda come viene tracciata la linea e scopre che segue la grammatica. Chiamiamo semplice un evento quando basta un solo verbo per esprimerlo. Che una lingua abbia una parola per una combinazione di cose o ne richieda diverse è, dice, una questione di scelta.\n\nNe trae un risultato pratico. Supponi che di due eventi sappiamo solo quanto è probabile ciascuno. Il modo di ragionarci deve essere lo stesso, che i loro nomi siano brevi o lunghi. Ciò che conta è l’informazione che abbiamo sul loro legame, e le parole non ne danno nessuna.\n\nÈ facile verificarlo. “Matrimonio” è una sola parola per una giornata fatta di centinaia di parti, mentre “la tazza rossa sul secondo ripiano è caduta” è una lunga frase per una cosa piccolissima. Anche le lingue differiscono in questo, perché una può avere una sola parola dove un’altra ha bisogno di una frase.",
@@ -341,13 +341,13 @@
    "takeaway": "Chiedi a un vicino se due strani rumori nel palazzo potrebbero avere la stessa origine.",
    "sourceQuote": "Quando sono date le probabilità di alcuni eventi, ma è taciuta ogni informazione sulla loro dipendenza, la mente li considera indipendenti.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XVII, p. 197 (1854; Project Gutenberg #15114)",
-   "deepDive": "Boole immagina di conoscere solo due fatti: un evento ha probabilità p, un altro ha probabilità q. Poi dice che la probabilità di entrambi è p per q. La sua ragione è che i dati “non offrono alcuna informazione” su un legame. Non c’entra affatto quanto siano semplici gli eventi.\n\nNelle righe successive passa ai casi in cui qualcosa sappiamo, per esempio che certe combinazioni non possono accadere. Allora il calcolo deve cambiare. Quindi la sua regola vale solo dove manca la conoscenza, e cede il passo appena si sa di più.\n\nMolti studiosi di probabilità venuti dopo sono più cauti su questo punto. Non sapere di un legame è diverso dal sapere che non c’è, e trattare le due cose come uguali può portare a gravi errori. Due treni possono essere in ritardo ciascuno un giorno su dieci, eppure una sola tempesta li ferma entrambi. Oggi l’indipendenza è considerata un assunto da dichiarare apertamente e, dove si può, da verificare.",
+   "deepDive": "Boole immagina di conoscere solo due fatti: un evento ha probabilità p, un altro ha probabilità q. Poi dice che la probabilità di entrambi è p per q. La sua ragione è che i dati “non offrono alcuna informazione” su un legame. Non c’entra affatto quanto siano semplici gli eventi.\n\nNelle righe successive passa ai casi in cui qualcosa sappiamo, per esempio che certe combinazioni non possono accadere. Allora il calcolo deve cambiare. Quindi la sua regola vale solo dove manca la conoscenza, e cede il passo appena si sa di più.\n\nMolti studiosi di probabilità venuti dopo sono più cauti su questo punto. Non sapere di un legame è diverso dal sapere che non c’è, e trattare le due cose come uguali può portare a gravi errori. Due treni possono essere in ritardo ciascuno un giorno su dieci, eppure una sola tempesta li fa ritardare entrambi. Oggi l’indipendenza è considerata un assunto da dichiarare apertamente e, dove si può, da verificare.",
    "bridgePrompt": "Quando tratto due cose come slegate solo perché nessuno ha parlato di un legame?",
    "question": "Che cosa fa la mente quando nulla si sa del legame tra gli eventi?",
    "options": [
     "Tratta gli eventi come indipendenti l’uno dall’altro",
     "Aspetta altre informazioni prima di assegnare delle probabilità",
-    "Tratta gli eventi come probabili insieme"
+    "Ritiene probabile che gli eventi accadano insieme"
    ]
   },
   "laws-of-thought-024": {
@@ -366,10 +366,10 @@
    ]
   },
   "laws-of-thought-025": {
-   "headline": "Le cifre devono stare insieme",
+   "headline": "I numeri devono quadrare tra loro",
    "insight": "I numeri su una stessa cosa devono accordarsi tra loro prima di poter essere veri. Se a cena sono venute dieci persone, non possono essere in dodici ad aver mangiato la minestra. Boole chiama questi limiti condizioni statistiche. Le cifre che li violano non possono venire da un conteggio reale, qualunque cosa sostenga la fonte.",
    "takeaway": "Somma a mano uno scontrino del ristorante o della spesa e controlla se le cifre tornano.",
-   "sourceQuote": "Con il termine condizioni statistiche intendo quelle condizioni che devono collegare i dati numerici di un problema affinché tali dati possano essere coerenti tra loro, e siano perciò tali da poter essere stati effettivamente forniti da osservazioni statistiche.",
+   "sourceQuote": "Con il termine condizioni statistiche intendo quelle condizioni che devono collegare i dati numerici di un problema affinché tali dati possano essere coerenti tra loro, e quindi tali che delle osservazioni statistiche avrebbero potuto effettivamente fornirli.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XIX, p. 228 (1854; Project Gutenberg #15114)",
    "deepDive": "È la definizione che apre un intero capitolo sull’argomento. Boole vuole sapere che rapporto deve esserci tra i numeri di un problema perché siano anche solo possibili. Porta un caso semplice: la probabilità che accada A non può mai essere minore della probabilità che accadano sia A sia B, perché la seconda è una parte della prima.\n\nLimiti semplici come questo si vedono con il buon senso. Con molti eventi e molte sovrapposizioni il buon senso non basta più, e Boole elabora un metodo generale per trovare tutti i limiti. Quelli che studiò si usano ancora in statistica e sono legati al suo nome.\n\nSuperare la prova è solo un primo passo. Le cifre possono accordarsi perfettamente tra loro ed essere comunque sbagliate, perché il conteggio è stato fatto male o le domande sono state rivolte alle persone sbagliate. Il controllo può mostrare che un insieme di numeri è impossibile. Non può mostrare che un insieme possibile è vero.",
    "bridgePrompt": "Come posso riconoscere dei numeri che non possono essere giusti?",
@@ -392,21 +392,21 @@
    "options": [
     "Si trova avvicinandosi sempre di più al valore vero",
     "Diventa esatta una volta osservati abbastanza casi",
-    "È una sensazione personale che nessun dato può correggere"
+    "È una sensazione personale che nessuna osservazione può correggere"
    ]
   },
   "laws-of-thought-027": {
    "headline": "Essere diversi non significa essere opposti",
    "insight": "Alla mente piace dividere il mondo in due: una cosa, e tutto ciò che non è quella cosa. Boole avverte che possiamo spingere la divisione troppo oltre. Cose che sono soltanto diverse cominciano a sembrare nemiche, e presto il mondo intero pare governato da due potenze opposte.",
    "takeaway": "Invita qualcuno con gusti molto diversi dai tuoi a scegliere la musica o il film questa settimana.",
-   "sourceQuote": "Come tutti gli altri atti e procedimenti mentali sono insidiati dalle loro particolari fallacie, così l’operazione di quella legge del pensiero che in quest’opera è chiamata legge di dualità può avere una sua particolare tendenza all’errore, innalzando la semplice mancanza di accordo a contrarietà, e così da un mondo che necessariamente vediamo formato di parti supplementari l’una all’altra, formare il concetto di un mondo fondamentalmente diviso da potenze opposte.",
+   "sourceQuote": "Come tutti gli altri atti e procedimenti mentali sono insidiati dalle loro particolari fallacie, così l’operazione di quella legge del pensiero che in quest’opera è chiamata legge di dualità può avere una sua particolare tendenza all’errore, innalzando la semplice mancanza di accordo a contrarietà, e così formare un mondo che necessariamente vediamo come formato di parti supplementari l’una all’altra, foggiando il concetto di un mondo fondamentalmente diviso da potenze opposte.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XXII, p. 324 (1854; Project Gutenberg #15114)",
    "deepDive": "Nell’ultimo capitolo Boole esamina grandi teorie sull’esistenza di molti tempi e luoghi. Alcune vedono tutto come una cosa sola. Altre, dette dualiste, vedono due grandi potenze in guerra, come la luce e le tenebre. Lui si chiede se queste immagini non vengano in parte dal modo in cui pensiamo.\n\nLa sua logica ha quella che chiama legge di dualità. Ogni gruppo, per esempio “pecore”, divide tutte le cose in pecore e non-pecore. Per ragionare è utile e innocuo. Lo scivolone avviene quando “non lo stesso” viene promosso a “contro”. Tutto ciò che non è una pecora comprende i sassi, le canzoni e i martedì, e nessuno di questi è contrario alle pecore.\n\nBoole propone questo come una possibile origine del dualismo. Lascia aperta la questione se una qualche forma di dualismo sia vera. La sua spiegazione è un’ipotesi su come siano nate intere tradizioni di pensiero, e non si può verificare come la sua algebra. La versione quotidiana dell’errore è più facile da osservare.",
    "bridgePrompt": "Quando ho trattato da avversario qualcuno che era semplicemente diverso?",
    "question": "A quale errore, secondo Boole, può portare la legge di dualità?",
    "options": [
     "Trascurare i veri conflitti perché vogliamo che tutto si accordi",
-    "Dividere le cose in così tanti gruppi che nessuno serve più",
+    "Dividere le cose in così tanti gruppi che nessuno è più utile",
     "Trasformare un semplice mancato accordo in aperta opposizione"
    ]
   },
@@ -427,11 +427,11 @@
   },
   "laws-of-thought-029": {
    "headline": "Ragioniamo senza conoscere le regole",
-   "insight": "Ogni giorno le persone ragionano bene senza sapere come fanno. Uno vede ombrelli bagnati nell’ingresso, conclude che piove, e non pensa mai a una regola. Boole ha speso un libro a portare alla luce quelle regole nascoste, ed è lieto di dire che nessuno deve impararle prima.",
-   "takeaway": "Chiedi a un bravo cuoco come capisce che il pane è cotto, e cogli le regole non dette.",
+   "insight": "Ogni giorno le persone ragionano bene senza sapere come fanno. Qualcuno vede ombrelli bagnati nell’ingresso, conclude che piove, e non pensa mai a una regola. Boole ha dedicato un libro intero a portare alla luce quelle regole nascoste, ed è lieto di dire che nessuno deve impararle prima.",
+   "takeaway": "Chiedi a un bravo cuoco come capisce che il pane è cotto, e fai caso alle regole che non dice.",
    "sourceQuote": "Gli uomini traggono inferenze senza alcuna coscienza di quegli elementi da cui dipende l’intero procedimento.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XXII, p. 328 (1854; Project Gutenberg #15114)",
-   "deepDive": "L’osservazione compare nelle ultime pagine, dove Boole si chiede che cosa significhino le sue scoperte per l’istruzione. Ha sostenuto che le leggi del pensiero sono dello stesso genere delle leggi della matematica. Un lettore potrebbe concluderne che solo chi ha studiato matematica sappia pensare come si deve. Lui respinge subito questa idea.\n\nNon è necessario, dice, conoscere queste leggi “per pensare in modo coerente”. Si rifiuta anche di mettere il ragionamento al di sopra dell’osservazione, della riflessione e del giudizio. Ciò che sostiene è più modesto: se il pensiero ha alla radice una forma matematica, allora la matematica merita un posto di base nello studio.\n\nAllo stesso modo le persone parlano rispettando la grammatica molto prima di saper indicare un verbo. L’abilità senza teoria ha però i suoi limiti. Gli psicologi hanno trovato molte situazioni in cui le nostre conclusioni veloci sbagliano più e più volte. Conoscere le regole può aiutarci a scovare questi errori, anche se per i casi ordinari non è mai servito.",
+   "deepDive": "L’osservazione compare nelle ultime pagine, dove Boole si chiede che cosa significhino le sue scoperte per l’istruzione. Ha sostenuto che le leggi del pensiero sono dello stesso genere delle leggi della matematica. Un lettore potrebbe concluderne che solo chi ha studiato matematica sappia pensare come si deve. Lui respinge subito questa idea.\n\nNon è necessario, dice, conoscere queste leggi “per pensare in modo coerente”. Si rifiuta anche di mettere il ragionamento al di sopra dell’osservazione, della riflessione e del giudizio. Ciò che sostiene è più modesto: se il pensiero ha alla radice una forma matematica, allora la matematica merita un posto di base nello studio.\n\nAllo stesso modo le persone parlano rispettando la grammatica molto prima di saper dire che cos’è un verbo. L’abilità senza teoria ha però i suoi limiti. Gli psicologi hanno trovato molte situazioni in cui le nostre conclusioni veloci sbagliano più e più volte. Conoscere le regole può aiutarci a scovare questi errori, anche se per i casi ordinari non è mai servito.",
    "bridgePrompt": "Come ho imparato a fare una cosa che non so spiegare?",
    "question": "Che cosa dice Boole di come le persone traggono conclusioni?",
    "options": [
@@ -446,11 +446,11 @@
    "takeaway": "Scambia competenze con un amico per un’ora: insegnagli una cosa che fai bene e impara la sua.",
    "sourceQuote": "Dunque, come è vero che coltivare la facoltà matematica o deduttiva è una parte della disciplina intellettuale, così è vero che ne è soltanto una parte.",
    "sourceCitation": "Indagine sulle leggi del pensiero, capitolo XXII, p. 328 (1854; Project Gutenberg #15114)",
-   "deepDive": "Siamo quasi alle ultime pagine del libro, e Boole si scaglia contro un pregiudizio a favore della sua stessa materia. La matematica, dice, ha un posto di base nel sapere umano, e un sistema di studi che la trascura è incompleto. Le stesse identiche ragioni mostrano che anche la sola matematica è incompleta.\n\nPorta degli esempi. Chi ha seguito ogni passo della grande dimostrazione sui cieli non è sempre chi ne sente più pienamente la grandezza. E quando si tratta degli interessi e dei doveri della vita, il “semplice raziocinio”, cioè il ragionamento nudo, ci aiuta poco nelle questioni più gravi.\n\nBandire un qualsiasi campo del sapere, o farne il sovrano, è per lui una mancanza di modestia. Boole fu maestro di scuola prima di diventare professore a Cork, quindi aveva ragioni pratiche per pensarci. Quanto tempo debba avere ogni materia è una cosa che lascia aperta, e nelle scuole se ne discute ancora.",
+   "deepDive": "Siamo quasi alle ultime pagine del libro, e Boole prende posizione contro un pregiudizio a favore della sua stessa materia. La matematica, dice, ha un posto di base nel sapere umano, e un sistema di studi che la trascura è incompleto. Le stesse identiche ragioni mostrano che anche la sola matematica è incompleta.\n\nPorta degli esempi. Chi ha seguito ogni passo della grande dimostrazione sui cieli non è sempre chi ne sente più pienamente la grandezza. E quando si tratta degli interessi e dei doveri della vita, il “semplice raziocinio”, cioè il ragionamento nudo, ci aiuta poco nelle questioni più gravi.\n\nBandire un qualsiasi campo del sapere, o farne il sovrano, è per lui una mancanza di modestia. Boole fu maestro di scuola prima di diventare professore a Cork, quindi aveva ragioni pratiche per pensarci. Quanto tempo dare a ogni materia, lo lascia aperto, e nelle scuole se ne discute ancora.",
    "bridgePrompt": "Quale tipo di apprendimento ho lasciato da parte?",
    "question": "Come vede Boole l’allenamento al ragionamento matematico?",
    "options": [
-    "Come vera parte dell’istruzione, ma per nulla tutta quanta",
+    "Come vera parte dell’istruzione, ma non certo l’istruzione intera",
     "Come la parte più alta dell’istruzione, che il resto deve servire",
     "Come abilità speciale, utile soprattutto ai futuri matematici"
    ]
