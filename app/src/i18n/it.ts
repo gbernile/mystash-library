@@ -174,7 +174,7 @@ const words: Dictionary = {
     'Una conferenza per ogni libro, scelta dal museo tra quelle di TED, TED-Ed, After Skool, università e altri musei. Accanto, dibattiti registrati sulle domande che le idee sollevano. I video sono in inglese e partono solo quando premi play, nel lettore di chi li ha pubblicati.',
   'Analyze my content': 'Analizza i miei contenuti',
   'In “My content”, at the reception. Paste a text or a link to an article, on any subject, and the museum finds the ideas closest to it. Your text is read in your own browser and never reaches the museum. For a video or a recording, your own AI app does the listening.':
-    'Si trova in «I miei contenuti», alla reception. Incolla un testo o il link di un articolo, su qualsiasi argomento, e il museo trova le idee più vicine. Il testo viene letto nel tuo browser e non arriva mai al museo. Se è un video o una registrazione, ad ascoltare è la tua app di IA.',
+    'Si trova in «Miei contenuti», alla reception. Incolla un testo o il link di un articolo, su qualsiasi argomento, e il museo trova le idee più vicine. Il testo viene letto nel tuo browser e non arriva mai al museo. Se è un video o una registrazione, ad ascoltare è la tua app di IA.',
   'Contribute to the museum': 'Contribuisci al museo',
   'Bring a classic idea by an author who died before 1946, or a news story for an idea whose window is dark. Your own AI app can prepare the card with you. The museum checks every word against the source, and chooses. What it chooses carries a plaque with your name, and you can take it back at any time. Original ideas are coming soon.':
     'Porta un’idea classica di un autore morto prima del 1946, o una notizia per un’idea con la finestra buia. La tua app di IA può preparare la scheda insieme a te. Il museo controlla ogni parola sulla fonte, poi sceglie. Ciò che sceglie avrà una targa con il tuo nome, e puoi riprendertelo quando vuoi. Le idee originali arriveranno presto.',
@@ -449,7 +449,7 @@ const words: Dictionary = {
 
   // My content: analyze
   'My content: two marble niches. In one, a reading glass over an open book. In the other, a painting above a blank bronze plaque':
-    'I miei contenuti: due nicchie di marmo. In una, una lente su un libro aperto. Nell’altra, un quadro sopra una targa di bronzo ancora vuota',
+    'Miei contenuti: due nicchie di marmo. In una, una lente su un libro aperto. Nell’altra, un quadro sopra una targa di bronzo ancora vuota',
   'Bring any text, article, video or recording, and see which classic ideas it meets. Only you see it.': 'Porta un testo, un articolo, un video o una registrazione e scopri quali idee classiche incontra. Lo vedi solo tu.',
   'Near “{passage}”': 'Vicino a «{passage}»',
   'Paste a text or a link first.': 'Prima incolla un testo o un link.',
