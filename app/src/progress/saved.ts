@@ -1,7 +1,8 @@
 /** Everything is keyed by card ID, so new or longer decks never reset anyone's progress. */
 export type Saved = {
   read: string[];
-  kept: { id: string; headline: string }[];
+  /** `language` is the headline's, unless it is English. */
+  kept: { id: string; headline: string; language?: string }[];
   days: string[];
   quizzes: Record<string, boolean>;
   /** The line you reached in each whole book. */
@@ -10,8 +11,8 @@ export type Saved = {
   tour: { day: string; ids: string[] } | null;
   /** The last day on which the app opened with Today's Special by itself. */
   greeted: string | null;
-  /** `special` is whether the first visit of a day starts there. `reminder` is the hour of the daily notification, or null for none. `speed` and `deeper` are the audio guide's: how fast it reads, and whether it reads "Go deeper" too. `plugin` is whether the reader says their AI has the museum plugin. */
-  settings: { window: boolean; special: boolean; largeText: boolean; plugin: boolean; reminder: number | null; speed: number; deeper: boolean };
+  /** `special` is whether the first visit of a day starts there. `reminder` is the hour of the daily notification, or null for none. `speed` and `deeper` are the audio guide's: how fast it reads, and whether it reads "Go deeper" too. `language` is the one the visitor chose, or null while the museum follows the device. `plugin` is whether the reader says their AI has the museum plugin. */
+  settings: { window: boolean; special: boolean; largeText: boolean; plugin: boolean; reminder: number | null; speed: number; deeper: boolean; language: string | null };
 };
 
 export const EMPTY: Saved = {
@@ -22,7 +23,7 @@ export const EMPTY: Saved = {
   bookmarks: {},
   tour: null,
   greeted: null,
-  settings: { window: true, special: false, largeText: false, plugin: false, reminder: null, speed: 1, deeper: false },
+  settings: { window: true, special: false, largeText: false, plugin: false, reminder: null, speed: 1, deeper: false, language: null },
 };
 
 const isRecord = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);

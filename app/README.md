@@ -25,6 +25,7 @@ npm run web:host       # the same, with the settings for its public address
 | `src/haptics.ts` | Small vibrations |
 | `src/progress/` | Read, kept, streak, quizzes and settings, saved on the device and keyed by card ID |
 | `src/today/` | Chooses the day's three works, with a story in the window for at least one when it can. `SpecialKeeper` starts a day with them, for those who chose that in Settings |
+| `src/i18n/` | The words of the interface in each language. See “Languages” below |
 | `src/navigation/` | Screens, and the web address for each one |
 | `src/reminder` | The daily notification: which books it names, and the phone's own list |
 | `src/notes/` | The testers' note tab |
@@ -34,13 +35,27 @@ npm run web:host       # the same, with the settings for its public address
 
 - `webUrl`: the museum's public web address, once it has one. Questions handed to an AI app then link back to their idea
 - `neverMatch`: more word beginnings that keep a story out of the window
+- `languages`: the languages on offer besides English, for example `["it"]`. Without it the museum is in English only
 
 Set `EXPO_PUBLIC_LIBRARY_BASE` to read the library from somewhere other than the `main` branch.
+
+## Languages
+
+The museum is written in English. `t('English words')` finds the words of the visitor's language in `src/i18n/<language>.ts`, with the English as the key; `plural()` does it for numbers. What a dictionary lacks shows in English. `phrase()` marks words kept in a constant, for `t()` to translate when they are shown. `tests/i18n.test.ts` finds words that go through none of them, phrases missing in Italian, and phrases no longer used.
+
+- **Which language.** What the visitor chose at the desk or the entrance; before that, the language of their device. Only languages in `languages` of `catalog.json` are offered. `?lang=it` in the web address shows any language at once, also one not yet on offer, so it can be tried before it goes public.
+- **Ideas.** `decks/<language>/<book>.json` lies over the English deck, and `decks/<language>/index.json` has the titles and authors. A book without a translation shows in English and says so. Phones carry only the index; they fetch each book's translation when it is opened, and keep it.
+- **Quotations.** A translated quotation says that the museum translated it, with the English one a tap away. One without a translation says that it is the English edition's.
+- **Talks.** `talks/<language>.json` can translate the museum's own words on talks and debates: `{ "talks": { "<book>": { "title", "why" } }, "debates": { "<id>": { "question", "why" } } }`. The videos stay in English and are marked so.
+- **Fonts.** Russian has its own, because the museum's fonts have no Cyrillic letters (`src/theme.ts`).
+- **Still in English:** the news, the books themselves, titles of paintings, the privacy page, visitors' ideas, and the reader behind “Analyze my content”.
+
+To open a language: fill its dictionary, add it to the completeness test, look at every screen with `?lang=`, then add it to `languages`. `tools/i18n-glossary-it.md` has the Italian names, and the signs painted into pictures.
 
 ## The public web version
 
 Cloudflare builds and hosts it for free, from `main`, as the project `museum-web` (`wrangler.jsonc`). Root directory: `app`. Build command:
-`npm run web:host`. Deploy command: `npx wrangler@4 deploy`. Watch paths: `app/*`, `art/*`, `books/*`, `decks/*`, `catalog.json`.
+`npm run web:host`. Deploy command: `npx wrangler@4 deploy`. Watch paths: `app/*`, `art/*`, `books/*`, `decks/*`, `talks/*`, `catalog.json`.
 While it is a test version, `hosting/_headers` keeps it out of search engines.
 
 ### Addresses

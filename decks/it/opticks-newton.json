@@ -1,0 +1,459 @@
+{
+ "language": "it",
+ "book": "opticks-newton",
+ "title": "Ottica",
+ "author": "Isaac Newton",
+ "reviewed": true,
+ "cards": {
+  "opticks-newton-001": {
+   "headline": "Che cosa conta come raggio?",
+   "insight": "Newton apre il libro spiegando che cosa intende per raggio: la più piccola parte di luce che si può fermare, o lasciar passare, senza il resto. La definisce in base a ciò che le si può fare. Così può cominciare a sperimentare prima che qualcuno abbia stabilito di che cosa è fatta la luce.",
+   "takeaway": "Lascia entrare il sole da uno spiraglio tra le tende e blocca con la mano metà della macchia luminosa.",
+   "sourceQuote": "La minima Luce o parte di Luce, che può essere fermata da sola senza il resto della Luce, o propagata da sola, o fare o patire da sola qualcosa che il resto della Luce non fa o non patisce, la chiamo Raggio di Luce.",
+   "sourceCitation": "Ottica, Libro I, parte I, definizione I, p. 2 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "È la prima definizione dell’Ottica. Newton la spiega subito. In un dato punto puoi fermare la luce che arriva adesso e lasciar passare quella che viene un attimo dopo. In un dato momento puoi fermare la luce in un punto e lasciarla passare in un altro. Quindi la luce ha delle parti, e ogni parte si può trattare da sola.\n\nLa prima edizione uscì nel 1704, scritta in inglese per un vasto pubblico. All’inizio Newton dice che non vuole spiegare la luce con delle ipotesi. Vuole enunciare le sue proprietà e dimostrarle con il ragionamento e gli esperimenti. Una definizione fondata su ciò che si può osservare è adatta a questo piano.\n\nNell’ottica di oggi un raggio è una linea che mostra dove va la luce. È una comoda semplificazione e funziona bene finché le aperture non sono troppo piccole. La “minima parte di luce” di Newton non va confusa con il moderno fotone, che appartiene a una teoria che lui non poteva conoscere.",
+   "bridgePrompt": "Come posso descrivere bene una cosa prima di averla capita a fondo?",
+   "question": "Come spiega Newton che cos’è un raggio di luce?",
+   "options": [
+    "La linea retta che la luce percorre dal sole fino all’occhio",
+    "La minima parte di luce che si può fermare o far avanzare da sola",
+    "La più piccola particella solida che un corpo lucente può emettere"
+   ]
+  },
+  "opticks-newton-002": {
+   "headline": "Per Newton è semplice la luce che devia in modo uniforme",
+   "insight": "Newton chiama semplice la luce i cui raggi deviano tutti nella stessa misura. E aggiunge una precisazione: non sostiene che siano uguali in tutto, ma solo nelle proprietà che intende studiare. Un’etichetta può essere utile anche senza dire tutto quello che c’è da dire su una cosa.",
+   "takeaway": "Ordina i libri di uno scaffale secondo una sola caratteristica, come l’altezza o il colore, e guarda quali diventano vicini.",
+   "sourceQuote": "La prima Luce la chiamo Omogenea, non perché voglia affermare che lo sia sotto ogni aspetto, ma perché i Raggi che concordano nella Rifrangibilità concordano almeno in tutte quelle altre loro Proprietà che considero nel Discorso che segue.",
+   "sourceCitation": "Ottica, Libro I, parte I, definizione VII, p. 4 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "La parola che usa è “omogenea”. Compare tra le definizioni iniziali, insieme a “rifrangibilità”, il suo termine per indicare quanto un raggio viene piegato quando passa da un materiale trasparente a un altro. La luce i cui raggi deviano in modo diverso la chiama composta. La luce del sole ne è l’esempio principale.\n\nSu questa distinzione si regge tutto il primo libro. Con un prisma poteva allargare la luce del sole in una fascia di colori e isolarne una parte sottile. Quella parte si comportava allo stesso modo ogni volta che veniva deviata. Così poteva parlare di luce semplice e intendere qualcosa di preciso.\n\nLa sua cautela si è rivelata saggia. Oggi descriviamo la luce semplice con la sua lunghezza d’onda, e due fasci con la stessa lunghezza d’onda possono comunque differire in altro, per esempio nell’intensità o nella polarizzazione. In quest’ultima Newton stesso si imbatté negli esperimenti con i cristalli, verso la fine del libro. La luce perfettamente semplice è anche un ideale, perché ogni fascio reale copre almeno un piccolissimo intervallo.",
+   "bridgePrompt": "Quando dico che due cose sono uguali anche se coincidono in un solo aspetto?",
+   "question": "Che cosa sostiene Newton quando chiama “omogenea” una luce?",
+   "options": [
+    "Che i suoi raggi sono uguali in ogni proprietà che la luce può avere",
+    "Che i suoi raggi sembrano uguali, per quanto deviino in modo diverso",
+    "Che i suoi raggi concordano nelle proprietà che lui esaminerà"
+   ]
+  },
+  "opticks-newton-003": {
+   "headline": "La luce si riflette ad angoli uguali",
+   "insight": "La luce rimbalza su uno specchio come una palla sulla sponda di un biliardo: riparte con lo stesso angolo con cui è arrivata. Se conosci un angolo, conosci anche l’altro. Con questa sola regola puoi calcolare dove apparirà qualsiasi riflesso.",
+   "takeaway": "Fai rotolare una palla di sbieco contro un muro e prova a indovinare prima dove andrà a finire.",
+   "sourceQuote": "L’Angolo di Riflessione è uguale all’Angolo di Incidenza.",
+   "sourceCitation": "Ottica, Libro I, parte I, assioma II, p. 5 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton non ha scoperto questa legge, e non sostiene di averlo fatto. La conoscevano già i Greci. La elenca tra gli otto assiomi all’inizio del libro, dove riassume ciò che sulla luce era generalmente accettato, prima di passare ai propri esperimenti.\n\nGli angoli si misurano rispetto a una linea che si alza dritta dallo specchio nel punto in cui arriva la luce. Un raggio che arriva lungo quella linea torna dritto indietro. Su uno specchio curvo la regola vale lo stesso in ogni punto, e dato che la linea perpendicolare è inclinata diversamente da un punto all’altro, lo specchio può raccogliere la luce in un fuoco.\n\nSu una superficie liscia tutti i raggi vicini ripartono in buon ordine, e vedi un’immagine. La carta segue la stessa regola in ogni minuscolo punto, ma la sua superficie è così ruvida che la luce se ne va in tutte le direzioni. Per questo la carta appare bianca e non ti mostra il viso.",
+   "bridgePrompt": "Dove vedo all’opera ogni giorno una regola semplice senza farci caso?",
+   "question": "Che cosa dice la regola di Newton su un raggio riflesso?",
+   "options": [
+    "Riparte con lo stesso angolo con cui ha raggiunto la superficie",
+    "Lascia la superficie lungo la stessa linea da cui era arrivato",
+    "Riparte con un angolo più piccolo, perché un po’ di luce si perde"
+   ]
+  },
+  "opticks-newton-004": {
+   "headline": "Un raggio rifratto può tornare sui suoi passi",
+   "insight": "Rimanda un raggio deviato esattamente da dove è venuto, e ripercorrerà tutto il suo cammino. Si piega nello stesso punto e se ne va lungo la linea da cui era arrivato. La strada che la luce fa attraverso l’acqua o il vetro vale in entrambi i sensi.",
+   "takeaway": "Incrocia in uno specchio lo sguardo di una persona amica e chiedile se anche lei vede i tuoi occhi.",
+   "sourceQuote": "Se il Raggio rifratto viene rimandato direttamente al Punto di Incidenza, sarà rifratto nella Linea descritta in precedenza dal Raggio incidente.",
+   "sourceCitation": "Ottica, Libro I, parte I, assioma III, p. 5 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "È il terzo assioma di Newton, uno dei fatti accettati che elenca prima di cominciare il proprio lavoro. Immagina che la luce passi dall’aria all’acqua e si pieghi sulla superficie. Ora inverti il percorso. Uscendo dall’acqua si piega nel senso opposto e segue esattamente la linea di prima.\n\nLa regola risparmia un sacco di lavoro. Se sai come una lente tratta la luce che viene da sinistra, sai anche come tratta quella che viene da destra. Chi progetta lenti segue ancora la luce a ritroso, perché spesso è più facile partire dall’immagine.\n\nNewton parla di un raggio che viene rimandato direttamente indietro. Non dice che la luce si giri da sola quando incontra l’acqua. La regola vale per il vetro comune, l’acqua e gli specchi. In seguito i fisici hanno costruito speciali dispositivi con magneti che lasciano passare la luce in un solo senso, e quelli sono l’eccezione.",
+   "bridgePrompt": "Quando mi è utile ripercorrere i miei passi a ritroso?",
+   "question": "Che cosa succede a un raggio deviato che viene rimandato dritto indietro?",
+   "options": [
+    "Segue il percorso di prima ed esce lungo la linea da cui era venuto",
+    "Si piega di nuovo nello stesso senso e prende un percorso nuovo",
+    "Attraversa dritto la superficie senza piegarsi minimamente"
+   ]
+  },
+  "opticks-newton-005": {
+   "headline": "La luce si piega verso l’indice di rifrazione maggiore",
+   "insight": "Quando la luce passa di sbieco dall’aria all’acqua o al vetro, si piega un po’ verso la linea perpendicolare alla superficie. Quando ne esce, se ne allontana. Per questo una cannuccia in un bicchiere d’acqua sembra spezzata, anche se non è cambiata affatto.",
+   "takeaway": "Metti un cucchiaino in un bicchiere d’acqua trasparente e guardalo dall’alto, di lato e dal basso.",
+   "sourceQuote": "La Rifrazione dal Mezzo più raro al più denso avviene verso la Perpendicolare; cioè in modo che l’Angolo di Rifrazione sia minore dell’Angolo di Incidenza.",
+   "sourceCitation": "Ottica, Libro I, parte I, assioma IV, p. 5 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton lo elenca tra gli assiomi all’inizio del libro. “Più raro” e “più denso” sono le parole con cui indica i due materiali. L’aria è il più raro, l’acqua o il vetro il più denso. L’angolo dentro il materiale più denso è sempre il minore dei due.\n\nAnche quanto fosse minore era già noto. La regola esatta che lega i due angoli, oggi chiamata legge di Snell, era stata pubblicata da Cartesio circa settant’anni prima, e Newton la riporta nell’assioma successivo. È grazie a questa legge che le lenti funzionano. Una superficie curva devia ogni raggio in misura un po’ diversa, così che tutti si riuniscano.\n\nLa parola “denso” oggi richiede attenzione. Quello che conta è quanto il materiale rallenta la luce, cioè il suo indice di rifrazione. Spesso va di pari passo con il peso, ma non sempre. Molti oli sono più leggeri dell’acqua eppure piegano di più la luce. Newton sospettava qualcosa del genere e notò che le sostanze oleose si comportano in modo diverso.",
+   "bridgePrompt": "Che cosa sembra diverso da com’è per via del punto da cui lo guardo?",
+   "question": "Che cosa fa la luce quando entra di sbieco in un materiale più denso?",
+   "options": [
+    "Si allontana dalla linea perpendicolare alla superficie",
+    "Mantiene la sua direzione, ma all’interno si indebolisce",
+    "Si avvicina alla linea perpendicolare alla superficie"
+   ]
+  },
+  "opticks-newton-006": {
+   "headline": "L’immagine si forma dove i raggi si incontrano",
+   "insight": "Un’immagine appare quando la luce partita da un punto di una cosa viene riunita di nuovo in un punto. Deve succedere per tutti i punti insieme. L’immagine cade allora su qualsiasi superficie bianca messa al posto giusto, mentre raccogliere la luce senza quest’ordine dà solo un chiarore sfocato.",
+   "takeaway": "Tieni una lente d’ingrandimento tra una lampada e una parete bianca, e spostala finché compare la lampada.",
+   "sourceQuote": "Ovunque i Raggi che vengono da tutti i Punti di un Oggetto si incontrino di nuovo in altrettanti Punti dopo essere stati fatti convergere per Riflessione o Rifrazione, lì formeranno un’Immagine dell’Oggetto su qualunque Corpo bianco sul quale cadano.",
+   "sourceCitation": "Ottica, Libro I, parte I, assioma VII, p. 14 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Qui Newton spiega come le lenti formano le immagini. Nelle pagine intorno a questo assioma descrive una stanza buia con una lente inserita in un foro dell’imposta. La scena esterna appare allora su un foglio di carta, capovolta e a colori. Una stanza buia di questo tipo si chiamava camera oscura, e da lì vengono parole come “fotocamera” e “videocamera”.\n\nPassa poi all’occhio, che funziona allo stesso modo. Le parti trasparenti davanti piegano la luce, e sul fondo dell’occhio si forma una piccola immagine capovolta. Newton ricorda che gli anatomisti avevano visto queste immagini togliendo il rivestimento esterno dal fondo di un occhio.\n\nL’assioma descrive un ideale. Nessuna lente reale riporta la luce partita da un punto a un punto perfetto. La sua forma non è mai del tutto esatta, i colori vanno a fuoco a distanze diverse e la luce, per sua natura, si sparpaglia anche un po’. Gran parte di ciò che segue nell’Ottica riguarda il secondo di questi problemi.",
+   "bridgePrompt": "Come fanno dei pezzi sparsi a comporre un quadro chiaro?",
+   "question": "Che cosa serve perché si formi un’immagine su una superficie bianca?",
+   "options": [
+    "La luce di tutti i punti dell’oggetto deve incontrarsi in un solo posto",
+    "La luce di ciascun punto deve tornare a riunirsi in un punto",
+    "La luce dell’oggetto deve coprire in modo uniforme tutta la superficie"
+   ]
+  },
+  "opticks-newton-007": {
+   "headline": "La posizione che vedi può non essere quella vera",
+   "insight": "Vedi una cosa nella direzione da cui la sua luce arriva infine al tuo occhio. Se uno specchio o l’acqua hanno deviato la luce lungo la strada, la cosa appare dove non è. Il tuo occhio non sa nulla del giro fatto e si limita a risalire l’ultimo tratto del percorso.",
+   "takeaway": "Metti una moneta in una ciotola vuota, arretra finché non la vedi più e fai versare lentamente dell’acqua da qualcuno.",
+   "sourceQuote": "Un Oggetto visto per Riflessione o Rifrazione appare nel luogo da cui i Raggi, dopo la loro ultima Riflessione o Rifrazione, divergono nel cadere sull’Occhio dello Spettatore.",
+   "sourceCitation": "Ottica, Libro I, parte I, assioma VIII, p. 18 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Nell’esperimento della moneta, la moneta sembra salire fino a comparire, anche se non si muove mai. La sua luce si piega sulla superficie dell’acqua e supera il bordo fino al tuo occhio. Vedi la moneta lungo l’ultima parte del percorso piegato, più in alto di dove si trova davvero.\n\nLo specchio è il caso di tutti i giorni. La luce sembra venire da un punto dietro il vetro, esattamente tanto indietro quanto tu sei davanti. Lì non c’è niente, naturalmente. Immagini di questo tipo oggi si chiamano virtuali, perché nel punto in cui appaiono la luce non si riunisce mai.\n\nL’assioma di Newton riguarda la luce e la sua ultima direzione. Non spiega del tutto come le persone valutano la distanza, che dipende anche dall’avere due occhi, dalle dimensioni familiari e dalle ombre. Una sola linea retta che parte dall’occhio indica la direzione di una cosa molto meglio della sua distanza.",
+   "bridgePrompt": "Quando ho cercato una cosa nel posto sbagliato per come mi appariva?",
+   "question": "Dove sembra trovarsi un oggetto visto in uno specchio o attraverso l’acqua?",
+   "options": [
+    "Dove i suoi raggi hanno toccato per la prima volta il vetro o l’acqua",
+    "Dove si trova davvero, qualunque giro abbiano fatto i suoi raggi",
+    "Dove i suoi raggi sembrano venire dopo l’ultima deviazione"
+   ]
+  },
+  "opticks-newton-008": {
+   "headline": "Colori diversi deviano in misura diversa",
+   "insight": "La luce blu si piega più di quella rossa quando attraversa il vetro. È questa piccola differenza che permette a un prisma di allargare la luce bianca in una fascia di colori. Ogni tipo di luce viene deviato nella sua misura, così i tipi arrivati insieme se ne vanno in direzioni diverse.",
+   "takeaway": "Ruota al sole un bicchiere d’acqua su un davanzale bianco finché compare una fascia di colori.",
+   "sourceQuote": "Le Luci che differiscono nel Colore differiscono anche nei Gradi di Rifrangibilità.",
+   "sourceCitation": "Ottica, Libro I, parte I, proposizione I, teorema I, p. 20 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "È la prima proposizione del libro, e Newton la dimostra con un esperimento molto semplice. Dipinse di blu una metà di una striscia di carta rigida e di rosso l’altra. Poi la guardò attraverso un prisma. La metà blu sembrava spostata più di quella rossa, come se la carta fosse stata strappata in due.\n\nCosì poteva spiegare i colori prodotti da un prisma. Molti pensavano che il vetro in qualche modo tingesse la luce. Newton sostenne che la luce del sole è un miscuglio fin dall’inizio. Il vetro si limita a separarne le parti, perché ognuna viene piegata in misura diversa.\n\nOggi diciamo che l’indice di rifrazione cambia con la lunghezza d’onda. Nei comuni materiali trasparenti le onde corte, quelle viola, deviano di più. Con i colori visti a occhio serve una cautela. Un giallo sullo schermo, per esempio, di solito è un misto di luce rossa e verde, quindi il nome di un colore non sempre ti dice come si piegherà la luce.",
+   "bridgePrompt": "Che cosa mi sembra una cosa sola ma in realtà è un miscuglio?",
+   "question": "Che cosa dice Newton delle luci di colore diverso?",
+   "options": [
+    "Differiscono per la forza con cui il vetro o l’acqua le deviano",
+    "Differiscono nel colore perché vengono da sorgenti diverse",
+    "Differiscono in intensità, ma deviano tutte allo stesso modo"
+   ]
+  },
+  "opticks-newton-009": {
+   "headline": "La luce semplice deviata conserva il colore",
+   "insight": "Una volta isolato un singolo colore, piegarlo di nuovo non lo cambia. Il rosso resta rosso e il blu resta blu. Quindi non può essere il vetro a creare i colori. Se fosse così, continuerebbe a produrne di nuovi ogni volta che la luce lo attraversa.",
+   "takeaway": "Guarda una luce rossa e poi una bianca attraverso un bicchiere d’acqua trasparente, e confronta i bordi.",
+   "sourceQuote": "E in questi tre Esperimenti è inoltre molto notevole che il Colore della Luce omogenea non sia mai stato mutato dalla Rifrazione.",
+   "sourceCitation": "Ottica, Libro I, parte I, proposizione V, teorema IV, p. 75 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton aveva appena descritto tre esperimenti con luce di un solo tipo. In uno osservava attraverso un prisma delle minuscole lettere stampate. Alla normale luce del giorno apparivano sfocate e con i bordi colorati. Alla luce di un solo colore erano nitide come a occhio nudo, anche se il prisma era lo stesso.\n\nLa frase citata qui è un’osservazione aggiunta in fondo: in tutti e tre gli esperimenti il colore non cambiò mai. È un forte argomento contro una vecchia idea, secondo cui i colori nascono dalla luce bianca che si altera o si oscura passando nel vetro. Per Newton i colori appartengono alla luce fin dall’inizio.\n\nOggi diremmo che la frequenza della luce resta la stessa quando entra nel vetro, mentre la sua velocità diminuisce. Altri processi possono cambiare il colore della luce. Un evidenziatore fluorescente assorbe luce blu ed emette luce gialla o verde. L’affermazione di Newton riguarda solo la deviazione, e per la deviazione ha retto saldamente da allora.",
+   "bridgePrompt": "Che cosa resta uguale in me quando tutto intorno cambia?",
+   "question": "Che cosa notò Newton quando la luce semplice veniva deviata di nuovo?",
+   "options": [
+    "Si divideva in altri colori ogni volta che incontrava un prisma",
+    "Manteneva il suo colore comunque il vetro la piegasse",
+    "Diventava un po’ più pallida a ogni prisma che attraversava"
+   ]
+  },
+  "opticks-newton-010": {
+   "headline": "Una lente mette a fuoco ogni colore diversamente",
+   "insight": "Una lente semplice non può far convergere tutti i colori alla stessa distanza. Il viola, che devia di più, si riunisce più vicino al vetro, e il rosso più lontano. Qualunque distanza tu scelga, alcuni colori saranno un po’ fuori fuoco, e l’immagine avrà i bordi colorati.",
+   "takeaway": "Cerca sottili bordi colorati intorno ai rami spogli in una foto del tuo telefono, ingrandendola molto.",
+   "sourceQuote": "Ora, da quanto si è detto, è certo che i Raggi che differiscono in Rifrangibilità non convergono nello stesso Fuoco; ma se partono da un Punto luminoso, tanto lontano dalla Lente da un lato quanto i loro Fuochi lo sono dall’altro, il Fuoco dei Raggi più rifrangibili sarà più vicino alla Lente di quello dei meno rifrangibili di oltre la quattordicesima Parte dell’intera distanza; e se partono da un Punto luminoso così remoto dalla Lente che prima della loro Incidenza si possono considerare paralleli, il Fuoco dei Raggi più rifrangibili sarà più vicino alla Lente del Fuoco dei meno rifrangibili di circa la 27ª o 28ª Parte della loro intera distanza da essa.",
+   "sourceCitation": "Ottica, Libro I, parte I, proposizione VII, teorema VI, p. 94 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton dà una misura al problema. Per la luce che viene da molto lontano, il fuoco del viola è più vicino alla lente di circa una parte su 27 o 28 dell’intera distanza. Può sembrare poco, ma in un lungo telescopio fa apparire sfocati stelle e pianeti. Controllò il valore con un esperimento.\n\nGli astronomi del suo tempo combattevano la sfocatura costruendo telescopi lunghissimi e sottili. Newton riteneva che nessuna combinazione di vetri potesse porvi rimedio. Così costruì un telescopio con uno specchio curvo al posto della lente principale, perché uno specchio rimanda indietro tutti i colori con lo stesso angolo.\n\nSul rimedio si sbagliava. Tra il 1730 e il 1760 circa, in Inghilterra, alcuni costruttori scoprirono che due lenti di vetri diversi potevano annullare gran parte dell’errore di colore, e i buoni obiettivi fotografici si basano ancora su questo. I suoi numeri valgono per il suo vetro. Per i grandi telescopi, però, alla fine hanno vinto gli specchi.",
+   "bridgePrompt": "Quale piccolo difetto sopporto perché sembra impossibile correggerlo?",
+   "question": "Perché una lente semplice non può dare un’immagine perfettamente nitida?",
+   "options": [
+    "I raggi che deviano diversamente si riuniscono a distanze diverse",
+    "I raggi da lontano sono troppo deboli per riunirsi in un solo punto",
+    "I raggi di ogni colore si riuniscono troppo vicino al vetro per vederli"
+   ]
+  },
+  "opticks-newton-011": {
+   "headline": "Alcuni colori sembrano più luminosi di altri",
+   "insight": "Non tutti i colori colpiscono l’occhio con la stessa forza. Nella fascia prodotta da un prisma, Newton trovò che il giallo e l’arancione erano di gran lunga i più luminosi, seguiti dal rosso e dal verde. Blu e viola apparivano fiochi. Perciò un piccolo errore nel viola rovina l’immagine meno di quanto penseresti.",
+   "takeaway": "Nota al crepuscolo quali colori della tua strada svaniscono per primi e quali resistono più a lungo.",
+   "sourceQuote": "Ma va inoltre notato che i più luminosi tra i Colori del Prisma sono il giallo e l’arancione. Questi colpiscono i Sensi più fortemente di tutti gli altri insieme, e dopo questi, per forza, vengono il rosso e il verde.",
+   "sourceCitation": "Ottica, Libro I, parte I, proposizione VII, teorema VI, p. 97 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton solleva la questione mentre si occupa dei telescopi. Le lenti mettono a fuoco ogni colore a una distanza diversa: quale scegliere, allora? La sua risposta è pratica. Metti l’immagine dove va a fuoco il giallo più luminoso, quello che tende all’arancione. Il debole viola sarà sfocato, ma si nota appena.\n\nEra un modo nuovo di guardare il problema. La qualità di un’immagine dipende dal vetro e anche da chi la guarda. Calcolata così, la sfocatura in un telescopio a lenti è minore di quanto facciano pensare i soli numeri, e questo aiuta a spiegare perché quei telescopi fossero comunque utili.\n\nLe misure successive concordano in parte. Con una buona luce i nostri occhi sono più sensibili al giallo-verde, un po’ distante dall’arancione di Newton. Con poca luce il picco si sposta verso il verde-blu, ed è per questo che la sera i fiori rossi sono i primi a diventare scuri. Conta anche la sorgente della luce, e Newton lavorava con quella del sole.",
+   "bridgePrompt": "Che cosa noto subito quando entro in una stanza, e che cosa mi sfugge?",
+   "question": "Quali colori del prisma risultarono a Newton i più luminosi?",
+   "options": [
+    "Il blu e il viola, con il verde subito dopo per forza",
+    "Il giallo e l’arancione, seguiti da rosso e verde",
+    "Il rosso e il verde, seguiti da giallo e blu"
+   ]
+  },
+  "opticks-newton-012": {
+   "headline": "Piccoli difetti dello specchio sfocano l’immagine",
+   "insight": "Un buon progetto può fallire nella realizzazione. Newton fece molare un vetro per un nuovo telescopio, e sembrava ben fatto come qualsiasi altra lente. Una volta argentato e usato come specchio, saltarono fuori innumerevoli piccole gobbe, e tutto ciò che si guardava risultava sfocato.",
+   "takeaway": "Passa i polpastrelli, a occhi chiusi, su qualcosa che hai fatto o riparato, e cerca i punti ruvidi.",
+   "sourceQuote": "E a causa di queste Disuguaglianze, gli Oggetti apparivano indistinti in questo Strumento.",
+   "sourceCitation": "Ottica, Libro I, parte I, proposizione VII, teorema VI, p. 106 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Stava cercando di costruire un telescopio a specchio lungo quattro piedi che ingrandisse circa 150 volte. Invece del metallo usò del vetro rivestito di mercurio sul retro. Un artigiano di Londra lo molò come molava le lenti, e per quel metro di giudizio il lavoro era buono.\n\nIl guaio è che uno specchio perdona meno di una lente. Newton calcolò che la stessa gobba provoca un errore circa sei volte più grande nella luce riflessa che nella luce che passa attraverso. Non rinunciò al progetto. Mancava solo, scrisse, un artigiano capace di molare e lucidare il vetro in forma “veramente sferica”.\n\nIl tempo gli ha dato ragione sul progetto. I grandi telescopi di oggi usano specchi sagomati con uno scarto di una piccola frazione della lunghezza d’onda della luce. Quando il telescopio Hubble fu lanciato nel 1990, il suo specchio era stato molato in una forma leggermente sbagliata, e le prime immagini risultarono sfocate finché gli astronauti non installarono una correzione.",
+   "bridgePrompt": "Come trovo i piccoli difetti prima che diventino grandi?",
+   "question": "Perché nel telescopio di Newton le cose apparivano sfocate?",
+   "options": [
+    "Lo specchio era di metallo e aveva presto perso la sua lucentezza",
+    "Il telescopio era troppo corto per un ingrandimento così forte",
+    "Il vetro aveva tante piccole gobbe che guastavano la riflessione"
+   ]
+  },
+  "opticks-newton-013": {
+   "headline": "Lo stesso arancione può nascondere spettri diversi",
+   "insight": "Due luci arancioni possono sembrare identiche ed essere comunque diverse. Una è un solo colore puro. L’altra è un miscuglio di rosso e giallo. Il tuo occhio non le distingue, un prisma sì: lascia com’è la prima e divide la seconda nelle sue parti.",
+   "takeaway": "Assaggia a occhi chiusi due versioni della stessa bevanda e prova a distinguerle.",
+   "sourceQuote": "Infatti una Mistura di rosso e giallo omogenei compone un Arancione, simile nell’Apparenza del Colore a quell’arancione che nella serie dei Colori puri del Prisma sta tra loro; ma la Luce di un arancione è omogenea quanto alla Rifrangibilità e quella dell’altro è eterogenea, e il Colore dell’uno, se guardato attraverso un Prisma, resta immutato, quello dell’altro è mutato e risolto nei Colori che lo compongono, rosso e giallo.",
+   "sourceCitation": "Ottica, Libro I, parte II, proposizione IV, teorema III, pp. 132–133 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Il passo viene dalla parte del libro sui colori mescolati. Newton aveva già mostrato che la luce bianca si può scomporre. Ora mostra che si possono comporre colori dall’aspetto nuovo. La luce rossa e quella gialla, cadendo sullo stesso punto, danno un arancione che somiglia a quello puro situato tra loro nell’arcobaleno.\n\nFa anche altri esempi di coppie, come la luce gialla e quella blu per il verde. Il miscuglio non appare mai altrettanto intenso quando i due colori sono molto lontani tra loro. Questa osservazione lo portò al cerchio dei colori, un disegno in cui le mescolanze stanno all’interno dell’anello dei colori puri.\n\nOgni schermo che usi si basa su questo fatto. Ha solo luci rosse, verdi e blu, e le mescola per imitare migliaia di altri colori. Gli scienziati chiamano due di questi sosia una coppia metamerica. La corrispondenza vale per gli occhi umani in generale, anche se le persone differiscono un po’, e alcuni animali vedrebbero facilmente la differenza.",
+   "bridgePrompt": "Come possono due cose sembrare uguali ed essere composte in modo diverso?",
+   "question": "Come si possono distinguere le due luci arancioni?",
+   "options": [
+    "Con un prisma, che divide quella mista e non quella pura",
+    "Con l’occhio, che vede quella mista un po’ più scura",
+    "Con un prisma, che divide quella pura e non quella mista"
+   ]
+  },
+  "opticks-newton-014": {
+   "headline": "I colori che cambiano in fretta si fondono",
+   "insight": "Mostra all’occhio un colore dopo l’altro, abbastanza in fretta, e smetterà di vederli uno per uno. Vede invece un’unica fusione. Quando Newton fece scorrere davanti all’occhio tutti i colori del prisma ad alta velocità, il risultato fu il bianco. L’occhio trattiene ogni impressione per un momento.",
+   "takeaway": "Fai scorrere velocemente le pagine di un taccuino con un piccolo disegno su ognuna, e guardali muoversi.",
+   "sourceQuote": "Ma se le Impressioni si susseguono così rapidamente che non possono essere percepite una per una, da tutte nasce una sola Sensazione comune, che non è né di questo Colore solo né di quello solo, ma si comporta indifferentemente verso tutti, e questa è una Sensazione di Bianchezza.",
+   "sourceCitation": "Ottica, Libro I, parte II, proposizione V, teorema IV, p. 141 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton fa un paragone con una cosa che tutti conoscono. Fai girare in fretta in cerchio un carbone acceso e vedrai un intero anello di fuoco. Il carbone è sempre in un posto solo, ma l’impressione di ogni posizione dura finché il carbone non ripassa. Applica la stessa idea al colore.\n\nNel suo esperimento una specie di pettine veniva fatto passare sulla luce colorata, così che i denti bloccassero un colore dopo l’altro. Mosso lentamente, faceva comparire e sparire i colori. Mosso in fretta, non lasciava altro che bianco. Faceva parte della sua dimostrazione che il bianco è un miscuglio di tutti i colori.\n\nIl cinema funziona in modo simile: mostra immagini ferme distinte così in fretta che si saldano tra loro. La fusione è bianca solo se i colori arrivano nelle giuste quantità, e un disco dipinto che gira di solito appare grigio, perché le vernici riflettono solo una parte della luce. Come il cervello unisca queste impressioni è ancora oggetto di studio.",
+   "bridgePrompt": "Che cosa mi perdo quando le cose passano troppo in fretta?",
+   "question": "Quando i colori che cambiano diventano una sensazione di bianco?",
+   "options": [
+    "Quando vengono resi tutti ugualmente luminosi prima di mostrarli",
+    "Quando vengono messi uno accanto all’altro e guardati da lontano",
+    "Quando si susseguono così in fretta che non li vediamo uno per uno"
+   ]
+  },
+  "opticks-newton-015": {
+   "headline": "L’illuminazione decideva quale campione sembrasse bianco",
+   "insight": "Quanto una cosa appare bianca dipende dalla luce che la colpisce. Newton mise una polvere grigiastra in pieno sole e della carta bianca in una luce più debole. Poi chiese a un visitatore quale dei due fosse il bianco migliore. L’amico guardò con attenzione e non seppe dirlo.",
+   "takeaway": "Tieni un calzino grigio sotto una lampada forte e uno bianco in ombra, e chiedi a qualcuno di confrontarli.",
+   "sourceQuote": "E dopo averli ben guardati da quella distanza, rispose che erano entrambi buoni Bianchi, e che non sapeva dire quale fosse il migliore, né in che cosa differissero i loro Colori.",
+   "sourceCitation": "Ottica, Libro I, parte II, proposizione V, teorema IV, esperimento 15, p. 153 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "La polvere era un miscuglio di diversi colori da pittore: giallo, porpora, verde e blu. Mescolati nelle giuste quantità, davano un grigio spento. Newton sostenne che quel grigio era semplicemente un bianco fioco. Questi colori assorbono molta luce, quindi il miscuglio ne rimanda indietro meno della carta.\n\nPer dimostrarlo, fece cadere sulla polvere più luce che sulla carta, finché non risultarono uguali. Poi un amico venne a trovarlo. Newton lo fermò sulla porta e gli chiese un parere prima di dirgli qualsiasi cosa sulla prova. L’amico li definì “entrambi buoni Bianchi”. Oggi si chiamerebbe un test alla cieca.\n\nEra un solo amico e una sola occhiata, quindi è una bella dimostrazione più che una prova solida. Inoltre l’uguaglianza valeva solo con quella illuminazione. Con la stessa luce, la carta sarebbe apparsa subito più chiara. Di solito i nostri occhi compensano luci e ombre senza che ce ne accorgiamo, ed è per questo che il risultato sorprende.",
+   "bridgePrompt": "In che modo ciò che mi circonda cambia il mio giudizio sulle cose?",
+   "question": "Che cosa disse il visitatore della polvere e della carta?",
+   "options": [
+    "Che la carta era chiaramente il bianco migliore tra i due",
+    "Che erano due buoni bianchi e non vedeva alcuna differenza",
+    "Che la polvere era bianca ma aveva un leggero colore"
+   ]
+  },
+  "opticks-newton-016": {
+   "headline": "Una regola utile sui colori può essere approssimativa",
+   "insight": "Una regola non dev’essere perfetta perché valga la pena usarla. Newton trovò un modo per calcolare quale colore darà un miscuglio di luci, e dice apertamente che non è matematicamente esatto. Per la pratica ci va abbastanza vicino, e chiunque può verificarla a occhio.",
+   "takeaway": "Indovina il totale prima di arrivare alla cassa, arrotondando ogni prezzo, e guarda quanto ti avvicini.",
+   "sourceQuote": "Questa Regola la ritengo abbastanza accurata per la pratica, sebbene non matematicamente accurata; e la sua verità si può provare a sufficienza ai Sensi, fermando uno qualsiasi dei Colori alla Lente nel decimo Esperimento di questo Libro.",
+   "sourceCitation": "Ottica, Libro I, parte II, proposizione VI, problema II, p. 158 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "La regola usa un cerchio. Newton dispose i colori del prisma lungo il bordo e il bianco al centro. Per prevedere un miscuglio, segni quanto di ogni colore ci entra e trovi il punto di equilibrio, come se i colori fossero dei pesi. La sua direzione dà il colore, e la distanza dal centro dice quanto è intenso.\n\nNel suo esempio il miscuglio risulta un arancione che tende un po’ al rosso ed è piuttosto pallido. Poi suggerisce una prova. Bloccare alcuni colori presso una lente e vedere se gli altri danno ciò che la regola prevede.\n\nIl cerchio dei colori fu un’idea duratura. I diagrammi dei colori usati oggi per schermi e lampade funzionano ancora cercando un punto di equilibrio, anche se il loro contorno non è più un cerchio. La divisione del bordo fatta da Newton seguiva le note di una scala musicale, una scelta che la scienza successiva non ha conservato.",
+   "bridgePrompt": "Quando andarci vicino è davvero abbastanza?",
+   "question": "Come giudica Newton la sua regola per mescolare i colori?",
+   "options": [
+    "È matematicamente esatta, ma troppo difficile per l’uso di ogni giorno",
+    "È abbastanza buona da usare, ma non matematicamente esatta",
+    "È solo un’immagine approssimativa, su cui non si può fare conto"
+   ]
+  },
+  "opticks-newton-017": {
+   "headline": "Il secondo arcobaleno ha i colori invertiti",
+   "insight": "A volte fuori dal primo arcobaleno ne compare un secondo, più pallido, con i colori in ordine opposto. Newton li spiega entrambi. Nell’arco luminoso la luce si riflette una volta dentro ogni goccia di pioggia. In quello esterno si riflette due volte, il che inverte i colori e indebolisce la luce.",
+   "takeaway": "Al prossimo arcobaleno cerca sopra di esso un secondo arco, e controlla da che parte sta il rosso.",
+   "sourceQuote": "Così si formeranno due Archi di Colori, uno interno e più forte, per una sola Riflessione nelle Gocce, e uno esterno e più debole per due; perché la Luce si fa più debole a ogni Riflessione. E i loro Colori staranno in Ordine contrario tra loro, con il rosso di entrambi gli Archi che confina con lo Spazio GF, che sta tra gli Archi.",
+   "sourceCitation": "Ottica, Libro I, parte II, proposizione IX, problema IV, pp. 174–175 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "In entrambi gli archi la luce del sole entra in una goccia, si piega, rimbalza all’interno e si piega di nuovo uscendo. Il rosso e il viola escono in direzioni leggermente diverse, così ogni colore ti arriva da gocce a un’altezza diversa. Nell’arco interno il rosso è all’esterno. Nell’arco esterno è all’interno. I due rossi si fronteggiano.\n\nNewton riconosce il merito di autori precedenti, tra cui Cartesio, che avevano trovato il percorso dei raggi. Non sapevano però spiegare bene i colori. Con la sua scoperta che ogni colore si piega in misura propria, Newton poté calcolare quanto doveva essere largo ciascun arco, e confrontò i risultati con arcobaleni veri.\n\nIl cielo tra i due archi spesso appare più scuro, perché lì poche gocce mandano luce verso di te. Alcuni arcobaleni mostrano anche sottili strisce in più appena dentro l’arco principale. La spiegazione di Newton non le comprende. Nascono dalla natura ondulatoria della luce, e furono spiegate circa un secolo dopo.",
+   "bridgePrompt": "Che cosa ho guardato tante volte senza vederne i dettagli?",
+   "question": "Perché l’arcobaleno esterno è più debole di quello interno?",
+   "options": [
+    "La sua luce passa attraverso gocce più lontane dal sole",
+    "La sua luce si sparge su più colori di quella dell’arco interno",
+    "La sua luce si riflette due volte nelle gocce e perde forza"
+   ]
+  },
+  "opticks-newton-018": {
+   "headline": "Il colore di una cosa dipende dalla luce riflessa",
+   "insight": "Una mela rossa appare rossa perché rimanda indietro più luce rossa che di ogni altro tipo. Il colore è fatto dalla luce che lascia la superficie, nelle quantità che la superficie consente. Illumina la stessa mela solo con luce blu, e non potrà mostrarti il rosso.",
+   "takeaway": "Prima di comprare una camicia, guardala sotto le luci del negozio e poi sulla porta, alla luce del giorno.",
+   "sourceQuote": "Ogni Corpo riflette i Raggi del proprio Colore più copiosamente degli altri, e dal loro eccesso e predominio nella Luce riflessa ha il suo Colore.",
+   "sourceCitation": "Ottica, Libro I, parte II, proposizione X, problema V, p. 179 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton lo verificò in una stanza buia. Teneva oggetti colorati nella luce di un colore alla volta, presa da un prisma. Ogni cosa assumeva il colore della luce che la colpiva. Nella luce rossa tutto sembrava rosso, e in quella blu tutto sembrava blu. Ma ogni oggetto brillava di più nella luce del colore che aveva di giorno.\n\nTra i suoi esempi ci sono un minerale rosso e uno blu. Quello rosso era brillante nella luce rossa e molto fioco in quella blu. Quindi una cosa non ha dentro un colore nascosto, in attesa di essere visto. Ha la tendenza a rimandare indietro alcuni tipi di luce più intensamente di altri.\n\nQuesto vale per la maggior parte delle cose dipinte e tinte. Il colore ha anche altre origini. Una lampada emette luce propria. L’azzurro del cielo viene dalla diffusione della luce, e i riflessi cangianti di una bolla di sapone dallo spessore della sua pellicola. Il nostro cervello, inoltre, tiene conto dell’illuminazione, così una camicia bianca sembra bianca anche sotto una lampada gialla.",
+   "bridgePrompt": "Perché i miei vestiti hanno un colore diverso fuori e nel negozio?",
+   "question": "Secondo Newton, che cosa dà il colore a un oggetto comune?",
+   "options": [
+    "Rimanda la luce del proprio colore con più forza delle altre",
+    "Trasforma la luce che lo colpisce in un colore tutto suo",
+    "Contiene un colore che la luce si limita a renderci visibile"
+   ]
+  },
+  "opticks-newton-019": {
+   "headline": "Le macchie di colore rivelano una bolla irregolare",
+   "insight": "I colori di una bolla di sapone ti parlano della sua pellicola. Newton vide piccole macchie colorate scivolare su e giù lungo i fianchi, e ne attribuì la causa all’acqua che colava in modo irregolare. La pellicola è più spessa in certi punti e più sottile in altri, e ogni spessore mostra un colore suo.",
+   "takeaway": "Soffia una bolla di sapone, posala su un piattino bagnato e osserva come si muovono i colori finché scoppia.",
+   "sourceQuote": "Oltre ai suddetti Anelli colorati apparivano spesso piccole Macchie di Colori, che salivano e scendevano lungo i fianchi della Bolla, a causa di alcune Disuguaglianze nella discesa dell’Acqua.",
+   "sourceCitation": "Ottica, Libro II, parte I, osservazione 17, p. 215 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton faceva le sue bolle con acqua saponata e le copriva con un vetro trasparente, perché nessuno spiffero le disturbasse. Man mano che l’acqua scendeva, intorno alla cima si formavano anelli colorati che si spostavano lentamente verso il basso. Alla fine in cima compariva una macchia nera e tonda, dove la pellicola era più sottile. Poco dopo la bolla scoppiava.\n\nLe macchie in movimento mostravano dove l’acqua non colava in modo uniforme. L’acqua in sé non aveva colore, e non vi si aggiungeva nulla, quindi il cambiamento doveva venire dallo spessore. In altre osservazioni misurò quale spessore d’aria o d’acqua corrisponde a quale colore, e i valori erano notevolmente buoni.\n\nNon aveva la spiegazione che usiamo oggi. La luce rimbalza sia sulla faccia anteriore sia su quella posteriore della pellicola, e le due parti rafforzano certi colori e ne annullano altri. Si chiama interferenza, e la chiarì Thomas Young intorno al 1800. L’olio su una strada bagnata mostra dei colori per la stessa ragione.",
+   "bridgePrompt": "Quali piccoli segnali mi dicono che qualcosa sta per cambiare?",
+   "question": "Come spiega Newton le macchie di colore in movimento?",
+   "options": [
+    "Il sapone nell’acqua si stava trasformando in altri colori",
+    "L’aria dentro la bolla si stava lentamente scaldando",
+    "L’acqua della bolla stava colando in modo irregolare"
+   ]
+  },
+  "opticks-newton-020": {
+   "headline": "Un prisma rivelò anelli nascosti",
+   "insight": "Una superficie può sembrare semplicemente bianca e contenere comunque un disegno. Newton appoggiò due lenti una sull’altra e a occhio nudo non vide nulla. Attraverso un prisma comparvero anelli in gran numero. C’erano sempre stati, ma troppo fitti e mescolati per essere visti.",
+   "takeaway": "Ingrandisci con la fotocamera del telefono una zona bianca della tua TV e cerca dei minuscoli punti colorati.",
+   "sourceQuote": "Talvolta ho posato un Vetro obiettivo sull’altro in modo tale che all’Occhio nudo sono apparsi dappertutto uniformemente bianchi, senza la minima Apparenza di alcuno degli Anelli colorati; eppure, guardandoli attraverso un Prisma, si sono scoperte grandi Moltitudini di quegli Anelli.",
+   "sourceCitation": "Ottica, Libro II, parte I, osservazione 24, p. 224 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Quando una lente leggermente curva poggia su un’altra, tra le due resta un sottile cuneo d’aria. Intorno al punto in cui si toccano si formano anelli di colore. Oggi si chiamano anelli di Newton. Più all’esterno, gli anelli dei diversi colori si sovrappongono sempre di più, finché si fondono tutti nel bianco.\n\nUn prisma sposta ogni colore in misura diversa. In certi punti questo rimette in linea gli anelli dei diversi colori, che tornano a risaltare. In altri punti peggiora le cose. Newton descrive entrambi i casi, e allo stesso modo trovò disegni nascosti in sottili lamine di mica e in bolle di vetro.\n\nIl prisma non crea gli anelli. Ridispone una luce che li portava già con sé. Questo non significa che ogni superficie bianca nasconda qualcosa del genere, perché a produrli è lo strato sottile tra le lenti. Chi fabbrica lenti usa ancora questi anelli per controllare quanto bene combaciano due superfici.",
+   "bridgePrompt": "Che cosa potrebbe sfuggirmi solo perché ho guardato in un modo solo?",
+   "question": "Che cosa successe quando Newton guardò le lenti bianche attraverso un prisma?",
+   "options": [
+    "Comparvero molti anelli che a occhio nudo non riusciva a vedere",
+    "Gli anelli che vedeva a occhio nudo si fusero insieme nel bianco",
+    "Le lenti restarono bianche, ma i bordi presero un lieve colore"
+   ]
+  },
+  "opticks-newton-021": {
+   "headline": "I confini interni possono rendere opachi i materiali",
+   "insight": "La carta è fatta di fibre trasparenti, eppure non ci vedi attraverso. Per Newton la ragione sono i tanti minuscoli vuoti al suo interno. La luce rimbalza a ogni confine tra fibra e aria e non riesce mai a passare in buon ordine. Riempi i vuoti con olio o acqua, e la carta diventa quasi trasparente.",
+   "takeaway": "Metti una goccia d’olio da cucina su un pezzetto di carta bianca e tienilo contro una lampada.",
+   "sourceQuote": "Ma inoltre, che questa discontinuità delle parti sia la Causa principale dell’opacità dei Corpi, apparirà considerando che le Sostanze opache diventano trasparenti se si riempiono i loro Pori con una Sostanza di densità uguale o quasi uguale a quella delle loro parti.",
+   "sourceCitation": "Ottica, Libro II, parte III, proposizione III, p. 249 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton porta esempi di tutti i giorni. La carta immersa nell’acqua o nell’olio diventa più trasparente, e così la tela di lino oliata. Funziona anche al contrario. Il vetro trasparente diventa bianco quando è ridotto in polvere, e l’acqua limpida diventa bianca quando è sbattuta fino a fare schiuma. Il materiale è lo stesso: le uniche novità sono i vuoti.\n\nLa proposta fa parte di un’idea più ampia, in questa parte del libro. Newton credeva che tutti i corpi siano fatti di piccole parti trasparenti con spazi in mezzo, e che la luce venga rimandata indietro solo ai confini tra materiali diversi. Se le parti si accordano bene, la luce non avverte alcun confine.\n\n“Causa principale” è dire troppo. Molte cose sono opache perché assorbono la luce, e riempire i vuoti non serve a nulla con il carbone o con una lastra di ferro. Ciò che deve corrispondere è il modo in cui i due materiali piegano la luce, che è vicino a quello che lui qui intendeva per densità. Per la carta, le nuvole, il latte e la neve la sua spiegazione è giusta.",
+   "bridgePrompt": "Che cosa diventa chiaro una volta riempiti i vuoti?",
+   "question": "Perché la carta diventa più trasparente quando è imbevuta d’olio?",
+   "options": [
+    "L’olio porta via dalla carta la sostanza che la colora di bianco",
+    "L’olio riempie i vuoti che rimandavano indietro la luce",
+    "L’olio rende la carta più sottile, così passa più luce"
+   ]
+  },
+  "opticks-newton-022": {
+   "headline": "Le penne del pavone cambiano colore se ti muovi",
+   "insight": "Una penna di pavone cambia colore quando muovi la testa, anche se guardi lo stesso punto. Una tintura non lo farebbe. Newton concluse che il colore nasce da com’è costruita la penna, da parti così sottili da comportarsi come la pellicola di una bolla di sapone.",
+   "takeaway": "Inclina alla luce una penna di piccione, un coleottero lucido o un vecchio CD e guarda i colori cambiare.",
+   "sourceQuote": "Le Penne finemente colorate di alcuni Uccelli, e in particolare quelle delle Code dei Pavoni, appaiono, nella stessissima parte della Penna, di diversi Colori in diverse Posizioni dell’Occhio, proprio nella stessa maniera in cui si è trovato che fanno le Lamine sottili nelle Osservazioni 7 e 19, e perciò i loro Colori nascono dalla sottigliezza delle parti trasparenti delle Penne; cioè dall’esilità dei finissimi Peli, o Capillamenta, che crescono dai lati dei Rami o Fibre laterali più grossi di quelle Penne.",
+   "sourceCitation": "Ottica, Libro II, parte III, proposizione V, p. 252 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "A quel punto Newton studiava da molto tempo i colori degli strati sottili. Le pellicole di sapone, le scaglie sottili di mica e l’aria tra due lenti cambiavano tutte colore secondo l’angolo di osservazione. Quando vide che le penne di pavone facevano lo stesso, le mise nello stesso gruppo. Indica i finissimi peli sui rami laterali.\n\nPoi menziona le ragnatele e certe sete filate molto fini, che pure possono essere cangianti. Era un passo audace spiegare il colore di un essere vivente solo con la sua forma.\n\nI microscopi elettronici mostrarono in seguito quanto ci fosse andato vicino. I peli sottili contengono file ordinate di minuscoli bastoncini, distanti tra loro poche centinaia di milionesimi di millimetro, e la loro distanza decide quale colore torna indietro. Gli scienziati lo chiamano colore strutturale. Anche il pigmento bruno della penna ha un ruolo, perché assorbe la luce dispersa, quindi l’effetto non è dovuto alla sola sottigliezza.",
+   "bridgePrompt": "Che cosa cambia quando guardo la stessa cosa da un altro lato?",
+   "question": "Che cosa portò Newton a collegare le penne di pavone alle lamine sottili?",
+   "options": [
+    "Le penne perdono il loro colore quando si bagnano",
+    "Lo stesso punto mostra altri colori se l’occhio si sposta",
+    "Le penne tengono un solo colore da ovunque le si guardi"
+   ]
+  },
+  "opticks-newton-023": {
+   "headline": "Microscopi migliori potrebbero svelare l’origine del colore",
+   "insight": "Newton credeva che i colori delle cose venissero da parti troppo piccole per essere viste. Sperava che un giorno microscopi migliori le avrebbero mostrate. Nel frattempo scrisse la sua descrizione nei dettagli, perché qualcuno con uno strumento più fine potesse controllare se aveva ragione.",
+   "takeaway": "Ingrandisci al massimo con la fotocamera del telefono il petalo di un fiore o un filo colorato.",
+   "sourceQuote": "In queste Descrizioni sono stato più particolareggiato, perché non è impossibile che i Microscopi vengano alla fine perfezionati fino a scoprire le Particelle dei Corpi da cui dipendono i loro Colori, se non sono già in qualche misura arrivati a quel grado di perfezione.",
+   "sourceCitation": "Ottica, Libro II, parte III, proposizione VII, p. 261 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "In questa parte del libro Newton cerca di stimare quanto debbano essere grandi quelle particelle. Prende le sue misure sulle lamine sottili e si chiede quale spessore dia lo stesso colore, per esempio, dell’oro o di una foglia verde. Aveva quindi grandezze concrete da proporre, e un microscopio avrebbe potuto dargli torto.\n\nDice persino quale ingrandimento servirebbe. Con cinquecento o seicento ingrandimenti, sperava, si sarebbero potute vedere le particelle più grandi. Con tre o quattromila, forse tutte, tranne quelle che rendono nere le cose. Pensava che queste fossero ancora più piccole.\n\nLe cose andarono diversamente. Per la maggior parte delle tinte e delle vernici il colore dipende da come gli elettroni delle molecole assorbono la luce, e questo ha poco a che fare con lo spessore di una particella. Un comune microscopio ottico non può affatto mostrare le molecole. Per le ali delle farfalle e le penne di pavone la sua speranza si è avverata, con i microscopi elettronici del Novecento.",
+   "bridgePrompt": "Che cosa mi piacerebbe capire che nessuno può ancora vedere?",
+   "question": "Che cosa sperava Newton da microscopi migliori?",
+   "options": [
+    "Che provassero che i colori esistono solo nell’occhio di chi guarda",
+    "Che sostituissero il prisma come mezzo migliore per studiare la luce",
+    "Che mostrassero le minuscole parti che danno il colore alle cose"
+   ]
+  },
+  "opticks-newton-024": {
+   "headline": "Accanto all’acqua il vetro riflette diversamente",
+   "insight": "Quanto brilla una superficie di vetro dipende da ciò che la tocca. Newton notò che la luce dentro il vetro viene rimandata indietro con forza dove il vetro incontra l’aria, e molto meno dove incontra l’acqua. Il vetro è lo stesso in entrambi i casi, quindi il vetro da solo non può essere la causa.",
+   "takeaway": "Immergi per metà nell’acqua una biglia di vetro trasparente e nota come la metà bagnata brilla meno.",
+   "sourceQuote": "Primo, che nel passaggio della Luce dal Vetro nell’Aria c’è una Riflessione forte quanto nel suo passaggio dall’Aria nel Vetro, o piuttosto un po’ più forte, e di molti gradi più forte che nel suo passaggio dal Vetro nell’Acqua.",
+   "sourceCitation": "Ottica, Libro II, parte III, proposizione VIII, p. 262 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton contesta una convinzione diffusa. Si pensava che la luce si riflettesse quando urta le parti solide del vetro, come una palla contro un muro. Se fosse così, la luce che esce dal vetro nell’aria non dovrebbe quasi essere rimandata indietro, perché l’aria ha ben poco contro cui farla urtare. Eppure lì la riflessione è forte.\n\nAggiunge altre ragioni dello stesso tipo. Ne conclude che la luce viene rimandata indietro da un potere distribuito in modo uniforme sulla superficie, che agisce a distanza piccolissima, e non dall’urto con delle particelle. È uno dei punti in cui immagina forze tra luce e materia.\n\nOggi lo spieghiamo con la diversa misura in cui due materiali rallentano la luce. Vetro e aria differiscono molto, quindi si riflette molta luce. Vetro e acqua sono più vicini, quindi se ne riflette poca. I rivestimenti speciali su occhiali e obiettivi sfruttano una fisica affine per ridurre i riflessi. La scoperta di Newton che contano entrambi i lati regge ancora, anche se la sua forza non ha retto.",
+   "bridgePrompt": "Quanto cambia il modo in cui appaio a seconda di chi frequento?",
+   "question": "Che cosa scopre Newton sulla riflessione dentro il vetro?",
+   "options": [
+    "È molto più forte dove il vetro tocca l’aria che dove tocca l’acqua",
+    "È più debole dove il vetro tocca l’aria che dove tocca l’acqua",
+    "È ugualmente forte sia che il vetro tocchi l’aria sia l’acqua"
+   ]
+  },
+  "opticks-newton-025": {
+   "headline": "Newton ipotizzò stati ricorrenti della luce",
+   "insight": "Newton vide che gli strati sottili lasciano passare la luce a certi spessori e la rimandano indietro ad altri, a passi regolari. Per spiegarlo, suppose che ogni raggio attraversi uno stato che continua a ripresentarsi, come un battito. Se incontra una superficie al momento giusto, passa. Nell’intervallo, rimbalza.",
+   "takeaway": "Spingi un bambino sull’altalena e nota come il momento giusto torna a intervalli uguali.",
+   "sourceQuote": "Ogni Raggio di Luce, nel suo passaggio attraverso una qualsiasi Superficie rifrangente, è posto in una certa Costituzione o Stato transitorio, che nel procedere del Raggio ritorna a Intervalli uguali, e a ogni ritorno dispone il Raggio a essere facilmente trasmesso attraverso la successiva Superficie rifrangente, e tra un ritorno e l’altro a essere da essa facilmente riflesso.",
+   "sourceCitation": "Ottica, Libro II, parte III, proposizione XII, p. 278 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Chiama questi stati “accessi di facile trasmissione” e “accessi di facile riflessione”. La parola “accesso” allora indicava un attacco che va e viene, come nella febbre. L’idea nacque da misure accurate. Nei suoi anelli, chiaro e scuro si susseguivano a spessori che crescevano nell’ordine 1, 3, 5 e 2, 4, 6.\n\nNewton dice di non sapere che cosa causi gli accessi. Offre un’immagine possibile, in cui il raggio suscita nel vetro vibrazioni che gli corrono davanti, e poi lascia i lettori liberi di accettarla o no. Gli intervalli regolari, invece, li considera dimostrati dagli esperimenti.\n\nGli accessi non fanno più parte della fisica. Le onde spiegano lo stesso disegno: la luce rimandata dalla faccia anteriore e da quella posteriore di uno strato si somma oppure si annulla. Eppure le lunghezze che misurò erano solide. Corrispondono alle lunghezze d’onda della luce tanto bene che Thomas Young poté usarle un secolo dopo.",
+   "bridgePrompt": "Quando il momento giusto conta più dello sforzo?",
+   "question": "Che cosa suppone Newton che accada a un raggio nel vetro?",
+   "options": [
+    "Ha uno stato che torna a passi uguali e lo lascia passare",
+    "Ha una debolezza che cresce a ogni passo che deve superare",
+    "Ha uno stato fissato all’inizio che dura per tutto il percorso"
+   ]
+  },
+  "opticks-newton-026": {
+   "headline": "Anche le superfici lucidate diffondono un po’ di luce",
+   "insight": "Anche lo specchio lucidato meglio manda un po’ di luce in tutte le direzioni. Per questo puoi vedere lo specchio stesso, e non solo ciò che riflette. In una stanza buia con un solo raggio di sole, Newton distingueva la macchia luminosa sul vetro ovunque si mettesse.",
+   "takeaway": "Punta una torcia su uno specchio in una stanza buia e guarda di lato la macchia sul vetro.",
+   "sourceQuote": "Non c’è Vetro o Specchio, per quanto ben lucidato, che, oltre alla Luce che rifrange o riflette regolarmente, non diffonda irregolarmente in ogni direzione una debole Luce, per mezzo della quale la Superficie lucidata, quando è illuminata in una stanza buia da un fascio della Luce del Sole, si può facilmente vedere in tutte le posizioni dell’Occhio.",
+   "sourceCitation": "Ottica, Libro II, parte IV, osservazioni sulle lamine spesse, p. 289 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "L’osservazione apre una nuova serie di esperimenti, su spesse lastre di vetro. Newton fece cadere la luce del sole, passata da un piccolo foro, su uno specchio curvo di vetro, argentato sul retro. Su un cartoncino bianco tenuto davanti vide deboli anelli colorati, che sulle prime gli parvero “molto strani e sorprendenti”.\n\nNe trovò l’origine nella debole luce diffusa. Una parte si disperde sulla faccia anteriore del vetro, lo attraversa fino al retro e torna, e i diversi percorsi danno colori più o meno come fa una pellicola sottile. Un difetto che i più avrebbero ignorato lo portò a un effetto nuovo.\n\nNessuna superficie reale è perfettamente liscia, e la polvere o i minuscoli graffi aumentano la diffusione. Chi costruisce telescopi e fotocamere fa di tutto per limitare la luce parassita, perché stende un velo grigio sulle parti scure di un’immagine. Il “non c’è vetro” di Newton è un’affermazione sul vetro che aveva provato, e nulla di ciò che è stato fabbricato da allora l’ha smentita.",
+   "bridgePrompt": "Che cosa posso imparare da una cosa non andata come previsto?",
+   "question": "Secondo Newton, che cosa fa anche il vetro lucidato meglio?",
+   "options": [
+    "Manda la luce solo dove lo richiedono le regole della riflessione",
+    "Perde la sua luce diffusa una volta che è stato argentato",
+    "Diffonde un po’ di luce debole in tutte le direzioni"
+   ]
+  },
+  "opticks-newton-027": {
+   "headline": "Le ombre possono avere bordi colorati",
+   "insight": "Il bordo di un’ombra non è semplice come sembra. In uno stretto fascio di luce solare, Newton trovò tre sottili strisce colorate che correvano lungo l’ombra di tutto ciò che provò, dal metallo al ghiaccio. Al passaggio accanto a un bordo la luce fa qualcosa che le sole linee rette non possono spiegare.",
+   "takeaway": "Di notte tieni due dita quasi unite davanti a un lampione lontano e cerca delle righe sottili.",
+   "sourceQuote": "Le Ombre di tutti i Corpi (Metalli, Pietre, Vetro, Legno, Corno, Ghiaccio, ecc.) in questa Luce erano bordate da tre Frange o Strisce Parallele di Luce colorata, delle quali quella contigua all’Ombra era la più larga e luminosa, e quella più lontana da essa era la più stretta, e così debole da non essere facilmente visibile.",
+   "sourceCitation": "Ottica, Libro III, parte I, osservazione 2, p. 320 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Il terzo libro dell’Ottica tratta di questi effetti. Newton faceva entrare il sole in una stanza buia da un foro minuscolo e teneva nel raggio piccoli oggetti: un capello, uno spillo, un pezzo di paglia, il filo di un coltello. L’ombra di un capello era molto più larga del dovuto, e accanto correvano strisce di colore.\n\nLe strisce luminose erano blu dal lato vicino all’ombra e rosse dal lato lontano. Il materiale non faceva differenza. Un sacerdote italiano, Francesco Grimaldi, aveva descritto l’effetto prima di lui, come dice Newton. Newton pensava che i corpi agiscano sulla luce a breve distanza e la pieghino mentre passa.\n\nNon finì mai questo lavoro. Scrive di essere stato interrotto e di non poter pensare di riprendere l’argomento. Oggi chiamiamo l’effetto diffrazione, ed è uno dei segni più chiari che la luce si comporta come un’onda. Il numero di strisce visibili dipende da come è allestito l’esperimento, quindi tre non è una regola fissa.",
+   "bridgePrompt": "Quale confine mi è sempre sembrato netto ed è invece sfumato?",
+   "question": "Che cosa vide Newton lungo i bordi delle ombre?",
+   "options": [
+    "Una larga striscia di colore uniforme che entrava molto nell’ombra",
+    "Tre strisce colorate, con la più larga proprio accanto all’ombra",
+    "Una linea netta e precisa, uguale per qualsiasi materiale"
+   ]
+  },
+  "opticks-newton-028": {
+   "headline": "Due cristalli in fila possono dare quattro raggi",
+   "insight": "Certi cristalli dividono un raggio di luce in due. Fai passare quei due attraverso un secondo cristallo ruotato ad angolo, e ciascuno si divide ancora, dando quattro raggi. Gira il secondo cristallo in certe altre posizioni e non c’è nessuna nuova divisione. Quindi i due raggi devono aver acquistato qualcosa di simile a dei lati.",
+   "takeaway": "Inclina un paio di occhiali da sole polarizzati davanti allo schermo del telefono e guardalo scurirsi e schiarirsi.",
+   "sourceQuote": "Se i Piani della Rifrazione perpendicolare dei due Cristalli non sono né paralleli né perpendicolari l’uno all’altro, ma formano un Angolo acuto: i due fasci di Luce che escono dal primo Cristallo saranno divisi ciascuno in altri due nel loro Incidere sul secondo Cristallo.",
+   "sourceCitation": "Ottica, Libro III, parte I, quesito 26, p. 361 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Il cristallo è lo spato d’Islanda, una forma trasparente di calcite. Una riga stampata vista attraverso di esso appare doppia. Studiosi danesi e olandesi lo avevano esaminato prima di Newton, e Christiaan Huygens aveva già provato con due cristalli in fila. Ammise di non saper spiegare il risultato.\n\nQuando i cristalli sono orientati allo stesso modo, o esattamente in croce, i due raggi passano senza dividersi ancora. Nelle posizioni intermedie sono quattro. In questo Quesito Newton ragiona che un raggio deve avere dei lati, un po’ come un righello, così che conta come sia girato quando incontra il cristallo.\n\n“Lati” era una buona intuizione. Le onde luminose oscillano di traverso rispetto alla direzione in cui viaggiano, e la luce che oscilla in un solo piano si chiama polarizzata. Il primo cristallo smista la luce in due di questi piani, e il secondo la smista di nuovo. Newton però qui non pensava a delle onde. Anzi, usò questo esperimento come argomento contro di esse.",
+   "bridgePrompt": "Come può una piccola rotazione cambiare tutto il risultato?",
+   "question": "Che cosa succede quando i due cristalli formano un angolo obliquo?",
+   "options": [
+    "Ciascuno dei due raggi si ferma quando arriva al secondo",
+    "Ciascuno dei due raggi attraversa il secondo senza cambiare",
+    "Ciascuno dei due raggi si divide in altri due nel secondo"
+   ]
+  },
+  "opticks-newton-029": {
+   "headline": "Per Newton la luce era fatta di particelle?",
+   "insight": "Newton sospettava che la luce fosse fatta di minuscoli corpi lanciati dagli oggetti luminosi, e lo formulò sotto forma di domanda. Corpi del genere volerebbero in linea retta, il che spiega perché le ombre hanno dei bordi. Non poteva provarlo, e chiedendolo lo faceva sapere ai lettori.",
+   "takeaway": "Di’ “mi chiedo se” invece di “so che” una volta questa settimana, quando stai solo tirando a indovinare.",
+   "sourceQuote": "Non sono forse i Raggi di Luce Corpi piccolissimi emessi dalle Sostanze luminose?",
+   "sourceCitation": "Ottica, Libro III, parte I, quesito 29, p. 370 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "Le ultime pagine dell’Ottica sono formate da 31 Quesiti. Newton voleva che altri portassero avanti il lavoro, e usò la forma della domanda per le idee che non aveva dimostrato. In questo Quesito passa poi a elencare ciò che depone a favore dei minuscoli corpi. Manterrebbero le loro proprietà lungo il cammino, e il vetro potrebbe agire su di loro a distanza.\n\nLa parte opposta sosteneva che la luce è un movimento che si propaga in un fluido sottile, come il suono nell’aria. Newton obiettava che un movimento del genere dovrebbe curvare dietro gli angoli. In effetti la luce lo fa un poco, come lui stesso aveva visto, ma lui lo spiegava in un altro modo. La sua fama aiutò l’idea delle particelle a dominare per circa un secolo.\n\nTra il 1800 e il 1820 circa, nuovi esperimenti spinsero la maggior parte degli scienziati verso le onde. Nel 1905 Einstein sostenne che la luce arriva anche in pacchetti di energia, oggi chiamati fotoni. Questo non dà comunque ragione a Newton. Un fotone non è una pallina che segue una traiettoria, e appartiene a una teoria molto diversa.",
+   "bridgePrompt": "Come posso condividere un sospetto senza farlo passare per un fatto?",
+   "question": "Che cosa fa Newton quando chiede se i raggi sono piccoli corpi?",
+   "options": [
+    "Propone una possibile spiegazione che non aveva ancora provato",
+    "Riferisce un esperimento in cui quei corpi erano stati visti",
+    "Ripete una vecchia credenza per dimostrare che è falsa"
+   ]
+  },
+  "opticks-newton-030": {
+   "headline": "Newton paragonò il colore al suono",
+   "insight": "Sentiamo una nota acuta o grave perché l’aria vibra in modi diversi. Newton si chiese se il colore potesse funzionare allo stesso modo. Forse raggi diversi provocano vibrazioni più grandi o più piccole, e noi le percepiamo come colori diversi. La somiglianza gli diede un’idea su cui valeva la pena interrogarsi.",
+   "takeaway": "Canticchia a bocca chiusa la nota più bassa e quella più alta che riesci, con una mano sul petto, e senti la differenza.",
+   "sourceQuote": "Diverse sorte di Raggi non producono forse Vibrazioni di diverse grandezze, che secondo le loro grandezze eccitano Sensazioni di diversi Colori, in maniera molto simile a come le Vibrazioni dell’Aria, secondo le loro diverse grandezze, eccitano Sensazioni di diversi Suoni?",
+   "sourceCitation": "Ottica, Libro III, parte I, quesito 13, p. 345 (4ª edizione, 1730; Project Gutenberg #33504)",
+   "deepDive": "È uno dei Quesiti alla fine del libro, dove Newton elenca idee che altri dovranno mettere alla prova. Nelle righe che seguono ipotizza che il viola produca le vibrazioni più corte e il rosso le più ampie. Immagina che il tremito corra lungo i nervi dall’occhio al cervello, un po’ come un suono viaggia nell’aria.\n\nÈ un pensiero sorprendente per chi credeva che la luce fosse fatta di piccoli corpi. Nel suo quadro i raggi in sé non sono onde. Provocano vibrazioni quando colpiscono il fondo dell’occhio, come un sasso che cade nell’acqua.\n\nParte dell’ipotesi fu fortunata. La luce viola ha davvero la lunghezza d’onda più corta che riusciamo a vedere, e la rossa la più lunga. Il resto non regge. La luce non ha bisogno dell’aria, i nervi trasmettono segnali elettrici e l’occhio distingue i colori con tre tipi di cellule. Due note insieme le sentiamo come un accordo, ma due luci mescolate le vediamo come un solo colore.",
+   "bridgePrompt": "Che cosa hanno in comune i miei diversi sensi?",
+   "question": "Che cosa suggerisce Newton sul colore paragonandolo al suono?",
+   "options": [
+    "Che ogni colore nasce quando l’aria intorno a una cosa comincia a vibrare",
+    "Che vibrazioni di grandezze diverse possono darci colori diversi",
+    "Che ogni colore può essere udito da chi ha sensi abbastanza fini"
+   ]
+  }
+ }
+}

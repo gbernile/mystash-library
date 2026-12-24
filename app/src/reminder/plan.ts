@@ -1,4 +1,5 @@
 import type { Book } from '../content/types';
+import { t } from '../i18n/index.ts';
 import { dayKey } from '../progress/days.ts';
 import { chooseBooks } from '../today/chooseTour.ts';
 
@@ -39,7 +40,7 @@ export function planReminders({
     // The third book can still change with the day's news
     const [first, second] = chooseBooks(books, readPerBook, dayKey(at)).map((b) => b.shortTitle);
     if (!first || !second) continue;
-    plan.push({ at, title: 'Today’s Special is up', body: `${first}, ${second} and one more` });
+    plan.push({ at, title: t('Today’s Special is up'), body: t('{first}, {second} and one more', { first, second }) });
   }
   return plan;
 }

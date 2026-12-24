@@ -1,8 +1,10 @@
+import { phrase, t } from '../i18n/index.ts';
+
 export const FACES = [
-  ['love', '😍', 'I love it'],
-  ['ok', '🙂', 'It’s OK'],
-  ['lost', '😕', 'Confusing'],
-  ['bad', '😣', 'I don’t like it'],
+  ['love', '😍', phrase('I love it')],
+  ['ok', '🙂', phrase('It’s OK')],
+  ['lost', '😕', phrase('Confusing')],
+  ['bad', '😣', phrase('I don’t like it')],
 ] as const;
 export type Face = (typeof FACES)[number][0];
 
@@ -41,44 +43,55 @@ export const withSpeech = (before: string, spoken: string[]) =>
 
 /** The notes as plain text, to hand over another way. */
 export function asText({ who, waiting }: Outbox) {
-  const face = (note: Note) => FACES.find(([key]) => key === note.face)?.[2];
-  return waiting.map((n) => [`${n.screen} (#${n.place})`, face(n), n.text, who && `From ${who}`].filter(Boolean).join('\n')).join('\n\n');
+  const face = (note: Note) => t(FACES.find(([key]) => key === note.face)?.[2] ?? '');
+  return waiting.map((n) => [`${n.screen} (#${n.place})`, face(n), n.text, who && t('From {name}', { name: who })].filter(Boolean).join('\n')).join('\n\n');
 }
 
 /** What a screen is called in a note. The exact place goes with it, so this only has to be recognisable. */
 export function screenName(route: { name: string; params?: unknown }, titleOf: (bookId: string) => string | undefined): string {
   const p = (route.params ?? {}) as { room?: string; bookId?: string; id?: string };
   const title = titleOf(p.bookId ?? p.id?.replace(/-\d+$/, '') ?? '');
-  const name = NAMES[route.name] ?? route.name;
-  const about = p.room ?? title;
+  const name = t(NAMES[route.name] ?? route.name);
+  const about = p.room ? t(p.room) : title;
   return about ? `${name}: ${about}` : name;
 }
 
 const NAMES: Record<string, string> = {
-  Topics: 'Topic Rooms',
-  Plan: 'Floor plan',
-  Works: 'List of books',
-  Ideas: 'List of ideas',
-  Listen: 'Audio guide',
-  Read: 'Reading the book',
-  Contents: 'Book’s chapters',
-  Edition: 'About this edition',
-  Hall: 'Lecture Hall',
-  HallTopic: 'Lecture Hall',
-  Wall: 'Visitors’ Wall',
-  VisitorIdea: 'Idea brought by a visitor',
-  MyContent: 'My content',
-  Contribute: 'Contribute to the museum',
-  Classic: 'Bring a classic idea',
-  OfferStory: 'A story for a dark window',
-  Collection: 'Private collection',
-  Bring: 'What you bring',
-  Take: 'What you take',
-  Brought: 'Something you contributed',
-  Desk: 'Settings',
-  Guide: 'AI guide',
-  Match: 'Analyze my content',
-  Book: 'Visitors’ Book',
-  About: 'About the museum',
-  Closing: 'Farewell',
+  Topics: phrase('Topic Rooms'),
+  Plan: phrase('Floor plan'),
+  Works: phrase('List of books'),
+  Ideas: phrase('List of ideas'),
+  Listen: phrase('Audio guide'),
+  Read: phrase('Reading the book'),
+  Contents: phrase('Book’s chapters'),
+  Edition: phrase('About this edition'),
+  Hall: phrase('Lecture Hall'),
+  HallTopic: phrase('Lecture Hall'),
+  Wall: phrase('Visitors’ Wall'),
+  VisitorIdea: phrase('Idea brought by a visitor'),
+  MyContent: phrase('My content'),
+  Contribute: phrase('Contribute to the museum'),
+  Classic: phrase('Bring a classic idea'),
+  OfferStory: phrase('A story for a dark window'),
+  Collection: phrase('Private collection'),
+  Bring: phrase('What you bring'),
+  Take: phrase('What you take'),
+  Brought: phrase('Something you contributed'),
+  Desk: phrase('Settings'),
+  Language: phrase('Language'),
+  // The names of these in the code are the names a visitor sees
+  Entrance: phrase('Entrance'),
+  Reception: phrase('Reception'),
+  Room: phrase('Room'),
+  Idea: phrase('Idea'),
+  Window: phrase('Window'),
+  Talk: phrase('Talk'),
+  Debates: phrase('Debates'),
+  Debate: phrase('Debate'),
+  Quiz: phrase('Quiz'),
+  Guide: phrase('AI guide'),
+  Match: phrase('Analyze my content'),
+  Book: phrase('Visitors’ Book'),
+  About: phrase('About the museum'),
+  Closing: phrase('Farewell'),
 };

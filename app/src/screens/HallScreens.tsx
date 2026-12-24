@@ -19,9 +19,10 @@ import { useLibrary } from '../content/LibraryProvider';
 import { byline, ideaOf, pageOfFilm, siteOf, type Debate, type Film, type Talk } from '../content/talks';
 import type { Book, Card } from '../content/types';
 import { tick } from '../haptics';
+import { plural, t } from '../i18n';
 import { useNav, type Routes } from '../navigation/routes';
 import { ROOM_NAMES } from '../rooms';
-import { colors, fonts, useStage } from '../theme';
+import { colors, fonts, sheet, useStage } from '../theme';
 import { useTour } from '../today/useTour';
 import { ListPage } from './Lists';
 
@@ -53,7 +54,7 @@ function TalkRow({ book }: { book: Shown }) {
     <FilmRow book={book} onPress={() => nav.navigate('Talk', { bookId: book.id })}>
       <Text style={styles.name}>{book.talk.title}</Text>
       <Small>{byline(book.talk)}</Small>
-      <Small style={{ color: colors.amber }}>With {book.shortTitle}</Small>
+      <Small style={{ color: colors.amber }}>{t('With {book}', { book: book.shortTitle })}</Small>
     </FilmRow>
   );
 }
@@ -68,7 +69,7 @@ function DebateRow({ debate }: { debate: Debate }) {
     <FilmRow book={bookOf(debate, byId)} onPress={() => nav.navigate('Debate', { id: debate.id })}>
       <Text style={styles.name}>{debate.question}</Text>
       <Small>{byline(debate)}</Small>
-      <Small style={{ color: colors.amber }}>{debate.ideas.length === 1 ? '1 idea' : `${debate.ideas.length} ideas`} in the museum</Small>
+      <Small style={{ color: colors.amber }}>{plural(debate.ideas.length, '{n} idea in the museum', '{n} ideas in the museum')}</Small>
     </FilmRow>
   );
 }
@@ -106,43 +107,43 @@ export function HallScreen() {
       {/* A computer's scrollbar would narrow the picture, and push the film off its screen */}
       <ScrollView {...watch} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: insets.bottom + 28 }}>
         <View style={{ height: width * PICTURE }}>
-          <Image source={HALL} accessibilityLabel="The museum’s lecture hall: a vaulted stone room full of daylight, with rows of seats facing a large screen" style={StyleSheet.absoluteFill} />
+          <Image source={HALL} accessibilityLabel={t('The museum’s lecture hall: a vaulted stone room full of daylight, with rows of seats facing a large screen')} style={StyleSheet.absoluteFill} />
           <Painting style={place(width)} />
           <LinearGradient colors={['rgba(8,5,4,0)', colors.night]} style={styles.floor} />
         </View>
         <View style={styles.words}>
-          <Title style={styles.sub}>Lecture Hall</Title>
-          <Small style={{ marginBottom: 26 }}>Talks and debates on the ideas in this museum. On the screen: Raphael’s The School of Athens, painted in 1509–11, with Plato and Aristotle at its center.</Small>
-          <Title style={styles.sub}>Tonight’s program</Title>
+          <Title style={styles.sub}>{t('Lecture Hall')}</Title>
+          <Small style={{ marginBottom: 26 }}>{t('Talks and debates on the ideas in this museum. On the screen: Raphael’s The School of Athens, painted in 1509–11, with Plato and Aristotle at its center.')}</Small>
+          <Title style={styles.sub}>{t('Tonight’s program')}</Title>
           <Small style={{ marginBottom: 14 }}>
-            {tonight && !talks.length ? 'Tonight’s program needs a connection. Try again when you’re online.' : 'One talk for each of today’s three books.'}
+            {tonight && !talks.length ? t('Tonight’s program needs a connection. Try again when you’re online.') : t('One talk for each of today’s three books.')}
           </Small>
           {talks.map((book) => (
             <TalkRow key={book.id} book={book} />
           ))}
           {debate && (
             <>
-              <Title style={[styles.sub, { marginTop: 26 }]}>Tonight’s debate</Title>
-              <Small style={{ marginBottom: 14 }}>A recorded debate on a question the ideas here raise.</Small>
+              <Title style={[styles.sub, { marginTop: 26 }]}>{t('Tonight’s debate')}</Title>
+              <Small style={{ marginBottom: 14 }}>{t('A recorded debate on a question the ideas here raise.')}</Small>
               <DebateRow debate={debate} />
               <Pressable accessibilityRole="button" onPress={() => nav.navigate('Debates')} style={styles.topic}>
-                <Body>All the debates</Body>
+                <Body>{t('All the debates')}</Body>
                 <View style={styles.topicEnd}>
-                  <Small>{debates.length} questions</Small>
+                  <Small>{plural(debates.length, '{n} questions', '{n} questions')}</Small>
                   <Icon name="next" size={22} />
                 </View>
               </Pressable>
             </>
           )}
-          <Title style={[styles.sub, { marginTop: 26, marginBottom: 6 }]}>Talks by topic</Title>
+          <Title style={[styles.sub, { marginTop: 26, marginBottom: 6 }]}>{t('Talks by topic')}</Title>
           {ROOM_NAMES.map((room) => {
             const count = (rooms.get(room) ?? []).filter(withTalk).length;
             if (!count) return null;
             return (
               <Pressable key={room} accessibilityRole="button" onPress={() => nav.navigate('HallTopic', { room })} style={styles.topic}>
-                <Body>{room}</Body>
+                <Body>{t(room)}</Body>
                 <View style={styles.topicEnd}>
-                  <Small>{count} talks</Small>
+                  <Small>{plural(count, '{n} talks', '{n} talks')}</Small>
                   <Icon name="next" size={22} />
                 </View>
               </Pressable>
@@ -166,11 +167,11 @@ export function HallTopicScreen({ route }: StaticScreenProps<Routes['HallTopic']
   const books = (rooms.get(room) ?? []).filter(withTalk);
   const row: ListRenderItem<Shown> = ({ item, index }) => (
     <>
-      {item.section && item.section !== books[index - 1]?.section ? <Title style={styles.section}>{item.section}</Title> : null}
+      {item.section && item.section !== books[index - 1]?.section ? <Title style={styles.section}>{t(item.section)}</Title> : null}
       <TalkRow book={item} />
     </>
   );
-  return <ListPage category={room} title={room} note={`${books.length} talks, one for each book in the room`} data={books} renderItem={row} />;
+  return <ListPage category={room} title={t(room)} note={plural(books.length, '{n} talks, one for each book in the room', '{n} talks, one for each book in the room')} data={books} renderItem={row} />;
 }
 
 /** Every debate, by topic. */
@@ -179,11 +180,11 @@ export function DebatesScreen() {
   const listed = ROOM_NAMES.flatMap((room) => debates.filter((debate) => debate.room === room));
   const row: ListRenderItem<Debate> = ({ item, index }) => (
     <>
-      {item.room !== listed[index - 1]?.room ? <Title style={styles.section}>{item.room}</Title> : null}
+      {item.room !== listed[index - 1]?.room ? <Title style={styles.section}>{t(item.room)}</Title> : null}
       <DebateRow debate={item} />
     </>
   );
-  return <ListPage category="Philosophy" title="Debates" note={`${listed.length} questions, each argued by real people and tied to the ideas it is about`} data={listed} renderItem={row} />;
+  return <ListPage category="Philosophy" title={t('Debates')} note={plural(listed.length, '{n} questions, each argued by real people and tied to the ideas it is about', '{n} questions, each argued by real people and tied to the ideas it is about')} data={listed} renderItem={row} />;
 }
 
 /** One film on the hall's screen. The player stays in place while the words scroll below, so nothing ever covers it. */
@@ -219,7 +220,7 @@ function OnScreen({ film, kind, book, children }: { film: Film; kind: 'talk' | '
         <View style={{ position: 'absolute', top: shift, width, height: width * PICTURE, opacity: playing ? 0.35 : 1 }}>
           <Image source={HALL} accessible={false} style={StyleSheet.absoluteFill} />
           {!playing && (
-            <Pressable accessibilityRole="button" accessibilityLabel={`${playsHere ? 'Play' : 'Watch'} “${film.title}”`} onPress={play} style={place(width)}>
+            <Pressable accessibilityRole="button" accessibilityLabel={playsHere ? t('Play “{title}”', { title: film.title }) : t('Watch “{title}”', { title: film.title })} onPress={play} style={place(width)}>
               {book && <Artwork book={book} style={StyleSheet.absoluteFill} />}
               <View style={[StyleSheet.absoluteFill, styles.dim, styles.center]}>
                 <View style={styles.play}>
@@ -240,14 +241,18 @@ function OnScreen({ film, kind, book, children }: { film: Film; kind: 'talk' | '
       <ScrollView {...watch} contentContainerStyle={[styles.talkWords, { paddingBottom: insets.bottom + 28 }]}>
         {children}
         <View style={styles.ends}>
-          <Go quiet label={`Open it on ${site}`} onPress={openPage} />
-          <Go quiet label={`More ${kind}s`} onPress={() => (kind === 'talk' ? nav.navigate('Hall', undefined, { pop: true }) : nav.navigate('Debates', undefined, { pop: true }))} />
+          <Go quiet label={t('Open it on {site}', { site })} onPress={openPage} />
+          <Go quiet label={kind === 'talk' ? t('More talks') : t('More debates')} onPress={() => (kind === 'talk' ? nav.navigate('Hall', undefined, { pop: true }) : nav.navigate('Debates', undefined, { pop: true }))} />
         </View>
         <Small style={styles.fine}>
           {playsHere
-            ? `The ${kind} comes from ${site}. Your browser contacts ${site} only once you press play, and then ${site}’s own privacy policy applies.`
-            : `The ${kind} opens on ${site}, under ${site}’s own privacy policy.`}{' '}
-          The museum chose it, and isn’t connected with the people who made it.
+            ? kind === 'talk'
+              ? t('The talk comes from {site}. Your browser contacts {site} only once you press play, and then {site}’s own privacy policy applies.', { site })
+              : t('The debate comes from {site}. Your browser contacts {site} only once you press play, and then {site}’s own privacy policy applies.', { site })
+            : kind === 'talk'
+              ? t('The talk opens on {site}, under {site}’s own privacy policy.', { site })
+              : t('The debate opens on {site}, under {site}’s own privacy policy.', { site })}{' '}
+          {t('The museum chose it, and isn’t connected with the people who made it.')}
         </Small>
       </ScrollView>
       {arrows}
@@ -269,9 +274,9 @@ export function TalkScreen({ route }: StaticScreenProps<Routes['Talk']>) {
       <Title style={styles.talkTitle}>{talk.title}</Title>
       <Small>{byline(talk)}</Small>
       <Body style={{ marginTop: 10 }}>{talk.why}</Body>
-      <Go label="See the idea behind it" onPress={() => nav.navigate('Idea', { id: ideaOf(book.id, talk), walk: 'book' })} />
+      <Go label={t('See the idea behind it')} onPress={() => nav.navigate('Idea', { id: ideaOf(book.id, talk), walk: 'book' })} />
       <Small style={{ marginTop: -8, marginBottom: 8 }}>
-        From {book.shortTitle}, by {book.author}
+        {t('From {book}, by {author}', { book: book.shortTitle, author: book.author })}
       </Small>
     </OnScreen>
   );
@@ -301,10 +306,10 @@ export function DebateScreen({ route }: StaticScreenProps<Routes['Debate']>) {
   return (
     <OnScreen film={debate} kind="debate" book={bookOf(debate, byId)}>
       <Title style={styles.talkTitle}>{debate.question}</Title>
-      <Small>“{debate.title}”</Small>
+      <Small>{t('“{quote}”', { quote: debate.title })}</Small>
       <Small>{byline(debate)}</Small>
       <Body style={{ marginTop: 10 }}>{debate.why}</Body>
-      <Title style={[styles.sub, { marginTop: 10 }]}>The ideas at stake</Title>
+      <Title style={[styles.sub, { marginTop: 10 }]}>{t('The ideas at stake')}</Title>
       <View style={{ marginBottom: 12 }}>
         {cards.map((card) => {
           const book = byId.get(bookIdOf(card.id));
@@ -328,8 +333,10 @@ export function DebateScreen({ route }: StaticScreenProps<Routes['Debate']>) {
 function NoFilm({ kind }: { kind: 'talk' | 'debate' }) {
   const nav = useNav();
   return (
-    <NotHere title={`We couldn’t find this ${kind}`} line={`The link may be wrong, or the ${kind} may have been taken down.`}>
-      <Go label="See the lecture hall" onPress={() => nav.navigate('Hall')} />
+    <NotHere title={kind === 'talk' ? t('We couldn’t find this talk') : t('We couldn’t find this debate')}
+      line={kind === 'talk' ? t('The link may be wrong, or the talk may have been taken down.') : t('The link may be wrong, or the debate may have been taken down.')}
+    >
+      <Go label={t('See the lecture hall')} onPress={() => nav.navigate('Hall')} />
     </NotHere>
   );
 }
@@ -344,7 +351,7 @@ export function TalkPane({ book, cardId }: { book: Book; cardId: string }) {
     <Pressable accessibilityRole="button" onPress={() => nav.navigate('Talk', { bookId: book.id })} style={styles.pane}>
       <Image source={HALL} contentFit="cover" contentPosition="top" style={styles.paneHall} />
       <View style={{ flex: 1 }}>
-        <Text style={styles.paneTitle}>{ideaOf(book.id, talk) === cardId ? 'There’s a talk on this' : 'A talk for this book'}</Text>
+        <Text style={styles.paneTitle}>{ideaOf(book.id, talk) === cardId ? t('There’s a talk on this') : t('A talk for this book')}</Text>
         <Small>{talk.title}</Small>
         <Small style={{ color: colors.amber }}>{byline(talk)}</Small>
       </View>
@@ -362,7 +369,7 @@ export function DebatePane({ cardId }: { cardId: string }) {
     <Pressable accessibilityRole="button" onPress={() => nav.navigate('Debate', { id: debate.id })} style={styles.pane}>
       <Image source={HALL} contentFit="cover" contentPosition="top" style={styles.paneHall} />
       <View style={{ flex: 1 }}>
-        <Text style={styles.paneTitle}>People debate this</Text>
+        <Text style={styles.paneTitle}>{t('People debate this')}</Text>
         <Small>{debate.question}</Small>
         <Small style={{ color: colors.amber }}>{byline(debate)}</Small>
       </View>
@@ -378,7 +385,7 @@ const place = (width: number) => ({
   height: SCREEN.height * width,
 });
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   center: { alignItems: 'center', justifyContent: 'center' },
   floor: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '34%' },
   words: { marginTop: -58, paddingHorizontal: 24 },
@@ -401,4 +408,4 @@ const styles = StyleSheet.create({
   pane: { flexDirection: 'row', gap: 18, alignItems: 'center' },
   paneHall: { width: 112, height: 84 },
   paneTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 27, color: colors.ivory, marginBottom: 5 },
-});
+}));

@@ -11,13 +11,15 @@ import { useNarrator } from '../audio/NarratorProvider';
 import { Artwork } from '../components/Artwork';
 import { FollowedPage } from '../components/FollowedPage';
 import { Icon } from '../components/Icon';
+import { InEnglish } from '../components/InEnglish';
 import { MissingIdea } from '../components/NotHere';
 import { BackButton, Go, PlanButton, Small, Stage, Title, TopBar } from '../components/ui';
 import { useWalk } from '../content/useWalk';
 import { tick } from '../haptics';
+import { number, t } from '../i18n';
 import { useNav, type Routes } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
-import { colors, fonts, useStage } from '../theme';
+import { colors, fonts, sheet, useStage } from '../theme';
 
 /** A breath, with a chime in it, between one idea and the next. */
 const BREATH = 1800;
@@ -31,7 +33,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
   const { id } = route.params;
   const { ids, at, card, book, loading, offline, walk } = useWalk(id, route.params.walk);
   const { markRead, settings, toggleSetting } = useProgress();
-  const { line, silent, play, pause, changeSpeed, goDeeper, chime } = useNarrator();
+  const { line, silent, whySilent, play, pause, changeSpeed, goDeeper, chime } = useNarrator();
   /** What the listener asked for. It stays true in the breath between two ideas. */
   const [on, setOn] = useState(true);
   const [ended, setEnded] = useState(false);
@@ -110,7 +112,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
     setEnded(false);
     setOn(!on);
   };
-  const where = walk === 'today' ? `Idea ${at + 1} of today’s ${ids.length}` : `Idea ${at + 1} of ${ids.length}`;
+  const where = walk === 'today' ? t('Idea {n} of today’s {count}', { n: at + 1, count: ids.length }) : t('Idea {n} of {count}', { n: at + 1, count: ids.length });
 
   return (
     <Stage>
@@ -135,6 +137,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
                   {book.author}, {book.shortTitle}
                 </Small>
                 <Small style={{ color: colors.amber }}>{where}</Small>
+                <InEnglish book={book} cards={[card]} />
               </View>
             </View>
           }
@@ -142,19 +145,19 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
       </Animated.View>
       <View style={[styles.panel, { paddingBottom: insets.bottom + 10 }]}>
         <View style={styles.controls}>
-          <Pressable accessibilityRole="button" accessibilityLabel="Previous idea" disabled={at <= 0} onPress={() => step(ids[at - 1])} style={[styles.side, at <= 0 && styles.faint]}>
+          <Pressable accessibilityRole="button" accessibilityLabel={t('Previous idea')} disabled={at <= 0} onPress={() => step(ids[at - 1])} style={[styles.side, at <= 0 && styles.faint]}>
             <Icon name="back" size={34} />
           </Pressable>
-          <Pressable accessibilityRole="button" accessibilityLabel={on ? 'Pause' : 'Play'} onPress={toggle} style={styles.main}>
+          <Pressable accessibilityRole="button" accessibilityLabel={on ? t('Pause') : t('Play')} onPress={toggle} style={styles.main}>
             <Icon name={on ? 'pause' : 'play'} size={34} color={colors.amber} />
           </Pressable>
-          <Pressable accessibilityRole="button" accessibilityLabel="Next idea" disabled={!next} onPress={() => step(next)} style={[styles.side, !next && styles.faint]}>
+          <Pressable accessibilityRole="button" accessibilityLabel={t('Next idea')} disabled={!next} onPress={() => step(next)} style={[styles.side, !next && styles.faint]}>
             <Icon name="next" size={34} />
           </Pressable>
         </View>
-        {stuck && <Small style={styles.note}>The voice didn’t start. Tap play to try again, or check that your device has an English voice.</Small>}
-        {ended && <Small style={styles.note}>{walk === 'today' ? 'Those were today’s three ideas.' : 'That was the last one.'}</Small>}
-        <View accessibilityRole="radiogroup" accessibilityLabel="How much to read" style={styles.lengths}>
+        {stuck && <Small style={styles.note}>{whySilent(card, true)}</Small>}
+        {ended && <Small style={styles.note}>{walk === 'today' ? t('Those were today’s three ideas.') : t('That was the last one.')}</Small>}
+        <View accessibilityRole="radiogroup" accessibilityLabel={t('How much to read')} style={styles.lengths}>
           {LENGTHS.map(({ deeper, label, hint }) => {
             const chosen = settings.deeper === deeper;
             return (
@@ -162,7 +165,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
                 key={label}
                 accessibilityRole="radio"
                 aria-checked={chosen}
-                accessibilityLabel={`${label}: ${hint}`}
+                accessibilityLabel={`${t(label)}: ${t(hint)}`}
                 onPress={() => {
                   if (chosen) return;
                   tick();
@@ -171,19 +174,19 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
                 }}
                 style={[styles.length, chosen && styles.chosen]}
               >
-                <Text style={[styles.speedText, chosen && { color: colors.amber }]}>{label}</Text>
+                <Text style={[styles.speedText, chosen && { color: colors.amber }]}>{t(label)}</Text>
               </Pressable>
             );
           })}
         </View>
         <View style={styles.ends}>
-          <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} hitSlop={8} style={styles.speed}>
-            <Text style={styles.speedText}>{settings.speed}x</Text>
+          <Pressable accessibilityRole="button" accessibilityLabel={t('Speed {speed}. Change it', { speed: number(settings.speed) })} onPress={changeSpeed} hitSlop={8} style={styles.speed}>
+            <Text style={styles.speedText}>{number(settings.speed)}x</Text>
           </Pressable>
           {ended && walk === 'today' ? (
-            <Go label="To the quiz" onPress={() => nav.navigate('Quiz')} />
+            <Go label={t('To the quiz')} onPress={() => nav.navigate('Quiz')} />
           ) : (
-            <Go quiet label="Open idea" onPress={() => nav.navigate('Idea', { id, walk }, { pop: true })} />
+            <Go quiet label={t('Open idea')} onPress={() => nav.navigate('Idea', { id, walk }, { pop: true })} />
           )}
         </View>
       </View>
@@ -195,7 +198,7 @@ export function ListenScreen({ route }: StaticScreenProps<Routes['Listen']>) {
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   head: { marginTop: -56, paddingHorizontal: 28 },
   headline: { fontSize: 38, lineHeight: 40, marginBottom: 12 },
   panel: { paddingHorizontal: 28, borderTopWidth: 1, borderTopColor: colors.line },
@@ -210,4 +213,4 @@ const styles = StyleSheet.create({
   ends: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   speed: { minWidth: 44, minHeight: 44, justifyContent: 'center' },
   speedText: { fontFamily: fonts.text, fontSize: 17, color: colors.ivory },
-});
+}));

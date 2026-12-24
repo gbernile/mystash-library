@@ -18,6 +18,7 @@ const PLAIN = {
   reception: 'Reception',
   topics: 'Topics',
   desk: 'Desk',
+  language: 'Language',
   guide: 'Guide',
   match: 'Match',
   visitors: 'Book',

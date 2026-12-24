@@ -1,3 +1,5 @@
+import { language, t } from '../i18n/index.ts';
+
 /** Where a film is. It stays with TED or YouTube; the museum only names it. */
 export type Film = { title: string } & ({ ted: string; youtube?: undefined } | { youtube: string; ted?: undefined });
 
@@ -59,9 +61,10 @@ export const pageOfFilm = (talk: Film) => (talk.ted ? `https://www.ted.com/talks
 export const playerOf = (talk: Film) =>
   talk.ted ? `https://embed.ted.com/talks/${talk.ted}` : `https://www.youtube-nocookie.com/embed/${talk.youtube}?autoplay=1&playsinline=1&rel=0`;
 
+/** Who speaks, where it comes from and how long it takes. All of them are in English, which matters once the museum isn't. */
 export const byline = (film: Talk | Debate) => {
   const who = 'ideas' in film ? film.speakers : film.speaker;
-  return [who, film.channel, film.minutes && `${film.minutes} min`].filter(Boolean).join(' · ');
+  return [who, film.channel, film.minutes && `${film.minutes} min`, language() !== 'en' && t('in English')].filter(Boolean).join(' · ');
 };
 
 export const ideaOf = (bookId: string, talk: Talk) => `${bookId}-${String(talk.idea).padStart(3, '0')}`;

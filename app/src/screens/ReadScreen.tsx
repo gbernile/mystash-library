@@ -1,7 +1,7 @@
 import type { StaticScreenProps } from '@react-navigation/native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View, type ListRenderItem } from 'react-native';
+import { Linking, Platform, Pressable, ScrollView, Text, View, type ListRenderItem } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Icon } from '../components/Icon';
@@ -12,11 +12,12 @@ import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { useDeck } from '../content/useDeck';
 import { tick } from '../haptics';
+import { plural, t } from '../i18n';
 import { useNav, type Routes } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
 import { fullText } from '../reader/fetchText';
 import { blocksOf, licenceOf, noticeOf, pageOf, runsOf, type Block, type FullText } from '../reader/text';
-import { colors, fonts } from '../theme';
+import { colors, fonts, sheet } from '../theme';
 import { ListPage } from './Lists';
 
 function useFullText(bookId: string, inMuseum: boolean) {
@@ -75,20 +76,20 @@ export function ReadScreen({ route }: StaticScreenProps<Routes['Read']>) {
 
 function Waiting({ book, failed, retry }: { book?: Book; failed: boolean; retry: () => void }) {
   if (!book) return <MissingBook />;
-  const online = book.bookUrl && <Go quiet={failed && !!book.fullText} label="Read it online" onPress={() => Linking.openURL(book.bookUrl!)} />;
+  const online = book.bookUrl && <Go quiet={failed && !!book.fullText} label={t('Read it online')} onPress={() => Linking.openURL(book.bookUrl!)} />;
   // Scans and garbled formulas read badly, so these books have no pages here
   if (!book.fullText) {
     return (
-      <NotHere title={book.shortTitle} line="The museum has the ideas from this book, but not its pages.">
+      <NotHere title={book.shortTitle} line={t('The museum has the ideas from this book, but not its pages.')}>
         {online}
       </NotHere>
     );
   }
   return (
-    <NotHere title={book.shortTitle} line={failed ? 'We couldn’t fetch this book. It needs a connection the first time you open it.' : 'Fetching the book from the library…'}>
+    <NotHere title={book.shortTitle} line={failed ? t('We couldn’t fetch this book. It needs a connection the first time you open it.') : t('Fetching the book from the library…')}>
       {failed && (
         <>
-          <Go label="Try again" onPress={retry} />
+          <Go label={t('Try again')} onPress={retry} />
           {online}
         </>
       )}
@@ -115,7 +116,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
             <Title>{book.shortTitle}</Title>
             <Small>
               {book.author}
-              {index.translator ? `. Translated by ${index.translator}` : ''}
+              {index.translator ? `. ${t('Translated by {name}', { name: index.translator })}` : ''}
             </Small>
             {notice && <Small style={styles.notice}>{notice}</Small>}
           </View>
@@ -133,7 +134,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
               style={here && styles.passage}
               onLayout={here ? (event) => scroll.current?.scrollTo?.({ y: Math.max(0, event.nativeEvent.layout.y - top - 8), animated: false }) : undefined}
             >
-              {here && <Small style={{ color: colors.amber, marginBottom: 6 }}>The words behind the idea</Small>}
+              {here && <Small style={{ color: colors.amber, marginBottom: 6 }}>{t('The words behind the idea')}</Small>}
               <BlockView block={block} />
               {!here &&
                 ideas.map((idea) => (
@@ -147,14 +148,14 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
         })}
         <View style={styles.foot}>
           <Small style={{ textAlign: 'center' }}>
-            Page {at + 1} of {pages.length}
+            {t('Page {n} of {count}', { n: at + 1, count: pages.length })}
           </Small>
           <View style={styles.ends}>
-            {at > 0 ? <Go quiet label="Previous" onPress={() => turn(-1)} /> : <View />}
-            {at < pages.length - 1 ? <Go label="Next page" onPress={() => turn(1)} /> : <Go label="Back to the ideas" onPress={() => nav.navigate('Ideas', { bookId: book.id }, { pop: true })} />}
+            {at > 0 ? <Go quiet label={t('Previous')} onPress={() => turn(-1)} /> : <View />}
+            {at < pages.length - 1 ? <Go label={t('Next page')} onPress={() => turn(1)} /> : <Go label={t('Back to the ideas')} onPress={() => nav.navigate('Ideas', { bookId: book.id }, { pop: true })} />}
           </View>
           <Pressable accessibilityRole="button" onPress={() => nav.navigate('Edition', { bookId: book.id })} style={styles.about}>
-            <Small>{index.edition === 'Public domain' ? 'About this text' : `Text from ${index.edition}. About it`}</Small>
+            <Small>{index.edition === 'Public domain' ? t('About this text') : t('Text from {edition}. About it', { edition: index.edition })}</Small>
           </Pressable>
         </View>
       </ScrollView>
@@ -163,10 +164,10 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
       <TopBar>
         <BackButton dark />
         <View style={styles.tools}>
-          <Pressable accessibilityRole="button" accessibilityLabel={settings.largeText ? 'Smaller text' : 'Larger text'} onPress={() => toggleSetting('largeText')} style={[ui.icon, ui.disc]}>
+          <Pressable accessibilityRole="button" accessibilityLabel={settings.largeText ? t('Smaller text') : t('Larger text')} onPress={() => toggleSetting('largeText')} style={[ui.icon, ui.disc]}>
             <Text style={[styles.size, settings.largeText && { color: colors.amber }]}>Aa</Text>
           </Pressable>
-          <Pressable accessibilityRole="button" accessibilityLabel="Contents" onPress={() => nav.navigate('Contents', { bookId: book.id })} style={[ui.icon, ui.disc]}>
+          <Pressable accessibilityRole="button" accessibilityLabel={t('Contents')} onPress={() => nav.navigate('Contents', { bookId: book.id })} style={[ui.icon, ui.disc]}>
             <Icon name="contents" />
           </Pressable>
         </View>
@@ -216,7 +217,7 @@ export function ContentsScreen({ route }: StaticScreenProps<Routes['Contents']>)
   const rows = chapters.map(([line, , title], i): Row => {
     const part = partOf(line);
     const starts = parts.length > 1 && (i === 0 || part !== partOf(chapters[i - 1]![0]));
-    return { id: String(i), title, line, volume: starts ? `Volume ${part + 1}` : undefined, page: pageOf(text.pages, line) + 1 };
+    return { id: String(i), title, line, volume: starts ? t('Volume {n}', { n: part + 1 }) : undefined, page: pageOf(text.pages, line) + 1 };
   });
   const row: ListRenderItem<Row> = ({ item, index }) => (
     <>
@@ -229,7 +230,7 @@ export function ContentsScreen({ route }: StaticScreenProps<Routes['Contents']>)
       </Pressable>
     </>
   );
-  return <ListPage category={book.category} title={book.shortTitle} note={`${book.author}. ${text.pages.length} pages`} data={rows} renderItem={row} />;
+  return <ListPage category={book.category} title={book.shortTitle} note={`${book.author}. ${plural(text.pages.length, '{n} pages', '{n} pages')}`} data={rows} renderItem={row} />;
 }
 
 /** Where the text comes from, with its publisher's own words and licence. */
@@ -241,16 +242,17 @@ export function EditionScreen({ route }: StaticScreenProps<Routes['Edition']>) {
   if (!book || !text) return <Waiting book={book} failed={failed} retry={retry} />;
   const { edition, translator, sourceUrl } = text.index;
   return (
-    <DimPage title="About this text">
+    <DimPage title={t('About this text')}>
       <Body>
-        {book.title}, by {book.author}.{translator ? ` Translated by ${translator}.` : ''}
+        {t('{book}, by {author}.', { book: book.title, author: book.author })}
+        {translator ? ` ${t('Translated by {name}', { name: translator })}.` : ''}
       </Body>
       <Body style={{ marginTop: 12 }}>
         {edition === 'Public domain'
-          ? 'This text is in the public domain.'
-          : `The words are those of the ${edition} edition. The museum adds the pages, the list of contents and the links to its ideas, and leaves out printed page numbers and captions of pictures.`}
+          ? t('This text is in the public domain.')
+          : t('The words are those of the {edition} edition. The museum adds the pages, the list of contents and the links to its ideas, and leaves out printed page numbers and captions of pictures.', { edition })}
       </Body>
-      <Go label={edition === 'Public domain' ? 'See the original' : `See it at ${edition}`} onPress={() => Linking.openURL(sourceUrl)} />
+      <Go label={edition === 'Public domain' ? t('See the original') : t('See it at {edition}', { edition })} onPress={() => Linking.openURL(sourceUrl)} />
       <Licence>
         {licenceOf(text).map((block) => (
           <BlockView key={block.from} block={block} delta={-2.5} />
@@ -262,7 +264,7 @@ export function EditionScreen({ route }: StaticScreenProps<Routes['Edition']>) {
 
 const Licence = ({ children }: { children: ReactNode }) => <View style={styles.licence}>{children}</View>;
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   titlePage: { gap: 12, marginBottom: 22 },
   notice: { fontSize: 12.5, lineHeight: 18 },
   chapter: { fontSize: 33, lineHeight: 37, marginBottom: 6 },
@@ -280,4 +282,4 @@ const styles = StyleSheet.create({
   volume: { fontSize: 31, lineHeight: 36, color: colors.amber, marginTop: 14, marginBottom: 12 },
   row: { flexDirection: 'row', gap: 14, alignItems: 'center', minHeight: 50, paddingVertical: 9, borderTopWidth: 1, borderTopColor: colors.line },
   licence: { marginTop: 18, paddingTop: 18, borderTopWidth: 1, borderTopColor: colors.line, gap: 12 },
-});
+}));

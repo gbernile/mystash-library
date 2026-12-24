@@ -2,17 +2,22 @@ import { HomemadeApple_400Regular } from '@expo-google-fonts/homemade-apple/400R
 import { LibreCaslonCondensed_400Regular } from '@expo-google-fonts/libre-caslon-condensed/400Regular';
 import { LibreCaslonText_400Regular } from '@expo-google-fonts/libre-caslon-text/400Regular';
 import { LibreCaslonText_400Regular_Italic } from '@expo-google-fonts/libre-caslon-text/400Regular_Italic';
-import { DarkTheme, NavigationContainer } from '@react-navigation/native';
+import { MarckScript_400Regular } from '@expo-google-fonts/marck-script/400Regular';
+import { Oranienbaum_400Regular } from '@expo-google-fonts/oranienbaum/400Regular';
+import { PTSerif_400Regular } from '@expo-google-fonts/pt-serif/400Regular';
+import { PTSerif_400Regular_Italic } from '@expo-google-fonts/pt-serif/400Regular_Italic';
+import { DarkTheme, NavigationContainer, type InitialState } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { useFonts } from 'expo-font';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { useEffect, useMemo } from 'react';
+import { useCallback, useEffect, useMemo } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { NarratorProvider } from './audio/NarratorProvider';
 import { LibraryProvider, useLibrary } from './content/LibraryProvider';
+import { t } from './i18n';
 import { navigationRef, type Routes } from './navigation/routes';
 import { initialState, useBrowserHistory } from './navigation/useBrowserHistory';
 import { NoteTab } from './notes/NoteTab';
@@ -27,6 +32,7 @@ import { GuideScreen } from './screens/GuideScreen';
 import { DebateScreen, DebatesScreen, HallScreen, HallTopicScreen, TalkScreen } from './screens/HallScreens';
 import { IdeaScreen } from './screens/IdeaScreen';
 import { IdeasScreen, WorksScreen } from './screens/Lists';
+import { LanguageScreen } from './screens/LanguageScreen';
 import { ListenScreen } from './screens/ListenScreen';
 import { MatchScreen } from './screens/MatchScreen';
 import { PlanScreen } from './screens/PlanScreen';
@@ -42,6 +48,12 @@ SplashScreen.preventAutoHideAsync();
 
 const Stack = createNativeStackNavigator<Routes>();
 const theme = { ...DarkTheme, colors: { ...DarkTheme.colors, background: colors.night } };
+
+const LATIN = { HomemadeApple_400Regular, LibreCaslonCondensed_400Regular, LibreCaslonText_400Regular, LibreCaslonText_400Regular_Italic };
+const CYRILLIC = { MarckScript_400Regular, Oranienbaum_400Regular, PTSerif_400Regular, PTSerif_400Regular_Italic };
+
+/** The screens the visitor has walked through, for as long as the app is open. */
+let place: InitialState | undefined;
 
 export default function App() {
   return (
@@ -62,17 +74,18 @@ export default function App() {
 }
 
 function Museum() {
-  const [fontsLoaded, fontError] = useFonts({
-    HomemadeApple_400Regular,
-    LibreCaslonCondensed_400Regular,
-    LibreCaslonText_400Regular,
-    LibreCaslonText_400Regular_Italic,
-  });
+  const { features, language } = useLibrary();
+  // theme.ts names the fonts of each language
+  const [fontsLoaded, fontError] = useFonts(language === 'ru' ? CYRILLIC : LATIN);
   const { ready } = useProgress();
-  const { features } = useLibrary();
   const open = ready && (fontsLoaded || !!fontError);
-  const start = useMemo(() => initialState(ROOM_NAMES), []);
-  const onStateChange = useBrowserHistory(ROOM_NAMES);
+  // A change of language draws everything again, and the visitor stays where they were
+  const start = useMemo(() => place ?? initialState(ROOM_NAMES), []);
+  const followed = useBrowserHistory(ROOM_NAMES);
+  const onStateChange = useCallback(() => {
+    if (navigationRef.isReady()) place = navigationRef.getRootState();
+    followed();
+  }, [followed]);
 
   useEffect(() => {
     if (open) SplashScreen.hideAsync();
@@ -86,7 +99,7 @@ function Museum() {
       initialState={start}
       onReady={onStateChange}
       onStateChange={onStateChange}
-      documentTitle={{ formatter: () => 'The Museum of Human Ideas' }}
+      documentTitle={{ formatter: () => t('The Museum of Human Ideas') }}
     >
       <StatusBar style="light" />
       <Stack.Navigator screenOptions={{ headerShown: false, animation: 'fade', contentStyle: { backgroundColor: colors.night } }}>
@@ -127,6 +140,7 @@ function Museum() {
         <Stack.Screen name="Collection" component={CollectionScreen} />
         <Stack.Screen name="Take" component={TakeScreen} />
         <Stack.Screen name="Desk" component={DeskScreen} />
+        <Stack.Screen name="Language" component={LanguageScreen} />
         {features.guide && <Stack.Screen name="Guide" component={GuideScreen} />}
         {features.match && <Stack.Screen name="Match" component={MatchScreen} />}
         <Stack.Screen name="Book" component={BookScreen} />

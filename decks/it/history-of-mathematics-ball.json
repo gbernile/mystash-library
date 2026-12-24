@@ -1,0 +1,384 @@
+{
+ "language": "it",
+ "book": "history-of-mathematics-ball",
+ "title": "Breve compendio di storia delle matematiche",
+ "author": "W. W. Rouse Ball",
+ "reviewed": true,
+ "cards": {
+  "history-of-mathematics-ball-001": {
+   "headline": "Le regole possono sopravvivere alle loro ragioni",
+   "insight": "La più antica opera estesa di aritmetica che abbiamo è un elenco di problemi con le soluzioni, e quasi mai dice come ci si è arrivati. Ball la considera un riassunto di cose che i sacerdoti egizi sapevano già. Un documento così conserva i risultati e lascia scivolare via il ragionamento che c’era dietro.",
+   "takeaway": "Scrivi il perché accanto a un passaggio di una ricetta di famiglia, per esempio perché l’impasto deve riposare.",
+   "sourceQuote": "Sembra trattarsi di un riassunto di regole e di questioni familiari ai sacerdoti.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo I (La matematica egizia e fenicia), p. 3 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball comincia la sua storia dagli Egizi. Il manoscritto che descrive, oggi chiamato papiro di Rhind, fu scritto da uno scriba di nome Ahmes, che a sua volta copiava un’opera ancora più antica. Il titolo promette «istruzioni per conoscere tutte le cose oscure». Dentro ci sono problemi di aritmetica e di geometria.\n\nLe risposte ci sono, dice Ball, ma in genere non il modo in cui sono state ottenute. Un’intera tabella mostra frazioni come 2/29 scomposte in somme di frazioni più semplici. Ball sospettava che Ahmes non avesse una regola per trovarle e che tramandasse ciò che autori precedenti avevano raccolto in molti anni.\n\nQuest’ultimo passo è un’ipotesi, e Ball dice «probabilmente». Se una spiegazione manca, non significa che nessuno sapesse darla: forse gli insegnanti la davano a voce. Studiosi successivi hanno anche trovato nella tabella più metodo di quanto ne vedesse Ball nel 1908. Il papiro mostra ciò che uno scriba ha messo per iscritto, che è meno di tutto quello che gli Egizi capivano.",
+   "bridgePrompt": "Che cosa so fare senza ricordare perché funziona?",
+   "question": "Che cos’era, secondo Ball, il papiro egizio?",
+   "options": [
+    "Un corso che insegnava ai principianti il perché di ogni regola",
+    "Un registro di nuove scoperte che i sacerdoti tenevano segrete",
+    "Un riassunto di regole e problemi già noti ai sacerdoti"
+   ]
+  },
+  "history-of-mathematics-ball-002": {
+   "headline": "Il grado si divide ancora per sessanta",
+   "insight": "Ogni volta che leggi una mappa in gradi e primi, usi un’abitudine degli astronomi babilonesi. Loro scrivevano le frazioni come un certo numero di sessantesimi, i Greci ripresero il sistema, e noi dividiamo ancora il grado in sessanta parti. Un modo di contare può sopravvivere di migliaia di anni a chi lo ha inventato.",
+   "takeaway": "Prova a indovinare a occhi chiusi quanto dura un minuto, poi controlla con un orologio.",
+   "sourceQuote": "I Babilonesi facevano lo stesso in astronomia, salvo che usavano sessanta come denominatore costante; e da loro, attraverso i Greci, deriva la moderna divisione del grado in sessanta parti uguali.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo I (La matematica egizia e fenicia), p. 3 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball sta spiegando perché per i popoli antichi le frazioni erano difficili. Il numero sopra e quello sotto possono cambiare entrambi, e sono tante cose da tenere a mente. Ogni cultura trovò il modo di tenerne fermo uno.\n\nEgizi e Greci usavano somme di frazioni con 1 al numeratore. I Romani di solito tenevano fisso il denominatore a dodici. I Babilonesi, in astronomia, lo tenevano fisso a sessanta. Ball aggiunge che i nostri decimali usano lo stesso trucco con dieci, cento e così via. Sessanta è una scelta comoda, perché si divide esattamente per 2, 3, 4, 5 e 6.\n\nIl passaggio da Babilonia alla Grecia è ben documentato, dato che gli astronomi greci usavano la base sessanta per le loro tavole. I minuti e i secondi dell’orologio vengono dalla stessa famiglia di sessantesimi. Perché i Babilonesi abbiano scelto proprio sessanta è ancora discusso, e Ball non sostiene di saperlo.",
+   "bridgePrompt": "Quali mie abitudini quotidiane sono molto più antiche di quanto penso?",
+   "question": "Da dove viene la divisione del grado in sessanta parti?",
+   "options": [
+    "Dai costruttori romani, che l’avevano ripresa dai Greci",
+    "Dagli astronomi babilonesi, passando attraverso i Greci",
+    "Dai sacerdoti egizi, passando attraverso i Babilonesi"
+   ]
+  },
+  "history-of-mathematics-ball-003": {
+   "headline": "Anche l’ovvio va dimostrato",
+   "insight": "Quando due rette si incrociano, gli angoli opposti sembrano uguali, e forse a Talete la cosa pareva abbastanza chiara. Euclide, però, si prese la briga di dimostrarla. Vedere che una cosa è vera e mostrare perché deve esserlo sono due conquiste diverse, e la matematica le chiede entrambe.",
+   "takeaway": "Piega un tovagliolo di carta da un angolo all’altro e controlla se le due metà combaciano davvero.",
+   "sourceQuote": "Talete può averlo ritenuto ovvio, poiché Proclo aggiunge che Euclide fu il primo a darne una dimostrazione rigorosa.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo II (Le scuole ionica e pitagorica), p. 12 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball elenca i pochi risultati di geometria che si possono attribuire a Talete con ragionevole probabilità. Questo riguarda gli angoli opposti formati da due rette che si incrociano. Chiunque le disegni vede che gli angoli corrispondono. Ball riferisce che forse a Talete bastava questo.\n\nLa fonte è Proclo, un autore greco vissuto circa mille anni dopo Talete. Secondo lui, fu Euclide a dare la prima dimostrazione rigorosa. Bastano poche righe: ciascuno dei due angoli, sommato allo stesso angolo vicino, forma un angolo piatto, quindi i due devono essere uguali. La dimostrazione vale per ogni coppia di rette che si incrociano, cosa che nessun disegno potrebbe fare.\n\nDi Talete non ci è rimasto nulla di scritto, perciò Ball è cauto e scrive «può averlo ritenuto». Che cosa credesse Talete non si può verificare. La differenza tra un’immagine chiara e una dimostrazione è comunque certa, e figure disegnate un po’ male hanno ingannato molte persone.",
+   "bridgePrompt": "Che cosa considero ovvio senza averlo mai controllato?",
+   "question": "Che cosa aggiunse Euclide al fatto che a Talete forse pareva ovvio?",
+   "options": [
+    "La prima dimostrazione rigorosa che doveva essere vero",
+    "Il primo disegno che permetteva di vederlo con facilità",
+    "Il primo uso pratico per misurare oggetti a distanza"
+   ]
+  },
+  "history-of-mathematics-ball-004": {
+   "headline": "Imparare in una scuola divisa in due",
+   "insight": "Andare alle lezioni di Pitagora non faceva di te un pitagorico. La maggior parte degli ascoltatori restava in un gruppo esterno, e solo una cerchia più ristretta apprendeva le sue scoperte principali. Dove un maestro traccia una linea del genere, essere nella stanza ed essere ammessi al segreto sono due cose diverse.",
+   "takeaway": "Spiega all’ultimo arrivato a tavola la battuta che capite solo voi, la prossima volta che i tuoi amici scoppiano a ridere.",
+   "sourceQuote": "Pitagora divideva coloro che frequentavano le sue lezioni in due classi, che possiamo chiamare novizi e pitagorici.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo II (Le scuole ionica e pitagorica), p. 15 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball racconta che Pitagora insegnava in una città greca dell’Italia meridionale. Le lezioni erano affollate, e perfino le donne, a cui la legge vietava di partecipare alle riunioni pubbliche, venivano ad ascoltarlo. Il pubblico era diviso in due. Ball chiama i due gruppi novizi e pitagorici.\n\nI più erano novizi. I pitagorici formavano una confraternita che metteva in comune i beni, condivideva le stesse credenze e giurava di non rivelare gli insegnamenti della scuola. Questa segretezza è uno dei motivi per cui oggi è così difficile dire chi abbia scoperto che cosa. Il famoso teorema sui triangoli rettangoli porta il suo nome, anche se i Babilonesi conoscevano quella relazione molto prima di lui.\n\nI racconti su Pitagora furono scritti per lo più secoli dopo la sua morte, e molti sono leggende. Ball avverte che i particolari della sua vita sono dubbi. L’immagine di una cerchia interna e una esterna compare spesso nelle fonti antiche, ma non è certo quanto rigidamente fosse rispettata.",
+   "bridgePrompt": "Come tratto i nuovi arrivati che non sanno ancora come funzionano le cose qui?",
+   "question": "Come divideva Pitagora le persone che venivano alle sue lezioni?",
+   "options": [
+    "In un gruppo esterno di ascoltatori e una cerchia interna di membri",
+    "In un gruppo che studiava i numeri e uno che studiava la musica",
+    "In chi pagava per le lezioni e chi veniva istruito senza pagare"
+   ]
+  },
+  "history-of-mathematics-ball-005": {
+   "headline": "Inizia supponendo il problema già risolto",
+   "insight": "Un buon modo per affrontare un problema difficile è far finta di averlo già risolto. Poi ti chiedi che cosa dovrebbe essere vero. Ball dice che Platone richiamò l’attenzione su questo metodo, che i Greci chiamavano analisi: parti dalla fine e torna indietro finché arrivi a qualcosa che conosci.",
+   "takeaway": "Pianifica il tuo prossimo viaggio al contrario, partendo dall’ora in cui vuoi arrivare alla porta.",
+   "sourceQuote": "Sistematizzò inoltre i metodi che si potevano usare per affrontare le questioni matematiche, e in particolare richiamò l’attenzione sul valore dell’analisi.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo III (Le scuole di Atene e di Cizico), p. 35 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball dà a Platone un posto nella storia della matematica soprattutto perché la mise in ordine. Platone non era noto per grandi scoperte sue. Ball gli riconosce di aver chiesto definizioni accurate in partenza e di aver riordinato i metodi a disposizione.\n\nLe righe successive spiegano come funziona l’analisi. Supponi che l’enunciato sia vero e ricavane una conclusione. Se la conclusione è falsa, è falso anche l’enunciato. Se la conclusione è vera e ogni passaggio si può invertire, invertendo i passaggi ottieni una dimostrazione. Se i passaggi non si possono invertire, non hai scoperto niente di certo.\n\nLa trappola è proprio quest’ultimo caso. Da un punto di partenza falso può seguire un risultato vero, quindi arrivare a qualcosa di vero non basta. La ricerca a ritroso trova il sentiero, e il cammino in avanti va comunque percorso. Quanta parte del metodo abbia elaborato Platone in persona è incerto, perché le notizie ci arrivano da autori successivi.",
+   "bridgePrompt": "Come faccio ad affrontare un problema se non so da dove cominciare?",
+   "question": "Come comincia il metodo dell’analisi?",
+   "options": [
+    "Elencando tutto ciò che è già stato dimostrato",
+    "Supponendo che il problema sia già stato risolto",
+    "Provando uno dopo l’altro vari esempi semplici"
+   ]
+  },
+  "history-of-mathematics-ball-006": {
+   "headline": "Un libro per ogni abilità",
+   "insight": "Seguire un buon ragionamento è un’abilità, trovare la strada da soli è un’altra. Euclide, secondo la lettura di Ball, scrisse un libro per ciascuna. Gli Elementi espongono i risultati principali e ti allenano a ragionare un passo alla volta. I Dati offrono esercizi, perché tu impari a scoprire le cose da te.",
+   "takeaway": "Cucina un piatto questa settimana con quello che hai in frigo, senza guardare nessuna ricetta.",
+   "sourceQuote": "In breve, gli Elementi davano i risultati principali ed erano destinati a servire da esercizio nella scienza del ragionamento, mentre i Dati erano destinati a sviluppare l’originalità.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo IV (La prima scuola di Alessandria), p. 46 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Tutti hanno sentito parlare degli Elementi, usati per insegnare la geometria per circa duemila anni. Molti meno conoscono i Dati. Pongono un tipo diverso di domanda: se sono date certe parti di una figura, che cos’altro se ne può ricavare?\n\nBall cita un autore greco più tardo, Pappo, secondo cui il libro era rivolto a chi «desidera acquisire la capacità di risolvere problemi». Lo definisce una serie graduata di esercizi di analisi, il metodo che parte da ciò che si cerca e procede a ritroso. Per Ball è il segno che Euclide, da insegnante, conosceva il valore della pratica.\n\nEuclide non ci ha lasciato una parola sulle sue intenzioni. Il contrasto è una lettura di Ball, sostenuta da Pappo, e altri storici vedono nei Dati piuttosto un manuale per chi conosceva già gli Elementi. Chi insegna ha ancora davanti gli stessi due compiti, e poche lezioni riescono ad assolverli tutti e due insieme.",
+   "bridgePrompt": "Come passo dal seguire le istruzioni al capire le cose da me?",
+   "question": "A che cosa dovevano servire i Dati, secondo Ball?",
+   "options": [
+    "A raccogliere i risultati principali che ogni studente doveva sapere",
+    "Ad allenare gli studenti a seguire una catena rigorosa di passaggi",
+    "Ad aiutare gli studenti a imparare a scoprire le cose da soli"
+   ]
+  },
+  "history-of-mathematics-ball-007": {
+   "headline": "L’algebra un tempo era una stenografia",
+   "insight": "L’algebra non è nata con x e y. Diofanto fece un passo in quella direzione abbreviando le parole che tornavano di continuo, mentre le sue frasi seguivano ancora le regole della grammatica greca. Ne venne fuori una specie di stenografia, a metà strada tra raccontare un problema a parole e scriverlo con i simboli.",
+   "takeaway": "Inventa un segno breve per qualcosa che scrivi spesso sulla lista della spesa, e comincia a usarlo.",
+   "sourceQuote": "Fu Diofanto a introdurre un sistema di abbreviazioni per le operazioni e le quantità che ricorrono di continuo, anche se nell’usarle osservò tutte le regole della sintassi grammaticale.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo V (La seconda scuola di Alessandria), p. 86 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball presenta Diofanto come una sorpresa. Gli studi greci di geometria stavano declinando, quando ad Alessandria comparve un algebrista originale, uno solo, che creò quella che per Ball era in pratica una scienza nuova. I suoi problemi chiedono di trovare numeri che soddisfino certe condizioni.\n\nGli storici chiamano questa fase algebra sincopata, un nome coniato da Nesselmann. Prima c’era l’algebra scritta tutta a parole. Dopo venne l’algebra fatta di soli simboli, con un linguaggio proprio. Ball dice che l’Europa non superò la fase della stenografia fino alla fine del Cinquecento.\n\nLe tre fasi formano un racconto ordinato, ma la storia vera fu meno ordinata. I matematici che scrivevano in arabo risolvevano equazioni difficili interamente a parole, molto dopo Diofanto. I segni brevi non rendono nessuno più intelligente. Rendono più facile abbracciare con lo sguardo un lungo lavoro, e questo conta sempre di più man mano che i problemi crescono.",
+   "bridgePrompt": "Quando scrivere le cose in modo più breve mi aiuta a pensare?",
+   "question": "Che cosa cambiò Diofanto nel modo di scrivere l’algebra?",
+   "options": [
+    "Sostituì le frasi con simboli che seguivano regole proprie",
+    "Scrisse per esteso ciò che altri indicavano con brevi segni",
+    "Abbreviò le parole ricorrenti ma mantenne la grammatica"
+   ]
+  },
+  "history-of-mathematics-ball-008": {
+   "headline": "Bisanzio conservò le opere antiche",
+   "insight": "Custodire i libri antichi può contare quanto scriverne di nuovi. Per secoli gli studiosi di Bisanzio copiarono e conservarono le opere dei Greci. Quando quelle opere raggiunsero l’Europa occidentale nel Quattrocento, dice Ball, alimentarono la corrente del pensiero moderno.",
+   "takeaway": "Trascrivi una storia che ormai conosce solo un parente anziano o un vicino, con le sue stesse parole.",
+   "sourceQuote": "La rivelazione di queste opere all’Occidente nel quindicesimo secolo fu una delle più importanti sorgenti della corrente del pensiero europeo moderno, e la storia della scuola bizantina si può riassumere dicendo che essa fece da condotto nel trasmetterci i risultati di un’età anteriore e più luminosa.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo VI (La scuola bizantina), p. 97 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Il capitolo di Ball sulla scuola bizantina è breve e poco generoso. In circa ottocento anni non trova nulla di interesse scientifico, e dice che il suo merito principale è aver conservato le opere dei Greci. La paragona a un tubo che portava l’acqua da «un’età anteriore e più luminosa».\n\nDopo che Costantinopoli cadde in mano agli Ottomani nel 1453, i profughi portarono manoscritti greci in Italia. Altri erano arrivati prima. I lettori occidentali potevano ora studiare gli autori greci in lingua originale, mentre prima dipendevano spesso da traduzioni dall’arabo.\n\nIl giudizio di Ball è figlio del suo tempo. Intorno al 1900 molti autori guardavano Bisanzio dall’alto in basso, e storici successivi vi hanno trovato più lavoro originale di quanto lui ammettesse. L’immagine del tubo nasconde anche la fatica. Ogni testo è sopravvissuto solo perché qualcuno lo ha ritenuto degno di essere copiato a mano, più e più volte, e lo ha corretto strada facendo.",
+   "bridgePrompt": "Che cosa ho che vale la pena custodire per qualcun altro?",
+   "question": "Qual è secondo Ball il ruolo della scuola bizantina?",
+   "options": [
+    "Migliorò le opere greche prima di mandarle in Occidente",
+    "Trasmise le opere degli antichi Greci ai lettori successivi",
+    "Tenne nascoste le opere greche finché altri le tradussero"
+   ]
+  },
+  "history-of-mathematics-ball-009": {
+   "headline": "È il posto a dare valore alla cifra",
+   "insight": "Bastano dieci segni per scrivere qualsiasi numero intero, per quanto grande. Il segreto è che una cifra cambia valore a seconda del posto: il 3 di 30 vale dieci volte il 3 di 3. Lo zero tiene occupati i posti vuoti, così le altre cifre restano dove devono stare.",
+   "takeaway": "Mostra a un bambino, sul tavolo della cucina, come le stesse tre carte numerate possano formare sei numeri diversi.",
+   "sourceQuote": "Così, per mezzo del valore di posizione attribuito a nove simboli e di un simbolo per lo zero, si può esprimere qualunque numero nella scala decimale di numerazione.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo VII (Sistemi di numerazione e aritmetica primitiva), p. 107 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball arriva a questa frase dopo un giro tra i modi più antichi di scrivere i numeri. Egizi, Greci e Romani avevano tutti fatto a meno del valore di posizione. I loro sistemi funzionavano, ma lui li definisce più o meno scomodi. Con i numeri romani, per esempio, un numero grande richiede nuove lettere, e fare le moltiplicazioni sulla carta è macchinoso.\n\nNel sistema decimale ogni cifra si moltiplica per una potenza di dieci secondo la sua posizione, e i risultati si sommano. Così 507 significa cinque centinaia, nessuna decina e sette unità. Senza lo zero, si potrebbe confondere con 57.\n\nBall chiama arabe queste cifre, come molti fanno ancora. Furono sviluppate in India e arrivarono in Europa tramite studiosi che scrivevano in arabo. Dice anche che sostituirono gli altri sistemi tra le «razze civili», un’espressione del 1908 che oggi suona male. I Maya, per esempio, avevano un loro sistema posizionale con un segno per lo zero.",
+   "bridgePrompt": "Quale invenzione di tutti i giorni uso senza notare quanto è ingegnosa?",
+   "question": "Che cosa permette a dieci segni di esprimere ogni numero intero?",
+   "options": [
+    "Ogni cifra vale secondo il posto, e lo zero riempie i vuoti",
+    "Ogni cifra ha un valore fisso, e i vari valori si sommano",
+    "Ogni cifra si può ripetere tutte le volte che il numero richiede"
+   ]
+  },
+  "history-of-mathematics-ball-010": {
+   "headline": "Per tradurre la matematica servivano più occhi",
+   "insight": "Per tradurre bene libri difficili serve più di un paio d’occhi. Nella Baghdad del nono secolo, Honein e suo figlio rivedevano le versioni arabe delle opere greche prima che le vedesse chiunque altro. Anche così restavano errori, e un collega esperto di matematica dovette rivedere da capo i libri di matematica.",
+   "takeaway": "Chiedi a qualcuno di leggerti ad alta voce un messaggio importante prima di inviarlo.",
+   "sourceQuote": "Honein e suo figlio Ishak ibn Honein rivedevano le traduzioni prima che fossero definitivamente pubblicate.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo IX (La matematica degli Arabi), p. 121 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball descrive una grande impresa sostenuta dai califfi. Degli inviati andavano a Costantinopoli e in India in cerca di opere scientifiche, e un gruppo di scribi siriani le traduceva in arabo e in siriaco. Nell’851 i traduttori divennero un collegio, con Honein ibn Ishak come primo presidente.\n\nLa frase successiva del libro mostra i limiti della revisione. Né il padre né il figlio sapevano molta matematica, dice Ball, e parecchi strafalcioni sfuggirono. Un altro membro, Tabit ibn Korra, pubblicò presto nuove edizioni, che diventarono i testi di riferimento. Honein era medico, e le sue traduzioni di medicina erano molto stimate.\n\nIl risultato arrivò lontano. Alla fine del secolo chi leggeva l’arabo disponeva di Euclide, Archimede, Tolomeo e altri, e alcune opere greche sopravvivono solo grazie a queste versioni. La grafia dei nomi è quella di Ball; oggi di solito si scrive Hunayn ibn Ishaq e Thabit ibn Qurra. Storie più recenti raccontano la vicenda con più particolari di quanto potesse fare lui.",
+   "bridgePrompt": "Chi potrebbe scovare nel mio lavoro gli errori che non vedo?",
+   "question": "Che cosa facevano Honein e suo figlio con le traduzioni?",
+   "options": [
+    "Le confrontavano con versioni fatte a Costantinopoli",
+    "Scrivevano spiegazioni di matematica per gli studenti",
+    "Le rivedevano prima che le opere fossero pubblicate"
+   ]
+  },
+  "history-of-mathematics-ball-011": {
+   "headline": "L’aritmetica era solo l’inizio di Bhaskara",
+   "insight": "Bhaskara organizzò la sua opera per gradi. Prima venne il Lilavati, un libro di aritmetica. Poi annunciò ai lettori che la parte successiva sarebbe passata alle operazioni generali, che noi chiameremmo algebra. Mise prima i calcoli particolari e dopo i metodi che li comprendono tutti.",
+   "takeaway": "Insegna a qualcuno prima la versione più semplice di un gioco di carte, e aggiungi le regole complete al secondo giro.",
+   "sourceQuote": "Bhaskara, dopo aver accennato al suo Lilavati, o aritmetica, dichiara che in questo libro intende procedere alle operazioni generali dell’analisi.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo IX (La matematica degli Arabi), p. 127 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Bhaskara fu un matematico e astronomo indiano del dodicesimo secolo. Il Lilavati è rivolto a una persona con quel nome ed è pieno di problemi vivaci su api, uccelli e compratori al mercato. La parte che Ball descrive qui è il Bija Ganita, sull’algebra.\n\nBall fa notare l’ingegnosa frase d’apertura, che si può leggere come un’affermazione religiosa, filosofica o matematica. Poi spiega la notazione. Parole abbreviate indicano le quantità, e un punto sopra un numero lo segna come qualcosa da sottrarre. I numeri negativi e le incognite si potevano trattare in modo regolare.\n\nBall colloca i matematici indiani in un capitolo sugli Arabi, per l’influenza che vedeva dagli uni agli altri. Questa disposizione può trarre in inganno, perché la tradizione indiana aveva scopi propri e una storia propria. Inoltre Bhaskara visse dopo molti degli autori arabi dello stesso capitolo.",
+   "bridgePrompt": "Che cosa dovrei imparare prima di affrontare la parte più difficile?",
+   "question": "Che cosa disse Bhaskara che avrebbe fatto dopo il libro di aritmetica?",
+   "options": [
+    "Passare alle operazioni generali dell’analisi, cioè l’algebra",
+    "Tornare agli stessi calcoli e spiegarli più nel dettaglio",
+    "Lasciare da parte i numeri e passare allo studio delle stelle"
+   ]
+  },
+  "history-of-mathematics-ball-012": {
+   "headline": "Euclide arrivò in latino dall’arabo",
+   "insight": "Euclide scriveva in greco, ma una delle strade che lo portarono ai lettori latini passava per l’arabo. Gerardo, uno studioso di Cremona, trovò in Spagna un’edizione araba degli Elementi e la tradusse. Molti libri antichi hanno viaggiato così, attraverso diverse lingue e molte mani.",
+   "takeaway": "Ascolta una canzone che ami nella versione di un altro Paese, e fai caso a che cosa è cambiato.",
+   "sourceQuote": "Conosceva una delle edizioni arabe degli Elementi di Euclide, che tradusse in latino.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo X (L’introduzione delle opere arabe in Europa), p. 138 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Nel dodicesimo secolo, per il sapere arabo, bisognava andare a Toledo. Ball parla di diversi europei che si recarono lì o in altre città spagnole. Gerardo era nato a Cremona nel 1114. La fama delle scuole arabe lo attirò a Toledo.\n\nBall elenca ciò che tradusse: il grande libro di astronomia di Tolomeo, opere di Alhazen e questa edizione di Euclide. Gerardo non fu l’unico. Un inglese, Adelardo di Bath, aveva fatto poco prima una versione latina degli Elementi dall’arabo. Insieme, traduzioni come queste diedero alle nuove università europee buona parte della loro matematica.\n\nUn testo passato per due traduzioni può raccogliere cambiamenti lungo la strada. Gli studiosi che scrivevano in arabo avevano anche corretto e spiegato Euclide, così i lettori latini ricevettero insieme al suo anche un po’ del loro lavoro. Quando più tardi furono disponibili manoscritti greci, i curatori poterono confrontare le due linee e vedere dove differivano.",
+   "bridgePrompt": "Per quante mani è passata la mia vecchia storia preferita prima di arrivare a me?",
+   "question": "Che cosa usò Gerardo per la sua versione latina di Euclide?",
+   "options": [
+    "Un manoscritto greco che era stato conservato a Toledo",
+    "Un’edizione araba di Euclide che aveva avuto modo di conoscere",
+    "Una versione latina più antica di Euclide che aveva corretto"
+   ]
+  },
+  "history-of-mathematics-ball-013": {
+   "headline": "Lezioni affollate pagavano i manoscritti",
+   "insight": "Le lezioni di Ruggero Bacone a Oxford erano piene, e lui non tenne per sé nemmeno un soldo. Tutto ciò che guadagnava finiva in manoscritti e strumenti. Nel tredicesimo secolo fare scienza costava questo, perché ogni libro si copiava a mano e ogni strumento andava costruito apposta.",
+   "takeaway": "Presta un buon attrezzo o un libro utile a un vicino che altrimenti dovrebbe comprarlo.",
+   "sourceQuote": "La sua aula era affollata, ma tutto ciò che guadagnava veniva speso per comprare manoscritti e strumenti.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo X (L’introduzione delle opere arabe in Europa), p. 145 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball racconta la vita di Bacone in poche righe. Studiò a Oxford, andò poi a Parigi per le lingue e la fisica, e lì spese in libri ed esperimenti ciò che restava del denaro di famiglia. Tornato a Oxford, insegnò scienze per dieci o dodici anni. Questa frase descrive quel periodo.\n\nLo stesso Bacone riferì di aver speso in questo modo più di duemila sterline, una somma enorme per l’epoca. Cercò anche di dare più spazio alla matematica e alle lingue nell’università, dove dominava la logica. Ball dice che il suo elogio della matematica «cadde nel vuoto» e che Bacone finì logorato e trascurato.\n\nLa storia non va letta come un consiglio sul denaro, e Ball non la presenta così. In parte si basa sul racconto dello stesso Bacone, a cui piaceva sostenere le sue ragioni con forza. Mostra però una cosa che si dimentica facilmente: le idee dipendono da libri, strumenti e qualcuno che li paghi.",
+   "bridgePrompt": "Per che cosa spenderei volentieri il mio tempo e i miei soldi?",
+   "question": "Che fine faceva il denaro che Bacone guadagnava con le lezioni?",
+   "options": [
+    "Lo usava per recuperare ciò che la sua famiglia aveva perso",
+    "Lo dava all’università perché migliorasse l’insegnamento",
+    "Lo spendeva per comprare manoscritti e strumenti"
+   ]
+  },
+  "history-of-mathematics-ball-014": {
+   "headline": "I logaritmi uniscono due tipi di progressioni",
+   "insight": "Metti due liste una accanto all’altra. Una cresce aggiungendo ogni volta la stessa quantità: 0, 1, 2, 3. L’altra cresce moltiplicando: 1, 2, 4, 8. Nepero capì che abbinandole puoi scambiare una moltiplicazione difficile con un’addizione facile, ed è questa l’idea alla base dei logaritmi.",
+   "takeaway": "Piega un foglio a metà più e più volte, contando ad alta voce le pieghe e gli strati.",
+   "sourceQuote": "In quest’opera Nepero spiega la natura dei logaritmi mediante un confronto tra i termini corrispondenti di una progressione aritmetica e di una geometrica.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XI (Lo sviluppo dell’aritmetica), p. 162 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Prova con le liste qui sopra. Per moltiplicare 4 per 8, guarda i loro compagni, 2 e 3. Sommali e ottieni 5, e il compagno di 5 è 32. Una tavola di coppie così trasforma ogni moltiplicazione in una piccola somma e due o tre occhiate a una pagina.\n\nBall definisce i logaritmi un’invenzione senza la quale molti calcoli sarebbero praticamente impossibili. John Napier, da noi Nepero, un proprietario terriero scozzese, li annunciò nel 1614, dopo circa vent’anni di lavoro. Le sue tavole davano i logaritmi dei seni degli angoli, perché ne avevano più bisogno astronomi e marinai. Ball lo considera il primo contributo di valore alla matematica da parte di un autore britannico.\n\nLa definizione di Nepero è diversa da quella che si insegna oggi, e la comoda versione in base dieci arrivò poco dopo, con l’aiuto di Henry Briggs. Da allora le calcolatrici si sono prese i conti. L’idea però si usa ogni giorno, perché le scale dei terremoti, del suono e dell’acidità procedono tutte a passi di moltiplicazione.",
+   "bridgePrompt": "Come posso trasformare un compito difficile in uno più facile con lo stesso risultato?",
+   "question": "Come spiega Nepero che cosa sono i logaritmi?",
+   "options": [
+    "Abbinando gli angoli di un triangolo alle lunghezze dei suoi lati",
+    "Abbinando una serie che cresce sommando a una che moltiplica",
+    "Abbinando ogni numero di una serie alla somma dei precedenti"
+   ]
+  },
+  "history-of-mathematics-ball-015": {
+   "headline": "Le scoperte matematiche trovarono più lettori",
+   "insight": "Una scoperta serve a poco se quasi nessuno ne sente parlare. Prima della stampa, il nuovo lavoro di un matematico poteva raggiungere solo pochi lettori finché era in vita. Il torchio cambiò le cose. I risultati potevano viaggiare in molte copie, e persone lontane tra loro potevano imparare dalla stessa pagina.",
+   "takeaway": "Lascia un libro che hai finito dove uno sconosciuto possa prenderlo, per esempio sullo scaffale di un bar.",
+   "sourceQuote": "L’invenzione della stampa, avvenuta in quel periodo, rese relativamente facile la diffusione delle scoperte.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XII (La matematica del Rinascimento), p. 165 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball apre il capitolo sul Rinascimento chiedendosi che cosa fosse cambiato. Intorno alla metà del Quattrocento si verificarono insieme due fatti. I profughi di Costantinopoli portarono opere greche in Italia, così i principali risultati greci e arabi erano ormai a portata di mano. E in Europa comparve la stampa a caratteri mobili.\n\nAggiunge un punto che è facile trascurare. Quando un autore medievale «pubblicava» qualcosa, solo poche persone del suo tempo ne venivano a conoscenza. Nell’antichità Alessandria aveva fatto da centro comune per i nuovi lavori, ma l’Europa medievale non ne aveva uno. Un buon risultato poteva restare senza lettori, o essere scoperto di nuovo da qualcun altro.\n\n«Relativamente facile» è l’espressione giusta. I libri erano ancora costosi, la maggior parte della gente non sapeva leggere e le figure matematiche erano difficili da stampare. La stampa diffondeva gli errori con la stessa prontezza delle verità. Inoltre arrivò in Europa dopo una storia più lunga della stampa in Cina e in Corea, che Ball qui non menziona.",
+   "bridgePrompt": "Come mi arrivano le buone idee, e quali non arrivano mai?",
+   "question": "Quale effetto della stampa fa notare Ball?",
+   "options": [
+    "Rese abbastanza facile la diffusione delle nuove scoperte",
+    "Rese le antiche opere greche più apprezzate delle nuove scoperte",
+    "Rese i matematici più attenti a ciò che mettevano per iscritto"
+   ]
+  },
+  "history-of-mathematics-ball-016": {
+   "headline": "Più incognite in uno stesso problema",
+   "insight": "Dare a ogni incognita la sua lettera sembra una cosa da poco, eppure permette a un problema di contenere più misteri insieme. Viète usava le consonanti per ciò che è noto e le vocali per ciò che non lo è. Con un nome chiaro per tutto, puoi scrivere che rapporto c’è tra le parti prima di averne trovata anche una sola.",
+   "takeaway": "Metti un’etichetta agli avanzi nel congelatore stasera, così nessun contenitore resterà un mistero.",
+   "sourceQuote": "Così in qualsiasi problema era in grado di usare un certo numero di quantità incognite.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XII (La matematica del Rinascimento), p. 191 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "François Viète, che Ball chiama Vieta, era un avvocato francese che faceva matematica nel tempo libero. Per Ball il suo libro In Artem è memorabile per due miglioramenti nel modo di scrivere l’algebra. Questo è il primo. Il secondo riguardava il modo di indicare i quadrati e i cubi.\n\nIl vantaggio si vede subito. Con un solo segno per «l’incognita», un problema sull’età di due persone diventa presto confuso. Con A ed E, ciascuna ha un nome e lo conserva. Le lettere per le quantità note contano altrettanto, perché un problema scritto con B e C copre tutti i casi in un colpo solo.\n\nBall è attento ai meriti. Probabilmente Viète prese entrambe le idee da altri, dice, e Giordano Nemorario e Stifel avevano usato più incognite prima di lui. L’abitudine di usare x, y e z per le incognite viene da Cartesio, nel 1637. Come molte notazioni utili, anche questa è stata costruita da varie persone nel corso di molto tempo.",
+   "bridgePrompt": "Come posso districare un problema con più incognite insieme?",
+   "question": "Che cosa poteva fare Viète usando le vocali per le quantità incognite?",
+   "options": [
+    "Lavorare con varie quantità incognite nello stesso problema",
+    "Vedere a colpo d’occhio quale incognita fosse la più grande",
+    "Risolvere problemi senza conoscere prima nessuna quantità"
+   ]
+  },
+  "history-of-mathematics-ball-017": {
+   "headline": "Una curva diventa una questione algebrica",
+   "insight": "Trasforma una curva in un’equazione, e potrai studiarne la forma senza guardarla. Tutto ciò che riguarda la curva è racchiuso in quella sola riga, e l’algebra può tirarlo fuori. Cartesio diede ai matematici una seconda lingua per la geometria, così una domanda difficile in una può essere facile nell’altra.",
+   "takeaway": "Spiega a un amico come arrivare da te in due modi, con una mappa disegnata e solo a parole.",
+   "sourceQuote": "L’equazione così ottenuta contiene implicitamente ogni proprietà della curva, e qualsiasi proprietà particolare può esserne dedotta con l’algebra ordinaria, senza preoccuparsi della geometria della figura.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XV (La storia della matematica da Cartesio a Huygens), p. 225 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball sta descrivendo l’invenzione della geometria analitica. A ogni punto di un piano si assegnano due numeri, le sue distanze da due rette. Una curva diventa allora una regola che lega quei due numeri. Per un cerchio con il centro nel punto in cui le due rette si incrociano, la regola è che la somma dei quadrati dei due numeri è sempre la stessa.\n\nDa lì in poi ci pensa l’algebra. Cartesio fece notare che i punti in cui due curve si incrociano si possono trovare risolvendo insieme le loro equazioni. Il vecchio metodo greco richiedeva spesso un’idea nuova per ogni figura. Fermat era arrivato a un metodo molto simile più o meno nello stesso periodo, come ricorda anche Ball.\n\nBall dice che l’equazione racchiude «ogni proprietà» della curva e che l’algebra ordinaria può farne emergere una qualsiasi. In linea di principio è quasi giusto, ma alcune proprietà sono molto difficili da estrarre, e altre richiedono il calcolo infinitesimale. Un disegno aiuta ancora a capire quale domanda valga la pena porsi.",
+   "bridgePrompt": "Quale mio problema potrebbe sembrare più facile visto da un’altra angolazione?",
+   "question": "Che cosa dice Ball dell’equazione di una curva?",
+   "options": [
+    "Descrive la curva a grandi linee, e il disegno dà i dettagli",
+    "Racchiude ogni proprietà della curva, e l’algebra può ricavarle",
+    "Racchiude la proprietà principale, e il resto lo dà la geometria"
+   ]
+  },
+  "history-of-mathematics-ball-018": {
+   "headline": "Pascal anticipò il calcolo integrale",
+   "insight": "Taglia una figura in innumerevoli strisce sottili, somma le strisce e avrai la sua area. Pascal usò questo metodo, detto degli indivisibili, per risolvere problemi difficili su una curva. Le sue soluzioni somigliano molto a quelle del calcolo integrale, che non era ancora stato inventato. I metodi nuovi hanno spesso precursori di questo tipo.",
+   "takeaway": "Stima quanti fagioli ci sono in un barattolo contandone uno strato e poi contando gli strati.",
+   "sourceQuote": "Le soluzioni di Pascal furono ottenute con il metodo degli indivisibili, e sono simili a quelle che un matematico moderno darebbe con l’aiuto del calcolo integrale.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XV (La storia della matematica da Cartesio a Huygens), p. 237 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "La curva era la cicloide, il percorso tracciato da un punto sul bordo di una ruota che rotola. I matematici dell’epoca ne erano affascinati. Nel 1658 Pascal risolse una serie di questioni sulle sue aree, i suoi volumi e i suoi centri di massa, e le lanciò come sfida. Ball riferisce che Wallis le risolse tutte, tranne quelle dell’ultimo tipo.\n\nIl metodo tratta una figura come se fosse fatta di fette sottilissime. Sommandole, Pascal ottenne risultati che oggi scriveremmo come integrali del seno. Ball cita D’Alembert, che vide in questo lavoro un anello di congiunzione tra Archimede e Newton.\n\nSimile non vuol dire uguale. Pascal non aveva regole generali valide per ogni curva, e nessuno sapeva ancora dire con esattezza che cosa fosse un «indivisibile». Newton e Leibniz fornirono le regole generali nel giro di una generazione. Per una spiegazione solida del perché funzionino si dovette aspettare l’Ottocento.",
+   "bridgePrompt": "Quale grosso lavoro potrei affrontare tagliandolo a fette sottili?",
+   "question": "Che cosa dice Ball delle soluzioni di Pascal?",
+   "options": [
+    "Davano risultati che il calcolo successivo dimostrò errati",
+    "Usavano il calcolo integrale prima che qualcuno gli desse un nome",
+    "Somigliano a ciò che oggi ci darebbe il calcolo integrale"
+   ]
+  },
+  "history-of-mathematics-ball-019": {
+   "headline": "I risultati di Newton aspettavano nei taccuini",
+   "insight": "Newton aveva capito come si muove un pianeta sotto l’effetto della gravità, e non lo disse a nessuno. Non amava le liti, così lasciò i risultati nei suoi taccuini. Cinque anni dopo qualcuno gli fece la domanda giusta, e il lavoro venne alla luce. Una scoperta che resta in un cassetto non può aiutare nessun altro.",
+   "takeaway": "Chiedi a un amico riservato di qualcosa che ha fatto o scritto e non ha mai mostrato a nessuno.",
+   "sourceQuote": "Fedele alla sua regola di non pubblicare nulla che potesse trascinarlo in una controversia scientifica, tenne questi risultati chiusi nei suoi taccuini, e fu solo una domanda precisa rivoltagli cinque anni dopo a portare alla loro pubblicazione.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XVI (La vita e le opere di Newton), p. 272 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball sta descrivendo il lavoro di Newton del 1679. Newton aveva mostrato che un corpo attirato verso un punto fisso spazza aree uguali in tempi uguali. Aveva mostrato anche che un’orbita ellittica implica un’attrazione che si indebolisce con il quadrato della distanza. Sono risultati centrali nella scienza del moto.\n\nLa domanda arrivò nel 1684 dall’astronomo Edmond Halley, che chiese quale traiettoria avrebbe seguito un pianeta sotto un’attrazione simile. Newton rispose che l’aveva già calcolata. Halley lo spinse a metterla per iscritto, e il risultato furono i Principia del 1687, uno dei libri più importanti della scienza.\n\nDispute precedenti, soprattutto sul suo lavoro intorno alla luce, avevano reso Newton diffidente. Ball parla di questo silenzio come di una sua regola. Ebbe un prezzo, perché la tardiva pubblicazione del calcolo infinitesimale portò a una lotta lunga e aspra con Leibniz. Gli storici discutono ancora su quanto fosse completo il lavoro del 1679.",
+   "bridgePrompt": "Che cosa ho finito e ho paura di mostrare a qualcuno?",
+   "question": "Perché i risultati di Newton rimasero nei suoi taccuini?",
+   "options": [
+    "Vi aveva trovato errori che richiesero anni per essere corretti",
+    "Pensava che nessun altro sarebbe stato in grado di seguirli",
+    "Voleva evitare di essere trascinato in una disputa scientifica"
+   ]
+  },
+  "history-of-mathematics-ball-020": {
+   "headline": "I manoscritti non chiudono ogni disputa di priorità",
+   "insight": "Avere una copia degli appunti di qualcuno non prova che la tua idea venga da lì. Leibniz aveva ricopiato dei passi da un manoscritto di Newton. Li usò, o aveva già trovato il calcolo infinitesimale da solo? Ball ammette che nessuna prova diretta può rispondere, e lascia la questione aperta.",
+   "takeaway": "Concedi a qualcuno il beneficio del dubbio, una volta questa settimana, quando i fatti si possono leggere in entrambi i modi.",
+   "sourceQuote": "Se Leibniz non abbia fatto alcun uso del manoscritto da cui aveva ricopiato degli estratti, o se avesse già inventato il calcolo in precedenza, sono questioni sulle quali, a questa distanza di tempo, non è disponibile alcuna prova diretta.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XVII (Leibniz e i matematici della prima metà del Settecento), p. 295 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "La lite su chi avesse inventato il calcolo infinitesimale fu una delle più brutte della scienza. Newton ebbe le idee per primo ma pubblicò tardi. Leibniz pubblicò per primo, nel 1684. I sostenitori di Newton accusarono Leibniz di furto, e lui morì con la questione ancora irrisolta. Ball passa in rassegna lettere, date e copie.\n\nIl pezzo chiave è una serie di estratti di pugno di Leibniz, trovati molto tempo dopo la sua morte. Provano che a un certo punto vide il manoscritto. Non dicono quando, né che cosa ne ricavò. Lo stesso Ball propende per il sospetto di Newton, e dice che il ritrovamento tende a sostenerlo. Eppure segna il confine tra un sospetto e una prova.\n\nLe ricerche successive sono andate oltre ciò che Ball poteva fare nel 1908. I taccuini dello stesso Leibniz permettono agli studiosi di seguirne i passi, e la maggior parte degli storici oggi concorda che i due arrivarono al calcolo in modo indipendente. La frase di Ball resta un resoconto onesto di ciò che le prove del suo tempo potevano e non potevano mostrare.",
+   "bridgePrompt": "Come giudico qualcuno quando le prove puntano in due direzioni?",
+   "question": "Che cosa dice Ball su come Leibniz arrivò al calcolo infinitesimale?",
+   "options": [
+    "Nessuna prova diretta mostra se usò il manoscritto di Newton",
+    "I passi ricopiati provano che lo prese dal lavoro di Newton",
+    "Le date delle sue lettere provano che lo aveva prima di Newton"
+   ]
+  },
+  "history-of-mathematics-ball-021": {
+   "headline": "Eulero mise anche ordine nel sapere",
+   "insight": "C’è chi scopre cose nuove e chi mette in ordine quelle note. Eulero fece entrambe le cose. Creò molta matematica nuova, e in più rivide quasi tutto ciò che si sapeva già, colmando lacune, aggiungendo dimostrazioni e facendo combaciare ogni parte. Ball ritiene molto importante questo secondo lavoro.",
+   "takeaway": "Riordina un cassetto in disordine questa settimana, in modo che chiunque in casa trovi quello che gli serve.",
+   "sourceQuote": "Credo che possiamo riassumere l’opera di Eulero dicendo che creò buona parte dell’analisi e rivide quasi tutti i rami della matematica pura allora conosciuti, completando i particolari, aggiungendo dimostrazioni e disponendo il tutto in una forma coerente.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XVIII (Lagrange, Laplace e i loro contemporanei), p. 324 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Leonhard Euler, da noi Eulero, nacque a Basilea nel 1707 e lavorò a San Pietroburgo e a Berlino. Ball racconta che nel 1735 perse la vista da un occhio e più tardi diventò cieco. Continuò a lavorare dettando. Quando nel 1771 un incendio gli bruciò la casa e molte carte, riscrisse e migliorò la maggior parte dei suoi lavori precedenti.\n\nQuesta frase è il riassunto che Ball fa dell’intera carriera. Una materia può essere ricca di buoni risultati ed essere comunque difficile da imparare, perché mancano le dimostrazioni o ognuno usa simboli diversi. I manuali di Eulero diedero agli studenti successivi una strada chiara. Molta della notazione che usiamo ancora, come f(x), viene da lui.\n\nIl «quasi tutti i rami» di Ball è l’elogio di uno storico, non una misura. Alcune dimostrazioni di Eulero, soprattutto quelle con somme infinite, oggi non sarebbero accettate, e altri hanno dovuto ripararle. Mettere in ordine una materia non è mai un lavoro del tutto finito, perché le esigenze continuano a crescere.",
+   "bridgePrompt": "Che cosa potrei mettere in ordine che sarebbe utile ad altri?",
+   "question": "Che cosa fece Eulero per la matematica già conosciuta?",
+   "options": [
+    "La lasciò ad altri e dedicò il suo tempo a nuove scoperte",
+    "Completò i dettagli, aggiunse dimostrazioni e riordinò tutto",
+    "Eliminò le parti che a suo parere non valeva più la pena usare"
+   ]
+  },
+  "history-of-mathematics-ball-022": {
+   "headline": "Un solo principio per due rami della meccanica",
+   "insight": "Lagrange prese l’intera scienza del moto e dell’equilibrio, dei solidi e dei fluidi, e la ricavò da un unico principio. È una conquista di tipo diverso dal risolvere un problema in più. Mostra che cose in apparenza senza legami possono rivelarsi, sotto sotto, la stessa cosa.",
+   "takeaway": "Trova una regola semplice che possa risolvere la maggior parte dei piccoli litigi sulle faccende di casa.",
+   "sourceQuote": "In essa egli stabilisce la legge del lavoro virtuale, e da quell’unico principio fondamentale, con l’aiuto del calcolo delle variazioni, deduce l’intera meccanica, sia dei solidi sia dei fluidi.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XVIII (Lagrange, Laplace e i loro contemporanei), p. 335 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Il libro è la Mécanique analytique del 1788. Il principio si chiama lavoro virtuale. Immagina di dare una minuscola spinta a un sistema in equilibrio: le forze che agiscono su di esso, prese insieme, non compiono lavoro. Una leva ferma è il caso più semplice. Lagrange estese questa idea anche ai corpi in movimento.\n\nBall dice che lo scopo era mostrare che l’intera materia è contenuta in un solo principio, e fornire formule generali da cui ricavare qualsiasi risultato particolare. Lagrange era fiero che il suo libro non contenesse figure, solo algebra. Le sue formule permettono agli ingegneri di scegliere le misure più adatte al problema, come l’angolo di un braccio che oscilla.\n\n«L’intera meccanica» significa la meccanica come la si conosceva al tempo di Lagrange. Per i corpi molto veloci e per quelli molto piccoli servirono nuove teorie nel Novecento. Il suo modo di scrivere le leggi ha superato quei cambiamenti sorprendentemente bene, e i fisici lo studiano ancora.",
+   "bridgePrompt": "Quale idea unica lega le cose a cui tengo di più?",
+   "question": "Come costruì Lagrange la sua meccanica?",
+   "options": [
+    "Diede ai solidi un principio di base e ai fluidi un altro",
+    "Raccolse i risultati altrui e li verificò con esperimenti",
+    "La ricavò tutta da un solo principio, per solidi e fluidi"
+   ]
+  },
+  "history-of-mathematics-ball-023": {
+   "headline": "Più luoghi dove imparare la matematica",
+   "insight": "Le grandi menti furono solo una parte della storia della matematica dell’Ottocento. Ci furono anche nuove scuole, nuove riviste e nuovi posti da insegnante. Più persone ebbero un luogo dove imparare, un modo per far conoscere i risultati e la possibilità di viverne, e una disciplina cresce quando si aprono porte così.",
+   "takeaway": "Passa questa settimana dalla biblioteca pubblica e chiedi quali corsi o gruppi gratuiti si riuniscono lì.",
+   "sourceQuote": "Furono istituite numerose Scuole, Riviste e Cattedre, e i mezzi per lo studio della matematica furono grandemente ampliati.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XIX (La matematica dell’Ottocento), p. 365 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball apre il capitolo sull’Ottocento con i grandi cambiamenti nella disciplina stessa: nuovi tipi di geometria, una nuova teoria delle funzioni e un esame severo dei fondamenti. Poi aggiunge questa frase semplice su scuole, riviste e posti. Pensava che tutto questo insieme potesse segnare l’inizio di una nuova epoca.\n\nCiascuna delle tre cose ha un compito diverso. Le scuole formano i principianti. Le riviste permettono a qualcuno a Berlino di leggere il risultato ottenuto il mese prima a Parigi. Un posto pagato dà a una persona anni per pensare. L’École Polytechnique di Parigi, fondata negli anni Novanta del Settecento, e la rivista di Crelle a Berlino, nata nel 1826, sono esempi ben noti.\n\nPiù luoghi non voleva dire luoghi per tutti. Per gran parte del secolo le donne rimasero escluse dalla maggior parte delle università, e Sof’ja Kovalevskaja dovette prendere lezioni private a Berlino perché non poteva frequentare i corsi. La frase di Ball riguarda quanto si era aggiunto, e non dice chi rimase fuori.",
+   "bridgePrompt": "Chi o che cosa mi ha permesso di imparare ciò che amo?",
+   "question": "Quale cambiamento nota Ball nella matematica dell’Ottocento?",
+   "options": [
+    "Ci furono molti più luoghi e modi per studiare la materia",
+    "Crebbero scuole e riviste, ma calarono i posti da insegnante",
+    "Lo studio uscì dalle scuole e passò alle società private"
+   ]
+  },
+  "history-of-mathematics-ball-024": {
+   "headline": "Le serie infinite esigono criteri rigorosi",
+   "insight": "Puoi sommare numeri all’infinito e arrivare comunque a un totale preciso, ma solo a volte. Un mezzo più un quarto più un ottavo, e così via, si avvicina sempre più a uno. Altre somme senza fine crescono senza limite. Gauss introdusse criteri rigorosi per distinguerle, dove i matematici precedenti si erano spesso affidati alla fortuna.",
+   "takeaway": "Mangia metà di un biscotto, poi metà di quello che resta, e vedi fin dove riesci ad andare avanti.",
+   "sourceQuote": "La sua introduzione di criteri rigorosi per la convergenza delle serie infinite è degna di attenzione.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XIX (La matematica dell’Ottocento), p. 372 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball ne parla nella sua rassegna su Carl Friedrich Gauss, uno dei più grandi matematici di tutti i tempi. L’elenco dei suoi risultati è lungo, e Ball si ferma a dire che i criteri sono «degni di attenzione». Una somma infinita si dice convergente quando il totale parziale si assesta su un valore fisso.\n\nChe i termini diventino sempre più piccoli non basta. Prendi un mezzo, più un terzo, più un quarto, e così via. Ogni pezzo è più piccolo del precedente, eppure il totale supera qualsiasi numero tu possa nominare, anche se molto lentamente. Sommare i primi mille termini non te lo farebbe mai capire. Un criterio guarda l’intero andamento.\n\nNel Settecento perfino Eulero aveva usato le somme infinite con una certa libertà, e per lo più con buoni risultati. Altri matematici, come Cauchy e Abel, lavorarono a criteri rigorosi negli stessi anni di Gauss. La nuova cura rese i risultati più affidabili, e cambiò ciò che si era disposti ad accettare come dimostrazione.",
+   "bridgePrompt": "Come capisco quando tante piccole quantità formano qualcosa di grande?",
+   "question": "Che cosa introdusse Gauss per le serie infinite?",
+   "options": [
+    "Modi rapidi per sommare le prime centinaia di termini",
+    "Criteri rigorosi per stabilire se una serie converge davvero",
+    "La prova che ogni serie con termini decrescenti converge"
+   ]
+  },
+  "history-of-mathematics-ball-025": {
+   "headline": "Nuovi assiomi possono generare nuove geometrie",
+   "insight": "La geometria poggia su poche regole di partenza, e quelle regole si possono cambiare. Sostituiscine una e ne nascerà una geometria diversa, solida quanto la vecchia, purché non si contraddica mai. Quella di Euclide si rivela una possibilità tra tante.",
+   "takeaway": "Fai una partita a un gioco da tavolo che conosci cambiando una regola, e guarda come si trasforma tutto il gioco.",
+   "sourceQuote": "Se questi vengono variati, o si assumono altri assiomi, otteniamo una diversa serie di proposizioni, e ogni insieme coerente di tali proposizioni costituisce un sistema di geometria.",
+   "sourceCitation": "Breve compendio di storia delle matematiche, capitolo XIX (La matematica dell’Ottocento), p. 399 (4ª edizione, 1908; Project Gutenberg #31246)",
+   "deepDive": "Ball ne dà solo un rapido schizzo, perché considera l’argomento molto tecnico. Il sistema di Euclide poggia su un certo numero di assunzioni di base. Alcune le dichiarò, altre le usò senza accorgersene. Quella famosa riguarda le rette parallele. In una comune forma moderna dice che per un punto esterno a una retta si può tracciare una sola parallela.\n\nPer duemila anni si cercò di dimostrare quella regola a partire dalle altre. Nell’Ottocento Bolyai e Lobačevskij, e Gauss in privato, capirono che la si poteva sostituire. Su un mappamondo puoi vedere all’opera un cambiamento del genere: un triangolo disegnato lì ha angoli che, sommati, superano due angoli retti.\n\nQuale geometria sia logicamente possibile è una domanda, e quale si adatti allo spazio in cui viviamo è un’altra. La frase di Ball riguarda la prima. Pochi anni dopo questa edizione, la teoria della gravità di Einstein fece uso di una geometria curva, così anche la seconda domanda si rivelò importante.",
+   "bridgePrompt": "Quale mia regola di base potrebbe essere diversa senza che crolli tutto?",
+   "question": "Che cosa succede se si cambiano le regole di partenza di Euclide?",
+   "options": [
+    "Ne segue la stessa geometria, ma con dimostrazioni più lunghe",
+    "Ne segue una geometria diversa, valida se è coerente",
+    "Non ne segue una vera geometria, perché le regole sono certe"
+   ]
+  }
+ }
+}

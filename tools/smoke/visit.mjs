@@ -70,6 +70,8 @@ try {
   await shows('the form for a classic idea', 'Prepare it with your AI');
   await page.goto(`${home}#desk`);
   await shows('the front desk', 'News in the window');
+  await page.goto(`${home}?lang=it#desk`);
+  await shows('the front desk in Italian', 'Notizie alla finestra');
 } finally {
   await browser.close();
   server.close();

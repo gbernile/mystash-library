@@ -1,4 +1,6 @@
 import type { Card } from '../content/types';
+import { languageName } from '../guide/question.ts';
+import { language, phrase, t } from '../i18n/index.ts';
 
 /** A classic idea, with everything the museum's own cards have. Years are typed as text: an ancient author may have died "about 135". */
 export type Classic = {
@@ -63,65 +65,73 @@ const isLink = (text: string) => /^https:\/\/[^\s/]+\.[^\s/]+/i.test(text.trim()
 /** What is still missing or can't be accepted, in words for the visitor. */
 export function missing(idea: Classic, agreed: boolean): string | null {
   const has = (field: keyof Classic, least = 1) => idea[field].trim().length >= least;
-  if (!has('author') || !has('work')) return 'Say who wrote it, and in which book.';
-  if (!has('died')) return 'When did the author die? A rough year will do.';
-  if (!newest(idea.died) || newest(idea.died) > LAST_DEATH) return `The museum hangs only authors who died before ${LAST_DEATH + 1}. Their words belong to everyone.`;
-  if (!has('edition') || !has('year')) return 'Which edition is the quotation from, and when was it published?';
-  if (!newest(idea.year) || newest(idea.year) > LAST_EDITION) return `That edition may still be under copyright. Look for one published before ${LAST_EDITION + 1}.`;
-  if (!has('headline')) return 'Give the idea a headline.';
-  if (!has('insight', 60)) return 'Explain the idea a little more. Two or three sentences are enough.';
-  if (!has('quote', 20)) return 'Add the author’s own words, exactly as the book has them.';
-  if (!has('place')) return 'Say where in the book the quotation stands, such as the chapter.';
-  if (!isLink(idea.link)) return 'Add a link to a page where the quotation can be read. It starts with https://';
-  if (!has('today', 60)) return 'Say why it matters today, in a few sentences.';
-  if (!has('takeaway')) return 'Add something a reader could try.';
-  if (!has('question') || !has('right') || !has('wrong1') || !has('wrong2')) return 'The question needs one right answer and two wrong ones.';
-  if (!has('room')) return 'Choose the room it belongs in.';
-  if (!has('name')) return 'Which name should go on the plaque? A first name or a pen name is fine.';
-  if (!agreed) return 'Please tick the box above, so that the museum may hang it.';
+  if (!has('author') || !has('work')) return t('Say who wrote it, and in which book.');
+  if (!has('died')) return t('When did the author die? A rough year will do.');
+  if (!newest(idea.died) || newest(idea.died) > LAST_DEATH) return t('The museum hangs only authors who died before {year}. Their words belong to everyone.', { year: LAST_DEATH + 1 });
+  if (!has('edition') || !has('year')) return t('Which edition is the quotation from, and when was it published?');
+  if (!newest(idea.year) || newest(idea.year) > LAST_EDITION) return t('That edition may still be under copyright. Look for one published before {year}.', { year: LAST_EDITION + 1 });
+  if (!has('headline')) return t('Give the idea a headline.');
+  if (!has('insight', 60)) return t('Explain the idea a little more. Two or three sentences are enough.');
+  if (!has('quote', 20)) return t('Add the author’s own words, exactly as the book has them.');
+  if (!has('place')) return t('Say where in the book the quotation stands, such as the chapter.');
+  if (!isLink(idea.link)) return t('Add a link to a page where the quotation can be read. It starts with https://');
+  if (!has('today', 60)) return t('Say why it matters today, in a few sentences.');
+  if (!has('takeaway')) return t('Add something a reader could try.');
+  if (!has('question') || !has('right') || !has('wrong1') || !has('wrong2')) return t('The question needs one right answer and two wrong ones.');
+  if (!has('room')) return t('Choose the room it belongs in.');
+  if (!has('name')) return t('Which name should go on the plaque? A first name or a pen name is fine.');
+  if (!agreed) return t('Please tick the box above, so that the museum may hang it.');
   return null;
 }
 
 export function missingOffer(offer: Offer, agreed: boolean): string | null {
-  if (!offer.card) return 'Choose an idea first.';
-  if (!isLink(offer.link)) return 'Paste the story’s link. It starts with https://';
-  if (offer.why.trim().length < 20) return 'Say in a sentence how the story and the idea meet.';
-  if (!offer.name.trim()) return 'Which name should stand beside it? A first name or a pen name is fine.';
-  if (!agreed) return 'Please tick the box above, so that the museum may show it.';
+  if (!offer.card) return t('Choose an idea first.');
+  if (!isLink(offer.link)) return t('Paste the story’s link. It starts with https://');
+  if (offer.why.trim().length < 20) return t('Say in a sentence how the story and the idea meet.');
+  if (!offer.name.trim()) return t('Which name should stand beside it? A first name or a pen name is fine.');
+  if (!agreed) return t('Please tick the box above, so that the museum may show it.');
   return null;
 }
 
-/** How the visitor's AI marks each part of its answer, and what belongs there. */
+/**
+ * How the visitor's AI marks each part of its answer, and what belongs there. The marks are English in every language,
+ * so that readAnswer() can count on them; only what belongs there is translated.
+ */
 const PARTS: [keyof Classic, string, string][] = [
-  ['headline', 'HEADLINE', 'the idea as one short, plain sentence of at most 10 words'],
-  ['insight', 'IDEA', 'what the author means, in 2 to 4 plain sentences of your own'],
-  ['author', 'AUTHOR', 'full name'],
-  ['died', 'AUTHOR DIED', 'year'],
-  ['work', 'BOOK', 'title'],
-  ['edition', 'EDITION', 'translator with year of death if there is one, and publisher'],
-  ['year', 'PUBLISHED', 'year of this edition'],
-  ['quote', 'QUOTATION', 'the author’s exact words, 15 to 90 of them'],
-  ['place', 'WHERE', 'chapter or section'],
-  ['link', 'LINK', 'the page where you read the quotation'],
-  ['today', 'WHY IT MATTERS TODAY', 'two short paragraphs'],
-  ['takeaway', 'SOMETHING TO TRY', 'one small thing to do today'],
-  ['question', 'QUESTION', 'one question that checks whether the idea was understood'],
-  ['right', 'RIGHT ANSWER', 'one sentence'],
-  ['wrong1', 'WRONG ANSWER 1', 'believable, and as long as the right one'],
-  ['wrong2', 'WRONG ANSWER 2', 'the same'],
-  ['room', 'ROOM', `one of ${ROOM_NAMES.join(', ')}`],
+  ['headline', 'HEADLINE', phrase('the idea as one short, plain sentence of at most 10 words')],
+  ['insight', 'IDEA', phrase('what the author means, in 2 to 4 plain sentences of your own')],
+  ['author', 'AUTHOR', phrase('full name')],
+  ['died', 'AUTHOR DIED', phrase('year')],
+  ['work', 'BOOK', phrase('title')],
+  ['edition', 'EDITION', phrase('translator with year of death if there is one, and publisher')],
+  ['year', 'PUBLISHED', phrase('year of this edition')],
+  ['quote', 'QUOTATION', phrase('the author’s exact words, 15 to 90 of them')],
+  ['place', 'WHERE', phrase('chapter or section')],
+  ['link', 'LINK', phrase('the page where you read the quotation')],
+  ['today', 'WHY IT MATTERS TODAY', phrase('two short paragraphs')],
+  ['takeaway', 'SOMETHING TO TRY', phrase('one small thing to do today')],
+  ['question', 'QUESTION', phrase('one question that checks whether the idea was understood')],
+  ['right', 'RIGHT ANSWER', phrase('one sentence')],
+  ['wrong1', 'WRONG ANSWER 1', phrase('believable, and as long as the right one')],
+  ['wrong2', 'WRONG ANSWER 2', phrase('the same')],
+  ['room', 'ROOM', phrase('one of {rooms}')],
 ];
 
 /** Asks the visitor's own AI to prepare the whole card. */
 export function classicMessage(wish: string, plugin: boolean, webUrl?: string): string {
   return [
-    `Help me bring a classic idea to the Museum of Human Ideas${webUrl ? ` (${webUrl})` : ''}. What I have in mind: ${wish.trim()}`,
-    `The rules: the author, and the translator if there is one, died before ${LAST_DEATH + 1}, and the edition was published before ${LAST_EDITION + 1}. Find the book on the web, best at Project Gutenberg, Standard Ebooks, Wikisource or the Internet Archive, and copy the quotation from that page word for word, never from memory. If you can’t open the page, or the rules rule it out, tell me and stop.`,
+    `${t('Help me bring a classic idea to the Museum of Human Ideas{address}. What I have in mind:', { address: webUrl ? ` (${webUrl})` : '' })} ${wish.trim()}`,
+    t(
+      'The rules: the author, and the translator if there is one, died before {death}, and the edition was published before {edition}. Find the book on the web, best at Project Gutenberg, Standard Ebooks, Wikisource or the Internet Archive, and copy the quotation from that page word for word, never from memory. If you can’t open the page, or the rules rule it out, tell me and stop.',
+      { death: LAST_DEATH + 1, edition: LAST_EDITION + 1 },
+    ),
     plugin
-      ? 'Before you write, search the museum, which I’ve added to you as a plugin or connector. If it already has this idea from this author, show me that one and suggest another idea instead.'
+      ? t('Before you write, search the museum, which I’ve added to you as a plugin or connector. If it already has this idea from this author, show me that one and suggest another idea instead.')
       : '',
-    'Write in plain American English for a curious reader, fair to all sides. Then answer with exactly these lines, and nothing else:',
-    PARTS.map(([, label, what]) => `${label}: (${what})`).join('\n'),
+    t('Write in plain {language} for a curious reader, fair to all sides. Then answer with exactly these lines, and nothing else:', { language: language() === 'en' ? 'American English' : languageName() }),
+    PARTS.map(([, label, what]) => `${label}: (${t(what, { rooms: ROOM_NAMES.join(', ') })})`).join('\n'),
+    language() !== 'en' &&
+      t('Keep the words in capitals and the name of the room in English, exactly as they stand above. Leave the quotation in the language of the page you copied it from. Write everything else in {language}.', { language: languageName() }),
   ]
     .filter(Boolean)
     .join('\n\n');
@@ -144,7 +154,7 @@ export function readAnswer(text: string): Partial<Classic> {
     if (key === 'quote') words = words.replace(/^["“”]+|["“”]+$/g, '');
     // An app may write a link as [name](address)
     if (key === 'link') words = /https:\/\/[^\s)\]>]+/.exec(words)?.[0] ?? words;
-    if (key === 'room') words = ROOM_NAMES.find((room) => words.toLowerCase().includes(room.toLowerCase())) ?? '';
+    if (key === 'room') words = ROOM_NAMES.find((room) => [room, t(room)].some((name) => words.toLowerCase().includes(name.toLowerCase()))) ?? '';
     found[key] = words.slice(0, LONGEST[key]);
   }
   return found;
@@ -159,9 +169,12 @@ const runs = (text: string) => {
 export function samePassage(quote: string, cards: Card[]): Card | undefined {
   const mine = runs(quote);
   return cards.find((card) => {
-    const theirs = runs(card.sourceQuote);
-    const shared = [...mine].filter((run) => theirs.has(run)).length;
-    return shared > 0 && shared >= 0.4 * Math.min(mine.size, theirs.size);
+    // A visitor may bring the passage in English or in their own language
+    return [card.sourceQuote, card.original ?? ''].some((words) => {
+      const theirs = runs(words);
+      const shared = [...mine].filter((run) => theirs.has(run)).length;
+      return shared > 0 && shared >= 0.4 * Math.min(mine.size, theirs.size);
+    });
   });
 }
 

@@ -1,11 +1,12 @@
 import { useState } from 'react';
-import { Linking, Pressable, StyleSheet, TextInput, View } from 'react-native';
+import { Linking, Pressable, TextInput, View } from 'react-native';
 
 import { canShare, copy, share } from '../guide/handOver';
 import { AI_APPS, linkInto, type AiApp } from '../guide/question';
 import { tick } from '../haptics';
+import { t } from '../i18n';
 import { useProgress } from '../progress/ProgressProvider';
-import { colors, fonts } from '../theme';
+import { colors, fonts, sheet } from '../theme';
 import { Body, Go, Small } from './ui';
 
 /** What the reader's AI can see: only what the museum hands over, or everything, through the plugin. The app can't tell, so the reader says. */
@@ -13,8 +14,8 @@ export function PluginChoice({ handed }: { handed: string }) {
   const { settings, toggleSetting } = useProgress();
   const { plugin } = settings;
   return (
-    <View accessibilityRole="radiogroup" accessibilityLabel="What your AI can see" style={styles.choice}>
-      {([[false, handed, 'Any AI app'], [true, 'The whole museum', 'AI with our plugin']] as const).map(([added, name, who]) => (
+    <View accessibilityRole="radiogroup" accessibilityLabel={t('What your AI can see')} style={styles.choice}>
+      {([[false, handed, t('Any AI app')], [true, t('The whole museum'), t('AI with our plugin')]] as const).map(([added, name, who]) => (
         <Pressable
           key={name}
           accessibilityRole="radio"
@@ -50,19 +51,26 @@ export function Ways({ message, missing }: { message: string; missing?: string }
     // Copied as well, in case the app opens empty
     const safe = await copied();
     const { url, filled } = linkInto(app, message);
-    say(filled ? `Opening ${app.name} with your question.${safe ? ' If it comes up empty, paste: the question is copied too.' : ''}` : safe ? `Copied. Paste it into ${app.name}.` : `It couldn’t be copied here. Select the text and copy it into ${app.name}.`);
-    await Linking.openURL(url).catch(() => say(`${app.name} didn’t open.${safe ? ' Your question is copied, so you can paste it there.' : ''}`));
+    const to = { app: app.name };
+    say(
+      filled
+        ? [t('Opening {app} with your question.', to), safe && t('If it comes up empty, paste: the question is copied too.')].filter(Boolean).join(' ')
+        : safe
+          ? t('Copied. Paste it into {app}.', to)
+          : t('It couldn’t be copied here. Select the text and copy it into {app}.', to),
+    );
+    await Linking.openURL(url).catch(() => say([t('{app} didn’t open.', to), safe && t('Your question is copied, so you can paste it there.')].filter(Boolean).join(' ')));
   };
   const faint = missing ? styles.faint : undefined;
   return (
     <View>
-      <Go label="Copy for my AI app" onPress={given(async () => say((await copied()) ? 'Copied. Paste it into your AI app.' : 'It couldn’t be copied here.'))} style={faint} />
+      <Go label={t('Copy for my AI app')} onPress={given(async () => say((await copied()) ? t('Copied. Paste it into your AI app.') : t('It couldn’t be copied here.')))} style={faint} />
       <View style={styles.apps}>
-        <Small>Or open it in</Small>
+        <Small>{t('Or open it in')}</Small>
         {AI_APPS.map((app) => (
           <Go key={app.name} quiet label={app.name} onPress={given(() => open(app))} style={faint} />
         ))}
-        {canShare && <Go quiet label="Another app" onPress={given(() => share(message).catch(() => say('The share menu didn’t open. Copy the question instead.')))} style={faint} />}
+        {canShare && <Go quiet label={t('Another app')} onPress={given(() => share(message).catch(() => say(t('The share menu didn’t open. Copy the question instead.'))))} style={faint} />}
       </View>
       {note?.about === message && <Small style={{ color: colors.amber }}>{note.text}</Small>}
     </View>
@@ -83,7 +91,7 @@ export function HandOver({ openers, filled, messageFor }: { openers: string[]; f
     setOffered(openers);
     const gone = offered.includes(question) && !openers.includes(question);
     if (!question || gone) setQuestion(first);
-    setNote(gone && !first ? 'That question was for the other choice. Pick a new one.' : null);
+    setNote(gone && !first ? t('That question was for the other choice. Pick a new one.') : null);
   }
 
   const change = (text: string) => {
@@ -102,8 +110,8 @@ export function HandOver({ openers, filled, messageFor }: { openers: string[]; f
           </Pressable>
         ))}
       <TextInput
-        accessibilityLabel="Your question"
-        placeholder="Or ask your own question"
+        accessibilityLabel={t('Your question')}
+        placeholder={t('Or ask your own question')}
         placeholderTextColor="#9A8D7D"
         value={question}
         onChangeText={change}
@@ -111,13 +119,13 @@ export function HandOver({ openers, filled, messageFor }: { openers: string[]; f
         maxLength={500}
         style={styles.input}
       />
-      <Ways message={messageFor(question)} missing={question.trim() ? undefined : openers.length > 1 ? 'Pick a question or write your own first.' : 'Write a question first.'} />
+      <Ways message={messageFor(question)} missing={question.trim() ? undefined : openers.length > 1 ? t('Pick a question or write your own first.') : t('Write a question first.')} />
       {note && <Small style={{ color: colors.amber }}>{note}</Small>}
     </>
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   choice: { flexDirection: 'row', gap: 16 },
   side: { flex: 1, minHeight: 56, paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: colors.line },
   chosen: { borderBottomColor: colors.amber },
@@ -125,4 +133,4 @@ const styles = StyleSheet.create({
   input: { minHeight: 48, paddingVertical: 12, fontFamily: fonts.text, fontSize: 16.5, lineHeight: 24, color: colors.ivory, borderBottomWidth: 1, borderBottomColor: colors.line },
   apps: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 20 },
   faint: { color: '#9A8D7D' },
-});
+}));

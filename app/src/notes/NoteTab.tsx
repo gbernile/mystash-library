@@ -9,9 +9,10 @@ import { useScrollArrows } from '../components/ScrollArrows';
 import { useLibrary } from '../content/LibraryProvider';
 import { copy } from '../guide/handOver';
 import { tick } from '../haptics';
+import { t } from '../i18n';
 import { hashFor } from '../navigation/hash';
 import { navigationRef } from '../navigation/routes';
-import { colors, fonts, useStage } from '../theme';
+import { colors, fonts, sheet, useStage } from '../theme';
 import { deviceName, notesUrl } from './device';
 import { canDictate, useDictation } from './dictation';
 import { asText, deliver, EMPTY, FACES, LONGEST, screenName, type Face, type Outbox } from './outbox';
@@ -106,44 +107,44 @@ export function NoteTab() {
     <>
       <View pointerEvents="box-none" style={styles.edge}>
         <View pointerEvents="box-none" style={{ width, flex: 1 }}>
-          <Pressable accessibilityRole="button" accessibilityLabel="Leave a note about this screen" onPress={open} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.tab, { width: tabWidth }, outside && styles.outside, pressed && { opacity: 0.7 }]}>
+          <Pressable accessibilityRole="button" accessibilityLabel={t('Leave a note about this screen')} onPress={open} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.tab, { width: tabWidth }, outside && styles.outside, pressed && { opacity: 0.7 }]}>
             <Icon name="note" size={outside ? 22 : 18} color={colors.ink} />
             <View style={styles.sideways}>
-              <Text style={styles.tabText}>Note</Text>
+              <Text style={styles.tabText}>{t('Note')}</Text>
             </View>
           </Pressable>
         </View>
       </View>
       <Modal visible={!!here} transparent animationType="slide" onRequestClose={close}>
         <KeyboardAvoidingView behavior={Platform.OS === 'web' ? undefined : 'padding'} style={styles.over}>
-          <Pressable accessibilityLabel="Close the note" onPress={close} style={StyleSheet.absoluteFill} />
+          <Pressable accessibilityLabel={t('Close the note')} onPress={close} style={StyleSheet.absoluteFill} />
           <View style={[styles.sheet, { width, maxHeight: window.height * 0.88 }]}>
             <ScrollView {...watch} keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 24, paddingBottom: insets.bottom + 16, gap: 14 }}>
-              <Text style={styles.small}>For testers · not part of the museum</Text>
+              <Text style={styles.small}>{t('For testers · not part of the museum')}</Text>
               {step === 'writing' ? (
                 <>
                   <Text accessibilityRole="header" style={styles.title}>
-                    What do you think of this screen?
+                    {t('What do you think of this screen?')}
                   </Text>
                   <Text style={styles.small}>{here?.screen}</Text>
-                  <View accessibilityRole="radiogroup" accessibilityLabel="How it feels" style={styles.faces}>
+                  <View accessibilityRole="radiogroup" accessibilityLabel={t('How it feels')} style={styles.faces}>
                     {FACES.map(([key, emoji, label]) => (
                       <Pressable
                         key={key}
                         accessibilityRole="radio"
                         aria-checked={face === key}
-                        accessibilityLabel={label}
+                        accessibilityLabel={t(label)}
                         onPress={() => setFace(face === key ? '' : key)}
                         style={[styles.face, face === key && styles.chosen]}
                       >
                         <Text style={styles.emoji}>{emoji}</Text>
-                        <Text style={styles.faceText}>{label}</Text>
+                        <Text style={styles.faceText}>{t(label)}</Text>
                       </Pressable>
                     ))}
                   </View>
                   <TextInput
-                    accessibilityLabel="Your note"
-                    placeholder="What you liked, what was unclear, what you would change"
+                    accessibilityLabel={t('Your note')}
+                    placeholder={t('What you liked, what was unclear, what you would change')}
                     placeholderTextColor={colors.inkSoft}
                     value={text}
                     onChangeText={(typed) => {
@@ -157,7 +158,7 @@ export function NoteTab() {
                   {canDictate && (
                     <Pressable accessibilityRole="button" onPress={speak} style={[styles.speak, dictation.listening && styles.hearing]}>
                       <Icon name="mic" size={22} color={dictation.listening ? colors.ivory : colors.ink} />
-                      <Text style={[styles.buttonText, dictation.listening && { color: colors.ivory }]}>{dictation.listening ? 'Listening. Tap to stop' : 'Say it instead'}</Text>
+                      <Text style={[styles.buttonText, dictation.listening && { color: colors.ivory }]}>{dictation.listening ? t('Listening. Tap to stop') : t('Say it instead')}</Text>
                     </Pressable>
                   )}
                   {dictation.problem && (
@@ -166,8 +167,8 @@ export function NoteTab() {
                     </Text>
                   )}
                   <TextInput
-                    accessibilityLabel="Your name"
-                    placeholder="Your name, if you like"
+                    accessibilityLabel={t('Your name')}
+                    placeholder={t('Your name, if you like')}
                     placeholderTextColor={colors.inkSoft}
                     value={who}
                     onChangeText={setWho}
@@ -175,32 +176,31 @@ export function NoteTab() {
                     style={styles.input}
                   />
                   <Text style={styles.small}>
-                    Sends your note, the time, this screen, your screen size, the kind of browser or phone, and your name if you give it. Only the museum’s makers read it. It is
-                    deleted when testing ends, or sooner if you ask whoever invited you.
-                    {canDictate && ' If you speak, your browser turns it into text, often with its maker’s online service. We get only the text.'}
+                    {t('Sends your note, the time, this screen, your screen size, the kind of browser or phone, and your name if you give it. Only the museum’s makers read it. It is deleted when testing ends, or sooner if you ask whoever invited you.')}
+                    {canDictate && ` ${t('If you speak, your browser turns it into text, often with its maker’s online service. We get only the text.')}`}
                   </Text>
                   <View style={styles.ways}>
-                    <Button label="Cancel" onPress={close} />
-                    <Button strong label="Send note" onPress={submit} disabled={!ready} />
+                    <Button label={t('Cancel')} onPress={close} />
+                    <Button strong label={t('Send note')} onPress={submit} disabled={!ready} />
                   </View>
                 </>
               ) : (
                 <>
                   <Text accessibilityRole="header" accessibilityLiveRegion="polite" style={styles.title}>
-                    {step === 'sending' ? 'Sending your note…' : step === 'sent' ? 'Thank you. Your note has arrived.' : 'Your note couldn’t be sent from here.'}
+                    {step === 'sending' ? t('Sending your note…') : step === 'sent' ? t('Thank you. Your note has arrived.') : t('Your note couldn’t be sent from here.')}
                   </Text>
                   {step === 'waiting' && (
-                    <Text style={styles.small}>It is saved on this device, and goes out the next time you open the museum with a connection. You can also copy it and send it yourself.</Text>
+                    <Text style={styles.small}>{t('It is saved on this device, and goes out the next time you open the museum with a connection. You can also copy it and send it yourself.')}</Text>
                   )}
                   {copied && <Text style={styles.small}>{copied}</Text>}
                   <View style={styles.ways}>
                     {step === 'waiting' && (
                       <Button
-                        label="Copy it"
-                        onPress={async () => setCopied((await copy(asText(outbox.current)).catch(() => false)) ? 'Copied.' : 'It couldn’t be copied here.')}
+                        label={t('Copy it')}
+                        onPress={async () => setCopied((await copy(asText(outbox.current)).catch(() => false)) ? t('Copied.') : t('It couldn’t be copied here.'))}
                       />
                     )}
-                    <Button strong label="Back to the museum" onPress={close} />
+                    <Button strong label={t('Back to the museum')} onPress={close} />
                   </View>
                 </>
               )}
@@ -229,7 +229,7 @@ function Button({ label, onPress, strong, disabled }: { label: string; onPress: 
 
 const PAPER = '#EFE3CC';
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   edge: { ...StyleSheet.absoluteFill, alignItems: 'center' },
   tab: {
     position: 'absolute',
@@ -274,4 +274,4 @@ const styles = StyleSheet.create({
   ways: { flexDirection: 'row', justifyContent: 'space-between', gap: 12 },
   button: { minHeight: 48, paddingHorizontal: 20, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
   buttonText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.ink },
-});
+}));

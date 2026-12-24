@@ -9,7 +9,8 @@ import { scheduleOnRN } from 'react-native-worklets';
 
 import type { Book } from '../content/types';
 import { tick } from '../haptics';
-import { colors, fonts, useStage } from '../theme';
+import { t } from '../i18n';
+import { colors, fonts, sheet, useStage } from '../theme';
 import { Artwork } from './Artwork';
 import { Frame } from './Frame';
 import { Icon } from './Icon';
@@ -281,7 +282,7 @@ function Arrow({ side, size, onPress }: { side: 'left' | 'right'; size: Size; on
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`Turn ${side}`}
+      accessibilityLabel={side === 'left' ? t('Turn left') : t('Turn right')}
       onPress={onPress}
       style={[styles.arrow, { [side]: 8, top: size.height * EYE_LEVEL - size.depth * 0.145 - 26 }]}
     >
@@ -290,7 +291,7 @@ function Arrow({ side, size, onPress }: { side: 'left' | 'right'; size: Size; on
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   room: { flex: 1, overflow: 'hidden', backgroundColor: '#0b0705', userSelect: 'none' },
   // a hair wider than its wall, so neighbours meet without a gap
   wall: { position: 'absolute', left: -0.4, right: -0.4, top: 0, bottom: 0 },
@@ -317,4 +318,4 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(8,5,4,0.4)',
     zIndex: 2,
   },
-});
+}));
