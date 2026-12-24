@@ -164,3 +164,6 @@ Use the established French forms consistently in titles, citations and body text
 | Étienne de La Boétie / Terence / Lucretius | Étienne de La Boétie / Térence / Lucrèce |
 | Personal Memoirs of Ulysses S. Grant — Ulysses S. Grant | Mémoires personnels d’Ulysses S. Grant — Ulysses S. Grant (editorial titles vary) |
 | nankeen / entail (Grant) | nankin / substitution héréditaire |
+| An Enquiry Concerning Human Understanding — David Hume | Enquête sur l’entendement humain — David Hume |
+| relations of ideas / matters of fact (Hume) | relations d’idées / faits |
+| custom / mitigated skepticism (Hume) | habitude / scepticisme mitigé |
