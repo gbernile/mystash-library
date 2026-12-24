@@ -79,3 +79,9 @@ Use the established French forms consistently in titles, citations and body text
 | spermaceti (Faraday) | spermaceti |
 | carbonic acid (Faraday, historic usage for CO₂) | acide carbonique (historical term; modern dioxyde de carbone) |
 | density (Faraday) | masse volumique |
+| Lacedaemon / Lacedaemonians | Lacédémone / Lacédémoniens |
+| Mitylene / Mitylenians | Mytilène / Mytiléniens |
+| Diodotus | Diodote |
+| Hermocrates | Hermocrate |
+| Archidamus | Archidamos |
+| Nicias | Nicias |
