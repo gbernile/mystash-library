@@ -132,3 +132,6 @@ Use the established French forms consistently in titles, citations and body text
 | Lycurgus / Aristides / Phocion | Lycurgue / Aristide / Phocion |
 | Cato the Elder / Satyrus | Caton l’Ancien / Satyros |
 | jugerum (Roman measure) | jugère |
+| Discourse on the Method — René Descartes | Discours de la méthode — René Descartes |
+| provisional morality / methodical doubt (Descartes) | morale par provision / doute méthodique |
+| cogito | cogito |
