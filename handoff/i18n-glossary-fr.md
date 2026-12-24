@@ -119,3 +119,9 @@ Use the established French forms consistently in titles, citations and body text
 | pecuniary emulation (Veblen) | émulation pécuniaire |
 | instinct of workmanship (Veblen) | instinct du travail bien fait |
 | Narrative of the Life of Frederick Douglass — Frederick Douglass | Récit de la vie de Frederick Douglass — Frederick Douglass (editorial title variants exist) |
+| As a Man Thinketh — James Allen | L’Homme est le reflet de ses pensées — James Allen (other editorial titles exist) |
+| Flatland — Edwin A. Abbott | Flatland — Edwin A. Abbott |
+| Spaceland / Lineland / Pointland (Abbott) | Spaceland / Lineland / Pointland |
+| Sight Recognition (Abbott) | reconnaissance par la vue |
+| friction / moral forces (Clausewitz) | friction / grandeurs morales |
+| methodism / tact (Clausewitz) | méthodisme / tact |
