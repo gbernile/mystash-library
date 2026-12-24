@@ -142,3 +142,7 @@ Use the established French forms consistently in titles, citations and body text
 | The Book of Tea — Okakura Kakuzō | Le Livre du thé — Okakura Kakuzō |
 | Teaism / roji / machiai (Okakura) | théisme / roji / machiai |
 | Sen no Rikyū | Sen no Rikyū |
+| The Theory of Moral Sentiments — Adam Smith | Théorie des sentiments moraux — Adam Smith |
+| propriety / merit / demerit (Smith) | convenance / mérite / démérite |
+| beneficence / self-command (Smith) | bienfaisance / maîtrise de soi |
+| invisible hand (Smith) | main invisible |
