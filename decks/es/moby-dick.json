@@ -3,7 +3,7 @@
  "book": "moby-dick",
  "title": "Moby Dick",
  "author": "Herman Melville",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "moby-dick-001": {
    "headline": "Se presenta a su manera",
@@ -11,7 +11,7 @@
    "takeaway": "Elige qué información personal viene al caso cuando te presentes ante alguien en un ambiente nuevo.",
    "sourceQuote": "Llámenme Ismael. Hace algunos años —no importa cuántos exactamente—, teniendo poco o ningún dinero en la bolsa y nada en particular que me interesara en tierra, pensé que navegaría un poco por ahí y vería la parte acuática del mundo.",
    "sourceCitation": "Moby Dick, capítulo I, Espejismos (1851; Standard Ebooks)",
-   "deepDive": "El comienzo de Moby Dick suena más al inicio de una conversación que a la presentación formal de un relato histórico. Ismael le da un nombre a su lector y nos cuenta que, con poco dinero y poco que hacer en tierra, decidió ver la parte acuática del mundo. Deja la fecha sin precisar a propósito. El nombre nos presenta a alguien a quien podemos escuchar, más que ofrecer un registro completo de su vida.\n\nA lo largo de la novela, Ismael pasa de los recuerdos personales a las descripciones de la vida a bordo, a escenas dramáticas y a largas reflexiones sobre las ballenas y otros temas. El comienzo establece una voz reconocible que ayuda a seguir esos cambios de tema, incluso cuando es difícil saber qué presenció exactamente el narrador. Lo que calla no significa necesariamente que intente engañarnos. Un narrador puede hablarle a su público de forma directa y familiar y, al mismo tiempo, decidir cuánta información le sirve a la historia.",
+   "deepDive": "El comienzo de Moby Dick suena más al inicio de una conversación que a la presentación formal de un relato histórico. Ismael le dice al lector cómo llamarlo y nos cuenta que, con poco dinero y poco que hacer en tierra, decidió ver la parte acuática del mundo. Deja la fecha sin precisar a propósito. El nombre nos presenta a alguien a quien podemos escuchar, más que ofrecer un registro completo de su vida.\n\nA lo largo de la novela, Ismael pasa de los recuerdos personales a las descripciones de la vida a bordo, a escenas dramáticas y a largas reflexiones sobre las ballenas y otros temas. El comienzo establece una voz reconocible que ayuda a seguir esos cambios de tema, incluso cuando es difícil saber qué presenció exactamente el narrador. Que omita ese dato no significa necesariamente que intente engañarnos. Un narrador puede hablarle a su público de forma directa y familiar y, al mismo tiempo, decidir cuánta información le sirve a la historia.",
    "bridgePrompt": "¿Qué gana Ismael al dirigirse al lector antes de contarle su vida en detalle?",
    "question": "¿Qué logra el comienzo del relato de Ismael?",
    "options": [
@@ -27,7 +27,7 @@
    "sourceQuote": "A derecha e izquierda, las calles te llevan hacia el agua.",
    "sourceCitation": "Moby Dick, capítulo I, Espejismos (1851; Standard Ebooks)",
    "deepDive": "Antes de hacerse a la mar, Ismael describe la relación entre Manhattan y el agua que la rodea. Presenta sus muelles como destinos además de límites, y muestra las calles tal como las vería alguien que camina por ellas y no alguien que estudia un mapa. El uso de la segunda persona invita al lector a imaginar la caminata. Luego describe a las muchas personas que se juntan a la orilla del agua, y así une la disposición física de la ciudad con la forma en que sus habitantes pasan el tiempo.\n\nEl pasaje hace que el anhelo de Ismael por el océano sea parte de la presencia más amplia del mar en la vida urbana, incluido el comercio por el que se conocía la Manhattan del siglo XIX. No hay que confundir esta breve descripción con un estudio preciso del antiguo trazado de la ciudad, y menos aún con el plano de cada barrio actual. Lo que importa en la novela es que las calles ponen a la gente en contacto con un paisaje que, de otro modo, podría parecerle lejano. La historia marinera de Ismael empieza cuando todavía está en tierra.",
-   "bridgePrompt": "¿Cómo influye el trazado de un lugar en lo que ven sus habitantes cuando caminan?",
+   "bridgePrompt": "¿Cómo puede influir el trazado de un lugar en lo que ven sus habitantes en sus caminatas diarias?",
    "question": "¿Qué hacen las calles de Manhattan en la descripción de Ismael?",
    "options": [
     "Forman barreras que mantienen a los peatones lejos de la orilla",
@@ -36,10 +36,10 @@
    ]
   },
   "moby-dick-003": {
-   "headline": "El cuadro lleva tiempo descifrarlo",
-   "insight": "Un cuadro ennegrecido por el humo en la Posada del Surtidor desconcierta a Ismael. Lo mira una y otra vez, pide información a otras personas y al final arma su propia explicación de lo que muestra. Melville hace que la duda y el trabajo de interpretar sean parte del placer de encontrarse con una obra de arte.",
+   "headline": "Descifrar el cuadro lleva tiempo",
+   "insight": "Un cuadro ennegrecido por el humo en la Posada del Surtidor desconcierta a Ismael. Lo mira una y otra vez, pide información a otras personas y al final elabora su propia explicación de lo que muestra. Melville hace que la duda y el trabajo de interpretar sean parte del placer de encontrarse con una obra de arte.",
    "takeaway": "Vuelve a una imagen que te intrigue y pregúntale a otra persona qué detalles nota antes de decidirte por tu propia explicación.",
-   "sourceQuote": "De un lado colgaba un cuadro al óleo muy grande, tan completamente ahumado y tan desfigurado por todas partes que, con las desiguales luces cruzadas bajo las que se lo miraba, solo mediante un estudio diligente, una serie de visitas sistemáticas y cuidadosas averiguaciones entre los vecinos se podía llegar de algún modo a entender su propósito.",
+   "sourceQuote": "De un lado colgaba un cuadro al óleo muy grande, tan completamente ahumado y tan desfigurado por todas partes que, con las desiguales luces cruzadas bajo las que se lo veía, solo mediante un estudio diligente, una serie de visitas sistemáticas y cuidadosas averiguaciones entre los vecinos se podía llegar de algún modo a entender su propósito.",
    "sourceCitation": "Moby Dick, capítulo III, La Posada del Surtidor (1851; Standard Ebooks)",
    "deepDive": "En la Posada del Surtidor, Ismael se topa con un gran óleo cuyo tema cuesta distinguir. El humo lo ha oscurecido y la luz irregular de la entrada impide verlo bien. Cuenta que, para entenderlo, hicieron falta visitas repetidas, un estudio atento y preguntas a otras personas. Sus conjeturas sobre las formas extrañas terminan siendo por sí mismas una fuente de humor. Incluso la explicación a la que llega es una teoría, no algo que haya dado el pintor.\n\nEste pequeño episodio se parece a la experiencia que Melville crea para sus lectores en buena parte de Moby Dick. Las imágenes y los hechos pueden dar lugar a varias interpretaciones antes de que se aclare cómo se relacionan. Las expectativas de quien observa, las condiciones en que se ve un objeto y lo que dicen otras personas pueden influir en el resultado. El cuadro no es un acertijo cuya respuesta esté necesariamente en la superficie, esperando a que alguien la descubra. La escena muestra cómo la comprensión de una obra va tomando forma en el encuentro entre la obra y quienes la miran.",
    "bridgePrompt": "¿Por qué importan las condiciones en que Ismael ve el cuadro para su interpretación final?",
@@ -52,12 +52,12 @@
   },
   "moby-dick-004": {
    "headline": "Un libro abre la conversación",
-   "insight": "Ismael y Queequeg pasan juntos las páginas de un libro, e Ismael intenta explicarle la imprenta y las ilustraciones. Su atención pasa del libro a las cosas que hay para ver en el pueblo. Encuentran de qué hablar antes de tener un idioma o un pasado en común.",
+   "insight": "Ismael y Queequeg pasan juntos las páginas de un libro, e Ismael intenta explicarle la letra impresa y las ilustraciones. Su atención pasa del libro a las cosas que hay para ver en el pueblo. Encuentran de qué hablar antes de tener un idioma o un pasado en común.",
    "takeaway": "Comparte una foto o un objeto conocido con alguien cuyo idioma estés aprendiendo y conversen sobre lo que muestra.",
-   "sourceQuote": "Entonces hojeamos juntos el libro, y me esforcé por explicarle el propósito de la impresión y el significado de las pocas ilustraciones que contenía. Así pronto desperté su interés; y de ahí pasamos a parlotear lo mejor que pudimos sobre las diversas cosas que había para ver en este famoso pueblo.",
+   "sourceQuote": "Entonces hojeamos juntos el libro, y me esforcé por explicarle el propósito de la letra impresa y el significado de las pocas ilustraciones que contenía. Así pronto desperté su interés; y de ahí pasamos a parlotear lo mejor que pudimos sobre las diversas cosas que había para ver en este famoso pueblo.",
    "sourceCitation": "Moby Dick, capítulo X, Un amigo del alma (1851; Standard Ebooks)",
    "deepDive": "Al comienzo del capítulo Un amigo del alma, Ismael observa a Queequeg examinar objetos en la posada. Ya se ha hecho ideas sobre su compañero que reflejan algunos de los prejuicios raciales del mundo del siglo XIX en el que escribió Melville. Un libro ofrece un motivo sencillo para acercarse: los dos hombres miran sus páginas, e Ismael explica como puede qué significan la letra impresa y las ilustraciones. Empiezan a tratar de hablar sobre las distintas cosas que hay para ver en el pueblo.\n\nLa amistad crece sin exigir que los dos tengan orígenes o creencias idénticos. Tampoco borra el lenguaje cargado de prejuicios que Ismael a veces sigue usando sobre Queequeg, así que el pasaje no es ejemplo de una novela totalmente libre de los sesgos de su época. Lo que sí muestra es lo importante que es en la práctica encontrar un tema en común. Se puede señalar una imagen, examinar una página y hacer una pregunta, incluso cuando sería difícil hablar directamente de uno mismo y del otro. El libro sirve de punto de partida para la conversación.",
-   "bridgePrompt": "¿Cómo ayuda a los dos hombres a empezar a hablar mirar el mismo objeto?",
+   "bridgePrompt": "¿Cómo ayuda mirar el mismo objeto a que los dos hombres empiecen a hablar?",
    "question": "¿Qué papel cumple el libro en el intercambio?",
    "options": [
     "Revela todas las creencias de Queequeg sin necesidad de conversar más",
@@ -67,7 +67,7 @@
   },
   "moby-dick-005": {
    "headline": "No espera ninguna medalla",
-   "insight": "Después de que Queequeg rescata a un pasajero, a Ismael le impresiona que su compañero parezca indiferente al reconocimiento público. Los demás pasajeros lo han tratado mal. Su gesto solidario y la falta de cualquier aire de orgullo dan a los lectores motivos para dudar de los juicios llenos de prejuicios que han oído.",
+   "insight": "Después de que Queequeg rescata a un pasajero, a Ismael le impresiona que su compañero parezca indiferente al reconocimiento público. Los demás pasajeros lo han tratado mal. Su ayuda y el hecho de que no presuma de ella dan a los lectores motivos para dudar de los juicios llenos de prejuicios que han oído.",
    "takeaway": "Agradécele a alguien un gesto amable reciente que, de otro modo, podría haber pasado inadvertido.",
    "sourceQuote": "¿Hubo alguna vez tal inconsciencia de sí mismo? No parecía pensar en absoluto que mereciera una medalla de las Sociedades Humanitarias y Magnánimas.",
    "sourceCitation": "Moby Dick, capítulo XIII, La carretilla (1851; Standard Ebooks)",
@@ -82,7 +82,7 @@
   },
   "moby-dick-006": {
    "headline": "Un aire misterioso prueba poco",
-   "insight": "Elías aborda a Ismael y Queequeg con aire de saber algo secreto y varias insinuaciones inquietantes. Ismael duda de que la actitud misteriosa del desconocido demuestre nada sobre lo que sabe. Aunque esa puesta en escena es fácil de imitar, su teatralidad no prueba que la advertencia sea vacía.",
+   "insight": "Elías aborda a Ismael y Queequeg con aire de saber algo secreto y varias insinuaciones inquietantes. Ismael duda de que la actitud misteriosa del desconocido demuestre algo sobre lo que sabe. Aunque esa puesta en escena es fácil de imitar, su teatralidad no prueba que la advertencia carezca de fundamento.",
    "takeaway": "Pregunta qué pruebas respaldan una afirmación intrigante antes de decidir si la crees.",
    "sourceQuote": "Es la cosa más fácil del mundo que un hombre parezca llevar dentro un gran secreto.",
    "sourceCitation": "Moby Dick, capítulo XIX, El profeta (1851; Standard Ebooks)",
@@ -121,18 +121,18 @@
    "question": "¿Por qué compara Ismael la clasificación con la catedral de Colonia?",
    "options": [
     "Toma la arquitectura como prueba de las categorías biológicas",
-    "Imagina que se seguirá construyendo más allá del trabajo del primer constructor",
-    "Afirma que su clasificación ya es un edificio completamente terminado"
+    "Imagina que la obra seguirá más allá de su primer constructor",
+    "Afirma que su clasificación ya es un edificio terminado"
    ]
   },
   "moby-dick-009": {
    "headline": "El mando tuvo dos centros",
    "insight": "Según el relato histórico de Ismael sobre la caza de ballenas holandesa, la autoridad se repartía antes entre el capitán y un especialista llamado specksnyder. Así, la jerarquía del Pequod aparece como una forma posible de dividir responsabilidades, y no como la única manera de gobernar un barco.",
-   "takeaway": "Averigua quién tiene experiencia práctica en una actividad que compartes antes de decidir qué criterio debe guiarla.",
-   "sourceQuote": "La gran importancia que se concede al oficio de arponero queda demostrada por el hecho de que, originalmente, en la antigua pesquería holandesa, hace dos siglos o más, el mando de un barco ballenero no residía por completo en la persona que hoy se llama capitán, sino que se dividía entre este y un oficial llamado specksnyder.",
+   "takeaway": "Averigua quién tiene experiencia práctica en una actividad que compartes antes de decidir el criterio de quién debe guiarla.",
+   "sourceQuote": "La gran importancia que se concede al oficio de arponero queda demostrada por el hecho de que, originalmente, en la antigua pesquería holandesa, hace más de dos siglos, el mando de un barco ballenero no residía por completo en la persona que hoy se llama capitán, sino que se dividía entre este y un oficial llamado specksnyder.",
    "sourceCitation": "Moby Dick, capítulo XXXIII, El specksnyder (1851; Standard Ebooks)",
    "deepDive": "El capítulo sobre el specksnyder se aparta un momento de lo que pasa en el Pequod para describir cómo evolucionó la autoridad en la industria ballenera. Según Ismael, el capitán de un antiguo ballenero holandés no mandaba en todos los aspectos de la empresa. El specksnyder tenía un campo de autoridad importante y reconocido en lo relativo a la caza. Ismael explica cómo después disminuyó la categoría de ese cargo, y así ayuda a entender la organización del barco de Ahab.\n\nEste relato viene de un narrador de ficción y no hay que tomarlo como documentación histórica completa de las pesquerías holandesa o británica. Que la división de responsabilidades sea interesante tampoco convierte la caza de ballenas en una ocupación admirable. Su valor especial para la historia es que muestra una jerarquía con un pasado. Un puesto especializado que parece subordinado en una organización podría cumplir un papel muy distinto en otra. Saber que la autoridad se ha repartido de otras maneras ayuda a ver que el alcance del poder de Ahab en el Pequod no es simplemente una consecuencia natural de hacerse a la mar.",
-   "bridgePrompt": "¿Por qué importa conocer la historia de la jerarquía del barco para la historia de Ahab?",
+   "bridgePrompt": "¿Por qué conocer el pasado de la jerarquía del barco importa para la historia de Ahab?",
    "question": "¿Qué destaca Ismael en su descripción del antiguo sistema holandés?",
    "options": [
     "El capitán controlaba personalmente todas las áreas de la empresa",
@@ -203,7 +203,7 @@
   "moby-dick-014": {
    "headline": "Buenos métodos para un fin ruinoso",
    "insight": "Ismael presenta a un Ahab que reconoce vagamente que puede perseguir un fin destructivo con métodos hábiles y bien planeados. Las capacidades del capitán no han desaparecido sin más. Se han puesto al servicio de un propósito cuyo valor es una cuestión aparte de la eficacia con que lo persigue.",
-   "takeaway": "Pregúntate qué logrará en realidad un esfuerzo bien organizado en el que estés antes de dedicarle más tiempo.",
+   "takeaway": "Pregúntate qué logrará en realidad un esfuerzo bien organizado en el que participas antes de dedicarle más tiempo.",
    "sourceQuote": "Ahora bien, en su corazón, Ahab tenía algún atisbo de esto, a saber: todos mis medios son cuerdos, mi motivo y mi objetivo, locos.",
    "sourceCitation": "Moby Dick, capítulo XLI, Moby Dick (1851; Standard Ebooks)",
    "deepDive": "Ahab pone su destreza y su larga experiencia en el mar al servicio de la caza de la ballena. Ismael imagina que el capitán tiene cierta conciencia del contraste entre los métodos que emplea y el fin al que los dirige. La historia no muestra que pierda de repente toda capacidad de razonar u organizar. Su dominio de las herramientas y los saberes de su oficio sigue siendo notable, pero está al servicio de la persecución de la ballena y de los significados que él le atribuye.\n\nEl lenguaje de Melville pertenece a un retrato literario de la obsesión propio del siglo XIX, que solía describirse con el término monomanía. No hay que confundir el relato del narrador con un diagnóstico médico ni aplicar su lenguaje a personas con enfermedades mentales. El contraste es importante porque ser competente no es lo mismo que tener sabiduría sobre qué hacer. La capacidad de llevar a cabo una tarea difícil dice poco por sí sola sobre si la tarea vale la pena. Un plan eficaz para lograr un propósito dañino o inútil puede juzgarse de otra manera que un plan cuyo fin merece la pena.",
@@ -217,11 +217,11 @@
   },
   "moby-dick-015": {
    "headline": "Una ballena, distintos significados",
-   "insight": "Ismael abre sus reflexiones sobre la ballena blanca distinguiendo sus propias reacciones de las de Ahab. Los dos dan importancia al mismo animal, pero sus experiencias no coinciden. Melville deja espacio para más de una interpretación de la ballena dentro de la historia.",
+   "insight": "Ismael abre sus reflexiones sobre la ballena blanca distinguiendo sus propias reacciones de las de Ahab. Los dos atribuyen un significado al mismo animal, pero sus experiencias no coinciden. Melville deja espacio para más de una interpretación de la ballena dentro de la historia.",
    "takeaway": "Pregúntale a un amigo qué significa para él un lugar u objeto conocido antes de suponer que lo asocia con lo mismo que tú.",
    "sourceQuote": "Lo que la ballena blanca era para Ahab ya se ha insinuado; lo que, a veces, era para mí, aún queda sin decir.",
    "sourceCitation": "Moby Dick, capítulo XLII, La blancura de la ballena (1851; Standard Ebooks)",
-   "deepDive": "Al comienzo de La blancura de la ballena, Ismael recuerda al lector que ya ha sugerido algo de lo que el animal significa para Ahab. Luego anuncia un tema distinto: lo que la ballena ha significado a veces para él. Las palabras sugieren que hasta sus propias asociaciones han variado. El capítulo que sigue explora la blancura a través de una amplia gama de ejemplos culturales, reacciones estéticas y sentimientos que le cuesta explicar.\n\nAlgunos de esos ejemplos arrastran los prejuicios raciales del mundo del siglo XIX de Melville y hay que leerlos con espíritu crítico. La distinción del comienzo del capítulo ayuda a entender los distintos papeles que la ballena tiene en el pensamiento de los dos personajes. Ahab impone a la criatura su interpretación obstinada; Ismael explora un conjunto de asociaciones más inciertas y cambiantes. La ballena no es un simple signo con un único significado que el novelista espere que todos reconozcan. El sentido que adquiere depende de quién hable de ella y de las circunstancias en que lo haga.",
+   "deepDive": "Al comienzo de La blancura de la ballena, Ismael recuerda al lector que ya ha sugerido algo de lo que el animal significa para Ahab. Luego anuncia un tema distinto: lo que la ballena ha significado a veces para él. Las palabras sugieren que hasta sus propias asociaciones han variado. El capítulo que sigue explora la blancura a través de una amplia gama de ejemplos culturales, reacciones estéticas y sentimientos que le cuesta explicar.\n\nAlgunos de esos ejemplos arrastran los prejuicios raciales del mundo del siglo XIX de Melville y hay que leerlos con espíritu crítico. La distinción del comienzo del capítulo ayuda a entender los distintos papeles que la ballena tiene en el pensamiento de los dos personajes. Ahab proyecta en la criatura una interpretación firme; Ismael explora un conjunto de asociaciones más inciertas y cambiantes. La ballena no es un simple signo con un único significado que el novelista espere que todos reconozcan. El sentido que adquiere depende de quién hable de ella y de las circunstancias en que lo haga.",
    "bridgePrompt": "¿Cómo cambia tu lectura de la ballena al separar la reacción de Ismael de la de Ahab?",
    "question": "¿Por qué distingue Ismael sus asociaciones de las de Ahab?",
    "options": [
@@ -248,7 +248,7 @@
   "moby-dick-017": {
    "headline": "El telar, un modelo de elección",
    "insight": "Mientras ayuda a Queequeg a tejer una estera, Ismael imagina que la urdimbre fija es la necesidad y la lanzadera en su mano es la elección. La tarea cotidiana da forma a una pregunta difícil: cómo se relacionan los actos de una persona con circunstancias que no eligió.",
-   "takeaway": "Nombra una circunstancia que no puedas cambiar esta semana y escribe una elección que aún puedas hacer dentro de ella.",
+   "takeaway": "Nombra una circunstancia que no puedas cambiar esta semana y escribe una decisión que aún puedas tomar dentro de ella.",
    "sourceQuote": "Allí estaban los hilos fijos de la urdimbre, sujetos a una sola vibración, siempre repetida e invariable, y esa vibración apenas suficiente para permitir que otros hilos se entrelazaran de través con los suyos. Esta urdimbre parecía la necesidad; y aquí, pensé, con mi propia mano manejo mi propia lanzadera y tejo mi propio destino en estos hilos inalterables.",
    "sourceCitation": "Moby Dick, capítulo XLVII, El tejedor de esteras (1851; Standard Ebooks)",
    "deepDive": "Durante un rato de calma en el Pequod, Ismael y Queequeg tejen una estera. Ismael empieza describiendo los hilos y los movimientos necesarios para entretejerlos, y luego convierte esa disposición en una comparación filosófica. Los hilos tendidos de antemano representan condiciones que no se pueden cambiar fácilmente. Al pasar su lanzadera entre ellos, se imagina eligiendo y dando forma a su propio destino dentro de esas condiciones. A medida que avanza el capítulo, da un lugar al azar en la analogía mediante los movimientos variables del instrumento de Queequeg.\n\nLa tela que resulta depende de cómo actúan juntas estas distintas cosas. La analogía no resuelve el debate filosófico entre el libre albedrío y el determinismo, ni demuestra que una persona controle todo lo que le pasa. Hace más fácil imaginar una cuestión difícil. Con el vocabulario de su trabajo diario, el narrador encuentra la manera de distinguir lo que ya está dispuesto, lo que la gente hace y lo que ocurre de forma imprevisible. La imagen invita a los lectores a examinar cómo se relacionan esos elementos sin pedirles que acepten un sistema filosófico cerrado.",
@@ -291,8 +291,8 @@
    ]
   },
   "moby-dick-020": {
-   "headline": "Un marinero ve ballenas en montañas",
-   "insight": "Como conoce bien las formas de las ballenas, Ismael distingue a ratos sus perfiles en las crestas de montañas lejanas. El paisaje no ofrece ninguna imagen intencional de un animal. Lo que él percibe depende en parte del punto de vista y de formas conocidas por su trabajo.",
+   "headline": "Un marinero ve ballenas en las montañas",
+   "insight": "Como conoce bien las formas de las ballenas, Ismael distingue a ratos sus perfiles en las crestas de montañas lejanas. El paisaje no ofrece ninguna imagen intencional de un animal. Lo que él percibe depende en parte del punto de vista y de formas que conoce por su trabajo.",
    "takeaway": "Pregúntale a alguien qué formas reconoce en las nubes o en cerros lejanos y escucha qué le llama la atención.",
    "sourceQuote": "Además, en países montañosos, donde el viajero está continuamente ceñido por alturas en forma de anfiteatro, aquí y allá, desde algún punto de vista afortunado, se alcanzan a ver fugazmente perfiles de ballenas delineados a lo largo de las crestas onduladas.",
    "sourceCitation": "Moby Dick, capítulo LVII, De las ballenas en pintura, en dientes, en madera, en chapa de hierro, en piedra, en montañas y en estrellas (1851; Standard Ebooks)",
@@ -309,7 +309,7 @@
    "headline": "Solo controla un extremo",
    "insight": "Unido a Queequeg por una cuerda durante el trabajo, Ismael se preocupa por las condiciones de su propia seguridad. Por muy bien que maneje su extremo de la cuerda, no puede controlar el otro. Relaciona esa dependencia concreta con las relaciones entre las personas en general.",
    "takeaway": "Identifica qué partes de una próxima responsabilidad dependen de otros y asegúrate de que sepan qué necesitas de ellos.",
-   "sourceQuote": "Tampoco podía olvidar que, hiciera lo que hiciera, yo solo tenía el manejo de uno de sus extremos.",
+   "sourceQuote": "Tampoco podía olvidar que, hiciera lo que hiciera, yo no tenía más que el manejo de uno de sus extremos.",
    "sourceCitation": "Moby Dick, capítulo LXXII, La cuerda del mono (1851; Standard Ebooks)",
    "deepDive": "En La cuerda del mono, Ismael convierte una forma de trabajo del Pequod en una reflexión más amplia sobre cómo una persona depende de otra. Él y Queequeg están unidos por una cuerda. Por eso, por mucho cuidado que Ismael ponga en su parte de la tarea, su suerte depende de lo que le pase a su compañero. Ismael compara esta circunstancia inmediata con las muchas formas en que lo que afecta la vida y el trabajo de otros puede afectarlo también a él.\n\nEl pasaje describe el trabajo en la industria ballenera del siglo XIX, no un modelo de buenas prácticas de seguridad que adoptar hoy. Tampoco sugiere que la prudencia de cada uno sea inútil siempre que haya otras personas involucradas. Distingue entre hacerse responsable de lo que uno puede manejar y tener el control de toda una situación. A veces una persona puede reconocer el esfuerzo y la cautela que ha puesto y aun así enfrentar incertidumbre, porque otros tienen sus propias decisiones que tomar y sus propias dificultades. La conexión física a bordo ayuda a ver con más claridad una relación así.",
    "bridgePrompt": "¿Cuándo hacernos responsables de nuestra parte todavía deja incierto el resultado?",
@@ -336,12 +336,12 @@
    ]
   },
   "moby-dick-023": {
-   "headline": "Un barco que lleva una construcción",
+   "headline": "Un barco con un edificio a cuestas",
    "insight": "Ismael señala la rara combinación de madera, cuerda y mampostería con que está hecho un barco ballenero. Al comparar la estructura de la cubierta con un horno de ladrillos llevado al mar, permite imaginar algo poco familiar. La forma del barco refleja su uso como lugar de trabajo industrial.",
    "takeaway": "Fíjate en un rasgo de un edificio o vehículo de tu zona que revele qué tipo de trabajo se hacía antes en él.",
    "sourceQuote": "Presenta la curiosa anomalía de que la más sólida mampostería se une al roble y al cáñamo para constituir el barco completo. Es como si desde campo abierto hubieran transportado un horno de ladrillos a sus tablones.",
    "sourceCitation": "Moby Dick, capítulo XCVI, Los hornos de la grasa (1851; Standard Ebooks)",
-   "deepDive": "Los hornos de la grasa comienza describiendo un rasgo físico que distingue a un ballenero estadounidense de otros barcos. Ismael llama la atención sobre la mampostería en medio de las maderas y las cuerdas de la nave. Para ayudar al lector a imaginar esta disposición tan rara, sugiere que se parece a un horno de ladrillos sacado del campo y puesto sobre los tablones de una embarcación. La comparación junta dos tipos de construcción que el lector podría reconocer por separado.\n\nLa mezcla de materiales refleja que el barco es algo más que un medio para ir de un puerto a otro. Es también un lugar de trabajo diseñado para una industria del siglo XIX. No hace falta admirar ese escenario, y la descripción no invita a imitar las actividades de matar y procesar ballenas. La importancia de la comparación aquí es arquitectónica. Melville hace visible parte de la naturaleza del viaje a través del propio entorno físico. Sin haber visto el Pequod, el lector puede empezar a imaginar cómo distintos tipos de trabajo dictaron su construcción.",
+   "deepDive": "Los hornos de la grasa comienza describiendo un rasgo físico que distingue a un ballenero estadounidense de otros barcos. Ismael llama la atención sobre la mampostería en medio de las maderas y las cuerdas de la nave. Para ayudar al lector a imaginar esta disposición tan rara, sugiere que se parece a un horno de ladrillos sacado del campo y puesto sobre los tablones de una embarcación. La comparación junta dos tipos de construcción que el lector podría reconocer por separado.\n\nLa mezcla de materiales refleja que el barco es algo más que un medio para ir de un puerto a otro. Es también un lugar de trabajo diseñado para una industria del siglo XIX. No hace falta admirar ese escenario, y la descripción no invita a imitar las actividades de matar y procesar ballenas. La importancia de la comparación aquí es arquitectónica. Melville hace visible parte de la naturaleza del viaje a través del propio entorno físico. Sin haber visto el Pequod, el lector puede empezar a imaginar cómo distintos tipos de trabajo determinaron su construcción.",
    "bridgePrompt": "¿Cómo ayuda el aspecto de un lugar de trabajo desconocido a explicar qué se hace allí?",
    "question": "¿Qué ayuda a visualizar la comparación de Ismael con un horno de ladrillos?",
    "options": [
@@ -352,11 +352,11 @@
   },
   "moby-dick-024": {
    "headline": "Los marineros imaginan una sala",
-   "insight": "Disfrutando del barco recién limpiado, los tripulantes hablan en broma de alfombras, sofás y té en la galería. En su charla, el lugar de trabajo adquiere el aire de un hogar cómodo. El barco industrial no ha cambiado de propósito, pero sí ha cambiado cómo disfrutan de su entorno.",
+   "insight": "A gusto en el barco recién limpio, los tripulantes hablan en broma de alfombras, sofás y té en la galería. En su charla, el lugar de trabajo adquiere el aire de un hogar cómodo. El barco industrial no ha cambiado de propósito, pero sí ha cambiado cómo disfrutan de su entorno.",
    "takeaway": "Haz más acogedor tu rincón de trabajo para un descanso tranquilo: ordénalo o pon un asiento cómodo.",
-   "sourceQuote": "Ahora, con paso jubiloso, recorren los tablones de dos en dos y de tres en tres, y discurren en son de broma sobre salas, sofás, alfombras y finos linos; proponen poner esteras en la cubierta; piensan en colgar cortinajes en lo alto; no ven mal tomar el té a la luz de la luna en la terraza del castillo de proa.",
+   "sourceQuote": "Ahora, con paso jubiloso, recorren los tablones de dos en dos y de tres en tres, y discurren en son de broma sobre salas, sofás, alfombras y finas batistas; proponen poner esteras en la cubierta; piensan en poner colgaduras en la cofa; no ven mal tomar el té a la luz de la luna en la galería del castillo de proa.",
    "sourceCitation": "Moby Dick, capítulo XCVIII, Estiba y limpieza (1851; Standard Ebooks)",
-   "deepDive": "El capítulo Estiba y limpieza describe un cambio en el Pequod después de un período de trabajo agotador. Las cubiertas quedan limpias y los hombres disfrutan paseando por los tablones de siempre. Su conversación gira hacia cosas asociadas con una vida hogareña cómoda. Se podrían poner alfombras, traer sofás y otros muebles, y servir el té a la luz de la luna en la galería imaginaria del castillo de proa. No es que los hombres de verdad estén convirtiendo su barco en una casa en tierra.\n\nLa fantasía es graciosa porque el lector ha visto qué clase de trabajos se hacen normalmente en ese mismo lugar. Pero también muestra cómo viven los marineros la breve oportunidad de descansar y pasarlo bien. Su charla lleva la idea del ocio y la hospitalidad a un espacio dedicado al trabajo industrial, sin que el barco tenga que convertirse en otro tipo de construcción. El trabajo pertenece a la antigua industria de la caza comercial de ballenas, pero el placer que los marineros hallan en el respiro se reconoce más allá de ella. Cambiar la forma en que se usa un lugar conocido y se habla de él cambia la experiencia de estar allí.",
+   "deepDive": "El capítulo Estiba y limpieza describe un cambio en el Pequod después de un período de trabajo agotador. Las cubiertas quedan limpias y los hombres disfrutan paseando por los tablones de siempre. Su conversación gira hacia cosas asociadas con una vida hogareña cómoda. Se podrían poner alfombras, traer sofás y otros muebles, y servir el té a la luz de la luna en la galería imaginaria del castillo de proa. No es que los hombres de verdad estén convirtiendo su barco en una casa en tierra.\n\nLa fantasía es graciosa porque el lector ha visto qué clase de trabajos se hacen normalmente en ese mismo lugar. Pero también muestra cómo viven los marineros la breve oportunidad de descansar y disfrutar. Su charla lleva la idea del ocio y la hospitalidad a un espacio dedicado al trabajo industrial, sin que el barco tenga que convertirse en otro tipo de construcción. El trabajo pertenece a la antigua industria de la caza comercial de ballenas, pero el placer que los marineros hallan en el respiro se reconoce más allá de ella. Cambiar la forma en que se usa un lugar conocido y se habla de él cambia la experiencia de estar allí.",
    "bridgePrompt": "¿Cómo puede la imaginación convertir un lugar de trabajo conocido en un lugar de descanso?",
    "question": "¿Qué logra la charla de los marineros sobre salas y sofás?",
    "options": [
@@ -371,8 +371,8 @@
    "takeaway": "Pregúntale a otra persona qué le llama la atención de una imagen antes de contar tu propia interpretación.",
    "sourceQuote": "La firme torre, ese es Ahab; el volcán, ese es Ahab; el ave valiente, intrépida y victoriosa, ese también es Ahab; todos son Ahab; y este oro redondo no es sino la imagen del globo más redondo, que, como el espejo de un mago, a cada hombre, uno tras otro, no hace más que devolverle su propio yo misterioso.",
    "sourceCitation": "Moby Dick, capítulo XCIX, El doblón (1851; Standard Ebooks)",
-   "deepDive": "El doblón clavado en el mástil del Pequod se ha puesto allí como recompensa. En este capítulo, sin embargo, varios personajes observan de cerca sus figuras acuñadas y ven mucho más que una moneda. Ahab identifica cada imagen importante con alguna parte de su identidad: una torre, un volcán y un ave representan rasgos que él ve en sí mismo. Amplía esta lectura comparando el mundo con un espejo que muestra a las personas una imagen de sí mismas.\n\nLos otros personajes se acercan al mismo objeto con intereses y experiencias distintos, y sus interpretaciones varían en consecuencia. La escena no borra los significados históricos propios de los símbolos de esta moneda ecuatoriana ni establece que todas las interpretaciones sean igual de válidas. Permite a los lectores observar cómo la atención puesta en otras cosas puede acabar organizada por las preocupaciones de cada uno. Que Ahab identifique una y otra vez las imágenes consigo mismo revela algo distintivo del carácter de quien mira, aunque parezca que solo examina una moneda.",
-   "bridgePrompt": "¿Cómo cambian las lecturas de los demás el sentido de la interpretación de Ahab sobre la moneda?",
+   "deepDive": "El doblón clavado en el mástil del Pequod se ha puesto allí como recompensa. En este capítulo, sin embargo, varios personajes observan de cerca sus figuras acuñadas y ven mucho más que una moneda. Ahab identifica cada imagen importante con alguna parte de su identidad: una torre, un volcán y un ave representan rasgos que él ve en sí mismo. Amplía esta lectura comparando el mundo con un espejo que muestra a las personas una imagen de sí mismas.\n\nLos otros personajes se acercan al mismo objeto con intereses y experiencias distintos, y sus interpretaciones varían en consecuencia. La escena no borra los significados históricos propios de los símbolos de esta moneda ecuatoriana ni establece que todas las interpretaciones sean igual de válidas. Permite a los lectores observar cómo las preocupaciones de cada uno pueden acabar guiando la atención que pone en otras cosas. Que Ahab identifique una y otra vez las imágenes consigo mismo revela algo distintivo del carácter de quien mira, aunque parezca que solo examina una moneda.",
+   "bridgePrompt": "¿Cómo cambian las interpretaciones de otros personajes el sentido de la que hace Ahab de la moneda?",
    "question": "¿Qué distingue la lectura que hace Ahab del doblón?",
    "options": [
     "Lee todas sus figuras principales como reflejos de sí mismo",
@@ -384,7 +384,7 @@
    "headline": "Su cambio admite dos lecturas",
    "insight": "Ahab cambia una decisión después de que Starbuck lo presiona, pero Ismael deja en duda el motivo. El capitán pudo actuar por un destello de honradez o por la preocupación de conservar el apoyo de su primer oficial. Son motivos distintos, aunque cualquiera de los dos explicaría lo que se vio.",
    "takeaway": "Piensa en dos razones posibles de un cambio en la conducta de alguien antes de decidir que sabes qué lo provocó.",
-   "sourceQuote": "Quizá sería vano conjeturar exactamente por qué fue que Ahab obró así respecto a Starbuck. Pudo haber sido un destello de honradez en él; o mera política prudente que, en tales circunstancias, prohibía imperiosamente el más leve síntoma de abierta desafección, por pasajera que fuese, en el importante primer oficial de su barco.",
+   "sourceQuote": "Quizá sería vano conjeturar exactamente por qué obró así Ahab respecto a Starbuck. Pudo haber sido un destello de honradez en él; o mera política prudente que, en tales circunstancias, prohibía imperiosamente el más leve síntoma de abierta desafección, por pasajera que fuese, en el importante primer oficial de su barco.",
    "sourceCitation": "Moby Dick, capítulo CIX, Ahab y Starbuck en la cámara (1851; Standard Ebooks)",
    "deepDive": "Tras un difícil intercambio entre Ahab y Starbuck, el capitán cambia de postura y da nuevas órdenes. El narrador puede contar lo que pasó, pero se detiene antes de afirmar que sabe por qué. Ofrece dos explicaciones distintas. Algo honrado en el capitán pudo provocar el cambio, o Ahab simplemente pudo juzgar necesario evitar que su primer oficial mostrara abiertamente su desacuerdo. Cualquiera de las dos sería compatible con la decisión que Starbuck y los demás presenciaron.\n\nEn una novela cuyo narrador a veces presume de un amplio acceso a las preocupaciones íntimas de los personajes, este reconocimiento de incertidumbre resulta especialmente llamativo. El lector puede ver el cambio de conducta sin tener que imaginar que se ha confirmado una explicación en particular. Distintas razones pueden llevar a una persona a actuar de forma parecida. También se puede aceptar la importancia de un cambio en la conducta de alguien sin pretender haber resuelto exactamente por qué ocurrió. La decisión del narrador de dejar abierta la pregunta hace de Ahab una figura más compleja para sus lectores.",
    "bridgePrompt": "¿Qué podemos aprender de la decisión de un personaje sin conocer sus razones exactas?",
@@ -407,14 +407,14 @@
    "options": [
     "Llegar al lugar deseado no lo aparta de los problemas del viaje",
     "No tenía ningún deseo especial de llegar al Pacífico antes de partir",
-    "El Pacífico es físicamente muy distinto en todo del mar que imaginó"
+    "El Pacífico es físicamente distinto en todo del mar que imaginó"
    ]
   },
   "moby-dick-028": {
-   "headline": "Un mar en calma esconde peligro",
+   "headline": "Un mar en calma esconde peligros",
    "insight": "Ismael compara el suave sonido de las olas junto al bote con el ronroneo de gatos domésticos, y luego introduce la imagen de un tigre que oculta el colmillo. El mismo océano parece hermoso y peligroso. El cambio de comparación explica con qué facilidad la calma visible puede acaparar toda la atención.",
    "takeaway": "Revisa el pronóstico local y las condiciones de seguridad antes de salir al aire libre, aunque el cielo esté despejado.",
-   "sourceQuote": "En tales momentos, bajo un sol atenuado; a flote todo el día sobre oleadas lisas, lentas y ondulantes; sentado en su bote, ligero como una canoa de abedul; y mezclándose tan sociablemente con las suaves olas que, como gatos junto al hogar, ronronean contra la borda; son estos los momentos de ensoñadora quietud, cuando, al contemplar la tranquila belleza y el brillo de la piel del océano, uno olvida el corazón de tigre que palpita debajo; y no querría recordar de buen grado que esta zarpa de terciopelo no hace sino ocultar un colmillo implacable.",
+   "sourceQuote": "En tales momentos, bajo un sol atenuado; a flote todo el día sobre un oleaje liso, de lento vaivén; sentado en su bote, ligero como una canoa de abedul; y mezclándose tan sociablemente con las suaves olas que, como gatos junto al hogar, ronronean contra la borda; son estos los momentos de ensoñadora quietud, cuando, al contemplar la tranquila belleza y el brillo de la piel del océano, uno olvida el corazón de tigre que palpita debajo; y no querría recordar de buen grado que esta zarpa de terciopelo no hace sino ocultar un colmillo implacable.",
    "sourceCitation": "Moby Dick, capítulo CXIV, El dorador (1851; Standard Ebooks)",
    "deepDive": "El dorador comienza con uno de esos ratos en el mar en que el entorno del Pequod se vuelve extraordinariamente agradable. Ismael describe el movimiento suave del agua y su leve sonido contra el costado del bote con la imagen de gatos que ronronean junto al hogar. Después suma a la descripción otras imágenes de animales: el corazón de un tigre y el colmillo bajo la zarpa de terciopelo. La primera imagen transmite el encanto de ese momento en el mar; la comparación posterior devuelve la conciencia del peligro sin destruir ese encanto.\n\nEstas descripciones son imágenes literarias, no explicaciones de las intenciones de los animales o de las corrientes marinas. El pasaje tampoco establece que todo paisaje agradable esconda un peligro inmediato. Ismael describe cómo ciertas cualidades de un lugar pueden atrapar la atención de una persona hasta hacerle olvidar otros rasgos importantes. Esa relación entre la apariencia y las cualidades menos visibles del entorno recorre todo el libro. La hermosa superficie del océano sigue cautivando al narrador y al lector, aun cuando a ambos se les recuerda que no revela todo lo que hay.",
    "bridgePrompt": "¿Cómo complica la descripción de las olas tranquilas el paso del gato doméstico al tigre?",
@@ -447,7 +447,7 @@
    "sourceQuote": "Haz conmigo como quisieras que yo hiciera contigo en un caso igual.",
    "sourceCitation": "Moby Dick, capítulo CXXVIII, El Pequod encuentra al Raquel (1851; Standard Ebooks)",
    "deepDive": "El Pequod se encuentra con el Raquel, cuyo capitán busca ayuda tras una terrible pérdida en su barco. Gardiner apela directamente a Ahab y le pide que piense cómo querría que actuara otro capitán si los papeles estuvieran invertidos. Otras frases de la conversación vuelven esta comparación intensamente personal al mencionar a la familia de Ahab. El pedido trata del bienestar de personas en peligro inmediato, no de una cuestión abstracta sobre las relaciones entre barcos.\n\nLa escena pone la necesidad urgente de otro ante un personaje que ha dado una importancia abrumadora a un único propósito propio. La súplica de Gardiner no depende de que Ahab comparta las preocupaciones personales del otro capitán. Le pide, en cambio, que reconozca una vulnerabilidad común y, por lo tanto, una razón para interrumpir sus planes y ayudar a otra persona. La antigua empresa de la caza comercial de ballenas es un asunto distinto de la exigencia moral que expresa quien habla. Melville usa el encuentro para enfrentar a Ahab con circunstancias cuya importancia no nace de sus intereses ni de sus decisiones.",
-   "bridgePrompt": "¿Qué le pide reconocer a Ahab sobre Gardiner ese cambio de papeles?",
+   "bridgePrompt": "¿Qué le pide a Ahab que reconozca sobre la situación de Gardiner ese cambio de papeles?",
    "question": "¿En qué se basa el pedido de Gardiner a Ahab?",
    "options": [
     "Le ofrece una nueva sociedad comercial a cambio de su ayuda",
