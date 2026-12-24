@@ -3,7 +3,7 @@
  "book": "the-prophet",
  "title": "El profeta",
  "author": "Khalil Gibran",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "the-prophet-001": {
    "headline": "Partir puede traer alegría y tristeza",
@@ -16,7 +16,7 @@
    "question": "¿Qué hace que la partida de Almustafa sea compleja?",
    "options": [
     "Recibe con gusto el viaje, pero le apena dejar la ciudad",
-    "Recibe con gusto el viaje, pero duda que el barco lo lleve a casa",
+    "Recibe con gusto el viaje, pero duda de que el barco lo lleve a casa",
     "Lamenta el viaje porque ya no desea marcharse de la ciudad"
    ]
   },
@@ -24,9 +24,9 @@
    "headline": "El amor no es posesión",
    "insight": "El cariño es distinto del deseo de ser dueño de otra persona. El profeta presenta el amor como algo valioso por sí mismo, no como un intercambio ni como un derecho sobre la libertad ajena. Su ideal poético invita a mirar las relaciones desde la generosidad, el reconocimiento mutuo y el respeto por la individualidad del otro.",
    "takeaway": "Pregúntale a alguien que quieres qué le gustaría, en lugar de decidir en su nombre.",
-   "sourceQuote": "El amor no da sino de sí mismo y no toma sino de sí mismo. El amor no posee ni quiere ser poseído; porque el amor se basta en el amor.",
+   "sourceQuote": "El amor no da nada sino a sí mismo y no toma sino de sí mismo. El amor no posee ni quiere ser poseído; porque el amor se basta con el amor.",
    "sourceCitation": "El profeta, Sobre el amor (1923; Standard Ebooks)",
-   "deepDive": "En el discurso sobre el amor, Almustafa le responde a Almitra describiendo una relación que transforma a quienes la viven, en vez de que ellos se pertenezcan. El lenguaje es deliberadamente absoluto y poético. El amor aparece como algo que no puede reducirse a lo que una persona obtiene de otra. Esto no implica que no debamos esperar cuidado mutuo ni que una relación pueda prescindir de compromisos. El respeto, la honestidad y el consentimiento importan precisamente porque cada quien sigue siendo una persona con libertad para tomar sus propias decisiones.\n\nAl oponer el amor a la posesión, Gibran cuestiona la tentación de ver el afecto de otra persona como un derecho permanente. También distingue entre un acto ofrecido libremente y uno que se exige sobre todo para confirmar la importancia de quien lo recibe. Quienes no comparten la visión espiritual de Gibran también pueden preguntarse si el amor respeta la libertad del otro. Su fuerza está en preguntar si el vínculo anima a ambos a ser más plenamente ellos mismos, en lugar de limitar las oportunidades de elegir de cualquiera de los dos.",
+   "deepDive": "En el discurso sobre el amor, Almustafa le responde a Almitra describiendo una relación que transforma a quienes la viven, en lugar de pertenecerles. El lenguaje es deliberadamente absoluto y poético. El amor aparece como algo que no puede reducirse a lo que una persona obtiene de otra. Esto no implica que no debamos esperar cuidado mutuo ni que una relación pueda prescindir de compromisos. El respeto, la honestidad y el consentimiento importan precisamente porque cada quien sigue siendo una persona con libertad para tomar sus propias decisiones.\n\nAl oponer el amor a la posesión, Gibran cuestiona la tentación de ver el afecto de otra persona como un derecho permanente. También distingue entre un acto ofrecido libremente y uno que se exige sobre todo para confirmar la importancia de quien lo recibe. Quienes no comparten la visión espiritual de Gibran también pueden preguntarse si el amor respeta la libertad del otro. Su fuerza está en preguntar si el vínculo anima a ambos a ser más plenamente ellos mismos, en lugar de limitar las oportunidades de elegir de cualquiera de los dos.",
    "bridgePrompt": "¿Cuál es la diferencia entre amar a alguien y poseerlo?",
    "question": "¿Qué dice el profeta sobre el amor y la posesión?",
    "options": [
@@ -41,7 +41,7 @@
    "takeaway": "Haz un espacio en tu día para un interés propio, además del tiempo con tu pareja.",
    "sourceQuote": "Y permanezcan juntos, pero no demasiado juntos: porque los pilares del templo se alzan separados, y el roble y el ciprés no crecen el uno a la sombra del otro.",
    "sourceCitation": "El profeta, Sobre el matrimonio (1923; Standard Ebooks)",
-   "deepDive": "La forma en que Gibran trata el matrimonio se ha vuelto una influyente expresión literaria de la tensión entre intimidad e individualidad. Los pilares del templo no sostienen el edificio ocupando el mismo lugar. Su separación es parte del diseño que hace posible la estructura. Los árboles de la imagen que sigue también necesitan espacio para crecer. Ninguna de las dos comparaciones es una instrucción literal sobre cuánto tiempo deben pasar juntas las parejas. Cada pareja puede acordar arreglos distintos según sus necesidades, responsabilidades y preferencias.\n\nLa imagen es valiosa porque rechaza la idea de que la única señal de compromiso sea eliminar los intereses por separado. Mantener amistades, actividades y convicciones propias puede enriquecer lo que cada quien aporta a la vida en común. A la vez, la independencia personal debe ser compatible con el cuidado mutuo y los acuerdos. El pasaje pregunta cómo una relación puede dar lugar tanto a la cercanía como a la libertad. Así como los pilares están separados, cada persona puede aportar algo distinto a la vida que comparten.",
+   "deepDive": "La forma en que Gibran trata el matrimonio se ha vuelto una influyente expresión literaria de la tensión entre intimidad e individualidad. Los pilares del templo no sostienen el edificio ocupando el mismo lugar. Su separación es parte del diseño que hace posible la estructura. Los árboles de la imagen que sigue también necesitan espacio para crecer. Ninguna de las dos comparaciones es una instrucción literal sobre cuánto tiempo deben pasar juntas las parejas. Cada pareja puede acordar arreglos distintos según sus necesidades, responsabilidades y preferencias.\n\nLa imagen es valiosa porque rechaza la idea de que la única señal de compromiso sea eliminar los intereses de cada uno. Mantener amistades, actividades y convicciones propias puede enriquecer lo que cada quien aporta a la vida en común. A la vez, la independencia personal debe ser compatible con el cuidado mutuo y los acuerdos. El pasaje pregunta cómo una relación puede dar lugar tanto a la cercanía como a la libertad. Así como los pilares están separados, cada persona puede aportar algo distinto a la vida que comparten.",
    "bridgePrompt": "¿Cómo pueden convivir la cercanía y la independencia?",
    "question": "¿Por qué compara Gibran a los esposos con pilares separados?",
    "options": [
@@ -69,9 +69,9 @@
    "headline": "Dar puede incluir tu presencia",
    "insight": "El profeta sugiere que la generosidad va más allá de entregar cosas. El tiempo, la atención, el esfuerzo y la comprensión pueden ser regalos valiosos porque hacen que quien da se involucre en las necesidades de otra persona. La distinción de Gibran no rechaza la ayuda material; invita a entender el cuidado como algo más amplio que la cantidad de dinero que se da.",
    "takeaway": "Ofrece escuchar a un amigo que quiera compañía, en vez de adivinar qué necesita.",
-   "sourceQuote": "Poco dan cuando dan de sus posesiones. Es cuando dan de sí mismos que dan de verdad.",
+   "sourceQuote": "Poco dan cuando dan de sus posesiones. Cuando dan de sí mismos es cuando de verdad dan.",
    "sourceCitation": "El profeta, Sobre el dar (1923; Standard Ebooks)",
-   "deepDive": "Un hombre rico le pregunta a Almustafa sobre el dar, y la respuesta amplía de inmediato el tema más allá de la riqueza. Los recursos materiales son importantes porque pueden cubrir necesidades concretas. Aun así, el pasaje insiste en que la relación entre quien da y quien recibe no se agota en el objeto que cambia de manos. Escuchar con atención, compartir una habilidad o seguir ofreciendo ayuda útil puede importar de maneras que el dinero no mide. El lenguaje del profeta expresa un ideal; no establece una jerarquía en la que involucrarse en persona sea siempre superior al apoyo económico.\n\nQuien recibe puede necesitar recursos más que compañía, y una generosidad que se pueda sostener requiere prestar atención a lo que de verdad sirve. También debe respetar la dignidad de quien recibe y los límites razonables de quien da. Leído así, el pasaje cuestiona el dar que no es más que una exhibición de riqueza. Pregunta si el gesto refleja un interés genuino y si quien recibe tiene voz real sobre qué tipo de ayuda le ayudaría.",
+   "deepDive": "Un hombre rico le pregunta a Almustafa sobre el dar, y la respuesta amplía de inmediato el tema más allá de la riqueza. Los recursos materiales son importantes porque pueden cubrir necesidades concretas. Aun así, el pasaje insiste en que la relación entre quien da y quien recibe no se agota en el objeto que cambia de manos. Escuchar con atención, compartir una habilidad o seguir ofreciendo ayuda útil puede importar de maneras que el dinero no mide. El lenguaje del profeta expresa un ideal; no establece una jerarquía en la que involucrarse en persona sea siempre superior al apoyo económico.\n\nQuien recibe puede necesitar recursos más que compañía, y una generosidad que se pueda sostener requiere prestar atención a lo que de verdad sirve. También debe respetar la dignidad de quien recibe y los límites razonables de quien da. Leído así, el pasaje cuestiona el dar que no es más que una exhibición de riqueza. Pregunta si el gesto refleja un interés genuino y si quien recibe tiene voz real sobre qué tipo de ayuda le serviría de verdad.",
    "bridgePrompt": "¿Por qué dar tiempo puede ser distinto de dar cosas?",
    "question": "¿Cómo amplía Gibran la idea de dar?",
    "options": [
@@ -112,7 +112,7 @@
   },
   "the-prophet-008": {
    "headline": "El trabajo puede expresar cariño",
-   "insight": "Quien teje, quien construye y quien cultiva imaginan que alguien querido disfrutará lo que producen. El profeta desplaza la atención de la tarea en sí a su propósito humano. El trabajo puede expresar consideración por quien lo recibe, aunque quien lo hace y quien lo recibe nunca se conozcan.",
+   "insight": "El profeta les pide a quien teje, a quien construye y a quien cultiva que imaginen a alguien querido disfrutando lo que hacen. Así desplaza la atención de la tarea en sí a su propósito humano. El trabajo puede expresar consideración por quien lo recibe, aunque quien lo hace y quien lo recibe nunca se conozcan.",
    "takeaway": "Haz alguna cosa sencilla con más cuidado, pensando en la persona que la va a usar.",
    "sourceQuote": "Es tejer la tela con hilos sacados de su corazón, como si su ser amado fuera a vestir esa tela. Es construir una casa con afecto, como si su ser amado fuera a habitar en esa casa. Es sembrar las semillas con ternura y recoger la cosecha con alegría, como si su ser amado fuera a comer el fruto.",
    "sourceCitation": "El profeta, Sobre el trabajo (1923; Standard Ebooks)",
@@ -127,7 +127,7 @@
   },
   "the-prophet-009": {
    "headline": "Todo trabajo honrado tiene dignidad",
-   "insight": "El profeta cuestiona la idea de que un artista o un escultor sea necesariamente más noble que un campesino o alguien que hace sandalias. Imagina al viento hablándoles por igual a los grandes árboles y a las hierbas pequeñas. El pasaje separa la dignidad del trabajo humano útil de las jerarquías heredadas de estatus laboral y estima pública.",
+   "insight": "El profeta cuestiona la idea de que un artista o un escultor sea necesariamente más noble que un campesino o alguien que hace sandalias. Imagina al viento hablándoles por igual a los grandes árboles y a las hierbas pequeñas. El pasaje separa la dignidad del trabajo humano útil de las viejas jerarquías heredadas que dan a unos oficios más prestigio y respeto público que a otros.",
    "takeaway": "Agradece a alguien por una tarea útil y concreta que suele pasar desapercibida.",
    "sourceQuote": "A menudo les he oído decir, como quien habla en sueños: “Quien trabaja el mármol y encuentra en la piedra la forma de su propia alma es más noble que quien ara la tierra. Y quien atrapa el arco iris para ponerlo en un lienzo a semejanza del hombre es más que quien hace las sandalias para nuestros pies”. Pero yo digo, no en sueños, sino en la plena vigilia del mediodía, que el viento no habla con más dulzura a los robles gigantes que a la más pequeña de las briznas de hierba; y solo es grande quien convierte la voz del viento en una canción que su propio amor hace más dulce.",
    "sourceCitation": "El profeta, Sobre el trabajo (1923; Standard Ebooks)",
@@ -172,7 +172,7 @@
   },
   "the-prophet-012": {
    "headline": "El intercambio necesita justicia",
-   "insight": "El profeta ve el intercambio como una forma de compartir los distintos bienes que la gente produce. Pero sostiene que debe regirse por una justicia bondadosa y no por la codicia. Su visión anima a pensar en las condiciones en que un trato beneficia a quienes participan, sin suponer que todo intercambio reparte los beneficios de manera justa.",
+   "insight": "El profeta ve el intercambio como una forma de compartir las distintas cosas que la gente produce. Pero sostiene que debe regirse por una justicia bondadosa y no por la codicia. Nos invita a preguntarnos cuándo un intercambio es bueno para ambas partes, sin suponer que todo intercambio es justo.",
    "takeaway": "Revisa si entiendes las condiciones de una compra y si ambas partes las han aceptado.",
    "sourceQuote": "Es en el intercambio de los dones de la tierra donde hallarán abundancia y quedarán satisfechos. Pero si el intercambio no se hace con amor y bondadosa justicia, no hará más que llevar a unos a la codicia y a otros al hambre.",
    "sourceCitation": "El profeta, Sobre el comprar y el vender (1923; Standard Ebooks)",
@@ -201,13 +201,13 @@
    ]
   },
   "the-prophet-014": {
-   "headline": "Las reglas reflejan los límites de sus autores",
+   "headline": "Las reglas pueden reflejar los límites de quien las hace",
    "insight": "Quienes dan la espalda al sol ven su propia sombra, y el profeta compara esas sombras con las leyes. La imagen pregunta si las reglas sirven a un propósito más amplio o solo repiten el punto de vista de quienes las imponen. Anima a examinarlas con sentido crítico, sin suponer que todo límite compartido es innecesario.",
    "takeaway": "Pregunta por qué existe una regla de la casa antes de insistir en que otra persona la cumpla.",
    "sourceQuote": "¿Qué diré de ellos, salvo que también están a la luz del sol, pero de espaldas al sol? Solo ven sus sombras, y sus sombras son sus leyes. ¿Y qué es el sol para ellos sino un creador de sombras? ¿Y qué es acatar las leyes sino encorvarse y trazar sus sombras sobre la tierra?",
    "sourceCitation": "El profeta, Sobre las leyes (1923; Standard Ebooks)",
-   "deepDive": "El discurso sobre las leyes presenta una serie de metáforas que cuestionan el impulso de moldear la vida de los demás a la propia imagen. Una sombra depende de dónde está parada una persona respecto de la luz. No muestra todo el mundo que la rodea. Gibran la convierte en símbolo de una regla que sale de la mirada limitada de quien la hace. El pasaje es una crítica literaria a la imposición rígida de la propia imagen, no una explicación de cómo funciona el derecho ni un permiso para ignorar obligaciones válidas.\n\nLas reglas pueden proteger a las personas, coordinar actividades compartidas y establecer procedimientos justos; su valor no puede medirse simplemente por cuánto limitan las opciones. La pregunta es si una regla responde a una necesidad pública real o si refleja preferencias sin control que se han impuesto a todos. Escuchar a las personas afectadas puede revelar consecuencias que sus autores no veían. La metáfora de Gibran invita a pensar en la diferencia entre imponer la propia idea de una buena vida y crear condiciones en las que puedan convivir vidas diversas.",
-   "bridgePrompt": "¿El punto de vista de quién podría dejar fuera una regla?",
+   "deepDive": "El discurso sobre las leyes presenta una serie de metáforas que cuestionan el impulso de moldear la vida de los demás a la propia imagen. Una sombra depende de dónde está parada una persona respecto de la luz. No muestra todo el mundo que la rodea. Gibran la convierte en símbolo de una regla que sale de la mirada limitada de quien la hace. El pasaje es una crítica literaria a la imposición rígida de la propia imagen a los demás, no una explicación de cómo funciona el derecho ni un permiso para ignorar deberes justos.\n\nLas reglas pueden proteger a las personas, coordinar actividades compartidas y establecer procedimientos justos; su valor no puede medirse simplemente por cuánto limitan las opciones. La pregunta es si una regla responde a una necesidad pública real o si refleja preferencias sin control que se han impuesto a todos. Escuchar a las personas afectadas puede revelar consecuencias que sus autores no veían. La metáfora de Gibran invita a pensar en la diferencia entre imponer la propia idea de una buena vida y crear condiciones en las que puedan convivir vidas diversas.",
+   "bridgePrompt": "¿Qué puntos de vista podría estar dejando fuera una regla?",
    "question": "¿Qué sugiere la imagen de la sombra sobre algunas leyes?",
    "options": [
     "Pueden revelar quiénes valoran más el orden común",
@@ -216,8 +216,8 @@
    ]
   },
   "the-prophet-015": {
-   "headline": "Gibran ve libertad más allá de la calma",
-   "insight": "El profeta describe la libertad como algo más profundo que vivir sin necesidades, preocupaciones ni penas. Su ideal poético trata de cómo nos relacionamos con las circunstancias; no promete que la reflexión pueda eliminar toda restricción externa. Permite distinguir entre la capacidad interior de actuar y las condiciones sociales reales que determinan las opciones disponibles.",
+   "headline": "Para Gibran, ser libre no es vivir sin problemas",
+   "insight": "El profeta describe la libertad como algo más profundo que vivir sin necesidades, preocupaciones ni penas. Su ideal poético trata de cómo nos relacionamos con las circunstancias; no promete que la reflexión pueda eliminar toda restricción externa. Permite distinguir entre la libertad que se tiene por dentro y las condiciones sociales reales que determinan nuestras opciones.",
    "takeaway": "Elige una acción sencilla sobre la que todavía puedas decidir, incluso en un día difícil.",
    "sourceQuote": "Serán libres de verdad no cuando sus días estén sin una preocupación ni sus noches sin un anhelo y una pena, sino más bien cuando estas cosas ciñan su vida y, aun así, ustedes se eleven por encima de ellas, desnudos y sin ataduras.",
    "sourceCitation": "El profeta, Sobre la libertad (1923; Standard Ebooks)",
@@ -247,7 +247,7 @@
   },
   "the-prophet-017": {
    "headline": "Descubre una verdad, no toda la verdad",
-   "insight": "Tener una revelación personal no significa haber descubierto la única verdad posible. El profeta muestra que la comprensión se encuentra por distintos caminos. El pasaje anima a tener humildad intelectual ante la experiencia propia, pero deja lugar para evaluar con pruebas las afirmaciones sobre hechos compartidos, en vez de tratar todas las creencias como igual de fundadas.",
+   "insight": "Tener una revelación personal no significa haber descubierto la única verdad posible. El profeta muestra que la comprensión se encuentra por distintos caminos. El pasaje nos anima a ser humildes ante la experiencia propia. Las afirmaciones sobre hechos compartidos siguen necesitando pruebas, y no todas las creencias están igual de fundadas.",
    "takeaway": "Cuenta un descubrimiento como algo que aprendiste de tu experiencia y no como una regla para todos.",
    "sourceQuote": "No digan: “He encontrado la verdad”, sino más bien: “He encontrado una verdad”. No digan: “He encontrado el camino del alma”. Digan más bien: “He encontrado al alma andando por mi camino”. Porque el alma anda por todos los caminos.",
    "sourceCitation": "El profeta, Sobre el conocimiento de sí mismo (1923; Standard Ebooks)",
@@ -261,10 +261,10 @@
    ]
   },
   "the-prophet-018": {
-   "headline": "Enseñar abre la puerta a tu mente",
+   "headline": "Enseñar abre la puerta a tu propia mente",
    "insight": "El profeta describe la enseñanza como llevar a alguien hasta el umbral de su propia mente, no como trasladarlo a la sabiduría del maestro. Las explicaciones, los ejemplos y el aliento pueden ayudar a comprender, pero quien aprende debe encontrarle sentido a lo que estudia. La metáfora respeta tanto el aporte de quien enseña como la participación de quien aprende.",
    "takeaway": "Después de mostrarle lo básico a alguien que aprende algo nuevo, deja que lo intente a su manera.",
-   "sourceQuote": "El maestro que camina a la sombra del templo, entre sus seguidores, no da de su sabiduría, sino más bien de su fe y su ternura. Si de verdad es sabio, no los invita a entrar en la casa de su sabiduría, sino que los conduce hasta el umbral de su propia mente. El astrónomo puede hablarles de su comprensión del espacio, pero no puede darles su comprensión. El músico puede cantarles el ritmo que hay en todo el espacio, pero no puede darles el oído que capta el ritmo ni la voz que le hace eco.",
+   "sourceQuote": "El maestro que camina a la sombra del templo, entre sus seguidores, no da de su sabiduría, sino más bien de su fe y de su amor. Si de verdad es sabio, no los invita a entrar en la casa de su sabiduría, sino que los conduce hasta el umbral de su propia mente. El astrónomo puede hablarles de su comprensión del espacio, pero no puede darles su comprensión. El músico puede cantarles el ritmo que hay en todo el espacio, pero no puede darles el oído que capta el ritmo ni la voz que le hace eco.",
    "sourceCitation": "El profeta, Sobre la enseñanza (1923; Standard Ebooks)",
    "deepDive": "En el discurso sobre la enseñanza, Gibran distingue entre compartir conocimientos y darle a otra persona la comprensión propia. Compara a distintos especialistas que pueden hablar de su campo, pero no pueden transferir directamente sus capacidades personales. Un astrónomo puede explicar las relaciones que hay en el cielo, pero quien aprende debe desarrollar su manera de captarlas. Un músico puede mostrar un ritmo, pero no puede darle a alguien la capacidad de oírlo.\n\nEsto no niega el valor de una instrucción clara, de la información exacta o de la guía de un experto. El papel del maestro es importante precisamente porque puede ofrecer al alumno la oportunidad de explorar. La metáfora del umbral presenta la educación como una invitación, no como un acto de adueñarse de otra mente. A una buena explicación puede seguirle una pregunta, un ejemplo o una actividad con la que el alumno reconstruya el concepto. Así, quien aprende participa en la formación de su propia comprensión. Este enfoque es compatible con una enseñanza que combine un apoyo generoso con un pensamiento cada vez más independiente.",
    "bridgePrompt": "¿Qué puede dar un maestro sin hacer el aprendizaje por otro?",
@@ -307,7 +307,7 @@
   },
   "the-prophet-021": {
    "headline": "El silencio no tiene que ser vacío",
-   "insight": "Hay cosas que se comprenden sin decirse y no por eso carecen de sentido. El silencio puede contener atención, reflexión y significado, y no ser simplemente falta de pensamiento. El contraste literario de Gibran nos anima a respetar las pausas en una conversación y a reconocer que hablar sin parar no es una medida confiable de lucidez.",
+   "insight": "Hay cosas que se comprenden sin decirse y no por eso carecen de sentido. El silencio puede contener atención, reflexión y significado, y no ser simplemente falta de pensamiento. El contraste literario del profeta nos anima a respetar las pausas en una conversación y a reconocer que hablar sin parar no es una medida confiable de lucidez.",
    "takeaway": "Deja una pausa en la conversación en vez de apresurarte a llenarla.",
    "sourceQuote": "Y hay quienes tienen la verdad dentro de sí, pero no la dicen con palabras. En el pecho de personas así el espíritu habita en un silencio rítmico.",
    "sourceCitation": "El profeta, Sobre el hablar (1923; Standard Ebooks)",
@@ -321,7 +321,7 @@
    ]
   },
   "the-prophet-022": {
-   "headline": "El hoy puede abrazar ayer y mañana",
+   "headline": "El hoy puede abrazar el ayer y el mañana",
    "insight": "El profeta presenta la experiencia humana del tiempo como algo más rico que la división de los días en unidades separadas. Invita a que el presente abarque el recuerdo del pasado y el anhelo del futuro. Este enfoque poético distingue entre cómo se vive el tiempo y cómo los relojes y calendarios miden su paso.",
    "takeaway": "Elige un recuerdo que te importe y escribe cómo influye en una decisión que enfrentas hoy.",
    "sourceQuote": "Pero si en su pensamiento deben medir el tiempo en estaciones, dejen que cada estación rodee a todas las demás, y que el hoy abrace al pasado con el recuerdo y al futuro con el anhelo.",
@@ -337,7 +337,7 @@
   },
   "the-prophet-023": {
    "headline": "Quien da también necesita recibir",
-   "insight": "El fruto da y las raíces reciben alimento, y el profeta valora ambos papeles. Esta relación cuestiona la división rígida según la cual quien recibe es moralmente inferior a quien da. Las personas tienen necesidades y responsabilidades distintas en distintos momentos, y para que el dar y el recibir se sostengan pueden hacer falta oportunidades legítimas tanto de aportar como de ser apoyado.",
+   "insight": "El fruto da y las raíces reciben alimento, y el profeta valora ambos papeles. Esta relación cuestiona la división rígida según la cual quien recibe es moralmente inferior a quien da. Las personas tienen necesidades y deberes distintos en distintos momentos. Para que el dar y el recibir continúen, puede que todos necesiten oportunidades justas tanto de aportar como de recibir apoyo.",
    "takeaway": "Acepta una oferta razonable de ayuda sin ver tu necesidad como un fracaso personal.",
    "sourceQuote": "Son buenos cuando se esfuerzan por dar de sí mismos. Pero no son malos cuando buscan ganancia para sí. Porque cuando se esfuerzan por ganar, no son sino una raíz que se aferra a la tierra y mama de su pecho. Sin duda el fruto no puede decirle a la raíz: “Sé como yo, maduro y pleno y siempre dando de tu abundancia”. Porque para el fruto dar es una necesidad, como recibir es una necesidad para la raíz.",
    "sourceCitation": "El profeta, Sobre el bien y el mal (1923; Standard Ebooks)",
@@ -353,7 +353,7 @@
   "the-prophet-024": {
    "headline": "Cada persona crece a su propio ritmo",
    "insight": "El profeta compara las aspiraciones humanas con corrientes que llegan al mar por rutas diferentes y a distintas velocidades. Advierte contra juzgar el desarrollo ajeno solo según el ritmo propio. La imagen anima a ser humildes ante las circunstancias, oportunidades y metas de otros, sin dejar de poder reconocer el esfuerzo y ofrecer ayuda constructiva.",
-   "takeaway": "Fija para aprender una habilidad un ritmo que se ajuste a tu tiempo y tus circunstancias.",
+   "takeaway": "Fija tu propio ritmo para aprender una habilidad, según tu tiempo y tus circunstancias.",
    "sourceQuote": "En su anhelo por su yo gigante está su bondad: y ese anhelo está en todos ustedes. Pero en algunos de ustedes ese anhelo es un torrente que se precipita con fuerza hacia el mar, llevando los secretos de las laderas y las canciones del bosque. Y en otros es una corriente mansa que se pierde en recodos y curvas y se demora antes de llegar a la orilla. Pero que quien mucho anhela no diga a quien poco anhela: “¿Por qué eres lento y vacilante?”. Porque los verdaderamente buenos no preguntan al desnudo: “¿Dónde está tu vestido?”, ni al que no tiene casa: “¿Qué le ha pasado a tu casa?”.",
    "sourceCitation": "El profeta, Sobre el bien y el mal (1923; Standard Ebooks)",
    "deepDive": "Almustafa describe el anhelo de las personas por un yo más grande usando dos ríos. Uno se precipita hacia el mar, mientras otro sigue sus curvas antes de llegar. Ambos forman parte de la misma imagen de movimiento, pero sus cursos distintos hacen engañoso compararlos de una sola manera. Esto es muy importante cuando quienes observan saben poco de las condiciones en las que otra persona persigue una meta. Las oportunidades de estudio, los recursos, las obligaciones y las preferencias personales pueden variar mucho. La pregunta del profeta pide a quienes sienten una aspiración fuerte o veloz que no exijan a todos los demás seguir el mismo patrón.\n\nEsto no significa que todo tipo de progreso pueda evaluarse solo por las buenas intenciones ni que las normas de exigencia no tengan un propósito legítimo. Un maestro, por ejemplo, puede pedir cosas claras y a la vez considerar qué apoyo necesita un alumno. La preocupación ética de fondo es la tentación de convertir las circunstancias propias en una medida moral universal. La metáfora de las corrientes anima a reconocer recorridos distintos sin hacer de la velocidad el único indicador del valor.",
@@ -366,13 +366,13 @@
    ]
   },
   "the-prophet-025": {
-   "headline": "Lo que abeja y flor se dan",
-   "insight": "La abeja y la flor representan el dar y el recibir en el disfrute. El placer no tiene por qué entenderse solo como algo que una persona extrae de las demás. El poema imagina experiencias que pueden enriquecer a quienes participan en ellas y anima a considerar el carácter mutuo de una actividad compartida.",
+   "headline": "Lo que se dan la abeja y la flor",
+   "insight": "La abeja y la flor representan el dar y el recibir en el disfrute. El placer no tiene por qué ser solo algo que una persona toma de las demás. El poema imagina experiencias que pueden enriquecer a quienes participan en ellas y anima a considerar el carácter mutuo de una actividad compartida.",
    "takeaway": "Pregúntale a un amigo qué disfrutaría antes de elegir juntos una salida.",
-   "sourceQuote": "Vayan a sus campos y sus jardines, y aprenderán que el placer de la abeja es recoger la miel de la flor, pero que también es placer de la flor entregar su miel a la abeja. Porque para la abeja una flor es una fuente de vida, y para la flor una abeja es una mensajera de amor, y para ambas, abeja y flor, dar y recibir placer es una necesidad y un éxtasis.",
+   "sourceQuote": "Vayan a sus campos y sus jardines, y aprenderán que el placer de la abeja es recoger la miel de la flor, pero que también es el placer de la flor entregar su miel a la abeja. Porque para la abeja una flor es una fuente de vida, y para la flor una abeja es una mensajera de amor, y para ambas, abeja y flor, dar y recibir placer es una necesidad y un éxtasis.",
    "sourceCitation": "El profeta, Sobre el placer (1923; Standard Ebooks)",
    "deepDive": "En la última parte de su discurso sobre el placer, Almustafa responde a una pregunta sobre cómo distinguir las formas buenas de disfrute de las demás. Su metáfora de la naturaleza presenta una relación en la que la experiencia de un participante está ligada a algo que el otro le da. La abeja y la flor ilustran un beneficio mutuo como si las dos tuvieran sentimientos humanos. El pasaje no es una descripción científica de la polinización ni una regla universal sobre las relaciones humanas. Su pregunta ética útil es si se puede disfrutar sin que las necesidades o la voluntad de otra persona dejen de importar.\n\nEntre personas, el beneficio mutuo exige prestar atención a sus deseos reales, a su consentimiento y a sus circunstancias, en vez de suponer que todos disfrutan lo mismo. Una actividad artística compartida o una celebración puede ser un ejemplo de personas que aportan a una experiencia común y la disfrutan. Otras actividades pueden ser valiosas en soledad. Gibran no afirma que todo placer deba compartirse. Su imagen ayuda a imaginar la generosidad en algo que se disfruta en compañía, con lugar para dar y para recibir.",
-   "bridgePrompt": "¿Cómo une la abeja y la flor el dar con el recibir?",
+   "bridgePrompt": "¿Cómo une la imagen de la abeja y la flor el dar con el recibir?",
    "question": "¿Qué comunica la imagen de la abeja y la flor?",
    "options": [
     "Dar y recibir pueden ser parte de una experiencia que enriquece a ambos",
@@ -386,7 +386,7 @@
    "takeaway": "Detente a disfrutar un paisaje, una canción o una pintura sin pensar en tenerlos.",
    "sourceQuote": "Todas estas cosas han dicho de la belleza, pero en verdad no hablaron de ella, sino de necesidades insatisfechas, y la belleza no es una necesidad, sino un éxtasis. No es una boca sedienta ni una mano vacía que se extiende, sino más bien un corazón inflamado y un alma encantada.",
    "sourceCitation": "El profeta, Sobre la belleza (1923; Standard Ebooks)",
-   "deepDive": "La pregunta del poeta sobre la belleza despierta una galería de voces. Personas cansadas, inquietas e infelices imaginan la belleza según algo que anhelan. Almustafa sugiere que estas descripciones revelan las necesidades de quienes observan tanto como la cualidad que intentan describir. Luego presenta la belleza como una experiencia de encantamiento y no como una mano vacía que espera una posesión deseada. Es una visión literaria de la belleza. No significa que los sentimientos no tengan que ver con lo que cada quien ve, ni que la belleza tenga una sola definición científica.\n\nLa relación entre las circunstancias de quien observa y su respuesta ante la belleza es parte del tema mismo. La distinción de Gibran puede iluminar encuentros cotidianos con la música, el paisaje o el arte que importan incluso cuando no hay ningún deseo de adquirirlos. Apreciar puede implicar abrirse a lo que está presente, antes que preguntar de inmediato qué puede darnos. Esto crea espacio para el deleite sin negar el papel legítimo de los gustos personales o del acceso material.",
+   "deepDive": "La pregunta del poeta sobre la belleza despierta una galería de voces. Personas cansadas, inquietas e infelices imaginan la belleza según algo que anhelan. Almustafa sugiere que estas descripciones revelan las necesidades de quienes observan tanto como la cualidad que intentan describir. Luego presenta la belleza como una experiencia de encantamiento y no como una mano vacía que espera una posesión deseada. Es una visión literaria de la belleza. No significa que los sentimientos no tengan que ver con lo que cada quien ve, ni que la belleza tenga una sola definición científica.\n\nLa forma en que la vida de alguien influye en lo que le parece bello es parte del tema mismo. La distinción de Gibran puede iluminar encuentros cotidianos con la música, el paisaje o el arte que importan incluso cuando no hay ningún deseo de adquirirlos. Apreciar puede implicar abrirse a lo que está presente, antes que preguntar de inmediato qué puede darnos. Esto crea espacio para el deleite sin negar el papel legítimo de los gustos personales o del acceso material.",
    "bridgePrompt": "¿Se puede disfrutar la belleza sin llegar a poseer nada?",
    "question": "¿Cómo distingue el profeta la belleza de una necesidad insatisfecha?",
    "options": [
@@ -416,7 +416,7 @@
    "takeaway": "Reconócele a alguien una fortaleza sin pasar por alto un error concreto que haya cometido.",
    "sourceQuote": "Les han dicho que, como una cadena, son tan débiles como su eslabón más débil. Esto es solo la mitad de la verdad. También son tan fuertes como su eslabón más fuerte. Medirlos por su acto más pequeño es calcular el poder del océano por la fragilidad de su espuma. Juzgarlos por sus fracasos es culpar a las estaciones por su inconstancia.",
    "sourceCitation": "El profeta, La despedida (1923; Standard Ebooks)",
-   "deepDive": "En su último discurso, el profeta responde a la idea que los habitantes tienen de sus propias capacidades. Lo que dice sobre la cadena cuestiona que se juzgue a alguien solo por su momento más débil. Luego compara ese juicio con calcular el océano por su espuma o culpar a las estaciones por cambiar. Estas imágenes no sostienen que las debilidades nunca importen. En algunos sistemas, una pieza frágil de verdad determina si el sistema funciona, y un error grave puede tener consecuencias importantes.\n\nGibran se ocupa más bien de si basta un solo hecho para medir por completo a una persona. Alguien puede tener limitaciones y también fortalezas que se notan en circunstancias distintas. Un juicio más completo considera los patrones, los contextos, las posibilidades de mejorar y los efectos de la acción en particular. Reconocer esta complejidad no exige ignorar la responsabilidad ni dar una aprobación sin condiciones. Invita a una imagen más exacta y humana de las personas, cuyas capacidades y conducta quizá no queden bien reflejadas en el ejemplo más decepcionante.",
+   "deepDive": "En su último discurso, el profeta responde a la idea que los habitantes tienen de sus propias capacidades. Lo que dice sobre la cadena cuestiona que se juzgue a alguien solo por su momento más débil. Luego compara ese juicio con calcular el océano por su espuma o culpar a las estaciones por cambiar. Estas imágenes no sostienen que las debilidades nunca importen. En algunos sistemas, una pieza frágil de verdad determina si el sistema funciona, y un error grave puede tener consecuencias importantes.\n\nGibran se ocupa más bien de si basta un solo hecho para medir por completo a una persona. Alguien puede tener limitaciones y también fortalezas que se notan en circunstancias distintas. Un juicio más completo considera los patrones, los contextos, las posibilidades de mejorar y los efectos de la acción en particular. Reconocer esta complejidad no exige ignorar la responsabilidad ni dar una aprobación sin condiciones. Invita a una imagen más exacta y humana de las personas: su momento más decepcionante quizá diga muy poco sobre lo que son capaces de hacer y cómo se comportan.",
    "bridgePrompt": "¿Por qué el eslabón más débil es solo media verdad?",
    "question": "¿Qué falla al juzgar a alguien solo por su acto más débil?",
    "options": [
