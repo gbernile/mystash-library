@@ -152,3 +152,6 @@ Use the established French forms consistently in titles, citations and body text
 | The Devil’s Dictionary — Ambrose Bierce | Le Dictionnaire du diable — Ambrose Bierce |
 | On Friendship and On Old Age — Cicero | De l’amitié et de la vieillesse — Cicéron |
 | Laelius / Scipio / Gorgias of Leontini | Lélius / Scipion / Gorgias de Léontinoi |
+| Science and Hypothesis — Henri Poincaré | La Science et l’Hypothèse — Henri Poincaré |
+| mathematical induction / mathematical continuum (Poincaré) | raisonnement par récurrence / continu mathématique |
+| conventionalism / frame of reference (Poincaré) | conventionnalisme / référentiel |
