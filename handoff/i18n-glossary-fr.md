@@ -90,3 +90,7 @@ Use the established French forms consistently in titles, citations and body text
 | apperception (James) | aperception |
 | field of consciousness / stream of consciousness (James) | champ de conscience / courant de la conscience |
 | Orphalese (Gibran) | Orphalèse |
+| Faustus (Augustine) | Fauste |
+| Hierius (Augustine) | Hiérius |
+| Ambrose (Augustine) | Ambroise |
+| Manichaeism | manichéisme |
