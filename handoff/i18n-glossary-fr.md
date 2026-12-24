@@ -167,3 +167,5 @@ Use the established French forms consistently in titles, citations and body text
 | An Enquiry Concerning Human Understanding — David Hume | Enquête sur l’entendement humain — David Hume |
 | relations of ideas / matters of fact (Hume) | relations d’idées / faits |
 | custom / mitigated skepticism (Hume) | habitude / scepticisme mitigé |
+| Cyropaedia — Xenophon | Cyropédie : L’Éducation de Cyrus — Xénophon |
+| Astyages / Cambyses / Pheraulas / Cyaxares / Sacas | Astyage / Cambyse / Phéraulas / Cyaxare / Sace |
