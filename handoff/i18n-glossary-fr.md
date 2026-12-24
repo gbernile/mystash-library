@@ -176,3 +176,5 @@ Use the established French forms consistently in titles, citations and body text
 | A Confession — Leo Tolstoy | Ma confession — Léon Tolstoï (alternative French titles exist) |
 | The Confessions of Al Ghazzali — Al-Ghazali | La Délivrance de l’erreur — Al-Ghazali |
 | Sufism / ecstasy / Brethren of Purity | soufisme / ravissement / Frères de la pureté |
+| The Guide for the Perplexed — Moses Maimonides | Le Guide des égarés — Moïse Maïmonide |
+| Mutakallimun / Sabeans (Maimonides) | Motécallemîn / Sabéens |
