@@ -1,0 +1,13 @@
+{
+  "name": "museum-freeze-test",
+  "private": true,
+  "type": "module",
+  "description": "Sweeps the live museum: every kind of screen (Run 1) and every book, translation, picture and link (Run 2)",
+  "scripts": {
+    "screens": "node screen-sweep.mjs",
+    "library": "node library-sweep.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.57.0"
+  }
+}
