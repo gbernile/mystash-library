@@ -155,3 +155,5 @@ Use the established French forms consistently in titles, citations and body text
 | Science and Hypothesis — Henri Poincaré | La Science et l’Hypothèse — Henri Poincaré |
 | mathematical induction / mathematical continuum (Poincaré) | raisonnement par récurrence / continu mathématique |
 | conventionalism / frame of reference (Poincaré) | conventionnalisme / référentiel |
+| The Mind in the Making — James Harvey Robinson | The Mind in the Making — James Harvey Robinson (no established French title verified) |
+| rationalization / reverie / creative thought (Robinson) | rationalisation / rêverie / pensée créatrice |
