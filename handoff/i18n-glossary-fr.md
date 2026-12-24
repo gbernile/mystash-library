@@ -50,3 +50,8 @@ Use the established French forms consistently in titles, citations and body text
 | division of labour (economics) | division du travail |
 | surplus value (Marx) | plus-value |
 | use value / exchange value (economics) | valeur d’usage / valeur d’échange |
+| How to Live on 24 Hours a Day — Arnold Bennett | Comment vivre 24 heures par jour — Arnold Bennett |
+| The New State — Mary Parker Follett | The New State — Mary Parker Follett (no established French title verified) |
+| The Art of War — ancient Calthrop ranks | Lu, Tsu, Wu (retain cited edition’s forms where meaning is uncertain) |
+| old measures: yard | verge (retain number and historic unit) |
+| Stoic: what is within our power | ce qui dépend de nous |
