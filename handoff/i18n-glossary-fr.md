@@ -189,3 +189,5 @@ Use the established French forms consistently in titles, citations and body text
 | Space, Time and Gravitation — Arthur Stanley Eddington | Espace, temps et gravitation — Arthur Stanley Eddington |
 | proper time / inertial frame / geodesic (Eddington) | temps propre / référentiel inertiel / géodésique |
 | momentum / four-vector (Eddington) | quantité de mouvement / quadrivecteur |
+| allegory of the cave / temperance (Plato) | allégorie de la caverne / tempérance |
+| becoming / being (Plato) | devenir / être |
