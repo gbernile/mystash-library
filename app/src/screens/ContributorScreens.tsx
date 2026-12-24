@@ -1,4 +1,5 @@
 import type { StaticScreenProps } from '@react-navigation/native';
+import { sign } from '../i18n/signs.ts';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useState, type ReactNode } from 'react';
@@ -28,7 +29,7 @@ export function MyContentScreen() {
   const { features } = useLibrary();
   return (
     <TwoDoors
-      picture={require('../../assets/museum/my-content.jpg')}
+      picture={sign('my-content')}
       description={t('My content: two marble niches. In one, a reading glass over an open book. In the other, a painting above a blank bronze plaque')}
       doors={[
         features.match && { label: t('Analyze my content'), line: t('Bring any text, article, video or recording, and see which classic ideas it meets. Only you see it.'), side: 'left', open: () => nav.navigate('Match') },

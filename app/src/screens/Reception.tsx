@@ -1,4 +1,5 @@
 import { useFocusEffect } from '@react-navigation/native';
+import { sign } from '../i18n/signs.ts';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useCallback, useRef, useState } from 'react';
@@ -120,7 +121,7 @@ export function ReceptionScreen() {
       <ScrollView {...watch} bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: Math.max(height, DESK_FOOT * width - lift), overflow: 'hidden' }} style={styles.scroll}>
         <Animated.View style={[{ width, height: width * PICTURE, marginTop: -lift }, walk]}>
           <Image
-            source={require('../../assets/museum/reception.jpg')}
+            source={sign('reception')}
             accessibilityLabel={t('The reception of the Museum of Human Ideas: a vaulted stone hall full of daylight, with three open arches behind the desk')}
             style={StyleSheet.absoluteFill}
           />

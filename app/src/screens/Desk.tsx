@@ -1,4 +1,5 @@
 import { Image } from 'expo-image';
+import { sign } from '../i18n/signs.ts';
 import { useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -59,7 +60,7 @@ export function DeskScreen() {
   return (
     <Stage style={{ backgroundColor: '#0d0806' }}>
       <ScrollView {...watch} contentContainerStyle={{ height: Math.max(height, width * 2.15), overflow: 'hidden' }}>
-        <Image source={require('../../assets/museum/desk.jpg')} accessibilityLabel={t('The museum’s front desk, with a visitors’ book, a bell and a lamp')} style={{ width, height: width * 2.3 }} />
+        <Image source={sign('desk')} accessibilityLabel={t('The museum’s front desk, with a visitors’ book, a bell and a lamp')} style={{ width, height: width * 2.3 }} />
         <Pressable
           accessibilityLabel={t('Open the visitors’ book')}
           onPress={() => nav.navigate('Book')}

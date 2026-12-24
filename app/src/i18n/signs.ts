@@ -1,0 +1,23 @@
+import { language, type Language } from './index.ts';
+
+/** The pictures with words painted into them: the reception, the desk, and the two halls with doors. */
+export type Sign = 'reception' | 'desk' | 'my-content' | 'private-collection';
+
+const ENGLISH: Record<Sign, number> = {
+  reception: require('../../assets/museum/reception.jpg'),
+  desk: require('../../assets/museum/desk.jpg'),
+  'my-content': require('../../assets/museum/my-content.jpg'),
+  'private-collection': require('../../assets/museum/private-collection.jpg'),
+};
+
+/** A language is listed here once its signs are painted. Until then its visitors see the English ones. */
+const PAINTED: Partial<Record<Language, Record<Sign, number>>> = {
+  it: {
+    reception: require('../../assets/museum/it/reception.jpg'),
+    desk: require('../../assets/museum/it/desk.jpg'),
+    'my-content': require('../../assets/museum/it/my-content.jpg'),
+    'private-collection': require('../../assets/museum/it/private-collection.jpg'),
+  },
+};
+
+export const sign = (which: Sign): number => PAINTED[language()]?.[which] ?? ENGLISH[which];

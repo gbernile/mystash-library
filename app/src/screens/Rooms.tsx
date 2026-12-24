@@ -1,5 +1,6 @@
 import type { StaticScreenProps } from '@react-navigation/native';
 
+import { sign } from '../i18n/signs.ts';
 import { Gallery } from '../components/Gallery';
 import { TwoDoors } from '../components/TwoDoors';
 import { Go, Stage } from '../components/ui';
@@ -84,7 +85,7 @@ export function CollectionScreen() {
   const brought = useBrought().length;
   return (
     <TwoDoors
-      picture={require('../../assets/museum/private-collection.jpg')}
+      picture={sign('private-collection')}
       description={t('Private collection: two doorways. Through one, a painting that has just arrived stands on an easel. Through the other, chosen paintings hang on a green wall')}
       doors={[
         features.contributors && {
