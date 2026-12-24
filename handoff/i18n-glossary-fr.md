@@ -173,3 +173,4 @@ Use the established French forms consistently in titles, citations and body text
 | roches moutonnées / flower constancy / pollinia (Buckley) | roches moutonnées / constance florale / pollinies |
 | Psychology: Briefer Course — William James | Précis de psychologie — William James |
 | knowledge by acquaintance / social self (James) | connaissance directe / moi social |
+| A Confession — Leo Tolstoy | Ma confession — Léon Tolstoï (alternative French titles exist) |
