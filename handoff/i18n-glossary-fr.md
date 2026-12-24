@@ -150,3 +150,5 @@ Use the established French forms consistently in titles, citations and body text
 | Unto This Last — John Ruskin | Jusqu’à ce dernier — John Ruskin (alternative titles exist) |
 | mercantile economy / chaldron (Ruskin) | économie mercantile / chaldron |
 | The Devil’s Dictionary — Ambrose Bierce | Le Dictionnaire du diable — Ambrose Bierce |
+| On Friendship and On Old Age — Cicero | De l’amitié et de la vieillesse — Cicéron |
+| Laelius / Scipio / Gorgias of Leontini | Lélius / Scipion / Gorgias de Léontinoi |
