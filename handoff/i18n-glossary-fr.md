@@ -106,3 +106,10 @@ Use the established French forms consistently in titles, citations and body text
 | community (Proudhon, historical communism) | communauté |
 | daemon (Marcus Aurelius, inner guiding spirit) | génie (not démon; evil spirits remain démons) |
 | self-love (Adam Smith, Wealth of Nations 002) | égoïsme |
+| harm principle (Mill) | principe de non-nuisance |
+| proletariat | prolétariat |
+| productive forces / relations of production (Marx) | forces productives / rapports de production |
+| guild masters (Marx) | maîtres de corporation |
+| The Man Versus the State — Herbert Spencer | L’Individu contre l’État — Herbert Spencer |
+| Toryism (Spencer) | torysme |
+| The Coming Slavery (Spencer) | L’Esclavage futur |
