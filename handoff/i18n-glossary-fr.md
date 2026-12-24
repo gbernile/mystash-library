@@ -135,3 +135,7 @@ Use the established French forms consistently in titles, citations and body text
 | Discourse on the Method — René Descartes | Discours de la méthode — René Descartes |
 | provisional morality / methodical doubt (Descartes) | morale par provision / doute méthodique |
 | cogito | cogito |
+| The Humbugs of the World — P. T. Barnum | The Humbugs of the World — P. T. Barnum (no established French title verified) |
+| humbug / Moon Hoax (Barnum) | fumisterie or fumiste / canular lunaire |
+| The Voyage of the Beagle — Charles Darwin | Voyage d’un naturaliste autour du monde — Charles Darwin |
+| viscacha / burrowing owl / fringing reef (Darwin) | viscache / chevêche des terriers / récif frangeant |
