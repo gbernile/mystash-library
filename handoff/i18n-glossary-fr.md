@@ -162,3 +162,5 @@ Use the established French forms consistently in titles, citations and body text
 | consols / ultimate banking reserve (Bagehot) | fonds consolidés / réserve bancaire ultime |
 | Essays — Michel de Montaigne | Essais — Michel de Montaigne |
 | Étienne de La Boétie / Terence / Lucretius | Étienne de La Boétie / Térence / Lucrèce |
+| Personal Memoirs of Ulysses S. Grant — Ulysses S. Grant | Mémoires personnels d’Ulysses S. Grant — Ulysses S. Grant (editorial titles vary) |
+| nankeen / entail (Grant) | nankin / substitution héréditaire |
