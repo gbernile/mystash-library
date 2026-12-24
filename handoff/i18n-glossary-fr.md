@@ -71,3 +71,11 @@ Use the established French forms consistently in titles, citations and body text
 | The Federalist Papers — Alexander Hamilton, James Madison, and John Jay | Le Fédéraliste — Alexander Hamilton, James Madison et John Jay |
 | junzi (Confucius) | homme de bien |
 | li (Confucius) | rites |
+| Newer Ideals of Peace — Jane Addams | Newer Ideals of Peace — Jane Addams (no established French title verified) |
+| mutual benefit societies (Addams) | sociétés de secours mutuels |
+| settlement work (Addams) | travail des centres sociaux de quartier |
+| labor museum (Addams) | musée du travail |
+| The Chemical History of a Candle — Michael Faraday | Histoire chimique d’une chandelle — Michael Faraday |
+| spermaceti (Faraday) | spermaceti |
+| carbonic acid (Faraday, historic usage for CO₂) | acide carbonique (historical term; modern dioxyde de carbone) |
+| density (Faraday) | masse volumique |
