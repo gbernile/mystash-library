@@ -55,3 +55,9 @@ Use the established French forms consistently in titles, citations and body text
 | The Art of War — ancient Calthrop ranks | Lu, Tsu, Wu (retain cited edition’s forms where meaning is uncertain) |
 | old measures: yard | verge (retain number and historic unit) |
 | Stoic: what is within our power | ce qui dépend de nous |
+| The Autobiography of Benjamin Franklin | Vie de Benjamin Franklin, écrite par lui-même — Benjamin Franklin |
+| House-Warming (Walden, Fabulet) | Pendaison de crémaillère (established French chapter title) |
+| parsimony / industry (Adam Smith) | épargne / activité productive (depending on context) |
+| manufacturer (18th-century worker) | ouvrier de manufacture |
+| commodity / money (Marx formula) | marchandise / argent, M — A — M |
+| equivalent form (Marx) | forme-équivalent |
