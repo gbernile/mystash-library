@@ -1,0 +1,384 @@
+{
+ "language": "it",
+ "book": "tesla-inventions-researches",
+ "title": "The Inventions, Researches and Writings of Nikola Tesla",
+ "author": "Nikola Tesla e Thomas Commerford Martin",
+ "reviewed": true,
+ "cards": {
+  "tesla-inventions-researches-001": {
+   "headline": "Due conversioni possono essere una di troppo",
+   "insight": "Tesla fa notare uno strano giro a vuoto. Le macchine del suo tempo producevano corrente alternata, la trasformavano in corrente continua per i fili e poi la ritrasformavano dentro il motore. Per entrambi i passaggi serviva un pezzo delicato, il commutatore, causa della maggior parte dei guasti. Se la corrente finisce com’era all’inizio, quel giro merita di essere ripensato.",
+   "takeaway": "Segui un capo del bucato dalla cesta al cassetto ed elimina ogni passaggio in cui viene solo spostato e poi riportato indietro.",
+   "sourceQuote": "Nelle nostre dinamo, com’è ben noto, generiamo correnti alternate che raddrizziamo per mezzo di un commutatore, un dispositivo complicato e, si può ben dire, la fonte della maggior parte dei guai che si incontrano nel funzionamento delle macchine. Ora, le correnti così raddrizzate non possono essere utilizzate nel motore, ma devono — di nuovo per mezzo di un analogo dispositivo inaffidabile — essere riconvertite nel loro stato originario di correnti alternate.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo III, Il campo magnetico rotante di Tesla (1894; Project Gutenberg #39272)",
+   "deepDive": "Siamo all’inizio della conferenza del 1888 in cui Tesla presentò i suoi motori a corrente alternata agli ingegneri elettrotecnici americani. Prima di mostrare qualcosa di nuovo, ricorda loro una cosa che sanno e che «spesso trascurano». Dentro ogni dinamo la corrente va già avanti e indietro. Un commutatore, un insieme di contatti striscianti, la devia in modo che sulla linea scorra in un solo verso. Un secondo commutatore, nel motore, disfa il lavoro.\n\nPerciò, dice, tutte le macchine sono in realtà macchine a corrente alternata, e la corrente continua esiste solo nel tragitto tra l’una e l’altra. Così la sua proposta suonava naturale: lasciare la corrente com’è e costruire un motore che sappia usarla.\n\nIl suo ragionamento vale per le macchine degli anni Ottanta dell’Ottocento e non è una regola per sempre. Oggi molti apparecchi funzionano a corrente continua, tra cui telefoni, computer e luci a LED, e i convertitori elettronici fanno il cambio senza contatti striscianti. Una conversione vale il suo costo quando porta qualche vantaggio. Tesla ne vedeva due che in gran parte si annullavano a vicenda.",
+   "bridgePrompt": "Quale passaggio della mia giornata serve solo ad annullarne uno precedente?",
+   "question": "Che cosa trova strano Tesla nelle macchine elettriche del suo tempo?",
+   "options": [
+    "Perdono la corrente nel lungo tragitto fino al motore",
+    "Cambiano la corrente in un senso e poi la riportano com’era",
+    "Usano due tipi di corrente che si ostacolano a vicenda"
+   ]
+  },
+  "tesla-inventions-researches-002": {
+   "headline": "Il campo magnetico può ruotare da sé",
+   "insight": "L’attrazione di un magnete può muoversi in cerchio mentre l’anello di ferro che attraversa resta fermo. Tesla alimenta l’anello con correnti che salgono e scendono a turno, così i poli nord e sud gli girano intorno. Non serve far ruotare niente di solido, e quella forza che gira può poi trascinare un motore.",
+   "takeaway": "Guarda il video di una “ola” allo stadio e nota che nessuno lascia il proprio posto.",
+   "sourceQuote": "Uno sguardo agli schemi renderà chiaro che durante una rivoluzione dell’indotto i poli dell’anello compiono una volta il giro della sua periferia e, poiché ogni rivoluzione produce gli stessi effetti, il risultato è un rapido vorticare dei poli in armonia con la rotazione dell’indotto.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo III, Il campo magnetico rotante di Tesla (1894; Project Gutenberg #39272)",
+   "deepDive": "Tesla guida il pubblico del 1888 attraverso una serie di schemi. Due coppie di bobine sono montate su un anello di ferro. Quando una coppia ha la corrente al massimo, l’altra non ne ha, e poi si scambiano. Passo dopo passo i poli si spostano di un ottavo di giro, poi di un quarto, poi di mezzo, finché un giro del generatore li ha portati una volta intorno all’anello.\n\nPoi descrive che cosa fanno i poli che vorticano. Un disco d’acciaio su un perno sottile, avvicinato all’anello, si mette a girare veloce. È il cuore del suo motore: il campo ruota e il metallo lo segue, senza alcun contatto elettrico tra i due.\n\nIl campo rotante rese famoso Tesla, e i motori basati su di esso azionano ancora pompe, ventilatori e macchine industriali. Non fu il solo. Il fisico italiano Galileo Ferraris arrivò allo stesso principio per conto proprio e lo pubblicò nello stesso anno. La forza di Tesla fu capire come farne un sistema completo di generatori, linee e motori.",
+   "bridgePrompt": "Che cosa intorno a me si muove solo come schema, mentre le sue parti restano ferme?",
+   "question": "Che cosa gira intorno all’anello nel progetto di Tesla?",
+   "options": [
+    "L’anello di ferro, mentre i poli magnetici restano fermi",
+    "L’anello e i suoi poli, saldamente uniti tra loro",
+    "I poli magnetici, mentre l’anello in sé resta fermo"
+   ]
+  },
+  "tesla-inventions-researches-003": {
+   "headline": "Partire forte e girare regolare non sono la stessa cosa",
+   "insight": "Partire e continuare sono due abilità diverse. Tesla descrive un motore che parte debolmente ma poi mantiene una velocità perfettamente regolare, e un altro che parte con grande forza ma rallenta quando il carico aumenta. Quale sia il migliore dipende dal lavoro da fare. Una sola parola come «potente» non basta per tutti e due.",
+   "takeaway": "Chiediti se di una faccenda che eviti ti pesa di più cominciarla o portarla avanti, e sistema solo quella parte.",
+   "sourceQuote": "Nell’applicare questo principio alla costruzione di motori, sono state sviluppate due forme tipiche di motore. La prima, una forma che ha all’avviamento uno sforzo di rotazione relativamente piccolo ma mantiene una velocità perfettamente uniforme a tutti i carichi, motore che è stato chiamato sincrono. La seconda, una forma che possiede un grande sforzo di rotazione all’avviamento, con la velocità che dipende dal carico.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo III, Il campo magnetico rotante di Tesla (1894; Project Gutenberg #39272)",
+   "deepDive": "Nella conferenza del 1888 Tesla ha spiegato il campo magnetico rotante e ora mostra che cosa ci si può costruire. Dallo stesso principio nascono due motori tipici. Il primo lo chiama sincrono, perché va al passo con la corrente. Il secondo qui non ha un nome particolare. Oggi gli ingegneri lo chiamano motore a induzione.\n\nLa differenza contava per chi comprava. Una macchina che deve partire sotto un grande peso ha bisogno di una forte spinta iniziale. Una che aziona qualcosa che deve girare in modo regolare ha bisogno di una velocità costante. Tesla offre entrambi e non mette l’uno sopra l’altro.\n\nLa sua espressione «a tutti i carichi» è generosa. Se il carico su un motore sincrono diventa troppo grande, il motore perde il passo e si blocca. I moderni controlli elettronici hanno anche ridotto la distanza, perché possono dare a un solo motore un buon avvio e una velocità ben tenuta. La semplice distinzione tra sforzo di avviamento e velocità di marcia resta però una delle prime cose che un ingegnere chiede.",
+   "bridgePrompt": "Sono più bravo a iniziare le cose o a portarle avanti?",
+   "question": "In che cosa differiscono i due tipi di motore di Tesla?",
+   "options": [
+    "Uno tiene la velocità, l’altro ha una partenza potente",
+    "Uno va a corrente continua, l’altro a corrente alternata",
+    "Uno è per carichi pesanti, l’altro per girare senza carico"
+   ]
+  },
+  "tesla-inventions-researches-004": {
+   "headline": "Sincronia non vuol dire stessa velocità",
+   "insight": "Due macchine possono andare al passo senza muoversi alla stessa velocità. Martin spiega che un motore si dice sincrono quando la sua velocità mantiene un rapporto fisso con quella del generatore. Può girare più veloce o più lento del generatore, purché quel rapporto tenga. Andare al passo significa avere un rapporto costante, e la velocità uguale è solo uno dei casi.",
+   "takeaway": "Durante una breve passeggiata batti le mani una volta ogni due passi e tieni insieme i due ritmi per un minuto intero.",
+   "sourceQuote": "La sua velocità effettiva, quindi, può essere maggiore o minore di quella del generatore; ma si dice sincrono finché conserva la stessa velocità relativa.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo VIII, Motori sincronizzanti ad avviamento automatico a circuito unico (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
+   "deepDive": "Thomas Commerford Martin, l’ingegnere e curatore che ha messo insieme questo libro, sta descrivendo un motore che si avvia in un modo e poi passa a girare al passo con il suo generatore. Si ferma a chiarire una parola. «Sincrono» fa pensare che i due alberi debbano compiere lo stesso numero di giri. In realtà il rapporto dipende da quanti poli magnetici ha ciascuna macchina e da quanto spesso la corrente cambia direzione.\n\nUn orologio offre un’immagine familiare. La lancetta delle ore e quella dei minuti girano a ritmi molto diversi, eppure non si sfasano mai, perché gli ingranaggi tengono l’una a un dodicesimo della velocità dell’altra.\n\nÈ un significato tecnico, e Martin lo precisa perché il linguaggio di tutti i giorni potrebbe ingannare i lettori. Nel parlare comune «in sincronia» vuol dire spesso fare la stessa cosa nello stesso momento. Per questi motori basta un rapporto fisso, che però deve essere esatto. Un motore che resta anche solo un poco indietro rispetto a quel rapporto non è più sincrono.",
+   "bridgePrompt": "Come possono due persone restare al passo se lavorano a velocità diverse?",
+   "question": "Quando un motore è sincrono, secondo la spiegazione di Martin?",
+   "options": [
+    "Quando la sua velocità ha un rapporto fisso con quella del generatore",
+    "Quando la sua velocità è esattamente uguale a quella del generatore",
+    "Quando viene acceso nello stesso momento in cui parte il generatore"
+   ]
+  },
+  "tesla-inventions-researches-005": {
+   "headline": "Nuovi progetti, vecchie reti",
+   "insight": "Una macchina nuova deve funzionare con ciò che c’è già. Martin dice che un buon motore a corrente alternata deve andare bene sui circuiti che la gente ha, anche se sono stati costruiti pensando ad altri usi. Un progetto brillante che richiede prima una rete nuova aspetterà a lungo i suoi clienti.",
+   "takeaway": "Misura la porta e cerca la presa più vicina prima di portare a casa un mobile o una lampada nuova.",
+   "sourceQuote": "Una delle caratteristiche più importanti nei motori a corrente alternata è tuttavia che siano adatti e capaci di funzionare con buon rendimento sui circuiti a corrente alternata oggi in uso, nei quali quasi senza eccezione i generatori forniscono un numero molto elevato di alternanze.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XII, Il motore a “ritardo magnetico” (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
+   "deepDive": "In questo capitolo Martin descrive uno dei vari tipi di motore di Tesla. Dopo averne spiegato il funzionamento, passa a una questione pratica. I generatori allora in servizio davano una corrente che cambiava direzione molto in fretta, perché così andava bene per l’illuminazione con i trasformatori. I primi motori di Tesla preferivano cambi più lenti. Tesla progettò allora una versione con molti poli, che poteva girare a una velocità ragionevole con la corrente veloce già presente nei fili.\n\nLa mancata corrispondenza era un ostacolo vero. La società Westinghouse, che comprò i brevetti di Tesla, all’inizio usava una frequenza di circa 133 cicli al secondo. I motori funzionavano meglio a frequenze più basse, e in seguito i 60 cicli diventarono lo standard americano.\n\nAlla fine, quindi, si mossero entrambe le parti. Tesla adattò un motore alla rete, e più tardi la rete cambiò per venire incontro ai motori. Sapersi inserire è un grande vantaggio all’inizio, e non significa che i vecchi sistemi debbano restare per sempre. Qualcuno deve comunque pagare per cambiarli.",
+   "bridgePrompt": "Come posso introdurre qualcosa di nuovo senza cambiare tutto quello che c’è intorno?",
+   "question": "Secondo Martin, che cosa deve saper fare un motore nuovo?",
+   "options": [
+    "Funzionare tanto bene da giustificare circuiti tutti nuovi",
+    "Girare alla stessa velocità su qualunque circuito gli si dia",
+    "Funzionare bene sui circuiti che la gente sta già usando"
+   ]
+  },
+  "tesla-inventions-researches-006": {
+   "headline": "Un principio, due tipi di macchina",
+   "insight": "La stessa idea può servire a due macchine molto diverse. Tesla usò prima correnti che salgono e scendono a turno per azionare motori. Poi usò lo stesso trucco nei trasformatori, che non hanno parti in movimento e cambiano solo la tensione. Se un’idea funziona in un campo, vale la pena provarla in un altro.",
+   "takeaway": "Prendi un trucco che usi ai fornelli, come preparare tutto prima di cominciare, e usalo per la prossima riparazione in casa.",
+   "sourceQuote": "Applicando il principio polifase alla costruzione di trasformatori oltre che ai motori già trattati, il signor Tesla ha inventato alcune forme molto interessanti, che egli considera esenti dai difetti delle forme precedenti e, al momento, più familiari.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXIII, Il trasformatore polifase di Tesla (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
+   "deepDive": "Fin qui il libro ha parlato soprattutto di motori. Con il trasformatore polifase Martin mostra lo stesso principio che passa in un altro campo. In entrambe le macchine gruppi di bobine sono montati su un anello di ferro e ricevono correnti sfasate tra loro, in modo che i poli magnetici girino. Nel motore questo fa ruotare un albero. Nel trasformatore fa nascere nuove correnti in un secondo gruppo di bobine.\n\nUn trasformatore alza o abbassa la tensione. Così si può mandare l’elettricità molto lontano ad alta tensione, con piccole perdite, e poi abbassarla per usarla in casa.\n\nSu un punto Martin è cauto: scrive che Tesla «considera» queste forme esenti dai difetti precedenti. Riporta il parere dell’inventore e non lo mette alla prova. Questa versione ad anello non è diventata quella comune. L’idea di inviare più correnti a turno invece sì, e oggi la maggior parte dell’elettricità del mondo si produce e si trasporta in trifase.",
+   "bridgePrompt": "Quale abilità di una parte della mia vita potrei usare in un’altra?",
+   "question": "Che cosa fece Tesla con l’idea polifase?",
+   "options": [
+    "La abbandonò nei motori e la riservò ai trasformatori",
+    "La portò dai motori anche nei trasformatori",
+    "La usò per fare dei trasformatori una specie di motore"
+   ]
+  },
+  "tesla-inventions-researches-007": {
+   "headline": "Mostra come sei arrivato al risultato",
+   "insight": "Tesla dice che esporrà le sue convinzioni perché chi ascolta possa seguire il suo ragionamento, e non chiede di essere d’accordo. Sapere come qualcuno è arrivato a un risultato aiuta a capirlo. Mostrare apertamente le idee di partenza permette anche agli altri di vedere dove finiscono quelle idee e dove cominciano le prove.",
+   "takeaway": "Racconta a un amico come hai scelto il tuo ultimo acquisto importante, compresa l’intuizione da cui sei partito.",
+   "sourceQuote": "Non è con lo scopo di sostenere un’opinione, ma con il desiderio di farvi conoscere meglio alcuni dei risultati, che descriverò, di mostrarvi il ragionamento che ho seguito, le strade nuove che ho preso — che oso esprimere, in poche parole, le idee e le convinzioni che mi hanno condotto a questi risultati.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVI, Esperimenti con correnti alternate di altissima frequenza e loro applicazione ai metodi di illuminazione artificiale (1894; Project Gutenberg #39272)",
+   "deepDive": "Queste righe vengono dalle prime battute della conferenza che tenne a New York nel 1891. Tesla sta per mostrare tubi luminosi e getti di luce prodotti con correnti alternate rapidissime. Prima dedica un po’ di tempo a una domanda a cui nessuno sapeva ancora rispondere: che cos’è l’elettricità? Ha appena avvertito che una teoria che spiega bene i fatti «non è necessariamente vera», e che le persone ingegnose inventeranno sempre teorie su misura per ciò che vedono.\n\nPoi viene la sua opinione. Pensa che l’elettricità sia strettamente legata all’etere, una sostanza invisibile che allora si supponeva riempisse tutto lo spazio e trasportasse la luce.\n\nIn seguito la fisica ha abbandonato l’etere, quindi quella parte del suo pensiero non è sopravvissuta. L’elettrone fu identificato solo nel 1897, sei anni dopo il suo discorso. I suoi esperimenti non richiedevano che la teoria fosse giusta, e poiché l’aveva esposta apertamente, possiamo separare le due cose. È un buon motivo per dire che cosa abbiamo dato per scontato, oltre a che cosa abbiamo scoperto.",
+   "bridgePrompt": "Come posso spiegare il mio ragionamento lasciando gli altri liberi di dissentire?",
+   "question": "Perché Tesla espone al pubblico le proprie idee?",
+   "options": [
+    "Per convincerlo della sua opinione prima degli esperimenti",
+    "Per mostrare che i risultati hanno dato ragione alle sue idee",
+    "Per far vedere il ragionamento che lo ha portato ai risultati"
+   ]
+  },
+  "tesla-inventions-researches-008": {
+   "headline": "L’industria orienta le priorità della ricerca",
+   "insight": "Tesla mette al primo posto un argomento, lo studio delle correnti elettriche, e dà una ragione semplice. Fabbriche e città usavano ogni anno più corrente. Quando molte persone cominciano a dipendere da qualcosa, capirlo bene diventa urgente. Il bisogno può portare in cima alla lista una vecchia questione scientifica.",
+   "takeaway": "Elenca tre cose di casa di cui hai bisogno ogni giorno e scopri, per una di esse, dove si spegne o dove trovi il ricambio.",
+   "sourceQuote": "Di tutti questi fenomeni i più importanti da studiare sono i fenomeni di corrente, a motivo dell’uso già esteso e sempre crescente delle correnti per scopi industriali.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVI, Esperimenti con correnti alternate di altissima frequenza e loro applicazione ai metodi di illuminazione artificiale (1894; Project Gutenberg #39272)",
+   "deepDive": "Nella conferenza del 1891 Tesla divide i fenomeni elettrici in gruppi: cariche ferme, magnetismo e correnti. Poi spiega perché le correnti meritano più attenzione. Era passato un secolo dalla prima sorgente pratica di corrente, dice, e le leggi semplici erano state trovate. Valevano però solo per le correnti costanti. Quando una corrente cambia rapidamente, «valgono leggi del tutto diverse», e queste non erano ancora ben note.\n\nC’erano quindi due ragioni per studiare l’argomento. La gente lo usava, e una parte era poco compresa. Il lavoro di Tesla si trovava proprio in quel vuoto.\n\nLa sua classifica è la scelta di un inventore che parla a degli ingegneri. Un altro scienziato potrebbe giustamente rispondere che la ricerca senza un uso in vista spesso ripaga più tardi. Lo studio dell’elettricità ne è un esempio, perché per gran parte del Settecento fu una curiosità da salotto. L’utilità è una buona ragione per guardare qualcosa da vicino. Non è mai stata l’unica.",
+   "bridgePrompt": "Come decido quale di tanti problemi merita per primo la mia attenzione?",
+   "question": "Perché Tesla considera i fenomeni di corrente i più importanti da studiare?",
+   "options": [
+    "Gli scienziati non sapevano ancora nulla di come si comportano le correnti",
+    "L’industria dipende già dalle correnti e ne farà un uso sempre maggiore",
+    "Tra tutti i fenomeni elettrici, le correnti sono le più facili da spiegare"
+   ]
+  },
+  "tesla-inventions-researches-009": {
+   "headline": "Un obiettivo di ricerca può restringere lo sguardo",
+   "insight": "Ciò che vogliamo trovare decide ciò che notiamo. Tesla pensava che i ricercatori, ansiosi di produrre onde elettromagnetiche, avessero guardato così tanto un tipo di effetti da lasciarsene sfuggire un altro. Un obiettivo dà una direzione all’attenzione. Lascia anche al buio qualcosa che un obiettivo diverso avrebbe illuminato.",
+   "takeaway": "Fai un percorso che conosci guardando solo i tetti e conta quello che non avevi mai notato.",
+   "sourceQuote": "Partendo dall’idea di produrre onde elettromagnetiche, rivolsero la loro attenzione, forse, troppo allo studio degli effetti elettromagnetici e trascurarono lo studio dei fenomeni elettrostatici.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVI, Esperimenti con correnti alternate di altissima frequenza e loro applicazione ai metodi di illuminazione artificiale (1894; Project Gutenberg #39272)",
+   "deepDive": "Tesla sta parlando di illuminazione nella conferenza del 1891. Definisce le lampade dell’epoca progressi brillanti ma ancora molto dispendiosi, e vuole qualcosa di meglio. Molti ricercatori si erano ispirati a Heinrich Hertz, che alla fine degli anni Ottanta dell’Ottocento aveva dimostrato l’esistenza delle onde elettromagnetiche. Nel loro entusiasmo, dice Tesla, «alcuni sono stati tratti in inganno». Copiavano lo stesso apparecchio, che dava forti effetti magnetici e deboli effetti elettrostatici.\n\nGli effetti elettrostatici sono quelli della carica elettrica, come l’attrazione che fa attaccare un palloncino al muro. Tesla credeva che lì stesse la chiave di un nuovo tipo di lampada, e così costruì apparecchi che li rendevano forti.\n\nDice «forse», e aveva una sua strada preferita da promuovere. Chi seguì Hertz non stava perdendo tempo: quella strada portò alla radio. Nella fisica moderna effetti elettrici e magnetici appartengono a un’unica teoria. La critica riguarda dove la gente stava guardando, e si potrebbe rivolgere anche a Tesla.",
+   "bridgePrompt": "Che cosa potrei non vedere perché sono troppo fisso su un solo obiettivo?",
+   "question": "Che cosa avevano trascurato alcuni ricercatori, secondo Tesla?",
+   "options": [
+    "Gli effetti elettrostatici, perché inseguivano le onde",
+    "Le onde elettromagnetiche, perché difficili da produrre",
+    "Le lampade pratiche, perché presi dalla pura teoria"
+   ]
+  },
+  "tesla-inventions-researches-010": {
+   "headline": "Un successo in laboratorio non è un prodotto",
+   "insight": "Dimostrare che una cosa funziona è un passo. Scoprire se è utile è un altro, e solo il tempo può deciderlo. Tesla ha appena stupito il pubblico, eppure lascia aperta la questione del valore pratico dei suoi risultati. Un inventore onesto può essere fiero di una dimostrazione e dire comunque che la prova principale deve ancora arrivare.",
+   "takeaway": "Fatti prestare per qualche giorno un aggeggio da un vicino prima di decidere se comprarne uno.",
+   "sourceQuote": "In quale misura i risultati qui emersi siano suscettibili di applicazioni pratiche lo deciderà il futuro.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVI, Esperimenti con correnti alternate di altissima frequenza e loro applicazione ai metodi di illuminazione artificiale (1894; Project Gutenberg #39272)",
+   "deepDive": "Siamo alla fine della conferenza del 1891. Tesla dice che il campo è vasto e inesplorato, con «un fatto nuovo osservato» a ogni passo. Poi arriva questa breve frase. Aggiunge che alcuni risultati sull’illuminazione sono incoraggianti, e che è fiducioso che la soluzione si trovi nella direzione che ha indicato.\n\nEntrambe le parti meritano attenzione. Tiene separato ciò che ha mostrato da ciò che si aspetta. Una lampada che brilla in una sala conferenze deve ancora essere economica da produrre, sicura in casa, facile da riparare e parsimoniosa nei consumi, compresi quelli dell’apparecchiatura che la alimenta.\n\nLa storia ha dato una risposta a metà. Le lampade particolari mostrate quella sera non diventarono prodotti domestici. Tubi a gas e lampade fluorescenti, sviluppati da altri nei decenni seguenti, illuminarono invece negozi e uffici in tutto il mondo. Più avanti, nelle stesse pagine finali, Tesla ipotizza di ricavare energia dallo spazio che ci circonda. Nulla di ciò che aveva dimostrato sosteneva questa idea, e non si è avverata.",
+   "bridgePrompt": "Come posso capire se una novità entusiasmante sarà davvero utile?",
+   "question": "Che cosa dice Tesla sull’uso pratico dei suoi risultati?",
+   "options": [
+    "La conferenza ha già dimostrato che si possono mettere in uso",
+    "I risultati sono troppo strani per avere mai un uso pratico",
+    "Sarà il futuro a mostrare quanto si potranno mettere in uso"
+   ]
+  },
+  "tesla-inventions-researches-011": {
+   "headline": "Un libro può avviare anni di lavoro",
+   "insight": "Un piccolo libro può dare il via ad anni di lavoro. Tesla racconta al pubblico di Londra che le sue ricerche sono partite dal resoconto di alcuni esperimenti, letto quando era studente. In mezzo c’è stato un lungo periodo di riflessione continua. Il libro non gli diede risposte. Gli diede un mondo che voleva esplorare.",
+   "takeaway": "Ringrazia con un biglietto o un messaggio chi ti ha dato un libro a cui pensi ancora.",
+   "sourceQuote": "Perché ciò che ho da dirvi e da mostrarvi questa sera riguarda, in larga misura, quello stesso mondo vago che il professor Crookes ha così abilmente esplorato; e, ancor più, quando ripercorro il processo mentale che mi ha condotto a questi progressi — che nemmeno io posso considerare trascurabili, dal momento che voi li apprezzate tanto — credo che la loro vera origine, ciò che mi spinse a lavorare in questa direzione e mi portò a essi, dopo un lungo periodo di riflessione costante, sia stato quell’affascinante libretto che lessi molti anni fa.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVII, Esperimenti con correnti alternate ad alto potenziale e alta frequenza (1894; Project Gutenberg #39272)",
+   "deepDive": "Nel febbraio 1892 Tesla parlò a Londra davanti a importanti scienziati britannici. William Crookes era tra i più noti. Tesla dice di aver letto una traduzione degli esperimenti di Crookes sulla «materia radiante» quando era all’università, prima di conoscere bene l’inglese. La lesse una sola volta e ne ricordava ancora ogni dettaglio.\n\nCrookes aveva fatto passare l’elettricità attraverso tubi di vetro da cui era stata pompata via quasi tutta l’aria. I bagliori all’interno sembravano un nuovo stato della materia. Le ampolle di Tesla, mostrate quella sera, appartenevano allo stesso «mondo vago».\n\nUn oratore dice naturalmente parole gentili su chi lo ospita, e spesso le persone raccontano i propri inizi in modo più ordinato di come sono andati. Il debito però sembra reale, perché gli esperimenti di Tesla seguivano da vicino lo stile di quelli di Crookes. Quella che Crookes considerava materia radiante si rivelò poi un flusso di elettroni, cosa che nessuno dei due poteva sapere allora. Un libro può indicare una direzione feconda anche quando la sua spiegazione viene superata.",
+   "bridgePrompt": "Quale libro o insegnante mi ha messo sulla strada che percorro oggi?",
+   "question": "Che cosa aveva fatto per Tesla quel libretto, secondo le sue parole?",
+   "options": [
+    "Gli aveva fornito gli esperimenti che stava per mostrare",
+    "Lo aveva spinto a pensare nella direzione che poi prese",
+    "Gli aveva insegnato che quel campo era già stato esplorato"
+   ]
+  },
+  "tesla-inventions-researches-012": {
+   "headline": "Una condizione utile può non essere indispensabile",
+   "insight": "Tesla ha usato correnti rapidissime in tutti i suoi esperimenti, eppure ammette di non saper dire quanto la rapidità conti davvero. Qualcosa può essere comodo in un esperimento senza essere la causa di ciò che vediamo. Dire «non lo so» a quel punto evita che un’abitudine comoda diventi una falsa regola.",
+   "takeaway": "Salta un passaggio o un ingrediente che hai sempre messo in una ricetta che conosci bene e assaggia per capire se contava.",
+   "sourceQuote": "Fino a che punto una frequenza altissima sia essenziale per produrre i risultati presentati è una domanda a cui, anche con la mia attuale esperienza, mi troverei in imbarazzo a rispondere.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVII, Esperimenti con correnti alternate ad alto potenziale e alta frequenza (1894; Project Gutenberg #39272)",
+   "deepDive": "La confessione arriva presto nella conferenza di Londra del 1892. Il titolo stesso promette correnti ad «alta frequenza», cioè correnti che invertono direzione molte migliaia di volte al secondo. Il pubblico si aspetterebbe di sentire che questo è il segreto. Tesla dice che la domanda lo metterebbe «in imbarazzo».\n\nPoi spiega che cosa sa. Alcuni esperimenti si possono fare a basse frequenze. Quelle alte sono preferibili per due ragioni distinte: producono di per sé certi effetti, e sono un modo comodo per raggiungere le alte tensioni che servono alla maggior parte delle dimostrazioni. Se è la tensione a fare il lavoro, la frequenza è solo un aiuto.\n\nSeparare cose di questo tipo è una parte importante della scienza. Quando due condizioni cambiano sempre insieme, per quanto si osservi non si capirà quale conta. Bisogna cambiarne una e tenere ferma l’altra. Tesla non aveva ancora finito di farlo, e lo disse davanti al pubblico più esperto che potesse trovare.",
+   "bridgePrompt": "Quali mie abitudini aiutano davvero e quali sono semplicemente sempre lì?",
+   "question": "A quale domanda Tesla dice di non saper rispondere?",
+   "options": [
+    "Quanto i suoi risultati dipendano davvero dall’alta frequenza",
+    "Quanto i suoi risultati saranno utili nella vita quotidiana",
+    "Come abbia ottenuto i suoi risultati senza alta tensione"
+   ]
+  },
+  "tesla-inventions-researches-013": {
+   "headline": "Vecchi strumenti possono rivelare comportamenti nuovi",
+   "insight": "Per nuove scoperte non servono sempre nuovi strumenti. Tesla si presenta davanti a degli esperti con un rocchetto di induzione, uno strumento che tutti conoscono bene. Lo fa funzionare in modo un po’ diverso, ed effetti familiari mostrano un altro volto. Uno strumento che sembra aver dato tutto forse ha solo ricevuto le stesse domande per troppo tempo.",
+   "takeaway": "Usa questa settimana un comune utensile da cucina per un compito nuovo, per esempio uno stampo per muffin per dividere viti o perline.",
+   "sourceQuote": "Ecco in realtà lo stesso apparecchio, ed ecco gli stessi fenomeni; solo che l’apparecchio viene fatto funzionare in modo un po’ diverso, e i fenomeni si presentano sotto un aspetto differente.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVII, Esperimenti con correnti alternate ad alto potenziale e alta frequenza (1894; Project Gutenberg #39272)",
+   "deepDive": "Il rocchetto di induzione trasforma una bassa tensione in una altissima. È nato dalla scoperta dell’induzione fatta da Michael Faraday nel 1831, e Tesla lo omaggia come «il più grande sperimentatore che abbia tenuto conferenze in questa sala». Nel 1892 si trovava in ogni laboratorio ed era stato venduto perfino come giocattolo. Tesla dice che quasi gli manca il coraggio al pensiero di offrire a quel pubblico «sempre il solito vecchio argomento».\n\nLa sua risposta è la frase citata qui. L’apparecchio è lo stesso e i fenomeni sono gli stessi, ma viene fatto funzionare in un altro modo. Alcuni risultati sono stati quelli previsti, aggiunge, e altri una sorpresa.\n\nÈ modesto. Dietro «un po’ diverso» c’è un grande lavoro di progettazione, e le sue bobine veloci richiedevano nuovi isolamenti e nuovi modi di produrre scintille. L’osservazione descrive comunque come avanza buona parte della scienza. Le apparecchiature di queste conferenze erano pericolose: sono cose da leggere, non da imitare.",
+   "bridgePrompt": "Che cosa potrei fare con qualcosa che possiedo e che non ho mai provato?",
+   "question": "Che cosa c’è di nuovo, secondo Tesla, in ciò che sta mostrando?",
+   "options": [
+    "Una bobina di un tipo che nessuno in sala ha ancora visto",
+    "Un modo diverso di far funzionare una bobina che tutti conoscono",
+    "Una serie di effetti senza alcun legame con i lavori precedenti"
+   ]
+  },
+  "tesla-inventions-researches-014": {
+   "headline": "Lo spettacolo non basta a fare una scoperta",
+   "insight": "Uno spettacolo abbagliante e una nuova scoperta sono cose diverse. Tesla dice che potrebbe facilmente produrre effetti ancora più belli di quelli sul suo tavolo. Li ha lasciati fuori perché non insegnano niente di nuovo. Ciò che piace all’occhio può essere cosa vecchia, e un risultato dall’aria modesta può essere quello che conta.",
+   "takeaway": "La prossima volta che un amico ti mostra un video sorprendente, chiedi che cosa c’è davvero di nuovo e cercate insieme la risposta.",
+   "sourceQuote": "Non si troverà affatto difficile produrre in laboratorio, per mezzo di esso, molti altri fenomeni che colpiscono l’occhio anche più di quelli qui mostrati, ma che non presentano alcun particolare carattere di novità.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVII, Esperimenti con correnti alternate ad alto potenziale e alta frequenza (1894; Project Gutenberg #39272)",
+   "deepDive": "Tesla ha fatto funzionare una bobina che manda nell’aria getti bianchi e nebbiosi e scintille. Al pubblico di Londra, nel 1892, racconta come ha scelto che cosa mostrare. Tra tanti effetti belli ha preso solo quelli con «qualche carattere di novità» che portano a «conclusioni interessanti». Poi ammette quanto sarebbe facile allestire uno spettacolo più grandioso. Una sola bobina potrebbe coprire di scintille una lastra larga una iarda.\n\nL’osservazione fa sorridere detta da Tesla, che fu uno dei grandi uomini di spettacolo della scienza. I giornali adoravano i suoi tubi luminosi e la calma con cui lasciava che la corrente attraversasse il suo corpo.\n\nNon disprezzava lo spettacolo, e una dimostrazione sorprendente può far appassionare qualcuno a una materia per tutta la vita. Rifiuta solo di contare gli applausi come prove. Le apparecchiature che usava erano pericolose, e niente di tutto questo va provato a casa. La domanda che si fece vale anche altrove: a parte la bellezza, che cosa ci dice questo che non sapevamo?",
+   "bridgePrompt": "Come posso distinguere qualcosa di davvero nuovo da qualcosa che fa solo impressione?",
+   "question": "Come scelse Tesla quali effetti mostrare al pubblico?",
+   "options": [
+    "Tenne quelli che erano più belli da vedere su un palcoscenico",
+    "Tenne quelli che altri sperimentatori avevano dimostrato sicuri",
+    "Tenne quelli con qualcosa di nuovo che portava a una conclusione"
+   ]
+  },
+  "tesla-inventions-researches-015": {
+   "headline": "Un solo nome, diversi effetti luminosi",
+   "insight": "Cose che si somigliano possono avere cause diverse. Di molte sostanze si diceva che fossero fosforescenti perché brillavano senza essere calde. Tesla dubita che a un solo nome corrisponda una sola spiegazione. Una parola comune può far sembrare risolto un enigma quando abbiamo solo messo diversi enigmi nella stessa scatola.",
+   "takeaway": "A cena chiedi a ciascuno che cosa intende per “stanco” e conta quante cause diverse saltano fuori.",
+   "sourceQuote": "Esiste ancora un notevole dubbio su che cosa sia realmente la fosforescenza, e se i vari fenomeni compresi sotto questa voce siano dovuti alle stesse cause.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVII, Esperimenti con correnti alternate ad alto potenziale e alta frequenza (1894; Project Gutenberg #39272)",
+   "deepDive": "Nel 1892 Tesla sta parlando di ampolle che si illuminano quando vengono elettrizzate. Si chiede se anche un metallo si potrebbe far brillare così. Supponiamo, dice, che la superficie di un metallo venga colpita dagli atomi con tanta forza da splendere mentre il resto rimane freddo. La chiameremmo fosforescenza? L’occhio vedrebbe la stessa cosa, e la causa sarebbe del tutto diversa.\n\nIl suo dubbio era fondato. Oggi gli scienziati distinguono vari tipi di luce fredda. Nella fluorescenza il bagliore cessa quasi subito quando si toglie la sorgente. Nella fosforescenza persiste, come negli adesivi che brillano al buio. Le lucciole fanno luce con una reazione chimica. Per spiegare queste differenze è servita la fisica quantistica, arrivata decenni dopo questa conferenza.\n\nLe spiegazioni di Tesla, basate su atomi che si urtano e sull’etere, sono superate in molti dettagli. Resta il suo rifiuto di lasciare che un’etichetta chiuda la questione. I nomi basati sull’aspetto sono utili per parlare delle cose. Non ci dicono perché quelle cose accadono.",
+   "bridgePrompt": "Che cosa chiamo con un solo nome e potrebbe essere in realtà più di un problema?",
+   "question": "Che cosa mette in dubbio Tesla riguardo alla fosforescenza?",
+   "options": [
+    "Che tutti gli effetti con questo nome abbiano una sola causa",
+    "Che qualcuno dei bagliori di cui parla esista davvero",
+    "Che un corpo possa mai restare freddo mentre risplende"
+   ]
+  },
+  "tesla-inventions-researches-016": {
+   "headline": "Un materiale forte richiede un legante forte",
+   "insight": "Un pezzo robusto vale solo quanto ciò che lo tiene al suo posto. Tesla aveva un materiale nuovo che resisteva al calore fortissimo dentro le sue lampade. Il guaio era la colla. Non trovava nulla che legasse i cristalli e durasse quanto loro. Il punto debole stava nella giunzione.",
+   "takeaway": "Controlla le viti, le cuciture o la colla di un oggetto di casa a cui tieni e sistema il punto più debole prima che ceda.",
+   "sourceQuote": "L’unica difficoltà che ho incontrato nel suo uso in relazione a questi esperimenti è stata trovare un materiale legante che resistesse al calore e all’effetto del bombardamento con lo stesso successo del carborundum.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVII, Esperimenti con correnti alternate ad alto potenziale e alta frequenza (1894; Project Gutenberg #39272)",
+   "deepDive": "Il materiale è il carborundum, oggi chiamato carburo di silicio. L’inventore americano Edward Acheson lo aveva prodotto solo poco prima di questa conferenza del 1892, e Tesla ne aveva provato dei campioni per qualche settimana. Lo elogia: sopporta un grande calore, si consuma lentamente e non annerisce il vetro dell’ampolla come fa il comune carbonio.\n\nPoi viene la difficoltà. Il materiale si presenta in piccoli cristalli, e per farne un bottone da lampada bisogna incollarli insieme. Tesla li teneva uniti con del catrame cotto fino a indurirsi. Dice con franchezza a chi ascolta di non aver trovato un legante all’altezza dei cristalli.\n\nDice anche che il tempo era stato «troppo breve» per uno studio serio, quindi il suo elogio è un primo resoconto e non un verdetto finale. Le lampade al carborundum non presero piede, ma il materiale diventò importante come abrasivo per molare e lucidare, e molto più tardi nell’elettronica. Il problema che incontrò è comune. In tutto ciò che è fatto di parti, calore, usura e sforzo tendono a trovare il punto in cui le parti si uniscono.",
+   "bridgePrompt": "Dov’è la giunzione debole in qualcosa su cui conto ogni giorno?",
+   "question": "Che problema ebbe Tesla con il carborundum?",
+   "options": [
+    "Scoprì che fondeva troppo presto al calore della lampada",
+    "Scoprì che anneriva il vetro come faceva il carbonio",
+    "Non trovò un legante che reggesse il calore come i cristalli"
+   ]
+  },
+  "tesla-inventions-researches-017": {
+   "headline": "Le lampade del futuro non devono somigliare alle vecchie",
+   "insight": "Tesla guarda le lampade del 1892 e definisce barbaro il loro spreco. Poi si chiede quale sarà la luce del futuro e lascia la risposta aperta: un solido caldo, un gas caldo, una polvere luminosa o un bruciatore molto migliore. Chiedere il risultato, luce senza sprechi, lascia spazio a qualcosa che nessuno ha ancora costruito.",
+   "takeaway": "Stasera illumina in modo nuovo un angolo di una stanza, con uno specchio, una lampada spostata o una tenda aperta.",
+   "sourceQuote": "Ogni pensatore, considerando i metodi barbari impiegati, le deplorevoli perdite che si subiscono nei nostri migliori sistemi di produzione della luce, deve essersi chiesto: quale sarà probabilmente la luce del futuro? Sarà un solido incandescente, come nella lampada attuale, o un gas incandescente, o un corpo fosforescente, o qualcosa come un bruciatore, ma incomparabilmente più efficiente?",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVII, Esperimenti con correnti alternate ad alto potenziale e alta frequenza (1894; Project Gutenberg #39272)",
+   "deepDive": "Tesla ha appena mostrato delle ampolle, alcune prestategli da William Crookes, che brillano abbastanza da permettere di leggere. In nessun ramo dell’industria elettrica, dice, c’è più bisogno di progresso che nella produzione di luce. La comune lampada del tempo scaldava un sottile filo di carbonio fino a farlo splendere, e gran parte dell’energia se ne andava in calore.\n\nCosì elenca, una dopo l’altra, i possibili tipi di sorgente luminosa. Presto porta argomenti contro il bruciatore a gas e propende per gas luminosi e corpi fosforescenti eccitati da correnti rapide.\n\nIl suo elenco si è rivelato una mappa abbastanza buona. Gas luminoso e polveri fosforescenti si sono uniti nel tubo fluorescente, diffuso dalla metà del Novecento. Ma la luce che oggi ha sostituito gran parte delle altre, il LED, non compare. Splende grazie al movimento degli elettroni in un cristallo solido che non ha bisogno di essere caldo. Una domanda ben posta può durare più di tutte le risposte che il suo autore riesce a immaginare.",
+   "bridgePrompt": "Che cosa voglio davvero quando dico che mi serve una versione migliore di qualcosa?",
+   "question": "Come affronta Tesla la questione di una luce migliore?",
+   "options": [
+    "Nomina vari modi molto diversi in cui si potrebbe produrre",
+    "Spiega come portare alla perfezione la lampada del suo tempo",
+    "Sostiene che il bruciatore a gas è la luce più promettente"
+   ]
+  },
+  "tesla-inventions-researches-018": {
+   "headline": "La luce si capisce meglio con la fisica",
+   "insight": "Interi libri sulla luce possono aiutare uno studente meno di poche grandi idee della fisica. Tesla pensa che una materia studiata da sola resti un mucchio di fatti. Quando conosci le idee che la collegano a tutto ciò che la circonda, gli stessi fatti cominciano a spiegarsi a vicenda.",
+   "takeaway": "Scegli una cosa che sai su un tuo passatempo e fatti spiegare il perché da chi lo pratica.",
+   "sourceQuote": "È più importante che lo studente che intraprende lo studio dei fenomeni luminosi acquisisca una conoscenza approfondita di certe vedute moderne, piuttosto che leggere attentamente interi libri sull’argomento della luce stessa, scollegati da queste vedute.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVIII, Sulla luce e altri fenomeni ad alta frequenza, Introduzione — Alcune riflessioni sull’occhio (1894; Project Gutenberg #39272)",
+   "deepDive": "Tesla apre la conferenza del 1893 in un clima di riflessione. Ha parlato dell’occhio e di un futuro in cui il carbone si esaurisce e si ricava energia da cascate e maree. Poi passa all’insegnamento. Se parlasse a degli studenti, dice, cercherebbe soprattutto di imprimere in loro certe «vedute moderne», e immagina di cominciare da un dispositivo semplice, una bottiglia che accumula carica elettrica.\n\nLe vedute moderne di cui parla sono che luce ed elettricità vanno insieme. James Clerk Maxwell aveva elaborato la teoria negli anni Sessanta dell’Ottocento, e Hertz l’aveva confermata con gli esperimenti solo pochi anni prima che Tesla parlasse.\n\nQuel legame era giusto, ed è ancora alla base della fisica della luce. Altre parti delle sue vedute moderne non lo erano. Spiegava il collegamento con l’etere, che i fisici in seguito abbandonarono. È il rischio del suo consiglio. Una grande idea rende più facile tenere insieme i fatti, e può anche tenerli insieme nel modo sbagliato. Funziona meglio quando ai fatti è permesso ribattere.",
+   "bridgePrompt": "Quale grande idea mi ha finalmente chiarito una materia confusa?",
+   "question": "Che cosa consiglia Tesla di fare per prima cosa a chi studia la luce?",
+   "options": [
+    "Leggere ogni libro importante sulla luce prima di ogni altra cosa",
+    "Imparare le idee moderne più ampie a cui la luce è collegata",
+    "Ripetere con grande cura i più noti esperimenti sulla luce"
+   ]
+  },
+  "tesla-inventions-researches-019": {
+   "headline": "Le correnti variabili incontrano un’altra opposizione",
+   "insight": "Una grossa sbarra di metallo lascia passare facilmente una corrente costante. Se la corrente cambia molto in fretta, la stessa sbarra comincia a frenarla. Questa opposizione si chiama impedenza, e Tesla la trovava il più interessante di tutti gli effetti della corrente. Il comportamento di una cosa dipende da come la spingi, oltre che da che cos’è.",
+   "takeaway": "Sfila un foglio di carta da sotto una tazza prima lentamente e poi di scatto, e nota come cambia il comportamento della tazza.",
+   "sourceQuote": "Tra i vari fenomeni di corrente osservati, forse i più interessanti sono quelli dell’impedenza che i conduttori presentano a correnti che variano rapidamente.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVIII, Sulla luce e altri fenomeni ad alta frequenza, I fenomeni di impedenza (1894; Project Gutenberg #39272)",
+   "deepDive": "La frase apre una sezione della conferenza del 1893. Tesla ricorda una dimostrazione del suo precedente intervento a New York. Aveva mandato scariche elettriche improvvise attraverso una pesante sbarra di metallo. Tra due punti distanti solo pochi pollici c’era tensione sufficiente ad accendere una comune lampada. Con una corrente costante sarebbe impossibile, perché su una distanza così breve una sbarra di rame non oppone quasi resistenza.\n\nLa ragione è che una corrente che cambia crea un campo magnetico che cambia, il quale si oppone al cambiamento. Più il cambiamento è rapido, più forte è l’opposizione. Gli ingegneri uniscono questo effetto alla resistenza ordinaria e chiamano il totale impedenza, una parola introdotta dal fisico inglese Oliver Heaviside negli anni Ottanta dell’Ottocento.\n\nOggi l’idea fa parte delle basi dell’elettrotecnica, dagli altoparlanti alle antenne dei telefoni. Le dimostrazioni di Tesla erano eseguite da un esperto con tensioni pericolose, e sono cose da leggere soltanto. A noi basta l’idea generale: una prova fatta in condizioni calme e stabili può non dirti che cosa succede quando le cose si muovono in fretta.",
+   "bridgePrompt": "Che cosa nella mia vita va bene a ritmo lento ma resiste ai cambiamenti bruschi?",
+   "question": "Che cosa trova più interessante Tesla nelle correnti che cambiano rapidamente?",
+   "options": [
+    "La facilità con cui attraversano qualsiasi conduttore spesso",
+    "Il modo in cui lasciano un conduttore tale e quale a prima",
+    "L’opposizione che incontrano nei conduttori che attraversano"
+   ]
+  },
+  "tesla-inventions-researches-020": {
+   "headline": "Le vibrazioni reali non crescono senza limite",
+   "insight": "Un’altalena spinta al momento giusto va sempre più in alto, ma mai all’infinito. Man mano che il movimento cresce, crescono anche le perdite dovute all’attrito e all’aria, finché si mangiano tutto ciò che ogni spinta aggiunge. Tesla dice che questo vale per ogni vibrazione in natura. La crescita porta con sé il proprio freno.",
+   "takeaway": "Al parco spingi un’altalena ogni volta con la stessa spinta leggera e nota quando smette di salire.",
+   "sourceQuote": "Teoria ed esperimento mostrano entrambi che ciò è impossibile in Natura, perché man mano che l’oscillazione diventa sempre più vigorosa, le perdite nei corpi vibranti e nei mezzi circostanti aumentano rapidamente e frenano necessariamente la vibrazione, che altrimenti continuerebbe a crescere per sempre.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVIII, Sulla luce e altri fenomeni ad alta frequenza, Sulla risonanza elettrica (1894; Project Gutenberg #39272)",
+   "deepDive": "Tesla sta spiegando la risonanza, la forte risposta di un corpo quando viene spinto a tempo con il suo ritmo naturale. Si chiede se possa esistere una risonanza pura, che cresca per sempre. Teoria ed esperimento dicono entrambi di no. È una fortuna, aggiunge, perché altrimenti «non si può dire quali pericoli non starebbero in agguato per l’innocente sperimentatore».\n\nPorta esempi dalla meccanica di tutti i giorni. Gocce d’acqua che cadono nei momenti giusti possono far tremare una robusta sbarra d’acciaio. Un bicchiere si può rompere cantandogli contro la sua nota. Più piccole sono le perdite, più l’effetto colpisce.\n\nI limiti quindi ci sono di sicuro, ma possono essere molto alti. La risonanza può comunque danneggiare macchine ed edifici, e per questo gli ingegneri cercano di evitarla o aggiungono materiali che assorbono il movimento. Il passo riguarda anche un equivoco diffuso su Tesla. A volte si dice che avesse trovato il modo di ottenere energia infinita dalle vibrazioni. Qui dice chiaramente che la natura non lo permette.",
+   "bridgePrompt": "Che cosa rallenta naturalmente quando qualcosa nella mia vita cresce in fretta?",
+   "question": "Perché una vibrazione reale non continua a crescere per sempre?",
+   "options": [
+    "Il corpo smette di rispondere dopo un certo numero di spinte",
+    "Le perdite crescono con la vibrazione e la tengono a freno",
+    "Le spinte non si possono mai accordare al suo ritmo naturale"
+   ]
+  },
+  "tesla-inventions-researches-021": {
+   "headline": "Inviare segnali senza fili diventa pensabile",
+   "insight": "Tesla è convinto che i messaggi, e forse perfino l’energia, un giorno viaggeranno senza fili. Non lo considera più un sogno. Lo chiama un serio problema di ingegneria. Il cambio di etichetta conta, perché un sogno si ammira da lontano, mentre a un problema ci si mette a lavorare.",
+   "takeaway": "Trasforma un desiderio da “un giorno o l’altro” in un impegno scrivendo sul calendario di cucina il primo passo, con una data.",
+   "sourceQuote": "La mia convinzione è diventata così forte che non considero più questo piano di trasmissione di energia o di informazioni come una semplice possibilità teorica, ma come un serio problema di ingegneria elettrica, che un giorno dovrà essere realizzato.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVIII, Sulla luce e altri fenomeni ad alta frequenza, Sulla risonanza elettrica (1894; Project Gutenberg #39272)",
+   "deepDive": "Nella conferenza del 1893 Tesla dice che questo argomento occupa «costantemente» i suoi pensieri. Sa che la maggior parte degli scienziati non crederà che si possa fare presto. Il suo piano era disturbare lo stato elettrico dell’intera Terra con macchine potenti e captare il disturbo molto lontano.\n\nLa radio arrivò nel giro di pochi anni, grazie al lavoro di molte persone, tra cui Guglielmo Marconi e Tesla. Viaggia soprattutto sotto forma di onde elettromagnetiche, che non è proprio come Tesla se la immaginava. Spese anni e molto denaro per una torre a Wardenclyffe, a Long Island, pensata per inviare messaggi e più tardi energia in tutto il mondo. I soldi finirono e non entrò mai in funzione.\n\nQuindi una metà della previsione si è avverata in modo diverso, e l’altra metà no. Un messaggio ha bisogno di pochissima energia per essere compreso, mentre una lampada o un motore ne richiedono molta. La ricarica senza fili oggi esiste, ma funziona a breve distanza. Una forte convinzione può far nascere una grande impresa. Non può dirci quale metà dell’idea funzionerà.",
+   "bridgePrompt": "Quale dei miei sogni cambierebbe se lo trattassi come un problema da risolvere?",
+   "question": "Come considera ora Tesla l’invio di energia o messaggi senza fili?",
+   "options": [
+    "Un vero compito di ingegneria che un giorno andrà portato a termine",
+    "Una bella teoria che gli ingegneri non potranno mai mettere in pratica",
+    "Un’invenzione già pronta a cui servono solo i soldi per funzionare"
+   ]
+  },
+  "tesla-inventions-researches-022": {
+   "headline": "Il risultato più intenso non è per forza il più efficiente",
+   "insight": "Più potenza non porta sempre più luce. Tesla scoprì che ogni ampolla luminosa aveva una regolazione ottimale. Sopra quel punto l’energia in più andava sprecata, e anche sotto la luce rendeva poco per quello che costava. Trovare quel punto dipende da molte cose insieme, e la risposta completa la lascia a chi verrà dopo di lui.",
+   "takeaway": "Prova la tua zuppa preferita con un po’ meno sale del solito, poi aggiungine a pizzichi finché aggiungerne non la migliora più.",
+   "sourceQuote": "La condizione esatta in cui si ottiene il risultato migliore sembra dipendere da molte cose di natura diversa, e deve ancora essere studiata da altri sperimentatori, ma dovrà certamente essere rispettata quando si fanno funzionare tali ampolle fosforescenti, se si vogliono ottenere i risultati migliori.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXVIII, Sulla luce e altri fenomeni ad alta frequenza, Sui fenomeni luminosi prodotti da correnti ad alta frequenza e alto potenziale e osservazioni generali sull’argomento (1894; Project Gutenberg #39272)",
+   "deepDive": "È un passo della conferenza del 1893 sulle ampolle rivestite di materiale fosforescente, che brilla quando è colpito da minuscole particelle. Tesla riferisce quello che chiama il fatto più importante in questo genere di lavori. Qualunque siano la frequenza, il vuoto o il materiale, c’è sempre una tensione che dà la massima luce per l’energia spesa.\n\nPoi viene la frase citata. Sa che quel punto esiste, ma non sa esattamente che cosa lo determini. Entrano in gioco «molte cose di natura diversa», e la questione «deve ancora essere studiata da altri sperimentatori». Chi vuole buoni risultati dovrà tenerne conto.\n\nQui è facile confondere due misure. La luminosità è quanta luce ottieni. L’efficienza è quanta ne ottieni rispetto a ciò che ci metti. La regolazione più luminosa e quella più parsimoniosa spesso non coincidono, e lo stesso vale per le auto e per molte macchine. Le sue osservazioni riguardano ampolle sperimentali e tensioni pericolose, quindi non sono una guida per le lampade di oggi.",
+   "bridgePrompt": "In che cosa ho superato il punto in cui sforzarmi di più aiuta?",
+   "question": "Che cosa scoprì Tesla sul funzionamento delle sue ampolle fosforescenti?",
+   "options": [
+    "Non c’è una condizione migliore, perché ogni ampolla si comporta a caso",
+    "C’è una condizione migliore, e dipende da molte cose diverse",
+    "C’è una sola condizione migliore, e lui l’ha già definita del tutto"
+   ]
+  },
+  "tesla-inventions-researches-023": {
+   "headline": "Anche un contatore ingegnoso ha bisogno di utenti",
+   "insight": "L’ingegno da solo non tiene in vita un’invenzione. Martin dice che un certo tipo di contatore elettrico ha bisogno di ogni vantaggio in più, per quanto ingegnoso sia il progetto. Le persone tengono uno strumento perché è facile da leggere, piccolo, economico e affidabile. L’idea brillante che c’è dentro è solo una parte del motivo.",
+   "takeaway": "Regala un aggeggio da cucina ingegnoso che non usi mai e chiediti che cosa ha fatto vincere quello semplice.",
+   "sourceQuote": "I contatori elettrolitici sembrano aver bisogno di ogni vantaggio ausiliario per diventare stabilmente popolari e di successo, per quanto ingegno possa essere mostrato nel loro progetto.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XXXV, Contatore elettrolitico registratore (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
+   "deepDive": "Le prime società elettriche avevano bisogno di un modo equo per far pagare i clienti. Una risposta fu il contatore elettrolitico, in cui la corrente deposita lentamente del metallo, e la quantità indica quanta elettricità è stata usata. La società di Edison aveva usato contatori di questo tipo. Qualcuno doveva estrarre le lastre di metallo e pesarle.\n\nMartin descrive la versione migliorata di Tesla. L’utente legge il risultato direttamente da uno strumento, senza pesare nulla. Tutta la corrente lo attraversa, e i cambi di temperatura contano poco. Si dice anche che sia compatto ed economico. Dopo aver elencato questi pregi, chiude il breve capitolo con l’asciutta osservazione citata qui.\n\nSembra che avesse intuito il futuro. Presto presero il sopravvento i contatori con un disco rotante, mosso dalla corrente stessa. Non richiedevano chimica, si leggevano a colpo d’occhio e rimasero nelle case per circa un secolo. Il contatore di Tesla aveva vantaggi veri, ma Martin li riporta soprattutto come affermazioni, e il progetto oggi è una nota a piè di pagina. Anche una buona soluzione può perdere contro una con cui è più semplice convivere.",
+   "bridgePrompt": "Quale dei miei strumenti mi piace in teoria ma non uso quasi mai?",
+   "question": "Che cosa dice Martin dei contatori elettrolitici?",
+   "options": [
+    "Per quanto economici, richiedono un progetto molto più ingegnoso",
+    "Per quanto funzionino bene, sono troppo difficili da leggere per i più",
+    "Per quanto ingegnosi, hanno bisogno di ogni vantaggio pratico"
+   ]
+  },
+  "tesla-inventions-researches-024": {
+   "headline": "Un effetto può finire per capovolgersi",
+   "insight": "Un effetto può crescere, stabilizzarsi, calare e poi trasformarsi nel suo contrario. Tesla descrive correnti in un disco rotante che all’inizio rafforzano il campo magnetico di una macchina. Fallo girare sempre più veloce e l’aiuto si riduce a zero, poi comincia a fare danno. Ciò che è vero a una velocità può essere falso a un’altra.",
+   "takeaway": "Alza a piccoli passi il volume della radio o il calore della doccia e fermati quando aumentare smette di essere piacevole.",
+   "sourceQuote": "Per una certa velocità ci sarebbe un’azione eccitatrice massima; poi, a velocità più alte, essa diminuirebbe gradualmente fino a zero e infine si invertirebbe, cioè l’effetto risultante delle correnti parassite sarebbe di indebolire il campo.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XLI, Miglioramento dei generatori “unipolari”, Note su una dinamo unipolare (1894; Project Gutenberg #39272)",
+   "deepDive": "Questa nota riguarda una dinamo unipolare, un generatore semplice fatto di un disco di metallo che gira tra dei magneti. Faraday aveva costruito la prima nel 1831. Mentre il disco gira, al suo interno si formano correnti a vortice. Tesla mostra che in una certa disposizione, dove la corrente può scegliere tra due percorsi, questi vortici alimentano in parte il magnete e aiutano a mantenerlo forte.\n\nL’aiuto dipende dai tempi. Le correnti restano un po’ indietro rispetto al movimento, e il ritardo conta di più man mano che la velocità aumenta. A una certa velocità il beneficio è massimo. Oltre, scende a zero e poi si inverte, così che le correnti indeboliscono il campo.\n\nAggiunge di aver visto un’inversione simile nei motori, dove la forza di rotazione cambiava direzione ad alta velocità. Il passo riguarda una macchina particolare, e Tesla non sostiene che tutto si comporti così. Mette però in guardia dal tracciare una linea retta attraverso poche misure e prolungarla quanto ci pare. Tra «di più aiuta» e «di più fa male» c’è spesso un punto massimo, e lo si trova solo andando a vedere.",
+   "bridgePrompt": "Quale mia buona abitudine diventa dannosa quando esagero?",
+   "question": "Che cosa succede all’effetto utile se la velocità continua a salire?",
+   "options": [
+    "Raggiunge un massimo, svanisce e poi agisce al contrario",
+    "All’inizio cresce in fretta e poi resta al suo massimo",
+    "Si attenua poco alla volta ma continua sempre ad aiutare"
+   ]
+  },
+  "tesla-inventions-researches-025": {
+   "headline": "Un moto economico può comunque avere un ritmo irregolare",
+   "insight": "Fare una cosa con poco spreco e farla con regolarità sono due conquiste distinte. Tesla dovette prima costruire una macchina che continuasse a vibrare avanti e indietro senza sprecare energia. Poi dovette fare in modo che ogni oscillazione durasse esattamente lo stesso tempo. Risolvere il primo problema non risolse il secondo. Riuscire sotto un aspetto ci dice poco sull’altro.",
+   "takeaway": "Batti un ritmo costante sul tavolo per un minuto con un orologio che ticchetta vicino e nota quando vai fuori tempo.",
+   "sourceQuote": "Perfezionare la parte meccanica dell’apparecchio in modo che le oscillazioni fossero mantenute con economia era una cosa, e il signor Tesla accennò nella sua conferenza alle grandi difficoltà che aveva incontrato all’inizio per riuscirci. Ma produrre oscillazioni di periodo costante era un altro compito di proporzioni tutt’altro che modeste.",
+   "sourceCitation": "The Inventions, Researches and Writings of Nikola Tesla, Capitolo XLIII, Gli oscillatori meccanici ed elettrici di Tesla (Thomas Commerford Martin; 1894; Project Gutenberg #39272)",
+   "deepDive": "Martin scrive degli oscillatori che Tesla mostrò a Chicago nel 1893, al tempo dell’Esposizione mondiale. Un pistone, spinto da aria compressa o vapore, andava avanti e indietro molto rapidamente, a volte con un tremito che si vedeva appena. Le bobine di filo fissate al pistone si muovevano in un campo magnetico e producevano corrente elettrica. Era un motore e un generatore in uno.\n\nIl ritmo regolare era importante perché la corrente prendeva la cadenza dal pistone. Tesla usava tre metodi per tenerlo stabile: camere di dimensioni scelte con cura, un cuscino d’aria che faceva da molla e il circuito elettrico stesso, accordato sullo stesso ritmo in modo da riportare il pistone a tempo.\n\nMartin ammirava Tesla e dice poco dei difetti. La macchina non sostituì le turbine a vapore, che diventarono il modo normale di azionare i generatori. Gli orologiai conoscono lo stesso doppio problema. Un orologio può andare un anno con una sola pila e perdere comunque un minuto alla settimana, e correggere un difetto non fa nulla per l’altro.",
+   "bridgePrompt": "In che cosa sono efficiente ma non costante, o il contrario?",
+   "question": "Quali sono i due compiti che Martin tiene distinti?",
+   "options": [
+    "Mantenere il moto con poco spreco e tenerne costante il ritmo",
+    "Avviare il moto a mano e fermarlo al momento giusto",
+    "Rendere il moto il più forte possibile e farlo silenzioso"
+   ]
+  }
+ }
+}

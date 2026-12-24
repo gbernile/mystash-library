@@ -14,6 +14,7 @@ import { Artwork } from '../components/Artwork';
 import { AskGuide } from '../components/AskGuide';
 import { Deeper, Idea } from '../components/CardText';
 import { Icon } from '../components/Icon';
+import { InEnglish } from '../components/InEnglish';
 import { MissingIdea } from '../components/NotHere';
 import { QuizQuestion } from '../components/QuizQuestion';
 import { useScrollArrows } from '../components/ScrollArrows';
@@ -22,10 +23,11 @@ import { useLibrary } from '../content/LibraryProvider';
 import type { Book, Card } from '../content/types';
 import { useWalk } from '../content/useWalk';
 import { thud, tick } from '../haptics';
+import { language, number, t } from '../i18n';
 import { useNav, type Routes, type Walk } from '../navigation/routes';
 import { useProgress } from '../progress/ProgressProvider';
 import { useStories } from '../sources/StoriesProvider';
-import { colors, fonts, useStage } from '../theme';
+import { colors, fonts, sheet, useStage } from '../theme';
 import { DebatePane, TalkPane } from './HallScreens';
 
 export function IdeaScreen({ route }: StaticScreenProps<Routes['Idea']>) {
@@ -90,8 +92,8 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
     opacity: 1 - Math.min(0.6, Math.abs(slide.value) / width),
   }));
 
-  const where = walk === 'today' ? `Idea ${at + 1} of today’s ${count}` : walk === 'kept' ? `${at + 1} of ${count} kept` : `Idea ${at + 1} of ${count}`;
-  const nextLabel = walk === 'today' && at === count - 1 ? 'Finish for today' : 'Next idea';
+  const where = walk === 'today' ? t('Idea {n} of today’s {count}', { n: at + 1, count }) : walk === 'kept' ? t('{n} of {count} kept', { n: at + 1, count }) : t('Idea {n} of {count}', { n: at + 1, count });
+  const nextLabel = walk === 'today' && at === count - 1 ? t('Finish for today') : t('Next idea');
   const pictureHeight = Math.max(330, height * 0.56);
 
   return (
@@ -114,44 +116,45 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
               </Small>
               <Small style={{ color: colors.amber }}>{where}</Small>
             </Pressable>
+            <InEnglish book={book} cards={[card]} />
             <Listen card={card} book={book} walk={walk} />
             <Idea card={card} at={lineAt} />
             <WindowPane card={card} />
             <TalkPane book={book} cardId={card.id} />
             <DebatePane cardId={card.id} />
             <View>
-              <Fold title="Go deeper" opened={speaking === card.id && settings.deeper}>
+              <Fold title={t('Go deeper')} opened={speaking === card.id && settings.deeper}>
                 <Deeper card={card} at={lineAt} />
                 {features.fullText && book.fullText ? (
-                  <Go label="Read it in the book" onPress={() => nav.navigate('Read', { bookId: book.id, card: card.id })} />
+                  <Go label={t('Read it in the book')} onPress={() => nav.navigate('Read', { bookId: book.id, card: card.id })} />
                 ) : card.sourceUrl?.startsWith('https://') ? (
-                  <Go label="Read the original" onPress={() => Linking.openURL(card.sourceUrl!)} />
+                  <Go label={t('Read the original')} onPress={() => Linking.openURL(card.sourceUrl!)} />
                 ) : null}
               </Fold>
               {features.guide && (
-                <Fold title="Ask the guide">
+                <Fold title={t('Ask the guide')}>
                   <AskGuide card={card} book={book} />
                 </Fold>
               )}
               {card.quiz && (
-                <Fold title="Test yourself">
+                <Fold title={t('Test yourself')}>
                   <QuizQuestion card={card} />
                 </Fold>
               )}
               {book.art && (
-                <Fold title="About the picture">
+                <Fold title={t('About the picture')}>
                   <Body delta={-0.5}>
                     {book.art.title}. {book.art.artist}, {book.art.date}. {book.art.source}.
                   </Body>
                 </Fold>
               )}
               <View style={styles.ends}>
-                {hasPrevious ? <Go quiet label="Previous" onPress={() => go(-1)} /> : <View />}
+                {hasPrevious ? <Go quiet label={t('Previous')} onPress={() => go(-1)} /> : <View />}
                 {hasNext ? (
                   <Go label={nextLabel} onPress={() => go(1)} />
                 ) : (
                   <Go
-                    label={walk === 'kept' ? 'Back to what you took' : `Back to ${book.category}`}
+                    label={walk === 'kept' ? t('Back to what you took') : t('Back to {room}', { room: t(book.category) })}
                     onPress={() =>
                       walk === 'kept' ? nav.navigate('Take', undefined, { pop: true }) : nav.navigate('Room', { room: book.category }, { pop: true })
                     }
@@ -169,7 +172,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
           <PlanButton />
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={isKept ? 'Take this idea out of your private collection' : 'Keep this idea'}
+            accessibilityLabel={isKept ? t('Take this idea out of your private collection') : t('Keep this idea')}
             aria-selected={isKept}
             onPress={() => {
               thud();
@@ -189,7 +192,7 @@ function Reader({ card, book, walk, at, count, go }: { card: Card; book: Book; w
 function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
   const nav = useNav();
   const { settings, toggleSetting } = useProgress();
-  const { speaking, silent, play, pause, changeSpeed, goDeeper } = useNarrator();
+  const { speaking, silent, whySilent, play, pause, changeSpeed, goDeeper } = useNarrator();
   const on = speaking === card.id;
   // Turning the page, or leaving, stops the voice. Not when the audio guide has just taken over.
   const mine = useRef(false);
@@ -217,25 +220,25 @@ function Listen({ card, book, walk }: { card: Card; book: Book; walk: Walk }) {
   };
   return (
     <View>
-      <View style={styles.listen}>
+      <View style={[styles.listen, language() !== 'en' && styles.listenWraps]}>
         {LENGTHS.map(({ deeper, label, hint }) => {
           const reading = on && settings.deeper === deeper;
           return (
-            <Pressable key={label} accessibilityRole="button" accessibilityLabel={reading ? `Pause. ${label}` : `${label}: ${hint}`} onPress={() => listen(deeper)} style={styles.listenButton}>
+            <Pressable key={label} accessibilityRole="button" accessibilityLabel={reading ? t('Pause. {length}', { length: t(label) }) : `${t(label)}: ${t(hint)}`} onPress={() => listen(deeper)} style={styles.listenButton}>
               <Icon name={reading ? 'pause' : 'sound'} color={colors.amber} />
-              <Text style={[styles.listenText, { color: colors.amber }]}>{label}</Text>
+              <Text style={[styles.listenText, { color: colors.amber }]}>{t(label)}</Text>
             </Pressable>
           );
         })}
-        <Pressable accessibilityRole="button" accessibilityLabel={`Speed ${settings.speed}. Change it`} onPress={changeSpeed} style={styles.listenButton}>
-          <Text style={styles.listenText}>{settings.speed}x</Text>
+        <Pressable accessibilityRole="button" accessibilityLabel={t('Speed {speed}. Change it', { speed: number(settings.speed) })} onPress={changeSpeed} style={styles.listenButton}>
+          <Text style={styles.listenText}>{number(settings.speed)}x</Text>
         </Pressable>
       </View>
       <Pressable accessibilityRole="button" onPress={handsFree} style={[styles.listenButton, styles.handsFree]}>
-        <Text style={styles.listenText}>Hands-free, idea after idea</Text>
+        <Text style={styles.listenText}>{t('Hands-free, idea after idea')}</Text>
         <Icon name="next" size={18} color={colors.soft} />
       </Pressable>
-      {silent === card.id && <Small>The voice didn’t start. Check that your device has an English voice.</Small>}
+      {silent === card.id && <Small>{whySilent(card, false)}</Small>}
     </View>
   );
 }
@@ -256,21 +259,23 @@ function WindowPane({ card }: { card: Card }) {
         {!open && <View style={[styles.glass, styles.dark]} />}
       </View>
       <View style={{ flex: 1 }}>
-        <Text style={styles.paneTitle}>{open ? 'Look out of the window' : 'The window is dark'}</Text>
+        <Text style={styles.paneTitle}>{open ? t('Look out of the window') : t('The window is dark')}</Text>
         <Small>
-          {open ? 'Something in the news fits this idea.' : 'The window brightens when the idea ties to current stories.'}
+          {open ? t('Something in the news fits this idea.') : t('The window brightens when the idea ties to current stories.')}
         </Small>
-        {!open && leads && <Small style={{ color: colors.amber }}>{features.guide ? 'Ask your AI to look further' : ''}{features.guide && features.contributors ? ', or offer a story' : features.contributors ? 'Offer a story' : ''}</Small>}
+        {!open && leads && <Small style={{ color: colors.amber }}>{features.guide ? (features.contributors ? t('Ask your AI to look further, or offer a story') : t('Ask your AI to look further')) : t('Offer a story')}</Small>}
       </View>
     </Pressable>
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   idea: { marginTop: -74, paddingHorizontal: 28, gap: 18 },
   tools: { flexDirection: 'row', gap: 10 },
   headline: { fontSize: 43, lineHeight: 44 },
   listen: { flexDirection: 'row', justifyContent: 'space-between', borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
+  /** Longer words than the English ones take a second row on a narrow phone. */
+  listenWraps: { flexWrap: 'wrap', columnGap: 6 },
   listenButton: { minHeight: 48, minWidth: 48, flexDirection: 'row', alignItems: 'center', gap: 10 },
   handsFree: { justifyContent: 'space-between', borderBottomWidth: 1, borderColor: colors.line },
   listenText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.ivory },
@@ -279,4 +284,4 @@ const styles = StyleSheet.create({
   dark: { position: 'absolute', backgroundColor: 'rgba(8,5,4,0.84)' },
   paneTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 27, color: colors.ivory, marginBottom: 5 },
   ends: { flexDirection: 'row', justifyContent: 'space-between', borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 10 },
-});
+}));

@@ -1,4 +1,6 @@
-import { Platform, useWindowDimensions } from 'react-native';
+import { Platform, StyleSheet, useWindowDimensions } from 'react-native';
+
+import { language } from './i18n';
 
 export const colors = {
   night: '#080504',
@@ -12,12 +14,49 @@ export const colors = {
   stamp: '#8E1F17',
 };
 
-export const fonts = {
+const LATIN = {
   display: 'LibreCaslonCondensed_400Regular',
   text: 'LibreCaslonText_400Regular',
   italic: 'LibreCaslonText_400Regular_Italic',
   hand: 'HomemadeApple_400Regular',
 };
+/** None of the museum's own fonts has Russian letters. These come closest among those that do. */
+const CYRILLIC: typeof LATIN = {
+  display: 'Oranienbaum_400Regular',
+  text: 'PTSerif_400Regular',
+  italic: 'PTSerif_400Regular_Italic',
+  hand: 'MarckScript_400Regular',
+};
+const current = () => (language() === 'ru' ? CYRILLIC : LATIN);
+
+/** The fonts of the language on show. In styles they need sheet(), which looks them up again when it changes. App.tsx loads the files. */
+export const fonts = {
+  get display() {
+    return current().display;
+  },
+  get text() {
+    return current().text;
+  },
+  get italic() {
+    return current().italic;
+  },
+  get hand() {
+    return current().hand;
+  },
+};
+
+/** StyleSheet.create for styles with a font in them. They are made once for each set of fonts. */
+export function sheet<const T extends Parameters<typeof StyleSheet.create>[0]>(make: () => T): T {
+  const made = new Map<object, T>();
+  const styles = () => {
+    const set = current();
+    if (!made.has(set)) made.set(set, StyleSheet.create(make()) as unknown as T);
+    return made.get(set)!;
+  };
+  const now = {} as T;
+  for (const name of Object.keys(styles()) as (keyof T)[]) Object.defineProperty(now, name, { enumerable: true, get: () => styles()[name] });
+  return now;
+}
 
 /** The app is drawn for a phone; on a wide browser window it stays a phone-wide column. */
 export const MAX_WIDTH = 430;

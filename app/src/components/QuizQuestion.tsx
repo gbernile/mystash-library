@@ -3,6 +3,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import type { Card } from '../content/types';
 import { verdict } from '../haptics';
+import { t } from '../i18n';
 import { useProgress } from '../progress/ProgressProvider';
 import { colors } from '../theme';
 import { Body } from './ui';
@@ -37,7 +38,7 @@ export function QuizQuestion({ card }: { card: Pick<Card, 'id' | 'quiz'> }) {
           >
             <Body delta={-1} style={answered && (right ? { color: '#F0BE84' } : { color: '#9A8D7D' })}>
               {option}
-              {answered && right ? (correct ? ' (correct)' : ' (the answer was this one)') : ''}
+              {answered && right ? (correct ? ` ${t('(correct)')}` : ` ${t('(the answer was this one)')}`) : ''}
             </Body>
           </Pressable>
         );

@@ -1,6 +1,13 @@
 import type { Book, Card } from '../content/types';
+import { t } from '../i18n/index.ts';
+import type { Language } from '../i18n/languages.ts';
 
-type Words = Pick<Card, 'insight' | 'takeaway' | 'sourceQuote' | 'deepDive'>;
+type Words = Pick<Card, 'insight' | 'takeaway' | 'sourceQuote' | 'deepDive' | 'language' | 'original'>;
+
+/** The language the quotation is in: a translated card can still have the English one (translated.ts). */
+export const quoteLanguage = ({ language = 'en', original }: Pick<Words, 'language' | 'original'>): Language => (original === undefined ? 'en' : language);
+/** The quotation in the quotation marks of its language. */
+const quoted = (card: Words) => (quoteLanguage(card) === 'en' ? `“${card.sourceQuote}”` : t('“{quote}”', { quote: card.sourceQuote }));
 
 /** Something the voice says in one go, and its place in the script. */
 export type Line = { text: string; at: number };
@@ -14,7 +21,7 @@ export function partsOf(card: Words): Part[] {
   return [
     part('insight', false, card.insight),
     part('takeaway', false, card.takeaway),
-    part('quote', true, `“${card.sourceQuote}”`),
+    part('quote', true, quoted(card)),
     ...card.deepDive.split(/\n+/).map((text, i) => part(`deeper-${i}`, true, text)),
   ];
 }
@@ -23,11 +30,18 @@ export function partsOf(card: Words): Part[] {
 export function scriptFor(card: Words & Pick<Card, 'headline'>, book: Pick<Book, 'author' | 'shortTitle'>, deeper: boolean) {
   const headline = /[.!?]$/.test(card.headline) ? card.headline : `${card.headline}.`;
   const parts = partsOf(card).filter((part) => deeper || !part.deeper);
+  const fromBook = (text: string) => (quoteLanguage(card) === 'en' ? `From the book: ${text}` : t('From the book: {text}', { text }));
   return [
     headline,
     `${book.author}, ${book.shortTitle}.`,
-    ...parts.flatMap(({ name, lines }) => lines.map(({ text }, i) => (name === 'quote' && i === 0 ? `From the book: ${text}` : text))),
+    ...parts.flatMap(({ name, lines }) => lines.map(({ text }, i) => (name === 'quote' && i === 0 ? fromBook(text) : text))),
   ];
+}
+
+/** The language of each line in the script, for the voice. */
+export function languagesOf(card: Words): (at: number) => Language {
+  const english = new Set(partsOf(card).flatMap(({ name, lines }) => (name === 'quote' && quoteLanguage(card) === 'en' ? lines.map(({ at }) => at) : [])));
+  return (at) => (english.has(at) ? 'en' : (card.language ?? 'en'));
 }
 
 /** Which paragraph a line is in, and how far down it. Phones can't tell, but the share of letters before it comes close. */
@@ -52,9 +66,9 @@ const LONGEST = 200;
 /** Splits after . ! or ? when a new sentence follows, but not after initials and titles such as "J. S." or "Dr." */
 export function sentences(text: string) {
   const parts: string[] = [];
-  for (const piece of text.trim().split(/(?<=[.!?]["”’)]?)\s+(?=["“‘(]?[A-Z0-9])/)) {
+  for (const piece of text.trim().split(/(?<=[.!?…](?:["”’“‘)]|\s?»)?)\s+(?=(?:["“‘(„‚]|«\s?|[¿¡]|—\s)*[\p{Lu}0-9])/u)) {
     const before = parts.at(-1);
-    if (before && /(?:^|\s)(?:[A-Z]|Mr|Mrs|Ms|Dr|St|No|vs)\.$/.test(before)) parts[parts.length - 1] = `${before} ${piece}`;
+    if (before && /(?:^|\s)(?:\p{Lu}|Mr|Mrs|Ms|Dr|St|No|vs|[Ss]ig|[Dd]ott|[Pp]rof|cap|pag|Sr|Sra|Ud|bzw|Nr|Kap|гл|стр|св)\.$/u.test(before)) parts[parts.length - 1] = `${before} ${piece}`;
     else if (piece) parts.push(piece);
   }
   return parts;
@@ -69,10 +83,25 @@ export type Voice = {
   localService?: boolean;
 };
 
-/** The most natural English voice on the device, if one stands out. */
-export function bestVoice(voices: Voice[]) {
-  const rank = (v: Voice) =>
-    (/enhanced|premium|natural|neural/i.test(`${v.quality} ${v.name}`) ? 4 : 0) + (/google/i.test(v.name) ? 2 : 0) + (/^en[-_](GB|US)/i.test(v.language) ? 1 : 0);
-  const [best] = voices.filter((v) => /^en\b|^en[-_]/i.test(v.language)).sort((a, b) => rank(b) - rank(a));
-  return best && rank(best) > 1 ? best : undefined;
+/** Where each language is best spoken from, the best first. Spanish here is that of the Americas, so Spain comes after everything else. */
+const REGIONS: Record<Language, string[]> = { en: ['US', 'GB'], it: ['IT'], es: ['US', 'MX', '419'], ru: ['RU'], fr: ['FR'], de: ['DE'] };
+/** Apple's comic voices, which come in every language and before the real ones. */
+const COMIC = /^(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i;
+
+const speaks = (voice: Voice, language: Language) => voice.language.toLowerCase().split(/[-_]/)[0] === language;
+export const hasVoice = (voices: Voice[], language: Language) => voices.some((voice) => speaks(voice, language));
+
+/**
+ * The most natural voice for a language on this device. English only names one that stands out, and leaves the rest to the device.
+ * For any other language the best there is, because the device's own choice may speak another language.
+ */
+export function bestVoice(voices: Voice[], language: Language = 'en') {
+  const region = (v: Voice) => {
+    const place = REGIONS[language].indexOf(v.language.split(/[-_]/)[1]?.toUpperCase() ?? '');
+    if (language !== 'es') return place >= 0 ? 1 : 0;
+    return place >= 0 ? 30 - place * 10 : /[-_]ES\b/i.test(v.language) ? 0 : 5;
+  };
+  const rank = (v: Voice) => (/enhanced|premium|natural|neural/i.test(`${v.quality} ${v.name}`) ? 4 : 0) + (/google/i.test(v.name) ? 2 : 0) + region(v) - (language !== 'en' && COMIC.test(v.name) ? 3 : 0);
+  const [best] = voices.filter((v) => speaks(v, language)).sort((a, b) => rank(b) - rank(a));
+  return best && (language !== 'en' || rank(best) > 1) ? best : undefined;
 }

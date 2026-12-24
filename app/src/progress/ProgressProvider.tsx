@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, use, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
 
 import { bookIdOf } from '../content/library';
+import { language } from '../i18n';
 import { streakFrom, today } from './days';
 import { onOtherTab } from './otherTabs';
 import { EMPTY, join, parseSaved, type Saved } from './saved';
@@ -26,6 +27,7 @@ type Progress = Saved & {
   toggleSetting: (name: Switch) => void;
   setReminder: (hour: number | null) => void;
   setSpeed: (speed: number) => void;
+  setLanguage: (language: string) => void;
 };
 
 const ProgressContext = createContext<Progress | null>(null);
@@ -68,7 +70,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const toggleKept = useCallback((id: string, headline: string) => {
     setSaved((s) => ({
       ...s,
-      kept: s.kept.some((k) => k.id === id) ? s.kept.filter((k) => k.id !== id) : [...s.kept, { id, headline }],
+      kept: s.kept.some((k) => k.id === id) ? s.kept.filter((k) => k.id !== id) : [...s.kept, { id, headline, ...(language() === 'en' ? {} : { language: language() }) }],
     }));
   }, []);
   const answerQuiz = useCallback((id: string, correct: boolean) => {
@@ -95,6 +97,10 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     setSaved((s) => ({ ...s, settings: { ...s.settings, speed } }));
   }, []);
 
+  const setLanguage = useCallback((next: string) => {
+    setSaved((s) => ({ ...s, settings: { ...s.settings, language: next } }));
+  }, []);
+
   const value = useMemo(() => {
     const readPerBook = new Map<string, number>();
     for (const id of saved.read) readPerBook.set(bookIdOf(id), (readPerBook.get(bookIdOf(id)) ?? 0) + 1);
@@ -113,8 +119,9 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       toggleSetting,
       setReminder,
       setSpeed,
+      setLanguage,
     };
-  }, [saved, ready, markRead, toggleKept, answerQuiz, setBookmark, setTour, setGreeted, toggleSetting, setReminder, setSpeed]);
+  }, [saved, ready, markRead, toggleKept, answerQuiz, setBookmark, setTour, setGreeted, toggleSetting, setReminder, setSpeed, setLanguage]);
 
   return <ProgressContext value={value}>{children}</ProgressContext>;
 }

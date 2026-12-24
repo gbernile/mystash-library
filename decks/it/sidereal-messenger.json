@@ -1,0 +1,384 @@
+{
+ "language": "it",
+ "book": "sidereal-messenger",
+ "title": "Sidereus Nuncius",
+ "author": "Galileo Galilei",
+ "reviewed": true,
+ "cards": {
+  "sidereal-messenger-001": {
+   "headline": "Galileo migliorò il cannocchiale un passo alla volta",
+   "insight": "Galileo non si fermò quando il suo primo cannocchiale funzionò. Faceva sembrare le cose tre volte più vicine. Il secondo ingrandiva più di sessanta volte, calcolando l’area, e il terzo quasi mille. Ogni strumento era un passo verso il successivo, e spendere più lavoro e denaro sulle lenti aprì un cielo che nessuno aveva mai visto.",
+   "takeaway": "Migliora una caratteristica di uno strumento che usi spesso, poi verifica se la modifica aiuta davvero.",
+   "sourceQuote": "Accostando poi l’occhio alla lente concava, vidi gli oggetti abbastanza grandi e vicini, poiché apparivano a un terzo della distanza e nove volte più grandi di quando si guardano con il solo occhio naturale. Poco dopo costruii un altro cannocchiale con maggiore accuratezza, che ingrandiva gli oggetti più di sessanta volte. Infine, non risparmiando né fatica né spesa, riuscii a costruirmi uno strumento così eccellente che gli oggetti visti attraverso di esso appaiono ingranditi quasi mille volte, e più di trenta volte più vicini che se guardati con le sole facoltà naturali della vista.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — la costruzione del cannocchiale (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "All’inizio del libro Galileo racconta come arrivò al cannocchiale. Aveva sentito dire che un olandese aveva costruito un congegno che avvicinava le cose lontane. Dice di averne ricavato il principio dalla teoria della rifrazione e di essersene costruito uno. Era un tubo di piombo con due lenti di vetro: davanti una bombata verso l’esterno, e all’occhio una incavata.\n\nI suoi numeri possono confondere, perché usa due misure. Una cosa che sembra tre volte più vicina appare anche tre volte più larga, quindi copre un’area nove volte maggiore. “Quasi mille volte più grandi” equivale perciò a poco più di trenta volte più vicini. Oggi la potenza di un telescopio si indica nel secondo modo, quello lineare, con il numero più piccolo.\n\nGalileo non inventò il cannocchiale, e non dice di averlo fatto. A distinguerlo fu che lo migliorò in fretta e lo puntò sul cielo notte dopo notte. Il forte ingrandimento da solo non sarebbe bastato. Servivano anche lenti limpide, e la maggior parte di quelle fatte allora non lo era.",
+   "bridgePrompt": "Come fece Galileo a migliorare il cannocchiale?",
+   "question": "Che cosa cambiò nei cannocchiali che Galileo costruì uno dopo l’altro?",
+   "options": [
+    "L’ingrandimento aumentò da un modello all’altro",
+    "L’ingrandimento diminuì da un modello all’altro",
+    "L’ingrandimento restò uguale in tutti i modelli"
+   ]
+  },
+  "sidereal-messenger-002": {
+   "headline": "Un muro diventa uno strumento di misura",
+   "insight": "Puoi verificare quanto è potente un cannocchiale con nient’altro che un muro e due pezzi di carta. Guarda il pezzo piccolo nel cannocchiale con un occhio e quello grande con l’altro. Se sembrano della stessa misura, la differenza tra i due ti dice quanto ingrandisce lo strumento.",
+   "takeaway": "Misura due oggetti simili prima di giudicare a occhio quale sia il più grande.",
+   "sourceQuote": "Ma affinché ciascuno possa essere un po’ più sicuro del potere d’ingrandimento del proprio strumento, prepari due cerchi, o due quadrati di carta, uno dei quali sia 400 volte maggiore dell’altro, e ciò avverrà quando il diametro del maggiore sarà lungo venti volte il diametro dell’altro. Poi guardi da lontano, contemporaneamente, le due superfici fissate allo stesso muro, la minore con un occhio accostato al cannocchiale e la maggiore con l’altro occhio, nudo; il che si può fare senza difficoltà nello stesso istante con entrambi gli occhi aperti. Allora le due figure appariranno della stessa grandezza, se lo strumento ingrandisce gli oggetti nella proporzione voluta.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — come misurare l’ingrandimento (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Galileo ha appena detto ai lettori che serve un buon cannocchiale per vedere ciò che ha visto lui. Uno debole, avverte, non mostrerà nulla del genere. Perciò offre un modo semplice per controllarlo. Il quadrato grande è largo venti volte quello piccolo, quindi la sua area è quattrocento volte maggiore.\n\nIl trucco è tenere aperti entrambi gli occhi. Uno riceve la vista ingrandita e l’altro quella normale, e la mente le mette una accanto all’altra. Senza un confronto così si può dire solo che le cose sembrano “molto più grandi”. Con il confronto si ha un numero.\n\nI suoi lettori erano sparsi per l’Europa, e molti dubitavano di ciò che affermava. Una prova che chiunque poteva fare a casa li aiutava a giudicare da sé. Oggi chi costruisce questi strumenti calcola l’ingrandimento a partire dalle lenti e lo misura con apparecchi appositi. Il suo metodo è solo approssimativo, perché di rado le due immagini sono ugualmente nitide, ma funziona ancora.",
+   "bridgePrompt": "Come posso controllare se uno strumento ingrandisce davvero quanto promette?",
+   "question": "Quanto è grande l’area del cerchio di prova maggiore?",
+   "options": [
+    "Quattrocento volte quella del cerchio minore",
+    "Cento volte quella del cerchio minore",
+    "Duecento volte quella del cerchio minore"
+   ]
+  },
+  "sidereal-messenger-003": {
+   "headline": "Piccoli fori per misurare le distanze tra stelle",
+   "insight": "Per dire dove si trovano le stelle, bisogna misurare le distanze tra l’una e l’altra. Galileo propone lamine di metallo con fori di varie grandezze, da mettere sopra la lente del cannocchiale. Ogni foro lascia passare una porzione di cielo di ampiezza nota. Cambiando lamina, può valutare il piccolo angolo tra due stelle con un errore di uno o due primi d’arco.",
+   "takeaway": "Stima la larghezza di un tavolo da un punto fisso, poi misurala per vedere quanto ci sei andato vicino.",
+   "sourceQuote": "Noto dunque il rapporto tra la distanza EH e la linea HI, potremo trovare, per mezzo di una tavola dei seni, la grandezza dell’angolo sotteso all’occhio dall’oggetto HI, che troveremo contenere solo alcuni primi. Ma se adattiamo alla lente CD sottili lamine di metallo forate, alcune con aperture più grandi, altre più piccole, mettendo sopra la lente ora una lamina, ora un’altra, secondo il bisogno, formeremo a nostro piacere diversi angoli sottesi di più o meno primi, con l’aiuto dei quali potremo misurare comodamente gli intervalli tra stelle separate da una distanza angolare di alcuni primi, con un errore di uno o due primi.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — le distanze angolari (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Siamo nelle prime pagine, subito dopo le istruzioni per costruire e provare il cannocchiale. Lo strumento mostra cose nuove nel cielo. Il passo successivo è dire esattamente dove sono, perché un’altra persona possa trovarle e controllare se si sono spostate.\n\nLe distanze nel cielo si misurano come angoli. Un cerchio intero ha 360 gradi, e ogni grado ha 60 primi. La Luna è larga circa 30 primi. Due stelle che sembrano vicine possono trovarsi a distanze molto diverse da noi, e su questo l’angolo non dice nulla. Dice solo quanto appaiono lontane l’una dall’altra.\n\nGalileo promette una teoria completa dello strumento in un’altra occasione. In questa forma il metodo è dubbio, perché coprire una parte della lente anteriore rende soprattutto l’immagine più scura e ne cambia molto meno l’ampiezza. In seguito usò altri modi di misurare. Eppure i piccoli angoli sono al cuore del suo libro. Gli permisero di registrare le lune di Giove mentre si spostavano di notte in notte.",
+   "bridgePrompt": "Perché nel cielo gli astronomi misurano angoli invece di distanze?",
+   "question": "Che cosa propone di misurare Galileo con i fori?",
+   "options": [
+    "La larghezza apparente dei dischi stellari",
+    "I piccoli angoli che separano le stelle",
+    "Le fasi della Luna che via via cambiano"
+   ]
+  },
+  "sidereal-messenger-004": {
+   "headline": "Un’ombra irregolare svela i monti della Luna",
+   "insight": "Su una palla perfettamente liscia, il confine tra luce e ombra sarebbe una curva netta. Sulla Luna quella linea è frastagliata. Punti luminosi sporgono nel buio, e lembi d’ombra entrano nella luce. Galileo ne conclude che la Luna ha monti e valli, più o meno come la Terra.",
+   "takeaway": "Osserva in una sera serena il confine tra luce e buio sulla Luna e disegna le irregolarità che vedi.",
+   "sourceQuote": "Le apparenze da cui si possono trarre queste conclusioni sono le seguenti. Il quarto o quinto giorno dopo il novilunio, quando la Luna si presenta a noi con i corni splendenti, il confine che divide la parte in ombra da quella illuminata non si stende uniformemente secondo un’ellisse, come accadrebbe in un corpo perfettamente sferico, ma è segnato da una linea irregolare, disuguale e molto sinuosa, come si vede nella figura, poiché parecchie escrescenze luminose, per così chiamarle, si spingono oltre il confine di luce e ombra nella parte oscura, e d’altro canto porzioni d’ombra si insinuano nella luce; anzi, perfino una gran quantità di piccole macchie nerastre, del tutto separate dalla parte oscura, cospargono dappertutto quasi l’intero spazio che in quel momento è inondato dalla luce del Sole, con la sola eccezione della parte occupata dalle grandi e antiche macchie. Ho notato che le piccole macchie appena dette hanno sempre e in ogni caso questa caratteristica comune: hanno la parte oscura rivolta verso la posizione del Sole, e dal lato opposto al Sole hanno contorni più luminosi, come se fossero coronate da cime splendenti.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — l’asprezza della Luna (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Molti studiosi del tempo insegnavano che i cieli erano perfetti e la Luna una sfera liscia. Galileo osserva la Luna quattro o cinque giorni dopo il novilunio, quando è una falce. Studia il confine tra il suo giorno e la sua notte, che oggi gli astronomi chiamano terminatore.\n\nNota anche molte piccole macchie scure nella parte chiara. Ognuna ha il lato scuro verso il Sole e un orlo splendente dal lato opposto. È proprio l’aspetto che avrebbe una cavità profonda con il Sole basso da un lato. Lui la paragona a una valle terrestre all’alba, buia sul fondo mentre i pendii dal lato opposto al Sole già risplendono.\n\nQuelle macchie sono ciò che oggi chiamiamo crateri. Galileo non poteva sapere che la maggior parte è stata scavata da rocce che vi si sono schiantate. E non fu il solo a puntare un cannocchiale sulla Luna. Thomas Harriot, in Inghilterra, l’aveva disegnata qualche mese prima, ma fu Galileo a spiegare che cosa significasse quella linea frastagliata.",
+   "bridgePrompt": "Perché la linea d’ombra sulla Luna è così irregolare?",
+   "question": "Quale particolare fa pensare che la superficie lunare sia irregolare?",
+   "options": [
+    "La linea di confine resta curva e uniforme",
+    "La linea di confine mantiene la stessa forma",
+    "La linea di confine è frastagliata e sinuosa"
+   ]
+  },
+  "sidereal-messenger-005": {
+   "headline": "La luce arriva prima sulle cime",
+   "insight": "Prima dell’alba le cime dei monti sono già illuminate, mentre le pianure sotto sono ancora al buio. Poi la luce scende lungo i pendii finché tutto si unisce. Galileo vide succedere la stessa cosa sulla Luna, dove punti di luce isolati crescevano e si fondevano con la parte chiara. La spiegazione più semplice erano alte montagne.",
+   "takeaway": "Osserva in che ordine il sole del mattino raggiunge la cima e la base degli edifici vicini.",
+   "sourceQuote": "Ora, sulla Terra, prima del sorgere del Sole, non accade forse che, mentre la pianura è ancora in ombra, le vette dei monti più alti siano illuminate dai raggi del Sole? E dopo un po’ la luce non si estende forse di più, mentre si illuminano le parti mediane e più larghe di quei monti; e infine, quando il Sole è sorto, le parti illuminate delle pianure e dei colli non si congiungono insieme?",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — le cime lunari illuminate (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Galileo aveva notato dei punti luminosi dentro la parte scura della Luna, a una certa distanza dalla zona illuminata. Continuò a guardare. Dopo un’ora o due i punti si erano ingranditi e uniti al resto della luce, mentre altri comparivano più avanti nel buio.\n\nUn’occhiata sola gli avrebbe mostrato soltanto strane macchioline. L’indizio gli venne dal cambiamento nel tempo, perché corrispondeva a qualcosa che tutti avevano visto sulla Terra. Il paragone fa due cose. Spiega perché quei punti ci sono e prevede che cosa faranno poi.\n\nEra anche un’affermazione audace. Se la Luna ha montagne e albe, allora somiglia al nostro mondo, e molti pensatori avevano insegnato che i cieli erano fatti di tutt’altra materia. La somiglianza ha i suoi limiti. La Luna non ha quasi aria, perciò alle sue albe il cielo non si rischiara, e il suo giorno dura circa un mese.",
+   "bridgePrompt": "Perché le montagne lunari possono brillare prima del terreno vicino?",
+   "question": "Quale spettacolo terrestre aiuta a spiegare i punti luminosi sulla Luna?",
+   "options": [
+    "I pendii dei monti ombreggiati dalle nuvole",
+    "Le vette illuminate prima delle pianure",
+    "Le montagne riflesse in un lago tranquillo"
+   ]
+  },
+  "sidereal-messenger-006": {
+   "headline": "Le ombre rivelano le forme del suolo lunare",
+   "insight": "La luce ti dice se una forma sporge o sprofonda, purché tu sappia da dove arriva. Un monte è chiaro sul lato rivolto al Sole. Una cavità è chiara sul lato opposto, dove la sua parete riceve i raggi. Galileo usa questa regola per leggere la superficie della Luna.",
+   "takeaway": "Illumina di lato con una lampada una ciotola bassa e un oggetto in rilievo, poi nota quali parti sono chiare.",
+   "sourceQuote": "Ma la parte più luminosa risalta soprattutto vicino alle macchie, tanto che sia prima del primo quarto sia anche intorno al terzo, attorno a una certa macchia nella parte superiore della figura, cioè nella regione settentrionale della Luna, alcune vaste prominenze sul lato superiore e inferiore di essa si levano a un’altezza enorme, come mostrano le illustrazioni. Questa stessa macchia, prima del terzo quarto, si vede cinta da contorni di una tinta più cupa, i quali, proprio come altissime cime di monti, appaiono più scuri dal lato opposto al Sole e più chiari dal lato rivolto al Sole; ma nel caso delle cavità avviene il contrario, poiché la parte di esse opposta al Sole appare splendente, e quella più vicina al Sole scura e in ombra.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — macchie e creste lunari (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Galileo sta descrivendo una delle grandi zone scure nella parte settentrionale della Luna e le alture che la circondano. Con il suo cannocchiale non poteva vedere la profondità. Aveva solo un’immagine piatta fatta di chiazze chiare e scure, e doveva capire quali forme potessero produrla.\n\nPuoi vedere la regola a casa con una ciotola e una mela sotto una lampada. Il lato della mela più vicino alla lampada è chiaro. Dentro la ciotola, la parete più vicina alla lampada resta in ombra, e quella di fronte è illuminata. Una volta nota la direzione del Sole, Galileo poteva distinguere i due casi sulla Luna.\n\nL’occhio si inganna facilmente quando quella direzione non si conosce. Molti, guardando una fotografia di crateri, vedono gobbe invece di buche, e capovolgendo l’immagine l’effetto può invertirsi. I nostri occhi tendono a presumere che la luce venga dall’alto. L’attenzione di Galileo nell’annotare dove stava il Sole lo aiutò a evitare quell’errore.",
+   "bridgePrompt": "In che modo le ombre aiutano a distinguere una gobba da una buca?",
+   "question": "In che cosa differiscono creste e cavità nel passo citato?",
+   "options": [
+    "Hanno entrambi i lati ugualmente luminosi",
+    "Hanno luci e ombre disposte al contrario",
+    "Hanno luci e ombre disposte allo stesso modo"
+   ]
+  },
+  "sidereal-messenger-007": {
+   "headline": "Perché l’orlo di un cratere s’illumina per primo",
+   "insight": "Vicino al centro della Luna Galileo vide una grande cavità rotonda con un orlo alto. Il lato lontano dell’orlo era già illuminato, mentre gran parte del fondo era ancora al buio. Lo spiega con un’immagine presa dal nostro mondo: una regione come la Boemia, chiusa da ogni parte da un anello di alte montagne.",
+   "takeaway": "Punta una lampada su un piatto fondo e guarda quando si illumina il bordo più lontano.",
+   "sourceQuote": "È questa. Il centro della Luna, a quanto pare, è occupato da una certa cavità più grande di tutte le altre, e di forma perfettamente rotonda. Ho osservato questa depressione vicino sia al primo sia al terzo quarto, e l’ho rappresentata meglio che ho potuto nella seconda illustrazione già data. Quanto agli effetti di luce e ombra, essa presenta lo stesso aspetto che offrirebbe sulla Terra un territorio come la Boemia, se fosse chiuso da ogni lato da monti altissimi disposti sulla circonferenza di un cerchio perfetto; il territorio sulla Luna, infatti, è cinto da cime di un’altezza così enorme che il lato più lontano, adiacente alla parte oscura della Luna, si vede bagnato dalla luce del Sole prima che il confine tra luce e ombra arrivi a metà dello spazio circolare.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — una depressione lunare circolare (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Galileo dice che non deve assolutamente dimenticare di parlare di questa formazione, perché l’ha notata con una certa meraviglia. L’ha osservata vicino sia al primo sia al terzo quarto della Luna, quando la luce veniva da lati opposti. L’ha anche disegnata per i suoi lettori.\n\nLa Boemia, oggi parte della Repubblica Ceca, è davvero un’ampia conca con montagne tutto attorno, perciò i lettori istruiti potevano immaginare subito la scena. Nel suo paragone l’anello è un cerchio perfetto e le cime sono enormi. Prendono la luce del Sole molto prima che questa raggiunga il terreno basso al centro.\n\nNel suo disegno la cavità è molto più grande di come qualsiasi cratere appaia dalla Terra. Forse la ingrandì perché i lettori vedessero bene lo schema. Gli astronomi discutono ancora su quale cratere intendesse. Una vecchia ipotesi era Tycho, e oggi molti propongono Albategnius. Solo secoli dopo si capì come si formano questi anelli: per l’urto di rocce venute dallo spazio.",
+   "bridgePrompt": "Perché il bordo lontano di un cratere lunare brilla per primo?",
+   "question": "Come descrive Galileo la grande depressione?",
+   "options": [
+    "Un altopiano circolare che si leva sulla pianura",
+    "Una pianura circolare senza un orlo rialzato",
+    "Una cavità circolare cinta da alte cime"
+   ]
+  },
+  "sidereal-messenger-008": {
+   "headline": "Segni che restano e ombre che passano",
+   "insight": "Alcune chiazze scure sulla Luna hanno sempre lo stesso aspetto, qualunque sia l’angolo della luce solare. Altre si spostano, si restringono e spariscono di giorno in giorno. Galileo ragiona così: quelle che cambiano sono ombre, quelle stabili sono vere differenze del terreno. Osservare che cosa cambia ti fa capire che genere di cosa hai davanti.",
+   "takeaway": "Fotografa la stessa superficie all’aperto al mattino e alla sera per distinguere i segni stabili dalle ombre passeggere.",
+   "sourceQuote": "Tuttavia nelle grandi macchie esistono alcuni spazi un po’ meno scuri del resto, come ho indicato nelle illustrazioni, ma questi spazi hanno sempre il medesimo aspetto, e l’intensità della loro ombra non cresce né diminuisce; appaiono bensì talvolta un po’ più ombreggiati, talvolta un po’ meno, ma il mutamento di colore è lievissimo, secondo che i raggi del Sole li colpiscano più o meno obliquamente; e inoltre sono uniti alle parti adiacenti delle macchie con un passaggio molto graduale, così che i loro confini si mescolano e si fondono con la regione circostante. Ben diversamente avviene per le macchie che occupano le parti più luminose della superficie lunare, poiché, proprio come se fossero rupi scoscese con numerose cime aspre e dentellate, hanno confini ben definiti per il netto contrasto di luce e ombra. Inoltre, dentro quelle grandi macchie si vedono certe altre zone più luminose della regione circostante, e alcune di esse davvero molto luminose, ma l’aspetto di queste, come pure delle parti più scure, è sempre lo stesso; non vi è mutamento di forma, di splendore o di intensità d’ombra, sicché diventa cosa certa e fuor di dubbio che il loro aspetto è dovuto a una reale diversità delle parti, e non soltanto a irregolarità della loro conformazione, che muterebbero in vario modo le ombre delle stesse parti secondo il variare dell’illuminazione del Sole, come avviene realmente nel caso delle altre macchie più piccole che occupano la parte più luminosa della Luna, le quali di giorno in giorno cambiano, crescono, diminuiscono o scompaiono, in quanto traggono origine soltanto dalle ombre delle prominenze.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — zone lunari chiare e scure (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Chiunque può vedere le grandi zone scure della Luna senza cannocchiale. Galileo le chiama le grandi e antiche macchie. Con il suo strumento trova anche molte piccole macchie, soprattutto nelle regioni chiare, e vuole sapere se le une e le altre siano cose dello stesso genere.\n\nPerciò le segue nel corso del mese. Quelle piccole hanno bordi netti, e crescono e scompaiono mentre il Sole si sposta sopra di loro. Devono essere le ombre di cime. Quelle grandi hanno bordi sfumati e conservano quasi la stessa tinta. Al loro interno ci sono zone più chiare che pure non cambiano mai.\n\nAveva ragione: il terreno è diverso. Le zone scure, chiamate ancora mari, sono pianure di lava antica, e le chiare terre alte sono fatte di roccia più pallida. In questo libro Galileo sospettava che le parti scure potessero essere acqua. L’ipotesi si rivelò sbagliata, ma la sua distinzione tra ombra e superficie ha retto.",
+   "bridgePrompt": "Come fece Galileo a distinguere i segni fissi dalle ombre?",
+   "question": "Secondo Galileo, quali segni non sono semplici ombre?",
+   "options": [
+    "I segni che cambiano molto quando muta la luce",
+    "I segni che svaniscono quando muta la luce",
+    "I segni che restano riconoscibili quando muta la luce"
+   ]
+  },
+  "sidereal-messenger-009": {
+   "headline": "Una superficie aspra può avere un profilo liscio",
+   "insight": "Se la Luna è così accidentata, perché il suo bordo sembra liscio? Galileo risponde con il mare. In una giornata di mare mosso le creste delle onde paiono formare una sola linea piana, e i profondi avvallamenti tra l’una e l’altra restano nascosti. Allo stesso modo, file di montagne lontane si coprono a vicenda i vuoti, e il profilo appare continuo.",
+   "takeaway": "Guarda da lontano un filare di alberi, poi cambia punto di vista per scoprire che cosa prima restava nascosto.",
+   "sourceQuote": "Così sulla Terra le cime di molti monti vicini tra loro appaiono disposte su un solo piano, se lo spettatore è molto lontano e si trova alla stessa altezza. Così, quando il mare è agitato, le creste delle onde sembrano formare un solo piano, benché tra i flutti vi siano molti abissi e voragini, così profondi che non solo gli scafi, ma perfino le murate, gli alberi e le vele di maestose navi vi restano nascosti. Perciò, poiché dentro la Luna, come pure lungo la sua circonferenza, vi è una molteplice disposizione di prominenze e cavità, e l’occhio, guardandole da grande distanza, è posto quasi sullo stesso piano delle loro sommità, nessuno deve trovare strano che esse si presentino al raggio visivo, che appena le rasenta, come una linea continua del tutto priva di irregolarità.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — l’aspetto della circonferenza lunare (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "È Galileo stesso a sollevare l’obiezione. Ammette che potrebbe turbare seriamente i lettori, dato che il bordo tondo della Luna non somiglia affatto a una ruota dentata. Se le montagne fossero dappertutto, ci si aspetterebbe di vederle lì. Preferisce rispondere al dubbio piuttosto che lasciarlo a un critico.\n\nLa sua risposta dipende da dove si trova chi guarda. Al bordo della Luna guardiamo lungo la superficie e non dall’alto. Le cime di una fila riempiono i vuoti della fila dietro. Intere navi possono sparire tra le onde, dice, mentre da lontano il mare sembra ancora piatto.\n\nAggiunge una seconda ragione: una specie di vapore attorno alla Luna che ne sfumerebbe il bordo. Questa era sbagliata, perché la Luna non ha quasi atmosfera. Telescopi migliori hanno anche mostrato che il bordo, dopotutto, è leggermente irregolare. Durante un’eclissi totale, l’ultima luce del Sole passa attraverso le valli lunari come una fila di perle luminose.",
+   "bridgePrompt": "Perché una Luna piena di monti può avere un bordo che sembra liscio?",
+   "question": "Perché i monti lunari possono formare un profilo dall’aspetto liscio?",
+   "options": [
+    "Le creste vicine nascondono i vuoti tra loro",
+    "Le creste lontane si appiattiscono sul bordo",
+    "Il bordo della Luna è fatto di terreno liscio"
+   ]
+  },
+  "sidereal-messenger-010": {
+   "headline": "Un triangolo misura un’altezza lontana",
+   "insight": "Per misurare una montagna lunare nessuno ha dovuto scalarla. Galileo vide una vetta illuminata dal Sole, un po’ dentro la parte scura della Luna. Sapeva quanto distava dal limite della luce e quanto è larga la Luna. Con un triangolo rettangolo, quei due numeri danno l’altezza.",
+   "takeaway": "Disegna un triangolo rettangolo per stimare un’altezza irraggiungibile con misure che puoi prendere in sicurezza.",
+   "sourceQuote": "Allora l’arco CA, o la retta CD, sarà di 100 di quelle unità di cui CE ne contiene 1000. La somma dei quadrati di DC e di CE è dunque 1.010.000, e il quadrato di DE è uguale a questa; perciò l’intera ED sarà più di 1004; e AD sarà più di 4 di quelle unità di cui CE ne conteneva 1000.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — la stima dell’altezza dei monti lunari (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "La luce del Sole che tocca la vetta sfiora anche il suolo sulla linea tra il giorno e la notte. Quel raggio di luce forma un lato di un triangolo. Il raggio della Luna ne forma un altro. Il terzo va dal centro della Luna alla cima del monte. Galileo usa l’antica regola di Pitagora, somma due quadrati e trova il lato più lungo.\n\nNel suo esempio il raggio è di 1000 unità e la vetta si illumina a 100 unità di distanza. Il lato lungo risulta un po’ più di 1004, quindi la montagna si alza di oltre 4 unità sul terreno. Per la Luna significa più di quattro miglia italiane.\n\nIl metodo è valido e fu usato a lungo. La sua conclusione conteneva un grosso errore. Credeva che nessun monte della Terra arrivasse nemmeno a un miglio, perciò giudicò le vette lunari più alte delle nostre. Il monte Everest supera le cinque miglia di altezza. Anche la sua stima per la Luna era in eccesso per la maggior parte delle cime, ma non di moltissimo.",
+   "bridgePrompt": "Come fa la geometria a rivelare l’altezza di un monte sulla Luna?",
+   "question": "Quale relazione compare nel calcolo di Galileo?",
+   "options": [
+    "Il prodotto dei quadrati di due lati",
+    "La somma dei quadrati di due lati",
+    "La differenza dei quadrati di due lati"
+   ]
+  },
+  "sidereal-messenger-011": {
+   "headline": "La falce luminosa può nascondere la Luna scura",
+   "insight": "La parte scura di una falce di Luna emana un debole chiarore, ma i corni luminosi ci abbagliano e non lo notiamo. Galileo suggerisce di mettersi in modo che un tetto o un camino copra i corni. Allora appare la luce tenue sul resto della Luna. A volte si vede di più quando si copre la cosa più brillante che si ha davanti.",
+   "takeaway": "Ripara uno schermo poco luminoso da una lampada vicina e guarda se i dettagli si leggono meglio.",
+   "sourceQuote": "A prima vista appare splendente solo un sottile contorno, a causa della parte più scura del cielo che gli sta accanto; mentre, al contrario, il resto della superficie appare scuro, a causa della vicinanza dei corni splendenti, che toglie chiarezza alla nostra vista. Ma se qualcuno si sceglie una posizione tale che, interponendo un tetto, o un camino, o qualche altro oggetto tra la sua vista e la Luna, ma a notevole distanza dall’occhio, i corni splendenti restino nascosti, e il resto del globo lunare rimanga esposto al suo sguardo, allora troverà che anche questa regione della Luna, sebbene priva della luce del Sole, risplende di una luce considerevole, e tanto più se le tenebre della notte si sono già fatte più fitte per l’assenza del Sole; poiché su uno sfondo più scuro la medesima luce appare più viva.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — come vedere la superficie in penombra della Luna (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "In questa parte del libro Galileo si occupa di una luce pallida che la gente notava da secoli. Poco prima e poco dopo il novilunio si riesce a distinguere l’intero disco, anche se il Sole ne illumina solo una sottile falce. Oggi la chiamiamo spesso luce cinerea.\n\nComincia con un consiglio pratico, che non richiede alcun cannocchiale. I corni sono così brillanti da rovinare la vista di ciò che sta loro accanto. Il bordo di un tetto a una certa distanza li nasconde e lascia libero il resto. Aiuta anche aspettare che il cielo sia ben scuro, perché la stessa luce sembra più forte su uno sfondo più buio.\n\nIl camino non aggiunge luce alla Luna. Toglie solo l’abbagliamento, e tanto basta per cambiare ciò che vediamo. Gli astronomi usano ancora la stessa idea. Uno strumento chiamato coronografo copre il disco del Sole o di una stella, così da poter fotografare qualcosa di molto più debole lì accanto.",
+   "bridgePrompt": "Perché schermare una luce forte aiuta a vedere gli oggetti deboli?",
+   "question": "Che cosa aiuta a scorgere la superficie debolmente illuminata della Luna?",
+   "options": [
+    "Guardare i corni luminosi a mezzogiorno",
+    "Nascondere alla vista la parte più fioca",
+    "Nascondere alla vista i corni luminosi"
+   ]
+  },
+  "sidereal-messenger-012": {
+   "headline": "Perché Galileo escluse che la luce attraversasse la Luna",
+   "insight": "Alcuni pensavano che il debole chiarore della Luna fosse luce del Sole che la attraversava da parte a parte. Galileo trova il punto debole. Il Sole illumina sempre metà della Luna, quindi un chiarore di quel tipo resterebbe uguale per tutto il mese. Invece si affievolisce quando la Luna si avvicina al primo quarto. Una buona spiegazione deve rendere conto anche dei cambiamenti.",
+   "takeaway": "Scrivi che cosa prevedono due spiegazioni prima di controllare quale si accorda con un’osservazione di tutti i giorni.",
+   "sourceQuote": "Ma che questa luce derivi dal Sole, il quale penetrerebbe con la sua luce la massa solida della Luna rendendola luminosa, è parimenti insostenibile. Allora infatti questa luce non diminuirebbe mai, poiché l’emisfero della Luna è sempre illuminato dal Sole, tranne nel momento di un’eclisse lunare, e invece in realtà decresce rapidamente mentre la Luna si avvicina alla fine del suo primo quarto, e quando ha oltrepassato il primo quarto diventa del tutto fioca.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — le ipotesi sull’illuminazione secondaria (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Galileo sta passando in rassegna le spiegazioni della luce pallida sul lato scuro della Luna. Alcuni dicevano che la Luna risplende di luce propria. Altri che la luce viene dalle stelle o da Venere, un’idea che lui definisce puerile. Poi passa all’ipotesi di una Luna in parte trasparente.\n\nNon si limita a dire che sembra improbabile. Si chiede che cosa vedremmo se fosse vera, e poi lo confronta con il cielo. Le due cose non coincidono. Una volta escluse in questo modo tutte le rivali, resta un solo corpo che possa mandare luce alla Luna: la Terra.\n\nProcedere per esclusione funziona solo se l’elenco è completo, ed è facile dimenticare qualcosa. In questo caso aveva ragione. Le rocce lunari riportate dagli astronauti sono solide e scure, e nessuna luce del Sole attraversa la Luna. Il chiarore va e viene con le fasi della Terra viste da lassù.",
+   "bridgePrompt": "Perché Galileo respinse l’idea che la luce del Sole attraversi la Luna?",
+   "question": "Perché Galileo scarta la spiegazione della luce che attraversa la Luna?",
+   "options": [
+    "Non spiega perché il chiarore cambia",
+    "Non spiega perché la Luna è tonda",
+    "Non spiega perché la Luna è così grande"
+   ]
+  },
+  "sidereal-messenger-013": {
+   "headline": "La Terra rimanda la luce del Sole alla Luna",
+   "insight": "La Luna rischiara le nostre notti, e la Terra ricambia il favore. Vicino al novilunio, il lato della Terra rivolto alla Luna è in pieno sole, e rimanda luce sul suolo lunare immerso nel buio. Per questo riusciamo a vedere debolmente tutto il disco. Quando l’angolo cambia, il chiarore si indebolisce.",
+   "takeaway": "Cerca in una sera serena il contorno tenue della Luna accanto alla sua falce luminosa.",
+   "sourceQuote": "Ma il beneficio della sua luce alla Terra è compensato e ripagato dal beneficio che la luce della Terra reca a lei; poiché, mentre la Luna si trova vicino al Sole verso il tempo della congiunzione, ha davanti a sé l’intera superficie di quell’emisfero della Terra che è esposto al Sole e vivamente illuminato dai suoi raggi, e così riceve luce riflessa dalla Terra. Grazie a tale riflessione, l’emisfero della Luna più vicino a noi, sebbene privo della luce del Sole, appare di notevole splendore. Quando invece è distante dal Sole di un quadrante, la Luna vede illuminata solo una metà dell’emisfero terrestre, cioè la metà occidentale, poiché l’altra, l’orientale, è coperta dalle ombre della notte; la Luna è dunque rischiarata dalla Terra meno vivamente, e perciò quella luce secondaria ci appare più fioca.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — la luce della Terra e le fasi lunari (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Ecco la risposta di Galileo all’enigma della luce pallida sul lato scuro della Luna. Quella luce fa un lungo giro. Va dal Sole alla Terra, dalla Terra alla Luna, e poi torna ai nostri occhi.\n\nImmagina di stare sulla Luna. La Terra avrebbe le fasi, proprio come la Luna per noi, ma in ordine inverso. Quando da noi c’è la Luna nuova, qualcuno lassù vedrebbe una Terra piena. Una settimana dopo metà del nostro globo sarebbe buia, quindi alla Luna arriverebbe meno luce. Ecco perché il chiarore si affievolisce andando verso il primo quarto.\n\nAltri erano già arrivati alla stessa idea. Leonardo da Vinci l’aveva annotata nei suoi taccuini circa un secolo prima, ma quelli non erano stati pubblicati. Per Galileo aveva un significato più grande. Se la Terra risplende come gli altri pianeti, forse è uno di loro. Nuvole e oceani fanno della Terra uno specchio molto più potente della Luna polverosa.",
+   "bridgePrompt": "Perché la luce cinerea è più intensa vicino al novilunio?",
+   "question": "Che cosa fornisce alla Luna la luce secondaria, secondo questa spiegazione?",
+   "options": [
+    "La luce del Sole riflessa da Marte",
+    "La luce del Sole che attraversa la Luna",
+    "La luce del Sole riflessa dalla Terra"
+   ]
+  },
+  "sidereal-messenger-014": {
+   "headline": "Il bagliore fa sembrare le stelle più grandi",
+   "insight": "Di notte le stelle sembrano più grandi di come apparirebbero davvero, perché ciascuna porta una corona di bagliore. Quando una stella brillante spunta al crepuscolo, è solo un punto minuscolo. La stella non è cambiata, è cambiato soltanto il buio che la circonda. La luminosità può ingannare l’occhio, che la scambia per grandezza.",
+   "takeaway": "Confronta l’aspetto di una luce fissa lontana prima e dopo che il cielo si è fatto scuro.",
+   "sourceQuote": "Ma la ragione di ciò è la seguente. Quando le stelle sono guardate con la nostra vista naturale, non ci si presentano nella loro nuda e reale grandezza, ma raggianti di un certo fulgore e frangiate di raggi scintillanti, specialmente quando la notte è molto avanzata; e per questa circostanza appaiono molto più grandi di quanto apparirebbero se fossero spogliate di quelle frange avventizie, poiché l’angolo che sottendono all’occhio è determinato non dal disco primario della stella, ma dallo splendore che così ampiamente lo circonda. Forse lo comprenderai nel modo più chiaro dal fatto ben noto che, quando le stelle sorgono proprio al tramonto, all’inizio del crepuscolo, appaiono piccolissime, benché possano essere stelle di prima grandezza; e perfino il pianeta Venere, in qualunque occasione si mostri alla vista in pieno giorno, è così piccolo a vedersi che sembra a stento eguagliare una stella dell’ultima grandezza. Diversamente avviene per altri oggetti, e anche per la Luna, la quale, che la si guardi alla luce del mezzogiorno o nel fondo della notte, appare sempre della stessa grandezza.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — l’aspetto delle stelle (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Galileo aveva notato una stranezza. Il suo cannocchiale faceva apparire la Luna enormemente più grande, eppure le stelle sembravano crescere solo di poco. Lo spiega guardando come vediamo le stelle senza cannocchiale. I raggi che sembrano sprizzare da loro le fanno apparire grandi già in partenza.\n\nPorta prove di tutti i giorni. Il pianeta Venere è abbagliante di notte, ma sembra un puntino quando si riesce a scorgerlo di giorno. Una nube sottile o un vetro scuro tolgono la frangia di raggi. La toglie anche il cannocchiale, dice, e così resta meno da ingrandire. La Luna ha un vero disco e conserva la sua grandezza a mezzogiorno come a mezzanotte.\n\nAveva ragione: molto di ciò che vediamo è bagliore, in parte prodotto dentro i nostri stessi occhi. Credeva però ancora che il cannocchiale mostrasse i veri dischi delle stelle. Sono così lontane che perfino i dischi nel suo strumento erano un effetto ottico. Le vere dimensioni delle stelle si poterono misurare solo nel Novecento.",
+   "bridgePrompt": "Perché le stelle brillanti sembrano più grandi ai miei occhi?",
+   "question": "Come appaiono a volte le stelle all’inizio del crepuscolo?",
+   "options": [
+    "Tonde anche quando sono molto deboli",
+    "Piccole anche quando sono molto luminose",
+    "Più grandi anche quando sono molto deboli"
+   ]
+  },
+  "sidereal-messenger-015": {
+   "headline": "Perché nel cannocchiale i pianeti sembrano rotondi",
+   "insight": "Nel cannocchiale i pianeti diventano piccoli dischi rotondi, come piccole lune. Le stelle restano punti sfolgoranti con i loro raggi, solo più luminosi. Lo strumento mostra così una vera differenza tra due tipi di luce che a occhio nudo si somigliano molto. A svelarla è il vederli uno accanto all’altro.",
+   "takeaway": "Confronta la foto di un pianeta con quella di una stella e individua quale mostra un disco visibile.",
+   "sourceQuote": "Anche la differenza tra l’aspetto dei pianeti e delle stelle fisse sembra meritare attenzione. I pianeti presentano i loro dischi perfettamente rotondi, proprio come se fossero tracciati con il compasso, e appaiono come tante piccole lune, interamente illuminate e di forma globosa; le stelle fisse invece non appaiono a occhio nudo delimitate da un contorno circolare, ma piuttosto come vampe di luce, che lanciano raggi da ogni parte e molto scintillanti, e con il cannocchiale appaiono della stessa forma di quando si guardano semplicemente a occhio, ma tanto più grandi che una stella di quinta o sesta grandezza sembra eguagliare Sirio, la maggiore di tutte le stelle fisse.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — pianeti e stelle fisse (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Per la maggior parte delle persone del tempo di Galileo un pianeta era una stella errante. Somigliava alle altre e semplicemente si muoveva. In questa parte del libro Galileo descrive che cosa aggiunge il cannocchiale. Un pianeta appare rotondo come se fosse stato disegnato con il compasso. Una stella conserva il suo scintillio.\n\nIl motivo è la distanza. I pianeti appartengono al nostro sistema solare, perciò sono abbastanza vicini da mostrare un disco. Le stelle sono enormemente più lontane. Perfino una stella molto più grande del Sole si riduce a un punto. Ciò che un telescopio può mostrare dipende da quanto una cosa appare grande da qui, e la sua vera grandezza può essere tutt’altra cosa.\n\nGalileo non aveva una spiegazione completa. Scambiava il maggiore splendore delle stelle per un aumento di grandezza, e non aveva modo di misurare quanto fossero lontane. La differenza che vide si accordava però con l’idea, condivisa da alcuni seguaci di Copernico, che le stelle siano immensamente remote. Si accordava anche con i pianeti che brillano di luce solare riflessa.",
+   "bridgePrompt": "Perché i pianeti sembrano dischi e le stelle di solito punti?",
+   "question": "Quale contrasto descrive Galileo?",
+   "options": [
+    "I pianeti appaiono tondi, le stelle scintillanti",
+    "Le stelle appaiono tonde, i pianeti scintillanti",
+    "Stelle e pianeti appaiono ugualmente tondi"
+   ]
+  },
+  "sidereal-messenger-016": {
+   "headline": "Come Galileo disegnò le stelle appena scoperte",
+   "insight": "Il cannocchiale di Galileo mostrava in Orione così tante stelle nuove che non poteva disegnarle tutte. Scelse la Cintura e la Spada e vi aggiunse ottanta stelle nuove. Le stelle già note sono grandi e con un doppio contorno, quelle nuove piccole e con una linea sola. Chi legge vede subito che cosa ha aggiunto lo strumento.",
+   "takeaway": "Usa due simboli diversi su una mappa disegnata a mano per distinguere i luoghi già visitati da quelli da esplorare.",
+   "sourceQuote": "Per questa ragione ho scelto le tre stelle della Cintura di Orione e le sei della sua Spada, gruppi ben noti da lungo tempo, e ho aggiunto altre ottanta stelle scoperte di recente nelle loro vicinanze, e ho conservato il più esattamente possibile gli intervalli tra esse. Le stelle ben note, o antiche, per distinguerle, le ho raffigurate più grandi e le ho contornate con una doppia linea; le altre, invisibili a occhio nudo, le ho segnate più piccole e con una linea sola. Ho anche conservato, per quanto ho potuto, le differenze di grandezza.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — il disegno di Orione (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Il suo primo piano era disegnare l’intera costellazione. Vi rinunciò perché sopraffatto dal numero delle stelle e a corto di tempo. Nel raggio di uno o due gradi, dice, ce ne sono più di cinquecento nuove accanto a quelle antiche. Così sceglie un piccolo campione e lo disegna con cura.\n\nLa scelta del luogo è astuta. Quasi tutti sanno trovare le tre stelle della Cintura di Orione, perciò i lettori hanno qualcosa di familiare a cui aggrapparsi. I simboli diversi separano ciò che si era sempre conosciuto da ciò che era nuovo. Chi aveva un cannocchiale poteva portare fuori la pagina e controllare.\n\nLa mappa è onesta sui suoi limiti. Galileo dice di aver conservato le distanze “il più esattamente possibile” e la luminosità meglio che poteva. Il disegno mostra come le stelle appaiono dalla Terra e nulla sulla loro profondità. Alcune che sembrano vicine tra loro sono in realtà molto più lontane delle altre. Ci avverte anche di averne tralasciate molte.",
+   "bridgePrompt": "Come mostrò Galileo nelle sue mappe le stelle appena scoperte?",
+   "question": "Come segnò Galileo le stelle già conosciute?",
+   "options": [
+    "Simboli più piccoli con un doppio contorno",
+    "Simboli più grandi con un doppio contorno",
+    "Simboli più grandi con un solo contorno"
+   ]
+  },
+  "sidereal-messenger-017": {
+   "headline": "Sei stelle familiari nascondono un intero ammasso",
+   "insight": "La maggior parte delle persone conta sei stelle nelle Pleiadi. Con il cannocchiale Galileo ne trovò più di altre quaranta, stipate in mezzo a loro. Le nuove stelle erano sempre state lì, troppo deboli per i nostri occhi. Quello che riusciamo a vedere da soli è solo una piccola parte di ciò che c’è, anche in un luogo che conosciamo bene.",
+   "takeaway": "Trova le Pleiadi in una sera serena e conta i punti che riesci a vedere senza strumenti.",
+   "sourceQuote": "Come secondo esempio ho raffigurato le sei stelle della costellazione del Toro dette Pleiadi (dico sei di proposito, poiché la settima non è quasi mai visibile), un gruppo di stelle racchiuso nel cielo entro confini strettissimi. Vicino a queste se ne trovano più di quaranta altre invisibili a occhio nudo, nessuna delle quali dista molto più di mezzo grado da una delle sei suddette; di queste ho segnato solo trentasei nel mio disegno. Ho conservato i loro intervalli, le grandezze e la distinzione tra stelle antiche e nuove, proprio come nel caso della costellazione di Orione.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — le Pleiadi (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Le Pleiadi sono un piccolo, grazioso gruppo di stelle nella costellazione del Toro. Spesso sono chiamate le Sette Sorelle, da figure del mito greco. Galileo dice di scrivere sei di proposito, perché la settima non è quasi mai visibile. Conta ciò che vede e lascia perdere il racconto.\n\nÈ il suo secondo esempio, dopo Orione. Disegna trentasei delle nuove stelle e mantiene gli stessi simboli, così che si distinguano le antiche dalle nuove. Si trovano tutte entro circa mezzo grado dalle sei luminose. Perfino un fazzoletto di cielo così piccolo era affollato.\n\nQuante stelle riesci a contare dipende dai tuoi occhi e dal buio del cielo. Alcuni, con la vista acuta, ne vedono sette, otto o più. Da allora gli astronomi hanno scoperto che le Pleiadi sono una vera famiglia. Più di mille stelle sono nate insieme da un’unica nube e viaggiano ancora insieme. Galileo non poteva saperlo da un disegno.",
+   "bridgePrompt": "Perché persone diverse contano un numero diverso di stelle nelle Pleiadi?",
+   "question": "Perché Galileo precisa che le stelle familiari sono sei?",
+   "options": [
+    "La settima è fuori da quella zona di cielo",
+    "La settima si vede di rado a occhio nudo",
+    "La settima è sempre nascosta dalla Terra"
+   ]
+  },
+  "sidereal-messenger-018": {
+   "headline": "La Via Lattea si scompone in innumerevoli stelle",
+   "insight": "Per secoli si era discusso su che cosa fosse la Via Lattea. Galileo vi puntò il cannocchiale e vide stelle, più di quante si potessero contare. La fascia pallida è la loro luce mescolata. Uno sguardo nitido risolse ciò che lunghe discussioni non avevano risolto, e chiunque avesse un cannocchiale poteva controllare.",
+   "takeaway": "Guarda un’immagine dettagliata della Via Lattea e cerca i punti in cui le singole stelle si fondono in una fascia luminosa.",
+   "sourceQuote": "Ciò che ho osservato in seguito è l’essenza, o sostanza, della Via Lattea. Con l’aiuto di un cannocchiale chiunque può contemplarla in un modo che colpisce i sensi così distintamente che tutte le dispute che hanno tormentato i filosofi per tanti secoli sono spazzate via d’un colpo dall’irrefragabile evidenza dei nostri occhi, e siamo liberati dalle dispute verbose su questo argomento, poiché la Galassia non è altro che un ammasso di innumerevoli stelle disseminate a gruppi. Su qualunque sua parte tu diriga il cannocchiale, subito si offre alla vista una grandissima folla di stelle; molte di esse sono abbastanza grandi ed estremamente luminose, ma il numero di quelle piccole è del tutto impossibile da determinare.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — la Via Lattea (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "A occhio nudo la Via Lattea è un fiume tenue e nebuloso che attraversa il cielo notturno. Alcuni pensatori antichi avevano ipotizzato che fosse fatta di stelle. Altri, seguendo Aristotele, la ritenevano qualcosa che ardeva nell’aria superiore. Nessuno poteva dimostrare né l’una né l’altra cosa, perché nessuno vedeva abbastanza.\n\nSi vede che Galileo si gode il momento. Scrive che le dispute che hanno “tormentato i filosofi per tanti secoli” sono spazzate via d’un colpo. Ovunque punti lo strumento, appare una folla di stelle. Alcune sono grandi e luminose, e quelle piccole non si possono contare.\n\nDire che “non è altro che” stelle era un po’ troppo. La Via Lattea contiene anche enormi nubi di gas e polveri, e moltissima materia che non è mai stata vista direttamente. Oggi sappiamo che è la nostra stessa galassia, vista dall’interno, con ben più di cento miliardi di stelle. Galileo aveva colto il fatto principale con un cannocchiale piccolissimo.",
+   "bridgePrompt": "Che cosa rivelarono i telescopi sulla Via Lattea?",
+   "question": "Che cosa vede Galileo con il cannocchiale?",
+   "options": [
+    "Una grandissima folla di stelle distinte",
+    "Un unico disco splendente come un pianeta",
+    "Una grandissima nube di luce uniforme"
+   ]
+  },
+  "sidereal-messenger-019": {
+   "headline": "Galileo trovò stelle in una chiazza luminosa",
+   "insight": "A occhio nudo il Presepe è una piccola chiazza nebbiosa. Il cannocchiale di Galileo la trasformò in più di quaranta stelle distinte. Quella che era stata chiamata nube era una folla troppo debole e fitta perché i nostri occhi potessero separarla. Un insieme sfocato può essere fatto di parti nitide, quando si ha un modo migliore di guardare.",
+   "takeaway": "Ingrandisci una foto che ha una zona dall’aspetto velato e guarda se contiene dettagli distinti.",
+   "sourceQuote": "Il secondo gruppo contiene la nebulosa chiamata Presepe, che non è una sola stella, ma un ammasso di più di quaranta piccole stelle. Ho segnato trentasei stelle, oltre agli Asinelli, disposte nell’ordine del disegno qui accanto.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — la nebulosa chiamata Presepe (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Il Presepe si trova nella costellazione del Cancro. Il nome significa mangiatoia, e le due stelle accanto sono chiamate Asinelli, i piccoli asini che vi mangiano. Oggi è spesso noto come l’Alveare. Galileo ne disegna trentasei stelle, insieme agli Asinelli, e mette il disegno dopo quello di una chiazza nella testa di Orione.\n\nGli antichi astronomi chiamavano queste chiazze nebulose, dalla parola latina per nebbia. Il nome descriveva il loro aspetto. Molti credevano che fossero parti più dense del cielo che riflettevano la luce. Galileo dice che sono gruppi di piccole stelle i cui raggi si confondono.\n\nSu questa aveva ragione, ma si spinse troppo oltre applicando la risposta a ogni chiazza nebbiosa. Alcune nebulose sono davvero nubi di gas e polveri, come quella brillante nella Spada di Orione. Altre sono intere galassie molto al di là della nostra. Per distinguerle agli astronomi servirono altri tre secoli e strumenti assai migliori.",
+   "bridgePrompt": "Perché Galileo chiamava nebulose certi gruppi di stelle?",
+   "question": "Che cosa trovò Galileo nel Presepe?",
+   "options": [
+    "Una chiazza di luce senza nessuna stella",
+    "Una grande stella con una tenue frangia",
+    "Tante piccole stelle riunite in un ammasso"
+   ]
+  },
+  "sidereal-messenger-020": {
+   "headline": "Le nuvole interrompono le osservazioni di Giove",
+   "insight": "Galileo trovò delle piccole stelle accanto a Giove, e la notte dopo erano nel posto sbagliato. Non vedeva l’ora di guardare di nuovo, ma le nuvole coprivano il cielo. Lo scrive senza giri di parole. Una sorpresa ti fa volere subito una risposta, ma la natura può comunque farti aspettare le prove.",
+   "takeaway": "Segna come mancanti i dati che non hai quando tieni un diario o annoti una spesa di casa.",
+   "sourceQuote": "A questo punto, benché non avessi affatto rivolto il pensiero all’avvicinamento reciproco delle stelle, cominciò tuttavia a destarsi la mia meraviglia: come poteva Giove trovarsi un giorno a oriente di tutte le suddette stelle fisse, quando il giorno prima era a occidente di due di esse; e subito cominciai a temere che il pianeta si fosse mosso diversamente dal calcolo degli astronomi, e avesse così oltrepassato quelle stelle con il suo moto proprio. Aspettai perciò la notte seguente con il più vivo desiderio, ma fui deluso nella mia speranza, poiché il cielo era coperto di nubi da ogni parte.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — 8–9 gennaio 1610 (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Il 7 gennaio 1610 Galileo vide tre punti luminosi vicino a Giove e li prese per normali stelle. L’8 gennaio erano tutti e tre dall’altra parte del pianeta. Per lui non aveva senso. Secondo le tavole degli astronomi, Giove avrebbe dovuto muoversi nel verso opposto. Il suo primo pensiero fu che le tavole fossero sbagliate.\n\nIl 9 gennaio fu nuvoloso. Quando guardò di nuovo, il 10 gennaio, c’erano solo due punti. Passo dopo passo capì che erano i punti a muoversi, e non Giove ad aver deviato. Aveva trovato delle lune che giravano attorno a un altro pianeta: la scoperta che lui definisce la più importante del libro.\n\nAvrebbe potuto tralasciare la notte andata male. Registrandola, dice al lettore esattamente dove si trova il buco nelle sue prove. Non aver osservato è diverso dall’aver osservato che non c’è nulla. Il passo mostra anche che all’inizio si sbagliò, sia sulle stelle sia su Giove, e che lo ammise nel libro stampato.",
+   "bridgePrompt": "Perché conviene annotare le osservazioni mancanti invece di indovinarle?",
+   "question": "Che cosa impedisce a Galileo l’osservazione successiva?",
+   "options": [
+    "La foschia che circonda soltanto la Luna",
+    "La nebbia che appanna la lente del cannocchiale",
+    "Le nuvole che coprono tutto il cielo notturno"
+   ]
+  },
+  "sidereal-messenger-021": {
+   "headline": "Una luna mancante forse si nasconde dietro Giove",
+   "insight": "Una notte accanto a Giove c’erano solo due punti di luce, dove prima erano tre. Galileo non conclude che il terzo sia sparito. Pensa che forse il pianeta lo stia nascondendo. Una cosa può uscire dalla vista ed esserci ancora, e questa possibilità lo tenne sulla strada giusta.",
+   "takeaway": "Guarda dietro gli ostacoli vicini prima di concludere che un oggetto che seguivi sia andato altrove.",
+   "sourceQuote": "Ma il 10 gennaio le stelle apparvero in questa posizione rispetto a Giove: ce n’erano solo due, ed entrambe a oriente di Giove, essendo la terza, come pensai, nascosta dal pianeta (Fig. 3). Erano disposte proprio come prima, esattamente sulla stessa retta di Giove, e lungo lo Zodiaco.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — 10 gennaio 1610 (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "È il 10 gennaio 1610, la terza notte in cui riesce a vedere Giove. I punti si sono spostati di nuovo. Ora sono entrambi a oriente del pianeta, e stanno ancora sulla stessa retta. Galileo osserva questo piccolo gruppo solo da pochi giorni e sta cercando di capirlo.\n\nLa sua ipotesi si accorda con un quadro che non ha ancora esposto. Se i punti girano attorno a Giove, a volte devono passargli dietro. Subito dopo scrive di essere passato dal dubbio allo stupore, perché ha visto che i cambiamenti riguardavano le piccole stelle e non Giove. Poche notti più tardi ne contava quattro.\n\nIn questo caso la terza luna poteva essere nascosta, o persa nel bagliore, o troppo vicina a un’altra luna per essere vista come distinta. Le sue parole “come pensai” lasciano spazio a questo. Oggi si possono ricalcolare le posizioni delle lune proprio per quelle notti e confrontarle con i suoi disegni, e l’accordo è buono.",
+   "bridgePrompt": "Come fanno gli astronomi a sapere quando una luna è nascosta dietro un pianeta?",
+   "question": "Dove pensa Galileo che possa essere il terzo punto?",
+   "options": [
+    "Nascosto dietro il corpo di Giove",
+    "Nascosto dietro il corpo di Saturno",
+    "Nascosto oltre l’orizzonte a occidente"
+   ]
+  },
+  "sidereal-messenger-022": {
+   "headline": "Due corpi vicini possono sembrare uno solo",
+   "insight": "All’inizio della serata Galileo contò due lune vicino a Giove. Quattro ore dopo ce n’era una terza. Pensa che fosse sempre stata lì, così vicina a un’altra luna che le due sembravano una. Un solo punto di luce può contenere più di una cosa, e il tempo può separarle.",
+   "takeaway": "Guarda due piccoli segni allontanandoti finché sembrano fondersi, poi riavvicinati.",
+   "sourceQuote": "Ma quattro ore dopo, cioè quasi all’ora quinta, un terzo satellite cominciò a emergere dal lato orientale, il quale, prima di apparire, a quanto penso, era congiunto con il primo degli altri due satelliti, e la posizione era di questo tipo (Fig. 11). Il satellite di mezzo era davvero vicinissimo al satellite orientale, e ne distava solo 20″; ed era un poco a sud della retta tracciata per i due satelliti estremi e per Giove.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — 17 gennaio 1610 (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Al 17 gennaio 1610 Galileo segue Giove da dieci giorni e chiama i punti satelliti. Quella sera annota che la luna a oriente sembra grande il doppio di quella a occidente. Più tardi una terza luna compare proprio accanto a quella orientale, e l’enigma è risolto.\n\nLo spazio tra le due era di soli 20 secondi d’arco, secondo la sua stima. È circa un novantesimo della larghezza della Luna piena. Il suo piccolo cannocchiale riusciva a malapena a separare due luci così vicine. Avendo guardato due volte nella stessa notte, le colse mentre si allontanavano l’una dall’altra.\n\nOgni strumento ha un limite di questo genere. Sotto una certa distanza, due luci si fondono in una. Telescopi migliori hanno spostato quel limite, e scoprono ancora che alcune stelle “singole” sono in realtà coppie. Galileo aggiunge “a quanto penso” alla sua spiegazione. Aveva visto il risultato e non la sovrapposizione in sé.",
+   "bridgePrompt": "Perché un cannocchiale può mostrare due lune come un punto solo?",
+   "question": "Che cosa pensa Galileo che fosse successo prima della comparsa del satellite?",
+   "options": [
+    "La sua immagine si era fusa con quella di un altro",
+    "La sua immagine si era allontanata molto da quella di un altro",
+    "La sua immagine era scivolata verso occidente"
+   ]
+  },
+  "sidereal-messenger-023": {
+   "headline": "Una stella lontana aiuta a seguire Giove",
+   "insight": "Per settimane Galileo misurò le lune di Giove solo rispetto a Giove. Poi aggiunge una stella fissa come punto di riferimento. Ora può vedere due movimenti: le lune che si spostano attorno al pianeta, e l’intera famiglia che scivola nel cielo. Per accorgersi che tutto si muove insieme, serve un punto esterno al gruppo.",
+   "takeaway": "Usa un punto di riferimento immobile per seguire il movimento di qualcosa fuori dalla finestra.",
+   "sourceQuote": "Ma il satellite orientale si vedeva più lontano di prima, trovandosi a una distanza di 11′ da Giove. Questa notte, per la prima volta, decisi di osservare il moto di Giove e dei pianeti adiacenti (i suoi satelliti) lungo lo zodiaco, facendo riferimento a una stella fissa; vi era infatti in vista una stella fissa, a oriente di Giove, a una distanza di 11′ dal satellite orientale, e un poco a sud, nel modo seguente (Fig. 59).",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — 26 febbraio 1610 (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "L’annotazione è del 26 febbraio 1610, verso la fine di circa due mesi di appunti. Galileo aveva registrato quanto ogni luna distava da Giove e da quale parte. Questo mostrava le lune che cambiavano posto. Non poteva mostrare dove stesse andando Giove.\n\nQuella notte una stella si trova per caso un po’ a oriente della luna più lontana, a 11 primi d’arco. Nelle notti seguenti disegna ogni volta la stella insieme al pianeta. Giove la supera e le lune vanno con lui. Era un forte segno che appartengono davvero a Giove e non sono stelle sullo sfondo.\n\nLa parola fissa richiede una piccola correzione. Le stelle si muovono, ma sono così lontane che il cambiamento è troppo piccolo per vederlo in poche notti, o anche in una vita intera, senza strumenti speciali. Per lo scopo di Galileo la stella era come inchiodata al suo posto. I navigatori contano su questo fatto da secoli.",
+   "bridgePrompt": "Perché Galileo usò una stella fissa per seguire Giove?",
+   "question": "Perché Galileo include una stella fissa nelle sue annotazioni?",
+   "options": [
+    "Per stimare quanto brillano le lune in cielo",
+    "Per trovare il diametro delle lune nel cielo",
+    "Per seguire il moto dell’insieme nel cielo"
+   ]
+  },
+  "sidereal-messenger-024": {
+   "headline": "Le lune interne di Giove girano più in fretta",
+   "insight": "Le quattro lune di Giove percorrono cerchi di grandezze diverse. Galileo lo capisce senza vedere i cerchi. Lontano da Giove le lune non sono mai ammassate, mentre vicino al pianeta spesso lo sono. Inoltre le lune più vicine saltano da un lato all’altro nel giro di un giorno: i cerchi più piccoli sono quindi i più veloci.",
+   "takeaway": "Confronta i disegni di due orbite planetarie e scopri quale pianeta completa il giro in meno tempo.",
+   "sourceQuote": "Inoltre essi ruotano in cerchi disuguali, conclusione che si trae con evidenza dal fatto che non mi è mai stato concesso di vedere due satelliti in congiunzione quando la loro distanza da Giove era grande, mentre vicino a Giove se ne sono trovati due, tre, e talvolta tutti (e quattro), strettamente raggruppati. Si può inoltre rilevare che le rivoluzioni dei satelliti che descrivono i cerchi più piccoli attorno a Giove sono le più rapide, poiché i satelliti più vicini a Giove si vedono spesso a oriente, quando il giorno prima erano apparsi a occidente, e viceversa.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — grandezza e velocità delle orbite (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Dopo circa due mesi di appunti notturni Galileo tira le somme di ciò che ha imparato. Dalla Terra vediamo i percorsi delle lune quasi di taglio. Sembrano scivolare avanti e indietro lungo una linea e non mostrano mai un anello. Deve immaginare i cerchi che stanno dietro quella linea.\n\nIl suo ragionamento è semplice. Se tutte e quattro le lune percorressero lo stesso cerchio, a volte due di loro si incontrerebbero all’estremità più lontana. Non lo vide mai succedere. Quindi una luna deve allontanarsi più delle altre. I rapidi cambiamenti vicino a Giove gli danno indizi sulla velocità.\n\nA quel punto non aveva tempi esatti per le lune interne, e dice solo che la più esterna impiega circa mezzo mese. In seguito pubblicò buoni valori per tutte e quattro. Lo schema si rivelò generale. Johannes Kepler trovò una regola precisa che lega la grandezza di un’orbita al tempo necessario a percorrerla, e vale per le lune di Giove come per i pianeti.",
+   "bridgePrompt": "Perché le lune interne di Giove girano più in fretta?",
+   "question": "Che cosa osserva Galileo a proposito delle orbite più piccole?",
+   "options": [
+    "I loro satelliti compiono il giro più in fretta",
+    "I loro satelliti compiono il giro più lentamente",
+    "I loro satelliti compiono il giro tutti insieme"
+   ]
+  },
+  "sidereal-messenger-025": {
+   "headline": "Le lune possono girare attorno a un pianeta in moto",
+   "insight": "Se la Terra si muovesse, dicevano i critici, si lascerebbe indietro la sua Luna. Galileo risponde indicando Giove. Ecco un pianeta che si muove e porta con sé quattro lune. Ciò che lo rende possibile lassù potrebbe renderlo possibile anche per noi, e così cade una forte obiezione al moto della Terra.",
+   "takeaway": "Disegna un piccolo cerchio attorno a un punto, poi traccia un secondo cerchio che mostri il percorso del punto stesso.",
+   "sourceQuote": "Anche il satellite che si muove nell’orbita maggiore mi sembra, dopo aver attentamente ponderato le occasioni del suo ritorno a posizioni notate in precedenza, avere un periodo di mezzo mese. Abbiamo inoltre un argomento notevole e splendido per togliere gli scrupoli di coloro che possono tollerare la rivoluzione dei pianeti attorno al Sole nel sistema copernicano, e tuttavia sono così turbati dal moto di una sola Luna attorno alla Terra, mentre entrambe compiono attorno al Sole un’orbita della durata di un anno, che ritengono si debba rigettare come impossibile questa teoria della costituzione dell’universo; ora infatti non abbiamo soltanto un pianeta che gira attorno a un altro, mentre entrambi percorrono una vasta orbita attorno al Sole, ma il senso della vista ci presenta quattro satelliti che girano attorno a Giove, come la Luna attorno alla Terra, mentre l’intero sistema percorre una grandiosa orbita attorno al Sole nello spazio di dodici anni.",
+   "sourceCitation": "Sidereus Nuncius, Il messaggero astronomico — moti planetari l’uno dentro l’altro (traduzione inglese di Edward Stafford Carlos, 1880; Project Gutenberg #46036)",
+   "deepDive": "Siamo quasi alla fine del libro. Nel 1543 Copernico aveva proposto che la Terra e gli altri pianeti girino attorno al Sole. Alcuni potevano accettarne gran parte, dice Galileo, ma erano turbati dalla Luna. Avrebbe dovuto girare attorno alla Terra mentre entrambe andavano attorno al Sole, e nessuno aveva mai visto una cosa del genere.\n\nOra chiunque avesse un cannocchiale poteva vederla. Quattro lune girano attorno a Giove, e tutto il gruppo compie un grande giro in dodici anni. Significava anche che non tutto, nei cieli, ruota attorno alla Terra.\n\nLa scoperta eliminava un’obiezione, ma non dimostrava che Copernico avesse ragione. Giove si muove anche nei sistemi più antichi con la Terra al centro, quindi i loro sostenitori potevano accogliere le lune. Prove più forti arrivarono dopo. Galileo vide le fasi di Venere entro l’anno, e la gravità di Newton spiegò infine che cosa tiene una luna legata al suo pianeta. Il suo sostegno a Copernico lo portò al processo di Roma nel 1633.",
+   "bridgePrompt": "In che modo le lune di Giove indebolirono un’obiezione al modello copernicano?",
+   "question": "A quale obiezione aiutano a rispondere i satelliti di Giove?",
+   "options": [
+    "Che le lune non possano apparire vicino ai pianeti",
+    "Che le lune non possano orbitare attorno a pianeti in moto",
+    "Che le lune debbano orbitare attorno a stelle lontane"
+   ]
+  }
+ }
+}

@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View, type LayoutRectangle } from 'react-native';
+import { Pressable, ScrollView, Text, View, type LayoutRectangle } from 'react-native';
 
 import { placeOf } from '../audio/script';
 import type { Card } from '../content/types';
-import { colors, fonts } from '../theme';
+import { t } from '../i18n';
+import { colors, fonts, sheet } from '../theme';
 import { Deeper, Idea } from './CardText';
 import { useScrollArrows } from './ScrollArrows';
 import { Body } from './ui';
@@ -59,21 +60,21 @@ export function FollowedPage({ card, at, on, top }: { card: Card; at?: number; o
         <View style={styles.text} onLayout={(e) => (text.current = e.nativeEvent.layout.y)}>
           <Idea card={card} at={at} onLayout={remember} />
           <View style={styles.line} />
-          <Body>Go deeper</Body>
+          <Body>{t('Go deeper')}</Body>
           <Deeper card={card} at={at} onLayout={remember} />
         </View>
       </ScrollView>
       {arrows}
       {on && !following && (
         <Pressable accessibilityRole="button" onPress={() => setFollowing(true)} style={styles.back}>
-          <Text style={styles.backText}>Back to the voice</Text>
+          <Text style={styles.backText}>{t('Back to the voice')}</Text>
         </Pressable>
       )}
     </View>
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   text: { paddingHorizontal: 28, paddingTop: 18, paddingBottom: 40, gap: 18 },
   line: { height: 1, marginTop: 10, backgroundColor: colors.line },
   back: {
@@ -89,4 +90,4 @@ const styles = StyleSheet.create({
     backgroundColor: colors.night,
   },
   backText: { fontFamily: fonts.text, fontSize: 16.5, color: colors.amber },
-});
+}));

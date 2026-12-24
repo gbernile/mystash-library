@@ -1,0 +1,459 @@
+{
+ "language": "it",
+ "book": "experimental-researches-electricity-vol-1",
+ "title": "Ricerche sperimentali sull’elettricità, volume I",
+ "author": "Michael Faraday",
+ "reviewed": true,
+ "cards": {
+  "experimental-researches-electricity-vol-1-001": {
+   "headline": "L’induzione risponde al cambiamento",
+   "insight": "La corrente in un filo può farne nascere un’altra nel filo accanto, ma solo per un istante. Faraday scoprì che la seconda corrente compare quando la prima comincia o finisce, e svanisce mentre la prima scorre costante. L’effetto risponde a un cambiamento: una corrente forte ma immutata non produce nulla.",
+   "takeaway": "Resta in cucina finché il frigorifero smette di ronzare, e nota come il cambiamento ti colpisca più del ronzio.",
+   "sourceQuote": "Il risultato è la produzione di altre correnti (che sono però soltanto momentanee), parallele, o tendenti al parallelismo, alla corrente induttrice.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 26 (1839; Project Gutenberg #14986)",
+   "deepDive": "Questo brano viene dalla Prima serie delle ricerche di Faraday, letta per la prima volta alla Royal Society nel 1831. Aveva avvolto due lunghi fili fianco a fianco, collegandone uno a una pila e l’altro a un galvanometro, uno strumento con un ago che segnala la corrente. L’ago scattava quando si collegava la pila, tornava a riposo, e scattava nel senso opposto quando la pila veniva staccata.\n\nFaraday e altri avevano cercato per anni un effetto del genere, ed era stato facile lasciarselo sfuggire. Si aspettavano qualcosa di continuo, e il breve sussulto di un ago non ha l’aria di una scoperta.\n\nOggi diciamo che a spingere la corrente è un campo magnetico che cambia, e l’effetto si chiama induzione elettromagnetica. È alla base dei generatori delle centrali elettriche, dove magneti e bobine vengono tenuti in movimento perché il cambiamento non si fermi mai. Faraday non scrisse quasi equazioni. Fu poi James Clerk Maxwell a dare alle sue idee una forma matematica.",
+   "bridgePrompt": "Che cosa noto soltanto nel momento in cui cambia?",
+   "question": "Quando compare la seconda corrente nell’esperimento di Faraday?",
+   "options": [
+    "Per tutto il tempo, finché scorre la prima corrente",
+    "Per un attimo, quando la prima corrente parte o si ferma",
+    "Dopo un po’, quando la prima corrente si è fatta forte"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-002": {
+   "headline": "Magneti e correnti agiscono allo stesso modo",
+   "insight": "Due cose che agiscono nello stesso modo potrebbero benissimo essere la stessa cosa. Faraday vide i magneti comuni e le correnti elettriche produrre effetti quasi identici, e lo considerò un forte sostegno all’idea che il magnetismo venga dall’elettricità. Per comodità tenne due nomi, pur sospettando un’unica causa.",
+   "takeaway": "Assaggia a occhi chiusi due marche dello stesso alimento e scopri se differiscono in qualcosa di più del nome.",
+   "sourceQuote": "La somiglianza di azione, che arriva quasi all’identità, tra i magneti comuni e gli elettromagneti o le correnti volta-elettriche è in sorprendente accordo con la teoria del signor Ampère, la conferma e fornisce potenti ragioni per credere che l’azione sia la stessa in entrambi i casi; ma, poiché è ancora necessaria una distinzione nel linguaggio, propongo di chiamare l’azione così esercitata dai magneti comuni induzione magneto-elettrica o magnelettrica (26).",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 58 (1839; Project Gutenberg #14986)",
+   "deepDive": "Faraday aveva appena mostrato che muovere una semplice calamita vicino a una bobina produce una corrente, più o meno come accadeva collegando e staccando una pila. Non serviva alcuna pila. Qui confronta i risultati e definisce la somiglianza quasi un’identità.\n\nLa teoria che cita è dello scienziato francese André-Marie Ampère, secondo il quale un magnete è pieno di minuscole correnti elettriche che girano. Faraday era cauto con le teorie in generale, e dice soltanto che le sue scoperte si accordano con questa e offrono potenti ragioni a suo favore.\n\nAmpère ci era andato vicino. Il magnetismo di una sbarra di ferro viene davvero dagli elettroni dei suoi atomi, in parte dal loro movimento e in parte da una proprietà intrinseca chiamata spin, che negli anni Trenta dell’Ottocento nessuno avrebbe potuto immaginare. L’immagine dei piccoli anelli di corrente non è quindi tutta la storia, ma l’idea centrale, che magneti e correnti vadano insieme, ha retto perfettamente.",
+   "bridgePrompt": "Quali due cose nella mia vita hanno nomi diversi ma funzionano allo stesso modo?",
+   "question": "Che cosa suggerì a Faraday la somiglianza tra magneti e correnti?",
+   "options": [
+    "Che in entrambi è all’opera lo stesso tipo di azione",
+    "Che ciascuno ha un potere che all’altro manca",
+    "Che i magneti devono perdere forza vicino a una corrente"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-003": {
+   "headline": "Il movimento può aggiungere un segnale indesiderato",
+   "insight": "I tuoi stessi movimenti possono finire nei tuoi risultati. Faraday scoprì che un metallo in movimento vicino a un magnete produce da sé una piccola corrente, e perfino la Terra è un magnete. Chi fa prove su metalli e magneti deve quindi guardarsi dai segnali che nascono dal movimento e non dalla cosa studiata.",
+   "takeaway": "Spegni il ventilatore e chiudi la finestra prima di decidere da dove viene uno strano rumore in casa.",
+   "sourceQuote": "La facilità con cui si producono correnti elettriche nei metalli che si muovono sotto l’influenza di magneti suggerisce che d’ora in poi, negli esperimenti su metalli e magneti, si debbano sempre prendere precauzioni per guardarsi da tali effetti.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 180 (1839; Project Gutenberg #14986)",
+   "deepDive": "L’avvertimento arriva alla fine di una serie di esperimenti sul magnetismo terrestre. Faraday aveva fatto ruotare bobine e dischi di metallo senza alcun magnete nei paraggi, e aveva trovato ugualmente delle correnti. Bastava il pianeta stesso.\n\nNe trae una conclusione sorprendente. È quasi impossibile muovere un pezzo di metallo a contatto con un altro senza che nasca qualche corrente. Sospetta perfino che le macchine a vapore e altri macchinari siano pieni di strane piccole correnti che nessuno aveva notato o capito.\n\nQuasi tutti questi effetti sono piccolissimi, e un cucchiaio che si muove non provoca nulla che si possa sentire. Nelle misure delicate contano moltissimo. Ancora oggi gli ingegneri schermano i cavi e li fissano bene, perché un filo che vibra in un campo magnetico aggiunge rumore al segnale. Il consiglio di Faraday era nuovo perché nuova era la causa. Prima della sua scoperta, nessuno avrebbe pensato che il movimento potesse rovinare una lettura elettrica.",
+   "bridgePrompt": "In che modo le mie azioni cambiano ciò che sto cercando di osservare?",
+   "question": "Da che cosa Faraday avverte gli sperimentatori di guardarsi?",
+   "options": [
+    "Da magneti che si indeboliscono se si muove il metallo",
+    "Da metalli che diventano magneti quando vengono mossi",
+    "Da correnti che nascono solo perché il metallo si muove"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-004": {
+   "headline": "Faraday rinuncia a una spiegazione",
+   "insight": "Faraday aveva creduto che un filo vicino a una corrente costante dovesse trovarsi in uno stato speciale. Ora riferisce che le sue ragioni sono svanite. Fa ancora fatica a pensare che il filo non senta nulla, ma non ha fatti che lo dimostrino: così abbandona l’affermazione e conserva solo il presentimento.",
+   "takeaway": "Racconta a un amico di un’opinione che hai abbandonato e di che cosa te l’ha fatta abbandonare.",
+   "sourceQuote": "Così le ragioni che mi inducono a supporre un particolare stato nel filo (60.) sono scomparse; e sebbene mi sembri ancora improbabile che un filo in quiete nelle vicinanze di un altro percorso da una potente corrente elettrica sia del tutto indifferente a essa, tuttavia non sono a conoscenza di alcun fatto preciso che autorizzi a concludere che si trovi in uno stato particolare.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 242 (1839; Project Gutenberg #14986)",
+   "deepDive": "Nella sua prima serie Faraday aveva dato un nome a questa presunta condizione: stato elettrotonico. Sembrava spiegare perché compare per un istante una corrente quando ne parte un’altra lì vicino, e di nuovo quando questa si ferma: il filo entrava in quello stato e ne usciva. Pochi mesi dopo aveva trovato una spiegazione più semplice. La corrente nasce quando un filo taglia le linee di forza magnetica.\n\nA quel punto le vecchie ragioni non servivano più. Lo dice a stampa, accanto proprio al lavoro che l’aveva reso noto, e separa ciò che sente da ciò che può dimostrare.\n\nLa storia ha un colpo di scena. Faraday non abbandonò mai del tutto l’idea e ci tornò negli anni successivi. Dopo di lui, Maxwell trovò posto per qualcosa di simile nella sua teoria matematica del campo. Un presentimento senza prove può comunque rivelarsi di qualche valore. La regola di Faraday era solo che non andasse presentato come una scoperta.",
+   "bridgePrompt": "Che cosa credo ancora, anche se le mie ragioni per crederlo non ci sono più?",
+   "question": "Che cosa dice Faraday dello stato speciale del filo?",
+   "options": [
+    "Ora ha trovato i fatti che dimostrano che esiste",
+    "Non ha più alcun fatto che dimostri che esiste",
+    "Ora ha trovato fatti che dimostrano che è impossibile"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-005": {
+   "headline": "Due classi, non due elettricità",
+   "insight": "Classificare le cose è utile anche quando la classificazione non dice nulla di profondo. Faraday divide gli effetti elettrici in due gruppi, quelli dell’elettricità in quiete e quelli dell’elettricità in movimento, e aggiunge subito che lo fa solo per comodità. Vuole confrontarli, senza sostenere che la natura tracci la stessa linea.",
+   "takeaway": "Riordina in modo nuovo le spezie o i libri per una settimana, solo per vedere se è più pratico.",
+   "sourceQuote": "I vari fenomeni presentati dall’elettricità possono, ai fini del confronto, essere disposti sotto due capi: quelli legati all’elettricità di tensione e quelli propri dell’elettricità in movimento. Questa distinzione è assunta per ora non come filosofica, ma semplicemente come comoda.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 267 (1839; Project Gutenberg #14986)",
+   "deepDive": "Il paragrafo apre un lungo confronto nella Terza serie. A quel tempo si parlava di diversi tipi di elettricità: da strofinio, dalle pile, dai magneti, dal calore e dagli animali come l’anguilla elettrica. Faraday voleva sapere se fossero davvero differenti.\n\nPreparò così un elenco con cui controllarli uno per uno. L’elettricità in quiete attrae e respinge. L’elettricità in movimento può scaldare, agire sui magneti, scomporre sostanze chimiche, avere effetti sui corpi viventi e produrre scintille. Se ogni tipo sa fare tutto ciò che è nell’elenco, l’idea di tipi separati crolla.\n\nLa sua parola tensione è vicina a ciò che chiamiamo voltaggio, anche se non è proprio la stessa cosa. Oggi le due voci corrispondono a due capitoli di ogni libro di fisica, l’elettricità statica e la corrente elettrica, e gli studenti imparano che entrambi riguardano la stessa carica elettrica. È facile non notare la cura che mette qui. Un’etichetta comoda spesso si irrigidisce nella convinzione che le cose che raccoglie debbano essere diverse per natura.",
+   "bridgePrompt": "Quali delle mie categorie sono solo comode, e quali tratto come reali?",
+   "question": "Perché Faraday divide gli effetti elettrici in due gruppi?",
+   "options": [
+    "Perché crede che abbiano due cause separate",
+    "Perché un gruppo era già stato spiegato del tutto",
+    "Perché così è più facile metterli a confronto"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-006": {
+   "headline": "Quando si può parlare di corrente elettrica?",
+   "insight": "Di’ che cosa intendi con una parola prima di discuterne. Faraday chiama corrente qualsiasi cosa che avanzi, che poi si riveli un fluido, due fluidi, una vibrazione o qualcos’altro. Un semplice riassestamento sul posto non conta. Questo gli permette di studiare il flusso prima di sapere che cosa stia scorrendo.",
+   "takeaway": "Mettiti d’accordo con chi vive con te su che cosa vuol dire pulito prima di dividervi le faccende.",
+   "sourceQuote": "Per corrente intendo qualsiasi cosa progressiva, sia essa un fluido di elettricità, o due fluidi che si muovono in direzioni opposte, o semplicemente vibrazioni, o, parlando in modo ancora più generale, forze progressive. Per disposizione intendo un assestamento locale di particelle, o fluidi, o forze, non progressivo.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 283 (1839; Project Gutenberg #14986)",
+   "deepDive": "Faraday dà questa definizione mentre parla dell’elettricità di una pila. Gli studiosi del suo tempo non erano d’accordo su che cosa fosse l’elettricità. Alcuni parlavano di un solo fluido, altri di due fluidi che passano in direzioni opposte, altri ancora di vibrazioni. Faraday elenca tutte queste possibilità e rifiuta di scegliere.\n\nUna cosa però la sceglie: che qualcosa viaggia. Gli effetti nel filo e nel liquido di una pila gli sembrano un procedere da un luogo all’altro, e non un girarsi di particelle che restano al loro posto.\n\nOggi sappiamo che una corrente elettrica è carica in movimento. In un filo di metallo a muoversi sono gli elettroni, scoperti nel 1897, e in un liquido salato sono atomi carichi, alcuni dei quali vanno davvero in direzioni opposte. Diverse delle vecchie ipotesi contenevano quindi un pezzo di verità. Poiché la sua definizione era aperta, i risultati di Faraday non dovettero essere buttati via quando finalmente arrivò la risposta.",
+   "bridgePrompt": "I miei amici e io intendiamo la stessa cosa quando usiamo la stessa parola?",
+   "question": "Che cosa vale come corrente, nella definizione di Faraday?",
+   "options": [
+    "Un movimento in avanti, qualunque cosa si muova",
+    "Un fluido di cui è provato che scorre nel filo",
+    "Un cambio di posizione di particelle che non viaggiano"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-007": {
+   "headline": "Molte fonti, una sola elettricità",
+   "insight": "L’elettricità è elettricità, da qualunque parte la si prenda. Il vetro strofinato, una pila, un magnete e un pesce elettrico sembrano dare cose molto diverse, eppure Faraday scopre che ognuno può fare quello che fanno gli altri. Differiscono per quantità e per forza, e lui conclude che per natura sono tutt’uno.",
+   "takeaway": "Prepara il tè con l’acqua di un bollitore e con quella di un pentolino, e prova a capire dal gusto dove è stata bollita.",
+   "sourceQuote": "La conclusione generale che si deve, credo, trarre da questa raccolta di fatti è che l’elettricità, qualunque ne sia la fonte, è identica nella sua natura.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 360 (1839; Project Gutenberg #14986)",
+   "deepDive": "Questo è il risultato del lungo confronto che riempie la Terza serie, del 1833. Faraday passò in rassegna cinque tipi di elettricità e di ciascuno si chiese se potesse attrarre, scaldare, magnetizzare, scomporre sostanze chimiche, dare la scossa e fare scintille. Mise le risposte in una tabella, e quasi tutte le caselle risultarono piene. Restava qualche vuoto, e lui si aspettava che sarebbe stato colmato.\n\nSpiega le differenze apparenti con la quantità e l’intensità. La scintilla del vetro strofinato è molto forte, ma contiene pochissima elettricità. Una pila ne dà molta di più, con una forza molto minore. Quantità e forza si possono cambiare a piacere, quindi non possono distinguere tipi separati.\n\nLa conclusione è oggi una base della fisica. Non dice che tutte le fonti vadano ugualmente bene per ogni lavoro, e una pila e una centrale elettrica sono chiaramente macchine diverse. Ciò che passa nel filo è la stessa cosa. La scoperta unì diversi rami di studio che erano stati trattati come estranei l’uno all’altro.",
+   "bridgePrompt": "Che cosa ho trattato come cose diverse, e invece è una sola?",
+   "question": "Che cosa conclude Faraday sull’elettricità di fonti diverse?",
+   "options": [
+    "Ha una sola e identica natura, qualunque sia la fonte",
+    "Ha la stessa forza e quantità da qualsiasi fonte venga",
+    "È di un tipo a sé per ciascuna delle cinque fonti"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-008": {
+   "headline": "Un breve impulso può misurare la carica",
+   "insight": "La stessa quantità può arrivare di colpo o a poco a poco. Faraday fece passare in uno strumento cariche uguali di elettricità, a volte in un istante e a volte nel giro di alcuni secondi. L’ago si spostava ogni volta della stessa misura. Registrava il totale passato, e la velocità del passaggio non faceva alcuna differenza.",
+   "takeaway": "Riempi una brocca una volta col rubinetto tutto aperto e una volta con un filo d’acqua, e guarda che arrivano entrambe allo stesso segno.",
+   "sourceQuote": "La corrente dev’essere quindi variata enormemente di intensità in questi diversi casi, e tuttavia la deviazione dell’ago è stata sensibilmente la stessa in tutti.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 365 (1839; Project Gutenberg #14986)",
+   "deepDive": "In questa parte della Terza serie Faraday cerca un modo per misurare l’elettricità di una macchina a strofinio. Contava i giri della macchina perché ogni carica fosse uguale, e poi la faceva passare attraverso una corda bagnata spessa, una sottile o un solo filo bagnato. La corda spessa la lasciava passare subito. Il filo impiegava due o tre secondi.\n\nL’intensità della corrente doveva essere stata estremamente diversa nei vari casi. L’ago quasi non se ne accorgeva. Ne ricavò la sua regola: lo spostamento dell’ago misura l’intera quantità di elettricità, purché questa passi in fretta rispetto all’oscillazione.\n\nQuesta condizione è importante. Con una corrente costante l’ago si comporta diversamente e mostra quanto è forte il flusso. La regola diede a Faraday un metro comune, che usò subito per confrontare l’elettricità di una macchina con quella di una pila. Oggi in ogni libro di fisica la carica e la corrente sono definite come grandezze distinte.",
+   "bridgePrompt": "Quando per me conta più il totale che la velocità?",
+   "question": "Che cosa restava quasi uguale quando la carica passava a velocità diverse?",
+   "options": [
+    "Il tempo che la carica impiegava a percorrere la corda",
+    "La distanza di cui si spostava l’ago dello strumento",
+    "L’intensità della corrente che passava nello strumento"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-009": {
+   "headline": "Un intoppo rivela una legge della conduzione",
+   "insight": "Essere fermati può essere la cosa migliore che capiti a un lavoro. Faraday inseguiva un risultato quando qualcosa continuava a mettersi di mezzo. Guardò l’ostacolo stesso e trovò una legge generale su che cosa trasporta l’elettricità. La delusione durò un momento, e il nuovo argomento era molto più vasto.",
+   "takeaway": "Scrivi che cosa ti ha interrotto di più questa settimana e che cosa potrebbe volerti dire.",
+   "sourceQuote": "Fu nel corso di ricerche sulla decomposizione elettrochimica, che devo ancora sottoporre alla Royal Society, che mi imbattei in effetti dovuti a una legge molto generale della conduzione elettrica finora non riconosciuta; e sebbene mi impedissero di ottenere la condizione che cercavo, offrirono un abbondante compenso per la momentanea delusione, con l’interesse nuovo e importante che diedero a un’estesa parte della scienza elettrica.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 380 (1839; Project Gutenberg #14986)",
+   "deepDive": "La Quarta serie si apre con questa confessione. Nel paragrafo seguente Faraday spiega che cosa era andato storto. Stava usando del ghiaccio in un esperimento sulla scomposizione di sostanze chimiche con l’elettricità, sperando di cogliere certe sostanze mentre passavano. All’improvviso tutto si fermò. Anche una sottile pellicola di ghiaccio bloccava la corrente di una pila potente, mentre l’acqua la lasciava passare.\n\nAvrebbe potuto sostituire il ghiaccio e andare avanti. Invece si chiese perché il congelamento facesse tanta differenza, e se altre sostanze si comportassero allo stesso modo. Molte lo facevano, e questo diventò l’argomento dell’intera serie.\n\nÈ una storia raccontata dal vincitore, quindi va presa con un po’ di cautela. Quasi tutti gli ostacoli in un laboratorio sono solo un filo allentato o un vetro sporco, e inseguirli tutti non lascerebbe tempo per altro. Questo continuava a ripresentarsi nella stessa forma, ed era il segno che aveva qualcosa da insegnare.",
+   "bridgePrompt": "Quale ostacolo continua a ripresentarsi, e che cosa potrebbe insegnarmi?",
+   "question": "Che cosa portò Faraday a una nuova legge sulla conduzione dell’elettricità?",
+   "options": [
+    "Un risultato venuto proprio come lo aveva previsto",
+    "Una richiesta della Royal Society di studiare i metalli",
+    "Un effetto che ostacolava ciò che stava cercando di fare"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-010": {
+   "headline": "La conduzione può cambiare con lo stato fisico",
+   "insight": "L’acqua conduce l’elettricità e il ghiaccio no. Faraday dubitava che potesse essere una particolarità dell’acqua, così provò altre sostanze che sono solide da fredde e fondono se riscaldate. Più e più volte bloccavano la corrente da solide e la lasciavano passare da liquide. Un fatto curioso era diventato una regola generale.",
+   "takeaway": "Spalma del burro freddo su una fetta di pane e del burro morbido su un’altra, e senti come lo stato cambia il comportamento.",
+   "sourceQuote": "Poiché non sembrava probabile che questa legge dell’acquisto del potere conduttore durante la liquefazione, e della sua perdita durante il congelamento, fosse peculiare dell’acqua, procedetti immediatamente ad accertarne l’influenza in altri casi, e la trovai molto generale.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 394 (1839; Project Gutenberg #14986)",
+   "deepDive": "Faraday era stato fermato da una pellicola di ghiaccio, e qui mostra come andò a fondo della cosa. Scelse solidi che fondono facilmente e che per ragioni chimiche sembravano adatti a fare le veci dell’acqua. Il primo che descrive, un composto di piombo e cloro, lasciò passare la corrente appena fuso. Quando si raffreddò e indurì, la corrente si fermò.\n\nOggi la ragione è ben chiara. Queste sostanze sono fatte di particelle cariche chiamate ioni. Nel solido sono bloccate al loro posto, nel liquido sono libere di muoversi e di trasportare la carica. Faraday non lo sapeva, ma il suo lavoro successivo aiutò altri a scoprirlo.\n\nLa regola è generale ma non universale, e lui stesso incontrò presto delle eccezioni. I metalli conducono molto bene da solidi, perché i loro elettroni si muovono liberamente. L’olio e lo zucchero fuso conducono male anche da liquidi. Contano anche le impurità, visto che l’acqua purissima è un conduttore piuttosto scarso.",
+   "bridgePrompt": "Che cosa cambia del tutto in me quando cambiano le circostanze?",
+   "question": "Che cosa scoprì Faraday quando certi solidi fondevano?",
+   "options": [
+    "Cominciavano a lasciar passare la corrente elettrica",
+    "Cominciavano a bloccare del tutto la corrente elettrica",
+    "Cominciavano a produrre una corrente per conto loro"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-011": {
+   "headline": "La conduzione non classifica le sostanze chimiche",
+   "insight": "Una sola prova non sempre divide le cose come speri. Faraday controllò se la capacità di condurre elettricità separa gli elementi chimici semplici dai composti che ne derivano. Non è così. Alcuni di entrambi i gruppi conducono e altri no, quindi la prova non può dirti quale dei due hai in mano.",
+   "takeaway": "Ordina un cassetto della cucina per colore, e nota quanto poco il colore ti dica a che cosa serve ogni oggetto.",
+   "sourceQuote": "Non c’è alcuna rigorosa distinzione elettrica di conduzione che si possa, per ora, tracciare tra i corpi che si suppongono elementari e quelli che si sa essere composti.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 449 (1839; Project Gutenberg #14986)",
+   "deepDive": "Questa frase è proprio l’ultima della Quarta serie, datata aprile 1833. Faraday aveva provato una lunga lista di materiali, da solidi e da liquidi, e aveva sperato di trovarvi un qualche ordine. Conclude dicendo chiaramente che per questa via non si può trovare il confine tra elementi e composti.\n\nLa questione era importante perché i chimici stavano ancora decidendo quali sostanze fossero davvero elementari. Non avevano alcuna immagine dell’interno di un atomo e si basavano sulla possibilità o meno di scomporre una cosa. Una facile prova elettrica sarebbe stata molto gradita.\n\nSi protegge con le parole per ora, che lasciano spazio a lavori successivi. Il risultato ha retto. Il rame è un elemento e conduce bene, lo zolfo è un elemento e quasi non conduce. Tra i composti, alcuni lasciano passare la corrente e altri si usano per bloccarla. Oggi la conduzione si spiega con la libertà di movimento di elettroni o ioni, e questa dipende da come è fatto un materiale.",
+   "bridgePrompt": "Su quale prova sbrigativa mi baso, che non mi dice ciò che credo?",
+   "question": "Che cosa non può fare una prova di conduzione, secondo Faraday?",
+   "options": [
+    "Mostrare che un metallo conduce la corrente meglio del ghiaccio",
+    "Mostrare se un solido condurrà la corrente una volta fuso",
+    "Mostrare se una sostanza è un elemento oppure un composto"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-012": {
+   "headline": "Un punto di raccolta da solo non spiega nulla",
+   "insight": "Dire che le cose si radunano in un posto perché quel posto le attira può sembrare una spiegazione. Faraday fa notare che il radunarsi è l’unica prova offerta dell’attrazione, quindi il ragionamento gira in tondo. Ciò che vuoi spiegare non può fare anche da prova della tua spiegazione.",
+   "takeaway": "Chiedi a un amico che arriva in ritardo che cosa è successo per strada, prima di decidere che è semplicemente un ritardatario.",
+   "sourceQuote": "Si può dire che in questi casi le superfici dell’aria o dell’acqua diventino i poli ed esercitino poteri attrattivi; ma quale prova ce n’è, se non il fatto che le materie sviluppate si raccolgono lì, che è il punto da spiegare e non può essere giustamente citato come spiegazione di sé stesso?",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 498 (1839; Project Gutenberg #14986)",
+   "deepDive": "Nella Quinta serie Faraday studia che cosa succede quando l’elettricità scompone una sostanza chimica. Le parti compaiono in due punti, e quasi tutti gli autori dicevano che le estremità di metallo, i poli, le tirano lì come calamite. Faraday provò montaggi in cui la corrente usciva attraverso l’aria o la semplice acqua, senza alcun metallo a contatto in quel punto. Le parti si radunavano lì ugualmente.\n\nQualcuno potrebbe rispondere che l’aria o l’acqua erano diventate il polo. È qui che lui obietta. Se si chiama polo qualsiasi posto in cui le cose si raccolgono, e il polo è ciò che le attira, allora non si è imparato nulla.\n\nLa sua spiegazione era giusta solo in parte. Le forze elettriche tirano davvero le particelle cariche, anche se in modo più complesso di quanto dicesse la vecchia teoria. La logica del paragrafo non dipende da questo. Una vera spiegazione deve rischiare qualcosa: deve prevedere un fatto che va oltre quello per cui è stata costruita.",
+   "bridgePrompt": "Quando spiego qualcosa ripetendola soltanto con altre parole?",
+   "question": "Che cosa non va nella storia dell’attrazione, secondo Faraday?",
+   "options": [
+    "Si basa su fatti che nessun altro ha mai visto",
+    "Usa il fatto da spiegare come prova di sé stessa",
+    "Non dice in quale posto si raccolgono le parti"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-013": {
+   "headline": "Faraday mette le forze dentro la materia",
+   "insight": "Cerca la causa dentro la cosa che cambia. Molti pensavano che le estremità di metallo di una pila agissero da fuori su un liquido e ne strappassero le parti. Faraday sostenne che le forze agiscono dentro il liquido, da particella a particella: le estremità sono solo i punti in cui le parti alla fine escono.",
+   "takeaway": "Osserva l’impasto del pane che lievita sotto un canovaccio, e nota che tutta la spinta viene da dentro.",
+   "sourceQuote": "Ritengo che gli effetti nascano da forze che sono interne rispetto alla materia in decomposizione, e non esterne, come potrebbero essere considerate se dipendessero direttamente dai poli.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 524 (1839; Project Gutenberg #14986)",
+   "deepDive": "Faraday la presenta come l’esposizione più chiara che sa dare della sua idea, per quanto la causa si possa oggi rintracciare. Immagina che la corrente cambi l’attrazione tra particelle vicine. Ognuna lascia un compagno e prende il successivo, e così le parti passano avanti in due direzioni opposte, finché raggiungono il bordo e non hanno più dove andare.\n\nIl cambio di prospettiva ebbe conseguenze. Se le estremità non attraggono, il vecchio nome di polo è fuorviante. Poco dopo introdusse una parola nuova, elettrodo, che significa una via o una porta per l’elettricità.\n\nLa scienza successiva concorda in parte e in parte corregge. Il liquido conta davvero, e le particelle cariche lo attraversano. Ma sono già libere prima che si accenda la corrente, come sostenne Svante Arrhenius negli anni Ottanta dell’Ottocento, ed è importante anche quello che succede proprio sulla superficie del metallo. Faraday spostò la domanda in un posto migliore, e altri completarono la risposta.",
+   "bridgePrompt": "Do la colpa a forze esterne per cambiamenti che vengono da dentro?",
+   "question": "Dove colloca Faraday le forze che scompongono il liquido?",
+   "options": [
+    "Dentro le estremità di metallo che toccano il liquido",
+    "Dentro il liquido che viene scomposto",
+    "Dentro la pila che fornisce la corrente"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-014": {
+   "headline": "Faraday segnala che potrebbe aver capito male",
+   "insight": "Faraday fa una cosa rara quando riassume l’idea di un rivale. Avverte che il suo riassunto potrebbe essere sbagliato. Non riesce a immaginarsi bene il potere che l’altro descrive, e ne legge male la lingua. Così invita i lettori ad andare all’originale, il che protegge sia loro sia il rivale.",
+   "takeaway": "Di’ di quale parte non sei sicuro quando riassumi il prossimo articolo, e manda anche il link.",
+   "sourceQuote": "Ci ho tenuto ancora di più a dare un riassunto corretto dell’idea del dottor Fusinieri, sia perché non riesco a formarmi un’idea chiara del potere a cui attribuisce i fenomeni, sia per la mia conoscenza imperfetta della lingua in cui è scritta la memoria. Pregherei perciò chi si occupa dell’argomento di rivolgersi alla memoria stessa.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 615 (1839; Project Gutenberg #14986)",
+   "deepDive": "Il tema è uno strano fatto che riguarda il platino. Una lamina pulita di questo metallo fa combinare i gas idrogeno e ossigeno a temperatura ordinaria, mentre il metallo resta invariato. Nella Sesta serie, del 1834, Faraday passa in rassegna le spiegazioni proposte da altri. Una veniva da Ambrogio Fusinieri, uno scienziato italiano, che aveva scritto il suo lavoro in italiano.\n\nFaraday, figlio di un fabbro, aveva lasciato presto la scuola e imparato quasi tutto ciò che sapeva leggendo e ascoltando. Era abituato ad ammettere dove finivano le sue conoscenze, e la matematica era un altro di quei confini.\n\nSubito dopo espone la sua idea, dicendo con modestia che non gli sembra di aver risolto il problema. Pensava che la superficie del metallo tenesse i gas vicini tra loro, così che possano reagire. Oggi i chimici chiamano catalisi questo genere di aiuto, e il modo in cui lui lo immaginava era in parte giusto. Il platino fa ancora oggi questo lavoro nelle marmitte delle automobili.",
+   "bridgePrompt": "Come faccio a riferire onestamente un’idea che non capisco fino in fondo?",
+   "question": "Perché Faraday rimanda i lettori al testo di Fusinieri?",
+   "options": [
+    "Pensa che il suo riassunto abbia chiarito la questione",
+    "Crede che il testo contenga un grave errore",
+    "Non è sicuro di averlo capito correttamente"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-015": {
+   "headline": "I nomi servono alla scienza, non viceversa",
+   "insight": "Una buona parola fa risparmiare tempo ed evita confusioni, e non fa altro. Faraday ha appena inventato diversi termini nuovi, e promette di usarli solo dove servono. Una cosa sono i nomi e un’altra la scienza, dice. Dare un nome a qualcosa non vuol dire averlo capito.",
+   "takeaway": "Impara il nome di un albero della tua strada, poi scopri di quell’albero qualcosa che il nome non ti dice.",
+   "sourceQuote": "Una volta ben definiti, questi termini mi permetteranno, spero, di evitare nell’uso molte perifrasi e ambiguità di espressione. Non intendo metterli in servizio più spesso di quanto sarà necessario, perché sono pienamente consapevole che una cosa sono i nomi e un’altra la scienza.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 666 (1839; Project Gutenberg #14986)",
+   "deepDive": "I termini che introduce in questa parte della Settima serie si usano ancora ogni giorno: elettrodo, anodo, catodo, elettrolita e ione. Faraday non li coniò da solo. Chiese aiuto per il greco ad amici colti, e il consiglio più utile venne da William Whewell di Cambridge, che diede all’inglese anche la parola scientist, scienziato.\n\nVoleva parole nuove perché quelle vecchie si portavano dentro una teoria. Dire polo faceva pensare a un’attrazione, e Faraday non ci credeva più. Una parola nuova poteva descrivere il luogo e lasciare aperta la causa.\n\nC’è una lieve ironia. Le parole sono durate molto più di alcune sue spiegazioni, e ciò che oggi intendiamo per ione non è proprio ciò che intendeva lui. Questo gli dà ragione piuttosto bene. Il nome è rimasto lo stesso mentre la scienza che c’era dietro cambiava. È ancora facile scambiare un’etichetta per una risposta.",
+   "bridgePrompt": "Quando è successo che imparare un nome mi ha fatto smettere di fare domande?",
+   "question": "A che cosa devono servire i nuovi termini di Faraday?",
+   "options": [
+    "A dire in modo breve e chiaro ciò che intende, dove serve",
+    "A mostrare che la sua spiegazione è quella corretta",
+    "A sostituire le parole semplici ovunque sia possibile"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-016": {
+   "headline": "Ciò che fa un miscuglio va spiegato a parte",
+   "insight": "Aiutare una cosa a succedere è diverso dal farla da sé. Un po’ di acido permette all’acqua di condurre elettricità e di scomporsi molto più facilmente. Faraday avverte che questo non dimostra che l’acido farebbe lo stesso da solo. Ciò che un ingrediente fa in un miscuglio può essere ben diverso da ciò che fa per conto suo.",
+   "takeaway": "Spargi un pizzico piccolissimo di sale su una fetta di melone, e nota che il frutto sembra più dolce.",
+   "sourceQuote": "Che questi acidi minerali conferiscano all’acqua facilità di conduzione e di decomposizione non prova che siano in grado di favorire e subire queste azioni essi stessi.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 686 (1839; Project Gutenberg #14986)",
+   "deepDive": "Nella Settima serie Faraday cerca di scoprire quali sostanze l’elettricità possa davvero scomporre. Diversi acidi comuni erano nella lista dei sospetti, perché l’acqua che li contiene libera gas facilmente quando passa una corrente. Veniva la tentazione di dire che era l’acido a scomporsi.\n\nOffre subito un controesempio. Anche l’acido borico aiuta l’acqua in questo modo, pur non potendo essere scomposto dalla corrente. Un altro scienziato aveva fatto notare che il cloro ha lo stesso potere, e il cloro è un elemento, quindi in esso non c’è nulla da scomporre. Chi aiuta e chi viene trasformato vanno tenuti distinti.\n\nLa spiegazione moderna è che queste sostanze formano nell’acqua particelle cariche, e sono queste a trasportare la corrente. L’effetto appartiene all’acido e all’acqua insieme. Nei dettagli, l’elenco di Faraday di ciò che si può scomporre e ciò che no andò poi corretto. L’avvertimento a non giudicare una parte da ciò che sa fare il tutto era fondato.",
+   "bridgePrompt": "Chi intorno a me rende le cose più facili senza che nessuno se ne accorga?",
+   "question": "Che cosa non dimostra l’effetto dell’acido sull’acqua?",
+   "options": [
+    "Che l’acqua cambia quando si aggiunge l’acido",
+    "Che il miscuglio conduce la corrente più facilmente",
+    "Che l’acido da solo agirebbe allo stesso modo"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-017": {
+   "headline": "Un prodotto può nascondere la sua strada",
+   "insight": "Vedere che cosa è uscito non ti dice come ci è arrivato. Faraday dice che una sostanza liberata da una corrente può venire direttamente dall’elettricità, oppure da una seconda reazione che segue. La sua identità è un buon indizio. Non basta a decidere, perché due strade possono portare allo stesso prodotto.",
+   "takeaway": "Chiedi a chi ha cucinato come ha fatto un piatto che ti è piaciuto, prima di indovinare il metodo dal gusto.",
+   "sourceQuote": "La natura delle sostanze sviluppate porterà spesso a un giudizio corretto sul loro carattere primario o secondario, ma non è da sola sufficiente a stabilire questo punto.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 746 (1839; Project Gutenberg #14986)",
+   "deepDive": "Faraday chiama primari i prodotti diretti e secondari quelli successivi. Nella Settima serie questa differenza gli serve assolutamente, perché vuole misurare esattamente quanto scompone una corrente. Se un prodotto ha reagito di nuovo prima di essere raccolto, il conto sarà sbagliato.\n\nIl suo esempio è onesto, perché mette anche sé stesso tra chi si era fatto ingannare. Quando una corrente attraversa una soluzione di rame o d’argento, il metallo compare a un’estremità. I chimici, tra cui Humphry Davy e Faraday, lo avevano preso come prova che il metallo fosse attirato lì direttamente. Ora si aspetta di dimostrare che il metallo è un risultato secondario, liberato dall’idrogeno arrivato lì per primo.\n\nSu quell’esempio la chimica successiva non gli dà ragione. Nella maggior parte di questi casi si ritiene che il metallo si formi direttamente, quando le sue particelle cariche prendono elettroni. Il caso che aveva scelto finì quindi per illustrare la sua regola contro di lui: il prodotto da solo non ti dice la strada, e per decidere servono altre prove.",
+   "bridgePrompt": "Quando ho indovinato come era andata una cosa solo da come era finita?",
+   "question": "Perché non basta sapere quale sostanza è comparsa?",
+   "options": [
+    "Può essere nata direttamente o da una seconda reazione",
+    "Può essere in quantità troppo piccola per pesarla bene",
+    "Può avere un nome diverso in un’altra lingua"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-018": {
+   "headline": "La carica decide quanta materia si trasforma",
+   "insight": "Conta l’elettricità che passa e saprai quanta chimica ha fatto. Faraday mise alla prova molte sostanze e trovò in tutte la stessa regola: il doppio dell’elettricità scompone il doppio. Una corrente debole che scorre a lungo può eguagliarne una forte che scorre per poco.",
+   "takeaway": "Metti una moneta in un barattolo ogni giorno di questa settimana, e domenica conta il totale invece di giudicare da un solo giorno.",
+   "sourceQuote": "Tutti questi fatti si combinano in una massa di prove, penso, irresistibile, che dimostra la verità dell’importante proposizione da me enunciata all’inizio, cioè che il potere chimico di una corrente di elettricità è in proporzione diretta alla quantità assoluta di elettricità che passa (377. 783.).",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 821 (1839; Project Gutenberg #14986)",
+   "deepDive": "Faraday aveva avanzato quest’idea per la prima volta in una serie precedente. Ora, nella Settima, raccoglie le prove e le definisce una massa irresistibile. Aveva cambiato la forza della pila, la grandezza delle lamine di metallo e il liquido tra di esse. La quantità scomposta seguiva l’elettricità totale e nient’altro che lui riuscisse a trovare.\n\nNe fece buon uso. Se la chimica tiene il conto così fedelmente, può fare da contatore. Costruì uno strumento che raccoglieva il gas liberato dall’acqua e usava il volume per misurare l’elettricità.\n\nLa regola oggi si chiama prima legge di Faraday sull’elettrolisi, e l’industria vi si affida per rivestire i metalli e produrre alluminio. Lui ammette che possano saltar fuori eccezioni. In pratica una parte dell’elettricità può finire in reazioni collaterali, quindi la quantità raccolta può essere un po’ inferiore a quella prevista dalla regola. Inoltre, a parità di elettricità, sostanze diverse non danno pesi uguali. Questo è l’argomento della sua seconda legge.",
+   "bridgePrompt": "Che cosa ho costruito piano piano, che non avrei mai potuto fare tutto in una volta?",
+   "question": "Che cosa decide quanto scompone una corrente?",
+   "options": [
+    "Quanto è forte la corrente nel suo punto massimo",
+    "Quanta elettricità passa in tutto, dall’inizio alla fine",
+    "Quanto sono grandi le lamine di metallo nel liquido"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-019": {
+   "headline": "Un equivalente chimico regge al confronto",
+   "insight": "Ogni sostanza ha il suo numero, e lo conserva in qualunque compagnia si trovi. Faraday vide che una certa quantità di elettricità libera la stessa parte di ossigeno, che l’ossigeno si stacchi da idrogeno, stagno o piombo. Questa costanza faceva pensare che elettricità e materia chimica siano legate da quantità fisse.",
+   "takeaway": "Misura riso, avena e farina con la stessa tazza questa settimana, e nota che la tazza non cambia mai.",
+   "sourceQuote": "Gli equivalenti elettrochimici sono sempre coerenti; cioè lo stesso numero che rappresenta l’equivalente di una sostanza A quando si separa da una sostanza B rappresenterà A anche quando si separa da una terza sostanza C.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 835 (1839; Project Gutenberg #14986)",
+   "deepDive": "È una di una serie di affermazioni numerate verso la fine della Settima serie, in cui Faraday riassume ciò che ha trovato. Fa degli esempi: il numero dell’ossigeno è 8, e quello del piombo 103,5, da qualunque cosa vengano separati. L’affermazione successiva dice che questi numeri elettrici sono gli stessi che i chimici avevano già trovato pesando.\n\nQuella coincidenza era notevole. Due modi di lavorare molto diversi, uno con la bilancia e uno con la pila, avevano portato alla stessa tabella. Oggi è nota come seconda legge di Faraday sull’elettrolisi.\n\nLa parola sempre è un po’ troppo forte. Ora sappiamo che il numero dipende da quanti elettroni ogni atomo acquista o perde, e alcuni elementi possono farlo in più di un modo. Il ferro e il rame, per esempio, hanno numeri diversi in composti diversi. Nei casi che Faraday aveva provato la regola reggeva, e in seguito aiutò a mostrare che la carica elettrica esiste in unità fisse.",
+   "bridgePrompt": "Che cosa resta uguale in me, in qualunque compagnia mi trovi?",
+   "question": "Che cosa dice Faraday del numero che appartiene a una sostanza?",
+   "options": [
+    "Cambia ogni volta che cambia la sostanza compagna",
+    "È lo stesso per ogni sostanza della tabella",
+    "Resta uguale quando cambia la sostanza compagna"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-020": {
+   "headline": "Faraday dice chi ha misurato i numeri della tabella",
+   "insight": "Faraday stampa una tabella di numeri e dice subito al lettore che non sono esatti e per lo più non sono suoi. Li ha presi da chimici delle cui misure si fidava più che delle proprie. Il lettore viene a sapere quanto sono solide le cifre e di chi è il lavoro che c’è dietro.",
+   "takeaway": "Di’ da dove viene il prossimo numero che riferisci, che sia un prezzo, una distanza o un punteggio.",
+   "sourceQuote": "I numeri equivalenti non pretendono di essere esatti, e sono presi quasi interamente dai risultati chimici di altri filosofi nei quali potevo riporre, su questi punti, più fiducia che in me stesso.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 846 (1839; Project Gutenberg #14986)",
+   "deepDive": "La tabella elenca gli ioni, le parti in cui le sostanze si dividono sotto una corrente, con un numero accanto a ciascuno. I chimici del tempo non erano d’accordo su molti di questi valori. Pesare i gas e purificare i campioni era lento e difficile, e i piccoli errori si insinuavano facilmente.\n\nLa scoperta di Faraday non dipendeva dalle cifre precise. Voleva mostrare che i numeri elettrici e quelli chimici vanno di pari passo, e per questo gli servivano i migliori valori chimici disponibili. Così li prese in prestito e lo disse. La sua parola filosofi significa scienziati, come accadeva di solito ai suoi tempi.\n\nAlcune cifre oggi sembrano strane. Per il fluoro dà 18,7, vicino al valore attuale di 19, e per il bromo 78,3, dove noi diremmo circa 80. La legge generale sopravvisse a tutte queste correzioni. Una tabella senza una nota così invita a fidarsi di ogni decimale. La nota inoltre dà il giusto merito a ricercatori pazienti i cui nomi altrimenti si dimenticano facilmente.",
+   "bridgePrompt": "So da dove vengono i numeri su cui faccio affidamento?",
+   "question": "Che cosa dice Faraday ai lettori sui numeri della sua tabella?",
+   "options": [
+    "Sono inesatti e vengono per lo più da altri chimici",
+    "Sono esatti e frutto delle sue stesse pesate",
+    "Sono inesatti perché nessun chimico volle aiutarlo"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-021": {
+   "headline": "Le proporzioni chimiche suggeriscono una struttura elettrica",
+   "insight": "Se una quantità fissa di materia va sempre insieme a una quantità fissa di elettricità, allora l’elettricità deve appartenere alla materia in qualche modo profondo. Faraday lo vede e lo dice con cautela. Le sue misure sembrano toccare la questione di quanto potere elettrico ogni corpo racchiuda in sé.",
+   "takeaway": "Pesa un mucchietto di monete uguali su una bilancia da cucina, e calcola quanto deve pesare una sola moneta.",
+   "sourceQuote": "La teoria dell’azione elettrolitica o elettrochimica definita mi sembra toccare direttamente la quantità assoluta di elettricità o potere elettrico appartenente ai diversi corpi.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 852 (1839; Project Gutenberg #14986)",
+   "deepDive": "Le righe seguenti mostrano quanto fosse combattuto. È impossibile parlarne senza andare oltre i fatti, scrive, ed è altrettanto impossibile non pensarci. Non sappiamo nulla di che cosa sia un atomo, e siamo ugualmente ignoranti sull’elettricità. Eppure moltissimi fatti fanno pensare che gli atomi siano in qualche modo dotati di poteri elettrici e debbano a questi la loro attrazione chimica.\n\nPoi prova a fare qualche calcolo, e ipotizza che l’elettricità racchiusa in un solo grano d’acqua sia enorme, paragonabile a un potente lampo.\n\nL’ipotesi andava nella direzione giusta. Nel 1881 lo scienziato tedesco Hermann von Helmholtz sostenne, partendo dalle leggi di Faraday, che l’elettricità stessa deve esistere in unità minuscole, e l’elettrone fu scoperto nel 1897. Faraday non fece quel passo. Diffidava degli atomi e preferiva parlare di forze. È un bel caso di qualcuno che vede dove portano le prove e dice fin dove è disposto ad andare.",
+   "bridgePrompt": "Quale piccolo segno mi ha fatto intuire qualcosa di molto più grande?",
+   "question": "Quale questione più profonda sembrano toccare i risultati di Faraday?",
+   "options": [
+    "Quanto deve essere antica la materia dei diversi corpi",
+    "Quanta elettricità è propria di ciascuno dei diversi corpi",
+    "Quanto in fretta l’elettricità passa da un corpo all’altro"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-022": {
+   "headline": "Una corrente può resistere al proprio cambiamento",
+   "insight": "Una corrente, quando cambia, si intralcia da sola. Faraday scoprì che è più debole del previsto nel momento in cui parte, e più forte del previsto nel momento in cui si ferma. La corrente che cambia reagisce sul suo stesso filo, frenando la salita e prolungando la discesa.",
+   "takeaway": "Mescola una pentola di zuppa in un senso, poi inverti il cucchiaio e senti come il liquido resiste al cambiamento.",
+   "sourceQuote": "Il caso, in queste circostanze, è dunque che l’intensità e la quantità di elettricità in moto in una corrente sono minori quando la corrente comincia o è aumentata, e maggiori quando diminuisce o cessa, di quanto sarebbero se l’azione induttiva che ha luogo in questi momenti non avvenisse; o di quanto sono nel filo originario della corrente se l’azione induttiva è trasferita da quel filo a uno collaterale (1090.).",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1107 (1839; Project Gutenberg #14986)",
+   "deepDive": "La Nona serie cominciò con un enigma che gli aveva portato un giovane di nome Jenkin. Quando si interrompeva un circuito che conteneva una lunga bobina di filo, arrivava una scossa sorprendente, anche se la pila era debole. Faraday si mise a scoprire da dove venisse quella forza in più.\n\nMostrò che era di nuovo la sua scoperta dell’induzione, vista da un altro lato. Una corrente che cambia agisce sui fili vicini, e agisce anche sul proprio. Se accanto c’è un secondo filo, l’effetto può passare in quello, e il primo filo lo perde.\n\nL’americano Joseph Henry trovò la stessa cosa per conto suo, e l’unità di misura che la riguarda porta il suo nome. L’effetto oggi si chiama autoinduzione. Non crea energia dal nulla. L’energia si immagazzina intorno al filo mentre la corrente cresce e viene restituita quando si ferma. Apparecchi elettrici di molti tipi usano bobine per smorzare i cambiamenti bruschi.",
+   "bridgePrompt": "Perché cominciare o smettere è tanto più difficile che andare avanti?",
+   "question": "In che cosa una corrente che parte è diversa da come ci si aspetterebbe?",
+   "options": [
+    "È più forte di quanto sarebbe in un filo corto",
+    "È stabile come sarebbe dopo un po’ di tempo",
+    "È più debole di quanto sarebbe senza induzione"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-023": {
+   "headline": "L’isolante fa parte del fenomeno",
+   "insight": "Anche le cose che bloccano l’elettricità hanno una parte da svolgere. Faraday si chiede se isolanti diversi, come l’aria, il vetro o la gommalacca, lascino passare l’influenza elettrica in misura diversa. Se è così, ciò che sta in mezzo non è un riempitivo vuoto. Aiuta a decidere con quanta forza un corpo carico agisce su un altro.",
+   "takeaway": "Avvolgi un bicchiere di acqua ghiacciata in un asciugamano, lasciane un altro scoperto, e guarda in quale il ghiaccio dura di più.",
+   "sourceQuote": "Passo ora a esaminare la grande questione della capacità induttiva specifica, cioè se diversi corpi dielettrici possiedano effettivamente qualche influenza sul grado di induzione che ha luogo attraverso di essi.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1252 (1839; Project Gutenberg #14986)",
+   "deepDive": "È l’inizio di una nuova indagine nell’Undicesima serie. Faraday immagina una lamina di metallo carica sospesa tra altre due. Con aria da entrambi i lati, agisce su di loro allo stesso modo. E se da un lato si mette una lastra di gommalacca? Costruì una coppia di globi di metallo, uno dentro l’altro, con in mezzo uno spazio che si poteva riempire di materiali diversi.\n\nLa risposta fu sì. Gommalacca, vetro e zolfo lasciano tutti passare più influenza dell’aria. Questo sorprese chi credeva che la forza elettrica saltasse semplicemente attraverso lo spazio, ignorando ciò che vi si trova. Incoraggiò Faraday nella sua idea che la forza sia trasmessa dal materiale che sta in mezzo.\n\nLa parola dielettrico era sua, e la proprietà è rimasta importante. Gli ingegneri scelgono materiali di questo tipo per i condensatori, che accumulano carica in quasi ogni dispositivo elettronico. L’unità di misura della capacità, il farad, è chiamata così in suo onore. La forza elettrica attraversa però anche lo spazio vuoto, quindi il materiale modifica l’effetto ma non è indispensabile perché ci sia.",
+   "bridgePrompt": "Che cosa intorno a me mi influenza mentre sembra non fare nulla?",
+   "question": "Che cosa vuole sapere Faraday sui materiali isolanti?",
+   "options": [
+    "Se differiscono per quanta influenza lasciano passare",
+    "Se qualcuno di loro si può trasformare in un conduttore",
+    "Se possono trattenere una carica più a lungo di un metallo"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-024": {
+   "headline": "Le differenze tra gas possono sfuggire",
+   "insight": "Non trovare differenze non è lo stesso che dimostrare che non ce ne sono. Faraday confrontò un gas con l’altro e tutti sembravano comportarsi allo stesso modo. Poi aggiunge che potrebbero comunque differire, di quantità troppo piccole perché il suo apparecchio le mostri. Il limite appartiene tanto allo strumento quanto ai gas.",
+   "takeaway": "Di’ che non hai sentito differenze, invece di dire che non ce ne sono, la prossima volta che confronti due marche.",
+   "sourceQuote": "Non è del tutto escluso che i gas differiscano tra loro per capacità induttiva specifica, e tuttavia di quantità così piccole da non potersi distinguere nell’apparecchio che ho usato.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1293 (1839; Project Gutenberg #14986)",
+   "deepDive": "Faraday aveva appena trovato chiare differenze tra gli isolanti solidi. Con i gas provò una coppia dopo l’altra: aria, ossigeno, idrogeno, anidride carbonica e altri, rarefatti e densi, caldi e freddi. Le cariche divise risultavano ogni volta quasi uguali. Concluse che i gas si comportano allo stesso modo, e che nemmeno la densità fa una differenza visibile.\n\nNon lascia il lettore con una semplice ammissione. Aggiunge che, per il modo in cui veniva riempito l’apparecchio, le prove sui gas erano due volte più sensibili di quelle sui solidi. Sappiamo quindi più o meno quanto bene avesse guardato.\n\nFece bene a essere cauto. Strumenti successivi hanno mostrato che i gas differiscono davvero, anche se in condizioni ordinarie di molto meno di una parte su cento, troppo poco per la sua attrezzatura. Quando un rapporto dice che non si è trovato alcun effetto, la cosa successiva da sapere è quanto grande doveva essere un effetto perché la prova lo cogliesse. Una prova debole che non trova nulla ci dice pochissimo.",
+   "bridgePrompt": "Quando ho detto che non c’era niente solo perché non riuscivo a vederlo?",
+   "question": "Che cosa ammette Faraday sui gas che ha confrontato?",
+   "options": [
+    "Sono uguali in tutto ciò che si poteva misurare",
+    "Possono differire troppo poco per i suoi strumenti",
+    "Sono troppo simili perché valga la pena studiarli ancora"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-025": {
+   "headline": "L’induzione deve passare per le particelle?",
+   "insight": "Per Faraday l’influenza elettrica viaggia come una spinta lungo una fila di persone. Ogni particella agisce sulla vicina, e così una carica in un posto ne fa comparire altrove una uguale e opposta. Non accettava una forza che salta un vuoto senza nulla in mezzo a portarla.",
+   "takeaway": "Metti in fila cinque monete che si toccano, lanciane un’altra con un colpetto contro un’estremità e guarda quale si muove.",
+   "sourceQuote": "Così l’induzione sembra essere essenzialmente un’azione di particelle contigue, per il cui tramite la forza elettrica, che ha origine o appare in un certo luogo, si propaga o è sostenuta a distanza, apparendovi come una forza dello stesso genere, esattamente uguale in quantità, ma opposta nella direzione e nelle tendenze (1164.).",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1295 (1839; Project Gutenberg #14986)",
+   "deepDive": "Questa è la sua conclusione dopo molti esperimenti nell’Undicesima serie. Due fatti lo avevano colpito. Il materiale tra i corpi carichi fa differenza, e l’influenza può girare intorno agli angoli, cosa che un’attrazione in linea retta attraverso lo spazio non dovrebbe fare. Entrambi avevano senso se l’azione si trasmette da particella a particella.\n\nQuesta idea andava contro l’opinione dominante del suo tempo. La maggior parte dei fisici matematici, sull’esempio della gravità di Newton, lavorava con forze che agiscono direttamente a distanza, e le loro formule davano risultati corretti.\n\nFaraday aveva ragione a metà. La forza elettrica agisce davvero attraverso qualcosa di esteso nello spazio, che chiamiamo campo, e Maxwell costruì la sua teoria su questa intuizione. Ma per portarla non servono particelle. Il campo esiste nel vuoto perfetto, e la luce, che è un’onda elettromagnetica, ci arriva dalle stelle attraverso uno spazio quasi vuoto. La sua immagine di ciò che trasporta la forza era sbagliata, e la sua insistenza che ci fosse qualcosa a trasportarla cambiò la fisica.",
+   "bridgePrompt": "Come mi arriva l’influenza di persone che non ho mai incontrato?",
+   "question": "Come raggiunge un luogo lontano l’influenza elettrica, secondo Faraday?",
+   "options": [
+    "Viene passata da ogni particella a quella successiva",
+    "Salta il vuoto senza nulla che la trasporti",
+    "Viene trasportata da un flusso di fluido libero"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-026": {
+   "headline": "Dove si ferma la carica in eccesso",
+   "insight": "La carica che si posa su un oggetto di metallo sta all’esterno, e non se ne trova sparsa all’interno. Faraday lo spiega guardando oltre il metallo, all’aria che lo circonda. La carica, pensa, è trattenuta da uno stato di tensione nell’isolante, quindi può comparire solo dove finisce il metallo e comincia l’isolante.",
+   "takeaway": "Sbuccia lentamente un’arancia, e nota quanto profumo sta nella buccia e quanto poco nella polpa.",
+   "sourceQuote": "Tutta la carica dei conduttori sta sulla loro superficie, perché, essendo essenzialmente induttiva, è solo lì che comincia il mezzo capace di sostenere il necessario stato induttivo.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1301 (1839; Project Gutenberg #14986)",
+   "deepDive": "Altri avevano già scoperto che la carica si raccoglie in superficie. Il contributo di Faraday fu verificarlo in grande e darne una ragione. Fece costruire un cubo di dodici piedi di lato, lo coprì di filo e fogli di metallo, ed entrò con i suoi strumenti mentre era fortemente carico. All’interno non riuscì a rilevare assolutamente nulla.\n\nQuell’esperimento è l’origine della gabbia di Faraday. La fusoliera di metallo di un aereo protegge i passeggeri in modo simile quando cade un fulmine, perché la corrente resta all’esterno.\n\nLa regola va detta con le sue condizioni. Vale per la carica in quiete. Una normale corrente in un filo scorre attraverso tutto il metallo. E se un oggetto carico è appeso dentro un conduttore cavo senza toccarlo, sulla parete interna la carica compare, come lo stesso Faraday mostrò più tardi con un secchiello per il ghiaccio. Oggi di solito si spiega che le cariche uguali si respingono e si allontanano il più possibile.",
+   "bridgePrompt": "Che cosa vedono gli altri della mia superficie, che non dice nulla di ciò che ho dentro?",
+   "question": "Dove si trova la carica di un conduttore, secondo Faraday?",
+   "options": [
+    "Distribuita in modo uniforme in tutto il metallo",
+    "Al centro, lontano dall’aria che lo circonda",
+    "Sulla superficie, dove comincia l’isolante"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-027": {
+   "headline": "La luce visibile non mostra ogni carica",
+   "insight": "La parte che brilla non è tutto quello che sta succedendo. Faraday descrive un fiocco di luce elettrica nell’aria e insiste di non aver mai detto che la carica si ferma dove si ferma la luce. Tutt’intorno può esserci aria carica che non fa luce. Ciò che vediamo segna solo la zona più attiva.",
+   "takeaway": "Guarda oltre il bordo dell’alone di un lampione durante una passeggiata serale, e nomina tre cose che stanno al buio.",
+   "sourceQuote": "Non ho detto in nessun luogo, né ne consegue, che l’aria sia carica solo dove compare il fiocco luminoso.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1444 (1839; Project Gutenberg #14986)",
+   "deepDive": "La scarica a fiocco è un bagliore tenue e ramificato che può comparire sulla punta di un oggetto fortemente carico. I marinai conoscevano qualcosa di simile in cima agli alberi delle navi e lo chiamavano fuoco di Sant’Elmo. Nella Dodicesima serie Faraday ne studiò attentamente la forma e ne fece dei disegni.\n\nQui risponde a un possibile equivoco. Le linee luminose sono luminose, spiega, perché lungo di esse passa molta elettricità verso altri luoghi. L’aria a destra e a sinistra può caricarsi senza trasmettere molto, e restare così buia. Lui immagina la forma visibile rivestita da uno strato invisibile.\n\nStudi successivi hanno mostrato che la luce viene da atomi di gas che sono stati eccitati e poi cedono energia. Perché succeda serve una certa violenza, e gli effetti elettrici più deboli non lasciano traccia per l’occhio. Osservare con attenzione era una delle grandi forze di Faraday, e comprendeva il chiedersi che cosa l’occhio si sarebbe perso. La stessa domanda vale per qualsiasi immagine che mostri solo la parte più luminosa di una scena.",
+   "bridgePrompt": "Che cosa mi sfugge perché guardo solo la parte più luminosa?",
+   "question": "Che cosa dice Faraday dell’aria intorno al fiocco che brilla?",
+   "options": [
+    "Dev’essere priva di carica perché resta buia",
+    "Può essere carica anch’essa, benché resti buia",
+    "Deve brillare troppo debolmente per essere vista"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-028": {
+   "headline": "La stessa corrente, effetti diversi",
+   "insight": "Segui una corrente lungo il suo percorso e ne troverai la stessa quantità in ogni punto. Faraday dice che qualunque sezione attraverso di essa equivale a qualunque altra. Gli effetti possono sembrare molto diversi, calore qui, un cambiamento chimico là, una scintilla altrove, eppure ognuno vale quanto gli altri e potrebbe essere scambiato con essi.",
+   "takeaway": "Segui un ruscello durante una passeggiata, e nota come la stessa acqua corra veloce nei punti stretti e lenta in quelli larghi.",
+   "sourceQuote": "Perciò la sezione di una corrente, confrontata con altre sezioni della stessa corrente, dev’essere una quantità costante, se le azioni esercitate sono dello stesso genere; o, se di generi diversi, allora le forme sotto cui si producono gli effetti sono equivalenti tra loro, e sperimentalmente convertibili a piacere.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1634 (1839; Project Gutenberg #14986)",
+   "deepDive": "L’affermazione appartiene alla Tredicesima serie, dove Faraday cerca di dire che cos’è una corrente in generale. Aveva sempre trovato le due elettricità insieme, in quantità uguali, mai l’una senza l’altra. Quindi una corrente dev’essere una cosa sola e indivisa per tutta la sua lunghezza, e non può essere più forte a un’estremità.\n\nPoi usa questo come prova per le affermazioni altrui. Alcuni credevano in corpi capaci di condurre un solo tipo di elettricità. Secondo lui non poteva essere, perché avrebbe rotto l’equilibrio.\n\nI libri di fisica insegnano ancora che una corrente costante è uguale in ogni punto di un unico percorso senza diramazioni. È una conseguenza del fatto che la carica non va mai persa. Valgono due condizioni. Se il percorso si divide, la corrente si ripartisce tra i rami. E nell’istante stesso in cui la si accende, non è detto che sia uguale dappertutto. Gli effetti differiscono perché differiscono i materiali: per questo un filamento sottile diventa incandescente mentre il grosso cavo che lo alimenta resta freddo.",
+   "bridgePrompt": "Che cosa resta costante nella mia giornata mentre tutto intorno sembra diverso?",
+   "question": "Che cosa vale per due sezioni qualsiasi della stessa corrente?",
+   "options": [
+    "Sono uguali solo dove i loro effetti coincidono",
+    "Diventano più piccole man mano che la corrente avanza",
+    "Sono uguali anche dove i loro effetti differiscono"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-029": {
+   "headline": "Un cristallo non fa una legge generale",
+   "insight": "Un risultato entusiasmante dimostra qualcosa su un solo oggetto. Faraday mise alla prova un cubo di cristallo e credette di aver scoperto che l’elettricità agisce in modo diverso lungo direzioni diverse. Poi altri cubi non fecero lo stesso. Si fidava ancora di ciò che aveva visto nel primo, ma non volle chiamarlo una legge dei cristalli.",
+   "takeaway": "Compra una seconda cassetta di fragole allo stesso banco prima di dire agli amici che è il migliore della città.",
+   "sourceQuote": "Perché, sebbene gli esperimenti con il primo cubo avessero suscitato grandi aspettative, non sono stati generalizzati da quelli che seguirono.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1696 (1839; Project Gutenberg #14986)",
+   "deepDive": "Nella Quattordicesima serie Faraday si chiede se la disposizione delle particelle in un cristallo influisca sul modo in cui l’influenza elettrica lo attraversa. Era un’idea naturale, perché i cristalli si sfaldano e piegano la luce in modo diverso in direzioni diverse. Il primo cubo di cristallo di rocca sembrò dire di sì, e lui ammette di aver nutrito grandi speranze.\n\nQuando gli altri cubi non confermarono il risultato, cercò qualcosa di speciale nel primo. Aveva alcuni strati leggermente colorati. Potevano essere quelli la ragione? Ci riflette, vede che nemmeno questa spiegazione calza bene, e lascia aperta la questione.\n\nVale la pena sapere che l’idea era ragionevole. Misure successive e più fini hanno mostrato che molti cristalli, tra cui il quarzo, rispondono davvero in modo un po’ diverso lungo direzioni diverse. La speranza di Faraday era quindi vicina alla verità, eppure fece bene a non proclamarla con le prove che aveva. Avere ragione per fortuna e aver dimostrato qualcosa sono risultati diversi, e lui riferì solo ciò che poteva mostrare.",
+   "bridgePrompt": "Quante volte deve succedere una cosa prima che io la chiami regola?",
+   "question": "Perché Faraday non fa del suo primo risultato una legge generale?",
+   "options": [
+    "Gli altri cubi che provò non diedero lo stesso risultato",
+    "Il primo cubo si ruppe prima che avesse finito il lavoro",
+    "Il primo cubo diede un risultato che credeva un errore"
+   ]
+  },
+  "experimental-researches-electricity-vol-1-030": {
+   "headline": "Un arrivo uguale può nascondere tempi diversi",
+   "insight": "Due corridori possono arrivare alla pari dopo aver fatto gare molto diverse. Lo strumento di Faraday gli diceva che due effetti elettrici raggiungevano la stessa forza finale, ma era troppo lento per mostrare se ci arrivassero con la stessa rapidità. Risultati uguali alla fine non dicono nulla di ciò che è successo lungo la strada.",
+   "takeaway": "Fai sciogliere un cubetto di ghiaccio in acqua fresca e uno in acqua tiepida, e controlla a metà oltre che alla fine.",
+   "sourceQuote": "Sebbene io ritenga che il galvanometro, usato come l’ho descritto (1711. 1720.), sia del tutto sufficiente a provare che la quantità finale di azione su ciascuna delle due bobine o dei due nuclei A e B (1713. 1719.) è uguale, c’è tuttavia un effetto, che può conseguire dalla differenza di azione di due corpi interposti, che esso non mostrerebbe.",
+   "sourceCitation": "Ricerche sperimentali sull’elettricità, volume I, paragrafo 1730 (1839; Project Gutenberg #14986)",
+   "deepDive": "Questa osservazione chiude una serie di confronti nella Quattordicesima serie. Faraday aveva messo tra le bobine materiali diversi, come il rame, la gommalacca o la semplice aria, per vedere se modificassero l’influenza magnetica che li attraversava. L’ago diceva di no: la quantità finale era uguale dalle due parti.\n\nPoi pensa all’ago. Ci mette un po’ a oscillare, e gli effetti che sta studiando crescono in una minuscola frazione di quel tempo. Se uno crescesse più lentamente dell’altro, l’ago non lo mostrerebbe. Così lo segnala come una possibilità che i suoi esperimenti non possono escludere.\n\nAveva buone ragioni per chiederselo. Una lastra di rame ritarda davvero un effetto magnetico che cambia, perché al suo interno nascono delle correnti, e lo si poté mostrare quando arrivarono strumenti più rapidi. Oggi un ingegnere osserverebbe il segnale con un oscilloscopio, che ne disegna tutto l’andamento momento per momento. Molte misure però danno ancora solo un totale, e un totale nasconde la propria storia.",
+   "bridgePrompt": "Che cosa mi perdo quando guardo solo come sono andate a finire le cose?",
+   "question": "Che cosa lo strumento di Faraday potrebbe non aver mostrato?",
+   "options": [
+    "Che i due effetti erano finiti con forze diverse",
+    "Che i due effetti impiegavano tempi diversi a crescere",
+    "Che i due effetti venivano da cause separate"
+   ]
+  }
+ }
+}

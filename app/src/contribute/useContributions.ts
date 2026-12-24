@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useSyncExternalStore } from 'react';
 import { Platform } from 'react-native';
 
+import { t } from '../i18n';
 import { today } from '../progress/days';
 import { BLANK, newCodes, NO_OFFER, sendIdea, sendOffer, takeBack, type Classic, type Offer, type Sent } from './draft';
 
@@ -71,7 +72,7 @@ const actions = {
     const { codes } = now;
     const offer = { ...now.offer, card: card.id };
     const answer = await sendOffer(LETTER_BOX!, offer, codes.offer);
-    if (answer === 'arrived') keep({ offer: { ...NO_OFFER, name: offer.name }, codes: { ...now.codes, offer: newCodes() }, sent: remember({ ...codes.offer, headline: `A story for “${card.headline}”`, offer }) });
+    if (answer === 'arrived') keep({ offer: { ...NO_OFFER, name: offer.name }, codes: { ...now.codes, offer: newCodes() }, sent: remember({ ...codes.offer, headline: t('A story for “{idea}”', { idea: card.headline }), offer }) });
     return answer;
   },
   /** The museum lets go of it; the visitor's own copy stays. */

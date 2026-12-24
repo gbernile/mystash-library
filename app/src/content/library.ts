@@ -1,14 +1,16 @@
 import { LIBRARY_BASE } from '../config';
+import type { Language } from '../i18n/languages';
 import bundledArt from './bundled/art.json';
 import bundledCatalog from './bundled/catalog.json';
 import bundledContributions from './bundled/contributions.json';
 import bundledTalks from './bundled/talks.json';
 import { contributionsIn, type VisitorIdea, type VisitorStory } from './contributions';
-import { builtInDeck, builtInPainting } from './builtIn';
+import { builtInDeck, builtInNames, builtInPainting } from './builtIn';
 import { readCached, writeCached } from './deviceCache';
 import { isVersion } from './isVersion';
 import { inSections } from './sections';
 import { debatesIn, talksIn, type Debate, type Talk } from './talks';
+import { namesIn, named, translate, translationIn, type Names, type Translation } from './translated';
 import { typeset } from './typography';
 import type { ArtManifest, Book, Card, Catalog } from './types';
 
@@ -93,10 +95,9 @@ export async function latestShelf(): Promise<Shelf | null> {
   return shelf;
 }
 
-export function toBooks({ catalog, art, talks }: Shelf): Book[] {
+export function toBooks({ catalog, art, talks }: Shelf, names?: Names): Book[] {
   return inSections(catalog).map((book) => ({
-    ...book,
-    shortTitle: (book.title.split(/[:;(]/)[0] ?? book.title).trim(),
+    ...named(book, names),
     art: art.works[book.id],
     talk: talks.get(book.id),
   }));
@@ -113,9 +114,59 @@ function parseDeck(text: string | null): Card[] | null {
 }
 
 /** The deck the app came with, unless the library has a newer one. `complete` is false when that one can't be fetched yet. */
-export async function loadDeck(book: Book): Promise<{ cards: Card[]; complete: boolean }> {
-  const { cards, complete } = await findDeck(book);
-  return { cards: cards.map(typeset), complete };
+export async function loadDeck(book: Book, language: Language = 'en'): Promise<{ cards: Card[]; complete: boolean }> {
+  // Only a book with a translated name has a translation
+  const wanted = language !== 'en' && !!book.english;
+  const [{ cards, complete }, translation] = await Promise.all([findDeck(book), wanted ? findTranslation(book, language) : null]);
+  const english = cards.map(typeset);
+  return { cards: translation ? translate(english, translation) : english, complete: complete && (!wanted || !!translation) };
+}
+
+/**
+ * A book's translation. Translations have no versions of their own, so a phone opens the copy it kept and gets a corrected one
+ * for next time. When the English deck changes, the old copy no longer counts.
+ */
+async function findTranslation(book: Book, language: Language): Promise<Translation | null> {
+  const path = `decks/${language}/${book.id}@${book.deckVersion}.json`;
+  const fetchIt = async () => {
+    const text = await download(`${LIBRARY_BASE}/decks/${language}/${book.id}.json`);
+    const translation = translationIn(text, language, book.id);
+    if (translation) writeCached(path, text);
+    return translation;
+  };
+  const saved = translationIn(await readCached(path), language, book.id);
+  if (!saved) return fetchIt().catch(() => null);
+  fetchIt().catch(() => {});
+  return saved;
+}
+
+/** What the museum has in another language: the names of the translated books, and the words of the lecture hall (talks/<language>.json, if there is one). */
+export type Overlay = { language: Language; names: Names; hall: unknown };
+
+const parsed = (text: string | null): unknown => {
+  try {
+    return text ? JSON.parse(text) : null;
+  } catch {
+    return null;
+  }
+};
+
+/** What this device already knows of a language, or null. */
+export async function savedOverlay(language: Language): Promise<Overlay | null> {
+  const [index, hall] = await Promise.all([readCached(`decks/${language}/index.json`), readCached(`talks/${language}.json`)]);
+  const names = namesIn(parsed(index) ?? builtInNames(language));
+  return names.size ? { language, names, hall: parsed(hall) } : null;
+}
+
+export async function latestOverlay(language: Language): Promise<Overlay> {
+  const [index, hall] = await Promise.all([
+    download(`${LIBRARY_BASE}/decks/${language}/index.json`, FRESH),
+    download(`${LIBRARY_BASE}/talks/${language}.json`, FRESH).catch(() => null),
+  ]);
+  const names = namesIn(parsed(index));
+  if (names.size) writeCached(`decks/${language}/index.json`, index);
+  if (hall && parsed(hall)) writeCached(`talks/${language}.json`, hall);
+  return { language, names, hall: parsed(hall) };
 }
 
 async function findDeck(book: Book): Promise<{ cards: Card[]; complete: boolean }> {

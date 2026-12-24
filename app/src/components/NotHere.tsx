@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { View } from 'react-native';
 
+import { t } from '../i18n';
 import { useNav } from '../navigation/routes';
 import { BackButton, Body, Go, PlanButton, Stage, Title, TopBar } from './ui';
 
@@ -23,10 +24,10 @@ export function NotHere({ title, line, children }: { title: string; line?: strin
 export function MissingIdea({ offline }: { offline: boolean }) {
   const nav = useNav();
   return offline ? (
-    <NotHere title="This book isn’t here yet" line="A book needs a connection the first time you open it. Try again when you’re online." />
+    <NotHere title={t('This book isn’t here yet')} line={t('A book needs a connection the first time you open it. Try again when you’re online.')} />
   ) : (
-    <NotHere title="We couldn’t find this idea" line="The link may be wrong, or the idea may have been taken down.">
-      <Go label="See the topic rooms" onPress={() => nav.navigate('Topics')} />
+    <NotHere title={t('We couldn’t find this idea')} line={t('The link may be wrong, or the idea may have been taken down.')}>
+      <Go label={t('See the topic rooms')} onPress={() => nav.navigate('Topics')} />
     </NotHere>
   );
 }
@@ -34,8 +35,8 @@ export function MissingIdea({ offline }: { offline: boolean }) {
 export function MissingBook() {
   const nav = useNav();
   return (
-    <NotHere title="We couldn’t find this book" line="The link may be wrong, or the book may have been taken down.">
-      <Go label="See the topic rooms" onPress={() => nav.navigate('Topics')} />
+    <NotHere title={t('We couldn’t find this book')} line={t('The link may be wrong, or the book may have been taken down.')}>
+      <Go label={t('See the topic rooms')} onPress={() => nav.navigate('Topics')} />
     </NotHere>
   );
 }

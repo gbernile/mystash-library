@@ -4,10 +4,11 @@ import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type Tex
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { t } from '../i18n';
 import { useNav } from '../navigation/routes';
 import { useReadingSize } from '../progress/ProgressProvider';
 import { roomLook } from '../rooms';
-import { colors, fonts, useStage } from '../theme';
+import { colors, fonts, sheet, useStage } from '../theme';
 import { Icon } from './Icon';
 import { useScrollArrows } from './ScrollArrows';
 
@@ -55,7 +56,7 @@ export function Go({
   );
 }
 
-export function BackButton({ dark, label = 'Back', onPress }: { dark?: boolean; label?: string; onPress?: () => void }) {
+export function BackButton({ dark, label = t('Back'), onPress }: { dark?: boolean; label?: string; onPress?: () => void }) {
   const nav = useNav();
   const back = () => (nav.canGoBack() ? nav.goBack() : nav.navigate('Reception'));
   return (
@@ -70,7 +71,7 @@ export function PlanButton() {
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel="Floor plan"
+      accessibilityLabel={t('Floor plan')}
       onPress={() => nav.navigate('Plan', undefined, { pop: true })}
       style={[styles.icon, styles.disc]}
     >
@@ -135,7 +136,7 @@ export function DimPage({ title, children }: { title: string; children: ReactNod
   );
 }
 
-export const styles = StyleSheet.create({
+export const styles = sheet(() => ({
   night: { flex: 1, backgroundColor: colors.night, alignItems: 'center' },
   stage: { flex: 1, backgroundColor: colors.night, overflow: 'hidden' },
   title: { fontFamily: fonts.display, fontSize: 46, lineHeight: 48, color: colors.ivory },
@@ -158,4 +159,4 @@ export const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
   },
-});
+}));

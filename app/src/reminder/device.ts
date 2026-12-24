@@ -2,6 +2,7 @@ import * as Notifications from 'expo-notifications';
 import { useEffect, useRef } from 'react';
 import { AppState, Platform } from 'react-native';
 
+import { t } from '../i18n';
 import type { Reminder } from './plan';
 
 const CHANNEL = 'daily';
@@ -12,7 +13,7 @@ export const canRemind = true;
 export async function askToRemind() {
   // Android only shows its question once the app has a channel
   if (Platform.OS === 'android') {
-    await Notifications.setNotificationChannelAsync(CHANNEL, { name: 'Daily reminder', importance: Notifications.AndroidImportance.DEFAULT });
+    await Notifications.setNotificationChannelAsync(CHANNEL, { name: t('Daily reminder'), importance: Notifications.AndroidImportance.DEFAULT });
   }
   const current = await Notifications.getPermissionsAsync();
   return current.granted || (await Notifications.requestPermissionsAsync()).granted;

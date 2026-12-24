@@ -40,6 +40,7 @@ export type Routes = {
   /** Something this visitor sent, kept on this device. */
   Brought: { ref: string };
   Desk: undefined;
+  Language: undefined;
   Guide: undefined;
   Match: undefined;
   Book: undefined;

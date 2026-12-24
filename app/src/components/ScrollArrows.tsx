@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState, type ReactElement } from 'react';
 import { Pressable, StyleSheet, View, type LayoutChangeEvent, type NativeScrollEvent, type NativeSyntheticEvent } from 'react-native';
 
+import { t } from '../i18n';
 import { useStage } from '../theme';
 import { Icon } from './Icon';
 
@@ -83,7 +84,7 @@ function Arrows({ tell, go, look, from }: { tell: { current: ((ways: Ways) => vo
 function Arrow({ way, tall, shown, onPress }: { way: 'up' | 'down'; tall: number; shown: boolean; onPress: () => void }) {
   if (!shown) return <View pointerEvents="none" style={[styles.arrow, { height: tall }]} />;
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={`Scroll ${way}`} onPress={onPress} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.arrow, { height: tall }, styles.shown, pressed && { opacity: 1 }]}>
+    <Pressable accessibilityRole="button" accessibilityLabel={way === 'up' ? t('Scroll up') : t('Scroll down')} onPress={onPress} hitSlop={{ left: 12 }} style={({ pressed }) => [styles.arrow, { height: tall }, styles.shown, pressed && { opacity: 1 }]}>
       <Icon name={way} size={20} />
     </Pressable>
   );

@@ -1,4 +1,5 @@
 import type { StaticScreenProps } from '@react-navigation/native';
+import { sign } from '../i18n/signs.ts';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useState, type ReactNode } from 'react';
@@ -18,8 +19,9 @@ import { asBook } from '../content/contributions';
 import { useLibrary } from '../content/LibraryProvider';
 import { standing, type Standing } from '../contribute/draft';
 import { useContributions } from '../contribute/useContributions';
+import { phrase, t } from '../i18n';
 import { useNav, type Routes } from '../navigation/routes';
-import { colors, fonts, useStage } from '../theme';
+import { colors, fonts, sheet, useStage } from '../theme';
 
 /** Two niches in the wall: Analyze my content, and Contribute to the museum. */
 export function MyContentScreen() {
@@ -27,11 +29,11 @@ export function MyContentScreen() {
   const { features } = useLibrary();
   return (
     <TwoDoors
-      picture={require('../../assets/museum/my-content.jpg')}
-      description="My content: two marble niches. In one, a reading glass over an open book. In the other, a painting above a blank bronze plaque"
+      picture={sign('my-content')}
+      description={t('My content: two marble niches. In one, a reading glass over an open book. In the other, a painting above a blank bronze plaque')}
       doors={[
-        features.match && { label: 'Analyze my content', line: 'Bring any text, article, video or recording, and see which classic ideas it meets. Only you see it.', side: 'left', open: () => nav.navigate('Match') },
-        features.contributors && { label: 'Contribute to the museum', line: 'Bring a classic idea, or a story for a dark window, and earn a plaque with your name.', side: 'right', open: () => nav.navigate('Contribute') },
+        features.match && { label: t('Analyze my content'), line: t('Bring any text, article, video or recording, and see which classic ideas it meets. Only you see it.'), side: 'left', open: () => nav.navigate('Match') },
+        features.contributors && { label: t('Contribute to the museum'), line: t('Bring a classic idea, or a story for a dark window, and earn a plaque with your name.'), side: 'right', open: () => nav.navigate('Contribute') },
       ]}
     />
   );
@@ -42,7 +44,7 @@ function Way({ picture, name, line, open }: { picture: ReactNode; name: string; 
     <Pressable accessibilityRole={open ? 'button' : undefined} disabled={!open} onPress={open} style={styles.way}>
       <View style={[styles.wayPicture, !open && { opacity: 0.45 }]}>{picture}</View>
       <View style={{ flex: 1 }}>
-        {!open && <Text style={styles.soon}>COMING SOON</Text>}
+        {!open && <Text style={styles.soon}>{t('COMING SOON')}</Text>}
         <Text style={[styles.name, !open && { color: colors.soft }]}>{name}</Text>
         <Small>{line}</Small>
       </View>
@@ -63,15 +65,15 @@ export function ContributeScreen() {
   return (
     <Stage>
       <ScrollView {...watch} contentContainerStyle={{ paddingBottom: insets.bottom + 28 }}>
-        <Plaque name={idea.name.trim() || 'Your name here'} thanks="With the museum’s thanks" width={width} />
+        <Plaque name={idea.name.trim() || t('Your name here')} thanks={t('With the museum’s thanks')} width={width} />
         <View style={styles.page}>
-          <Title>Contribute to the museum</Title>
-          <Body>What you bring is checked word by word against its source. If the museum hangs it, a plaque with your name hangs beside it.</Body>
+          <Title>{t('Contribute to the museum')}</Title>
+          <Body>{t('What you bring is checked word by word against its source. If the museum hangs it, a plaque with your name hangs beside it.')}</Body>
           <View>
             <Way
               picture={painting && <Artwork book={painting} size="small" style={styles.fill} />}
-              name="A classic idea"
-              line="By any author who died before 1946, from any book, whether we have it or not. Your AI app can prepare it with you."
+              name={t('A classic idea')}
+              line={t('By any author who died before 1946, from any book, whether we have it or not. Your AI app can prepare it with you.')}
               open={() => nav.navigate('Classic')}
             />
             <Way
@@ -81,15 +83,15 @@ export function ContributeScreen() {
                   <View style={[styles.fill, styles.dark]} />
                 </>
               }
-              name="A story for a dark window"
-              line="Found something in the news that fits an idea? Send the link, and open its window."
+              name={t('A story for a dark window')}
+              line={t('Found something in the news that fits an idea? Send the link, and open its window.')}
               open={() => nav.navigate('OfferStory', {})}
             />
-            <Way picture={<Image source={require('../../assets/museum/plaque.jpg')} contentFit="cover" style={styles.fill} />} name="An idea of your own" line="Original ideas deserve a room of their own. We’re preparing it with care." />
+            <Way picture={<Image source={require('../../assets/museum/plaque.jpg')} contentFit="cover" style={styles.fill} />} name={t('An idea of your own')} line={t('Original ideas deserve a room of their own. We’re preparing it with care.')} />
           </View>
           {brought.length > 0 && (
             <View>
-              <Title style={styles.sub}>What you contributed</Title>
+              <Title style={styles.sub}>{t('What you contributed')}</Title>
               {brought.map(({ item, line }) => (
                 <Pressable key={item.ref} accessibilityRole="button" onPress={() => nav.navigate('Brought', { ref: item.ref })} style={styles.door}>
                   <View style={{ flex: 1 }}>
@@ -101,7 +103,7 @@ export function ContributeScreen() {
               ))}
             </View>
           )}
-          <Go quiet label="To the visitors’ wall" onPress={() => nav.navigate('Wall')} />
+          <Go quiet label={t('To the visitors’ wall')} onPress={() => nav.navigate('Wall')} />
         </View>
       </ScrollView>
       {arrows}
@@ -114,11 +116,11 @@ export function ContributeScreen() {
 }
 
 const STANDS: Record<Standing, string> = {
-  wall: 'It hangs on the visitors’ wall',
-  window: 'It opened the window',
-  leaving: 'Taken back, and coming down within a few days',
-  checking: 'Only yours while the museum checks it',
-  yours: 'Only yours',
+  wall: phrase('It hangs on the visitors’ wall'),
+  window: phrase('It opened the window'),
+  leaving: phrase('Taken back, and coming down within a few days'),
+  checking: phrase('Only yours while the museum checks it'),
+  yours: phrase('Only yours'),
 };
 
 /** What this device sent, and what became of it. */
@@ -126,7 +128,7 @@ export function useBrought() {
   const { visitorIdeas, visitorStories } = useLibrary();
   return useContributions().sent.map((item) => {
     const stands = standing(item, visitorIdeas, visitorStories);
-    return { item, stands, line: STANDS[stands] };
+    return { item, stands, line: t(STANDS[stands]) };
   });
 }
 
@@ -142,8 +144,8 @@ export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
   if (!found) {
     if (!loaded) return <Stage>{null}</Stage>;
     return (
-      <NotHere title="This one isn’t here" line="What you bring to the museum is kept only on the device you sent it from.">
-        <Go label="Your private collection" onPress={() => nav.navigate('Collection', undefined, { pop: true })} />
+      <NotHere title={t('This one isn’t here')} line={t('What you bring to the museum is kept only on the device you sent it from.')}>
+        <Go label={t('Your private collection')} onPress={() => nav.navigate('Collection', undefined, { pop: true })} />
       </NotHere>
     );
   }
@@ -171,17 +173,17 @@ export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
             <Body>{idea.insight}</Body>
             <Body style={styles.takeaway}>{idea.takeaway}</Body>
             <View>
-              <Fold title="Go deeper">
-                <Body style={{ fontFamily: fonts.italic }}>“{idea.quote}”</Body>
+              <Fold title={t('Go deeper')}>
+                <Body style={{ fontFamily: fonts.italic }}>{t('“{quote}”', { quote: idea.quote })}</Body>
                 <Small>{[idea.place, idea.edition, idea.year].filter(Boolean).join(', ')}</Small>
                 <Body delta={-0.5}>{idea.today}</Body>
-                <Go label="Read it online" onPress={() => Linking.openURL(idea.link)} />
+                <Go label={t('Read it online')} onPress={() => Linking.openURL(idea.link)} />
               </Fold>
-              <Fold title="The question">
+              <Fold title={t('The question')}>
                 <Body>{idea.question}</Body>
-                <Small>Right: {idea.right}</Small>
-                <Small>Wrong: {idea.wrong1}</Small>
-                <Small>Wrong: {idea.wrong2}</Small>
+                <Small>{t('Right: {answer}', { answer: idea.right })}</Small>
+                <Small>{t('Wrong: {answer}', { answer: idea.wrong1 })}</Small>
+                <Small>{t('Wrong: {answer}', { answer: idea.wrong2 })}</Small>
               </Fold>
             </View>
           </>
@@ -190,38 +192,38 @@ export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
           <>
             <Body>{offer.why}</Body>
             <View>
-              <Go label="Read the story" onPress={() => Linking.openURL(offer.link)} />
-              <Go quiet label="See the idea" onPress={() => nav.navigate('Idea', { id: offer.card, walk: 'book' })} />
+              <Go label={t('Read the story')} onPress={() => Linking.openURL(offer.link)} />
+              <Go quiet label={t('See the idea')} onPress={() => nav.navigate('Idea', { id: offer.card, walk: 'book' })} />
             </View>
           </>
         )}
         {(idea || offer) && (stands === 'wall' || stands === 'window') && (
           <View style={{ marginHorizontal: -24 }}>
-            <Plaque name={(idea ?? offer)!.name} thanks={idea ? `Who brought us ${idea.author}’s words` : 'With the museum’s thanks'} width={width} />
+            <Plaque name={(idea ?? offer)!.name} thanks={idea ? t('Who brought us {author}’s words', { author: idea.author }) : t('With the museum’s thanks')} width={width} />
           </View>
         )}
         <View>
-          {stands === 'wall' && work && <Go label="See it on the wall" onPress={() => nav.navigate('VisitorIdea', { id: work.id })} />}
-          {stands === 'window' && offer && <Go label="See it at the window" onPress={() => nav.navigate('Window', { id: offer.card })} />}
+          {stands === 'wall' && work && <Go label={t('See it on the wall')} onPress={() => nav.navigate('VisitorIdea', { id: work.id })} />}
+          {stands === 'window' && offer && <Go label={t('See it at the window')} onPress={() => nav.navigate('Window', { id: offer.card })} />}
           {stands !== 'leaving' &&
             (asking ? (
               <Animated.View entering={FadeIn.duration(250)}>
                 <Small>
                   {mine
-                    ? 'This is the only copy. It can’t be brought back.'
+                    ? t('This is the only copy. It can’t be brought back.')
                     : stands === 'checking'
-                      ? 'The museum will delete it. It stays here in your private collection.'
-                      : 'It will be taken down, usually within a few days. It stays here in your private collection.'}
+                      ? t('The museum will delete it. It stays here in your private collection.')
+                      : t('It will be taken down, usually within a few days. It stays here in your private collection.')}
                 </Small>
                 <View style={styles.two}>
-                  <Go label={mine ? 'Remove it' : 'Take it back'} onPress={act} />
-                  <Go quiet label="Leave it" onPress={() => setAsking(false)} />
+                  <Go label={mine ? t('Remove it') : t('Take it back')} onPress={act} />
+                  <Go quiet label={t('Leave it')} onPress={() => setAsking(false)} />
                 </View>
               </Animated.View>
             ) : (
-              <Go quiet label={mine ? 'Remove it from your private collection' : 'Take it back from the museum'} onPress={() => setAsking(true)} />
+              <Go quiet label={mine ? t('Remove it from your private collection') : t('Take it back from the museum')} onPress={() => setAsking(true)} />
             ))}
-          {failed && <Small style={{ color: colors.amber }}>That didn’t work. Check your connection and try again.</Small>}
+          {failed && <Small style={{ color: colors.amber }}>{t('That didn’t work. Check your connection and try again.')}</Small>}
         </View>
       </View>
     </DimPage>
@@ -233,9 +235,9 @@ export function WallScreen() {
   const nav = useNav();
   const { visitorIdeas } = useLibrary();
   return (
-    <DimPage title="Visitors’ Wall">
+    <DimPage title={t('Visitors’ Wall')}>
       <Body style={{ marginBottom: 26 }}>
-        {visitorIdeas.length ? 'Classic ideas that visitors found and brought to the museum.' : 'This wall is for classic ideas that visitors bring. Nothing hangs here yet, so the first plaque could be yours.'}
+        {visitorIdeas.length ? t('Classic ideas that visitors found and brought to the museum.') : t('This wall is for classic ideas that visitors bring. Nothing hangs here yet, so the first plaque could be yours.')}
       </Body>
       {visitorIdeas.map((idea) => (
         <Pressable key={idea.id} accessibilityRole="button" onPress={() => nav.navigate('VisitorIdea', { id: idea.id })} style={styles.work}>
@@ -246,10 +248,10 @@ export function WallScreen() {
           <Small>
             {idea.author}, {idea.work}
           </Small>
-          <Small style={{ color: colors.amber }}>Brought by {idea.name}</Small>
+          <Small style={{ color: colors.amber }}>{t('Brought by {name}', { name: idea.name })}</Small>
         </Pressable>
       ))}
-      <Go label="Contribute to the museum" onPress={() => nav.navigate('Contribute')} />
+      <Go label={t('Contribute to the museum')} onPress={() => nav.navigate('Contribute')} />
     </DimPage>
   );
 }
@@ -263,8 +265,8 @@ export function VisitorIdeaScreen({ route }: StaticScreenProps<Routes['VisitorId
   const idea = visitorIdeas.find(({ id }) => id === route.params.id);
   if (!idea) {
     return (
-      <NotHere title="This place on the wall is empty" line="The idea that hung here may have been taken down.">
-        <Go label="To the visitors’ wall" onPress={() => nav.navigate('Wall', undefined, { pop: true })} />
+      <NotHere title={t('This place on the wall is empty')} line={t('The idea that hung here may have been taken down.')}>
+        <Go label={t('To the visitors’ wall')} onPress={() => nav.navigate('Wall', undefined, { pop: true })} />
       </NotHere>
     );
   }
@@ -284,20 +286,20 @@ export function VisitorIdeaScreen({ route }: StaticScreenProps<Routes['VisitorId
           <Body>{idea.insight}</Body>
           <Body style={styles.takeaway}>{idea.takeaway}</Body>
           <View>
-            <Fold title="Go deeper">
-              <Body style={{ fontFamily: fonts.italic }}>“{idea.quote}”</Body>
+            <Fold title={t('Go deeper')}>
+              <Body style={{ fontFamily: fonts.italic }}>{t('“{quote}”', { quote: idea.quote })}</Body>
               <Small>{idea.citation}</Small>
               <Body delta={-0.5}>{idea.today}</Body>
-              <Go label="Read it online" onPress={() => Linking.openURL(idea.link)} />
-              {book && <Go label={`See the ideas from ${book.shortTitle}`} onPress={() => nav.navigate('Ideas', { bookId: book.id })} />}
+              <Go label={t('Read it online')} onPress={() => Linking.openURL(idea.link)} />
+              {book && <Go label={t('See the ideas from {book}', { book: book.shortTitle })} onPress={() => nav.navigate('Ideas', { bookId: book.id })} />}
             </Fold>
             {idea.quiz && (
-              <Fold title="Did it stay with you?">
+              <Fold title={t('Did it stay with you?')}>
                 <QuizQuestion card={idea} />
               </Fold>
             )}
             {idea.art && (
-              <Fold title="About the picture">
+              <Fold title={t('About the picture')}>
                 <Body delta={-0.5}>
                   {idea.art.title}. {idea.art.artist}, {idea.art.date}. {idea.art.source}.
                 </Body>
@@ -306,11 +308,11 @@ export function VisitorIdeaScreen({ route }: StaticScreenProps<Routes['VisitorId
           </View>
         </View>
         <View style={{ marginTop: 26 }}>
-          <Plaque name={idea.name} thanks={`Who brought us ${idea.author}’s words`} width={width} />
+          <Plaque name={idea.name} thanks={t('Who brought us {author}’s words', { author: idea.author })} width={width} />
         </View>
         <View style={[styles.ends, { marginHorizontal: 28 }]}>
-          <Go quiet label={`Go into ${idea.room}`} onPress={() => nav.navigate('Room', { room: idea.room })} />
-          <Go label="Bring one yourself" onPress={() => nav.navigate('Contribute')} />
+          <Go quiet label={t('Go into {room}', { room: t(idea.room) })} onPress={() => nav.navigate('Room', { room: idea.room })} />
+          <Go label={t('Bring one yourself')} onPress={() => nav.navigate('Contribute')} />
         </View>
       </ScrollView>
       {arrows}
@@ -322,7 +324,7 @@ export function VisitorIdeaScreen({ route }: StaticScreenProps<Routes['VisitorId
   );
 }
 
-const styles = StyleSheet.create({
+const styles = sheet(() => ({
   door: { flexDirection: 'row', alignItems: 'center', gap: 16, paddingVertical: 16, borderTopWidth: 1, borderTopColor: colors.line },
   page: { paddingHorizontal: 24, paddingTop: 26, gap: 18 },
   way: { flexDirection: 'row', gap: 18, alignItems: 'center', paddingVertical: 16, borderTopWidth: 1, borderTopColor: colors.line },
@@ -339,4 +341,4 @@ const styles = StyleSheet.create({
   ends: { flexDirection: 'row', justifyContent: 'space-between', marginTop: 14 },
   sub: { fontSize: 29, lineHeight: 33, marginBottom: 12 },
   two: { flexDirection: 'row', justifyContent: 'space-between' },
-});
+}));
