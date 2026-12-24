@@ -3,7 +3,7 @@
  "book": "candide",
  "title": "Candido",
  "author": "Voltaire",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "candide-001": {
    "headline": "Un potente signore, un castello qualunque",
@@ -21,7 +21,7 @@
    ]
   },
   "candide-002": {
-   "headline": "Non sono gli occhiali ad aver disegnato il naso",
+   "headline": "Non sono gli occhiali ad aver progettato il naso",
    "insight": "Pangloss spiega a Candido che i nasi sono stati fatti per gli occhiali e le gambe create per le calze. Il suo ragionamento capovolge il normale rapporto tra le parti del corpo e gli oggetti fatti su misura per loro. Se qualcuno ha trovato un uso per una cosa, questo non dimostra che la cosa sia nata per quello scopo.",
    "takeaway": "Chiediti se un oggetto che usi è stato fatto per quello scopo o se sei tu ad avergli trovato un uso nuovo.",
    "sourceQuote": "Osservate che il naso è stato formato per portare gli occhiali: e così abbiamo gli occhiali. Le gambe sono visibilmente fatte per le calze, e noi abbiamo le calze.",
@@ -41,8 +41,8 @@
    "takeaway": "Chiedi quali condizioni sono legate a un invito o a un’offerta insolitamente generosa, prima di accettare.",
    "sourceQuote": "«Basta così», gli dicono. «Ora siete l’aiuto, il sostegno, il difensore, l’eroe dei Bulgari. La vostra fortuna è fatta e la vostra gloria è assicurata.»",
    "sourceCitation": "Candido, capitolo 2 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
-   "deepDive": "Fuori dalla casa del barone, Candido non ha nessuna esperienza di come cavarsela nel mondo. Gli uomini che lo avvicinano e gli offrono cibo e denaro sembrano voler accogliere un viaggiatore bisognoso. Quando propongono un brindisi al loro re, Candido non vede grandi motivi per rifiutare. Appena lo fa, gli annunciano la sua buona sorte e il suo rango di eroe, trattando un normale gesto tra compagni come una decisione sul suo futuro militare.\n\nChi legge capisce che Candido non ha dato a quanto è appena successo lo stesso significato degli uomini che fanno l’offerta. Da questa differenza nasce l’umorismo amaro dell’episodio: il giovane legge le parole gentili come segno di buone intenzioni, mentre gli altri hanno trovato il modo di decidere per lui. La satira di Voltaire non dimostra che nella normale ospitalità si debba sospettare un obbligo nascosto. Ciò che conta in questo caso è la differenza tra accettare di fare qualcosa lì per lì e acconsentire a un accordo ulteriore. Perché il consenso di Candido a un impegno del genere avesse valore, bisognerebbe spiegargli le condizioni.",
-   "bridgePrompt": "A che cosa ha acconsentito davvero Candido, e a che cosa gli sconosciuti hanno fatto come se avesse acconsentito?",
+   "deepDive": "Fuori dalla casa del barone, Candido non ha nessuna esperienza di come cavarsela nel mondo. Gli uomini che lo avvicinano e gli offrono cibo e denaro sembrano voler accogliere un viaggiatore bisognoso. Quando propongono un brindisi al loro re, Candido non vede grandi motivi per rifiutare. Appena accetta, gli annunciano la sua buona sorte e il suo rango di eroe, trattando un normale gesto tra compagni come una decisione sul suo futuro militare.\n\nChi legge capisce che Candido non ha dato a quanto è appena successo lo stesso significato degli uomini che fanno l’offerta. Da questa differenza nasce l’umorismo amaro dell’episodio: il giovane legge le parole gentili come segno di buone intenzioni, mentre gli altri hanno trovato il modo di decidere per lui. La satira di Voltaire non dimostra che nella normale ospitalità si debba sospettare un obbligo nascosto. Ciò che conta in questo caso è la differenza tra accettare di fare qualcosa lì per lì e acconsentire a un accordo ulteriore. Perché il consenso di Candido a un impegno del genere avesse valore, bisognerebbe spiegargli le condizioni.",
+   "bridgePrompt": "A che cosa ha acconsentito davvero Candido, e a che cosa invece, secondo gli sconosciuti, avrebbe acconsentito?",
    "question": "Che cosa c’è di ingannevole nella conclusione degli sconosciuti?",
    "options": [
     "Chiedono a Candido di rinnegare un impegno che aveva preso tempo prima",
@@ -52,7 +52,7 @@
   },
   "candide-004": {
    "headline": "A chi ha fame serve pane, non dibattiti",
-   "insight": "Candido chiede aiuto a un uomo che ha appena parlato di carità. Invece di rispondere al suo bisogno di cibo, l’oratore lo interroga su una questione di controversia religiosa. La risposta di Candido riporta il discorso al bisogno urgente che lo ha spinto ad avvicinarsi.",
+   "insight": "Candido chiede aiuto a un uomo che ha appena parlato di carità. Invece di rispondere al suo bisogno di cibo, l’oratore lo interroga su una controversa questione religiosa. La risposta di Candido riporta il discorso al bisogno urgente che lo ha spinto ad avvicinarsi.",
    "takeaway": "Offri a chi è in difficoltà un aiuto pratico adatto alla sua situazione, senza chiedergli prima di condividere le tue convinzioni.",
    "sourceQuote": "«Non l’ho sentito dire», rispose Candido; «ma che lo sia o non lo sia, io ho bisogno di pane.»",
    "sourceCitation": "Candido, capitolo 3 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
@@ -60,7 +60,7 @@
    "bridgePrompt": "Perché riportare il discorso sul suo bisogno di pane smaschera una contraddizione nel comportamento dell’oratore?",
    "question": "Che cosa risponde Candido alla domanda di dottrina?",
    "options": [
-    "Dice di non averlo sentito, ma di avere comunque bisogno di pane",
+    "Dice di non averne sentito parlare, ma di avere bisogno di pane",
     "Chiede all’oratore di rimandare a più tardi la disputa sulla dottrina",
     "Accetta le convinzioni dell’oratore in cambio di un pezzo di pane"
    ]
@@ -82,7 +82,7 @@
   },
   "candide-006": {
    "headline": "Il terremoto ha ignorato la cerimonia",
-   "insight": "A Lisbona le autorità organizzano una cerimonia punitiva, convinte che proteggerà la città da altri terremoti. Voltaire chiude l’episodio con la terra che trema di nuovo il giorno stesso. Quella breve frase smentisce la sicurezza della loro complicata risposta a un disastro naturale.",
+   "insight": "A Lisbona le autorità organizzano una cerimonia punitiva, convinte che proteggerà la città da altri terremoti. Voltaire chiude l’episodio con la terra che trema di nuovo il giorno stesso. Quella breve frase smentisce la sicurezza della loro elaborata risposta a un disastro naturale.",
    "takeaway": "Controlla se un’azione ha davvero risolto il problema prima di attribuire il successo alla cura con cui l’hai compiuta.",
    "sourceQuote": "Lo stesso giorno la terra subì una violentissima scossa.",
    "sourceCitation": "Candido, capitolo 6 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
@@ -114,7 +114,7 @@
    "headline": "La cena non costa nulla agli ospiti",
    "insight": "In una locanda dell’Eldorado, Candido e Cacambo si offrono di pagare il pasto e scoprono che il locale è pagato dal governo. La loro idea di come debba concludersi la faccenda lì non vale. Il paese immaginario permette a Voltaire di mettere in discussione convinzioni familiari.",
    "takeaway": "Scopri come viene pagato un servizio che usi quando i suoi costi non vengono addebitati direttamente a te.",
-   "sourceQuote": "Voi senza dubbio non avete la moneta del paese; ma non è necessario avere denaro per cenare in questa casa. Tutte le locande istituite per la comodità del commercio sono pagate dal governo.",
+   "sourceQuote": "Voi senza dubbio non avete la moneta del paese; ma non è affatto necessario avere denaro per cenare in questa casa. Tutte le locande istituite per la comodità del commercio sono pagate dal governo.",
    "sourceCitation": "Candido, capitolo 17 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
    "deepDive": "Dopo aver cenato in una locanda dell’Eldorado, i due viaggiatori si aspettano di pagare come si fa di solito. Offrono materiali che ritengono di enorme valore, ma l’oste spiega che non servono. Oltre ad avere un’idea molto diversa di che cosa sia il denaro, gli abitanti di questo paese immaginario hanno un altro sistema per pagare certi esercizi. L’oste dice che è il governo a sostenere queste locande, per la comodità del commercio.\n\nVoltaire costruisce una scena in cui emergono soluzioni diverse, perché le aspettative che i viaggiatori portano dall’Europa non valgono. Questo è possibile nelle condizioni straordinarie e immaginarie dell’Eldorado, e di per sé non dimostra i meriti di alcun modo di offrire alloggio o pasti nel mondo reale. L’episodio non dà un quadro completo delle tasse, dei costi o delle altre circostanze che andrebbero considerate per giudicare un sistema del genere. Si concentra invece su un cambiamento nel rapporto tra chi riceve un servizio e il modo in cui quel servizio viene pagato.",
    "bridgePrompt": "Che cosa rivela la spiegazione dell’oste sulle idee dei viaggiatori riguardo al pagare l’ospitalità?",
@@ -158,7 +158,7 @@
   "candide-011": {
    "headline": "Vuole essere più ricco dei re",
    "insight": "Nell’Eldorado i visitatori vivrebbero comodamente, ma sarebbero alla pari con i loro vicini. Candido immagina di portare in Europa i sassi più comuni del paese, che lì lo renderebbero più ricco dei re. La prospettiva di diventare eccezionale conta per lui accanto agli altri suoi progetti.",
-   "takeaway": "Nomina una cosa che ti piace e a cui daresti ancora valore se tutti intorno a te potessero averla.",
+   "takeaway": "Trova una cosa che ti piace e che apprezzeresti ancora anche se tutti intorno a te potessero averla.",
    "sourceQuote": "Se restiamo qui saremo soltanto alla pari con gli altri, mentre se torniamo nel nostro vecchio mondo, anche solo con dodici montoni carichi dei sassi dell’Eldorado, saremo più ricchi di tutti i re d’Europa.",
    "sourceCitation": "Candido, capitolo 18 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
    "deepDive": "Candido e Cacambo sono stati trattati con generosità nell’Eldorado, circondati in abbondanza da cose che altrove sarebbero preziosissime. In quella situazione confortevole niente sembra costringerli a partire. Eppure Candido vede una differenza decisiva tra restare e portarsi via un po’ delle risorse del paese. Nell’Eldorado potrebbero vivere molto bene, ma non avrebbero un patrimonio che li distingua dagli altri abitanti. In Europa gli stessi materiali potrebbero portarli a essere più ricchi dei re.\n\nCandido ha anche un altro motivo per andarsene: spera che una fortuna lo aiuti a ritrovare Cunegonda. Non si possono quindi ridurre del tutto le sue ragioni alla vanità. Ma il paragone che fa in questo momento mostra con particolare chiarezza che per lui essere ricco è in parte una questione di confronto con gli altri. Il vantaggio che immagina non è semplicemente l’accesso a nuove comodità o risorse che ora non può avere in nessun modo. È il vantaggio di avere quelle risorse dove sono scarse e dove gli altri non ne hanno altrettante.",
@@ -167,16 +167,16 @@
    "options": [
     "Godere di comodità personali che nell’Eldorado non esistono",
     "Avere una ricchezza che li renderebbe eccezionali tra la gente altrove",
-    "Poter comprare oggetti che nell’Eldorado non si trovano"
+    "Procurarsi oggetti che nell’Eldorado non esistono"
    ]
   },
   "candide-012": {
-   "headline": "Un ospite generoso lascia partire",
+   "headline": "Un padrone di casa generoso lascia partire gli ospiti",
    "insight": "Il re dubita che il piano di Candido e Cacambo di lasciare l’Eldorado sia saggio. Eppure dice che le leggi e le usanze del paese non gli danno il diritto di trattenere degli ospiti. La sua opinione sulla scelta non decide se i visitatori sono liberi di farla.",
    "takeaway": "Offri a qualcuno il tuo parere sincero su una scelta che deve fare, senza spingerlo a fare quello che preferiresti tu.",
    "sourceQuote": "Non ho il diritto di trattenere gli stranieri. È una tirannia che né i nostri costumi né le nostre leggi permettono. Tutti gli uomini sono liberi.",
    "sourceCitation": "Candido, capitolo 18 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
-   "deepDive": "Il re dell’Eldorado ha offerto a Candido e Cacambo una generosa ospitalità e si stupisce che vogliano andarsene. Gli sembra poco sensato rinunciare a condizioni così favorevoli per le incognite che i viaggiatori potrebbero affrontare altrove. Ma non trasforma quell’obiezione in un tentativo di imporre loro la sua volontà. Definisce il trattenere degli stranieri contro il loro desiderio una forma di tirannia che le usanze e le leggi del suo paese vietano.\n\nL’autorità del re rende la sua risposta particolarmente importante, perché potrebbe senz’altro avere potere sulla situazione dei suoi ospiti. Non solo evita di trattenerli, ma organizza un aiuto per affrontare il difficile viaggio di uscita. Voltaire ha immaginato un padrone di casa la cui generosità non obbliga chi la riceve a restare per sempre nella condizione che lui ritiene la migliore per loro. Questo non significa che il re abbia cambiato giudizio sul piano dei viaggiatori. La scena distingue tra poter valutare la decisione di un’altra persona e avere il diritto di prenderla al suo posto.",
+   "deepDive": "Il re dell’Eldorado ha offerto a Candido e Cacambo una generosa ospitalità e si stupisce che vogliano andarsene. Gli sembra poco sensato rinunciare a condizioni così favorevoli per le incognite che i viaggiatori potrebbero affrontare altrove. Ma non trasforma quell’obiezione in un tentativo di imporre loro la sua volontà. Definisce il trattenere degli stranieri contro il loro desiderio una forma di tirannia che le usanze e le leggi del suo paese vietano.\n\nL’autorità del re rende la sua risposta particolarmente importante, perché in teoria potrebbe avere potere sulla situazione dei suoi ospiti. Non solo evita di trattenerli, ma organizza un aiuto per affrontare il difficile viaggio di uscita. Voltaire ha immaginato un padrone di casa la cui generosità non obbliga chi la riceve a restare per sempre nella condizione che lui ritiene la migliore per loro. Questo non significa che il re abbia cambiato giudizio sul piano dei viaggiatori. La scena distingue tra poter valutare la decisione di un’altra persona e avere il diritto di prenderla al suo posto.",
    "bridgePrompt": "In che modo il re rispetta le scelte dei suoi ospiti pur non condividendo i loro piani?",
    "question": "Come reagisce il re alla decisione dei visitatori?",
    "options": [
@@ -219,7 +219,7 @@
    "headline": "Riconosce che l’amico è più capace",
    "insight": "Davanti a un ostacolo ai loro piani comuni, Candido propone che sia Cacambo a partire per andare a prendere Cunegonda a Buenos Aires. Riconosce apertamente che il compagno è più abile di lui. Il loro normale rapporto di padrone e servitore non stabilisce chi dei due sia più adatto al compito.",
    "takeaway": "Chiedi a una persona con più esperienza di te di guidare un piccolo compito che si sente di prendere in mano.",
-   "sourceQuote": "Abbiamo, ciascuno nelle proprie tasche, cinque o sei milioni in diamanti; tu sei più abile di me; devi andare a prendere la signorina Cunegonda a Buenos Aires.",
+   "sourceQuote": "Abbiamo, ciascuno in tasca, cinque o sei milioni in diamanti; tu sei più abile di me; devi andare a prendere la signorina Cunegonda a Buenos Aires.",
    "sourceCitation": "Candido, capitolo 19 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
    "deepDive": "Quando Candido e Cacambo devono cambiare i loro piani, per Candido tornare di persona a Buenos Aires non è più una prospettiva allettante. Osserva che entrambi possiedono notevoli risorse in diamanti e riconosce in modo esplicito la maggiore intelligenza pratica di Cacambo. Il viaggio è per lui molto importante sul piano personale, eppure propone che sia il compagno a occuparsi di questa parte. Gli episodi precedenti hanno già mostrato quanto spesso Cacambo capisca le situazioni nuove e sappia comunicare con gli altri.\n\nIl rapporto tra padrone e servitore presente nel romanzo di Voltaire riflette una disuguaglianza sociale, non un modello ideale di compagnia. Qui le capacità pratiche dei due uomini non seguono lo stesso ordine delle loro posizioni ufficiali. Candido mostra grande fiducia nella persona a cui affida il compito, convinto anche che a Cacambo si possano affidare enormi ricchezze. Quella fiducia non dice come andrà a finire, né cancella tutte le disuguaglianze tra loro. Il passo mette il riconoscimento del giudizio altrui al centro di una scelta su chi deve fare che cosa.",
    "bridgePrompt": "Perché per il viaggio conta di più l’esperienza di Cacambo che la sua posizione rispetto a Candido?",
@@ -279,14 +279,14 @@
    "headline": "Non sono d’accordo, ma si aiutano",
    "insight": "Dopo quindici giorni di discussioni, Candido e Martino sono lontani dall’accordo esattamente come all’inizio. Eppure si sono scambiati idee e si sono consolati a vicenda nelle difficoltà. La loro conversazione ha valore anche se nessuno dei due ha convinto l’altro a cambiare opinione.",
    "takeaway": "Parla con un amico che la pensa diversamente da te, senza fare dell’accordo lo scopo della conversazione.",
-   "sourceQuote": "Disputarono per quindici giorni di seguito, e l’ultimo di quei quindici giorni erano al punto del primo. Ma, a ogni modo, chiacchieravano, si comunicavano idee, si consolavano.",
+   "sourceQuote": "Disputarono per quindici giorni di seguito, e l’ultimo di quei quindici giorni erano allo stesso punto del primo. Ma, a ogni modo, chiacchieravano, si comunicavano idee, si consolavano.",
    "sourceCitation": "Candido, capitolo 20 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
    "deepDive": "Durante il viaggio, Martino e Candido discutono più volte sulla natura del mondo alla luce di ciò che hanno vissuto. Le interpretazioni di Martino di solito differiscono da quelle di Candido, e le discussioni non li stanno avvicinando a poco a poco a un’intesa. Secondo il narratore, quindici giorni consecutivi di dispute non portano alcun progresso da questo punto di vista. Poi aggiunge che la conversazione permette comunque ai due di condividere idee e di darsi conforto.\n\nIl passo non dà un giudizio finale su quale delle due spiegazioni filosofiche sia più convincente. Indica invece un altro aspetto della conversazione, oltre al convincere. Anche quando gli argomenti non risolvono il disaccordo, chi parla può ascoltare ciò che preoccupa l’altro e fargli compagnia in circostanze difficili. Questo non rende utile ogni discussione lunga o ripetitiva, né esclude che ci siano casi in cui una questione andrebbe davvero risolta. Voltaire riconosce semplicemente qualcosa che i due viaggiatori guadagnano parlandosi, anche mentre restano le loro diverse aspettative e i loro diversi giudizi.",
    "bridgePrompt": "Che cosa rende preziosa una conversazione anche quando non si riesce a trovare un accordo?",
    "question": "Quale beneficio resta nonostante i due viaggiatori non siano d’accordo?",
    "options": [
     "Risolvono ogni questione grazie a una filosofia che hanno in comune",
-    "Si scambiano idee e si offrono conforto l’uno con l’altro",
+    "Si scambiano idee e si confortano l’un l’altro",
     "Trovano altri compagni di viaggio e smettono di parlarsi"
    ]
   },
@@ -294,7 +294,7 @@
    "headline": "Tutti gli altri vanno a Parigi",
    "insight": "A Candido interessa poco visitare la Francia, finché non sente innumerevoli viaggiatori parlare con entusiasmo di andare a Parigi. Dato che cambiare strada non è troppo difficile, decide che vuole vederla anche lui. Le scelte degli altri hanno contribuito a dare a quella meta un fascino tutto suo.",
    "takeaway": "Individua che cosa vuoi tu da un viaggio, un libro o un passatempo di moda, prima di decidere di seguire l’entusiasmo degli altri.",
-   "sourceQuote": "Intanto, tutti i viaggiatori che Candido incontrava nelle locande lungo il cammino gli dicevano: «Andiamo a Parigi». Questa premura generale fece venire alla fine anche a lui il desiderio di vedere quella capitale; e non era poi una deviazione così grande dalla strada per Venezia.",
+   "sourceQuote": "Intanto, tutti i viaggiatori che Candido incontrava nelle locande lungo il cammino gli dicevano: «Andiamo a Parigi». Questa smania generale fece venire alla fine anche a lui il desiderio di vedere quella capitale; e non era poi una deviazione così grande dalla strada per Venezia.",
    "sourceCitation": "Candido, capitolo 22 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
    "deepDive": "In questa parte del viaggio, Candido dovrebbe essere diretto a ritrovare Cunegonda. Visitare la Francia non è stata una priorità. Ma nelle locande in cui lui e Martino si fermano incontra parecchie persone, tutte decise, a quanto pare, ad andare a Parigi. Il loro interesse lo spinge a incuriosirsi della città. E il fatto che non serva cambiare granché il percorso aiuta a trasformare la nuova curiosità nella decisione di andarci.\n\nA differenza di altre importanti svolte del romanzo, questa nasce da un incontro qualsiasi. Candido non ha ricevuto una descrizione di tutto ciò che la città ha di attraente, né un ragionamento accurato a favore di una visita. Ha solo sentito più volte altre persone annunciare che ci stavano andando. Il loro entusiasmo collettivo è diventato una ragione per il suo. Questo non significa che Parigi non abbia pregi, o che interessarsi a qualcosa che gli altri apprezzano sia per forza una cattiva scelta. Mostra un modo particolare in cui un’attrazione può farsi notare da qualcuno.",
    "bridgePrompt": "Come fanno le scelte degli altri a rendere attraente una meta prima ancora che ne sappiamo molto?",
@@ -306,7 +306,7 @@
    ]
   },
   "candide-021": {
-   "headline": "Un quadro famoso può non piacere",
+   "headline": "Un quadro famoso può non piacere a chi lo possiede",
    "insight": "Pococurante mostra a Candido dei quadri attribuiti a Raffaello e ammette di averli pagati molto per vanità. Non gli danno alcun piacere. Il suo racconto distingue tra procurarsi i segni di un gusto ammirato e godere davvero di un oggetto che ha fama di essere eccezionale.",
    "takeaway": "Scegli un quadro o un soprammobile per il piacere che ti dà, non per il prestigio che gli associ.",
    "sourceQuote": "Li comprai a caro prezzo, per vanità, alcuni anni fa. Dicono che siano le cose più belle d’Italia, ma a me non piacciono affatto.",
@@ -354,7 +354,7 @@
    "headline": "Un filosofo dovrebbe sapersi ricredere",
    "insight": "Pangloss dichiara che un filosofo non può ritrattare un’opinione e aggiunge che Leibniz non poteva mai sbagliare. Nonostante le traversie vissute dai personaggi, resta fedele alla sua spiegazione iniziale del mondo. Proprio il ruolo che dovrebbe spingerlo a indagare è diventato un motivo per rifiutare di ripensarci.",
    "takeaway": "Correggi un’affermazione che hai fatto quando scopri un motivo convincente per cambiarla, senza considerarlo un fallimento.",
-   "sourceQuote": "«Sono sempre della mia prima opinione», rispose Pangloss, «perché sono un filosofo e non posso ritrattare, soprattutto perché Leibniz non poteva mai avere torto; e d’altronde l’armonia prestabilita è la cosa più bella del mondo, come pure il suo pieno e la materia subtilis.»",
+   "sourceQuote": "«Sono sempre della mia prima opinione», rispose Pangloss, «perché sono un filosofo e non posso ritrattare, tanto più che Leibniz non poteva mai avere torto; e d’altronde l’armonia prestabilita è la cosa più bella del mondo, come pure il suo pieno e la materia subtilis.»",
    "sourceCitation": "Candido, capitolo 28 (traduzione inglese anonima della Modern Library, 1918; Standard Ebooks)",
    "deepDive": "Le avventure di Pangloss e dei suoi compagni hanno dato loro molte occasioni per esaminare la spiegazione del mondo con cui lui era partito all’inizio del romanzo. Quando gli chiedono se vi aderisce ancora, Pangloss non riconsidera i fatti a cui le sue idee sono state applicate. Dice invece che non può ritirare un’opinione iniziale perché è un filosofo, e chiama in causa Leibniz e vari elementi del suo sistema filosofico.\n\nQuesta risposta capovolge ciò che ci si aspetta da chi indaga una questione difficile: Pangloss considera il suo impegno di filosofo la prova che smettere di credere a una certa spiegazione non è una scelta possibile. Voltaire offre una satira di Pangloss, non un quadro completo del vero pensiero filosofico di Leibniz. Il personaggio lega la sua dignità e l’idea che ha del suo mestiere alla difesa di una conclusione fissa, invece che alla ricerca continua sull’argomento. Questo invita chi legge a chiedersi se restare fedeli all’impegno di capire una questione possa a volte richiedere di cambiare posizione.",
    "bridgePrompt": "Perché rivedere una conclusione può essere segno di buona ricerca e non un abbandono della ricerca?",

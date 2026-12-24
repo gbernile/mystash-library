@@ -3,7 +3,7 @@
  "book": "influence-of-sea-power",
  "title": "L’influenza del potere marittimo sulla storia, 1660–1783",
  "author": "Alfred Thayer Mahan",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "influence-of-sea-power-001": {
    "headline": "Monarchie separate, ma ancora parenti",
@@ -41,7 +41,7 @@
    "takeaway": "Chiedi a chi vive nella tua città da decenni perché la strada principale passa proprio lì.",
    "sourceQuote": "Queste linee di traffico sono chiamate rotte commerciali; e le ragioni che le hanno determinate vanno cercate nella storia del mondo.",
    "sourceCitation": "L’influenza del potere marittimo sulla storia, 1660–1783, capitolo I (1890; dodicesima edizione, copyright 1918; Project Gutenberg #13529)",
-   "deepDive": "Con questa idea si apre il primo capitolo, la parte più letta del libro. Mahan chiede al lettore di immaginare il mare come una grande strada o, meglio, come un terreno comune che si può attraversare in ogni direzione. Poi fa notare che non succede. Si usano sempre di nuovo certi percorsi.\n\nLe ragioni sono di molti tipi. Contano i venti e le correnti, e anche i porti dove una nave può rifornirsi d’acqua. Contano le merci, per esempio il pepe in un posto e i compratori in un altro. Guerre, trattati e pirati potevano chiudere una rotta o aprirne una. Quando nel 1869 aprì il canale di Suez, circa vent’anni prima di questo libro, gran parte del traffico per l’India abbandonò il lungo giro intorno all’Africa.\n\nA Mahan le rotte interessano perché le nazioni si contendono il compito di proteggerle, e questo orienta il suo sguardo. Quelle stesse linee hanno trasportato anche persone ridotte in schiavitù, migranti, malattie, canzoni e idee. La storia di una sola di queste cose mostrerebbe altri lati della mappa.",
+   "deepDive": "Con questa idea si apre il primo capitolo, la parte più letta del libro. Mahan chiede al lettore di immaginare il mare come una grande strada o, meglio, come un terreno comune che si può attraversare in ogni direzione. Poi fa notare che non succede. Certi percorsi vengono usati di continuo.\n\nLe ragioni sono di molti tipi. Contano i venti e le correnti, e anche i porti dove una nave può rifornirsi d’acqua. Contano le merci, per esempio il pepe in un posto e i compratori in un altro. Guerre, trattati e pirati potevano chiudere una rotta o aprirne una. Quando nel 1869 aprì il canale di Suez, circa vent’anni prima di questo libro, gran parte del traffico per l’India abbandonò il lungo giro intorno all’Africa.\n\nA Mahan le rotte interessano perché le nazioni si contendono il compito di proteggerle, e questo orienta il suo sguardo. Quelle stesse linee hanno trasportato anche persone ridotte in schiavitù, migranti, malattie, canzoni e idee. La storia di una qualunque di queste rotte mostrerebbe altri lati della mappa.",
    "bridgePrompt": "Perché faccio sempre la stessa strada se ce ne sono altre?",
    "question": "Dove vanno cercate le ragioni delle rotte commerciali?",
    "options": [
@@ -120,9 +120,9 @@
    "bridgePrompt": "Che cosa potrei fare con ciò che ho in più, se riuscissi a farlo durare?",
    "question": "Che effetto ebbe la conservazione sul pesce pescato dagli olandesi?",
    "options": [
-    "Permise di venderlo anche all’estero",
-    "Lo rese economico per i più poveri in patria",
-    "Ne fece un cibo riservato ai compratori ricchi"
+    "Lo rese una merce da vendere anche all’estero",
+    "Lo rese economico anche per i più poveri in patria",
+    "Ne fece un cibo alla portata dei soli ricchi"
    ]
   },
   "influence-of-sea-power-009": {
@@ -136,7 +136,7 @@
    "question": "Quali persone vanno contate per valutare la forza sul mare?",
    "options": [
     "Quelle che vivono nelle città più vicine alla costa",
-    "Quelle che vanno per mare o sanno fare navi",
+    "Quelle che vanno per mare o sanno costruire e armare navi",
     "Quelle che hanno l’età giusta per fare i soldati"
    ]
   },
@@ -165,8 +165,8 @@
    "bridgePrompt": "Come faccio a far sì che uno sforzo comune sia ricompensato in modo equo?",
    "question": "Che cosa non riuscì a ottenere l’Olanda dopo la guerra?",
    "options": [
-    "Un appoggio nell’America spagnola come la sua alleata",
-    "Un trattato con la Francia alla pari con la sua alleata",
+    "Un punto d’appoggio nell’America spagnola come l’alleata",
+    "Un trattato con la Francia alle stesse condizioni dell’alleata",
     "Una promessa di pace dalla Francia, a differenza dell’alleata"
    ]
   },
@@ -201,7 +201,7 @@
    ]
   },
   "influence-of-sea-power-014": {
-   "headline": "Le colonie erano trattate come entrate",
+   "headline": "Le colonie erano trattate come fonti di reddito",
    "insight": "Per i governi che le dominavano, le colonie erano vacche da mungere. Se ne prendevano cura, ma soprattutto come di una proprietà che rendeva. Mahan definisce questo atteggiamento del tutto egoista e dice che ogni madrepatria lo condivideva. Le regole erano scritte per portare a casa i profitti, e i bisogni della colonia venivano dopo.",
    "takeaway": "Cerca una cosa che usi spesso e curi di rado, come la bici, e dedicale un’ora.",
    "sourceQuote": "Comunque fosse stata fondata, non appena ne veniva riconosciuta l’importanza, la colonia diventava per la madrepatria una vacca da mungere; da accudire, certo, ma principalmente come una proprietà apprezzata per i redditi che dava.",
@@ -211,7 +211,7 @@
    "question": "Come vedevano soprattutto le loro colonie i governi della madrepatria?",
    "options": [
     "Come giovani nazioni da preparare alla libertà",
-    "Come parenti lontani con diritto a pari diritti",
+    "Come parenti lontani che meritavano pari diritti",
     "Come proprietà apprezzate per quanto rendevano"
    ]
   },
@@ -236,7 +236,7 @@
    "takeaway": "Scrivi una previsione sull’anno prossimo, mettici la data e riponila dove la ritroverai.",
    "sourceQuote": "Dal 1815, e specialmente ai giorni nostri, il governo dell’Inghilterra è passato in misura molto maggiore nelle mani del popolo in generale. Se il suo potere marittimo ne soffrirà, resta da vedere.",
    "sourceCitation": "L’influenza del potere marittimo sulla storia, 1660–1783, capitolo I (1890; dodicesima edizione, copyright 1918; Project Gutenberg #13529)",
-   "deepDive": "Nel 1815 la Gran Bretagna era governata da una ristretta classe di proprietari terrieri. Le riforme elettorali del 1832, del 1867 e del 1884 diedero il voto a sempre più uomini. Mahan aveva lodato la vecchia classe dirigente perché investiva con costanza nella marina. Ora si chiede se gli elettori comuni saranno altrettanto disposti a pagare in tempo di pace. I governi popolari, dice, in genere non amano le spese militari, e lui vede segnali che l’Inghilterra sta restando indietro.\n\nIl tempo ha dato una risposta piuttosto chiara a quel timore. Nel 1889, poco prima che uscisse il libro, il Parlamento approvò una legge per costruire molte nuove navi da guerra. Fino al 1914 elettori e giornali chiesero spesso più navi, e il libro di Mahan contribuì a scaldarli.\n\nNel Novecento la Gran Bretagna perse davvero il primato sul mare, soprattutto perché due guerre mondiali ne prosciugarono le ricchezze e gli Stati Uniti diventarono più forti. Di rado gli storici ne danno la colpa all’allargamento del voto.",
+   "deepDive": "Nel 1815 la Gran Bretagna era governata da una ristretta classe di proprietari terrieri. Le riforme elettorali del 1832, del 1867 e del 1884 diedero il voto a sempre più uomini. Mahan aveva lodato la vecchia classe dirigente perché investiva con costanza nella marina. Ora si chiede se gli elettori comuni saranno altrettanto disposti a pagare in tempo di pace. I governi popolari, dice, in genere non amano le spese militari, e lui vede segnali che l’Inghilterra sta restando indietro.\n\nIl tempo ha dato una risposta piuttosto chiara a quel timore. Nel 1889, poco prima che uscisse il libro, il Parlamento approvò una legge per costruire molte nuove navi da guerra. Fino al 1914 elettori e giornali chiesero spesso più navi, e il libro di Mahan contribuì a scaldare gli animi.\n\nNel Novecento la Gran Bretagna perse davvero il primato sul mare, soprattutto perché due guerre mondiali ne prosciugarono le ricchezze e gli Stati Uniti diventarono più forti. Di rado gli storici ne danno la colpa all’allargamento del voto.",
    "bridgePrompt": "Come si convive con una domanda a cui solo il tempo può rispondere?",
    "question": "Che cosa dice Mahan del potere marittimo britannico sotto un governo popolare?",
    "options": [
@@ -256,7 +256,7 @@
    "question": "Perché la crescita francese sul mare appassì?",
    "options": [
     "Poggiava sul favore del re e non ebbe tempo di radicarsi",
-    "Poggiava sul commercio privato e il re non la aiutava",
+    "Poggiava sul commercio privato e non ebbe aiuti dal re",
     "Poggiava su un grande porto che i nemici poi distrussero"
    ]
   },
@@ -266,7 +266,7 @@
    "takeaway": "Lascia che un principiante cucini o costruisca qualcosa accanto a te, e intervieni solo quando te lo chiede.",
    "sourceQuote": "Il governo con la sua politica può favorire la crescita naturale delle industrie di un popolo e le sue tendenze a cercare avventura e guadagno per la via del mare; oppure può provare a sviluppare tali industrie e tale inclinazione marinara, quando non esistono per natura; o, d’altro lato, il governo può con un’azione sbagliata frenare e inceppare il progresso che il popolo, lasciato a se stesso, compirebbe.",
    "sourceCitation": "L’influenza del potere marittimo sulla storia, 1660–1783, capitolo I (1890; dodicesima edizione, copyright 1918; Project Gutenberg #13529)",
-   "deepDive": "Siamo verso la fine della sezione sul governo, dove Mahan raccoglie le lezioni dei suoi esempi. In tempo di pace, dice, un governo plasma il commercio in uno di questi tre modi. In tempo di guerra conta attraverso la marina che mantiene, le riserve che ha alle spalle e le basi che possiede nel mondo.\n\nOgni modo ha un caso nel capitolo. L’Inghilterra per lo più favorì ciò che i suoi mercanti facevano già. Colbert cercò di creare il commercio marittimo in Francia per ordine dall’alto. E Mahan pensava che gli Stati Uniti del suo tempo stessero frenando la propria navigazione con leggi fatte male.\n\nI tre tipi si distinguono più facilmente sulla carta che nella realtà. Uno stesso dazio può aiutare un commercio e danneggiarne un altro, e nessuno può sapere con certezza che cosa avrebbe fatto la gente lasciata a se stessa. Gli economisti discutono ancora su quanto uno Stato debba guidare. Mahan giudica le politiche solo in base al fatto che rafforzino o no il Paese sul mare, che è uno scopo tra tanti.",
+   "deepDive": "Siamo verso la fine della sezione sul governo, dove Mahan raccoglie le lezioni dei suoi esempi. In tempo di pace, dice, un governo plasma il commercio in uno di questi tre modi. In tempo di guerra conta attraverso la marina che mantiene, le riserve che ha alle spalle e le basi che possiede nel mondo.\n\nPer ciascun modo il capitolo offre un caso. L’Inghilterra per lo più favorì ciò che i suoi mercanti facevano già. Colbert cercò di creare il commercio marittimo in Francia per decreto. E Mahan pensava che gli Stati Uniti del suo tempo stessero frenando la propria navigazione con leggi fatte male.\n\nI tre tipi si distinguono più facilmente sulla carta che nella realtà. Uno stesso dazio può aiutare un commercio e danneggiarne un altro, e nessuno può sapere con certezza che cosa avrebbe fatto la gente lasciata a se stessa. Gli economisti discutono ancora su quanto uno Stato debba guidare. Mahan giudica le politiche solo in base al fatto che rafforzino o no il Paese sul mare, che è uno scopo tra tanti.",
    "bridgePrompt": "Quando aiutare qualcuno diventa mettergli i bastoni tra le ruote?",
    "question": "Che cosa può fare un governo al progresso naturale del suo popolo sul mare?",
    "options": [
@@ -316,17 +316,17 @@
    "question": "Che cosa lascia in sospeso Mahan sul principe d’Orange?",
    "options": [
     "Se le sue lunghe guerre abbiano sfinito l’Olanda",
-    "Se la sua ferma opposizione a Luigi fosse giusta",
+    "Se la sua ferma opposizione a Luigi fosse giustificata",
     "Se il suo Paese abbia perso il posto tra le nazioni"
    ]
   },
   "influence-of-sea-power-022": {
    "headline": "Il mare è solo una parte della ricchezza",
-   "insight": "Il potere marittimo non spiega tutta la ricchezza di una nazione. Mahan lo dice chiaramente, per chi potesse intenderlo così. L’uso del mare è un anello di una catena che comprende anche produrre e scambiare merci. Ma per lui è l’anello centrale, quello che attira ricchezze dagli altri Paesi.",
+   "insight": "Il potere marittimo non spiega tutta la ricchezza di una nazione. Mahan lo dice chiaramente, per i lettori che potrebbero intenderlo così. L’uso del mare è un anello di una catena che comprende anche produrre e scambiare merci. Ma per lui è l’anello centrale, quello che attira ricchezze dagli altri Paesi.",
    "takeaway": "Nomina tre persone, oltre a te, che hanno contribuito a qualcosa di cui vai fiero, e dillo a una di loro.",
    "sourceQuote": "Si intende forse, si potrà domandare, attribuire al solo potere marittimo la grandezza o la ricchezza di uno Stato? Certamente no. Il debito uso e controllo del mare non è che un anello nella catena degli scambi con cui si accumula la ricchezza; ma è l’anello centrale, che impone alle altre nazioni un contributo a vantaggio di chi lo detiene, e che, come la storia pare affermare, più sicuramente di ogni altro raccoglie a sé le ricchezze.",
    "sourceCitation": "L’influenza del potere marittimo sulla storia, 1660–1783, capitolo V (1890; dodicesima edizione, copyright 1918; Project Gutenberg #13529)",
-   "deepDive": "La domanda arriva alla fine del racconto della guerra di successione spagnola, che fece della Gran Bretagna la prima potenza sul mare. Mahan ne ha elencato le conquiste con evidente ammirazione. Poi si ferma a chiedersi se non stia dando al mare tutto il merito. Certamente no, risponde.\n\nIndica lui stesso altre cause. Negli anni prima della guerra l’Inghilterra aveva buone leggi finanziarie, e c’era l’inclinazione del popolo per il commercio. Merita attenzione la parola contributo nella citazione. Imporre un contributo ad altre nazioni significa farle pagare, e Mahan pensava al commercio in gran parte come a una gara che una sola parte vince.\n\nGli economisti risponderebbero che il commercio può giovare a entrambe le parti, e che la ricchezza è cresciuta almeno altrettanto grazie all’agricoltura, alle invenzioni e all’istruzione. Diversi Paesi ricchi non hanno nessuna costa, tra cui la Svizzera. Il limite che Mahan pone alla sua idea si perde facilmente quando lo si cita, e spesso lo si ricorda come se avesse sostenuto più di quanto fece.",
+   "deepDive": "La domanda arriva alla fine del racconto della guerra di successione spagnola, che fece della Gran Bretagna la prima potenza sul mare. Mahan ne ha elencato le conquiste con evidente ammirazione. Poi si ferma a chiedersi se non stia dando al mare tutto il merito. Certamente no, risponde.\n\nIndica lui stesso altre cause. Negli anni prima della guerra l’Inghilterra aveva buone leggi finanziarie, e c’era l’inclinazione del popolo per il commercio. Merita attenzione la parola contributo nella citazione. Imporre un contributo ad altre nazioni significa farle pagare, e Mahan pensava al commercio in gran parte come a una gara che una sola parte vince.\n\nGli economisti risponderebbero che il commercio può giovare a entrambe le parti, e che la ricchezza è cresciuta almeno altrettanto grazie all’agricoltura, alle invenzioni e all’istruzione. Diversi Paesi ricchi, tra cui la Svizzera, non hanno sbocco sul mare. Il limite che Mahan pone alla sua idea si perde facilmente quando lo si cita, e spesso lo si ricorda come se avesse sostenuto più di quanto fece.",
    "bridgePrompt": "A che cosa do troppo merito quando le cose vanno bene?",
    "question": "Quanta della ricchezza di uno Stato Mahan attribuisce al potere marittimo?",
    "options": [
@@ -351,7 +351,7 @@
    ]
   },
   "influence-of-sea-power-024": {
-   "headline": "Compagnie commerciali che governavano anche",
+   "headline": "Compagnie commerciali con poteri di governo",
    "insight": "In India le rivali Francia e Inghilterra si affrontarono attraverso due compagnie. Erano imprese che commerciavano in stoffe e spezie, e che inoltre governavano. I loro funzionari trattavano con i sovrani locali, amministravano città e comandavano truppe. Comprare e comandare erano nelle stesse mani, così una lite commerciale poteva diventare una guerra.",
    "takeaway": "Cerca chi possiede la marca di un prodotto della tua cucina e guarda che altro fa quell’azienda.",
    "sourceQuote": "In India le nazioni rivali erano rappresentate dalle loro Compagnie delle Indie orientali, che amministravano direttamente sia il governo sia il commercio.",
@@ -366,7 +366,7 @@
    ]
   },
   "influence-of-sea-power-025": {
-   "headline": "Un trattato racconta solo una parte",
+   "headline": "Un trattato racconta solo una parte della storia",
    "insight": "Un trattato di pace riassume male una guerra. Mahan pensa che questo ne racconti male i risultati, perché i ministri inglesi avevano tanta fretta di firmare. Così, prima di esporne le clausole, guarda che cosa la guerra aveva fatto al commercio e alla prosperità, perché lì erano avvenuti i veri cambiamenti.",
    "takeaway": "Chiedi a un amico com’è andato davvero un viaggio o un evento, al di là delle foto ufficiali.",
    "sourceQuote": "Prima di esporre i termini della pace, che dovrebbero riassumere i risultati della guerra, ma lo fanno in modo imperfetto, a causa della debole smania del ministero inglese di concluderla, è necessario tracciare a grandi linee l’effetto della guerra sul commercio, sulle fondamenta del potere marittimo e della prosperità nazionale.",
