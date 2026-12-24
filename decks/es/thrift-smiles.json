@@ -3,7 +3,7 @@
  "book": "thrift-smiles",
  "title": "El ahorro",
  "author": "Samuel Smiles",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "thrift-smiles-001": {
    "headline": "Los ahorros dan margen para negociar",
@@ -21,13 +21,13 @@
    ]
   },
   "thrift-smiles-002": {
-   "headline": "Un banco no puede contar a todos",
-   "insight": "La lista de clientes de un banco te habla de ese banco y de poco más. Los trabajadores calificados de Birmingham estaban entre los mejor pagados de la ciudad, pero eran apenas cerca de una décima parte de los ahorradores de la oficina de correos. Smiles se sorprende, y luego admite que quizá simplemente guardaban su dinero en otro lado.",
+   "headline": "Un banco no ve a todos los que ahorran",
+   "insight": "La lista de clientes de un banco te habla de ese banco y de poco más. Los trabajadores calificados de Birmingham estaban entre los mejor pagados de la ciudad, pero eran apenas alrededor de una décima parte de los ahorradores de la oficina de correos. Smiles se sorprende, y luego admite que quizá simplemente guardaban su dinero en otro lado.",
    "takeaway": "Revisa qué falta en unas cifras de participación antes de sacar conclusiones sobre las personas que quedan fuera.",
    "sourceQuote": "Solo constituyen alrededor de una décima parte del total de depositantes, aunque es posible que depositen sus ahorros en otras inversiones.",
    "sourceCitation": "El ahorro, Las cajas de ahorros (1875; impresión de 1892; Project Gutenberg #14418)",
    "deepDive": "Las cifras vienen de un capítulo sobre las cajas de ahorros, donde Smiles se queja de que los trabajadores no han aprovechado del todo los nuevos bancos de la oficina de correos. En Birmingham, los artesanos quedan por detrás de los empleados domésticos, de las mujeres casadas y solteras, y de los mineros.\n\nÉl esperaba que los hombres bien pagados encabezaran la lista. Su propia explicación de la ausencia es sensata: había otros lugares donde poner el dinero, como las sociedades de construcción, las cooperativas y las sociedades de socorro mutuo, y los libros de la oficina de correos no podían mostrar ninguno de ellos.\n\nEl recuento tiene una segunda laguna que él no menciona aquí. Sin saber cuántos artesanos, empleados domésticos y mineros vivían en la ciudad, la proporción que representan entre los depositantes no nos dice qué grupo ahorraba con más frecuencia. En otras partes del libro, Smiles saca conclusiones audaces de números como estos. En esta frase se detiene a señalar lo que el registro deja fuera, y eso es una buena práctica con cualquier conjunto de cifras.",
-   "bridgePrompt": "¿Qué podrían no revelar las cifras de socios de una biblioteca sobre cuánto se lee en un pueblo?",
+   "bridgePrompt": "¿Qué podrían no revelar las cifras de socios de una biblioteca sobre los hábitos de lectura de un pueblo?",
    "question": "¿Qué posibilidad plantea Smiles sobre los artesanos?",
    "options": [
     "Quizá ahorren dinero mediante otras formas de inversión",
@@ -36,8 +36,8 @@
    ]
   },
   "thrift-smiles-003": {
-   "headline": "Para ahorrar hace falta el derecho a poseer",
-   "insight": "Ahorrar solo tiene sentido cuando puedes quedarte con lo que ahorras. Los mineros escoceses estuvieron en otro tiempo atados a la mina de por vida y se vendían junto con ella. No tenían voz sobre su paga ni derecho a lo que pudieran haber guardado. Sin nada propio que proteger, no tenían motivo para planear el futuro.",
+   "headline": "Para ahorrar hace falta derecho a la propiedad",
+   "insight": "Ahorrar solo tiene sentido cuando puedes quedarte con lo que ahorras. Los mineros escoceses estuvieron en otro tiempo atados a la mina de por vida y se vendían junto con ella. No podían opinar sobre su paga ni derecho a lo que pudieran haber guardado. Sin nada propio que proteger, no tenían motivo para planear el futuro.",
    "takeaway": "Lee un recibo de sueldo para identificar cuánto ganaste, cuánto te descontaron y cuánto te pagaron en realidad.",
    "sourceQuote": "Nunca se les exigió ahorrar para propósito alguno, pues no tenían derecho a sus propios ahorros.",
    "sourceCitation": "El ahorro, Medios de ahorrar (1875; impresión de 1892; Project Gutenberg #14418)",
@@ -52,12 +52,12 @@
   },
   "thrift-smiles-004": {
    "headline": "Una regla de presupuesto necesita contexto",
-   "insight": "Ningún porcentaje único puede decirle a cada familia cuánto gastar en alquiler. El consejo de Bacon de vivir con la mitad de tus ingresos suena firme, pero Smiles lo considera demasiado estricto y señala que el propio Bacon no lo siguió. Lo razonable depende de dónde vives, cuánto ganas y quién depende de ti.",
+   "insight": "Ningún porcentaje sirve para decirles a todas las familias cuánto gastar en alquiler. El consejo de Bacon de vivir con la mitad de tus ingresos suena firme, pero Smiles lo considera demasiado estricto y señala que el propio Bacon no lo siguió. Lo razonable depende de dónde vives, cuánto ganas y quién depende de ti.",
    "takeaway": "Haz una lista del alquiler y de los gastos mensuales inevitables de la casa al comparar dos lugares para vivir.",
    "sourceQuote": "Es difícil fijar los límites precisos de la economía. Bacon dice que si un hombre quiere vivir holgadamente dentro de sus ingresos, no debe gastar más de la mitad, y ahorrar el resto. Esto es quizá demasiado exigente; y el propio Bacon no siguió su consejo. ¿Qué proporción de los ingresos debe gastarse en alquiler? Eso depende de las circunstancias.",
    "sourceCitation": "El ahorro, Métodos de economía (1875; impresión de 1892; Project Gutenberg #14418)",
    "deepDive": "La pregunta aparece en un capítulo lleno de consejos prácticos sobre cómo llevar una casa. A Smiles le gustan las reglas claras, así que es revelador que aquí no quiera fijar una. Solo ofrece cifras aproximadas: cerca de una décima parte de los ingresos en el campo y cerca de una sexta parte en Londres.\n\nFrancis Bacon, el filósofo y estadista de comienzos del siglo XVII, es un testigo incómodo a favor del ahorro. Ocupó altos cargos y aun así se hundió en las deudas, y Smiles vuelve a sus problemas de dinero más adelante en el libro.\n\nLas viejas fracciones ya no sirven de guía para los alquileres, y la vivienda se lleva una parte mucho mayor de los ingresos en muchas ciudades. Lo que sigue valiendo es la respuesta: “eso depende de las circunstancias”. Una proporción puede iniciar una conversación sobre el presupuesto. No puede mostrar si una familia eligió libremente su alquiler o no tenía un lugar más barato adonde ir.",
-   "bridgePrompt": "¿Qué cambios en un hogar podrían hacer que una vieja regla de presupuesto ya no sea práctica?",
+   "bridgePrompt": "¿Qué cambios en un hogar podrían hacer que una regla de presupuesto anterior ya no sea práctica?",
    "question": "¿Cómo responde Smiles sobre qué parte de los ingresos destinar al alquiler?",
    "options": [
     "La parte que recomienda Bacon sirve en la mayoría de los casos",
@@ -71,7 +71,7 @@
    "takeaway": "Averigua cómo reparte los beneficios entre sus socios una cooperativa que conozcas.",
    "sourceQuote": "La sociedad fabrica harina y la vende a los socios a precio de mercado, repartiendo anualmente las ganancias entre los accionistas, según la cantidad consumida en la familia de cada socio.",
    "sourceCitation": "El ahorro, Métodos de economía (1875; impresión de 1892; Project Gutenberg #14418)",
-   "deepDive": "Smiles presenta la Hull Anti-Mill Industrial Society, fundada en 1795, como un caso temprano de cooperación. Los pobres de la ciudad sufrían lo que llamaban el precio exorbitante de la harina, y pidieron ayuda al alcalde para protegerse de “hombres codiciosos y despiadados”. Juntaron dinero, construyeron su propio molino y ganaron un juicio que les pusieron los molineros comerciales.\n\nCuando Smiles escribía, la sociedad tenía más de cuatro mil socios, en su mayoría gente trabajadora, cada uno con una acción de veinticinco chelines. Más tarde, cooperativas de Leeds y Rochdale siguieron el ejemplo con molinos propios.\n\nPagar a los socios en proporción a sus compras se volvió un rasgo conocido de las cooperativas de consumo. Es una decisión sobre lo que es justo, y hay otras posibles, como pagar según el número de acciones. Smiles cuenta una historia de éxito, y un molino sin ganancias no habría tenido nada que repartir.",
+   "deepDive": "Smiles presenta la Hull Anti-Mill Industrial Society, fundada en 1795, como un caso temprano de cooperación. Los pobres de la ciudad sufrían lo que llamaban el precio exorbitante de la harina, y pidieron ayuda al alcalde para protegerse de “hombres codiciosos y despiadados”. Juntaron dinero, construyeron su propio molino y ganaron la demanda que les pusieron los molineros comerciales.\n\nCuando Smiles escribía, la sociedad tenía más de cuatro mil socios, en su mayoría gente trabajadora, cada uno con una acción de veinticinco chelines. Más tarde, cooperativas de Leeds y Rochdale siguieron el ejemplo con molinos propios.\n\nPagar a los socios en proporción a sus compras se volvió un rasgo conocido de las cooperativas de consumo. Es una decisión sobre lo que es justo, y hay otras posibles, como pagar según el número de acciones. Smiles cuenta una historia de éxito, y un molino sin ganancias no habría tenido nada que repartir.",
    "bridgePrompt": "¿En qué se diferencia un reparto según las compras de un pago igual para todos los socios?",
    "question": "¿Cómo repartía el molino de Hull sus ganancias anuales?",
    "options": [
@@ -81,10 +81,10 @@
    ]
   },
   "thrift-smiles-006": {
-   "headline": "Con cuotas pequeñas compraban un saco",
+   "headline": "Pequeñas cuotas para comprar un saco entre todos",
    "insight": "Los pagos diminutos suman cuando muchas personas los hacen juntas. Cada miembro de esta sociedad ponía dos peniques a la semana, y después de unas cincuenta y dos colectas semanales el grupo podía comprar un saco entero de avena molida y repartirlo al costo. Ningún miembro tenía que reunir solo el precio de un saco.",
    "takeaway": "Identifica una compra de un grupo comunitario que pueda dividirse entre los participantes en vez de hacerse por separado.",
-   "sourceQuote": "La cuota semanal era de dos peniques cada uno; y cuando se habían hecho unas cincuenta y dos colectas de dos peniques cada una, se encontraron en condiciones de comprar un saco de avena molida, que distribuían a precio de costo entre los miembros de la sociedad.",
+   "sourceQuote": "La cuota semanal era de dos peniques por persona; y cuando se habían hecho unas cincuenta y dos colectas de dos peniques cada una, se encontraron en condiciones de comprar un saco de avena molida, que distribuyeron a precio de costo entre los miembros de la sociedad.",
    "sourceCitation": "El ahorro, Métodos de economía (1875; impresión de 1892; Project Gutenberg #14418)",
    "deepDive": "Así empezaron los Pioneros de Rochdale en 1844, cuando los negocios iban muy mal. Unos veintiocho o treinta hombres, en su mayoría tejedores de franela, formaron una sociedad para hacer rendir sus sueldos. Smiles dice que las familias trabajadoras pagaban por la comida al menos un diez por ciento más de lo necesario, porque ese extra iba a los tenderos. Los miembros querían quedarse con ese dinero.\n\nLa avena fue solo el comienzo. A medida que se sumaba gente, la sociedad compró té, azúcar y otros productos, y más tarde abrió una tienda que vendía comida, combustible y ropa. Solo aceptaba efectivo y no daba crédito.\n\nComprar en grupo todavía ayuda a conseguir mejores precios. Requiere algo de confianza, alguien que haga los pedidos y miembros que puedan pagar con regularidad. Smiles elige un grupo que prosperó y aquí dice poco de los que fracasaron, o de las familias para las que dos peniques a la semana eran demasiado.",
    "bridgePrompt": "¿Qué tipo de productos conviene especialmente comprar en grupo y repartir?",
@@ -101,7 +101,7 @@
    "takeaway": "Averigua si alguna organización local que pertenezca a sus socios usa parte de sus excedentes para apoyar un servicio comunitario.",
    "sourceQuote": "El dos y medio por ciento de las ganancias netas se destinaba a sostener las salas de periódicos y la biblioteca; y hay ahora once salas de periódicos y de lectura en distintos lugares de la ciudad o de sus alrededores donde la sociedad ejerce su actividad; la suma dedicada a este fin asciende a más de setecientas libras anuales.",
    "sourceCitation": "El ahorro, Métodos de economía (1875; impresión de 1892; Project Gutenberg #14418)",
-   "deepDive": "Rochdale, una ciudad fabril del norte de Inglaterra, tenía una de las cooperativas más conocidas del mundo. Smiles cuenta que empezó a apartar dinero para la educación y formó una biblioteca de más de seis mil volúmenes. Para cuando él escribe, la sociedad tenía once salas de periódicos y de lectura y gastaba en ellas más de setecientas libras al año.\n\nLas salas ofrecían más que libros. Los socios jugaban allí ajedrez y damas, y podían usar los microscopios y telescopios que se guardaban en las bibliotecas. Gran Bretaña tenía entonces pocas bibliotecas públicas gratuitas, así que esto importaba.\n\nSmiles también repite la afirmación de que la sociedad hizo más contra la embriaguez en Rochdale que todos los activistas por la templanza. No da pruebas, y es mejor leerlo como orgullo local. Lo sólido es la regla de financiamiento: una parte fija de las ganancias, prometida de antemano, para algo que todos podían usar.",
+   "deepDive": "Rochdale, una ciudad fabril del norte de Inglaterra, tenía una de las cooperativas más conocidas del mundo. Smiles cuenta que empezó a apartar dinero para la educación y formó una biblioteca de más de seis mil volúmenes. Para cuando él escribe, la sociedad tenía once salas de periódicos y de lectura y gastaba en ellas más de setecientas libras al año.\n\nLas salas ofrecían más que libros. Los socios jugaban allí al ajedrez y a las damas, y podían usar los microscopios y telescopios que se guardaban en las bibliotecas. Gran Bretaña tenía entonces pocas bibliotecas públicas gratuitas, así que esto importaba.\n\nSmiles también repite la afirmación de que la sociedad hizo más contra la embriaguez en Rochdale que todos los activistas por la templanza. No da pruebas, y es mejor leerlo como orgullo local. Lo sólido es la regla de financiamiento: una parte fija de las ganancias, prometida de antemano, para algo que todos podían usar.",
    "bridgePrompt": "¿Qué otros recursos compartidos podrían decidir apoyar los socios de una cooperativa?",
    "question": "¿Cómo sostenía la sociedad de Rochdale sus salas de lectura?",
    "options": [
@@ -112,7 +112,7 @@
   },
   "thrift-smiles-008": {
    "headline": "Por qué Rochdale vendía solo al contado",
-   "insight": "Vender solo al contado mantuvo a la tienda de Rochdale fuera de problemas. No daba crédito, así que nunca tenía que perseguir cuentas sin pagar, y su mercancía se convertía enseguida otra vez en efectivo. Las ganancias iban luego a los socios, que eran las mismas personas que compraban.",
+   "insight": "Vender solo al contado le evitó problemas a la tienda de Rochdale. No daba crédito, así que nunca tenía que perseguir cuentas sin pagar, y su mercancía se convertía enseguida otra vez en efectivo. Las ganancias iban luego a los socios, que eran las mismas personas que compraban.",
    "takeaway": "Fíjate en cuándo hay que pagar y qué queda registrado cuando compras algo en una tienda del barrio.",
    "sourceQuote": "No dan crédito. Todo se hace al contado; las ganancias del comercio se reparten entre los socios.",
    "sourceCitation": "El ahorro, Métodos de economía (1875; impresión de 1892; Project Gutenberg #14418)",
@@ -126,12 +126,12 @@
    ]
   },
   "thrift-smiles-009": {
-   "headline": "Una sociedad que ahorraba para una casa",
+   "headline": "Una sociedad le dio un propósito al ahorro",
    "insight": "Es más fácil ahorrar cuando el dinero es para algo. Una sociedad de construcción reunía los pagos de sus miembros y, con el tiempo, los convertía en una casa. Smiles la compara con una caja de ahorros con una sola meta, donde cada pago acerca al miembro a la puerta de su propia casa.",
    "takeaway": "Lee las condiciones de un servicio de ahorro para ver si limita en qué se puede usar el dinero.",
    "sourceQuote": "La sociedad de construcción es, así, una caja de ahorros donde el dinero se acumula para un fin determinado.",
    "sourceCitation": "El ahorro, Métodos de economía (1875; impresión de 1892; Project Gutenberg #14418)",
-   "deepDive": "Él describe cómo funcionaba. Quien quería una casa se unía a la sociedad y, en lugar de pagar alquiler a un propietario, pagaba cuotas e intereses a “un comité de sus amigos”. Cuando terminaba de pagarlos, le entregaban la casa. Los miembros que no querían una casa podían tener acciones de todos modos y recibir un dividendo.\n\nEstas sociedades se extendieron por Gran Bretaña en el siglo XIX. Smiles dice que las sostenía sobre todo la clase media baja, junto con trabajadores calificados que ganaban sueldos estables. Vale la pena notarlo, porque quienes tenían una paga baja o irregular rara vez podían mantener las cuotas.\n\nA Smiles le gustaban los resultados también por razones políticas. Ser propietario, dice en la misma página, vuelve estables a los trabajadores y los aleja de la revolución. Un lector puede ver el atractivo de ahorrar para una casa sin compartir su opinión sobre lo que deben pensar los propietarios.",
+   "deepDive": "Él describe cómo funcionaba. Quien quería una casa se unía a la sociedad y, en lugar de pagar alquiler a un propietario, pagaba cuotas e intereses a “un comité de sus amigos”. Cuando terminaba de pagarlos, le entregaban la casa. Los miembros que no querían una casa podían tener acciones de todos modos y recibir un dividendo.\n\nEstas sociedades se extendieron por Gran Bretaña en el siglo XIX. Smiles dice que las sostenía sobre todo la clase media baja, junto con trabajadores calificados que ganaban sueldos estables. Vale la pena notarlo, porque quienes tenían una paga baja o irregular rara vez podían mantener las cuotas.\n\nA Smiles le gustaban los resultados también por razones políticas. Ser propietario, dice en la misma página, da estabilidad a los trabajadores y los aleja de la revolución. Un lector puede ver el atractivo de ahorrar para una casa sin compartir su opinión sobre lo que deben pensar los propietarios.",
    "bridgePrompt": "¿Por qué alguien elegiría una institución con un fin específico en vez de una cuenta de ahorros común?",
    "question": "¿Cómo caracteriza Smiles a una sociedad de construcción?",
    "options": [
@@ -142,7 +142,7 @@
   },
   "thrift-smiles-010": {
    "headline": "Un plan de ahorro de temporada con premio",
-   "insight": "Un pequeño premio puede ayudar a ahorrar para una temporada que se sabe que va a llegar. En 1799, un clérigo de Wendon recibía durante el verano las monedas que les sobraban a sus vecinos y se las devolvía en Navidad con un tercio más. El extra servía para animarlos a pensar en el futuro.",
+   "insight": "Un pequeño premio puede ayudar a ahorrar para una temporada que sabemos que va a llegar. En 1799, un clérigo de Wendon recibía durante el verano las monedas que les sobraban a sus vecinos y se las devolvía en Navidad con un tercio más. El extra servía para animarlos a pensar en el futuro.",
    "takeaway": "Marca en tu calendario un gasto anual que puedas prever y revisa cuándo vence.",
    "sourceQuote": "el reverendo Joseph Smith, de Wendon, inició un plan por el cual recibía pequeñas sumas de sus feligreses durante el verano y se las devolvía en Navidad, con el agregado de un tercio como estímulo a la prudencia y la previsión.",
    "sourceCitation": "El ahorro, Las cajas de ahorros (1875; impresión de 1892; Project Gutenberg #14418)",
@@ -156,12 +156,12 @@
    ]
   },
   "thrift-smiles-011": {
-   "headline": "Pocos reclamos pueden ocultar fondos débiles",
-   "insight": "Un fondo puede parecer sano solo porque los años difíciles no han llegado. Cuando los miembros de una sociedad de ayuda mutua eran jóvenes y sanos, pocos pedían el pago por enfermedad, y las cuotas bajas parecían más que suficientes. El dinero se acumulaba. A medida que esos mismos miembros envejecían y se enfermaban más, las promesas empezaban a costar más.",
-   "takeaway": "Averigua cómo prevé cubrir los costos un servicio que usas si sus miembros lo necesitan más seguido.",
+   "headline": "Pocos reclamos al inicio pueden ocultar fondos débiles",
+   "insight": "Un fondo puede parecer sano solo porque los años difíciles no han llegado. Cuando los miembros de una sociedad de socorro mutuo eran jóvenes y sanos, pocos pedían el pago por enfermedad, y las cuotas bajas parecían más que suficientes. El dinero se acumulaba. A medida que esos mismos miembros envejecían y se enfermaban más, las promesas empezaban a costar más.",
+   "takeaway": "Averigua cómo prevé cubrir los costos un servicio que usas si sus miembros lo necesitan con más frecuencia.",
    "sourceQuote": "Mientras las sociedades estaban compuestas, en su mayor parte, por hombres jóvenes y sanos, y el promedio de enfermedad se mantenía bajo, los pagos efectuados parecían más que suficientes.",
    "sourceCitation": "El ahorro, La economía en el seguro de vida (1875; impresión de 1892; Project Gutenberg #14418)",
-   "deepDive": "Las sociedades de socorro mutuo eran clubes en los que los trabajadores pagaban un poco cada semana y recibían dinero cuando se enfermaban. Smiles les dedica un capítulo y dice que las cuotas demasiado bajas fueron la causa principal de sus fracasos.\n\nExplica la trampa paso a paso. Los miembros se felicitaban por sus fondos cada vez mayores. Luego la edad traía más enfermedades, y los hombres más jóvenes, al ver el peligro, formaban sus propios clubes nuevos. Los miembros viejos se quedaban sacando dinero de un fondo al que cada vez menos gente aportaba, hasta que la caja quedaba vacía.\n\nEl mismo problema afronta cualquier plan que promete ayuda futura a cambio de pagos presentes, y hoy las aseguradoras se esfuerzan por estimar los costos futuros. Nada de esto era culpa de los miembros mayores, que habían pagado lo que se les pedía. El error estaba en los cálculos hechos al principio.",
+   "deepDive": "Las sociedades de socorro mutuo eran clubes en los que los trabajadores pagaban un poco cada semana y recibían dinero cuando se enfermaban. Smiles les dedica un capítulo y dice que las cuotas demasiado bajas fueron la causa principal de sus fracasos.\n\nExplica la trampa paso a paso. Los miembros se felicitaban por sus fondos cada vez mayores. Luego la edad traía más enfermedades, y los hombres más jóvenes, al ver el peligro, formaban sus propios clubes nuevos. Los miembros viejos se quedaban sacando dinero de un fondo al que cada vez menos gente aportaba, hasta que la caja quedaba vacía.\n\nCualquier plan que promete ayuda futura a cambio de pagos presentes afronta el mismo problema, y hoy las aseguradoras se esfuerzan por estimar los costos futuros. Nada de esto era culpa de los miembros mayores, que habían pagado lo que se les pedía. El error estaba en los cálculos hechos al principio.",
    "bridgePrompt": "¿Qué costos podrían pesar más a medida que cambian los miembros de una organización comunitaria?",
    "question": "¿Qué hacía que al principio los pagos parecieran suficientes?",
    "options": [
@@ -171,7 +171,7 @@
    ]
   },
   "thrift-smiles-012": {
-   "headline": "La investigación salió del fondo de administración",
+   "headline": "La investigación se pagó con el fondo de administración",
    "insight": "Para decidir bien sobre el dinero de todos hacen falta buenos registros, y los buenos registros cuestan. La Manchester Unity of Odd Fellows pagó cerca de £3,500 para que los datos sobre las enfermedades de sus miembros se convirtieran en tablas detalladas y se publicaran. Sus directivos querían saber qué podía prometer la sociedad con seguridad antes de seguir prometiéndolo.",
    "takeaway": "Lee las cuentas de una organización e identifica cómo separa los gastos de administración del dinero destinado a servicios.",
    "sourceQuote": "En consecuencia, el señor Ratcliffe, secretario corresponsal, ha preparado y publicado para su información una elaborada serie de tablas, con un gasto de unas £3,500.",
@@ -180,9 +180,9 @@
    "bridgePrompt": "¿Por qué una organización tendría que llevar aparte las cuentas de la investigación y de los beneficios que da?",
    "question": "¿Cómo describe Smiles la preparación de las tablas de la sociedad?",
    "options": [
-    "Ratcliffe las reunió para que circularan solo entre los directivos",
-    "Ratcliffe publicó tablas que los miembros reunieron sin cobrar",
-    "Ratcliffe las reunió y publicó con un gasto considerable"
+    "Ratcliffe las elaboró para que circularan solo entre los directivos",
+    "Ratcliffe publicó tablas que los miembros elaboraron sin cobrar",
+    "Ratcliffe las elaboró y publicó con un gasto considerable"
    ]
   },
   "thrift-smiles-013": {
@@ -191,7 +191,7 @@
    "takeaway": "Fíjate en quién puede ver la información que das cuando usas un servicio ligado a tu trabajo.",
    "sourceQuote": "No les gusta que sus patrones sepan que están ahorrando dinero, pues tienen la impresión de que ello podría llevar a intentos de rebajar sus salarios.",
    "sourceCitation": "El ahorro, Las cajas de ahorros (1875; impresión de 1892; Project Gutenberg #14418)",
-   "deepDive": "Smiles cuenta el caso de un hombre de un pueblo de Yorkshire cuyo patrón era director de la caja de ahorros local. El hombre fue hasta la puerta una y otra vez, durante varias semanas, hasta estar seguro de que su jefe no estaba. Solo entonces depositó su dinero.\n\nNo era el único. Los mineros de Bilston depositaban sus ahorros a nombre de otras personas, porque algunos de sus patrones se oponían por completo a las cajas de ahorros. Esos patrones temían que los hombres con dinero guardado pudieran aguantar más tiempo en una huelga.\n\nSmiles no demuestra que de verdad se hayan bajado sueldos de esta forma, y llama “impresión” a lo que creían los trabajadores. Los bancos de la oficina de correos que llegaron después prohibían a su personal revelar quién tenía una cuenta, algo que él cuenta a su favor. Siempre que un lugar de trabajo ofrece un servicio a su propio personal, surge la misma pregunta sobre quién puede ver los datos.",
+   "deepDive": "Smiles cuenta el caso de un hombre de un pueblo de Yorkshire cuyo patrón era director de la caja de ahorros local. El hombre fue hasta la puerta una y otra vez, durante varias semanas, hasta estar seguro de que su jefe no estaba. Solo entonces depositó su dinero.\n\nNo era el único. Los mineros de Bilston depositaban sus ahorros a nombre de otras personas, porque algunos de sus patrones se oponían por completo a las cajas de ahorros. Esos patrones temían que los hombres con dinero guardado pudieran aguantar más tiempo en una huelga.\n\nSmiles no demuestra que de verdad se hayan bajado sueldos de esta forma, y llama “impresión” a lo que creían los trabajadores. Los bancos de la oficina de correos que llegaron después prohibían a su personal revelar quién tenía una cuenta, algo que él les reconoce como un mérito. Siempre que un lugar de trabajo ofrece un servicio a su propio personal, surge la misma pregunta sobre quién puede ver los datos.",
    "bridgePrompt": "¿Qué otras relaciones laborales podrían hacer que alguien no quiera compartir datos personales?",
    "question": "¿Por qué algunos trabajadores evitaban los bancos vinculados con sus patrones?",
    "options": [
@@ -201,12 +201,12 @@
    ]
   },
   "thrift-smiles-014": {
-   "headline": "Los bancos de centavos aceptaban depósitos mínimos",
+   "headline": "Los Penny Banks aceptaban depósitos muy pequeños",
    "insight": "Un banco para gente con poco dinero tiene que aceptar sumas pequeñas. La mayoría de los depósitos en los Penny Banks eran de seis peniques o menos, y el promedio no pasaba de un chelín. Un banco común apenas se habría molestado con esas cantidades. Al tomarlas en serio, estos bancos llegaron a personas que nunca antes habían ahorrado.",
    "takeaway": "Revisa si un servicio útil exige un pago mínimo que le dificulte usarlo a alguien con pocos recursos.",
-   "sourceQuote": "La gran masa de los depósitos se entrega en sumas que no exceden los seis peniques, y el promedio del total no excede un chelín.",
+   "sourceQuote": "La gran mayoría de los depósitos se hace en sumas que no exceden los seis peniques, y el promedio del total no excede un chelín.",
    "sourceCitation": "El ahorro, Las cajas de ahorros (1875; impresión de 1892; Project Gutenberg #14418)",
-   "deepDive": "Smiles dice que el Penny Bank es “categóricamente la bolsa del pobre”. Sus clientes venían de la parte más humilde de la clase trabajadora. En Derby, una décima parte del dinero llegaba en monedas de cobre, y gran parte del resto en piezas de tres y de cuatro peniques.\n\nEstas cuentas no eran ahorros para la vejez. En uno de los bancos, cerca de dos tercios del dinero se volvían a retirar antes de un año, para el alquiler, la ropa, los muebles o la cuenta del médico. El banco servía como un lugar seguro para guardar monedas hasta que hicieran falta.\n\nLas sumas significan poco a precios de hoy, y las cifras no pueden mostrar cuántas familias no tenían nada de sobra. Smiles suele pasar eso por alto. Lo que sí muestran es que un monto mínimo puede dejar a la gente fuera de un servicio, y que bajarlo puede abrirle la puerta.",
+   "deepDive": "Smiles dice que el Penny Bank es “decididamente la bolsa del pobre”. Sus clientes venían de la parte más humilde de la clase trabajadora. En Derby, una décima parte del dinero llegaba en monedas de cobre, y gran parte del resto en piezas de tres y de cuatro peniques.\n\nEstas cuentas no eran ahorros para la vejez. En uno de los bancos, cerca de dos tercios del dinero se volvían a retirar antes de un año, para el alquiler, la ropa, los muebles o la cuenta del médico. El banco servía como un lugar seguro para guardar monedas hasta que hicieran falta.\n\nLas sumas significan poco a precios de hoy, y las cifras no pueden mostrar cuántas familias no tenían nada de sobra. Smiles suele pasar eso por alto. Lo que sí muestran es que un monto mínimo puede dejar a la gente fuera de un servicio, y que bajarlo puede abrirle la puerta.",
    "bridgePrompt": "¿Cómo puede el monto mínimo de una operación cambiar quién puede usar un servicio?",
    "question": "¿Qué característica de los Penny Banks ilustran estas cifras?",
    "options": [
@@ -216,8 +216,8 @@
    ]
   },
   "thrift-smiles-015": {
-   "headline": "Los retiros grandes requerían avisar antes",
-   "insight": "Tener dinero en el banco y tenerlo en la mano son dos cosas distintas. Un muchacho pidió retirar treinta chelines y le dijeron que para más de veinte había que avisar con una semana. Su madre no podía pagar el alquiler, y él quería pagarlo por ella. Su necesidad no podía esperar a la regla.",
+   "headline": "Los retiros grandes exigían una semana de aviso",
+   "insight": "Tener dinero en el banco y tenerlo en la mano son dos cosas distintas. Un muchacho pidió retirar treinta chelines y le dijeron que para más de veinte había que avisar con una semana de anticipación. Su madre no podía pagar el alquiler, y él quería pagarlo por ella. Su necesidad no podía esperar a la regla.",
    "takeaway": "Busca plazos de espera u otras condiciones de acceso en la descripción de un servicio que uses.",
    "sourceQuote": "Según las reglas del Penny Bank, debe darse aviso con una semana de anticipación antes de que pueda retirarse cualquier suma superior a 20 chelines, y el cajero puso reparos a hacer el pago.",
    "sourceCitation": "El ahorro, Las cajas de ahorros (1875; impresión de 1892; Project Gutenberg #14418)",
@@ -236,7 +236,7 @@
    "takeaway": "Usa un registro de movimientos de ejemplo para explicarle a alguien cómo cambia el total al agregar una anotación.",
    "sourceQuote": "Un muchacho sigue durante semanas entregando sus peniques y llevándose a casa su libreta.",
    "sourceCitation": "El ahorro, Las cajas de ahorros (1875; impresión de 1892; Project Gutenberg #14418)",
-   "deepDive": "Los Penny Banks daban a cada niño una página numerada en el libro mayor y una libreta que coincidía con ella. Smiles enumera lo que una familia podía aprender de ella. Todos los peniques estaban anotados, ganaban un dos y medio por ciento al año y se podían retirar hasta veinte chelines sin aviso.\n\nDice que la libreta es “una pequeña historia en sí misma”, interesante para los hermanos y hermanas además de los padres. Según su relato, un padre sensato la mira y empieza a preguntarse por qué no hace lo mismo.\n\nLas historias vienen de quienes dirigían y apoyaban los bancos, así que destacan los éxitos. El ejemplo de un niño no cambia todos los hogares, y a algunos padres no les quedaba nada que ahorrar. Aun así, la idea práctica es válida: la gente confía en un sistema desconocido y lo entiende más fácilmente cuando puede verlo funcionar, línea por línea.",
+   "deepDive": "Los Penny Banks daban a cada niño una página numerada en el libro mayor y su libreta correspondiente. Smiles enumera lo que una familia podía aprender de ella. Todos los peniques estaban anotados, ganaban un dos y medio por ciento al año y se podían retirar hasta veinte chelines sin aviso.\n\nDice que la libreta es “una pequeña historia en sí misma”, interesante para los hermanos y hermanas además de los padres. Según su relato, un padre sensato la mira y empieza a preguntarse por qué no hace lo mismo.\n\nLas historias vienen de quienes dirigían y apoyaban los bancos, así que destacan los éxitos. El ejemplo de un niño no cambia todos los hogares, y a algunos padres no les quedaba nada que ahorrar. Aun así, la idea práctica es válida: la gente confía en un sistema desconocido y lo entiende más fácilmente cuando puede verlo funcionar, línea por línea.",
    "bridgePrompt": "¿Qué hace que un registro sea más fácil de entender para quien no conoce el servicio?",
    "question": "¿Qué valor veía Smiles en la libreta del niño?",
    "options": [
@@ -279,7 +279,7 @@
    "headline": "El gobierno garantizaba los ahorros",
    "insight": "Quien ahorra quiere saber quién le devolverá el dinero si algo sale mal. En el caso de la Caja Postal de Ahorros, la respuesta era el gobierno, que respondía por cada penique depositado. Smiles pensaba que esa promesa hacía de una oficina de correos de pueblo un lugar tan seguro para el dinero como el Banco de Inglaterra.",
    "takeaway": "Revisa si un servicio solo dice que es seguro o si una institución de verdad ha prometido respaldarlo.",
-   "sourceQuote": "Otro punto de la mayor importancia es la seguridad. El Gobierno es responsable por la totalidad de la suma depositada; de modo que el dinero depositado en la Caja Postal de Ahorros está tan seguro como si estuviera en el Banco de Inglaterra.",
+   "sourceQuote": "Otro punto de la mayor importancia es la seguridad. El Gobierno es responsable de la totalidad de la suma entregada; de modo que el dinero depositado en la Caja Postal de Ahorros está tan seguro como si estuviera en el Banco de Inglaterra.",
    "sourceCitation": "El ahorro, Las cajas de ahorros (1875; impresión de 1892; Project Gutenberg #14418)",
    "deepDive": "El punto aparece en una lista de las ventajas del nuevo banco. Las oficinas quedaban cerca y abrían todo el día, se podía depositar desde un chelín y nadie podía ingresar más de treinta libras al año. El interés era modesto, del dos y medio por ciento. La seguridad era la característica que Smiles llama “de la mayor importancia”.\n\nLas cajas de ahorros anteriores habían dependido de administradores y empleados locales, y algunas habían quebrado o habían sido robadas por quienes las manejaban. Los depositantes con muy poco podían perderlo todo. Una garantía pública quitaba ese miedo.\n\nEsto describe una institución británica de la década de 1870 y no dice nada sobre ninguna cuenta actual. Hoy las garantías varían de un país a otro y suelen tener límites. Lo útil es acostumbrarse a separar dos preguntas: cuánto dinero hay en la cuenta y quién respalda la promesa de devolverlo.",
    "bridgePrompt": "¿Cómo puede la garantía de un tercero cambiar la confianza de la gente en un servicio?",
@@ -293,7 +293,7 @@
   "thrift-smiles-020": {
    "headline": "Un depósito podía seguir a su dueño",
    "insight": "Los ahorros valen más cuando pueden viajar contigo. El dinero depositado en una oficina de correos podía pasarse a otra sin costo y retirarse dondequiera que estuviera el ahorrador. Quien se iba de su pueblo por trabajo no tenía que dejar atrás el dinero ni volver a buscarlo.",
-   "takeaway": "Encuentra un servicio que uses y al que puedas seguir accediendo cuando viajas o te mudas.",
+   "takeaway": "Encuentra un servicio que uses y al que puedas seguir accediendo cuando viajes o te mudes.",
    "sourceQuote": "El dinero ahorrado puede también transferirse de un lugar a otro, sin gasto, y puede pagarse fácilmente al depositante cuando lo requiera, sin importar dónde se haya depositado originalmente.",
    "sourceCitation": "El ahorro, Las cajas de ahorros (1875; impresión de 1892; Project Gutenberg #14418)",
    "deepDive": "Smiles suma esto a las otras fortalezas de la caja postal, justo después de la garantía del gobierno. También menciona la reserva: el jefe de correos tenía prohibido dar los nombres de los depositantes.\n\nLa Gran Bretaña del siglo XIX estaba llena de gente en movimiento. Los empleados domésticos cambiaban de casa, los peones seguían las cosechas o las obras del ferrocarril, y las familias dejaban las aldeas por las ciudades fabriles. Una cuenta atada a un banco local era un fastidio para todos ellos. Un servicio nacional podía tratar cada sucursal como parte de un mismo banco.\n\nHacía falta un papeleo cuidadoso para que esto funcionara mucho antes de las computadoras, porque cada oficina tenía que asegurarse de que la persona en la ventanilla fuera de verdad la dueña de la cuenta. Smiles describe el sistema con ojos de admirador y no menciona demoras ni errores. La idea en sí se ha vuelto tan común que solemos notarla solo cuando falta.",
@@ -307,7 +307,7 @@
   },
   "thrift-smiles-021": {
    "headline": "Dos bancos podían cumplir funciones distintas",
-   "insight": "Dos bancos pueden compartir una calle sin pelearse por los mismos clientes. Smiles dice que el Yorkshire Penny Bank tenía su propia tarea, que era enseñar a niños y niñas a ahorrar. La oficina de correos se ocupaba del ahorro en general. Uno formaba el hábito temprano, y el otro le daba un hogar para toda la vida.",
+   "insight": "Dos bancos pueden compartir una calle sin pelearse por los mismos clientes. Smiles dice que el Yorkshire Penny Bank tenía su propia tarea, que era enseñar a niños y niñas a ahorrar. La oficina de correos se ocupaba del ahorro en general. El primero formaba el hábito desde temprano, y la segunda le daba un hogar para toda la vida.",
    "takeaway": "Compara dos organizaciones de tu ciudad que trabajen en el mismo campo pero atiendan necesidades distintas.",
    "sourceQuote": "El Yorkshire Penny Bank no interfiere con la Caja Postal de Ahorros. Tiene una función especial: la de enseñar a los jóvenes de ambos sexos el hábito de ahorrar.",
    "sourceCitation": "El ahorro, Patrones y obreros (1875; impresión de 1892; Project Gutenberg #14418)",
@@ -326,13 +326,13 @@
    "takeaway": "Revisa si la descripción de un préstamo dice cómo se calcula el interés, no solo la tasa anunciada.",
    "sourceQuote": "Pero aunque se devuelven diez chelines por semana hasta saldar la deuda, se cobra un interés del cinco por ciento sobre la suma total hasta que se paga la última cuota.",
    "sourceCitation": "El ahorro, Los grandes deudores (1875; impresión de 1892; Project Gutenberg #14418)",
-   "deepDive": "Smiles desarrolla un ejemplo. Un hombre pide prestadas diez libras y devuelve diez chelines por semana, desde la primera semana. Al final debe apenas diez chelines, pero todavía le cobran como si debiera las diez libras enteras. En esa última semana, dice Smiles, la tasa real llega al cien por ciento. Los trabajadores tenían una expresión para este tipo de cosas: “comerse el ternero en el vientre de la vaca”.\n\nEl capítulo se titula “Los grandes deudores” y trata en su mayor parte de gente famosa que vivió por encima de sus posibilidades. El club de préstamos muestra el mismo problema en el otro extremo de la sociedad.\n\nSu aritmética es aproximada, y hoy los prestamistas normalmente deben informar los costos con un método estándar. Todavía existen préstamos que cobran interés sobre la suma original, a menudo llamados préstamos de tasa fija sobre el monto inicial. Suenan más baratos de lo que son, porque el deudor solo dispone de la suma completa al principio.",
+   "deepDive": "Smiles desarrolla un ejemplo. Un hombre pide prestadas diez libras y devuelve diez chelines por semana, desde la primera semana. Al final debe apenas diez chelines, pero todavía le cobran como si debiera las diez libras enteras. En esa última semana, dice Smiles, la tasa real llega al cien por ciento. Los trabajadores tenían una expresión para este tipo de cosas: “comerse el ternero en el vientre de la vaca”.\n\nEl capítulo se titula “Los grandes deudores” y trata en su mayor parte de gente famosa que vivió por encima de sus posibilidades. El club de préstamos muestra el mismo problema en el otro extremo de la sociedad.\n\nSu aritmética es aproximada, y hoy los prestamistas normalmente deben informar los costos con un método estándar. Todavía existen préstamos que cobran interés sobre la suma original, a menudo llamados préstamos de tasa plana. Suenan más baratos de lo que son, porque el deudor solo dispone de la suma completa al principio.",
    "bridgePrompt": "¿Por qué dos préstamos con la misma tasa anunciada podrían acumular intereses distintos?",
    "question": "¿Cómo se calculaba el interés en el ejemplo de Smiles?",
    "options": [
     "Sobre la suma original hasta que se pagaba la última cuota",
     "Sobre el saldo pendiente después de pagar cada cuota",
-    "Sobre el saldo promedio impago durante el plazo del préstamo"
+    "Sobre el saldo pendiente promedio durante el plazo del préstamo"
    ]
   },
   "thrift-smiles-023": {
@@ -352,7 +352,7 @@
   },
   "thrift-smiles-024": {
    "headline": "Smiles cuestiona el costo de construir bien",
-   "insight": "Una casa sana no tiene por qué costar mucho más que una insalubre. El terreno es del mismo tamaño, los ladrillos y la mezcla son más o menos iguales, y el aire fresco y la luz del día son gratis. La diferencia, dice Smiles, la hace un constructor que sabe lo que necesita un buen hogar y está dispuesto a darlo.",
+   "insight": "Una casa sana no tiene por qué costar mucho más que una insalubre. El terreno es del mismo tamaño, los ladrillos y la argamasa son más o menos iguales, y el aire fresco y la luz del día son gratis. La diferencia, dice Smiles, la hace un constructor que sabe lo que necesita un buen hogar y está dispuesto a ofrecerlo.",
    "takeaway": "Fíjate en la luz natural y la ventilación cuando visites un edificio en el que nunca hayas estado.",
    "sourceQuote": "Construir una vivienda sana cuesta poco más que construir una insalubre.",
    "sourceCitation": "El ahorro, Hogares sanos (1875; impresión de 1892; Project Gutenberg #14418)",
@@ -366,7 +366,7 @@
    ]
   },
   "thrift-smiles-025": {
-   "headline": "Las calles mejores no bastan sin hogares",
+   "headline": "Mejorar las calles no basta sin mejorar los hogares",
    "insight": "Un buen drenaje en la calle hace poco por una familia si la casa misma sigue siendo insalubre. Smiles apoya el pavimento, las alcantarillas y el agua limpia para las ciudades, pero cree que por sí solos se quedan cortos. La mejora tiene que continuar más allá de la puerta, hasta los cuartos donde la gente cocina, se lava y duerme.",
    "takeaway": "Identifica una comodidad de tu casa que dependa tanto de una red pública como de conexiones que funcionen dentro del edificio.",
    "sourceQuote": "La mera mejora de las ciudades, sin embargo —en lo que respecta a drenaje, alcantarillado, pavimentación, suministro de agua y abolición de las viviendas en sótanos—, logrará comparativamente poco, a menos que consigamos llevar la mejora más lejos: es decir, hasta los Hogares de la propia gente.",
