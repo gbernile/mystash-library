@@ -61,3 +61,8 @@ Use the established French forms consistently in titles, citations and body text
 | manufacturer (18th-century worker) | ouvrier de manufacture |
 | commodity / money (Marx formula) | marchandise / argent, M — A — M |
 | equivalent form (Marx) | forme-équivalent |
+| South — Ernest Shackleton | L’Odyssée de l’Endurance — Ernest Shackleton |
+| fathom (nautical) | brasse |
+| nautical mile | mille marin |
+| scrivener (Franklin) | rédacteur d’actes |
+| fuller (Aesop) | foulon |
