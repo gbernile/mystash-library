@@ -171,3 +171,5 @@ Use the established French forms consistently in titles, citations and body text
 | Astyages / Cambyses / Pheraulas / Cyaxares / Sacas | Astyage / Cambyse / Phéraulas / Cyaxare / Sace |
 | The Fairy-Land of Science — Arabella B. Buckley | The Fairy-Land of Science — Arabella B. Buckley (French title to verify) |
 | roches moutonnées / flower constancy / pollinia (Buckley) | roches moutonnées / constance florale / pollinies |
+| Psychology: Briefer Course — William James | Précis de psychologie — William James |
+| knowledge by acquaintance / social self (James) | connaissance directe / moi social |
