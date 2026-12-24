@@ -1,0 +1,384 @@
+{
+  "language": "fr",
+  "book": "space-time-gravitation",
+  "title": "Espace, temps et gravitation",
+  "author": "Arthur Stanley Eddington",
+  "reviewed": false,
+  "cards": {
+    "space-time-gravitation-001": {
+      "headline": "La course des rayons lumineux finit ex æquo",
+      "insight": "Michelson et Morley ont cherché à savoir si la lumière, en se déplaçant dans des directions différentes, mettrait plus ou moins de temps à parcourir ses trajets. La rotation de l’appareil a interverti les deux parcours, mais la différence attendue n’est toujours pas apparue.",
+      "takeaway": "Tourne ta règle en vérifiant un dessin ordinaire pour voir si son orientation modifie la mesure que tu obtiens.",
+      "sourceQuote": "Pour le vérifier, on a fait tourner l’ensemble de l’appareil d’un angle droit, de sorte que le parcours de haut en bas est devenu le parcours transversal, et inversement. Nos deux concurrents ont échangé leurs parcours, mais le résultat a encore été une arrivée ex æquo.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre I : La contraction de FitzGerald, p. 16 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 28)",
+      "deepDive": "Les physiciens Albert Michelson et Edward Morley ont étudié une conséquence attendue de l’hypothèse selon laquelle la lumière se propageait dans un milieu immobile appelé l’éther. Le mouvement du laboratoire par rapport à ce milieu supposé pouvait influer différemment sur deux trajets lumineux perpendiculaires. Si tel était le cas, l’appareil devait révéler la différence.\n\nEddington présente le résultat nul en le comparant à deux concurrents qui arrivent ensemble à destination. La rotation constituait une étape importante de la recherche, car elle intervertissait les trajets physiques associés à chaque orientation. On ne pouvait donc pas facilement écarter le résultat en supposant qu’une des directions initiales avait été favorable par hasard.\n\nCe résultat nul n’a pas suffi à établir toutes les caractéristiques de la théorie ultérieure d’Einstein, mais il a joué un rôle important dans l’étude du mouvement et de la propagation de la lumière. Dans cet exemple, le fait de changer délibérément l’orientation de l’appareil a rendu une prévision mathématique plus facile à vérifier par l’expérience.",
+      "bridgePrompt": "Pourquoi intervertir deux directions serait-il utile pour vérifier une différence prévue ?",
+      "question": "Que s’est-il passé quand on a fait tourner l’appareil expérimental d’un angle droit ?",
+      "options": [
+        "La différence attendue entre les deux parcours n’est toujours pas apparue",
+        "La différence attendue a changé de direction quand les parcours ont été intervertis",
+        "La différence attendue a doublé quand les deux directions ont été échangées"
+      ]
+    },
+    "space-time-gravitation-002": {
+      "headline": "Des matériaux différents se contracteraient-ils de la même façon ?",
+      "insight": "L’hypothèse historique de la contraction de FitzGerald devait expliquer le même résultat expérimental pour le bois, la pierre et le métal. Eddington souligne que la contraction proposée ne pouvait pas dépendre du matériau de l’appareil.",
+      "takeaway": "Compare les valeurs obtenues avec une règle en bois et une règle en métal en mesurant le même objet.",
+      "sourceQuote": "Le parcours est matérialisé par l’appareil rigide, et nous devons supposer que la longueur d’une partie quelconque de cet appareil change lorsqu’on l’oriente dans différentes directions par rapport au courant d’éther. On constate que la nature du matériau — métal, pierre ou bois — ne change rien à l’expérience. La contraction doit être la même pour toutes les formes de matière ; le retard attendu dépend seulement du rapport entre la vitesse du courant d’éther et la vitesse de la lumière, et la contraction qui le compense doit être tout aussi déterminée.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre I : La contraction de FitzGerald, p. 17 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 29)",
+      "deepDive": "L’explication d’Eddington part du problème suivant : pourquoi la différence attendue dans les mesures de l’interféromètre n’est-elle pas apparue ? Une réponse proposée à l’époque consistait à supposer que les dimensions physiques de l’appareil changeaient selon son orientation par rapport à l’éther supposé. Il ne suffisait pas d’imaginer que l’échelle de mesure pouvait se courber ou s’étirer.\n\nSi l’effet avait dépendu de l’élasticité ou de la composition particulière de l’appareil, le remplacement du matériau aurait pu donner un résultat différent. Eddington souligne que l’ampleur de la contraction nécessaire était fixée par la différence de temps de parcours de la lumière qu’elle devait justement expliquer. Dans la relativité restreinte moderne, la contraction des longueurs est une relation entre des mesures faites dans différents référentiels inertiels, et non une déformation matérielle causée par le passage à travers un éther privilégié.\n\nUne tige a sa longueur propre dans le référentiel inertiel où elle est au repos. Cette hypothèse historique est intéressante dans son contexte, car les conditions qu’elle devait remplir montrent pourquoi il ne suffisait pas d’attribuer à chaque substance une réaction différente qui arrange l’explication. L’explication devait rendre compte de matériaux différents.",
+      "bridgePrompt": "Pourquoi la même observation sur des matériaux différents compte-t-elle pour vérifier une explication ?",
+      "question": "Qu’exigeait l’explication historique faisant appel à la contraction ?",
+      "options": [
+        "Une contraction différente pour chaque matériau de l’appareil",
+        "La même contraction compensatrice pour tous les matériaux de l’appareil",
+        "Une contraction qui dépend de l’élasticité ordinaire du matériau"
+      ]
+    },
+    "space-time-gravitation-003": {
+      "headline": "Horloges : pourquoi les observateurs en mouvement divergent",
+      "insight": "En relativité restreinte, deux observateurs en mouvement uniforme l’un par rapport à l’autre mesurent chacun normalement une durée sur leur propre horloge et attribuent une durée plus longue au phénomène correspondant chez l’autre observateur. Eddington illustre la symétrie des deux mesures.",
+      "takeaway": "Indique l’horloge dont tu t’es servi à côté de tes heures de départ et d’arrivée si tu tiens un carnet de voyage.",
+      "sourceQuote": "Il juge donc que notre cigare a duré 60 minutes, soit deux fois plus longtemps que le sien. Son cigare a duré 30 minutes selon sa montre (car le même retard affecte à la fois la montre et le cigare) ; et c’était, à notre avis, deux fois plus longtemps que le nôtre, car sa montre avançait deux fois moins vite.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre I : La contraction de FitzGerald, p. 22 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 34)",
+      "deepDive": "Ce qui est surprenant dans la dilatation du temps n’est pas simplement que des horloges en mouvement relatif puissent se voir attribuer des rythmes différents. Pour deux observateurs idéaux en mouvement uniforme l’un par rapport à l’autre, la comparaison fonctionne dans les deux sens. Chacun peut considérer que l’horloge de l’autre avance plus lentement quand il effectue les mesures à l’aide de son propre système d’horloges synchronisées.\n\nEddington illustre le résultat par des phénomènes ordinaires de même durée dans leurs référentiels de repos respectifs. Le passage prend un exemple historique où des cigares servent à mesurer le temps, mais les exposés modernes utilisent plutôt des horloges idéales. Il n’y a aucune raison d’essayer toi-même l’ancien exemple des cigares. Il n’y a pas de contradiction, car les deux observateurs n’attribuent pas les mêmes instants aux événements éloignés.\n\nComparer des horloges lorsqu’elles se retrouvent effectivement plus tard nécessite d’examiner la totalité de leurs trajectoires dans l’espace-temps ; l’expérience est différente de celle des deux observateurs qui restent indéfiniment dans des référentiels inertiels. Dès qu’on distingue ce que chaque horloge indique des instants attribués dans un référentiel particulier, les deux descriptions s’accordent. Ce sont des prévisions compatibles, et non des comptes rendus contradictoires d’un temps universel absolu.",
+      "bridgePrompt": "Pourquoi faut-il savoir de quel observateur on utilise les horloges pour comparer des durées à distance ?",
+      "question": "Que se passe-t-il dans l’exemple d’Eddington de deux observateurs en mouvement relatif ?",
+      "options": [
+        "Chacun constate que le phénomène propre à l’autre observateur s’arrête entièrement",
+        "Les deux conviennent qu’une seule des montres avance plus lentement",
+        "Chacun attribue une durée plus longue au phénomène de l’autre observateur"
+      ]
+    },
+    "space-time-gravitation-004": {
+      "headline": "Un référentiel en rotation modifie les équations du mouvement",
+      "insight": "Les équations newtoniennes utilisées par un observateur sans accélération exigent des termes supplémentaires lorsqu’on utilise des coordonnées en rotation. Eddington donne l’exemple de la force centrifuge, un terme introduit pour tenir compte du référentiel en rotation.",
+      "takeaway": "Tourne un plan des rues imprimé et regarde comment un même itinéraire change de direction sur la page.",
+      "sourceQuote": "Les lois du mouvement sont formulées par rapport à un observateur non accéléré et ne s’appliquent pas à un référentiel tournant avec la Terre. Pourtant, les mathématiciens emploient souvent un référentiel en rotation. Il faut alors modifier quelque peu les lois, et cette modification s’opère en introduisant une force centrifuge, considérée non comme une force réelle telle que la gravitation, mais comme une fiction mathématique employée pour corriger le mauvais choix du référentiel.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre II : La relativité, p. 37 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 49)",
+      "deepDive": "On peut tracer un schéma d’objets en mouvement du point de vue de quelqu’un qui tourne avec une plate-forme en rotation, ou de quelqu’un qui l’observe depuis un laboratoire approximativement inertiel, c’est-à-dire sans accélération. Leurs descriptions des trajectoires différeront. Un objet en mouvement libre peut suivre une trajectoire simple par rapport au laboratoire, tout en paraissant décrire une courbe par rapport à la plate-forme.\n\nLes équations newtoniennes dans le référentiel en rotation peuvent inclure des forces d’inertie qui rendent compte de l’accélération de ses axes. Eddington voit dans la nécessité de modifier les équations un indice de la manière dont la mécanique classique distingue certaines catégories d’observateurs.\n\nLa relativité générale exprime les lois physiques sous une forme compatible avec des descriptions arbitraires utilisant des coordonnées qui varient de façon régulière, mais cela ne rend pas la rotation physiquement indiscernable du mouvement inertiel uniforme. La géométrie et les conditions physiques ont toujours leur importance. Dans les calculs pratiques, le référentiel en rotation est souvent commode précisément parce qu’il reste fixe par rapport aux objets dont on étudie les positions, même si ses équations du mouvement comprennent des termes supplémentaires.",
+      "bridgePrompt": "Pourquoi un point de vue utile peut-il nous obliger à changer les équations que nous utilisons ?",
+      "question": "D’après Eddington, qu’introduit-on en utilisant un référentiel en rotation ?",
+      "options": [
+        "Des termes supplémentaires, comme une force centrifuge",
+        "Une force gravitationnelle distincte en chaque point",
+        "De nouveaux termes qui maintiennent chaque objet immobile"
+      ]
+    },
+    "space-time-gravitation-005": {
+      "headline": "Un événement précise où et quand",
+      "insight": "Un événement dans l’espace-temps comprend un lieu particulier et un instant particulier. Eddington emploie aussi ce mot pour désigner le fait physique qui permet d’identifier ce lieu et cet instant, comme une lampe qui s’allume.",
+      "takeaway": "Note à la fois le lieu et l’heure à côté d’une note dans ton journal quotidien.",
+      "sourceQuote": "Un point dans cet espace-temps, c’est-à-dire un instant donné en un lieu donné, est appelé un « événement ». Un événement, dans son sens habituel, serait le fait physique qui se produit en un lieu et à un instant particuliers et permet de les identifier. Nous emploierons toutefois le mot dans les deux sens, car il est à peine possible de penser à un point de l’espace-temps sans imaginer quelque fait qui permette de l’identifier.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre III : Le monde à quatre dimensions, p. 41 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 53)",
+      "deepDive": "Deux lampes qui s’allument à des instants différents dans la même pièce peuvent être proches dans l’espace tout en représentant des événements distincts. De même, deux lampes qui s’allument en des lieux différents au même instant selon un système d’horloges donné représentent des événements différents d’une autre manière. En physique relativiste, les coordonnées de lieu et de temps identifient ensemble un événement dans un système de coordonnées.\n\nL’histoire d’un objet physique peut alors être représentée par une série d’événements plutôt que par une forme spatiale considérée indépendamment du temps. Eddington remarque qu’on pense souvent à ces points à travers les faits physiques qui permettent de les identifier, comme l’émission d’une impulsion lumineuse ou une horloge qui affiche une valeur donnée.\n\nLes coordonnées numériques particulières attribuées à un événement dépendent du système de coordonnées choisi. L’événement, cependant, ne doit pas être confondu avec ces chiffres : un autre observateur peut attribuer des coordonnées différentes au même fait. Cette distinction est au cœur de la manière géométrique dont la relativité décrit le monde.",
+      "bridgePrompt": "Pourquoi faut-il connaître le lieu et l’heure pour identifier un événement ?",
+      "question": "Qu’entend Eddington par un événement dans l’espace-temps ?",
+      "options": [
+        "Un lieu particulier sans que l’instant soit précisé",
+        "Un lieu et un instant particuliers dans l’espace-temps",
+        "Le trajet complet d’un objet à travers l’espace"
+      ]
+    },
+    "space-time-gravitation-006": {
+      "headline": "Les observateurs s’accordent sur l’intervalle entre les événements",
+      "insight": "Des observateurs en mouvement les uns par rapport aux autres peuvent mesurer des écarts de temps et de distance différents entre des événements. Eddington explique que l’intervalle d’espace-temps calculé à partir de ces écarts ne dépend pas de l’observateur particulier.",
+      "takeaway": "Décris le même objet sur une étagère d’abord depuis ta gauche, puis du point de vue de quelqu’un d’autre.",
+      "sourceQuote": "Nous pouvons considérer l’intervalle comme une propriété intrinsèque de la nature extérieure — une relation absolue entre les deux événements, qui ne suppose aucun observateur particulier. La manière de le mesurer concrètement nous est suggérée par analogie avec la distance entre deux points de l’espace.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre III : Le monde à quatre dimensions, p. 42 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 54)",
+      "deepDive": "On trace généralement un diagramme d’espace-temps à partir des coordonnées d’un observateur inertiel donné, en plaçant le temps sur un axe et une coordonnée spatiale sur un autre. Un autre observateur inertiel peut décrire la même paire d’événements à l’aide de coordonnées différentes. La théorie précise comment les deux descriptions sont reliées, et le carré de l’intervalle, calculé à partir des séparations temporelle et spatiale, ne change pas lors de cette transformation.\n\nCela ne signifie pas que les séparations spatiales et temporelles soient elles-mêmes invariantes. Contrairement à la somme des carrés qui fournit la distance ordinaire en géométrie euclidienne, le calcul dans l’espace-temps fait intervenir une différence de carrés lorsqu’on a choisi des unités appropriées. Différentes conventions peuvent utiliser le signe global opposé sans modifier la distinction physique.\n\nEddington présente l’intervalle dans le cadre de la recherche de caractéristiques du monde physique qui ne dépendent pas du mouvement d’un observateur particulier. Pour les lecteurs, il constitue une illustration mathématiquement précise de ce qui reste commun, même quand les observateurs ne s’accordent pas sur les durées et les distances prises séparément.",
+      "bridgePrompt": "Qu’est-ce qui reste identique lorsque des observateurs différents attribuent des coordonnées spatiales et temporelles différentes ?",
+      "question": "Quelle relation Eddington décrit-il comme indépendante de l’observateur particulier ?",
+      "options": [
+        "La distance spatiale attribuée aux événements, prise isolément",
+        "La coordonnée temporelle attribuée aux événements, prise isolément",
+        "L’intervalle d’espace-temps entre deux événements particuliers"
+      ]
+    },
+    "space-time-gravitation-007": {
+      "headline": "La cause et l’effet gardent leur ordre",
+      "insight": "Si un événement envoie une information qui atteint un observateur avant qu’un deuxième événement ne lui arrive, leur ordre est objectif. Eddington souligne que des observateurs inertiels différents s’accordent sur l’ordre des événements susceptibles d’être liés par une relation de causalité.",
+      "takeaway": "Distingue l’heure d’envoi de l’heure de réception lorsque tu notes la transmission d’un message.",
+      "sourceQuote": "Disposer d’une preuve effective de la survenue d’un événement avant de vivre le second prouve clairement leur ordre absolu dans la nature ; cela devrait convaincre non seulement l’observateur concerné, mais tout autre observateur avec lequel il peut communiquer.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre III : Le monde à quatre dimensions, p. 45 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 57)",
+      "deepDive": "À première vue, le désaccord entre observateurs en mouvement sur le temps pourrait laisser croire que deux observateurs peuvent ne pas être d’accord sur le fait qu’un signal particulier a été envoyé avant d’être reçu. La relativité ne permet pas cette inversion. Si un signal se propage d’un événement à l’autre à la vitesse de la lumière ou à une vitesse inférieure, les deux événements appartiennent à l’ordre causal que préservent les transformations autorisées entre observateurs inertiels.\n\nEddington illustre ce résultat par la transmission d’une information à un observateur qui fait ensuite l’expérience d’un autre événement. L’exemple montre que, même si déterminer quels événements éloignés se produisent au même instant relève d’une convention, certains faits relatifs à l’ordre des événements restent les mêmes pour tout le monde.\n\nDeux événements trop éloignés dans l’espace pour qu’un signal lumineux puisse aller de l’un à l’autre dans le temps disponible n’ont pas le même type d’ordre invariant. Cette distinction permet de comprendre la portée de la théorie : la relativité du temps est compatible avec une description cohérente de l’influence causale et n’implique pas que des conséquences pourraient être observées avant les causes qui leur sont liées.",
+      "bridgePrompt": "Qu’est-ce qui préserve l’ordre des événements capables d’agir les uns sur les autres ?",
+      "question": "Qu’est-ce qu’Eddington considère comme une preuve de l’ordre absolu de deux événements ?",
+      "options": [
+        "Recevoir la preuve d’un événement avant de faire l’expérience du second",
+        "Attribuer des coordonnées aux deux événements depuis un point éloigné",
+        "Voir les deux événements ensemble depuis un référentiel immobile"
+      ]
+    },
+    "space-time-gravitation-008": {
+      "headline": "Des observateurs mobiles peuvent diverger sur la simultanéité",
+      "insight": "La relativité restreinte ne donne pas un moment présent unique, indépendant de l’observateur, pour des événements survenant en des lieux différents. Eddington représente des systèmes d’horloges synchronisées différents qui associent le même événement local à des événements éloignés différents.",
+      "takeaway": "Note le fuseau horaire utilisé quand tu compares les heures de deux rendez-vous en des lieux éloignés.",
+      "sourceQuote": "Bien qu’il existe un passé et un avenir absolus, il existe entre eux une vaste zone neutre ; et la simultanéité des événements en des lieux différents n’a pas de signification absolue. Pour l’observateur que nous avons choisi, tous les événements le long d’OX sont simultanés entre eux ; pour un autre observateur, la ligne des événements simultanés à O se situerait dans une direction différente. La négation de la simultanéité absolue est un complément naturel de la négation du mouvement absolu.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre III : Le monde à quatre dimensions, p. 46 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 58)",
+      "deepDive": "Une horloge fournit une indication locale, mais décider qu’une autre horloge distante indique la même heure au même instant nécessite un moyen de synchroniser les horloges à travers l’espace. En relativité restreinte, des observateurs situés dans des référentiels inertiels différents disposent de systèmes différents d’horloges synchronisées. Eddington représente géométriquement leurs attributions sous forme de lignes d’événements simultanés à un événement choisi.\n\nCes lignes suivent des directions différentes pour des observateurs en mouvement les uns par rapport aux autres. Le résultat ne tient pas simplement au retard avec lequel on voit une horloge éloignée, retard que l’on peut corriger en utilisant le temps nécessaire au trajet d’un signal. Même après avoir effectué les corrections appropriées dans chaque référentiel, les événements que les observateurs considèrent comme simultanés diffèrent.\n\nLa théorie maintient néanmoins l’ordre invariant des événements capables d’agir les uns sur les autres. Cette distinction aide à comprendre le sens restreint d’un moment présent englobant des lieux éloignés. Un fait local peut être daté et vécu directement ; les événements lointains et sans lien causal que l’on considère comme simultanés dépendent du référentiel inertiel choisi.",
+      "bridgePrompt": "Pourquoi des observateurs en mouvement associent-ils des événements lointains différents au même instant ?",
+      "question": "Que dit Eddington de la simultanéité en des lieux différents ?",
+      "options": [
+        "Elle signifie la même chose pour tout observateur en mouvement",
+        "Elle dépend des instants attribués par l’observateur",
+        "Elle signifie qu’on voit plusieurs signaux lumineux à la fois"
+      ]
+    },
+    "space-time-gravitation-009": {
+      "headline": "Tu peux te sentir en apesanteur malgré la gravité",
+      "insight": "La sensation de ton poids vient d’un appui, comme la chaise ou le sol qui t’empêche de tomber librement. Eddington établit cette distinction, qui explique aussi pourquoi un astronaute peut se sentir en apesanteur tout en restant dans le champ gravitationnel terrestre.",
+      "takeaway": "Remarque la façon dont ta chaise te soutient lorsque tu restes assis sans bouger.",
+      "sourceQuote": "On remarquera que la sensation de poids ne se fait pas sentir lorsque nous sommes libres de suivre l’effet de la force de gravitation ; elle ne se fait sentir que lorsque quelque chose intervient pour nous empêcher de tomber. C’est principalement le sol ou la chaise qui produit la sensation de poids en arrêtant la chute.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre IV : Les champs de force, p. 59 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 71)",
+      "deepDive": "Un astronaute en orbite autour de la Terre ne ressent pas ordinairement la pression qu’il éprouverait debout sur un plancher, bien que la gravitation terrestre joue un rôle important dans la détermination de son orbite. L’astronaute et le vaisseau spatial qui l’entoure suivent plutôt des trajectoires presque identiques en chute libre. Une balance à ressort nécessitant une charge appuyée sur son support mesurerait un poids apparent faible ou nul lors d’une chute libre idéale.\n\nCompare cela avec la sensation familière d’être debout ou assis dont parle Eddington : le contact avec un appui empêche un corps de suivre son mouvement naturel en chute libre. Cela ne signifie pas qu’aucun effet gravitationnel n’existe autour de l’astronaute. Différentes parties d’un objet étendu peuvent subir des effets de marée résultant de la variation de l’influence gravitationnelle dans l’espace.\n\nLa distinction importante porte sur la force locale exercée par la surface d’appui. Dans la vie quotidienne, il est facile de croire qu’une balance mesure simplement la gravité elle-même. L’exemple de la chute libre montre pourquoi les conditions d’appui et de mouvement comptent aussi dans l’interprétation d’une telle mesure.",
+      "bridgePrompt": "Comment un astronaute peut-il se sentir en apesanteur alors que la gravité terrestre agit toujours ?",
+      "question": "Qu’est-ce qui produit la sensation familière de poids dans cet exemple ?",
+      "options": [
+        "L’absence de tout appui susceptible de soutenir le corps",
+        "La distance entre le corps et les sources de gravité",
+        "L’appui qui empêche un corps de tomber librement"
+      ]
+    },
+    "space-time-gravitation-010": {
+      "headline": "Pourquoi l’ascenseur semble t’alourdir en démarrant vers le haut",
+      "insight": "Un ascenseur qui accélère vers le haut exerce une poussée plus forte sur une personne qu’un ascenseur qui monte à vitesse constante. Eddington souligne que l’accélération modifie à la fois le poids ressenti et la force d’appui mesurable.",
+      "takeaway": "Remarque quand la sensation de variation du poids commence et finit au cours d’un trajet ordinaire en ascenseur.",
+      "sourceQuote": "La sensation disparaît dès que le mouvement devient uniforme ; elle est uniquement liée au changement de mouvement de l’ascenseur, c’est-à-dire à l’accélération. L’augmentation de poids n’est pas seulement une question de sensation ; elle se manifeste dans toutes les expériences physiques que l’on peut réaliser.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre IV : Les champs de force, p. 58 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 70)",
+      "deepDive": "Une balance mesure la force exercée sur son mécanisme de détection, qui peut changer lorsque la plate-forme qui la supporte accélère. Si un ascenseur accélère vers le haut, son plancher doit exercer une force d’appui supplémentaire sur une personne qui s’y trouve, et une balance posée sur ce plancher indique un poids apparent plus grand. Lorsque l’ascenseur monte à vitesse constante, la force d’appui supplémentaire n’est plus nécessaire.\n\nEddington utilise ce contraste pour examiner les effets physiques de l’accélération, en soulignant que l’expérience ne se limite pas à une sensation subjective. Le comportement des instruments mécaniques change également. Dans un laboratoire suffisamment petit, un référentiel uniformément accéléré ressemble à un laboratoire soumis à un champ gravitationnel uniforme supplémentaire.\n\nSur une grande étendue, les différences d’effets gravitationnels d’un endroit à l’autre peuvent permettre de distinguer les deux situations. L’ascenseur est utile comme expérience de pensée assez familière, car il montre quelles caractéristiques du mouvement importent pour les mesures mécaniques locales : l’accélération modifie les forces en jeu, alors que le mouvement uniforme ne le fait pas.",
+      "bridgePrompt": "Pourquoi l’accélération provoque-t-elle une sensation différente d’un déplacement à vitesse constante ?",
+      "question": "Quand la sensation d’un poids accru dans l’ascenseur disparaît-elle ?",
+      "options": [
+        "Quand le mouvement ascendant redevient uniforme",
+        "Quand l’ascenseur atteint sa vitesse absolue maximale",
+        "Quand l’ascenseur revient à son étage de départ"
+      ]
+    },
+    "space-time-gravitation-011": {
+      "headline": "Une horloge mesure le temps sur sa trajectoire",
+      "insight": "Une horloge mesure le temps écoulé le long de sa propre trajectoire dans l’espace-temps. Eddington appelle cela le temps propre et le distingue du temps qu’un observateur indépendant attribue aux événements situés le long de cette trajectoire.",
+      "takeaway": "Utilise la même horloge pour noter le début et la fin de ta prochaine promenade.",
+      "sourceQuote": "C’est le temps que perçoit un observateur ou que mesure une horloge, l’un ou l’autre embarqué sur la particule. C’est ce qu’on appelle le temps propre ; et, bien entendu, il ne concordera généralement pas avec le décompte du temps de l’observateur indépendant censé regarder tout ce qui se passe.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre IV : Les champs de force, p. 64 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 76)",
+      "deepDive": "Une horloge qui se déplace avec un objet fournit une série d’indications tout au long de la trajectoire propre à cet objet. La différence entre deux de ces indications donne le temps propre écoulé de l’objet entre les événements correspondants. En relativité restreinte, le temps propre dépend de la trajectoire dans l’espace-temps qui relie les événements. En relativité générale, la géométrie de l’espace-temps intervient en outre dans le calcul.\n\nEddington introduit ce terme par le contraste entre une horloge qui se déplace avec une particule et un observateur indépendant qui utilise un autre système de coordonnées. Les deux observateurs peuvent décrire l’histoire de la même horloge mobile, mais la coordonnée temporelle qu’ils utilisent ne correspond pas nécessairement à son temps propre.\n\nUne caractéristique particulièrement utile du temps propre est qu’il désigne un processus physique particulier : une horloge qui se déplace le long d’une trajectoire donnée et compte ses battements. Il n’est pas nécessaire d’identifier une coordonnée temporelle absolue à distance avant d’examiner les indications de cette horloge. Cela aide à relier le traitement mathématique de l’espace-temps à l’acte ordinaire de chronométrer un trajet avec une horloge.",
+      "bridgePrompt": "Comment une horloge mesure-t-elle la durée sur sa propre trajectoire dans l’espace-temps ?",
+      "question": "Qu’est-ce qu’Eddington appelle le temps propre ?",
+      "options": [
+        "Le temps écoulé toujours attribué par un observateur indépendant",
+        "Le temps écoulé mesuré par une horloge qui accompagne la particule",
+        "La même indication d’un temps absolu partout dans l’espace"
+      ]
+    },
+    "space-time-gravitation-012": {
+      "headline": "La chute libre révèle la géométrie de l’espace-temps",
+      "insight": "Les objets idéaux en chute libre suivent des géodésiques, et leurs trajectoires peuvent aider à révéler la géométrie de l’espace-temps. Eddington considère ces trajets naturels comme des indices des propriétés géométriques fondamentales du monde.",
+      "takeaway": "Observe l’orbite d’un satellite sur un schéma fiable et remarque comment sa trajectoire suit son environnement.",
+      "sourceQuote": "De telles trajectoires sont appelées des géodésiques. On peut retracer les géodésiques dans la pratique, car ce sont les trajectoires des particules qui ne sont pas perturbées par des chocs matériels. En retraçant concrètement ces géodésiques, nous disposons du meilleur moyen d’étudier le caractère de la géométrie naturelle du monde.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre IV : Les champs de force, p. 68 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 80)",
+      "deepDive": "La description géométrique de la gravitation change le rôle de la trajectoire d’un objet d’essai en chute libre. Dans une description classique, on peut expliquer qu’un objet ne se déplace pas en ligne droite à vitesse constante en introduisant une force gravitationnelle attractive. La relativité générale décrit le mouvement libre idéal correspondant au moyen des géodésiques de la géométrie de l’espace-temps.\n\nLes mesures locales effectuées le long d’une trajectoire en chute libre peuvent s’accorder avec celles d’un observateur inertiel, tandis que la relation entre les trajectoires voisines peut refléter la courbure de l’espace-temps. Eddington présente les trajectoires des particules comme un moyen pratique de connaître cette géométrie. L’approximation exige d’exclure les interactions non gravitationnelles comme les poussées exercées par des objets matériels.\n\nElle distingue également une particule d’essai d’un corps massif dont il faut inclure les propres effets gravitationnels dans la description. Les observations de trajectoires appropriées peuvent ainsi aider à déterminer les propriétés géométriques, plutôt que de fournir simplement des exemples d’une géométrie déjà connue. Le mouvement et la géométrie sont reliés par une théorie vérifiable.",
+      "bridgePrompt": "Comment les trajectoires d’objets en chute libre peuvent-elles nous aider à comprendre l’espace-temps ?",
+      "question": "Quelles trajectoires Eddington estime-t-il utiles pour étudier la géométrie du monde ?",
+      "options": [
+        "Des trajectoires déterminées uniquement par le contact et le frottement",
+        "Des courbes tracées le long des parois d’un récipient rigide",
+        "Les géodésiques tracées par des particules exemptes de chocs matériels"
+      ]
+    },
+    "space-time-gravitation-013": {
+      "headline": "Une surface d’apparence courbe peut tromper",
+      "insight": "On distingue différentes géométries à deux dimensions par les mesures effectuées à l’intérieur de celles-ci. Eddington avertit qu’imaginer de tels espaces sous forme de surfaces dans l’espace ordinaire à trois dimensions peut être utile à certains égards et trompeur à d’autres.",
+      "takeaway": "Enroule sans serrer du papier quadrillé pour former un tube et remarque si les carrés tracés changent de taille sur le papier.",
+      "sourceQuote": "Nous voyons ainsi qu’il existe différentes sortes d’espaces à deux dimensions, que révèlent des propriétés métriques différentes. On se les représente naturellement comme des surfaces différentes dans l’espace euclidien à trois dimensions. Cette image est utile à certains égards, mais peut-être trompeuse à d’autres.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre V : Les sortes d’espaces, p. 73 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 85)",
+      "deepDive": "On peut enrouler une feuille plate de papier quadrillé en cylindre sans modifier sensiblement les longueurs des lignes du quadrillage ni les angles que forment les lignes voisines lorsqu’elles se croisent. L’apparence du papier dans l’espace alentour change considérablement, pourtant les mesures locales limitées au papier peuvent rester les mêmes.\n\nEn général, on ne peut pas appliquer une feuille sur une sphère de manière régulière sans l’étirer, la comprimer ou la couper. Eddington utilise des exemples de ce genre pour distinguer les géométries par leurs propriétés mesurables propres, plutôt que par les formes visibles de l’extérieur. C’est une préparation utile pour comprendre la relativité, où une image de l’espace-temps qui se courbe dans une autre dimension ne constitue pas la définition de sa courbure.\n\nLes mathématiques peuvent décrire ces relations internes sans imaginer au préalable un espace plus grand autour de l’espace-temps. Lorsqu’on utilise une surface courbe comme illustration, cette distinction évite également des interprétations trompeuses : courber une feuille mince modifie certaines caractéristiques de la configuration spatiale plus vaste tout en préservant potentiellement toutes ses distances intrinsèques locales.",
+      "bridgePrompt": "Comment distinguer la géométrie propre d’une surface de son aspect vu de l’extérieur ?",
+      "question": "Comment Eddington distingue-t-il les différentes sortes d’espaces à deux dimensions ?",
+      "options": [
+        "Par leurs propriétés géométriques mesurables qui diffèrent",
+        "Par les matériaux distincts qui les constituent",
+        "Par leur apparence dans l’espace à trois dimensions"
+      ]
+    },
+    "space-time-gravitation-014": {
+      "headline": "L’accélération n’annule pas tous les effets gravitationnels",
+      "insight": "La chute libre peut supprimer le champ gravitationnel ressenti localement, mais l’accélération ne peut pas effacer tous les effets gravitationnels à travers l’espace. Eddington distingue cette force locale des modifications objectives de l’espace-temps causées par la matière.",
+      "takeaway": "Trouve un schéma des marées et remarque comment l’attraction de la Lune varie d’une partie de la Terre à l’autre.",
+      "sourceQuote": "Ainsi, bien qu’un champ de forces gravitationnelles ne soit pas une chose absolue et qu’on puisse l’imiter ou l’annuler en un point quelconque par une accélération de l’observateur ou un changement de son système de quadrillage, la présence d’une particule pesante modifie néanmoins le monde autour d’elle d’une façon absolue qui ne peut être imitée artificiellement. La force gravitationnelle est relative ; mais il existe ce caractère plus complexe de l’influence gravitationnelle qui est absolu.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre V : Les sortes d’espaces, p. 77 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 89)",
+      "deepDive": "En un lieu particulier, un observateur en chute libre peut décrire un mouvement voisin à l’aide d’un référentiel approximativement inertiel. Cependant, les effets gravitationnels qui s’étendent à une région de l’espace-temps impliquent davantage que l’accélération apparente en un point unique. Deux objets voisins en chute libre peuvent se rapprocher ou s’éloigner parce que leurs géodésiques diffèrent.\n\nCes effets de marée dépendent de la courbure de l’espace-temps et continuent de jouer un rôle même si les observateurs eux-mêmes ne ressentent aucune force d’appui. Eddington insiste sur cette distinction en expliquant pourquoi l’équivalence d’un champ gravitationnel local et des effets de l’accélération ne peut pas effacer toutes les différences physiques associées à une masse. La nature locale de l’argument est importante.\n\nLes conditions dans l’ensemble d’un laboratoire ne sont pas nécessairement identiques à celles mesurées en un événement unique. En comparant les mouvements d’objets d’essai voisins, les chercheurs peuvent étudier des caractéristiques que ne relève pas l’accéléromètre individuel d’un observateur en chute libre. C’est une des manières dont la géométrie de l’espace-temps acquiert un lien concret avec les observations dans la théorie.",
+      "bridgePrompt": "Pourquoi la chute libre peut-elle supprimer une force d’appui locale sans supprimer la courbure de l’espace-temps ?",
+      "question": "Quelle influence gravitationnelle Eddington dit-il impossible à effacer par l’accélération ?",
+      "options": [
+        "La force apparente locale mesurée par un observateur debout",
+        "La modification du monde environnant due à une particule massive",
+        "L’accélération gravitationnelle attribuée à un corps dans un quadrillage particulier"
+      ]
+    },
+    "space-time-gravitation-015": {
+      "headline": "L’espace vide n’a pas forcément une géométrie plane",
+      "insight": "Une région vide n’a pas nécessairement une géométrie plane. Eddington dit que la loi de la gravitation restreint les sortes d’espaces-temps qui peuvent exister, même là où il n’y a pas de matière.",
+      "takeaway": "Observe une carte d’une étendue de campagne vide et remarque que l’absence de bâtiments n’implique pas que le terrain soit plat.",
+      "sourceQuote": "La réponse est que seules certaines sortes d’espaces-temps peuvent exister dans une région vide de la nature. La loi qui détermine quels types d’espace-temps peuvent exister est la loi de la gravitation.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre V : Les sortes d’espaces, p. 77 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 89)",
+      "deepDive": "L’espace extérieur à une étoile offre un modèle idéal utile pour réfléchir à cette question. Même dans un modèle dépourvu de matière juste à l’extérieur de l’étoile, un objet d’essai en chute libre qui traverse cette région peut suivre une trajectoire différente de celle qu’il suivrait dans un espace-temps plat.\n\nLe champ gravitationnel, en relativité générale, est décrit au moyen d’une métrique et de la courbure de l’espace-temps qui lui est associée. Dans les équations du vide les plus simples, certaines combinaisons de composantes de la courbure s’annulent alors que la courbure complète ne s’annule pas nécessairement. Cette distinction permet une description théorique de la géométrie qui entoure un corps massif sans exiger la présence de matière en chaque lieu que traverse l’objet d’essai.\n\nEddington présente la loi de la gravitation comme restreignant les géométries possibles des régions vides. Son exposé aide les lecteurs à reconnaître que le vide n’est pas synonyme de géométrie plane. Les informations sur la manière dont une région s’insère dans un espace-temps plus vaste, notamment les conditions aux limites et la répartition de la matière environnante, peuvent servir à déterminer sa géométrie.",
+      "bridgePrompt": "Pourquoi un espace par ailleurs vide peut-il avoir une géométrie courbe ?",
+      "question": "Qu’est-ce qui régit les sortes d’espaces-temps qui peuvent exister dans une région vide ?",
+      "options": [
+        "La présence locale de particules matérielles en chaque point",
+        "Le choix de permettre toutes les géométries possibles au même titre",
+        "La loi de la gravitation qui restreint sa géométrie possible"
+      ]
+    },
+    "space-time-gravitation-016": {
+      "headline": "La vitesse locale de la lumière reste constante",
+      "insight": "Une vitesse calculée à partir de coordonnées à l’échelle du système solaire n’est pas identique à une vitesse mesurée localement. Eddington explique qu’au voisinage du Soleil, la vitesse de la lumière mesurée localement est la même que celle obtenue lors d’une expérience terrestre.",
+      "takeaway": "Compare la distance mesurée sur un plan des rues à la distance réelle que tu parcours à pied sur un itinéraire indiqué.",
+      "sourceQuote": "Cela ne signifie pas qu’un observateur déterminant expérimentalement la vitesse de la lumière en un point proche du Soleil constaterait la diminution ; s’il effectuait l’expérience de Fizeau, son résultat en kilomètres par seconde serait exactement le même que celui d’un observateur terrestre. Il est ici question de la vitesse en coordonnées, décrite en fonction des quantités r, θ, t, introduites par l’observateur qui considère l’ensemble du système solaire en même temps.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VI : La nouvelle loi de la gravitation et l’ancienne, p. 98 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 110)",
+      "deepDive": "Un système de coordonnées couvrant une vaste région d’espace-temps courbe attribue des nombres à des lieux et à des instants. Ces nombres ne reproduisent pas nécessairement toutes les distances locales et toutes les indications des horloges. Une vitesse en coordonnées calculée pour la lumière peut donc dépendre de la position ou du système de coordonnées particulier que l’on a choisi.\n\nEddington aborde un exemple au voisinage du Soleil et distingue explicitement la vitesse en coordonnées du résultat d’une expérience réalisée localement. Localement, un observateur inertiel mesure la vitesse habituelle de la lumière dans le vide. La distinction évite d’interpréter un résultat mathématique relatif aux vitesses exprimées en coordonnées comme une affirmation portant sur une constante physique locale différente.\n\nQuand un observateur décrit le trajet d’un signal lumineux à travers une vaste région, la géométrie importe pour son temps de parcours tel qu’il est exprimé dans les coordonnées en jeu. Une description de la mesure locale réelle et un calcul faisant intervenir les coordonnées globales peuvent tous deux être valides, à condition de ne pas confondre les quantités qu’ils font intervenir.",
+      "bridgePrompt": "Comment une vitesse en coordonnées peut-elle varier alors qu’une vitesse mesurée localement reste constante ?",
+      "question": "Selon Eddington, quel résultat obtiendrait un observateur qui mesure la vitesse de la lumière localement au voisinage du Soleil ?",
+      "options": [
+        "La même vitesse mesurée de la lumière qu’un observateur terrestre",
+        "Une vitesse de la lumière dans le vide inférieure à celle mesurée sur Terre",
+        "Une vitesse locale de la lumière variable selon sa direction"
+      ]
+    },
+    "space-time-gravitation-017": {
+      "headline": "La lumière piégée augmente la masse d’un système",
+      "insight": "Le rayonnement à l’intérieur d’un système fermé s’ajoute à l’inertie totale de ce système, explique Eddington. L’énergie contenue contribue à sa masse, bien qu’un photon seul ait une masse au repos nulle.",
+      "takeaway": "Renseigne-toi sur la manière dont une batterie rechargeable stocke de l’énergie alors que son boîtier paraît inchangé.",
+      "sourceQuote": "Imaginez un corps creux, dont l’intérieur est traversé par de la chaleur rayonnante ou par des ondes lumineuses ; la masse du corps sera la somme des masses du matériau et de l’énergie rayonnante contenue dans la cavité ; il faudra une force plus grande pour le déplacer à cause des ondes lumineuses qu’il renferme. Pesons-le maintenant avec une balance à plateaux ou une balance à ressort. Pèsera-t-il également plus lourd à cause du rayonnement contenu, ou son poids sera-t-il celui du matériau solide seul ?",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VII : Peser la lumière, p. 102 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 114)",
+      "deepDive": "Un récipient fermé et idéalisé peut servir de modèle utile, car son contenu peut comprendre davantage que des particules matérielles au repos. Le rayonnement électromagnétique réfléchi à plusieurs reprises sur ses parois possède de l’énergie et une quantité de mouvement. Si l’énergie totale du récipient fermé augmente dans son référentiel de repos, sa masse augmente selon la relation entre masse et énergie.\n\nEddington décrit cet aspect du rayonnement en imaginant qu’une force doit déplacer le corps tout entier, y compris la contribution du rayonnement qu’il contient. Il faut distinguer le système d’un photon isolé. Les photons ont une masse invariante nulle ; la masse invariante totale d’un ensemble dépend de l’énergie et de la quantité de mouvement combinées du système.\n\nCette distinction aide à expliquer comment le rayonnement contribue aux effets mécaniques et gravitationnels. Elle ne donne pas aux photons individuels la même masse au repos que les objets matériels. L’exemple est particulièrement utile si l’on a l’habitude de considérer la matière comme la seule contribution à la masse d’un corps, car il montre pourquoi d’autres formes d’énergie comptent également dans le calcul.",
+      "bridgePrompt": "Pourquoi l’énergie contenue dans un système fermé contribue-t-elle à la masse de ce système ?",
+      "question": "Qu’est-ce qui contribue à l’inertie du corps hypothétique décrit par Eddington ?",
+      "options": [
+        "Le récipient seul, sans l’énergie rayonnante qu’il contient",
+        "Le récipient matériel ainsi que le rayonnement qu’il contient",
+        "L’énergie rayonnante seule, indépendamment de son récipient"
+      ]
+    },
+    "space-time-gravitation-018": {
+      "headline": "Deux sites pour l’éclipse limitaient le risque météorologique",
+      "insight": "Les conditions météorologiques peuvent rendre une observation astronomique rare impossible sur un site. Eddington explique que deux expéditions ont été envoyées en des lieux différents lors de l’éclipse de 1919 pour qu’un contretemps local ne fasse pas échouer l’ensemble des observations.",
+      "takeaway": "Prévois une solution de repli abritée et proche pour une visite en plein air qui pourrait être compromise par le mauvais temps.",
+      "sourceQuote": "Deux expéditions furent envoyées en des lieux différents sur la ligne de totalité afin de minimiser le risque d’échec dû au mauvais temps.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VII : Peser la lumière, p. 104 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 116)",
+      "deepDive": "L’éclipse totale de Soleil de 1919 offrait l’occasion d’examiner les positions apparentes d’étoiles dont la lumière passait à proximité du Soleil. L’éclipse permettait de telles mesures, car le Soleil brillant nous empêche normalement de voir les étoiles voisines. Seuls les sites où l’éclipse était totale pouvaient fournir ces observations.\n\nLes conditions météorologiques locales pouvaient déterminer si une photographie était exploitable. Eddington rapporte que des expéditions ont été envoyées sur deux sites distincts, Sobral au Brésil et Príncipe dans le golfe de Guinée, afin que le mauvais temps sur l’un des sites n’empêche pas nécessairement toutes les observations.\n\nLe dispositif expérimental offrait également la possibilité de comparer des observations effectuées dans des conditions différentes. Les expéditions employaient un matériel astronomique spécial. Ce récit historique n’est pas une invitation à regarder directement le Soleil. Multiplier les sites ne garantissait pas en soi l’exactitude des résultats ; il fallait encore évaluer chaque instrument et chaque mesure. Une expérience scientifique demande de prêter attention non seulement à la prévision, mais aussi à la possibilité pratique de la vérifier.",
+      "bridgePrompt": "Comment le recours à plusieurs sites peut-il protéger une observation contre les conditions météorologiques locales ?",
+      "question": "Pourquoi les deux expéditions d’observation de l’éclipse ont-elles été envoyées en des lieux différents ?",
+      "options": [
+        "Pour s’assurer qu’elles observeraient l’éclipse à des dates différentes",
+        "Pour obtenir les mesures avec le même instrument physique",
+        "Pour réduire le risque de perdre des observations à cause du mauvais temps"
+      ]
+    },
+    "space-time-gravitation-019": {
+      "headline": "Les comètes ont éclairé la déviation des rayons stellaires",
+      "insight": "Eddington examine si une atmosphère dense autour du Soleil pourrait dévier la lumière des étoiles par réfraction. Il utilise le comportement des comètes traversant cette région pour vérifier un autre effet qu’un milieu aussi dense produirait.",
+      "takeaway": "Cherche un autre indice dont une explication proposée devrait rendre compte lorsque quelque chose se comporte de façon inattendue chez toi.",
+      "sourceQuote": "On connaît plusieurs comètes qui se sont approchées du Soleil à des distances comprises dans les limites considérées ici. Si elles avaient dû traverser une atmosphère de la densité nécessaire pour rendre compte du déplacement, elles auraient subi une énorme résistance. Le Dr Crommelin a montré qu’une étude de ces comètes fixe une limite supérieure à la densité de la couronne qui rend l’effet de réfraction tout à fait négligeable.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VII : Peser la lumière, p. 111 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 123)",
+      "deepDive": "La déviation de la lumière peut à elle seule laisser ouverte la question de savoir quel mécanisme a produit le changement de direction observé. La réfraction dans un milieu matériel est familière grâce à l’observation de la lumière qui traverse des lentilles ou des couches de densités différentes. Eddington examine l’idée qu’un milieu autour du Soleil puisse expliquer les déplacements apparents des étoiles enregistrés pendant l’éclipse.\n\nSi ce milieu avait la densité nécessaire pour produire la déviation requise, les comètes qui le traversent devraient aussi rencontrer une résistance considérable. Il rapporte que le comportement de ces comètes a étayé l’existence de limites de densité incompatibles avec l’explication proposée faisant appel à la réfraction. C’est un exemple historique de la manière de départager des mécanismes proposés en examinant leurs conséquences dans un autre domaine.\n\nLa force de cet argument dépend des propriétés supposées du milieu proposé et de l’exactitude des comparaisons. Une explication plausible d’un effet mesuré devient moins satisfaisante si elle doit produire un effet distinct auquel d’autres observations imposent des limites. Plusieurs types de preuves peuvent affiner un test au-delà de la mesure initiale.",
+      "bridgePrompt": "Comment vérifier une explication proposée en recherchant un autre effet qu’elle prévoit ?",
+      "question": "Quelle observation indépendante Eddington a-t-il utilisée pour vérifier l’explication par la réfraction ?",
+      "options": [
+        "Le mouvement des comètes qui s’approchaient du Soleil",
+        "Les orbites des planètes très éloignées du Soleil",
+        "La luminosité des étoiles photographiées en plein jour"
+      ]
+    },
+    "space-time-gravitation-020": {
+      "headline": "Pourquoi l’orbite de Mercure tourne lentement",
+      "insight": "L’orbite planétaire idéale à deux corps de Newton est une ellipse fixe. Eddington remarque que la théorie d’Einstein prévoit une trajectoire presque elliptique qui avance un peu à chaque révolution, une différence qui a permis de vérifier la théorie grâce à Mercure.",
+      "takeaway": "Remarque la différence entre faire le tour d’un ovale et faire tourner l’ovale lui-même sur une page.",
+      "sourceQuote": "D’après la loi de Newton, une planète se déplace autour du Soleil suivant une ellipse, et si aucune autre planète ne la perturbe, l’ellipse reste la même pour toujours. D’après la loi d’Einstein, la trajectoire est très proche d’une ellipse, mais elle ne se ferme pas tout à fait ; et lors de la révolution suivante, la trajectoire a légèrement avancé dans la même direction que celle où se déplaçait la planète.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VIII : Autres vérifications de la théorie, p. 113 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 125)",
+      "deepDive": "En traçant une orbite planétaire idéale d’après la mécanique newtonienne, on représente généralement une ellipse unique et on imagine la planète accomplissant des trajets successifs le long de cette courbe fixe. Cette description suppose le cas isolé à deux corps, sans les perturbations causées par d’autres planètes. La relativité générale prédit une petite modification supplémentaire de l’orbite, qui fait avancer le point de l’orbite le plus proche du Soleil, ou périhélie, au fil des révolutions successives.\n\nEddington explique cela en remarquant que la trajectoire forme presque une ellipse mais ne se referme pas parfaitement. La distinction entre parcourir une orbite et changer l’orientation du grand axe de cette orbite permet de visualiser plus facilement l’effet.\n\nDans le cas de Mercure, la précession observée comprend des contributions de l’influence gravitationnelle d’autres planètes, ainsi qu’un effet résiduel expliqué par la relativité générale. La vérification dépend d’une prise en compte rigoureuse de ces différentes contributions et non du simple constat de la rotation de l’orbite. L’exemple montre comment des différences entre prévisions peuvent devenir importantes quand les petits effets d’un modèle s’accumulent au fil de nombreuses révolutions orbitales.",
+      "bridgePrompt": "Pourquoi la rotation lente de l’orbite de Mercure aide-t-elle à départager des théories concurrentes ?",
+      "question": "En quoi la trajectoire planétaire relativiste idéale diffère-t-elle de l’ellipse newtonienne ?",
+      "options": [
+        "La trajectoire elliptique conserve son orientation initiale à chaque révolution",
+        "La trajectoire presque elliptique avance légèrement à chaque révolution",
+        "La trajectoire elliptique se ferme plus tôt dans le sens du mouvement"
+      ]
+    },
+    "space-time-gravitation-021": {
+      "headline": "Les lois d’Einstein expliquent aussi les succès newtoniens",
+      "insight": "Une nouvelle théorie peut expliquer pourquoi les prévisions d’une théorie ancienne étaient justes en première approximation. Eddington compare les vérifications de la relativité aux conditions dans lesquelles la loi de Newton reste exacte.",
+      "takeaway": "Compare un total approximatif de tes achats au montant exact sur le ticket de caisse pour voir dans quels cas une précision accrue compte.",
+      "sourceQuote": "Nous avons vérifié la loi de la gravitation d’Einstein pour un mouvement rapide (la lumière) et pour un mouvement modérément lent (Mercure). Pour un mouvement très lent, elle s’accorde avec la loi de Newton, et l’accord général de cette dernière avec l’observation peut être reporté sur la loi d’Einstein. Ces vérifications paraissent suffire à établir solidement la loi.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VIII : Autres vérifications de la théorie, p. 115 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 127)",
+      "deepDive": "Pour de nombreux calculs astronomiques concernant des distances modérées par rapport à des corps massifs et des vitesses faibles devant celle de la lumière, la gravitation newtonienne fournit des prévisions très précises. La relativité générale peut rendre compte des mêmes observations dans ces conditions approximatives, tout en prédisant des effets supplémentaires lorsque ses différences deviennent mesurables. Eddington décrit la relation entre les deux théories à travers une série de vérifications par l’observation.\n\nLa lumière passant près du Soleil et l’orbite de Mercure fournissent des exemples où les corrections relativistes deviennent importantes. Dans la limite newtonienne, il faut tenir compte à la fois de champs gravitationnels suffisamment faibles et de vitesses suffisamment faibles ; le mouvement lent seul ne garantit pas universellement l’exactitude des calculs newtoniens.\n\nLa compréhension moderne montre clairement que la loi antérieure garde une valeur pratique considérable. Pour un calcul particulier, le choix de l’approximation dépend de la précision requise et des conditions physiques du système plutôt que seulement de l’époque d’élaboration des théories. Pour nous apprendre quelque chose de réel sur la nature, une nouvelle théorie doit aussi rendre compte correctement de ce que l’ancienne prévoyait déjà bien.",
+      "bridgePrompt": "Pourquoi une nouvelle théorie doit-elle rendre compte de ce qu’une théorie plus ancienne prévoyait bien ?",
+      "question": "Que souligne Eddington sur le lien entre la loi d’Einstein et celle de Newton ?",
+      "options": [
+        "La loi d’Einstein contredit les observations de Newton à toutes les vitesses et distances",
+        "La loi d’Einstein ne concerne que la lumière et ne décrit pas les corps plus lents",
+        "La loi d’Einstein s’accorde avec celle de Newton dans la limite des mouvements très lents décrite"
+      ]
+    },
+    "space-time-gravitation-022": {
+      "headline": "Les atomes peuvent servir d’horloges",
+      "insight": "Les vibrations associées à des atomes similaires donnent un moyen de concevoir des horloges locales reproductibles. Eddington relie les intervalles entre événements aux processus physiques qui définissent le rythme d’une horloge.",
+      "takeaway": "Identifie le processus régulier qui permet à une horloge dont tu te sers tous les jours de mesurer le temps en lisant son mode d’emploi ou son étiquette.",
+      "sourceQuote": "Il paraît raisonnable de supposer qu’un atome vibrant constitue un type idéal d’horloge. Le début et la fin d’une seule vibration constituent deux événements, et l’intervalle ds entre deux événements est une quantité absolue indépendante de tout système de quadrillage. Cet intervalle doit être déterminé par la nature de l’atome ; par conséquent, des atomes absolument semblables mesureront par leurs vibrations des valeurs égales de l’intervalle absolu ds.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VIII : Autres vérifications de la théorie, p. 117 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 129)",
+      "deepDive": "Dans l’explication d’Eddington, l’idée d’une horloge atomique idéale établit un lien entre la description numérique de l’espace-temps et les observations que permet la spectroscopie. Il considère le début et la fin d’une vibration atomique comme deux événements séparés par un intervalle qui dépend de la nature de l’atome.\n\nLes horloges atomiques contemporaines utilisent des transitions bien définies, et des fréquences particulières fournissent des étalons précis pour mesurer le temps. Il ne faut pas lire le récit historique comme une description complète de la construction des horloges atomiques modernes. Il introduit l’idée plus générale que des processus atomiques locaux comparables permettent de mesurer précisément le temps physique en des lieux très différents. Si l’on compare les signaux qu’ils émettent suivant une méthode définie, les différences peuvent refléter les effets du mouvement et du potentiel gravitationnel.\n\nLes chercheurs doivent aussi tenir compte des influences ordinaires sur les transitions atomiques et les mesures de signaux. La valeur de ces horloges pour la relativité repose sur leur lien avec des processus physiques locaux reproductibles, et non sur la supposition que des horloges en des lieux différents marquent toujours le même rythme selon un seul temps universel.",
+      "bridgePrompt": "Pourquoi un processus physique reproductible est-il une base utile pour une horloge ?",
+      "question": "Qu’est-ce qu’Eddington propose comme type d’horloge idéale ?",
+      "options": [
+        "Les vibrations régulières associées à un atome",
+        "Les repères changeants attribués à un quadrillage de référence",
+        "L’estimation du passage du temps ressenti par un observateur"
+      ]
+    },
+    "space-time-gravitation-023": {
+      "headline": "Un test non concluant ne réfute pas une prévision",
+      "insight": "Une mesure trop incertaine pour révéler un effet n’est pas équivalente à une preuve que l’effet n’existe pas. Eddington souligne cette différence en examinant le déplacement prévu des raies du spectre solaire.",
+      "takeaway": "Essaie une règle plus précise si une règle ordinaire ne permet pas de distinguer deux longueurs qui diffèrent peu.",
+      "sourceQuote": "En estimant l’importance de ce résultat d’observation au regard de la théorie de la relativité, il faut distinguer l’échec du test de la conclusion certaine selon laquelle les raies ne sont pas déplacées.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VIII : Autres vérifications de la théorie, p. 119 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 131)",
+      "deepDive": "Une prévision de la relativité générale est que la lumière émise depuis la surface d’une étoile idéalisée sera observée avec une fréquence différente par un observateur immobile loin de l’étoile, car les deux étalons d’horloge locaux se rapportent différemment à la coordonnée temporelle choisie. Pour le Soleil, les tentatives historiques de vérifier le décalage vers le rouge prévu en comparant les raies spectrales étaient difficiles.\n\nDes effets de l’atmosphère solaire pouvaient aussi déplacer les raies, et les mesures étaient incertaines. Eddington distingue un résultat expérimental qui n’apporte pas de soutien fiable à un effet prévu d’un résultat qui établit de manière fiable un fait différent. En 1920, il examine les affirmations disponibles et reconnaît les limites de sa capacité à juger des mesures contradictoires.\n\nLe décalage gravitationnel vers le rouge a depuis été établi par d’autres expériences, mieux contrôlées. L’épisode historique montre néanmoins combien il est important de préciser ce que la mesure permet réellement de trancher. Un test qui ne peut séparer l’effet proposé de perturbations sans rapport avec lui peut exiger une meilleure mesure plutôt qu’une déclaration immédiate et catégorique de l’inexistence de l’effet.",
+      "bridgePrompt": "Qu’est-ce qui distingue un test non concluant d’une preuve fiable de l’absence d’un effet ?",
+      "question": "Quelle distinction Eddington souligne-t-il dans le passage ?",
+      "options": [
+        "L’échec d’un test par opposition au choix d’une autre raie à mesurer",
+        "L’échec d’un test par opposition à une preuve fiable d’absence de déplacement des raies",
+        "La distinction entre deux noms différents d’une même raie observée"
+      ]
+    },
+    "space-time-gravitation-024": {
+      "headline": "La déviation lumineuse peut laisser l’étoile apparemment immobile",
+      "insight": "L’angle de déviation d’un rayon lumineux et le déplacement observé de la position d’une étoile ne sont pas nécessairement égaux. Eddington explique comment la disposition relative de la source, de la masse intermédiaire et de l’observateur modifie l’effet apparent.",
+      "takeaway": "Regarde un crayon partiellement plongé dans l’eau sous deux angles de vue ordinaires et compare sa position apparente.",
+      "sourceQuote": "Ce n’est que dans ces conditions que le déplacement apparent de l’objet est égal à la déviation subie par sa lumière. Il est facile de voir que là où ce rapport est inversé, comme dans le cas de l’étoile double, le déplacement apparent est une fraction extrêmement petite de la déviation de la lumière. Il serait tout à fait imperceptible à l’observation.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre VIII : Autres vérifications de la théorie, p. 122 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 134)",
+      "deepDive": "Un rayon lumineux qui s’approche d’un objet massif peut changer de direction en raison de la géométrie de l’espace-temps environnant. Mais un observateur veut comprendre l’effet de ce changement sur la position apparente de la source de lumière éloignée. La réponse dépend de la disposition géométrique de la source, de la masse et de l’observateur.\n\nEddington le souligne à propos des étoiles doubles : leurs composantes sont ordinairement beaucoup plus proches l’une de l’autre que chacune ne l’est d’un observateur sur Terre. Une déviation autour de l’une des composantes ne produit donc pas un déplacement apparent identique à celui d’une déviation comparable quand la source se trouve très loin derrière la masse intermédiaire. Les observations modernes des effets de lentille gravitationnelle comprennent bien d’autres situations, notamment des déformations, des variations de luminosité et des images multiples.\n\nL’exposé historique concerne une vérification particulière proposée et n’exclut pas les effets de lentille dus aux étoiles. La comparaison nous rappelle que connaître l’ampleur de la déviation d’un rayon ne te dit pas à elle seule où un observateur situé ailleurs verra l’image. Il faut également tenir compte de la géométrie qui relie le rayon, la source et l’observateur.",
+      "bridgePrompt": "Pourquoi des angles de déviation comparables peuvent-ils produire des déplacements différents de la position observée d’une source lumineuse ?",
+      "question": "Que dit Eddington du déplacement apparent dans la configuration de l’étoile double ?",
+      "options": [
+        "Il doit dans tous les cas être égal à la déviation totale de la lumière",
+        "Il varie seulement avec la taille du télescope qui reçoit la lumière",
+        "Il ne représente qu’une fraction très petite de la déviation de la lumière"
+      ]
+    },
+    "space-time-gravitation-025": {
+      "headline": "Énergie et quantité de mouvement sont liées en relativité",
+      "insight": "La conservation de l’énergie et la conservation de la quantité de mouvement dans les trois directions spatiales forment quatre équations liées dans l’exposé d’Eddington. La relativité combine l’énergie et la quantité de mouvement dans une seule structure mathématique.",
+      "takeaway": "Décris la direction ainsi que la vitesse lorsque tu notes le mouvement d’une voiture miniature sur le plateau d’une table.",
+      "sourceQuote": "La conservation de l’énergie et la conservation de la quantité de mouvement dans trois directions indépendantes constituent ensemble quatre lois ou équations fondamentales dans toutes les branches de la mécanique. Bien qu’elles s’appliquent lorsque la gravitation au sens ordinaire n’agit pas, elles doivent pouvoir, comme tout le reste en mécanique, se déduire de la loi de la gravitation.",
+      "sourceCitation": "Espace, temps et gravitation, chapitre IX : Quantité de mouvement et énergie, p. 128 (Cambridge University Press, 1920 ; Project Gutenberg #29782, page PDF 140)",
+      "deepDive": "En mécanique classique, on peut examiner la conservation de la quantité de mouvement dans des directions spatiales distinctes et traiter la conservation de l’énergie dans un autre calcul. La relativité révèle un lien plus étroit entre ces quantités, car les transformations entre observateurs inertiels mêlent les coordonnées temporelles et spatiales. En relativité restreinte, l’énergie et la quantité de mouvement sont combinées en un quadrivecteur, dont les composantes sont exprimées différemment par des observateurs animés de mouvements inertiels différents.\n\nEddington attire l’attention sur le lien en expliquant sa compréhension des lois de conservation dans la théorie d’Einstein. En relativité générale, la loi de conservation locale concerne l’énergie et la quantité de mouvement de la matière et des champs non gravitationnels. Définir une énergie totale pour un espace-temps courbe arbitraire exige des conditions supplémentaires.\n\nLe texte historique n’évoque qu’en termes généraux la manière dont les lois de la mécanique se rejoignent : garde cette limite à l’esprit. L’importance du regroupement réside dans le fait que les lois de conservation n’apparaissent plus simplement comme des affirmations indépendantes relatives aux observations : leurs relations mathématiques et physiques deviennent importantes pour la structure de la théorie relativiste.",
+      "bridgePrompt": "En quoi traiter ensemble l’énergie et la quantité de mouvement aide-t-il à clarifier leur relation ?",
+      "question": "Combien d’équations de conservation Eddington distingue-t-il au total ?",
+      "options": [
+        "Quatre : une pour l’énergie et trois pour la quantité de mouvement suivant chaque direction",
+        "Trois : une pour la quantité de mouvement dans chacune des directions spatiales",
+        "Deux : une pour l’énergie et une pour l’ensemble du mouvement spatial"
+      ]
+    }
+  }
+}
