@@ -3,15 +3,15 @@
  "book": "money-trade-considered",
  "title": "Money and Trade Considered",
  "author": "John Law",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "money-trade-considered-001": {
    "headline": "Le cose utili possono costare poco",
    "insight": "Tutti hanno bisogno dell’acqua e quasi nessuno ha bisogno di un diamante, eppure il diamante costa molto di più. Il prezzo dipende da quanto ce n’è rispetto a quanto la gente ne vuole. L’acqua abbonda, quindi resta economica. I diamanti sono pochi e in molti li vogliono, perciò costano carissimi pur servendo a ben poco.",
-   "takeaway": "Riempi un bicchiere al rubinetto di cucina e nomina tre cose economiche che hai in casa e di cui non potresti fare a meno.",
-   "sourceQuote": "l’acqua è di grande uso, eppure di poco valore; perché la quantità di acqua è molto maggiore della domanda che se ne fa. i diamanti sono di poco uso, eppure di grande valore, perché la domanda di diamanti è molto maggiore della loro quantità.",
+   "takeaway": "Riempi un bicchiere al rubinetto della cucina ed elenca tre cose economiche che hai in casa e di cui non potresti fare a meno.",
+   "sourceQuote": "l’acqua è di grande utilità, eppure di poco valore; perché la quantità di acqua è molto maggiore della domanda che se ne fa. i diamanti sono di poca utilità, eppure di grande valore, perché la domanda di diamanti è molto maggiore della loro quantità.",
    "sourceCitation": "Money and Trade Considered, capitolo I: Come si valutano le merci (1705; Project Gutenberg #70784)",
-   "deepDive": "Law apre il suo libro con questo esempio, prima ancora di dire una parola su monete o banche. Se riesce a mostrare come si forma un prezzo qualsiasi, può trattare il denaro come una cosa in più il cui valore sale e scende con la domanda e l’offerta.\n\nStrada facendo corregge John Locke. Locke aveva messo a confronto la quantità delle merci con il loro “vent”, cioè la quantità venduta. Law risponde che la gente può volerne più di quanta ce ne sia in vendita, e che questa domanda insoddisfatta spinge in alto il prezzo. Settant’anni dopo Adam Smith usò la stessa coppia, acqua e diamanti, nella Ricchezza delle nazioni.\n\nPiù tardi gli economisti hanno aggiunto il pezzo mancante: ciò che conta è a che cosa serve un bicchiere in più o una pietra in più. In un deserto quel bicchiere in più sarebbe preziosissimo. Qui per Law il “valore” è ciò che una cosa rende quando la si scambia, ben diverso da quanto ci è utile.",
+   "deepDive": "Law apre il suo libro con questo esempio, prima ancora di dire una parola su monete o banche. Se riesce a mostrare come si forma un prezzo qualsiasi, può trattare il denaro come una cosa in più il cui valore sale e scende con la domanda e l’offerta.\n\nStrada facendo corregge John Locke. Locke aveva messo a confronto la quantità delle merci con il loro “vent”, cioè la quantità venduta. Law risponde che la gente può volerne più di quanta ce ne sia in vendita, e che questa domanda insoddisfatta spinge in alto il prezzo. Settant’anni dopo Adam Smith usò la stessa coppia, acqua e diamanti, nella Ricchezza delle nazioni.\n\nPiù tardi gli economisti hanno aggiunto il pezzo mancante: ciò che conta è l’utilità di un bicchiere o di una pietra in più. In un deserto quel bicchiere in più sarebbe preziosissimo. Qui per Law il “valore” è ciò che una cosa rende quando la si scambia, ben diverso da quanto ci è utile.",
    "bridgePrompt": "Perché certe cose che mi servono ogni giorno costano così poco?",
    "question": "Secondo Law, perché l’acqua ha poco valore di scambio?",
    "options": [
@@ -23,7 +23,7 @@
   "money-trade-considered-002": {
    "headline": "Per barattare, due desideri devono combaciare",
    "insight": "Scambiare merci sembra semplice, finché non ci provi. Ti serve qualcuno che voglia ciò che hai e che abbia anche ciò che vuoi tu, nello stesso momento. Persone così sono difficili da trovare, perciò molti scambi utili non avvengono mai. Il denaro elimina la doppia ricerca, perché puoi vendere a uno e comprare da un altro.",
-   "takeaway": "Proponi a chi abita vicino a te un baratto, per esempio erbe aromatiche per uova, e nota quanto ci vuole per trovare un accordo equo.",
+   "takeaway": "Proponi un baratto a un vicino di casa, per esempio erbe aromatiche in cambio di uova, e nota quanto ci vuole per trovare un accordo equo.",
    "sourceQuote": "chi desiderava barattare non sempre trovava persone che volessero le merci che aveva, e avessero le merci che egli desiderava in cambio.",
    "sourceCitation": "Money and Trade Considered, capitolo I: Come si valutano le merci (1705; Project Gutenberg #70784)",
    "deepDive": "Law elenca tre guai del baratto, e questo è il primo. Il secondo è che una promessa di pagare in merci è incerta, perché un cavallo o un sacco d’orzo è migliore di un altro. Il terzo è che manca una misura comune per confrontare il valore di cose diverse.\n\nIl risultato, dice, era poco commercio e pochi artigiani. I proprietari terrieri coltivavano un po’ di tutto per la propria casa, anche su terreni adatti a una sola coltura, e lasciavano incolta gran parte della terra. Oggi gli economisti chiamano il primo problema doppia coincidenza dei bisogni.\n\nLaw presenta il baratto come una fase venuta prima del denaro. Molti antropologi dubitano che intere società abbiano mai vissuto soprattutto di scambi immediati, perché tra vicini si contava spesso su doni, favori e debiti lasciati aperti. Resta valida la sua osservazione su quanto sia difficile far combaciare due desideri tra estranei.",
@@ -31,7 +31,7 @@
    "question": "Qual è la difficoltà del baratto descritta qui da Law?",
    "options": [
     "Ciascuno deve volere proprio ciò che l’altro ha da dare",
-    "Tutti e due devono accettare di pagare un extra in argento",
+    "Tutti e due devono accettare di pagare un sovrapprezzo in argento",
     "Ciascuno deve avere molte più merci di quante possa usare"
    ]
   },
@@ -51,8 +51,8 @@
    ]
   },
   "money-trade-considered-004": {
-   "headline": "Il nome di una moneta è un’etichetta",
-   "insight": "Chiama una moneta corona oppure semplicemente numero 60, e in lei non cambia nulla. Il nome e il conio esistono per dirti quanto argento contiene e quanto è puro, così ti risparmiano la fatica di pesarla e saggiarla. Un’etichetta si guadagna il suo posto quando dice il vero sul contenuto.",
+   "headline": "Il nome di una moneta è solo un’etichetta",
+   "insight": "Chiama una moneta corona oppure semplicemente numero 60, e non cambia nulla. Il nome e il conio esistono per dirti quanto argento contiene e quanto è puro, così ti risparmiano la fatica di pesarla e saggiarla. Un’etichetta fa il suo dovere quando dice il vero sul contenuto.",
    "takeaway": "Leggi sul retro di una confezione che compri che cosa c’è davvero dentro, e confrontalo con il nome.",
    "sourceQuote": "I nomi dei diversi pezzi avrebbero potuto essere numero 1. numero 2. e così via; il numero 60 sarebbe stato la stessa cosa di una corona; perché il nome e il conio servivano solo a certificare che il pezzo conteneva una tale quantità d’argento, di una tale finezza.",
    "sourceCitation": "Money and Trade Considered, capitolo I: Come si valutano le merci (1705; Project Gutenberg #70784)",
@@ -61,7 +61,7 @@
    "question": "A che cosa servivano il nome e il conio di una moneta?",
    "options": [
     "A far valere la moneta più dell’argento che conteneva",
-    "A mostrare a quale sovrano doveva obbedire chi la aveva",
+    "A mostrare a quale sovrano doveva obbedire chi l’aveva",
     "A garantire quanto argento conteneva e di quale qualità"
    ]
   },
@@ -71,7 +71,7 @@
    "takeaway": "Indica una spesa che ridurrai prima di dire sì a un nuovo abbonamento.",
    "sourceQuote": "Il vantaggio che alcuni hanno tratto dalla manifattura può aver fatto sì che se ne impiantassero altre, mentre il denaro andava diminuendo; ma il denaro così impiegato è stato tolto a qualche altro uso in cui era impiegato prima: perché il denaro non può servire in due posti nello stesso tempo.",
    "sourceCitation": "Money and Trade Considered, capitolo II: Del commercio, e di quanto dipenda dal denaro (1705; Project Gutenberg #70784)",
-   "deepDive": "Law sta rispondendo a chi credeva che vietare l’esportazione della lana avrebbe portato alla perfezione la produzione di stoffe in Scozia. Come prova potevano indicare i nuovi manifatturieri. Lui replica che quelle imprese attingevano a una massa di denaro sempre più ridotta, quindi qualcos’altro doveva essere rimasto a secco.\n\nL’argomento fa parte della tesi principale del secondo capitolo: la quantità di lavoro in un paese è limitata dalla quantità di denaro che c’è per pagarlo. Secondo lui una legge poteva indirizzare il denaro verso usi migliori, ma non poteva allungare la somma.\n\nOggi gli economisti parlano di costo opportunità, cioè del valore di ciò a cui rinunci quando scegli. La versione di Law tralascia qualcosa, perché una moneta che passa di mano più in fretta può pagare più persone in un anno. Della circolazione parla, ma la considera limitata da un tetto. La sua domanda resta un buon controllo sui racconti di successo.",
+   "deepDive": "Law sta rispondendo a chi credeva che vietare l’esportazione della lana avrebbe portato alla perfezione la produzione di stoffe in Scozia. Come prova potevano indicare i nuovi manifatturieri. Lui replica che quelle imprese attingevano a una massa di denaro sempre più ridotta, quindi qualcos’altro doveva essere rimasto a secco.\n\nL’argomento fa parte della tesi principale del secondo capitolo: la quantità di lavoro in un paese è limitata dalla quantità di denaro che c’è per pagarlo. Secondo lui una legge poteva indirizzare il denaro verso usi migliori, ma non poteva accrescere la somma.\n\nOggi gli economisti parlano di costo opportunità, cioè del valore di ciò a cui rinunci quando scegli. La versione di Law tralascia qualcosa, perché una moneta che passa di mano più in fretta può pagare più persone in un anno. Della circolazione parla, ma la considera limitata da un tetto. La sua domanda resta un buon controllo sui racconti di successo.",
    "bridgePrompt": "Come posso capire a che cosa rinuncio quando spendo per qualcosa di nuovo?",
    "question": "Da dove veniva il denaro dei nuovi manifatturieri?",
    "options": [
@@ -86,7 +86,7 @@
    "takeaway": "Chiudi un conto in comune con gli amici calcolando chi deve quanto a chi, in modo che basti un solo pagamento.",
    "sourceQuote": "Il cambio si ha quando un mercante esporta per un valore maggiore di quello che importa, e ha denaro da riscuotere all’estero; un altro, che importa per un valore maggiore di quello che ha esportato, ha bisogno di denaro all’estero: quest’ultimo, pagando all’altro in denaro, del peso e della finezza di quello che gli è dovuto, o per quel valore, risparmia la fatica, il rischio e la spesa, a sé di mandare fuori il denaro, all’altro di riportarlo in patria",
    "sourceCitation": "Money and Trade Considered, capitolo II: Del commercio, e di quanto dipenda dal denaro (1705; Project Gutenberg #70784)",
-   "deepDive": "Law dà questa definizione a metà del capitolo sul commercio. Finché le vendite e gli acquisti di un paese all’estero si equivalevano, spiega, i due gruppi di mercanti si compensavano e il cambio era “alla pari”. Quando il paese doveva più di quanto gli era dovuto, qualcuno doveva spedire monete vere, e la gente pagava un piccolo tanto per cento pur di non farlo di persona.\n\nDa quel piccolo sovrapprezzo nacque un mestiere. I banchieri di Amsterdam, Londra ed Edimburgo trattavano cambiali, cioè ordini di pagamento scritti, e il prezzo di una cambiale mostrava da che parte pendevano i debiti.\n\nLo stesso incastro avviene ancora oggi nelle banche e nei sistemi di pagamento, che sommano ciò che si devono a vicenda e spostano solo la differenza. Tutto dipende dalla fiducia. Se una parte non paga, l’altra scopre che un debito creduto chiuso è ancora aperto.",
+   "deepDive": "Law dà questa definizione a metà del capitolo sul commercio. Finché le vendite e gli acquisti di un paese all’estero si equivalevano, spiega, i due gruppi di mercanti si compensavano e il cambio era “alla pari”. Quando il paese doveva più di quanto gli era dovuto, qualcuno doveva spedire monete vere, e la gente pagava qualche punto percentuale pur di non farlo di persona.\n\nDa quel piccolo sovrapprezzo nacque un mestiere. I banchieri di Amsterdam, Londra ed Edimburgo trattavano cambiali, cioè ordini di pagamento scritti, e il prezzo di una cambiale mostrava da che parte pendevano i debiti.\n\nLo stesso incastro avviene ancora oggi nelle banche e nei sistemi di pagamento, che sommano ciò che si devono a vicenda e spostano solo la differenza. Tutto dipende dalla fiducia. Se una parte non paga, l’altra scopre che un debito creduto chiuso è ancora aperto.",
    "bridgePrompt": "Come possono gli amici dividere le spese comuni con meno pagamenti possibile?",
    "question": "Che cosa risparmiano entrambi i mercanti usando il cambio?",
    "options": [
@@ -99,7 +99,7 @@
    "headline": "Un divieto severo può peggiorare il problema",
    "insight": "I paesi che perdevano argento vietarono di mandare denaro all’estero. L’argento usciva lo stesso, perché i debiti andavano pagati, e chi lo trasportava si faceva pagare il pericolo. Quel sovrapprezzo rendeva più care le importazioni e più economiche le esportazioni, e il debito cresceva. Applicare la regola con più durezza alzava il costo e lasciava intatta la causa.",
    "takeaway": "Elimina una regola di casa che tutti aggirano e risolvi il motivo per cui la aggirano.",
-   "sourceQuote": "poiché queste leggi con tale effetto erano dannose, facendo sì che tutte le merci esportate si vendessero ancora 3 per cento più a buon mercato, e tutte le merci importate 3 per cento più care; quanto più severamente erano eseguite, tanto più il cambio saliva, e tanto più facevano danno.",
+   "sourceQuote": "poiché queste leggi con tale effetto erano dannose, facendo sì che tutte le merci esportate si vendessero ancora il 3 per cento più a buon mercato, e tutte le merci importate il 3 per cento più care; quanto più severamente erano applicate, tanto più il cambio saliva, e tanto più facevano danno.",
    "sourceCitation": "Money and Trade Considered, capitolo II: Del commercio, e di quanto dipenda dal denaro (1705; Project Gutenberg #70784)",
    "deepDive": "Poco prima Law indica rimedi migliori: scoraggiare le importazioni di cui si poteva fare a meno, incoraggiare le attività produttive o frenare gli sprechi. Ognuno di questi avrebbe agito sul divario tra ciò che un paese comprava e ciò che vendeva. Il divieto agiva solo sulle monete.\n\nPoi sviluppa una lunga serie di conti per Scozia, Inghilterra e Olanda. Nelle sue cifre un disavanzo annuo di 17.000 sterline diventa di oltre 38.000 una volta contato il cambio più alto, senza che il commercio in sé sia cambiato.\n\nQuei numeri sono inventati a scopo di esempio, come dice lui stesso, e si basano su ipotesi semplici. In crisi successive alcuni limiti al movimento del denaro hanno funzionato per un certo tempo. Il suo esempio indica che cosa controllare in qualsiasi regola: se si può aggirare, quanto costa aggirarla e chi finisce per pagare.",
    "bridgePrompt": "Come faccio a capire se una regola sta peggiorando un problema?",
@@ -107,7 +107,7 @@
    "options": [
     "I mercanti lasciarono il commercio estero per le merci locali",
     "L’argento restò in patria mentre all’estero salivano i prezzi",
-    "Il costo del cambio salì e il danno crebbe insieme a lui"
+    "Il costo del cambio salì e con esso crebbe il danno"
    ]
   },
   "money-trade-considered-008": {
@@ -128,10 +128,10 @@
   "money-trade-considered-009": {
    "headline": "Prestare rende la banca utile ma meno sicura",
    "insight": "Una banca che tiene tutte le monete nel forziere può sempre pagare, ma quel denaro non fa nulla. Quando ne presta una parte, più persone trovano lavoro e i prestiti diventano meno cari, mentre le stesse monete non possono più soddisfare tutte le richieste insieme. Il vantaggio e il pericolo nascono dallo stesso identico gesto.",
-   "takeaway": "Presta a chi abita vicino a te un tuo attrezzo e stabilite il giorno in cui ti servirà indietro.",
+   "takeaway": "Presta un tuo attrezzo a un vicino di casa e stabilite il giorno in cui ti servirà indietro.",
    "sourceQuote": "nella misura in cui prestano, aggiungono al denaro, il che porta un profitto al paese, impiegando più persone ed estendendo il commercio; aggiungono al denaro da prestare, per cui è più facile prenderlo in prestito, e a minore interesse; e la banca ne ha un beneficio: ma la banca è meno sicura",
    "sourceCitation": "Money and Trade Considered, capitolo III: Dei diversi provvedimenti usati per conservare e aumentare il denaro (1705; Project Gutenberg #70784)",
-   "deepDive": "Law sta descrivendo la Banca di Amsterdam. Secondo le sue regole, ogni deposito doveva restare nel forziere, pronto a richiesta. Lui riferisce che, a quanto si pensava, la banca prestava comunque grosse somme. Se tutti avessero chiesto il proprio denaro nello stesso momento, dice, non si sarebbe potuto accontentarli finché i prestiti non fossero rientrati.\n\nGiudica che il gioco valga la candela. Un bene certo, scrive, supererebbe il rischio, anche se la banca mancasse i pagamenti una volta ogni due o tre anni, purché i suoi prestiti fossero ben garantiti. Nel brano la parola inglese per “interesse” è “use”, un termine antico.\n\nQui molti lettori lo fermerebbero. I fallimenti bancari hanno causato gravi sofferenze, e la stessa banca di Law in Francia finì con un crollo nel 1720. I paesi moderni cercano di tenere il vantaggio e ridurre il pericolo con riserve, vigilanza e assicurazione dei depositi. La tensione che ha descritto non è mai scomparsa.",
+   "deepDive": "Law sta descrivendo la Banca di Amsterdam. Secondo le sue regole, ogni deposito doveva restare nel forziere, pronto a richiesta. Lui riferisce che, a quanto si pensava, la banca prestava comunque grosse somme. Se tutti avessero chiesto il proprio denaro nello stesso momento, dice, non si sarebbe potuto accontentarli finché i prestiti non fossero rientrati.\n\nGiudica che il gioco valga la candela. Un bene certo, scrive, supererebbe il rischio, anche se la banca non riuscisse a pagare una volta ogni due o tre anni, purché i suoi prestiti fossero ben garantiti. Nel brano la parola inglese per “interesse” è “use”, un termine antico.\n\nQui molti lettori lo fermerebbero. I fallimenti bancari hanno causato gravi sofferenze, e la stessa banca di Law in Francia finì con un crollo nel 1720. I paesi moderni cercano di tenere il vantaggio e ridurre il pericolo con riserve, vigilanza e assicurazione dei depositi. La tensione che ha descritto non è mai scomparsa.",
    "bridgePrompt": "Che fine fa il denaro che metto in banca?",
    "question": "Secondo Law, che cosa succede quando una banca presta i depositi?",
    "options": [
@@ -144,7 +144,7 @@
    "headline": "Una voce può svuotare una banca",
    "insight": "A Edimburgo si sparse la voce che alle monete stava per essere dato un valore più alto, e la gente si affrettò a cambiare le banconote in monete. In pochi giorni la banca non ne ebbe più e sospese i pagamenti. Una banca vive di fiducia, perciò una notizia sul futuro bastò a creare guai nel presente.",
    "takeaway": "Chiedi a un amico dove ha sentito una notizia locale sorprendente prima di riferirla ad altri.",
-   "sourceQuote": "con queste banconote la banca avrebbe potuto conservare il suo credito, finché non si fossero presi altri modi per fornire denaro al paese; se la voce di un rialzo della moneta non avesse provocato una richiesta straordinaria, che in pochi giorni esaurì il denaro in banca e fermò i pagamenti.",
+   "sourceQuote": "con queste banconote la banca avrebbe potuto conservare il suo credito, finché non si fossero adottati altri provvedimenti per fornire denaro al paese; se la voce di un rialzo della moneta non avesse provocato una richiesta straordinaria, che in pochi giorni esaurì il denaro in banca e fermò i pagamenti.",
    "sourceCitation": "Money and Trade Considered, capitolo III: Dei diversi provvedimenti usati per conservare e aumentare il denaro (1705; Project Gutenberg #70784)",
    "deepDive": "La Banca di Scozia, fondata nel 1695, sospese i pagamenti nel dicembre del 1704, poco prima dell’uscita di questo libro. I primi lettori di Law lo avevano vissuto. Le banconote che lui elogia erano quelle piccole da una sterlina, che avevano permesso alla gente di fare i pagamenti di ogni giorno con la carta e di lasciare le monete nel forziere.\n\nPer chi la sentiva, la voce aveva senso. Se le monete stavano per valere di più, conveniva avere in mano monete. Law pensa che un ordine ufficiale che ne abbassasse il valore a tappe avrebbe fatto tornare subito il denaro.\n\nIndica anche una causa più profonda. La Scozia comprava all’estero più di quanto vendeva, quindi l’argento se ne andava e la banca era già debole. La voce scatenò la corsa agli sportelli, ma colpì un luogo che aveva poco di riserva. Una corsa può nascere anche da fatti veri, e chi vi si unisce non sempre è uno sciocco.",
    "bridgePrompt": "Come posso verificare una voce prima di agire?",
@@ -157,7 +157,7 @@
   },
   "money-trade-considered-011": {
    "headline": "Cambiare nome al denaro non lo moltiplica",
-   "insight": "Immagina che una legge dica che uno scellino ora vale diciotto pence. I numeri su ogni conto salgono, e la stoffa sul banco riceve un prezzo più alto di conseguenza. Chi vende guarda oltre il nome, all’argento che c’è nella moneta. La somma contata cresce, i vecchi debiti si restringono e nessuno ha un’oncia in più da spendere.",
+   "insight": "Immagina che una legge dica che uno scellino ora vale diciotto pence. I numeri su ogni conto salgono, e il prezzo della stoffa sul banco sale di pari passo. Chi vende guarda oltre il nome, all’argento che c’è nella moneta. La somma contata cresce, i vecchi debiti si restringono e nessuno ha un’oncia in più da spendere.",
    "takeaway": "Versa la stessa quantità di succo in un bicchiere alto e in uno largo, e chiedi a un bambino quale ne contiene di più.",
    "sourceQuote": "se una pezza di saia si vende per 40 scellini e lo scellino viene alzato a 18 pence, la pezza di saia si venderà per 3 lire. questo aggiunge al conto del denaro, e paga i debiti con due terzi di quanto è dovuto, ma non aggiunge al denaro. questa è la conseguenza naturale dell’alzare la moneta; perché non è il suono della denominazione più alta, ma il valore dell’argento che si considera.",
    "sourceCitation": "Money and Trade Considered, capitolo IV: Esame dei vari provvedimenti ora proposti (1705; Project Gutenberg #70784)",
@@ -167,7 +167,7 @@
    "options": [
     "Si vende per meno scellini perché le monete ora valgono di più",
     "Mantiene il vecchio prezzo perché la stoffa non è cambiata",
-    "Riceve un prezzo più alto perché l’argento pagato resta uguale"
+    "Costa di più perché chi compra paga lo stesso argento di prima"
    ]
   },
   "money-trade-considered-012": {
@@ -191,7 +191,7 @@
    "takeaway": "Sistema quell’unico pasto della settimana che va storto e lascia in pace il resto del menu.",
    "sourceQuote": "È come se un mercante che avesse 100 diversi tipi di merci, e al quale fosse offerto il 30 per cento di profitto su 90 di essi; ma non offrendo nessuno più del 20 per cento di profitto per gli altri 10 tipi, aggiungesse un quarto alla misura con cui misurava le sue merci, e vendesse tutti i 100 tipi allo stesso prezzo a cui li vendeva prima",
    "sourceCitation": "Money and Trade Considered, capitolo IV: Esame dei vari provvedimenti ora proposti (1705; Project Gutenberg #70784)",
-   "deepDive": "Il paragone risponde a un argomento ingegnoso. Alcune merci scozzesi rendevano troppo poco all’estero perché valesse la pena spedirle. Alzate il valore della moneta, si diceva, e i mercanti troveranno conveniente esportarle. Law replica che il cambiamento renderebbe più a buon mercato anche tutto ciò che già si vendeva bene.\n\nIl suo rimedio è mirato. Raccomanda un “drawback”, un pagamento agli esportatori delle sole merci che hanno bisogno di aiuto. Il denaro resta nel paese, sostiene, e i commerci redditizi non vengono toccati.\n\nL’errore del negoziante è facile da ripetere in altri ambiti, ogni volta che un solo punto debole porta a un cambiamento generale. Anche gli aiuti mirati hanno i loro guai. Qualcuno deve scegliere chi li riceve, e in molti premeranno per essere inclusi. Gli economisti discutono da tempo sui sussidi all’esportazione, e spesso i paesi partner commerciali si oppongono.",
+   "deepDive": "Il paragone risponde a un argomento ingegnoso. Alcune merci scozzesi rendevano troppo poco all’estero perché valesse la pena spedirle. Alzate il valore della moneta, si diceva, e i mercanti troveranno conveniente esportarle. Law replica che il cambiamento renderebbe più a buon mercato anche tutto ciò che già si vendeva bene.\n\nIl suo rimedio è mirato. Raccomanda un “drawback”, un pagamento agli esportatori delle sole merci che hanno bisogno di aiuto. Il denaro resta nel paese, sostiene, e i commerci redditizi non vengono toccati.\n\nL’errore del negoziante è facile da ripetere in altri ambiti, ogni volta che un solo punto debole porta a un cambiamento generale. Anche gli aiuti mirati hanno i loro guai. Qualcuno deve scegliere chi li riceve, e in molti premeranno per essere inclusi. Gli economisti discutono da tempo sui sussidi all’esportazione, e spesso i partner commerciali vi si oppongono.",
    "bridgePrompt": "Come posso sistemare un punto debole senza cambiare tutto il resto?",
    "question": "Che cosa c’è di sbagliato nel piano del mercante?",
    "options": [
@@ -234,15 +234,15 @@
    "headline": "Il commercio avvicina i prezzi tra paesi",
    "insight": "Alcuni autori sostenevano che, se l’Inghilterra avesse avuto pochissimo denaro, un bue si sarebbe venduto per un penny. Law vide ciò che era loro sfuggito. Un compratore olandese avrebbe pagato molto di più, quindi nessun allevatore avrebbe ceduto l’animale per un penny. Dove le merci possono viaggiare, il prezzo di un paese non può allontanarsi molto da quello del vicino.",
    "takeaway": "Confronta il prezzo di un prodotto comune, come il riso, in due negozi sul tuo solito percorso.",
-   "sourceQuote": "se non ci fossero più di 500 sterline in Inghilterra, la rendita annua dell’Inghilterra non supererebbe le 500 sterline e un bue si venderebbe per un penny. la quale opinione è errata, perché siccome il bue potrebbe essere esportato in Olanda, avrebbe in Inghilterra un prezzo uguale o vicino a quello che avrebbe in Olanda",
+   "sourceQuote": "se non ci fossero più di 500 sterline in Inghilterra, la rendita annua dell’Inghilterra non supererebbe le 500 sterline e un bue si venderebbe per un penny. la quale opinione è errata, perché, potendo il bue essere esportato in Olanda, avrebbe in Inghilterra un prezzo uguale o vicino a quello che avrebbe in Olanda",
    "sourceCitation": "Money and Trade Considered, capitolo V: Che la moneta d’argento è molto calata rispetto al valore che aveva (1705; Project Gutenberg #70784)",
    "deepDive": "L’opinione viene da un libro intitolato Britannia Languens e da altri che avevano scritto di commercio. Law deve rispondere a causa di un enigma in casa propria. In Scozia il denaro era molto scarso, e secondo la sua stessa teoria avrebbe dovuto essere prezioso e le merci a buon mercato. Eppure i prezzi scozzesi erano molto simili a quelli di altri luoghi.\n\nLa sua risposta è che i prezzi dipendono dalla quantità di denaro in tutta l’Europa. Un divario superiore a circa il 30 per cento, stima, spingerebbe i mercanti a spostare merci finché non si richiude.\n\nOggi gli economisti parlano di legge del prezzo unico. Funziona meglio per le cose facili da spedire, come il grano o i metalli. Un taglio di capelli e una casa non si possono caricare su una nave, e tasse, trasporto e abitudini locali lasciano grandi differenze anche tra le merci comuni. Il bue rende l’idea perché si poteva vendere altrove.",
    "bridgePrompt": "Perché la stessa cosa costa di più in un posto che in un altro?",
    "question": "Perché il bue non sarebbe stato venduto per un penny?",
    "options": [
-    "Perché un compratore in Olanda sarebbe disposto a pagare molto di più",
+    "Perché un compratore in Olanda avrebbe pagato molto di più",
     "Perché la legge inglese teneva fisso il prezzo del bestiame",
-    "Perché gli allevatori aspetterebbero più denaro in Inghilterra"
+    "Perché gli allevatori avrebbero atteso più denaro in Inghilterra"
    ]
   },
   "money-trade-considered-017": {
@@ -262,9 +262,9 @@
   },
   "money-trade-considered-018": {
    "headline": "Un pagamento oggi pesa più di uno lontano",
-   "insight": "L’affitto di un anno che hai in mano si può prestare e farlo crescere, tanto che dopo cinquant’anni vale molti anni di affitto. Per questo una promessa per un futuro lontano vale molto meno della stessa somma adesso. Sommare pagamenti lontani come se fossero già qui fa sembrare un piano più ricco di quanto sia.",
+   "insight": "L’affitto di un anno che hai in mano puoi prestarlo e farlo crescere, tanto che dopo cinquant’anni vale molti anni di affitto. Per questo una promessa per un futuro lontano vale molto meno della stessa somma adesso. Sommare pagamenti lontani come se fossero già qui fa sembrare un piano più ricco di quanto sia.",
    "takeaway": "Scegli un piccolo lavoro che hai promesso di fare prima o poi e finiscilo oggi prima di cena.",
-   "sourceQuote": "Nessuna anticipazione è pari a ciò che già esiste. l’affitto di un anno ora vale 15 anni di affitto tra 50 anni, perché quel denaro dato a interesse, per quel tempo ne produrrà altrettanto.",
+   "sourceQuote": "Nessuna anticipazione è pari a ciò che già esiste. l’affitto di un anno ora vale 15 anni di affitto tra 50 anni, perché quel denaro dato a interesse, entro quel tempo produrrà tanto.",
    "sourceCitation": "Money and Trade Considered, capitolo VI: Esame della proposta presentata al Parlamento dal dott. H. C. (1705; Project Gutenberg #70784)",
    "deepDive": "Law sta esaminando un piano rivale presentato al Parlamento scozzese da un certo dott. H. C., Hugh Chamberlen. Prevedeva di emettere carta moneta a fronte di affitti da pagare in 45 anni o più, contando ogni pagamento futuro per il suo intero importo. Law pensava che quelle banconote sarebbero presto state scambiate ben al di sotto dell’argento, qualunque cosa ordinasse il Parlamento.\n\nAnche il suo piano si basava sulla terra, e Chamberlen si era lamentato che Law gli avesse copiato l’idea. Law risponde che prestare con la terra in garanzia era un’usanza molto più antica di entrambi i piani. La differenza, secondo lui, stava in quanto ciascuno dei due credeva che la terra valesse oggi.\n\nIl principio è ormai alla base della finanza, dove si chiama valore attuale. La grandezza dell’effetto dipende dal tasso d’interesse, e il quindici di Law presuppone un tasso comune al suo tempo. È una regola sulle somme di denaro. Non dice che le persone che vivranno tra cinquant’anni contino di meno.",
    "bridgePrompt": "Come posso confrontare ciò che ottengo ora con ciò che otterrò più avanti?",
@@ -272,7 +272,7 @@
    "options": [
     "Può fruttare interessi in tutti gli anni che stanno in mezzo",
     "Si paga in argento, mentre quello futuro si paga in carta",
-    "Viene da terre che per allora saranno ormai sfruttate"
+    "Viene da terre che per allora saranno ormai esaurite"
    ]
   },
   "money-trade-considered-019": {
@@ -292,9 +292,9 @@
   },
   "money-trade-considered-020": {
    "headline": "La terra cambia coltura se cambiano i gusti",
-   "insight": "La gente può lasciare l’avena per il frumento, o smettere di fare monete con l’argento, e allora avena e argento perdono parte del loro valore. Un campo, invece, si può seminare con qualsiasi cosa sia richiesta dopo. Law vedeva nella terra la base più stabile per il denaro, perché è la fonte di molti beni e non è legata a nessuno.",
+   "insight": "La gente può lasciare l’avena per il frumento, o smettere di fare monete con l’argento, e allora avena e argento perdono parte del loro valore. Un campo, invece, si può seminare con qualsiasi cosa sia richiesta dopo. Law vedeva nella terra la base più stabile per il denaro, perché è la fonte di molti beni e non è legata a nessuno in particolare.",
    "takeaway": "Trasforma un vaso, un barattolo o una mensola che non usi più come prima in qualcosa che ti serve questa settimana.",
-   "sourceQuote": "ma la terra non può perdere nessuno dei suoi usi. perché, siccome ogni cosa è prodotta dalla terra, la terra deve conservare il suo valore, perché può essere volta a produrre i beni che sono in uso. se il frumento è usato di più, e l’avena di meno, poiché la terra può produrre entrambi, sarà volta a produrre ciò che è più usato, perché di maggior valore.",
+   "sourceQuote": "ma la terra non può perdere nessuno dei suoi usi. perché, come ogni cosa è prodotta dalla terra, così la terra deve conservare il suo valore, poiché può essere volta a produrre i beni che sono in uso. se il frumento è usato di più, e l’avena di meno, poiché la terra può produrre entrambi, sarà volta a produrre ciò che è più usato, perché di maggior valore.",
    "sourceCitation": "Money and Trade Considered, capitolo VII: La proposta e le ragioni a suo favore (1705; Project Gutenberg #70784)",
    "deepDive": "È il cuore della tesi di Law a favore di una carta moneta garantita dalla terra. L’argento, sostiene, può perdere il suo uso come denaro, e perfino come vasellame, se un altro materiale si presta meglio. La terra resta necessaria attraverso ogni cambio di moda, e la sua quantità non cresce.\n\nScriveva per un paese in cui quasi tutta la ricchezza stava nei campi e negli affitti, e l’argento era terribilmente scarso. A un Parlamento pieno di proprietari terrieri, l’idea che la Scozia possedesse già la materia prima del proprio denaro doveva sembrare attraente.\n\nQuel “deve” afferma troppo. Il suolo si esaurisce, le città declinano e i prezzi della terra sono crollati in molti luoghi e periodi. La terra è anche difficile da dividere o vendere in fretta, un grave difetto per qualcosa che deve garantire il denaro. Il punto più modesto è valido: ciò che ha molti usi possibili è meno esposto quando uno di essi scompare.",
    "bridgePrompt": "Come posso restare utile quando ciò che la gente vuole continua a cambiare?",
@@ -306,7 +306,7 @@
    ]
   },
   "money-trade-considered-021": {
-   "headline": "I conti aperti aiutano a dare fiducia",
+   "headline": "Conti trasparenti aiutano a fidarsi di un sistema",
    "insight": "Law voleva che la gente accettasse la carta emessa da un ufficio pubblico, e sapeva che avrebbe chiesto chi lo teneva d’occhio. Così inserì il controllo nel piano. Un comitato lo avrebbe ispezionato, ogni membro del parlamento avrebbe potuto leggere i conti e i risultati sarebbero stati stampati. È più facile fidarsi quando chiunque può controllare.",
    "takeaway": "Appendi al frigo il bilancio di casa o l’elenco delle faccende, dove possa leggerlo chiunque viva lì.",
    "sourceQuote": "un comitato del parlamento dev’essere nominato per ispezionare la gestione, i libri devono essere aperti all’ispezione di ogni membro del parlamento, e lo stato della commissione dev’essere pubblicato a stampa.",
@@ -338,7 +338,7 @@
   "money-trade-considered-023": {
    "headline": "Esamina un’idea prima di copiarla o scartarla",
    "insight": "Il fatto che altri facciano una cosa conta un po’ a suo favore, e il fatto che l’abbiano rifiutata conta un po’ contro. Nessuno dei due chiude la questione. La loro situazione può essere diversa dalla tua, quindi ciò che ha aiutato loro può non funzionare per te. La cosa sensata è guardare la proposta in sé e poi decidere.",
-   "takeaway": "Prova una volta la ricetta preferita o la routine del mattino di un amico e tieni solo le parti che fanno per te.",
+   "takeaway": "Prova una volta la ricetta preferita di un amico o il suo modo di cominciare la giornata, e tieni solo le parti che fanno per te.",
    "sourceQuote": "Quando una cosa proposta è già stata praticata da altre nazioni, è una presunzione in favore di tale proposta; ed è una presunzione contro di essa, se è stata rifiutata: ma una nazione saggia non dovrebbe lasciarsi determinare dall’esempio a seguire o a rifiutare senza esaminare.",
    "sourceCitation": "Money and Trade Considered, capitolo VII: La proposta e le ragioni a suo favore (1705; Project Gutenberg #70784)",
    "deepDive": "I critici avevano detto che il piano di Law era nuovo e non era stato provato in nessun paese. Lui risponde verso la fine del suo capitolo più lungo. Essere nuova, dice, non è un argomento contro una proposta fatta per il bene di tutti, e l’esempio altrui va esaminato prima di seguirlo.\n\nIn fatto di denaro, pensava, l’esempio era una guida particolarmente cattiva. I governi avevano provato misure opposte in condizioni simili, ed erano passati dall’una all’altra solo perché la prima era fallita. Per lui era il segno che la natura del denaro non era ancora ben compresa.\n\nSta difendendo il proprio progetto, e vale la pena ricordarlo. Anche la cautela degli scettici aveva un suo valore, perché un piano nuovo non ha una storia che possa rivelarne i difetti. Una piccola prova è spesso il modo migliore per rispettare entrambe le posizioni.",
@@ -351,7 +351,7 @@
    ]
   },
   "money-trade-considered-024": {
-   "headline": "La povertà può causare i difetti che le attribuiscono",
+   "headline": "La povertà può generare i difetti a cui viene attribuita",
    "insight": "Nel 1705 la povertà della Scozia veniva spiegata dicendo che gli scozzesi erano pigri e disonesti per natura. Law mise gli anelli della catena in un altro ordine. Il cattivo governo rende povero un paese, e la povertà logora le abitudini e l’onestà. Visti così, i difetti sono un risultato, e una gestione migliore potrebbe cambiarli.",
    "takeaway": "Chiedi a chi fatica a portare a termine un compito che cosa glielo impedisce, prima di dare consigli.",
    "sourceQuote": "è più ragionevole pensare che la pigrizia e la mancanza di onestà siano vizi, conseguenze della povertà; e la povertà conseguenza di un’amministrazione difettosa.",
@@ -367,26 +367,26 @@
   },
   "money-trade-considered-025": {
    "headline": "Un effetto può diventare una causa",
-   "insight": "Comprare all’estero più di quanto vendeva aveva prosciugato il denaro della Scozia. Law fece notare che il circolo girava anche nell’altro senso. Con poco denaro c’era poco lavoro, quindi si produceva e si vendeva meno, e ancora più denaro se ne andava. In un circolo così puoi cominciare a riparare da qualsiasi punto tu riesca a raggiungere.",
+   "insight": "Comprando all’estero più di quanto vendeva, la Scozia era rimasta senza denaro. Law fece notare che il circolo girava anche nell’altro senso. Con poco denaro c’era poco lavoro, quindi si produceva e si vendeva meno, e ancora più denaro se ne andava. In un circolo così puoi cominciare a riparare da qualsiasi punto tu riesca a raggiungere.",
    "takeaway": "Vai a letto mezz’ora prima stasera, se le serate di stanchezza continuano a farti fare tardi.",
-   "sourceQuote": "La maggior parte della gente pensa che la scarsità di denaro sia soltanto la conseguenza di un saldo dovuto; ma ne è la causa oltre che la conseguenza, e il modo efficace di portare il saldo dalla nostra parte è aggiungere al denaro.",
+   "sourceQuote": "La maggior parte della gente pensa che la scarsità di denaro sia soltanto la conseguenza di un saldo dovuto; ma ne è la causa oltre che la conseguenza, e il modo efficace di portare il saldo dalla nostra parte è accrescere il denaro.",
    "sourceCitation": "Money and Trade Considered, capitolo VIII: La misera condizione a cui è ridotto questo paese, nonostante i suoi vantaggi naturali (1705; Project Gutenberg #70784)",
    "deepDive": "Un “saldo dovuto” era quanto un paese doveva ancora dopo aver messo a confronto le vendite all’estero con gli acquisti. Il consiglio più comune era tagliare le importazioni finché i conti non tornavano, e il denaro sarebbe rientrato. Law aveva esaminato quel consiglio in un capitolo precedente e l’aveva trovato lento e incerto.\n\nLa sua strada parte dall’altro capo. Aggiungete denaro, e chi è senza lavoro potrà essere assunto. Produrrà più merci, se ne esporteranno di più e il saldo migliorerà. Stima perfino quanto si guadagnerebbe impiegando cinquantamila persone per metà dell’anno.\n\nIl punto controverso è l’ordine degli eventi. Il nuovo denaro può mettere al lavoro braccia inoperose, ma può anche far salire i prezzi o essere speso in importazioni. L’esperienza che Law fece più tardi in Francia mostrò quanto un piano del genere possa andare storto. La sua osservazione sui circoli è utile di per sé, perché molti problemi ostinati si nutrono dei propri risultati.",
-   "bridgePrompt": "Come posso spezzare un’abitudine che continua ad alimentarsi da sola?",
+   "bridgePrompt": "Come posso spezzare un circolo che continua ad alimentarsi da sola?",
    "question": "Come descrive Law la scarsità di denaro?",
    "options": [
-    "Come effetto dei debiti esteri, da curare tagliando gli acquisti",
+    "Come effetto dei debiti esteri, da curare tagliando le importazioni",
     "Come causa dei debiti esteri e mai come un loro effetto",
     "Come effetto dei debiti esteri e insieme come loro causa"
    ]
   },
   "money-trade-considered-026": {
    "headline": "Il buon lavoro può fermarsi per mancanza di contante",
-   "insight": "I tessitori vicino a Perth hanno stoffa da vendere, e i mercanti sanno dove renderebbe un guadagno. Nessuno ha il denaro per comprarla subito e aspettare il ritorno. Così la stoffa resta ferma, i telai si fermano e i prezzi calano. La bravura e la domanda ci sono entrambe: manca il mezzo per collegarle.",
-   "takeaway": "Paga a una piccola attività o a chi ti ha aiutato ciò che devi il giorno stesso in cui arriva il conto.",
+   "insight": "I tessitori vicino a Perth hanno stoffa da vendere, e i mercanti sanno dove renderebbe un guadagno. Nessuno ha il denaro per comprarla subito e aspettare il ritorno. Così la stoffa resta invenduta, i telai si fermano e i prezzi calano. La bravura e la domanda ci sono entrambe: manca il mezzo per collegarle.",
+   "takeaway": "Paga ciò che devi a una piccola attività o a chi ti ha aiutato il giorno stesso in cui arriva il conto.",
    "sourceQuote": "se potessero avere credito per esse, tuttavia questa gente di campagna dovrebbe restare inattiva finché A. B. e C. non la paghino con i ricavi dall’estero. così, per mancanza di denaro con cui fare gli scambi, le merci calano di valore, e la manifattura deperisce.",
    "sourceCitation": "Money and Trade Considered, capitolo VIII: La misera condizione a cui è ridotto questo paese, nonostante i suoi vantaggi naturali (1705; Project Gutenberg #70784)",
-   "deepDive": "Law chiede ai lettori di immaginare tele di lino e saie per un valore di 20.000 sterline che restano invendute intorno a Perth e Stirling. I produttori sono molti e piccoli, e non conoscono nessuno oltremare. Tre mercanti, chiamati A. B. e C., le esporterebbero volentieri. Non riescono a ottenere prestiti, benché abbiano buone garanzie. Anche se i produttori affidassero loro la merce, non avrebbero entrate fino al ritorno delle navi.\n\nÈ una delle scene più chiare di un libro pieno di cifre, e mostra che cosa intende quando dice che il commercio dipende dal denaro. Oggi la chiameremmo mancanza di liquidità o di capitale circolante.\n\nPiù contante non aiuta ogni impresa in difficoltà. Certe merci restano invendute perché nessuno le vuole. L’esempio di Law è costruito con cura in modo che i compratori esistano e manchi solo il denaro nel mezzo, ed è proprio il caso in cui il credito fa più bene.",
+   "deepDive": "Law chiede ai lettori di immaginare tele di lino e saie per un valore di 20.000 sterline che restano invendute intorno a Perth e Stirling. I produttori sono molti e piccoli, e non conoscono nessuno oltremare. Tre mercanti, chiamati A. B. e C., le esporterebbero volentieri. Non riescono a ottenere prestiti, benché abbiano buone garanzie. Anche se i produttori affidassero loro la merce, resterebbero senza entrate fino al ritorno delle navi.\n\nÈ una delle scene più chiare di un libro pieno di cifre, e mostra che cosa intende quando dice che il commercio dipende dal denaro. Oggi la chiameremmo mancanza di liquidità o di capitale circolante.\n\nPiù contante non aiuta ogni impresa in difficoltà. Certe merci restano invendute perché nessuno le vuole. L’esempio di Law è costruito con cura in modo che i compratori esistano e manchi solo il denaro nel mezzo, ed è proprio il caso in cui il credito fa più bene.",
    "bridgePrompt": "Come può una piccola impresa sopravvivere mentre aspetta di essere pagata?",
    "question": "Perché l’attività dei tessitori deperisce nell’esempio di Law?",
    "options": [
