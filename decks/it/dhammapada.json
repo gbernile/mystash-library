@@ -3,6 +3,7 @@
  "book": "dhammapada",
  "title": "Dhammapada",
  "author": "Tradizionale",
+ "reviewed": true,
  "cards": {
   "dhammapada-001": {
    "headline": "Riflettere aiuta a frenare gli impulsi",
@@ -31,7 +32,7 @@
    "options": [
     "Ricevendo solo ciò che non lascerà tracce di nettare",
     "Ricevendo ciò che gli è offerto senza danneggiarne la fonte",
-    "Ricevendo ciò che porta al villaggio la massima fama"
+    "Ricevendo tutto ciò che porta al villaggio la massima fama"
    ]
   },
   "dhammapada-003": {
@@ -40,7 +41,7 @@
    "takeaway": "Proponi di usare in modo nuovo un’abilità che ti piace per aiutare qualcuno.",
    "sourceQuote": "Come da un mucchio di fiori si possono fare molti tipi di ghirlande, così molte cose buone può compiere un mortale, una volta nato.",
    "sourceCitation": "Dhammapada, Capitolo IV, I fiori, verso 53 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
-   "deepDive": "Il Dhammapada comunica spesso un tema morale attraverso i materiali più comuni. Qui un mucchio di fiori fornisce ciò che serve per fare diverse ghirlande. I fiori a disposizione non impongono un’unica composizione inevitabile. Con ogni scelta si può costruire qualcosa di diverso.\n\nLa seconda metà del verso collega questa possibilità alle molte cose buone che una persona può compiere. In questa raccolta di insegnamenti buddhisti, i fiori diventano l’immagine delle scelte che si aprono a una persona nel corso della vita. Si può aiutare in modi diversi anche quando le risorse sono più o meno le stesse.\n\nPer esempio, chi conosce bene un quartiere potrebbe aiutare a tenerne aggiornate le memorie locali, oppure guidare un visitatore che si è perso. Sono usi diversi di conoscenze simili. Nessuno dei due è l’unico giusto. L’esempio dei fiori invita a notare la varietà che sta dentro un’occasione, invece di trascurare delle possibilità perché hanno forme diverse.",
+   "deepDive": "Il Dhammapada comunica spesso un tema morale attraverso i materiali più comuni. Qui un mucchio di fiori fornisce ciò che serve per fare diverse ghirlande. I fiori a disposizione non impongono un’unica composizione inevitabile. Con ogni scelta si può costruire qualcosa di diverso.\n\nLa seconda metà del verso collega questa possibilità alle molte cose buone che una persona può compiere. In questa raccolta di insegnamenti buddhisti, i fiori diventano l’immagine delle scelte che si aprono a una persona nel corso della vita. Si può aiutare in modi diversi anche quando le risorse sono più o meno le stesse.\n\nPer esempio, chi conosce bene un quartiere potrebbe aiutare a tenerne aggiornato l’archivio locale, oppure guidare un visitatore che si è perso. Sono usi diversi di conoscenze simili. Nessuno dei due è l’unico giusto. L’esempio dei fiori invita a notare la varietà che sta dentro un’occasione, invece di trascurare delle possibilità perché hanno forme diverse.",
    "bridgePrompt": "Come potrei usare in un altro modo una cosa che so fare bene?",
    "question": "Che cosa illustra il mucchio di fiori?",
    "options": [
@@ -60,7 +61,7 @@
    "question": "Come descrive il verso la conoscenza della persona venerabile?",
    "options": [
     "È libera dalla credulità e conosce ciò che è increato",
-    "È libera dalla fede in ogni forma di intuizione spirituale",
+    "È libera dalla fede in qualsiasi forma di intuizione spirituale",
     "È libera dalla brama e accetta ogni affermazione sulla fiducia"
    ]
   },
@@ -70,7 +71,7 @@
    "takeaway": "Spiega con parole tue una tecnica dopo che qualcuno ti ha mostrato come funziona.",
    "sourceQuote": "Se uno stolto frequenta un saggio anche per tutta la vita, percepirà la verità tanto poco quanto un cucchiaio percepisce il sapore della zuppa.",
    "sourceCitation": "Dhammapada, Capitolo V, Lo stolto, verso 64 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
-   "deepDive": "Un cucchiaio può restare a lungo a contatto con la zuppa, trasportarla e avere un ruolo essenziale nel portarla a qualcuno. Ma tutto questo non vuol dire assaggiarla. Il paragone mostra la differenza tra stare vicino a qualcosa e farlo proprio.\n\nNel verso successivo il Dhammapada contrappone al cucchiaio la lingua: anche una breve frequentazione può bastare a chi è pronto a cogliere la verità. Nella raccolta buddhista, le due immagini descrivono come le persone reagiscono alla saggezza.\n\nImmagina di guardare qualcuno che ripara una bicicletta. Chi ha osservato più volte il procedimento potrebbe saper descrivere l’ordine dei passaggi, ma non avere ancora chiaro perché un certo pezzo va regolato. Una spiegazione o un esempio nuovo possono rivelare qualcosa che il semplice elenco delle presenze non dice. Il paragone non significa che frequentare persone preparate sia inutile. Suggerisce che conta ciò che chi impara fa di quell’occasione.",
+   "deepDive": "Un cucchiaio può restare a lungo a contatto con la zuppa, trasportarla e avere un ruolo essenziale nel portarla a qualcuno. Ma tutto questo non vuol dire assaggiarla. Il paragone mostra la differenza tra stare vicino a qualcosa e farlo proprio.\n\nNel verso successivo il Dhammapada contrappone al cucchiaio la lingua: anche una breve frequentazione può bastare a chi è pronto a cogliere la verità. Nella raccolta buddhista, le due immagini descrivono come le persone reagiscono alla saggezza.\n\nImmagina di guardare qualcuno che ripara una bicicletta. Chi ha osservato più volte il procedimento potrebbe saper descrivere l’ordine dei passaggi, ma non avere ancora chiaro perché un certo pezzo va regolato. Una spiegazione o un esempio nuovo possono rivelare qualcosa che il semplice essere stati presenti non dice. Il paragone non significa che frequentare persone preparate sia inutile. Suggerisce che conta ciò che chi impara fa di quell’occasione.",
    "bridgePrompt": "Come capisco se ho compreso una cosa o se la riconosco soltanto?",
    "question": "Che cosa illustra il fatto che il cucchiaio non senta il sapore della zuppa?",
    "options": [
@@ -96,8 +97,8 @@
   },
   "dhammapada-007": {
    "headline": "Un buon fine non giustifica mezzi sleali",
-   "insight": "Il verso pone dei limiti al modo in cui la persona saggia cerca il successo. In questo insegnamento buddhista, un vantaggio ottenuto con mezzi sleali non diventa ammirevole perché va a beneficio di qualcun altro.",
-   "takeaway": "Presenta onestamente i costi quando consigli a una persona amica un acquisto che speri faccia.",
+   "insight": "Il verso pone dei limiti al modo in cui la persona saggia cerca il successo. In questo insegnamento buddhista, un vantaggio ottenuto con mezzi sleali non diventa ammirevole per il fatto che va a beneficio di qualcun altro.",
+   "takeaway": "Parla con onestà dei costi quando consigli a un amico qualcosa che speri comprerà.",
    "sourceQuote": "Se, per sé stesso o per gli altri, un uomo non desidera né un figlio, né ricchezza, né potere, e se non desidera il proprio successo con mezzi sleali, allora è buono, saggio e virtuoso.",
    "sourceCitation": "Dhammapada, Capitolo VI, Il saggio (Pandita), verso 84 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
    "deepDive": "Il Capitolo VI descrive le virtù dei saggi con una serie di paragoni e di ritratti morali. Questo verso nomina la ricchezza, il potere e l’avere un figlio, che rientrano nella posizione della raccolta sugli attaccamenti mondani. Distingue inoltre il cercare il successo dall’usare mezzi sleali per ottenerlo.\n\nLa prima parte non va intesa come se dichiarasse sbagliata, in ogni tradizione morale, qualsiasi normale ambizione familiare. L’ideale buddhista descritto qui implica una particolare visione dei desideri mondani. La questione dei mezzi usati per ottenere qualcosa, però, può presentarsi in molte altre circostanze.\n\nSupponi che qualcuno consigli a un amico un acquisto costoso perché pensa che gli sarà utile. Gli deve comunque un resoconto onesto dei costi e degli svantaggi. Quanto l’acquisto sia interessante e quanto siano attendibili le informazioni usate per promuoverlo sono due giudizi diversi. Nel verso, preoccuparsi per gli altri non rende la slealtà una strada accettabile verso il successo.",
@@ -112,8 +113,8 @@
   "dhammapada-008": {
    "headline": "Anche i piccoli gesti contano",
    "insight": "Goccia dopo goccia, l’acqua riempie un vaso. Il verso buddhista usa questa immagine per spiegare perché le buone azioni non vanno sminuite solo perché ciascuna è piccola.",
-   "takeaway": "Fai un piccolo gesto gentile che continui a rimandare perché ti sembrava poco importante.",
-   "sourceQuote": "Nessuno consideri il bene cosa da poco, dicendo in cuor suo: Non arriverà fino a me. Anche con il cadere di gocce d’acqua si riempie un vaso; il saggio si colma di bene, anche se lo raccoglie a poco a poco.",
+   "takeaway": "Fai un piccolo gesto gentile che hai rimandato finora perché ti sembrava poco importante.",
+   "sourceQuote": "Nessuno consideri il bene cosa da poco, dicendo in cuor suo: «Non arriverà fino a me». Anche con il cadere di gocce d’acqua si riempie un vaso; il saggio si colma di bene, anche se lo raccoglie a poco a poco.",
    "sourceCitation": "Dhammapada, Capitolo IX, Il male, verso 122 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
    "deepDive": "Il Capitolo IX usa l’immagine del vaso d’acqua in due versi vicini, applicandola prima al male e poi al bene. In questo secondo caso, le singole gocce sembrano quasi insignificanti rispetto alla capienza del recipiente. Eppure ciò che alla fine riempie il vaso sono proprio le gocce che vi cadono.\n\nL’immagine morale mette in discussione l’abitudine di misurare un’azione solo dalla grandezza del cambiamento che produce subito. Qui l’insegnamento buddhista dà valore al fare il bene anche quando nessun singolo gesto sembra notevole. Non promette che ogni serie di piccole azioni darà un certo risultato.\n\nImmagina che qualcuno del tuo palazzo faccia fatica a portare a casa la spesa. Tenergli la porta o offrirti di portare una borsa, una volta, forse cambia poco. Ogni gesto conta di per sé, e accorgersi di queste occasioni nel tempo può fare una differenza più grande. Le azioni modeste non escludono cambiamenti maggiori quando servono. L’immagine chiede di non trascurare ciò che si può fare solo perché è piccolo.",
    "bridgePrompt": "Quali piccoli gesti gentili si tende a trascurare?",
@@ -130,7 +131,7 @@
    "takeaway": "Sbriga una commissione necessaria che hai rimandato perché c’era un’alternativa più comoda.",
    "sourceQuote": "Le cattive azioni, e le azioni che ci fanno del male, sono facili da compiere; ciò che è benefico e buono, quello è molto difficile da compiere.",
    "sourceCitation": "Dhammapada, Capitolo XII, Il sé, verso 163 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
-   "deepDive": "Nel Capitolo XII la raccolta rivolge l’attenzione alla propria condotta, invece di concentrarsi solo sul potere o sul comportamento degli altri. Questo breve verso mette a confronto la facilità con cui si possono compiere certe azioni e la difficoltà di fare qualcosa di benefico.\n\nNon è una teoria secondo cui una qualsiasi quantità di sforzo garantirebbe il valore morale. Indica piuttosto una difficoltà particolare per chi ha già riflettuto su un’azione e l’ha giudicata benefica. Che un’alternativa sia più comoda nell’immediato non dimostra che sia la scelta migliore.\n\nPer esempio, restituire in tempo una cosa presa in prestito può richiedere un viaggio in più. Tenerla fino alla prossima occasione comoda può essere più facile per chi l’ha presa, ma meno utile per chi la possiede. Programmare prima la restituzione potrebbe rendere più facile fare la cosa giusta. Il verso non chiede di rendere un compito più difficile del necessario. Richiama l’attenzione sulla distanza che può esserci tra la facilità di un’azione e la qualità di ciò che si fa.",
+   "deepDive": "Nel Capitolo XII la raccolta rivolge l’attenzione alla propria condotta, invece di concentrarsi solo sul potere o sul comportamento degli altri. Questo breve verso mette a confronto la facilità con cui si possono compiere certe azioni e la difficoltà di fare qualcosa di benefico.\n\nNon è una teoria secondo cui una qualsiasi quantità di sforzo garantirebbe il valore morale. Indica piuttosto una difficoltà particolare per chi ha già riflettuto su un’azione e l’ha giudicata benefica. Che un’alternativa sia più comoda nell’immediato non dimostra che sia la scelta migliore.\n\nPer esempio, restituire in tempo una cosa presa in prestito può richiedere un giro in più. Tenerla fino alla prossima occasione comoda può essere più facile per chi l’ha presa, ma meno utile per chi la possiede. Programmare prima la restituzione potrebbe rendere più facile fare la cosa giusta. Il verso non chiede di rendere un compito più difficile del necessario. Richiama l’attenzione sulla distanza che può esserci tra la facilità di un’azione e la qualità di ciò che si fa.",
    "bridgePrompt": "Come posso rendere più facile iniziare una cosa utile ma difficile?",
    "question": "Quale contrasto traccia il verso tra azioni buone e cattive?",
    "options": [
@@ -142,8 +143,8 @@
   "dhammapada-010": {
    "headline": "Una vita cambiata può brillare come la luna",
    "insight": "Chi un tempo era sconsiderato può cambiare modo di vivere, dice il verso. E celebra questo cambiamento con l’immagine buddhista della luna che esce da dietro le nuvole.",
-   "takeaway": "Riconosci un vero miglioramento nel comportamento di qualcuno, senza far finta che il passato non sia mai esistito.",
-   "sourceQuote": "Colui che prima era sconsiderato e poi è diventato sobrio illumina questo mondo, come la luna liberata dalle nuvole.",
+   "takeaway": "Riconosci un vero miglioramento nel comportamento di qualcuno, senza far finta che le sue azioni passate non ci siano mai state.",
+   "sourceQuote": "Colui che prima era sconsiderato e poi è diventato assennato illumina questo mondo, come la luna liberata dalle nuvole.",
    "sourceCitation": "Dhammapada, Capitolo XIII, Il mondo, verso 172 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
    "deepDive": "Il Capitolo XIII sviluppa diverse immagini di luminosità legate alla vita morale. Qui la luna c’era anche mentre le nuvole la coprivano, e quando se ne vanno appare in una condizione diversa. Il verso applica questa immagine a chi ha cambiato comportamento.\n\nIl suo interesse morale non sta nel fissare i tempi del cambiamento personale, né nel suggerire che un breve periodo di buona condotta cancelli da solo le conseguenze delle scelte precedenti. Il paragone fa piuttosto spazio al cambiamento stesso nel racconto che si fa di una persona. La raccolta buddhista accoglie con favore il passaggio dalla sconsideratezza a un modo di vivere più attento.\n\nChi ha deluso ripetutamente gli altri può, col tempo, trovare un modo affidabile di mantenere le promesse. Un giudizio può riconoscere i problemi passati e insieme il miglioramento dimostrato. Non occorre cancellare una parte della storia per valutare onestamente l’altra. Riconoscere un cambiamento non obbliga a concedere fiducia prima che sia stata meritata. L’immagine della luna dà un posto luminoso a qualità preziose che emergono più tardi.",
    "bridgePrompt": "Come possiamo riconoscere un cambiamento senza dimenticare ciò che è successo prima?",
@@ -171,11 +172,11 @@
   },
   "dhammapada-012": {
    "headline": "Di che cosa parlano le Quattro Nobili Verità",
-   "insight": "Il dolore, la sua origine, la sua fine e la via in otto parti: in questo testo buddhista sono i temi delle Quattro Nobili Verità. Il verso li presenta come parti di un insegnamento religioso centrale.",
+   "insight": "Il dolore, la sua origine, la sua fine e l’ottuplice sentiero: in questo testo buddhista sono i temi delle Quattro Nobili Verità. Il verso li presenta come parti di un insegnamento religioso centrale.",
    "takeaway": "Ascolta con mente aperta quando qualcuno spiega come la sua tradizione intende la sofferenza.",
-   "sourceQuote": "Cioè il dolore, l’origine del dolore, la distruzione del dolore e la santa via in otto parti che conduce a placare il dolore",
+   "sourceQuote": "Cioè il dolore, l’origine del dolore, la distruzione del dolore e il santo ottuplice sentiero che conduce all’acquietarsi del dolore",
    "sourceCitation": "Dhammapada, Capitolo XIV, Il Buddha (Il Risvegliato), verso 191 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
-   "deepDive": "Il verso 191 fa parte di un passo che si apre raccontando di persone che cercano rifugio in luoghi diversi. Il verso 190 introduce poi il rifugio nel Buddha, nella Legge e nella Chiesa, secondo il vocabolario di questa traduzione dell’Ottocento. Il verso successivo nomina quelle che il precedente chiama le quattro sante verità.\n\nSi presentano una condizione, una spiegazione della sua origine, la sua cessazione e una via legata a quella cessazione. Il riferimento a una santa via in otto parti è parte integrante del quarto elemento della formula. È la descrizione di una dottrina religiosa buddhista. Le parole sul dolore non vanno prese come una garanzia generale di salute, né come un consiglio su come curare i sintomi di una persona.\n\nAltre traduzioni usano parole un po’ diverse per presentare questi insegnamenti, perciò è importante sapere quale edizione si sta leggendo. La struttura in quattro parti aiuta a capire come la tradizione collega questi temi, invece di vedere nel passo una serie di affermazioni isolate. Il verso seguente completa la descrizione del rifugio e ne spiega l’importanza religiosa.",
+   "deepDive": "Il verso 191 fa parte di un passo che si apre raccontando di persone che cercano rifugio in luoghi diversi. Il verso 190 introduce poi il rifugio nel Buddha, nella Legge e nella Chiesa, secondo il vocabolario di questa traduzione dell’Ottocento. Il verso successivo nomina quelle che il precedente chiama le quattro sante verità.\n\nSi presentano una condizione, una spiegazione della sua origine, la sua cessazione e una via legata a quella cessazione. Il riferimento a un santo ottuplice sentiero, cioè in otto parti, è parte integrante del quarto elemento della formula. È la descrizione di una dottrina religiosa buddhista. Le parole sul dolore non vanno prese come una garanzia generale di salute, né come un consiglio su come curare i sintomi di una persona.\n\nAltre traduzioni usano parole un po’ diverse per presentare questi insegnamenti, perciò è importante sapere quale edizione si sta leggendo. La struttura in quattro parti aiuta a capire come la tradizione collega questi temi, invece di vedere nel passo una serie di affermazioni isolate. Il verso seguente completa la descrizione del rifugio e ne spiega l’importanza religiosa.",
    "bridgePrompt": "In che modo sono collegate le Quattro Nobili Verità in questa traduzione?",
    "question": "Quali temi compongono le quattro verità nominate in questo passo?",
    "options": [
@@ -185,8 +186,8 @@
    ]
   },
   "dhammapada-013": {
-   "headline": "Che succede se vincere non conta più?",
-   "insight": "In questo verso buddhista, la vittoria lascia infelici gli sconfitti, mentre la serenità nasce dal rinunciare sia alla vittoria sia alla sconfitta. Mette in dubbio il bisogno di misurare ogni risultato da chi ha vinto.",
+   "headline": "Che cosa succede quando vincere non conta più?",
+   "insight": "In questo verso buddhista, la vittoria lascia infelici gli sconfitti, mentre la serenità nasce dal rinunciare sia alla vittoria sia alla sconfitta. Mette in dubbio il bisogno di misurare ogni risultato in base a chi ha vinto.",
    "takeaway": "Chiudi una discussione amichevole indicando un punto su cui siete d’accordo, invece di insistere per avere l’ultima parola.",
    "sourceQuote": "La vittoria genera odio, perché il vinto è infelice. Chi ha rinunciato sia alla vittoria sia alla sconfitta, costui, l’appagato, è felice.",
    "sourceCitation": "Dhammapada, Capitolo XV, La felicità, verso 201 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
@@ -233,7 +234,7 @@
    "headline": "L’argentiere toglie le impurità un po’ alla volta",
    "insight": "Il verso buddhista paragona il correggere sé stessi a un artigiano che toglie le impurità dall’argento a più riprese. Presenta il lavoro graduale come un modo per migliorare, invece di aspettarsi che tutto cambi in un colpo solo.",
    "takeaway": "Correggi un errore che ripeti nella tua routine quotidiana, poi datti il tempo di abituarti al cambiamento.",
-   "sourceQuote": "Il saggio soffi via le impurità del proprio sé come un argentiere soffia via le impurità dell’argento, una a una, a poco a poco, di tempo in tempo.",
+   "sourceQuote": "Il saggio soffi via le impurità del proprio sé come un argentiere soffia via le impurità dell’argento, una a una, a poco a poco, di quando in quando.",
    "sourceCitation": "Dhammapada, Capitolo XVIII, L’impurità, verso 239 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
    "deepDive": "Il Capitolo XVIII raccoglie immagini di impurità e di purificazione come parte dell’insegnamento morale e religioso della raccolta. Il verso 239 raffigura il lavoro graduale di un artigiano sull’argento, soffermandosi sulle singole impurità e sugli intervalli con cui vengono rimosse.\n\nIl paragone non è una descrizione letterale di come si raffina un metallo. Il suo interesse sta nel modo in cui il compito morale viene diviso in occasioni di correzione più gestibili. Riflette l’attenzione della raccolta buddhista per i cambiamenti graduali nella condotta e nella comprensione.\n\nChi continua a perdere le cose in casa potrebbe scoprire diverse cause: chiavi lasciate in posti diversi, scontrini ammucchiati, documenti riposti senza etichette. Cercare di risolvere tutti i possibili problemi in un pomeriggio dà poche indicazioni. Risolverne uno permette di capire che cosa è cambiato e di riconoscere che cosa è migliorato. Tornare più tardi sugli altri permette di fare il punto. L’immagine suggerisce un ritmo, non la pretesa di una perfezione immediata.",
    "bridgePrompt": "Quale piccolo cambiamento renderebbe più facile il miglioramento successivo?",
@@ -248,9 +249,9 @@
    "headline": "In ogni compito la trascuratezza è diversa",
    "insight": "Che cosa voglia dire trascurare dipende dalla responsabilità di cui si tratta. Il verso buddhista fa esempi diversi: le case vanno riparate, le preghiere vanno ripetute e una sentinella deve stare attenta.",
    "takeaway": "Ripara un piccolo guasto in casa prima che diventi un problema più grande.",
-   "sourceQuote": "La macchia delle preghiere è la non ripetizione; la macchia delle case, la mancata riparazione; la macchia del corpo è la pigrizia; la macchia della sentinella, la sbadataggine.",
+   "sourceQuote": "La macchia delle preghiere è la mancata ripetizione; la macchia delle case, la mancata riparazione; la macchia del corpo è la pigrizia; la macchia della sentinella, la sbadataggine.",
    "sourceCitation": "Dhammapada, Capitolo XVIII, L’impurità, verso 241 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
-   "deepDive": "Il verso 241 è costruito come una breve serie parallela, che abbina azioni e cose alla forma di trascuratezza che le riguarda. La ripetizione dello schema della frase fa notare i diversi modi in cui si compromettono attività a cui diamo valore. Un edificio si può trascurare non riparandolo; il compito di una sentinella dipende dall’attenzione, e il verso ne lega il fallimento alla sbadataggine.\n\nIl richiamo alle preghiere rispecchia pratiche del contesto morale e religioso buddhista della raccolta. Gli esempi mostrano che per ogni responsabilità bisogna dire con più precisione che cosa significhi trascurarla, invece di applicare un’unica etichetta generica a ogni mancanza.\n\nIn casa, la maniglia allentata di un armadietto può aver bisogno di essere stretta, una fattura dimenticata di un promemoria e una pianta in balcone di attenzione alle condizioni in cui cresce. L’invito a essere diligenti vale in generale, ma ognuna di queste cose richiede una cura diversa. La struttura del verso incoraggia a fare questa distinzione. I suoi esempi concreti collegano il valore da conservare alla specifica mancanza che lo danneggerebbe.",
+   "deepDive": "Il verso 241 è costruito come una breve serie parallela, che abbina azioni e cose alla forma di trascuratezza che le riguarda. La ripetizione dello schema della frase fa notare i diversi modi in cui si compromettono attività a cui diamo valore. Un edificio si può trascurare non riparandolo; il compito di una sentinella dipende dall’attenzione, e il verso ne lega il fallimento alla sbadataggine.\n\nIl richiamo alle preghiere rispecchia pratiche del contesto morale e religioso buddhista della raccolta. Gli esempi mostrano che per ogni responsabilità bisogna dire con più precisione che cosa significhi trascurarla, invece di applicare un’unica etichetta generica a ogni mancanza.\n\nIn casa, la maniglia allentata di un armadietto può aver bisogno di essere stretta, una fattura dimenticata di un promemoria e una pianta all’aperto di attenzione alle condizioni in cui cresce. L’invito a essere diligenti vale in generale, ma ognuna di queste cose richiede una cura diversa. La struttura del verso incoraggia a fare questa distinzione. I suoi esempi concreti collegano il valore da conservare alla specifica mancanza che lo danneggerebbe.",
    "bridgePrompt": "Che cosa vuol dire prendersi cura delle cose su cui contiamo ogni giorno?",
    "question": "Che cosa indica il verso come macchia delle case?",
    "options": [
@@ -315,7 +316,7 @@
    "question": "Quando il saggio dovrebbe lasciare il piccolo piacere?",
    "options": [
     "Quando qualcun altro sembra godere dello stesso piacere",
-    "Quando un piacere richiede poco tempo per goderlo appieno",
+    "Quando basta poco tempo per godersi appieno un piacere",
     "Quando rinunciarvi rende possibile un piacere più grande"
    ]
   },
@@ -323,19 +324,19 @@
    "headline": "Un albero abbattuto può ricrescere dalle radici",
    "insight": "Un albero tagliato può ricrescere se la radice sopravvive. In questa immagine buddhista, il dolore legato alla brama ritorna finché restano le condizioni che la alimentano.",
    "takeaway": "Scopri perché un problema di casa continua a ripresentarsi, prima di rimediare di nuovo solo a ciò che si vede.",
-   "sourceQuote": "Come un albero, anche se è stato abbattuto, resta saldo finché la sua radice è salva, e ricresce, così, se non si distrugge ciò che alimenta la sete, il dolore (della vita) ritornerà ancora e ancora.",
+   "sourceQuote": "Come un albero, anche se è stato abbattuto, resta saldo finché la sua radice è salva, e ricresce, così, se non si distrugge ciò che alimenta la sete, il dolore (della vita) ritornerà sempre di nuovo.",
    "sourceCitation": "Dhammapada, Capitolo XXIV, La sete, verso 338 (traduzione inglese di F. Max Müller, 1881; Project Gutenberg #2017)",
    "deepDive": "Il Capitolo XXIV usa la sete come metafora di forme di brama che la raccolta associa a un’insoddisfazione e a una schiavitù che si ripetono. Il verso 338 presenta un albero di cui si può tagliare la parte visibile mentre la radice resta viva. La ricrescita deriva da qualcosa che l’apparente correzione non ha toccato.\n\nIl verso usa l’albero all’interno di una più ampia visione religiosa buddhista del desiderio e del dolore che ritorna. La metafora non va scambiata per la promessa che cambiando una sola condizione si risolva ogni difficoltà personale.\n\nUn esempio comune è un armadietto che torna sempre in disordine perché le cose che servono più spesso sono difficili da raggiungere. Rimettere tutto a posto può essere necessario, ma non rende meno probabili altri problemi. Cambiare la disposizione dell’armadietto sarebbe un lavoro di tipo diverso. È utile distinguere tra occuparsi del singolo caso e affrontare le condizioni che ne rendono possibili altri, perché spiega come mai correzioni in apparenza soddisfacenti possano rivelarsi incomplete.",
-   "bridgePrompt": "Come posso guardare oltre i sintomi di un problema che si ripete ogni giorno?",
+   "bridgePrompt": "Come posso guardare oltre i sintomi di un problema quotidiano che si ripresenta?",
    "question": "Che cosa illustra nel verso la ricrescita dell’albero?",
    "options": [
-    "Il dolore può tornare finché restano le cause della brama",
+    "Il dolore può tornare finché resta ciò che alimenta la brama",
     "La brama finisce ogni volta che se ne tolgono gli ultimi effetti",
     "Il dolore può tornare anche quando la brama è del tutto finita"
    ]
   },
   "dhammapada-023": {
-   "headline": "I desideri possono diventare una nostra ragnatela",
+   "headline": "I desideri possono diventare una tela tessuta da noi",
    "insight": "Il ragno del verso corre lungo una tela che ha filato da sé. Questa immagine buddhista collega i desideri di una persona alle condizioni che quegli stessi desideri hanno contribuito a creare.",
    "takeaway": "Togli un passaggio inutile da un’abitudine che ti sei costruito e che ora richiede più tempo del necessario.",
    "sourceQuote": "Coloro che sono schiavi delle passioni corrono giù con la corrente (dei desideri), come un ragno corre giù per la tela che si è fatto da sé; quando l’hanno tagliata, alla fine, i saggi lasciano il mondo liberi da affanni, lasciandosi alle spalle ogni affetto.",
@@ -350,7 +351,7 @@
    ]
   },
   "dhammapada-024": {
-   "headline": "Per il Dhammapada il valore supera la nascita",
+   "headline": "Per il Dhammapada il valore non dipende dalla nascita",
    "insight": "In questo verso, non sono la nascita, la famiglia o l’aspetto a fare di qualcuno un brahmano. Il testo buddhista indica la verità e la rettitudine come le qualità che contano per il suo ideale religioso.",
    "takeaway": "Riconosci l’onestà o la correttezza di qualcuno verso gli altri, invece di lodarlo per le sue origini.",
    "sourceQuote": "Un uomo non diventa un brahmano per i capelli intrecciati, per la famiglia o per la nascita; colui in cui ci sono verità e rettitudine, quello è beato, quello è un brahmano.",
