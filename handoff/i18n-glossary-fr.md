@@ -157,3 +157,6 @@ Use the established French forms consistently in titles, citations and body text
 | conventionalism / frame of reference (Poincaré) | conventionnalisme / référentiel |
 | The Mind in the Making — James Harvey Robinson | The Mind in the Making — James Harvey Robinson (no established French title verified) |
 | rationalization / reverie / creative thought (Robinson) | rationalisation / rêverie / pensée créatrice |
+| Lombard Street — Walter Bagehot | Lombard Street ou le marché financier en Angleterre — Walter Bagehot |
+| bill of exchange / discounting (Bagehot) | effet de commerce / escompte |
+| consols / ultimate banking reserve (Bagehot) | fonds consolidés / réserve bancaire ultime |
