@@ -66,3 +66,8 @@ Use the established French forms consistently in titles, citations and body text
 | nautical mile | mille marin |
 | scrivener (Franklin) | rédacteur d’actes |
 | fuller (Aesop) | foulon |
+| Memoirs of Extraordinary Popular Delusions and the Madness of Crowds — Charles Mackay | Délires populaires extraordinaires et la folie des foules — Charles Mackay |
+| The Essays or Counsels, Civil and Moral — Francis Bacon | Essais de morale et de politique — Francis Bacon |
+| The Federalist Papers — Alexander Hamilton, James Madison, and John Jay | Le Fédéraliste — Alexander Hamilton, James Madison et John Jay |
+| junzi (Confucius) | homme de bien |
+| li (Confucius) | rites |
