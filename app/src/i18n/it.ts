@@ -13,7 +13,7 @@ const words: Dictionary = {
   'Something to try': 'Da provare',
   'Audio guide': 'Audioguida',
   'AI guide': 'Guida IA',
-  'My content': 'I miei contenuti',
+  'My content': 'Miei contenuti',
   'Visitors’ Book': 'Libro dei visitatori',
   'Visitors’ Wall': 'Parete dei visitatori',
   'Floor plan': 'Pianta del museo',
@@ -97,7 +97,7 @@ const words: Dictionary = {
   'The reception of the Museum of Human Ideas: a vaulted stone hall full of daylight, with three open arches behind the desk':
     'La reception del Museo delle Idee Umane: una sala di pietra a volta piena di luce, con tre archi aperti dietro il banco',
   'AI guide: ask a question': 'Guida IA: fai una domanda',
-  'My content: analyze a text of your own, or contribute to the museum': 'I miei contenuti: analizza un tuo testo o contribuisci al museo',
+  'My content: analyze a text of your own, or contribute to the museum': 'Miei contenuti: analizza un tuo testo o contribuisci al museo',
   'No visits yet': 'Ancora nessuna visita',
   '3 ideas': '3 idee',
   '{seen} of 3 ideas seen': '{seen} idee viste su 3',
