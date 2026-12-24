@@ -3,7 +3,7 @@
  "book": "economy-machinery-manufactures",
  "title": "Sull’economia delle macchine e delle manifatture",
  "author": "Charles Babbage",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "economy-machinery-manufactures-001": {
    "headline": "Un attrezzo ben studiato accorcia l’apprendistato",
@@ -26,7 +26,7 @@
    "takeaway": "Raggruppa per forma le posate e gli utensili di un cassetto, prima di provare a sistemarli uno per uno.",
    "sourceQuote": "Eppure questa è un’operazione che deve essere eseguita molte volte nella fabbricazione degli aghi; e la si compie in pochi minuti con un attrezzo semplicissimo",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 1: Fonti dei vantaggi che derivano dalle macchine e dalle manifatture (1832; Project Gutenberg #4238)",
-   "deepDive": "Babbage lo indica come uno degli attrezzi più semplici che conosca. Gli aghi stanno alla rinfusa in una scatola, puntati in tutte le direzioni. Un operaio li mette in un piccolo vassoio di lamiera di ferro, leggermente incavato sul fondo, e lo scuote con un lieve movimento nel senso della lunghezza. Quando due aghi si incrociano, cadono e finiscono uno accanto all’altro. Bastano tre o quattro minuti.\n\nL’esempio arriva all’inizio del primo capitolo, subito dopo la spiegazione della differenza tra un attrezzo e una macchina. Di solito un attrezzo è più semplice e si usa a mano. Questo non ha nemmeno una parte mobile.\n\nFunziona perché gli aghi sono lisci, sottili e non hanno sporgenze che si impiglino. Oggetti di un’altra forma richiederebbero un altro trucco. L’abitudine utile è osservare come si comporta una cosa quando la inclini, la scuoti o la versi, prima di maneggiare ogni pezzo separatamente.",
+   "deepDive": "Babbage lo indica come uno degli attrezzi più semplici che conosca. Gli aghi stanno alla rinfusa in una scatola, rivolti in tutte le direzioni. Un operaio li mette in un piccolo vassoio di lamiera di ferro, leggermente incavato sul fondo, e lo scuote con un lieve movimento nel senso della lunghezza. Quando due aghi si incrociano, cadono e finiscono uno accanto all’altro. Bastano tre o quattro minuti.\n\nL’esempio arriva all’inizio del primo capitolo, subito dopo la spiegazione della differenza tra un attrezzo e una macchina. Di solito un attrezzo è più semplice e si usa a mano. Questo non ha nemmeno una parte mobile.\n\nFunziona perché gli aghi sono lisci, sottili e non hanno sporgenze che si impiglino. Oggetti di un’altra forma richiederebbero un altro trucco. L’abitudine utile è osservare come si comporta una cosa quando la inclini, la scuoti o la versi, prima di maneggiare ogni pezzo separatamente.",
    "bridgePrompt": "Che cosa potresti ordinare più facilmente sfruttando la forma o la misura?",
    "question": "Perché è utile il semplice attrezzo per ordinare gli aghi?",
    "options": [
@@ -38,7 +38,7 @@
   "economy-machinery-manufactures-003": {
    "headline": "La regolarità conta più della sola velocità",
    "insight": "Una macchina che prima corre e poi rallenta lavora peggio e si consuma prima. Tenere un ritmo costante protegge sia il risultato sia l’apparecchio. Per questo gli ingegneri hanno costruito pezzi il cui unico compito è mantenere stabile la velocità: non aggiungono alcuna potenza, eppure rendono più utile l’intera macchina.",
-   "takeaway": "Imposta il frullatore su una velocità costante adatta all’impasto, invece di alzarla e abbassarla di continuo.",
+   "takeaway": "Imposta lo sbattitore su una velocità costante adatta all’impasto, invece di alzarla e abbassarla di continuo.",
    "sourceQuote": "L’uniformità e la regolarità della velocità con cui lavorano le macchine sono essenziali sia per il loro effetto sia per la loro durata.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 3: Regolare la forza (1832; Project Gutenberg #4238)",
    "deepDive": "Con questa frase si apre il breve capitolo di Babbage sulla regolazione della forza. Il primo esempio è il regolatore della macchina a vapore, un congegno che impedisce al motore di andare troppo veloce. La stessa idea, dice, controllava le ruote ad acqua che azionavano le filatrici e i mulini a vento che prosciugavano le paludi inglesi.\n\nAggiunge un caso del cantiere navale di Chatham, dove una pesante piattaforma usata per sollevare il legname scendeva sotto il controllo di un regolatore. Il peso era tale che il regolatore stesso veniva frenato facendolo girare nell’acqua.\n\nMacchine a vapore, mulini e cantieri ne avevano un gran bisogno, perché gli sbalzi di velocità sforzavano i pezzi e potevano essere pericolosi. Non tutti i lavori richiedono una sola velocità fissa, e alcuni dipendono da attenti cambi di ritmo. Il punto di Babbage è il controllo: una velocità adatta al lavoro, che non va alla deriva. Le sue macchine hanno quasi due secoli, quindi gli esempi sono ormai storia, e a restare è il principio.",
@@ -86,7 +86,7 @@
    "takeaway": "Leggi i consumi sull’ultima bolletta per vedere se hai usato più o meno del mese scorso.",
    "sourceQuote": "Sono di varie forme, ma tutti destinati a registrare il numero di piedi cubi di gas che è stato erogato.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 8: Registrare le operazioni (1832; Project Gutenberg #4238)",
-   "deepDive": "Quando Babbage scriveva, nel 1832, l’illuminazione a gas era ancora una novità, e gli era capitato spesso di vedere il gas usato con grande spreco. Il suo rimedio era semplice: fabbricare contatori a poco prezzo e metterne uno in ogni casa. Ne esistevano di varie forme, ma tutti registravano i piedi cubi erogati.\n\nMette il contatore del gas nel capitolo sulle macchine che contano e registrano. Poche righe dopo propone la stessa cosa alle società dell’acqua di Londra. L’acqua misurata, pensava, avrebbe salvato gran parte di quella che andava persa e messo fine a ingiuste differenze tra le tariffe applicate alle varie case.\n\nLa sua è una previsione, senza cifre a sostenerla. Installare e leggere i contatori costa, e non tutti reagiscono allo stesso modo a una bolletta. Un contatore, poi, non dice qual è il prezzo giusto. Dà a entrambe le parti un numero che possono controllare, e la discussione sul prezzo può partire da lì.",
+   "deepDive": "Quando Babbage scriveva, nel 1832, l’illuminazione a gas era ancora una novità, e gli era capitato spesso di vedere il gas usato con grande spreco. Il suo rimedio era semplice: fabbricare contatori a poco prezzo e metterne uno in ogni casa. Ne esistevano di varie forme, ma tutti registravano i piedi cubi erogati.\n\nMette il contatore del gas nel capitolo sulle macchine che contano e registrano. Poche righe dopo propone la stessa cosa alle società dell’acqua di Londra. L’acqua misurata, pensava, avrebbe salvato molta di quella che andava persa e messo fine a ingiuste differenze tra le tariffe applicate alle varie case.\n\nLa sua è una previsione, senza cifre a sostenerla. Installare e leggere i contatori costa, e non tutti reagiscono allo stesso modo a una bolletta. Un contatore, poi, non dice qual è il prezzo giusto. Dà a entrambe le parti un numero che possono controllare, e la discussione sul prezzo può partire da lì.",
    "bridgePrompt": "Che cosa ti dice il consumo reale che una tariffa fissa non dice?",
    "question": "Che cosa registra il contatore del gas?",
    "options": [
@@ -98,7 +98,7 @@
   "economy-machinery-manufactures-007": {
    "headline": "Tagli precisi lasciano più legno utile",
    "insight": "Il lavoro preciso spreca meno. Quando ogni taglio è netto e ogni pezzo esce identico, una parte maggiore della materia prima finisce nel prodotto finito e meno sul pavimento. Le macchine, quindi, non fanno solo risparmiare tempo. Con un materiale costoso, un attrezzo preciso può ripagarsi grazie a ciò che non rovina.",
-   "takeaway": "Prima di tagliare un foglio di carta da regalo, studia i tagli in modo che i ritagli restino più grandi e utili possibile.",
+   "takeaway": "Prima di tagliare un foglio di carta da regalo, studia i tagli in modo che gli avanzi restino il più grandi possibile e si possano riusare.",
    "sourceQuote": "La precisione con cui le macchine eseguono ogni operazione, e l’esatta somiglianza degli articoli così fabbricati, producono nel consumo della materia prima un’economia che in alcuni casi è di grande importanza.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 9: Il risparmio dei materiali impiegati (1832; Project Gutenberg #4238)",
    "deepDive": "Babbage apre un capitolo sul risparmio dei materiali con questa affermazione e la dimostra con un albero. Nei tempi più antichi, dice, il tronco veniva spaccato in poche parti e ognuna spianata con l’accetta o con l’ascia. Probabilmente andava sprecato almeno tanto legno quanto se ne ricavava in tavole. Con le tavole sottili la perdita era ancora maggiore.\n\nLa sega ha ribaltato la situazione. Tagliando tavole spesse si sprecava pochissimo. Anche con uno spessore di un pollice, la perdita non superava un ottavo del legno.\n\nSui limiti è onesto. Quando il legno viene tagliato in fogli sottilissimi per l’impiallacciatura, la segatura torna a prendersi una grossa fetta, perché ogni taglio è largo rispetto al foglio che produce. Il beneficio dipende quindi dal lavoro. Quanto faccia risparmiare un attrezzo migliore va calcolato caso per caso, tenendo d’occhio il prezzo dell’attrezzo e quello del materiale.",
@@ -161,9 +161,9 @@
    "takeaway": "Prima di preparare decine di biscotti, confronta il costo di una formina con la fatica di ritagliarli tutti a mano.",
    "sourceQuote": "L’entità dell’ordine fece sì che gli convenisse avviare la fabbricazione e costruire attrezzi apposta per quel lavoro.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 13: Distinzione tra fare e fabbricare (1832; Project Gutenberg #4238)",
-   "deepDive": "Babbage prende la storia dalla testimonianza resa al Parlamento da Henry Maudslay, un famoso ingegnere londinese. Il Navy Board, l’ufficio che riforniva la Marina, gli chiese serbatoi di ferro per l’acqua delle navi. Lui era restio, perché non era il suo campo, ma ne costruì uno di prova. Forare i suoi 1.680 buchi per i rivetti costò sette scellini.\n\nPoi la Marina propose un ordine grande e continuativo. Maudslay costruì attrezzi apposta, e il costo dei fori scese a nove pence a serbatoio. Ne consegnò novantotto alla settimana per sei mesi, e il prezzo di ciascuno calò da diciassette sterline a quindici.\n\nPer Babbage qui si vede il confine tra chi fa e chi fabbrica. Il primo pensa a fare bene il lavoro, mentre il fabbricante deve anche organizzare tutto il sistema per tenere bassi i costi. Gli attrezzi speciali, però, sono una scommessa. Se gli ordini si fermano, una macchina costruita per un solo prodotto può non avere altro da fare.",
+   "deepDive": "Babbage prende la storia dalla testimonianza resa al Parlamento da Henry Maudslay, un famoso ingegnere londinese. Il Navy Board, l’ufficio che riforniva la Marina, gli chiese serbatoi di ferro per l’acqua delle navi. Lui era restio, perché non era il suo campo, ma ne costruì uno di prova. Praticare i suoi 1.680 fori per i rivetti costò sette scellini.\n\nPoi la Marina propose un ordine grande e continuativo. Maudslay costruì attrezzi apposta, e il costo dei fori scese a nove pence a serbatoio. Ne consegnò novantotto alla settimana per sei mesi, e il prezzo di ciascuno calò da diciassette sterline a quindici.\n\nPer Babbage qui si vede il confine tra chi fa e chi fabbrica. Il primo pensa a fare bene il lavoro, mentre il fabbricante deve anche organizzare tutto il sistema per tenere bassi i costi. Gli attrezzi speciali, però, sono una scommessa. Se gli ordini si fermano, una macchina costruita per un solo prodotto può non avere altro da fare.",
    "bridgePrompt": "Quale attrezzo diventa conveniente se ripeti spesso lo stesso lavoro?",
-   "question": "Che cosa rese conveniente l’ordine più grande di serbatoi?",
+   "question": "Che cosa diventò conveniente grazie all’ordine più grande di serbatoi?",
    "options": [
     "Costruire nuovi attrezzi apposta per i serbatoi",
     "Comprare altri serbatoi per provare il primo progetto",
@@ -174,7 +174,7 @@
    "headline": "Certe qualità si nascondono sotto la superficie",
    "insight": "Alcune cose non si possono controllare senza rovinarle. Chi compra può guardare da ogni lato un oggetto di metallo lucente e non sapere comunque che cosa c’è sotto, perché per scoprirlo dovrebbe raschiarlo. Deve affidarsi a qualcosa di diverso dall’occhio, e un prodotto scadente può passare per buono.",
    "takeaway": "Cerca prove di durata indipendenti quando scegli un elettrodomestico di cui non puoi ispezionare l’interno.",
-   "sourceQuote": "Vi sono molti articoli di ferramenta che l’acquirente non può verificare al momento dell’acquisto, e nemmeno dopo, senza sfigurarli.",
+   "sourceQuote": "Vi sono molti articoli di ferramenta che l’acquirente non può verificare al momento dell’acquisto, e nemmeno dopo, senza deturparli.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 15: Sull’influenza della verifica sul prezzo (1832; Project Gutenberg #4238)",
    "deepDive": "L’esempio di Babbage sono le parti metalliche di finimenti per cavalli e carrozze. Quelle buone erano di robusto ferro battuto rivestito d’argento, fissato saldamente con una saldatura forte. Quelle economiche usavano la ghisa, più debole, e una sottilissima lamina d’argento attaccata con una saldatura dolce, che un po’ di calore bastava a staccare. In negozio sembravano uguali.\n\nLa differenza contava. Babbage dice che spesso capitavano gravi incidenti quando i finimenti cedevano per strada.\n\nIl passo fa parte di un capitolo su come la fatica di controllare le merci incide sul loro prezzo. Se la qualità è difficile da verificare, quella fatica diventa parte di ciò che paga chi compra. Non sta dicendo che ogni venditore imbrogli o che tutto ciò che costa poco sia cattivo. Il vuoto che descrive è quello che oggi cercano di colmare le prove, le garanzie e il buon nome del produttore, e ciascuno vale solo quanto le persone che ci stanno dietro.",
    "bridgePrompt": "Quale qualità di un prodotto ti interessa ma non si vede a occhio?",
@@ -182,17 +182,17 @@
    "options": [
     "La finitura può richiedere il confronto con prodotti simili",
     "Il costo di acquisto può superare il costo delle prove",
-    "Per verificare certe qualità può servire rovinare l’oggetto"
+    "Verificare certe qualità può voler dire rovinare l’oggetto"
    ]
   },
   "economy-machinery-manufactures-013": {
-   "headline": "Il prodotto di uno è materia prima altrui",
+   "headline": "Il prodotto di uno è la materia prima dell’altro",
    "insight": "Che cosa sia materia prima dipende dal punto di vista. Per chi fonde il minerale, una sbarra di ferro è un prodotto finito. Per il fabbricante di utensili che la compra, quella stessa sbarra è il punto di partenza. Quasi tutto ciò che chiamiamo grezzo è già passato per le mani di qualcun altro.",
    "takeaway": "Guarda la lista degli ingredienti di un piatto pronto e nota quali arrivano già lavorati.",
-   "sourceQuote": "Così il ferro, una volta ricavato dal minerale e reso malleabile, è in uno stato adatto a essere impiegato in una quantità di usi, ed è la materia prima con cui si fabbrica la maggior parte dei nostri attrezzi.",
+   "sourceQuote": "Così il ferro, una volta ricavato dal minerale e reso malleabile, è in uno stato adatto a essere impiegato in una moltitudine di usi utili, ed è la materia prima con cui si fabbrica la maggior parte dei nostri attrezzi.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 18: Delle materie prime (1832; Project Gutenberg #4238)",
    "deepDive": "Babbage comincia il capitolo con un’idea diffusa tra gli economisti del suo tempo: il costo di qualsiasi cosa si può far risalire, in ultima analisi, al lavoro che l’ha prodotta. Negli affari di tutti i giorni, osserva, ci si ferma prima. A un certo punto si chiama semplicemente materia prima una sostanza e si conta il proprio lavoro da lì in poi.\n\nPoi guarda quanta parte di un prezzo è materiale e quanta è lavoro. Nella foglia d’oro, l’oro vale quasi i due terzi dell’articolo finito. Nella foglia d’argento, il lavoro costa parecchio più dell’argento.\n\nL’idea che tutto il valore si riduca al lavoro fu discussa per il resto del secolo, e oggi la maggior parte degli economisti non la condivide. L’osservazione più semplice regge anche senza. La farina è un prodotto per il mugnaio e un ingrediente per il fornaio, e ogni prezzo porta con sé il lavoro di chi è venuto prima.",
-   "bridgePrompt": "Quale materiale di ogni giorno ha già richiesto molto lavoro prima di arrivarti?",
+   "bridgePrompt": "Quale materiale di ogni giorno ha già richiesto molto lavoro prima di arrivare nelle tue mani?",
    "question": "Perché il ferro lavorato si può chiamare materia prima?",
    "options": [
     "Il fabbricante lo può usare per produrre utensili",
@@ -204,7 +204,7 @@
    "headline": "Controllare i calcoli senza rifarli tutti",
    "insight": "Controllare un grande calcolo non vuol dire per forza rifarlo da capo. I matematici di questo progetto avevano modi per verificare le cifre finali senza nemmeno esaminare tutto il lavoro. Quando il controllo è previsto fin dall’inizio, poche persone possono garantire per ciò che ne hanno fatto molte.",
    "takeaway": "Controlla due voci di un lungo scontrino con i prezzi sugli scaffali, senza dare per scontato che un totale corretto provi che ogni prezzo è giusto.",
-   "sourceQuote": "I membri di questa seconda sezione disponevano di mezzi sicuri per verificare i calcoli senza bisogno di ripetere, e nemmeno di esaminare, tutto il lavoro svolto dalla terza sezione.",
+   "sourceQuote": "I membri di questa seconda sezione disponevano di certi mezzi per verificare i calcoli senza bisogno di ripetere, e nemmeno di esaminare, tutto il lavoro svolto dalla terza sezione.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 20: Sulla divisione del lavoro (1832; Project Gutenberg #4238)",
    "deepDive": "Babbage descrive un enorme progetto francese diretto da Gaspard de Prony per produrre nuove tavole matematiche. Il lavoro era diviso in tre sezioni. Alcuni matematici di primo piano sceglievano le formule. Sette o otto persone esperte le trasformavano in numeri e le passavano avanti. Altre sessanta o ottanta facevano poi i conti, usando solo addizioni e sottrazioni.\n\nQuasi tutti in quest’ultimo gruppo non conoscevano altra aritmetica, e Babbage dice che di solito erano più precisi di chi ne sapeva di più. I loro risultati riempirono diciassette grossi volumi, ed era la seconda sezione a controllarli.\n\nBabbage lo ammirava perché cercava di costruire una macchina che facesse lo stesso lavoro, la sua Macchina differenziale. Il passo non spiega come funzionassero i controlli e non sostiene che scovassero ogni svista. Molti compiti non offrono scorciatoie del genere, e allora l’unica prova sicura è rifare il lavoro.",
    "bridgePrompt": "Quale risultato potresti controllare senza ripetere ogni passaggio?",
@@ -223,7 +223,7 @@
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 21: Sul costo di ogni singola operazione in una manifattura (1832; Project Gutenberg #4238)",
    "deepDive": "Babbage ha appena passato in rassegna la fabbricazione di uno spillo, fase per fase, con il costo di ciascuna. Allora gli spilli erano fatti a mano da diversi operai. Fissare le teste era lento e costoso, mentre avvolgere il filo per quelle teste non costava quasi nulla.\n\nQuesto, dice, è uno dei primi vantaggi di conoscere i propri costi: ti mostra dove indirizzare i miglioramenti. Lo spillo era già famoso in economia, perché Adam Smith lo aveva usato nel 1776 per spiegare la divisione del lavoro. Babbage si spinse oltre, dando un prezzo a ogni fase.\n\nLe sue cifre valgono per un solo mestiere, con i salari e i metodi dell’epoca. Una fase che costa poco può contare anche per altri motivi, per esempio se blocca tutto ciò che viene dopo. Però il conto è facile da fare per una famiglia o per un negozio, e la risposta spesso sorprende.",
    "bridgePrompt": "Quale grossa spesa merita attenzione prima di tante più piccole?",
-   "question": "Perché risparmiare un quarto del tempo sulle teste conta più che dimezzare quello per avvolgere il filo?",
+   "question": "Perché risparmiare un quarto del tempo per fissare le teste conta più che dimezzare quello per avvolgere il filo?",
    "options": [
     "Fissare le teste richiede molte più fasi di produzione",
     "Fissare le teste pesa molto di più sul costo totale",
@@ -291,7 +291,7 @@
    ]
   },
   "economy-machinery-manufactures-020": {
-   "headline": "Quanti vorranno davvero questo nuovo articolo?",
+   "headline": "A quanti clienti serve questo nuovo articolo?",
    "insight": "Prima di cominciare a produrre qualcosa di nuovo, scopri quanto ne userà la gente. L’oggetto più piccolo può reggere una grande impresa se ne serve in grande quantità, e uno imponente può fallire se lo vogliono in pochi. Quante unità puoi aspettarti di vendere dovrebbe guidare il progetto fin dall’inizio.",
    "takeaway": "Chiedi a qualche potenziale cliente che cosa userebbe davvero, prima di comprare il materiale per un prodotto fatto in casa.",
    "sourceQuote": "La quantità di un nuovo articolo che probabilmente sarà consumata è un argomento di grandissima importanza, che chi progetta una nuova manifattura deve considerare.",
@@ -306,12 +306,12 @@
    ]
   },
   "economy-machinery-manufactures-021": {
-   "headline": "I periodi fiacchi servono per le riparazioni",
+   "headline": "I periodi fiacchi possono servire alle riparazioni",
    "insight": "Quando le merci si accumulano invendute, produrne altre non aiuta nessuno. Babbage propone di usare parte del tempo degli operai per riparare e migliorare gli attrezzi, pagandoli con soldi messi da parte prima. La produzione cala finché il mercato è pieno, e la fabbrica è più pronta quando tornano gli ordini.",
    "takeaway": "Programma la manutenzione della bicicletta in un periodo in cui pensi di usarla meno.",
    "sourceQuote": "Quando una qualsiasi circostanza producesse un ingorgo sul mercato, più abilità verrebbe rivolta a diminuire il costo di produzione; e una parte del tempo degli uomini potrebbe allora essere occupata a riparare e migliorare i loro attrezzi, cosa che un fondo di riserva pagherebbe, frenando così la produzione presente e al tempo stesso agevolando quella futura.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 26: Su un nuovo sistema di manifattura (1832; Project Gutenberg #4238)",
-   "deepDive": "È uno dei vari benefici che si aspetta da un nuovo modo di gestire le fabbriche. Nel suo piano, una parte della paga di ciascuno dipenderebbe dai profitti dell’impresa. Ogni lavoratore sentirebbe allora direttamente una settimana buona o cattiva, e avrebbe un motivo per evitare sprechi e proporre miglioramenti.\n\nCredeva che così sarebbero finiti anche gli aspri conflitti tra proprietari e operai, perché entrambi avrebbero avuto lo stesso interesse. Ammette che i proprietari potrebbero temere di cedere una quota troppo grande. La sua risposta è che il totale crescerebbe abbastanza da far guadagnare tutti.\n\nEra una proposta, scritta nel 1832, e Babbage non la mostra all’opera in una fabbrica. La partecipazione agli utili è stata provata molte volte da allora, con risultati alterni. La parte sui periodi fiacchi sta in piedi da sola, e ha una condizione ferma: il denaro va risparmiato nei tempi buoni, perché una lunga crisi può svuotare qualsiasi fondo.",
+   "deepDive": "È uno dei vari benefici che si aspetta da un nuovo modo di gestire le fabbriche. Nel suo piano, una parte della paga di ciascuno dipenderebbe dai profitti dell’impresa. Ogni lavoratore sentirebbe allora direttamente una settimana buona o cattiva, e avrebbe un motivo per evitare sprechi e proporre miglioramenti.\n\nCredeva che così sarebbero finiti anche gli aspri conflitti tra proprietari e operai, perché entrambi avrebbero avuto lo stesso interesse. Ammette che i proprietari potrebbero temere di cedere una quota troppo grande. La sua risposta è che il totale crescerebbe abbastanza da far guadagnare tutti.\n\nEra una proposta, scritta nel 1832, e Babbage non la mostra all’opera in una fabbrica. La partecipazione agli utili è stata provata molte volte da allora, con risultati alterni. La parte sui periodi fiacchi sta in piedi da sola, e ha una condizione irrinunciabile: il denaro va risparmiato nei tempi buoni, perché una lunga crisi può svuotare qualsiasi fondo.",
    "bridgePrompt": "Quale utile manutenzione potresti fare in un periodo più tranquillo dell’anno?",
    "question": "Che cosa propone di fare Babbage quando il mercato è saturo?",
    "options": [
@@ -326,7 +326,7 @@
    "takeaway": "Riprendi un lavoretto lasciato a metà, se ora hai l’attrezzatura per superare il problema di allora.",
    "sourceQuote": "È dovuto in parte all’imperfezione delle prove originali, e in parte ai graduali progressi nell’arte di costruire macchine, se molte invenzioni che erano state provate, e abbandonate in un certo stato dell’arte, hanno avuto in un altro periodo un eminente successo.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 27: Sull’ideazione delle macchine (1832; Project Gutenberg #4238)",
-   "deepDive": "Babbage usa come esempio la stampa. Tra le rovine di Pompei sono stati trovati timbri con parole intere. Di sicuro, dice, qualcuno avrà pensato di separare le lettere e combinarle in nuove parole. Ma gli artigiani di quell’epoca non sarebbero mai riusciti a fare migliaia di minuscoli pezzi che si accostassero in modo così uniforme.\n\nPorta un secondo caso. Il principio del torchio di Bramah, che usa l’acqua per generare una forza enorme, era noto circa un secolo e mezzo prima che qualcuno costruisse la macchina.\n\nParlava per dura esperienza, perché la sua macchina calcolatrice aveva messo a dura prova le migliori officine di Londra. Il suo consiglio è di ritentare le idee valide ogni volta che l’arte di costruire macchine ha fatto un grande passo avanti. La condizione è che l’idea fosse valida. Tante invenzioni sono fallite perché erano sbagliate o perché nessuno ne aveva bisogno, e attrezzi migliori non cambiano le cose.",
+   "deepDive": "Babbage usa come esempio la stampa. Tra le rovine di Pompei sono stati trovati timbri con parole intere. Di sicuro, dice, qualcuno avrà pensato di separare le lettere e combinarle in nuove parole. Ma gli artigiani di quell’epoca non sarebbero mai riusciti a fare migliaia di minuscoli pezzi che si accostassero in modo così uniforme.\n\nPorta un secondo caso. Il principio della pressa di Bramah, che usa l’acqua per generare una forza enorme, era noto circa un secolo e mezzo prima che qualcuno costruisse la macchina.\n\nParlava per amara esperienza, perché la sua macchina calcolatrice aveva messo a dura prova le migliori officine di Londra. Il suo consiglio è di ritentare le idee valide ogni volta che l’arte di costruire macchine ha fatto un grande passo avanti. La condizione è che l’idea fosse valida. Tante invenzioni sono fallite perché erano sbagliate o perché nessuno ne aveva bisogno, e attrezzi migliori non cambiano le cose.",
    "bridgePrompt": "Quale vecchio tentativo sarebbe più facile con gli attrezzi che hai oggi?",
    "question": "Perché un’invenzione respinta in passato potrebbe funzionare più tardi?",
    "options": [
@@ -337,7 +337,7 @@
   },
   "economy-machinery-manufactures-023": {
    "headline": "Una macchina che funziona può non affermarsi",
-   "insight": "Una macchina può essere ben disegnata, ben costruita e fare esattamente ciò che prometteva, eppure restare inutilizzata. Di solito il motivo è il costo: lo stesso lavoro si può fare spendendo meno in un altro modo. Dimostrare che un’invenzione funziona risponde a una domanda; se la gente la adotterà è un’altra.",
+   "insight": "Una macchina può essere ben disegnata, ben costruita e fare esattamente ciò che prometteva, eppure restare inutilizzata. Di solito il motivo è il costo: lo stesso lavoro si può fare spendendo meno in un altro modo. Dimostrare che un’invenzione funziona risponde a una domanda; sapere se la gente la adotterà è un’altra questione.",
    "takeaway": "Confronta i costi d’uso di un nuovo apparecchio da cucina con il tuo metodo attuale, invece di giudicarlo solo dalle funzioni.",
    "sourceQuote": "Quando i disegni di una macchina sono stati fatti a dovere, e le parti eseguite bene, e perfino quando il lavoro che produce possiede tutte le qualità che ci si aspettava, l’invenzione può ancora fallire; cioè, può non riuscire a entrare nell’uso comune.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 27: Sull’ideazione delle macchine (1832; Project Gutenberg #4238)",
@@ -367,7 +367,7 @@
   },
   "economy-machinery-manufactures-025": {
    "headline": "Una macchina superata può trovare compratori",
-   "insight": "Una macchina vecchia può essere un affare per chi la compra dopo. Chi paga cinquanta sterline un motore che ne era costate cento ottiene la stessa produzione con metà del denaro investito. Con meno capitale immobilizzato, il profitto è più alto, anche se esiste già un modello più nuovo e migliore.",
+   "insight": "Una macchina vecchia può essere un affare per chi la compra dopo. Chi paga cinquanta sterline una macchina che ne era costata cento ottiene la stessa produzione con metà del denaro investito. Con meno capitale immobilizzato, il profitto è più alto, anche se esiste già un modello più nuovo e migliore.",
    "takeaway": "Prima di sostituire un apparecchio di casa, confronta prezzo e condizioni di quelli usati con i modelli nuovi.",
    "sourceQuote": "Ma il compratore che dà soltanto cinquanta sterline per le vecchie macchine non ha nella sua fabbrica un capitale fisso così grande come la persona da cui le ha comprate; e poiché produce la stessa quantità di merce, i suoi profitti saranno maggiori.",
    "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 29: Sulla durata delle macchine (1832; Project Gutenberg #4238)",
@@ -382,16 +382,16 @@
   },
   "economy-machinery-manufactures-026": {
    "headline": "I nuovi posti possono richiedere altri lavoratori",
-   "insight": "Le nuove macchine possono creare più posti di quanti ne distruggano e lasciare comunque indietro qualcuno. Quando si diffusero i telai meccanici, il numero totale dei lavoratori salì, ma i tessitori che persero da vivere in gran parte non furono quelli assunti. Un totale in crescita può nascondere che alcuni perdono e altri guadagnano.",
+   "insight": "Le nuove macchine possono creare più posti di quanti ne distruggano e lasciare comunque indietro qualcuno. Quando si diffusero i telai meccanici, il numero totale dei lavoratori salì, ma i tessitori rimasti senza di che vivere in gran parte non furono quelli assunti. Un totale in crescita può nascondere che alcuni perdono e altri guadagnano.",
    "takeaway": "Chiedi quali nuove competenze richiede un passaggio all’automazione, prima di dare per scontato che la tua esperienza basti.",
    "sourceQuote": "Nel considerare questo aumento dell’occupazione, si deve ammettere che le duemila persone rimaste senza lavoro non appartengono esattamente alla stessa categoria di quelle chiamate a lavorare dai telai meccanici.",
-   "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 32: Sull’effetto delle macchine nel ridurre la richiesta di lavoro (1832; Project Gutenberg #4238)",
+   "sourceCitation": "Sull’economia delle macchine e delle manifatture, capitolo 32: Sull’effetto delle macchine nel ridurre la domanda di lavoro (1832; Project Gutenberg #4238)",
    "deepDive": "Babbage usa un conteggio fatto in 65 fabbriche di Stockport, vicino a Manchester, nel 1822 e nel 1832. I tessitori a mano erano scesi da 2.800 a 800. I posti ai telai meccanici e nella preparazione del filo erano cresciuti di quasi 2.700. In tutto c’erano 692 lavoratori in più, che producevano circa tre volte e mezzo la stoffa di prima.\n\nPoi fa questa ammissione. La tessitura a mano richiedeva forza fisica e il telaio meccanico no, perciò le fabbriche assunsero donne e ragazzi dai quindici ai diciassette anni. Conta anche i posti qualificati nella costruzione di stabilimenti, motori e telai.\n\nNel complesso è fiducioso verso le macchine, e le sue cifre riguardano una sola città in dieci anni. Non dice che ne fu dei duemila. In Inghilterra i tessitori a mano soffrirono duramente in quei decenni. La domanda su chi guadagna e chi paga ritorna con ogni nuova tecnologia, e un totale da solo non la risolve.",
    "bridgePrompt": "Che cosa può impedire a chi perde il lavoro di ottenere uno di quelli nuovi?",
    "question": "Che precisazione fa Babbage sull’aumento di posti portato dai telai meccanici?",
    "options": [
     "I nuovi posti possono far rinascere mestieri più antichi",
-    "I nuovi posti possono andare a persone diverse dagli esclusi",
+    "I nuovi posti possono andare a persone diverse da chi ha perso il lavoro",
     "I nuovi posti possono offrire le stesse paghe di quelli vecchi"
    ]
   }
