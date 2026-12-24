@@ -3,10 +3,10 @@
  "book": "history-civilization-england",
  "title": "Historia de la civilización en Inglaterra",
  "author": "Henry Thomas Buckle",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "history-civilization-england-001": {
-   "headline": "Las historias separadas necesitan conectarse",
+   "headline": "Hay que conectar las historias separadas",
    "insight": "Estudiar la política, el comercio y las creencias cambiantes de una sociedad puede dar información útil en cada caso sin explicar cómo se relacionan esos temas. Buckle empieza su historia criticando esta separación entre estudios especializados. Para él, encontrar las relaciones entre sus resultados es una de las partes más importantes de la explicación histórica.",
    "takeaway": "Conecta dos informes útiles de tu trabajo buscando una pregunta que puedan responder juntos.",
    "sourceQuote": "La desafortunada peculiaridad de la historia del hombre es que, aunque sus partes separadas se han examinado con considerable habilidad, casi nadie ha intentado combinarlas en un todo y averiguar de qué manera se conectan unas con otras.",
@@ -36,8 +36,8 @@
    ]
   },
   "history-civilization-england-003": {
-   "headline": "Las cartas sin dirección siguen un patrón",
-   "insight": "La cantidad de cartas enviadas sin dirección puede mantenerse bastante regular en grupos grandes, aunque cada remitente no espere olvidarse. Buckle se apoya en informes de las oficinas de correos de Londres y París, y ve en esas cifras una prueba de su ambiciosa tesis sobre las regularidades del comportamiento humano.",
+   "headline": "Las cartas sin dirección pueden seguir un patrón",
+   "insight": "La cantidad de cartas enviadas sin dirección puede mantenerse bastante regular en grupos grandes, aunque ningún remitente en particular espere olvidarse de ponerla. Buckle se apoya en informes de las oficinas de correos de Londres y París, y ve en esas cifras una prueba de su ambiciosa tesis sobre las regularidades del comportamiento humano.",
    "takeaway": "Cuenta durante una semana lo que se omite una y otra vez en los formularios y mira si el total revela un problema práctico.",
    "sourceQuote": "Las oficinas de correos de Londres y de París han publicado últimamente el número de cartas en las que quienes las escribieron, por olvido, no pusieron la dirección; y, teniendo en cuenta la diferencia de circunstancias, las cifras son año tras año copia unas de otras.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. I, capítulo I (1878; Project Gutenberg #44493)",
@@ -69,7 +69,7 @@
    "headline": "Hallar patrones no explica sus causas",
    "insight": "Buckle distingue entre observar una regularidad estadística en la proporción de nacimientos de niños y niñas y explicar los fenómenos físicos que la producen. Según su argumento, un resultado que se repite merece investigarse incluso antes de contar con una explicación causal, y establecer esa explicación requiere otro paso.",
    "takeaway": "Pide pruebas de la explicación propuesta cuando alguien presente un patrón que se repite como si fuera una causa.",
-   "sourceQuote": "La importancia y la hermosa regularidad de esta ley nos hacen lamentar que siga siendo una verdad empírica, al no haberse relacionado todavía con los fenómenos físicos que causan sus efectos.",
+   "sourceQuote": "La importancia y la hermosa regularidad de esta ley nos hacen lamentar que siga siendo una verdad empírica, al no haberse relacionado todavía con los fenómenos físicos que son la causa de su acción.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. I, capítulo IV (1878; Project Gutenberg #44493)",
    "deepDive": "El ejemplo aparece cuando Buckle defiende las observaciones a gran escala como un medio para descubrir regularidades difíciles de detectar con experimentos aislados. La proporción de nacimientos que describen las fuentes estadísticas de su época le parece un resultado muy sugerente. Sin embargo, distingue expresamente entre descubrir una regularidad y conocer los fenómenos físicos que la causan. En su argumento, esta separación le permite sacar una lección sobre los métodos de investigación sin pretender que ha resuelto la cuestión biológica que menciona.\n\nEl objetivo más amplio de Buckle es aplicar un enfoque parecido al estudio del comportamiento humano. Esa ambición pide aún más cautela, porque un patrón en los registros históricos puede reflejar tanto el fenómeno registrado como las instituciones encargadas de recoger la información. También puede haber explicaciones rivales que produzcan resultados parecidos. Sus ejemplos científicos concretos, del siglo XIX, y su interpretación determinista más amplia no deben confundirse con conocimientos establecidos hoy. La modesta distinción entre un patrón bien descrito y una explicación causal suficientemente puesta a prueba es valiosa por sí misma.",
    "bridgePrompt": "¿Qué más necesitarías para explicar una proporción que se repite?",
@@ -77,14 +77,14 @@
    "options": [
     "Con qué precisión las observaciones han determinado la proporción en cuestión",
     "Qué procesos físicos son los responsables de la proporción que se ha medido",
-    "Qué poblaciones aportaron datos a la proporción de nacimientos que se reporta"
+    "Qué poblaciones aportaron datos a la proporción de nacimientos que se registró"
    ]
   },
   "history-civilization-england-006": {
-   "headline": "Una historia estrecha puede perder pruebas",
+   "headline": "Una historia limitada puede dejar pruebas fuera",
    "insight": "Una historia completa de la civilización habría exigido más material del que Buckle podía reunir, así que limitó su plan a un solo país. Reconoce el costo práctico: las comparaciones con otras sociedades se reducen y ya no está disponible parte de la información necesaria para distinguir las circunstancias locales de las tendencias generales.",
    "takeaway": "Anota una comparación que no podrás hacer porque tu proyecto actual tiene un alcance más limitado.",
-   "sourceQuote": "Por estas razones, hace mucho que abandoné mi plan original; y he decidido a regañadientes escribir la historia, no de la civilización en general, sino de la civilización de un solo pueblo. Sin embargo, aunque de este modo acortamos el campo de investigación, por desgracia disminuimos los recursos de que dispone la investigación.",
+   "sourceQuote": "Por estas razones, hace mucho que abandoné mi plan original; y he decidido a regañadientes escribir la historia, no de la civilización en general, sino de la civilización de un solo pueblo. Sin embargo, si bien de este modo restringimos el campo de la investigación, por desgracia disminuimos los recursos de que esta dispone.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. I, capítulo V (1878; Project Gutenberg #44493)",
    "deepDive": "El título del libro refleja una concesión en las ambiciones de Buckle. Su plan original iba más allá de la historia de un solo país, y descubrió que los materiales disponibles no le permitirían realizarlo. Una investigación más limitada era más viable, pero creía que tenía una desventaja importante de método. Su programa requería observar sociedades durante largos periodos para distinguir las tendencias amplias de las influencias locales. La historia de una sola nación incluye por fuerza relaciones con otros países y circunstancias propias de su desarrollo.\n\nPor eso podría ser más difícil identificar las regularidades generales que esperaba establecer. Las razones por las que Buckle terminó eligiendo Inglaterra implican juicios sobre la importancia histórica relativa y afirmaciones sobre el desarrollo de las naciones que no son neutrales ni hechos probados. Reconocer que perdía algo a cambio no vuelve válidos esos juicios. Lo que sí hace es que los límites del proyecto elegido formen parte del propio argumento. Los estudios más pequeños pueden ser rigurosos y valiosos sin que por ello sirvan para generalizar a todas las sociedades o épocas históricas.",
    "bridgePrompt": "¿Qué perderías si compararas un barrio solo con su propio pasado?",
@@ -99,7 +99,7 @@
    "headline": "La escritura cambia quién conserva el saber",
    "insight": "Los registros escritos pueden cambiar quién se encarga de conservar la información y cómo acceden a ella los demás. Buckle describe cómo cambió el papel de quienes preservaban el saber oral cuando hubo relatos escritos disponibles. Su ejemplo trata del paso y la organización de la información entre distintas formas de registro.",
    "takeaway": "Graba una historia con permiso de quien la cuenta y asegúrate de que esa persona pueda acceder a la grabación.",
-   "sourceQuote": "La primera consideración, y quizá la más evidente, es que la introducción del arte de la escritura da permanencia al saber nacional y así disminuye la utilidad de aquella información oral en la que deben contenerse todos los conocimientos de un pueblo iletrado.",
+   "sourceQuote": "La primera consideración, y quizá la más evidente, es que la introducción del arte de la escritura da permanencia al saber nacional y así disminuye la utilidad de aquella información oral en la que han de estar contenidos todos los conocimientos de un pueblo iletrado.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. I, capítulo VI (1878; Project Gutenberg #44493)",
    "deepDive": "Según Buckle, los historiadores deben tener en cuenta cómo transmite su saber una sociedad, y no fijarse solo en el relato escrito que queda al final. Sostiene que un sistema de escritura cambia las responsabilidades que antes tenían quienes conservaban y comunicaban las tradiciones. Los registros materiales se pueden consultar sin tener que obtener cada relato directamente de quien lo recuerda, y pueden volverse fuentes importantes en asuntos de reputación y de propiedad. Este es el trasfondo de su análisis sobre los cambios en las tradiciones históricas.\n\nBuckle va bastante más lejos y afirma que las tradiciones orales pierden fiabilidad y que las sociedades sin escritura poseen pocos conocimientos de importancia. Esos juicios de valor reflejan una comprensión limitada, propia del siglo XIX, de las muchas formas refinadas y variadas en que puede mantenerse el saber oral. La escritura también trae sus propios riesgos, como reconoce la siguiente parte del capítulo. La pregunta histórica útil no es qué sociedad es superior, sino cómo un cambio de medio puede redistribuir la responsabilidad de conservar, verificar y transmitir el saber, y cómo distintos tipos de pruebas pueden complementarse.",
    "bridgePrompt": "¿Cómo cambian las grabaciones el trabajo de quienes conservan las historias locales?",
@@ -111,14 +111,14 @@
    ]
   },
   "history-civilization-england-008": {
-   "headline": "Un nombre puede ocultar dos personas",
-   "insight": "Dos relatos locales sobre personas con el mismo nombre pueden enredarse cuando alguien los combina en una sola biografía. Buckle propone que un cronista cometió ese error con historias sobre dos personajes llamados Ragnar. El nombre compartido llevó al recopilador a identificar como uno solo a quienes quizá tenían historias separadas en su origen.",
+   "headline": "Un nombre puede ocultar a dos personas",
+   "insight": "Dos relatos locales sobre personas con el mismo nombre pueden enredarse cuando alguien los combina en una sola biografía. Buckle plantea que un cronista cometió ese error con historias sobre dos personajes llamados Ragnar. El nombre compartido llevó al recopilador a identificar como uno solo a quienes quizá tenían historias separadas en su origen.",
    "takeaway": "Revisa fechas y lugares antes de unir dos contactos o registros familiares con el mismo nombre.",
-   "sourceQuote": "Pero, al contar con el recurso de la escritura, los hombres pudieron consolidar las series separadas de acontecimientos y, por así decirlo, fundir dos verdades en un solo error.",
+   "sourceQuote": "Pero, al contar con el recurso de la escritura, los hombres pudieron unir las series separadas de acontecimientos y, por así decirlo, fundir dos verdades en un solo error.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. I, capítulo VI (1878; Project Gutenberg #44493)",
    "deepDive": "Buckle presenta la historia de Ragnar como ejemplo de un problema que puede surgir al recopilar historias que antes estaban separadas. Según él, dos tradiciones locales podían narrar cada una las hazañas de un personaje llamado Ragnar sin causar confusión, mientras sus contextos se mantuvieran claramente separados. Un recopilador que intentara armar una sola biografía coherente con ese material podría identificar a los dos personajes entre sí y atribuir a la misma persona los episodios de ambas tradiciones. Eso es lo que, según Buckle, ocurrió en la obra de Saxo Gramático.\n\nSu reconstrucción concreta de dos Ragnar es una afirmación histórica que exigiría examinar las fuentes que se conservan, y su relato por sí solo no puede zanjarla. Lo que distingue este error de la invención de una historia totalmente ficticia es que ambos relatos pudieron tener cierta base real en su contexto original. La falsedad vendría de combinarlos bajo una identidad supuesta. Conservar la información sobre el contexto ayuda a evitar ese tipo de error.",
    "bridgePrompt": "¿Qué información te ayuda a distinguir a dos personas con el mismo nombre?",
-   "question": "¿Qué tipo de error de recopilación propone Buckle en el caso de Ragnar?",
+   "question": "¿Qué tipo de error de recopilación plantea Buckle en el caso de Ragnar?",
    "options": [
     "Varias versiones de una biografía se toman por error como pruebas independientes",
     "Un recopilador une por error relatos de dos personajes bajo una identidad común",
@@ -126,12 +126,12 @@
    ]
   },
   "history-civilization-england-009": {
-   "headline": "Un apodo puede engendrar una leyenda",
+   "headline": "Un apodo puede dar origen a una leyenda",
    "insight": "Un nombre figurado puede inspirar una historia que más tarde parece explicar de dónde salió ese nombre. Así explica Buckle el relato de que Ricardo Corazón de León peleó contra un león. Si la historia nació del apodo, ambos están unidos por su origen y no se respaldan el uno al otro de forma independiente.",
    "takeaway": "Averigua dónde apareció por primera vez una anécdota curiosa sobre el apodo de alguien antes de repetirla.",
    "sourceQuote": "El nombre dio origen a la historia; la historia confirmó el nombre; y otra ficción se sumó a esa larga serie de falsedades en que consistió principalmente la historia durante la Edad Media.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. I, capítulo VI (1878; Project Gutenberg #44493)",
-   "deepDive": "Según Buckle, un gobernante recibió primero un nombre figurado, y un público posterior desarrolló un episodio que explicara el nombre al pie de la letra. Una vez que el relato se escribió y se repitió, la existencia del conocido sobrenombre pudo parecer una prueba a favor de la historia. Al mismo tiempo, la historia pretendía explicar el sobrenombre. Las dos cosas ya no son confirmaciones separadas porque, si Buckle tiene razón, el relato salió originalmente del propio nombre.\n\nUn lector que se encuentre el apodo y la leyenda juntos puede pasar por alto fácilmente esa dependencia. El juicio de Buckle sobre la historiografía medieval suele ser tajante y despectivo; su ejemplo no debe llevarnos a suponer que las fuentes o tradiciones medievales son poco fiables por naturaleza. Su reconstrucción del sobrenombre de Ricardo tampoco establece su verdadera historia sin otras pruebas. Aun así, vale la pena examinar esta dificultad concreta con las pruebas. Una etiqueta y un relato derivado de ella no son, juntos, dos razones independientes para creer que algo ocurrió.",
+   "deepDive": "Según Buckle, un gobernante recibió primero un nombre figurado, y un público posterior desarrolló un episodio que explicara el nombre al pie de la letra. Una vez que el relato se escribió y se repitió, la existencia del conocido sobrenombre pudo parecer una prueba a favor de la historia. Al mismo tiempo, la historia pretendía explicar el sobrenombre. Las dos cosas ya no son confirmaciones separadas porque, si Buckle tiene razón, el relato salió originalmente del propio nombre.\n\nUn lector que se encuentre el apodo y la leyenda juntos puede pasar por alto fácilmente esa dependencia. El juicio de Buckle sobre la historiografía medieval suele ser tajante y despectivo; su ejemplo no debe llevarnos a suponer que las fuentes o tradiciones medievales son poco fiables por naturaleza. Su reconstrucción del sobrenombre de Ricardo tampoco establece su verdadera historia sin otras pruebas. Aun así, vale la pena examinar este problema concreto sobre las pruebas. Una etiqueta y un relato derivado de ella no son, juntos, dos razones independientes para creer que algo ocurrió.",
    "bridgePrompt": "¿Qué apodo has oído explicar con una historia?",
    "question": "¿Cómo entiende Buckle la relación entre el sobrenombre y la historia?",
    "options": [
@@ -141,33 +141,33 @@
    ]
   },
   "history-civilization-england-010": {
-   "headline": "Dos libros pueden revelar un cambio mental",
+   "headline": "Dos libros pueden revelar un cambio de ideas",
    "insight": "Según Buckle, dos obras de sir Thomas Browne muestran actitudes intelectuales muy distintas. Él relaciona el contraste con los cambios sociales y políticos de los años que las separan. La comparación plantea cómo leer las obras de un autor en orden cronológico puede revelar rasgos que un texto aislado no dejaría ver.",
    "takeaway": "Lee una entrevista reciente antes de usar una declaración antigua para describir lo que alguien opina hoy.",
-   "sourceQuote": "Pero en sus Investigaciones sobre los errores vulgares se despliega un espíritu tan completamente distinto que, de no ser por las pruebas más concluyentes, apenas podríamos creer que fue escrita por el mismo hombre.",
+   "sourceQuote": "Pero en sus Investigaciones sobre los errores vulgares se despliega un espíritu tan completamente distinto que, de no ser por las pruebas más concluyentes, apenas podríamos creer que son obra del mismo hombre.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. I, capítulo VII (1878; Project Gutenberg #44493)",
-   "deepDive": "Buckle presenta las Investigaciones sobre los errores vulgares de Browne como una obra que muestra una actitud muy distinta de la que encuentra en su trabajo anterior. No ve esta diferencia como una variación de estilo sin importancia. La explica, más bien, por las transformaciones intelectuales e institucionales que se produjeron en la Inglaterra del siglo XVII. Su interpretación depende de una tesis fuerte sobre la influencia de esas transformaciones en cada pensador, una tesis que habría que contrastar con información más detallada sobre el propio Browne y las circunstancias en que escribió.\n\nAdemás, los dos libros pertenecen a géneros distintos, así que sus diferencias de contenido no prueban necesariamente solo un cambio de convicciones personales. Lo que sí ofrece la comparación es una precaución útil al leer. Una obra con fecha pertenece a una etapa concreta de la actividad de un autor. Quien reconstruya la postura de un autor a partir de un pasaje aislado puede perderse cambios de tema, de público y de perspectiva que solo se ven al considerar varias obras en orden.",
+   "deepDive": "Buckle presenta las Investigaciones sobre los errores vulgares de Browne como una obra que muestra una actitud muy distinta de la que encuentra en su trabajo anterior. No ve esta diferencia como una variación de estilo sin importancia. La explica, más bien, por las transformaciones intelectuales e institucionales que se produjeron en la Inglaterra del siglo XVII. Su interpretación depende de una tesis fuerte sobre la influencia de esas transformaciones en cada pensador, una tesis que habría que contrastar con información más detallada sobre el propio Browne y las circunstancias en que escribió.\n\nAdemás, los dos libros pertenecen a géneros distintos, así que sus diferencias de contenido no tienen por qué ser prueba solo de un cambio de convicciones personales. Lo que sí ofrece la comparación es una precaución útil al leer. Una obra con fecha pertenece a una etapa concreta de la actividad de un autor. Quien reconstruya la postura de un autor a partir de un pasaje aislado puede perderse cambios de tema, de público y de perspectiva que solo se ven al considerar varias obras en orden.",
    "bridgePrompt": "¿De quién se vería distinta la forma de pensar en dos libros escritos con años de diferencia?",
    "question": "¿Qué rasgo de las obras de Browne intenta explicar Buckle?",
    "options": [
-    "Un cambio considerable de mentalidad intelectual entre las dos obras",
-    "Las variables oportunidades de los escritores profesionales para publicar",
+    "Un cambio considerable de actitud intelectual entre las dos obras",
+    "Las cambiantes oportunidades de los escritores profesionales para publicar",
     "El marcado parecido de ambos libros con las obras de otro autor"
    ]
   },
   "history-civilization-england-011": {
-   "headline": "La sátira puede apuntar más estrecho",
-   "insight": "Burlarse de los funcionarios religiosos no equivale necesariamente a rechazar todo el sistema del que forman parte. Buckle parte de esa distinción para leer a Rabelais. Interpreta que las burlas del autor se dirigen a las fallas de ciertos funcionarios, y no a un escepticismo religioso más amplio y sostenido.",
+   "headline": "La sátira puede tener un blanco más limitado",
+   "insight": "Burlarse de los clérigos no equivale necesariamente a rechazar todo el sistema del que forman parte. Buckle parte de esa distinción para leer a Rabelais. Interpreta que las burlas del autor se dirigen a las fallas de ciertos clérigos, y no a un escepticismo religioso más amplio y sostenido.",
    "takeaway": "Identifica a qué apunta exactamente una broma satírica antes de repetir una afirmación sobre las creencias de su autor.",
    "sourceQuote": "Sus ataques, sin embargo, se dirigen siempre contra los vicios personales de ellos, y no contra ese espíritu estrecho e intolerante al que debían atribuirse principalmente esos vicios.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. II, capítulo I (1878; Project Gutenberg #44494)",
-   "deepDive": "Rabelais aparece aquí dentro del repaso que hace Buckle de los cambios en el clima intelectual francés. A Buckle le interesa el surgimiento del escepticismo y rastrearlo a través de obras literarias. Cree que la falta de respeto de Rabelais hacia los funcionarios religiosos pudo confundirse con un desafío más profundo al sistema al que esos funcionarios pertenecen. Para sostener su lectura, distingue entre burlarse de vicios individuales y cuestionar de forma sostenida los supuestos de una institución. Esta lectura de Rabelais es un juicio histórico y literario de Buckle, no un consenso que el lector deba aceptar.\n\nLa sátira puede tener varios blancos, y lo que una broma da a entender puede depender de su lenguaje, su público, las circunstancias y las convenciones literarias. Aun así, identificar a qué se dirige realmente la crítica es una tarea útil de interpretación. Un pasaje que ridiculiza a una persona que ocupa un cargo no define automáticamente lo que el autor piensa del cargo en sí. Un argumento más completo examinaría los patrones en varios pasajes y pondría a prueba las distintas lecturas de su sentido, en vez de tomar cada expresión irreverente como prueba de una misma convicción.",
+   "deepDive": "Rabelais aparece aquí dentro del repaso que hace Buckle de los cambios en el clima intelectual francés. A Buckle le interesa el surgimiento del escepticismo y rastrearlo a través de obras literarias. Cree que la falta de respeto de Rabelais hacia los clérigos pudo confundirse con un desafío más profundo al sistema al que esos clérigos pertenecen. Para sostener su lectura, distingue entre burlarse de vicios individuales y cuestionar de forma sostenida los supuestos de una institución. Esta lectura de Rabelais es un juicio histórico y literario de Buckle, no un consenso que el lector deba aceptar.\n\nLa sátira puede tener varios blancos, y lo que una broma da a entender puede depender de su lenguaje, su público, las circunstancias y las convenciones literarias. Aun así, identificar a qué se dirige realmente la crítica es una tarea útil de interpretación. Un pasaje que ridiculiza a una persona que ocupa un cargo no define automáticamente lo que el autor piensa del cargo en sí. Un argumento más completo examinaría los patrones en varios pasajes y pondría a prueba las distintas lecturas de su sentido, en vez de tomar cada expresión irreverente como prueba de una misma convicción.",
    "bridgePrompt": "¿En qué se diferencia una broma sobre un funcionario de una crítica a toda la institución?",
    "question": "¿Qué distinción hace Buckle al interpretar a Rabelais?",
    "options": [
-    "El escepticismo puede ocultarse tras una crítica por lo demás suave a los funcionarios",
-    "Ridiculizar a ciertos funcionarios no equivale necesariamente a un escepticismo sostenido",
-    "Ridiculizar a los funcionarios puede revelar un rechazo de su doctrina teológica"
+    "El escepticismo puede ocultarse tras una crítica por lo demás suave a los clérigos",
+    "Ridiculizar a ciertos clérigos no equivale necesariamente a un escepticismo sostenido",
+    "Ridiculizar a los clérigos puede revelar un rechazo de su doctrina teológica"
    ]
   },
   "history-civilization-england-012": {
@@ -186,7 +186,7 @@
    ]
   },
   "history-civilization-england-013": {
-   "headline": "Las peleas triviales revelan un orden social",
+   "headline": "Las disputas triviales pueden revelar un orden social",
    "insight": "Una disputa por un asiento cerca del monarca francés puede parecerle a un lector posterior desconcertantemente trivial. Buckle ve en la importancia que se daba a esos asuntos una prueba del peso que tenía el rango ceremonial en la corte. Lo que los participantes consideraban un privilegio dice algo sobre sus relaciones sociales en aquella época.",
    "takeaway": "Pregunta a alguien que lleve mucho tiempo en un grupo por qué le importa una de sus costumbres aparentemente menores.",
    "sourceQuote": "Pero debe recordarse que el que ocurrieran, y sobre todo la importancia que antes se les daba, forma parte de la historia del espíritu francés; y por eso hay que valorarlas, no según su dignidad intrínseca, sino según la información que ofrecen sobre un estado de cosas que ya ha desaparecido.",
@@ -201,16 +201,16 @@
    ]
   },
   "history-civilization-england-014": {
-   "headline": "El mecenazgo real complica los elogios",
+   "headline": "El mecenazgo de la corte complica los elogios",
    "insight": "El elogio de un escritor a su mecenas puede verse afectado por la misma relación que le permitió recibir su apoyo. Al considerar la aprobación que el rey daba a la literatura en el reinado de Luis XIV, Buckle duda de que los beneficiarios agradecidos puedan demostrar, con sus elogios, la importancia creativa del monarca.",
    "takeaway": "Comprueba si una recomendación entusiasta viene de alguien que recibe apoyo económico de aquello que recomienda.",
-   "sourceQuote": "Tampoco debe despreciarse esto como uno de esos prejuicios inofensivos que aún rondan la persona del soberano. No solo se funda en una idea errónea de la naturaleza de las cosas, sino que en sus consecuencias prácticas es muy dañino. Daña el espíritu independiente que la literatura debe poseer siempre; y daña a los propios príncipes, porque fortalece esa vanidad de la que generalmente tienen una parte demasiado grande.",
+   "sourceQuote": "Tampoco debe despreciarse esto como uno de esos prejuicios inofensivos que aún rodean a la persona del soberano. No solo se funda en una idea errónea de la naturaleza de las cosas, sino que en sus consecuencias prácticas es muy dañino. Daña el espíritu independiente que la literatura debe poseer siempre; y daña a los propios príncipes, porque fortalece esa vanidad de la que generalmente tienen una parte demasiado grande.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. II, capítulo IV (1878; Project Gutenberg #44494)",
    "deepDive": "Al hablar de Luis XIV, Buckle se pregunta por qué los relatos sobre la literatura de una época suelen atribuir sus logros al monarca, cuyo reconocimiento y recursos fueron importantes para algunos escritores. Desconfía de las opiniones de los beneficiarios que, al elogiar esa atención real, pueden reforzar la creencia de que sus esfuerzos no habrían tenido éxito sin ella. Su relato también está marcado por una fuerte preferencia por la independencia frente a la autoridad del rey. Esa preferencia política no demuestra que todo mecenazgo sea perjudicial.\n\nAlgunas formas de apoyo pueden hacer posible un trabajo para el que, de otro modo, no habría habido tiempo ni recursos suficientes, mientras que otros arreglos pueden limitar lo que un escritor puede decir sin riesgo. Por eso, al estudiar los elogios a un mecenas, conviene distinguir las circunstancias materiales de la obra de lo que se afirma sobre la importancia creativa del mecenas. Ambas cosas son pruebas históricas legítimas, pero tienen implicaciones distintas. La relación de mecenazgo es una de las condiciones que hay que investigar al valorar el testimonio, en apariencia entusiasta, que produjo.",
    "bridgePrompt": "¿Cómo podría la dependencia de un escritor afectar sus elogios a quien lo apoya?",
    "question": "¿Qué preocupación plantea Buckle sobre los elogios a los mecenas reales?",
    "options": [
-    "Los escritores pueden dar a los mecenas un crédito económico y no intelectual",
+    "Los escritores pueden reconocer a los mecenas un mérito económico y no intelectual",
     "La relación de mecenazgo puede comprometer el juicio independiente del escritor",
     "El elogio puede ocultar cuánto dependen los mecenas literarios de sus autores"
    ]
@@ -218,7 +218,7 @@
   "history-civilization-england-015": {
    "headline": "Escritores olvidados pueden moldear su época",
    "insight": "Quienes ayudan a que las ideas lleguen a un público más amplio pueden terminar siendo menos famosos que quienes las originaron. Buckle señala a André Morellet como un escritor cuya fama posterior no reflejó la importancia que él le atribuye al comunicar argumentos económicos y jurídicos a sus contemporáneos en Francia.",
-   "takeaway": "Da crédito a quienes ayudaron a difundir una idea, además de a la persona que la expresó primero.",
+   "takeaway": "Reconoce el mérito de quienes ayudaron a difundir una idea, y no solo el de quien la expresó primero.",
    "sourceQuote": "Los dos primeros son conocidos por todos los lectores; en cambio, Morellet, aunque relativamente olvidado, tuvo en su época una influencia considerable, y tuvo además el notable mérito de ser el primero en popularizar en Francia esas grandes verdades que Adam Smith había descubierto recientemente en economía política, y Beccaria en jurisprudencia.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. II, capítulo V (1878; Project Gutenberg #44494)",
    "deepDive": "El repaso que hace Buckle de la vida intelectual francesa incluye escritores destacados cuyas obras seguían siendo conocidas para sus propios lectores. Luego llama la atención sobre Morellet, cuya prominencia, según él, había disminuido con los años. El papel que le asigna es el de un intermediario que ayudó a comunicar ideas asociadas con autores como Adam Smith y Beccaria. La afirmación de que Morellet fue el primero en popularizar esas ideas necesita verificarse, como cualquier afirmación sobre quién fue primero en la historia.\n\nEn general, un movimiento intelectual no siempre se entiende examinando solo a quienes formularon sus tesis más célebres. Los lectores conocen primero los argumentos a través de publicaciones, traducciones, resúmenes, cartas y conversaciones. Esas formas de transmisión también pueden influir en qué partes de un argumento se vuelven reconocibles o influyentes. La diferencia entre crear un argumento y ampliar su público ofrece al historiador dos aportes distintos que investigar. La fama posterior no revela necesariamente los eslabones más importantes de la cadena por la que circuló una idea en las circunstancias de su propio tiempo.",
@@ -231,7 +231,7 @@
    ]
   },
   "history-civilization-england-016": {
-   "headline": "La historia incluye la vida común",
+   "headline": "La historia de un país incluye la vida cotidiana",
    "insight": "Los impuestos, el estado de las ciudades y la manera de vivir de la gente pueden ser el tema de una historia nacional, y no solo el telón de fondo de los asuntos reales. Buckle elogia a François Eudes de Mézeray por ampliar así su investigación y mostrar a sus lectores las condiciones de un mayor número de habitantes.",
    "takeaway": "Añade un detalle de la vida diaria a una historia familiar o local que estés conservando.",
    "sourceQuote": "Como consecuencia necesaria, fue también el primero que vio que una historia, para tener verdadero valor, debe ser una historia no solo de reyes, sino de naciones.",
@@ -261,12 +261,12 @@
    ]
   },
   "history-civilization-england-018": {
-   "headline": "Una institución puede sobrevivir a su entorno",
-   "insight": "Que una institución cambie de peso puede reflejar cambios tanto fuera como dentro de ella. Al hablar de historia religiosa, Buckle atribuye la pérdida de influencia de la orden de los jesuitas en parte a que cambiaron las circunstancias sociales en que actuaba. Que siga existiendo formalmente no es lo mismo que la importancia que tuvo.",
+   "headline": "Una institución puede sobrevivir a su entorno original",
+   "insight": "Que una institución cambie de peso puede reflejar cambios tanto fuera como dentro de ella. Al hablar de historia religiosa, Buckle atribuye la pérdida de influencia de la orden de los jesuitas en parte a que cambiaron las circunstancias sociales en que actuaba. Su existencia formal y la importancia que tuvo no son lo mismo.",
    "takeaway": "Entrevista a alguien de una organización local con muchos años sobre cómo han cambiado las necesidades de su comunidad.",
    "sourceQuote": "Una institución admirablemente adaptada a una forma temprana de sociedad era poco adecuada para esa misma sociedad en su estado más maduro.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. II, capítulo VII (1878; Project Gutenberg #44494)",
-   "deepDive": "En este capítulo Buckle examina los cambios en las relaciones intelectuales y religiosas de la Francia del siglo XVIII. Interpreta la pérdida de poder de los jesuitas como resultado de cambios en el entorno social, en lugar de atribuirla por completo a cambios dentro de la propia orden religiosa. Esta explicación forma parte de su teoría, mucho más amplia y a menudo hostil, sobre las instituciones eclesiásticas, y su comparación entre sociedades antiguas y otras supuestamente más maduras implica supuestos polémicos sobre el progreso histórico. Por eso sus palabras deben entenderse como un análisis de Buckle, no como un juicio sobre el valor o la legitimidad de una religión hoy.\n\nAun así, un historiador podría preguntar cómo cambian ciertas funciones de una organización, sus responsabilidades educativas, sus relaciones con el gobierno o sus fuentes de autoridad cuando cambian las circunstancias que la rodean. Un análisis distinto podría encontrar que el cambio interno es tan importante como el del entorno, o identificar patrones en que las influencias actúan en ambos sentidos. La distinción que importa es entre observar que las reglas de una institución persisten y suponer que también persisten sin cambios las relaciones que al principio les daban importancia.",
+   "deepDive": "En este capítulo Buckle examina los cambios en las relaciones intelectuales y religiosas de la Francia del siglo XVIII. Interpreta la pérdida de poder de los jesuitas como resultado de cambios en el entorno social, en lugar de atribuirla por completo a cambios dentro de la propia orden religiosa. Esta explicación forma parte de su teoría, mucho más amplia y a menudo hostil, sobre las instituciones eclesiásticas, y su comparación entre sociedades anteriores y otras supuestamente más maduras implica supuestos polémicos sobre el progreso histórico. Por eso sus palabras deben entenderse como un análisis de Buckle, no como un juicio sobre el valor o la legitimidad de una religión hoy.\n\nAun así, un historiador podría preguntar cómo cambian ciertas funciones de una organización, sus responsabilidades educativas, sus relaciones con el gobierno o sus fuentes de autoridad cuando cambian las circunstancias que la rodean. Un análisis distinto podría encontrar que el cambio interno es tan importante como el del entorno, o identificar patrones en que las influencias actúan en ambos sentidos. La distinción que importa es entre observar que las reglas de una institución persisten y suponer que también persisten sin cambios las relaciones que al principio les daban importancia.",
    "bridgePrompt": "¿Cómo podría cambiar el entorno de una organización mientras sus reglas siguen iguales?",
    "question": "¿Qué tipo de explicación destaca Buckle aquí?",
    "options": [
@@ -291,7 +291,7 @@
    ]
   },
   "history-civilization-england-020": {
-   "headline": "Los romances muestran lo que se elogia",
+   "headline": "Los romances muestran qué elogian los narradores",
    "insight": "Una tradición de romances puede presentar una y otra vez ciertas conductas como admirables. En los antiguos romances españoles, Buckle encuentra un elogio constante de la lealtad a los príncipes. El tema literario prueba que esas obras expresaban un ideal, algo que el historiador puede distinguir de las pruebas sobre cómo vivía realmente su público.",
    "takeaway": "Conversa sobre qué elogia una canción conocida y si ese ideal coincide con cómo actúa la gente que te rodea.",
    "sourceQuote": "Se ha observado, sin embargo, que su característica principal es el celo con que inculcan la obediencia y la devoción a los príncipes, y que de esta fuente, más aún que de las hazañas militares, sacan sus ejemplos favoritos de virtud.",
@@ -306,13 +306,13 @@
    ]
   },
   "history-civilization-england-021": {
-   "headline": "Los registros medievales favorecen algunas vidas",
-   "insight": "Según Buckle, los autores escoceses medievales prestaban mucha más atención a los nobles y al clero que a los habitantes de las ciudades. Reconoce que eso limita lo que sabe de ellos. La presencia de un grupo en los documentos que se conservan depende en parte de las prioridades de quienes los escribieron.",
+   "headline": "Los registros medievales favorecen unas vidas sobre otras",
+   "insight": "Según Buckle, los autores escoceses medievales prestaban mucha más atención a los nobles y al clero que a los habitantes de las ciudades. Reconoce que eso limita lo que sabe de estos últimos. La presencia de un grupo en los documentos que se conservan depende en parte de las prioridades de quienes los escribieron.",
    "takeaway": "Pregunta quién falta en las fotos o relatos antiguos de una comunidad que conozcas.",
    "sourceQuote": "Durante la Edad Media, las ciudades escocesas eran tan absolutamente insignificantes que se han conservado muy pocas noticias de ellas, pues los escritores de la época concentraban su atención en lo que hacían los nobles y el clero.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo I (1878; Project Gutenberg #44495)",
    "deepDive": "Al explicar por qué puede dedicar tan poca atención a las ciudades escocesas de la Edad Media, Buckle comenta qué atraía el interés de los autores de la época. Sugiere que se fijaban sobre todo en las actividades de los nobles y los miembros del clero. Esto plantea un asunto importante sobre la forma que tienen las pruebas disponibles. Un conjunto de textos conservados quizá no refleje todas las actividades de la sociedad que describe. Puede reflejar, en cambio, el acceso, los propósitos, los recursos o los intereses de quienes tuvieron la oportunidad de registrarlas.\n\nEl propio Buckle tiende a pasar de este tipo de vacíos a afirmaciones bastante fuertes sobre la insignificancia de las comunidades urbanas y el carácter de sus habitantes. Esos juicios del siglo XIX no pueden tomarse como conclusiones demostradas por una escasez de descripciones. La falta de documentos conservados puede animar a seguir investigando, en vez de sustituir los resultados de esa investigación. Otros tipos de pruebas, como restos materiales y registros administrativos cuando existen, pueden dar acceso a aspectos del pasado que los relatos más destacados descuidaron.",
-   "bridgePrompt": "¿La vida diaria de quiénes se ve menos en los registros históricos de tu comunidad?",
+   "bridgePrompt": "¿De quiénes se ve menos la vida diaria en los registros históricos de tu comunidad?",
    "question": "¿Qué límite de las pruebas reconoce Buckle?",
    "options": [
     "Los autores escribieron sobre ciertas ciudades en periodos muy separados",
@@ -321,12 +321,12 @@
    ]
   },
   "history-civilization-england-022": {
-   "headline": "Medidas nuevas pueden dejar intacto el poder",
-   "insight": "Cambiar ciertos arreglos políticos quizá no elimine las relaciones que los sostenían. Buckle interpreta así el fracaso de los esfuerzos del rey Jacobo I de Escocia contra los nobles establecidos. El gobernante podía intervenir en ciertos asuntos institucionales sin cambiar necesariamente las relaciones más amplias de las que el poder de los nobles dependía desde hacía mucho.",
+   "headline": "Las medidas nuevas pueden dejar intacto el viejo poder",
+   "insight": "Cambiar ciertas formas de organización política quizá no elimine las relaciones que las sostenían. Buckle interpreta así el fracaso de los esfuerzos del rey Jacobo I de Escocia contra una nobleza ya establecida. El gobernante podía intervenir en ciertos asuntos institucionales sin cambiar necesariamente las relaciones más amplias de las que el poder de los nobles dependía desde hacía mucho.",
    "takeaway": "Identifica quién sigue teniendo la responsabilidad en la práctica después de que un grupo cambie una de sus reglas formales.",
    "sourceQuote": "Los intentos de Jacobo I fracasaron porque eran medidas particulares dirigidas contra males generales.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo II (1878; Project Gutenberg #44495)",
-   "deepDive": "Se habla aquí de los cambios en la relación entre la monarquía, la Iglesia y la aristocracia de Escocia en el siglo XV. Según Buckle, la dificultad de Jacobo I era que la autoridad de los nobles se apoyaba en una larga historia de relaciones con sus seguidores y dependientes. Las intervenciones puntuales de la Corona no eliminaban necesariamente esas relaciones. Por eso, dice, las medidas del gobernante fracasaron: no tocaron aquello en lo que de verdad se apoyaba el poder de los nobles.\n\nBuckle expresa además confianza en leyes generales de la conducta humana y de la reacción política, con algunas afirmaciones que la historia real no permite presentar como resultados inevitables. Su interpretación concreta de la Escocia medieval tendría que evaluarse frente a otras pruebas y relatos. La idea, limitada, sirve para describir el problema que él ve: cambiar funcionarios o arreglos puede ser distinto de cambiar las condiciones en que esos arreglos han funcionado. La investigación histórica sobre el cambio institucional necesita examinar ambas cosas, en vez de suponer que anunciar un cambio demuestra que las relaciones sociales correspondientes ya cambiaron.",
+   "deepDive": "Se habla aquí de los cambios en la relación entre la monarquía, la Iglesia y la aristocracia de Escocia en el siglo XV. Según Buckle, la dificultad de Jacobo I era que la autoridad de los nobles se apoyaba en una larga historia de relaciones con sus seguidores y dependientes. Las intervenciones puntuales de la Corona no eliminaban necesariamente esas relaciones. Por eso, dice, las medidas del gobernante fracasaron: no tocaron aquello en lo que de verdad se apoyaba el poder de los nobles.\n\nBuckle expresa además confianza en leyes generales de la conducta humana y de la reacción política, con algunas afirmaciones que la historia real no permite presentar como resultados inevitables. Su interpretación concreta de la Escocia medieval tendría que evaluarse frente a otras pruebas y relatos. Esta idea, aunque modesta, sirve para describir el problema que él ve: cambiar a los funcionarios o la organización puede ser distinto de cambiar las condiciones en que esa organización ha funcionado. La investigación histórica sobre el cambio institucional necesita examinar ambas cosas, en vez de suponer que anunciar un cambio demuestra que las relaciones sociales correspondientes ya cambiaron.",
    "bridgePrompt": "¿Qué responsabilidades podrían seguir igual cuando cambian quienes ocupan los cargos?",
    "question": "¿Por qué dice Buckle que fracasaron las medidas de Jacobo I?",
    "options": [
@@ -336,8 +336,8 @@
    ]
   },
   "history-civilization-england-023": {
-   "headline": "¿Qué hace importante un punto de inflexión?",
-   "insight": "Un suceso concreto puede explicar el momento de una transformación sin explicar por qué las condiciones la hicieron posible. Al hablar de cómo se estableció el protestantismo en Escocia, Buckle distingue entre un hecho político que lo precipitó y los procesos más largos que, según él, había detrás de este importante cambio en la historia religiosa.",
+   "headline": "¿Qué hace que un punto de inflexión importe?",
+   "insight": "Un suceso concreto puede explicar el momento de una transformación sin explicar por qué las condiciones del entorno la hicieron posible. Al hablar de cómo se estableció el protestantismo en Escocia, Buckle distingue entre un hecho político que lo precipitó y los procesos más largos que, según él, estaban detrás de este importante cambio en la historia religiosa.",
    "takeaway": "Nombra una condición que ayudó a hacer posible un cambio reciente antes de atribuirlo a su detonante inmediato.",
    "sourceQuote": "Esta reacción repentina no fue la causa real y determinante, pero fue sin duda la causa próxima del establecimiento del protestantismo en Escocia.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo II (1878; Project Gutenberg #44495)",
@@ -352,11 +352,11 @@
   },
   "history-civilization-england-024": {
    "headline": "Un modelo hereda sus supuestos",
-   "insight": "Cuando dos influencias no se pueden separar fácilmente en las observaciones reales, un investigador puede razonar sobre componentes imaginados por separado. Buckle explica ese método al hablar de los estudiosos escoceses del siglo XVIII. Según él, los resultados son aproximaciones, y aplicarlos a los fenómenos reales depende de lo bien que sus premisas simplificadoras los representen.",
-   "takeaway": "Anota una influencia o un supuesto que se haya omitido antes de planear algo con un cálculo de hoja de cálculo.",
+   "insight": "Cuando dos influencias no se pueden separar fácilmente en las observaciones reales, un investigador puede imaginarlas como componentes aislados y razonar sobre cada una. Buckle explica ese método al hablar de los estudiosos escoceses del siglo XVIII. Según él, los resultados son aproximaciones, y aplicarlos a los fenómenos reales depende de lo bien que sus premisas simplificadoras los representen.",
+   "takeaway": "Anota una influencia o un supuesto que se haya omitido antes de hacer un plan con la estimación de una hoja de cálculo.",
    "sourceQuote": "Un resultado obtenido de esta manera no puede ser estrictamente verdadero; pero, si hemos razonado con exactitud, estará tan cerca de la verdad como lo estaban las premisas de las que partimos.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo V (1878; Project Gutenberg #44495)",
-   "deepDive": "Buckle explica una forma de tratar fenómenos tan complejos que es difícil identificar cada influencia que interviene. El investigador puede considerar por separado cosas que, fuera de la investigación, no existen separadas en absoluto. El propósito es que el razonamiento sea manejable, no afirmar que el fenómeno original esté formado en realidad por procesos aislados. Según él, la relación de la conclusión con el mundo real depende en parte de lo bien que las premisas elegidas representen sus rasgos relevantes.\n\nSu siguiente afirmación, que una colección completa de tales resultados acabaría dando la verdad perfecta, es más dudosa. Los modelos que omiten las interacciones pueden fallar aunque se haya examinado cada componente por separado, y supuestos distintos pueden dar resultados incompatibles. Lo que sigue siendo importante es que reconoce expresamente que una deducción puede ser correcta en sus propios términos sin ser una descripción exacta del tema. Para devolver la explicación simplificada a las pruebas hay que fijarse en lo que se dejó fuera para poder razonar, y también en la exactitud del razonamiento mismo.",
+   "deepDive": "Buckle explica una forma de tratar fenómenos tan complejos que es difícil identificar cada influencia que interviene. El investigador puede considerar por separado cosas que, fuera de la investigación, no existen separadas en absoluto. El propósito es que el razonamiento sea manejable, no afirmar que el fenómeno original esté formado en realidad por procesos aislados. Según él, la relación de la conclusión con el mundo real depende en parte de lo bien que las premisas elegidas representen sus rasgos relevantes.\n\nSu siguiente afirmación, que una colección completa de tales resultados acabaría dando la verdad perfecta, es más dudosa. Los modelos que omiten las interacciones pueden fallar aunque se haya examinado cada componente por separado, y supuestos distintos pueden dar resultados incompatibles. Lo que sigue siendo importante es que reconoce expresamente que una deducción puede ser correcta en sus propios términos sin ser una descripción exacta del tema. Para volver de la explicación simplificada a las pruebas hay que fijarse en lo que se dejó fuera para poder razonar, y también en la exactitud del razonamiento mismo.",
    "bridgePrompt": "¿Qué partes de una situación pueden desaparecer en un cálculo simplificado?",
    "question": "¿Qué límite señala Buckle en el método hipotético?",
    "options": [
@@ -371,7 +371,7 @@
    "takeaway": "Lee el objetivo declarado de dos propuestas que parecen chocar antes de decidir si se contradicen.",
    "sourceQuote": "Supone que el egoísmo es el principal regulador de los asuntos humanos, así como su obra anterior había supuesto que lo era la simpatía.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo V (1878; Project Gutenberg #44495)",
-   "deepDive": "En su relato de la vida intelectual escocesa del siglo XVIII, Buckle presta mucha atención al método que usó Adam Smith. Contrasta las premisas principales que identifica en la Teoría de los sentimientos morales y en La riqueza de las naciones. Buckle cree que Smith examinó a propósito por separado motivos importantes, en vez de componer dos explicaciones de la naturaleza humana sin relación e incompatibles. Presenta esa división como ejemplo de un método más amplio, en el que el investigador intenta entender fenómenos complicados adoptando supuestos limitados en distintas líneas de razonamiento.\n\nLa idea de Buckle de que la obra de Smith sobre economía política se basa solo en el egoísmo es una simplificación fuerte. Los dos libros de Smith contienen argumentos sobre la conducta y las instituciones más variados de lo que esa lectura sugiere, y hay otras interpretaciones de su relación. No hace falta aceptar la de Buckle para reconocer la pregunta que plantea. Dos textos que ponen en primer plano aspectos distintos de un tema pueden tener propósitos diferentes, y analizar su relación exige más que comparar sus premisas iniciales.",
+   "deepDive": "En su relato de la vida intelectual escocesa del siglo XVIII, Buckle presta mucha atención al método que usó Adam Smith. Contrasta las premisas principales que identifica en la Teoría de los sentimientos morales y en La riqueza de las naciones. Buckle cree que Smith examinó a propósito por separado motivos importantes, en vez de componer dos explicaciones de la naturaleza humana sin relación e incompatibles. Presenta esa división como ejemplo de un método más amplio, en el que el investigador intenta entender fenómenos complicados adoptando supuestos limitados en distintas líneas de razonamiento.\n\nLa idea de Buckle de que la obra de Smith sobre economía política se basa solo en el egoísmo es una gran simplificación. Los dos libros de Smith contienen argumentos sobre la conducta y las instituciones más variados de lo que esa lectura sugiere, y hay otras interpretaciones de su relación. No hace falta aceptar la de Buckle para reconocer la pregunta que plantea. Dos textos que ponen en primer plano aspectos distintos de un tema pueden tener propósitos diferentes, y analizar su relación exige más que comparar sus premisas iniciales.",
    "bridgePrompt": "¿Cómo pueden dos libros de un mismo autor responder partes distintas de una pregunta común?",
    "question": "¿Cómo interpreta Buckle los énfasis opuestos de los dos libros de Smith?",
    "options": [
@@ -383,12 +383,12 @@
   "history-civilization-england-026": {
    "headline": "Un descubrimiento también tiene su historia",
    "insight": "La investigación de Joseph Black sobre el calor latente formaba parte de una historia más larga de ideas científicas sobre el calor. Para Buckle, apreciar la importancia del trabajo de Black exige entender el pensamiento científico que lo precedió. La comparación ayuda a ver qué relaciones conceptuales eran nuevas, en vez de atribuir todo el descubrimiento a un solo momento.",
-   "takeaway": "Averigua qué trabajos previos hicieron posible un invento útil antes de atribuirlo solo a su inventor.",
-   "sourceQuote": "Solo considerando así la ascendencia y el parentesco de las concepciones científicas podemos entender lo que realmente debemos al descubrimiento del calor latente por Black.",
+   "takeaway": "Averigua qué trabajos previos hicieron posible un invento nuevo y útil antes de atribuirlo solo a su inventor.",
+   "sourceQuote": "Solo considerando así la ascendencia y el parentesco de las concepciones científicas podemos entender lo que realmente debemos al descubrimiento del calor latente hecho por Black.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo V (1878; Project Gutenberg #44495)",
    "deepDive": "Buckle está examinando las contribuciones escocesas a la ciencia física, entre ellas el trabajo de Joseph Black sobre el calor latente. Para él, no se puede valorar bien ese trabajo sin considerar lo que ya se sabía y qué distinciones conceptuales se habían desarrollado en estudios anteriores sobre el calor. Esto tiene que ver con el contenido y las circunstancias de un descubrimiento, no solo con la fecha en que alguien lo anunció. El relato que sigue da una importancia especial a que la concepción teórica llegara antes que ciertos experimentos usados para corroborarla.\n\nLa postura de Buckle sobre el papel relativo de la teoría y el experimento refleja su defensa más amplia de una tradición deductiva de investigación. Su afirmación de que los experimentos en cuestión podían ilustrar la concepción pero no probarla debe distinguirse de lo que hoy se acepta sobre la ciencia o su método. El principio histórico más modesto es que el aporte de un descubrimiento puede valorarse comparando lo que los investigadores entendían antes con las preguntas y relaciones que la nueva concepción puso a su alcance. Así se evita tratar los descubrimientos como momentos aislados, sin preparación intelectual.",
    "bridgePrompt": "¿Qué trabajos anteriores ayudaron a hacer posible cierto descubrimiento?",
-   "question": "¿Qué cree Buckle necesario para apreciar el aporte de Black?",
+   "question": "¿Qué considera necesario Buckle para apreciar el aporte de Black?",
    "options": [
     "Determinar si las investigaciones de Black fueron anteriores a las de otros",
     "Entender el desarrollo histórico de las ideas científicas en juego",
@@ -396,12 +396,12 @@
    ]
   },
   "history-civilization-england-027": {
-   "headline": "Una teoría puede abrir preguntas valiosas",
+   "headline": "Una teoría puede plantear preguntas dignas de estudio",
    "insight": "Una investigación puede llamar la atención sobre una relación cuyo mecanismo exacto sigue siendo incierto. Buckle considera la importancia del estudio de John Leslie sobre la luz y el calor aparte de si la explicación que Leslie propuso era correcta. A su juicio, reconocer que la relación merecía investigarse fue un aporte, y describir su mecanismo era otro.",
    "takeaway": "Conserva una pregunta útil de un proyecto fallido aunque abandones la explicación original.",
    "sourceQuote": "Pero el servicio que prestó Leslie es del todo independiente de la exactitud de su opinión sobre la manera en que se intercambian la luz y el calor.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo V (1878; Project Gutenberg #44495)",
-   "deepDive": "En su repaso de la ciencia física, Buckle describe las investigaciones de Leslie en relación con trabajos anteriores y posteriores sobre el calor y la luz. Aquí le interesa el valor más amplio de reconocer una relación antes de que el investigador sepa exactamente cómo explicarla. La explicación que Leslie propuso sobre el intercambio entre estos fenómenos es una cuestión, y la utilidad de explorar su relación es otra. Buckle cree que este segundo aporte merece reconocimiento aunque haya dudas sobre el primero.\n\nSería un error considerar por eso que toda teoría inexacta es una contribución lograda; la línea de investigación que sugiere tendría que mostrar qué hizo posible y si podía ponerse a prueba con evidencia independiente. La preferencia de Buckle por ciertas formas de deducción también influye en cómo narra el episodio. El relato trata de la historia de la investigación, no es una descripción actual del calor o la luz. La distinción que interesa a los historiadores del conocimiento es esta: una explicación propuesta puede fallar mientras una pregunta que motivó, o una asociación que puso de relieve, sigue mereciendo estudio.",
+   "deepDive": "En su repaso de la ciencia física, Buckle describe las investigaciones de Leslie en relación con trabajos anteriores y posteriores sobre el calor y la luz. Aquí le interesa el valor más amplio de reconocer una relación antes de que el investigador sepa exactamente cómo explicarla. La explicación que Leslie propuso sobre el intercambio entre estos fenómenos es una cuestión, y la utilidad de explorar su relación es otra. Buckle cree que este segundo aporte merece reconocimiento aunque haya dudas sobre lo primero.\n\nSería un error considerar por eso que toda teoría inexacta es una contribución lograda; la línea de investigación que sugiere tendría que mostrar qué hizo posible y si podía ponerse a prueba con pruebas independientes. La preferencia de Buckle por ciertas formas de deducción también influye en cómo narra el episodio. El relato trata de la historia de la investigación, no es una descripción actual del calor o la luz. La distinción que interesa a los historiadores del conocimiento es esta: una explicación propuesta puede fallar mientras una pregunta que motivó, o una asociación que puso de relieve, sigue mereciendo estudio.",
    "bridgePrompt": "¿Qué pregunta de un proyecto que no funcionó valdría la pena retomar?",
    "question": "¿Qué distinción hace Buckle al hablar de Leslie?",
    "options": [
@@ -414,7 +414,7 @@
    "headline": "La poesía puede sugerir preguntas científicas",
    "insight": "Una metáfora o una observación hallada en la poesía puede animar a alguien a fijarse en un fenómeno que merece investigarse. Buckle cuenta que el científico John Leslie encontró en la poesía ayuda para su imaginación. Su análisis explora cómo materiales ajenos a la escritura científica convencional pueden influir en qué preguntas y principios se eligen para investigar el mundo físico.",
    "takeaway": "Anota una pregunta sobre la naturaleza que te despierte una imagen llamativa del arte o la literatura.",
-   "sourceQuote": "En cuanto al método adoptado por Leslie, él nos asegura que, al establecer los principios desde los que razonaba, recibió gran ayuda de la poesía; pues sabía que los poetas son, a su manera, observadores consumados, y que sus observaciones reunidas forman un tesoro de verdades en nada inferiores a las verdades de la ciencia, y que la ciencia debe aprovechar o, de lo contrario, sufrir por descuidarlas.",
+   "sourceQuote": "En cuanto al método adoptado por Leslie, él nos asegura que, al adoptar los principios a partir de los cuales razonaba, recibió gran ayuda de la poesía; pues sabía que los poetas son, a su manera, observadores consumados, y que sus observaciones reunidas forman un tesoro de verdades que en nada son inferiores a las verdades de la ciencia, y que la ciencia debe aprovechar o, de lo contrario, sufrir por descuidarlas.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo V (1878; Project Gutenberg #44495)",
    "deepDive": "El trabajo de Leslie le da a Buckle la ocasión de hablar del papel de la imaginación en la investigación física. Cuenta que el propio Leslie reconoció la ayuda que recibió de la poesía, y toma esto como muestra de que las observaciones y asociaciones surgidas fuera de la escritura científica convencional pueden influir en la elección de principios o preguntas. La entusiasta comparación que hace Buckle entre la verdad poética y la científica no debe leerse como si ambos géneros fueran igual de capaces de demostrar una proposición física concreta.\n\nEn el resto del pasaje reconoce la dificultad de ajustar el material imaginativo a las exigencias de la investigación científica, y la protección que da comparar las especulaciones con el conocimiento establecido. Una metáfora, una observación llamativa o una imagen recurrente pueden animar a alguien a notar un fenómeno que antes no le había llamado la atención. Por sí solas no determinan cuál es la explicación correcta de ese fenómeno. Distinguir entre las fuentes de inspiración y los criterios de comprobación permite apreciar la experiencia que relató Leslie sin abandonar las exigencias de prueba propias de la investigación.",
    "bridgePrompt": "¿Qué imagen de un poema te ha despertado curiosidad por la naturaleza?",
@@ -441,13 +441,13 @@
    ]
   },
   "history-civilization-england-030": {
-   "headline": "Una conclusión popular puede adelantarse al argumento",
+   "headline": "Una conclusión popular puede correr más que su argumento",
    "insight": "La gente puede recibir con gusto la conclusión de un libro influyente sin seguir el argumento con que su autor llegó a ella. Buckle atribuye parte de la acogida de La riqueza de las naciones, de Smith, a lectores que ya simpatizaban con sus conclusiones. Distingue entre la popularidad de los resultados y la comprensión del razonamiento detallado del libro.",
    "takeaway": "Invita a alguien a explicar por qué está de acuerdo con una afirmación popular antes de difundirla tú.",
-   "sourceQuote": "Lo han leído decenas de miles de personas que aceptan sus conclusiones porque les gustan; lo que no es más que decir: porque el movimiento de la época va en esa dirección.",
+   "sourceQuote": "Lo han leído decenas de miles de personas que aceptan sus conclusiones porque les gustan; es decir, simplemente, porque el movimiento de la época tiende en esa dirección.",
    "sourceCitation": "Historia de la civilización en Inglaterra, vol. III, capítulo V (1878; Project Gutenberg #44495)",
-   "deepDive": "Al final de su análisis de la vida intelectual escocesa del siglo XVIII, Buckle se pregunta por qué los escritos que ha examinado parecen haber tenido distintos tipos de influencia pública. Le resulta especialmente notable que una obra difícil de economía política pudiera atraer un interés mucho más amplio que una obra del mismo autor que él considera más accesible. Su explicación se basa en que las conclusiones de la obra popular eran compatibles con las actitudes de sus lectores. Es una valoración histórica amplia, marcada por sus propias simpatías políticas y sus juicios sobre los hábitos de lectura de grandes poblaciones.\n\nHabría que contrastarla con datos reales sobre la publicación, la circulación, la interpretación y el uso de la obra, en lugar de aceptarla como una descripción comprobada de todos los lectores. Una distinción sobrevive a esa investigación más cuidadosa. Cuánto circulan unas conclusiones en una sociedad no mide necesariamente cuán a fondo se han entendido los argumentos que las sostienen. Harían falta distintos tipos de pruebas para examinar el acuerdo con una proposición y la comprensión del razonamiento con que el autor llegó a ella.",
-   "bridgePrompt": "¿Cómo saber si alguien entiende el razonamiento de una afirmación o solo está de acuerdo?",
+   "deepDive": "Al final de su análisis de la vida intelectual escocesa del siglo XVIII, Buckle se pregunta por qué los escritos que ha examinado parecen haber tenido distintos tipos de influencia pública. Le resulta especialmente notable que una obra difícil de economía política pudiera atraer un interés mucho más amplio que una obra del mismo autor que él considera más accesible. Su explicación se basa en que las conclusiones de la obra popular eran compatibles con las actitudes de sus lectores. Es una valoración histórica amplia, marcada por sus propias simpatías políticas y sus juicios sobre los hábitos de lectura de grandes poblaciones.\n\nHabría que contrastarla con datos reales sobre la publicación, la circulación, la interpretación y el uso de la obra, en lugar de aceptarla como una descripción comprobada de todos los lectores. Aun después de esa investigación más cuidadosa, una distinción seguiría en pie. Cuánto circulan unas conclusiones en una sociedad no mide necesariamente qué tan a fondo se han entendido los argumentos que las sostienen. Harían falta distintos tipos de pruebas para examinar el acuerdo con una proposición y la comprensión del razonamiento con que el autor llegó a ella.",
+   "bridgePrompt": "¿Cómo saber si alguien entiende el razonamiento de una afirmación o solo está de acuerdo con ella?",
    "question": "¿Cómo explica Buckle parte de la entusiasta acogida del libro?",
    "options": [
     "Su exposición accesible difundió el razonamiento entre grupos muy variados",
