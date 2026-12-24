@@ -1,0 +1,924 @@
+{
+ "language": "fr",
+ "book": "art-of-war",
+ "title": "L’Art de la guerre",
+ "author": "Sun Tzu",
+ "reviewed": false,
+ "cards": {
+  "art-of-war-001": {
+   "headline": "Gagner avant même le début de la bataille",
+   "insight": "Atteindre un objectif n’est pas la même chose que détruire ce qui fait obstacle. Sun Tzu considère que le fait d’éviter un affrontement inutile est un signe d’efficacité stratégique dans le contexte de la guerre. Au quotidien, une négociation équitable et une vision claire des besoins de chacun donnent la possibilité de régler les différends sans les aggraver.",
+   "takeaway": "Cherche un moyen de résoudre un blocage au travail par la planification ou un accord, plutôt qu’en redoublant d’efforts.",
+   "sourceQuote": "Mieux vaut capturer intacte l’armée ennemie que la vaincre après une résistance acharnée. Mieux vaut s’emparer du « Lu », du « Tsu » ou du « Wu » tout entiers que les détruire au combat. Combattre et vaincre cent fois n’est pas la perfection de l’art, car l’art suprême consiste à soumettre l’ennemi sans combattre.",
+   "sourceCitation": "L’Art de la guerre, chapitre III, L’attaque par le stratagème (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre III demande ce que l’on peut accomplir sans les destructions qui accompagnent souvent la guerre. Le livre est généralement attribué à Sun Tzu. Les historiens débattent encore de l’époque de sa rédaction, de la manière dont il a été composé et de l’identité de son auteur. Ces mots ne permettent pas de déterminer si celui-ci a assisté à un siège particulier. Le passage présente clairement un argument ancien sur le coût relatif des différentes stratégies. Son souci de préserver les ressources ne se confond pas avec l’éthique humanitaire moderne. Le texte ne sous-entend pas non plus que tout recours à la force puisse être évité.\n\nEn dehors des affaires militaires, ce contraste offre un moyen utile d’examiner le coût d’un différend. Un accord, une manière plus simple d’accomplir le travail ou un regard neuf sur les objectifs communs peut permettre d’obtenir davantage. Un affrontement peut laisser tout le monde épuisé. Tous les différends n’ont pas une solution acceptable pour chacun, et il ne faut pas sacrifier l’équité dans le seul but de trouver un accord. Demande-toi si la démarche permet d’atteindre un objectif utile tout en réduisant les coûts superflus et en respectant les personnes que la décision concerne.",
+   "bridgePrompt": "Qu’est-ce qui permettrait de régler un différend sans le rendre plus coûteux pour tout le monde ?",
+   "question": "Qu’est-ce que Sun Tzu appelle l’art suprême ?",
+   "options": [
+    "Atteindre l’objectif sans avoir besoin de combattre",
+    "Remporter des batailles en réduisant ses propres pertes",
+    "Éviter le combat jusqu’à ce que les deux camps soient plus forts"
+   ]
+  },
+  "art-of-war-002": {
+   "headline": "Les apparences peuvent masquer les véritables forces",
+   "insight": "Les apparences ne nous disent pas tout des capacités réelles d’une personne. Sun Tzu évoque les apparences trompeuses dans le cadre de la guerre antique. Dans la coopération ordinaire, il est utile de distinguer ce que les gens savent vraiment des impressions que suscite leur manière de communiquer. Les éléments concrets comptent, tout comme l’honnêteté et la confiance.",
+   "takeaway": "Vérifie si l’impression que tu as des capacités de quelqu’un repose sur des faits avant de t’y fier.",
+   "sourceQuote": "Ainsi, compte tenu de ce qui précède, si l’avantage est de notre côté et si les généraux sont d’accord, nous créons une situation qui promet la victoire ; mais comme le moment et la manière ne peuvent être fixés d’avance, il faut modifier le plan selon les circonstances. La guerre est affaire de feinte : lorsque nous pouvons agir, feignons d’en être incapables ; proches de l’ennemi, feignons d’être loin ; éloignés, feignons d’être proches.",
+   "sourceCitation": "L’Art de la guerre, chapitre I, Calculs préliminaires (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre I examine les conditions qui importent, selon Sun Tzu, aux décisions relatives à la guerre. L’ouvrage est connu depuis longtemps sous le nom de Sun Tzu, bien que nous ignorions comment il a été exactement composé. La traduction de Calthrop de 1908 montre clairement que l’auteur s’intéresse à la manière dont les adversaires se perçoivent. Ce sont les conseils d’un livre sur la guerre, non des instructions sur la manière de traiter les autres au quotidien. La malhonnêteté n’est pas une vertu. Personne ne peut non plus supposer que les autres réagiront toujours comme il s’y attend.\n\nDans la vie quotidienne, il importe de distinguer le devoir de communiquer honnêtement du désir d’annoncer un projet avant qu’il soit prêt. Une équipe qui discute d’un projet éventuel peut rester franche sur ce qu’elle a promis tout en laissant mûrir ses propositions avant de les rendre publiques. Le travail collectif dépend souvent de la confiance et de la transparence, surtout lorsque des décisions concernent les autres. Réfléchis soigneusement aux raisons et au moment de communiquer une information, ainsi qu’aux conséquences de cette communication. L’honnêteté est le point de départ des relations ordinaires.",
+   "bridgePrompt": "Comment distinguer l’apparence de compétence d’une personne de ce qu’elle sait vraiment ?",
+   "question": "Quelle distinction le passage établit-il ?",
+   "options": [
+    "On juge surtout les capacités à partir de l’expérience passée",
+    "Les capacités perçues peuvent différer des capacités réelles",
+    "Les changements d’apparence prouvent un changement de capacité"
+   ]
+  },
+  "art-of-war-003": {
+   "headline": "Un seul avantage ne décide pas du résultat",
+   "insight": "Un seul avantage ne donne qu’une partie du tableau. Le premier chapitre énumère plusieurs éléments utiles à l’évaluation stratégique, comme les conditions, le commandement et l’organisation. Même un projet richement doté ou porté par une personne talentueuse a besoin d’un plan réalisable, d’hypothèses réalistes et d’une équipe qui comprend ce qu’elle fait.",
+   "takeaway": "Dresse la liste de trois conditions nécessaires à la réussite d’un nouveau projet avant de l’approuver.",
+   "sourceQuote": "Or, à la guerre, outre le stratagème et la situation, il existe cinq éléments indispensables. Le premier est appelé la Voie ; le deuxième, le Ciel ; le troisième, la Terre ; le quatrième, le Chef ; le cinquième, la Loi.",
+   "sourceCitation": "L’Art de la guerre, chapitre I, Calculs préliminaires (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "La traduction de Calthrop de 1908 commence par cinq éléments appelés la Voie, le Ciel, la Terre, le Chef et la Loi. Ces noms couvrent la façon dont les gens coopèrent, le milieu naturel, les responsables et les règles d’une armée ancienne. Ils ne garantissent pas la réussite et ne constituent pas non plus un ensemble de règles toutes faites pour les organisations modernes. Leur intérêt aujourd’hui est de rappeler qu’il faut examiner plusieurs aspects d’un projet avant de laisser un seul élément attrayant emporter la décision.\n\nUne collectivité qui prévoit un équipement public peut examiner combien de personnes en ont besoin et si le site convient. Il faudra également que quelqu’un l’entretienne. Une proposition qui semble abordable peut se révéler moins attrayante si ses besoins d’entretien sont mal définis. D’autres propositions peuvent être inutilement coûteuses parce qu’elles résolvent des problèmes qui n’existent pas à cet endroit. Examiner ensemble ces questions aide à comprendre ce que l’on gagne et ce à quoi l’on renonce. La liste ancienne est un exemple d’examen minutieux avant de prendre une décision. Aujourd’hui, nous avons besoin de preuves indépendantes et de critères adaptés au projet particulier.",
+   "bridgePrompt": "Quels facteurs autres que l’argent ou le talent peuvent déterminer la réussite d’un projet ?",
+   "question": "Pourquoi le premier chapitre distingue-t-il plusieurs éléments ?",
+   "options": [
+    "Toutes les ressources disponibles se résument à une note",
+    "Le commandement compte surtout si les ressources manquent",
+    "Une évaluation doit couvrir plusieurs types de conditions"
+   ]
+  },
+  "art-of-war-004": {
+   "headline": "Comparer les faits avant de décider",
+   "insight": "Le chapitre d’ouverture demande aux dirigeants de comparer les conditions pertinentes plutôt que de s’en remettre à leur seule ambition. Une comparaison utile examine les facteurs qui pèsent réellement sur le choix, comme les ressources disponibles et les limites. Elle donne aux gens une raison de prendre leur décision et une base pour corriger leurs hypothèses si les circonstances changent.",
+   "takeaway": "Compare les coûts et les ressources de deux options pour un projet que tu prépares.",
+   "sourceQuote": "Il faut que le chef connaisse ces choses : les connaître, c’est vaincre ; ne pas les connaître, c’est être vaincu. De plus, pour ces choses et les sept suivantes, il faut comparer l’état de l’ennemi au nôtre.",
+   "sourceCitation": "L’Art de la guerre, chapitre I, Calculs préliminaires (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Au début du livre, l’auteur décrit sa comparaison des conditions dans les deux camps avant de prendre une décision de guerre. Dans les affaires militaires antiques, il estimait que les résultats dépendaient de davantage que des intentions du commandant. La comparaison englobait les qualités du commandement, les ressources disponibles, la formation et l’organisation. Dans la planification ordinaire, on peut établir des comparaisons utiles sans entrer en compétition avec les autres. Une entreprise qui évalue deux manières de fournir un service peut comparer les coûts réels, la qualité de service attendue et le temps nécessaire pour atteindre les utilisateurs.\n\nVérifie si les deux propositions doivent respecter des limites semblables ou présentent des différences importantes qui ont été négligées. Une confiance fondée sur un seul résultat chiffré impressionnant peut masquer ailleurs de faibles hypothèses. Il importe aussi de distinguer les différences mesurées des estimations et de reconnaître que certains résultats restent incertains même lorsque la comparaison est minutieuse. L’affirmation ancienne selon laquelle le savoir garantit la réussite est excessive pour les projets complexes d’aujourd’hui. La leçon utile consiste à exposer clairement le raisonnement qui motive un choix.",
+   "bridgePrompt": "Quelles informations rendraient ma comparaison de deux options plus utile ?",
+   "question": "Qu’est-ce qui rend une comparaison utile sur le plan stratégique ?",
+   "options": [
+    "Évaluer les conditions et les limites propres à chaque option",
+    "Privilégier le facteur qui est le plus facile à mesurer",
+    "Évaluer les résultats passés au lieu des conditions actuelles"
+   ]
+  },
+  "art-of-war-005": {
+   "headline": "Des plans adaptés aux circonstances",
+   "insight": "Une idée qui fonctionne dans un cadre donné ne fonctionnera pas forcément aussi bien dans un autre. Parmi les éléments que Sun Tzu nomme figurent le milieu physique, les ressources disponibles et la population. Ces facteurs aident à comprendre pourquoi copier une méthode peut mal tourner si l’on ignore les conditions qui l’ont rendue efficace.",
+   "takeaway": "Repère une différence entre ta situation et une autre avant d’adopter une méthode qui y a fonctionné.",
+   "sourceQuote": "Au sujet des lois de la guerre, on dit : premièrement la règle ; deuxièmement la mesure ; troisièmement les tables ; quatrièmement la balance ; cinquièmement la prévision de la victoire. La règle est en effet l’arpentage du territoire ; la mesure indique la quantité des produits de ce territoire ; les tables, sa population ; la balance en révèle le poids ou la qualité ; et nous pouvons alors calculer la victoire ou la défaite.",
+   "sourceCitation": "L’Art de la guerre, chapitre IV, L’ordre de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IV énumère des façons d’évaluer une situation : la superficie du territoire, les vivres qu’il produit et sa population, notamment. Le chapitre I mentionne également les conditions saisonnières, les distances, le terrain, le commandement et l’organisation parmi les éléments à prendre en compte. Le cadre initial décrit des activités militaires dans un environnement historique différent de celui des organisations modernes. L’idée plus générale est que ce qui entoure un projet influe sur la façon dont le travail s’accomplit. Une petite organisation peut copier la façon dont une organisation bien plus grande établit ses horaires. La demande, le nombre de salariés et les technologies utilisées peuvent pourtant être très différents.\n\nUne méthode qui facilite la coordination dans certaines conditions peut créer une complexité inutile dans d’autres. Adapter une démarche ne signifie pas ignorer les preuves de sa réussite antérieure. Il s’agit d’étudier quelles conditions ont contribué à ce succès et si elles existent dans le nouveau cadre. Un essai à petite échelle peut montrer si les hypothèses se vérifient avant qu’un groupe ne dépense beaucoup de temps ou d’argent. Cette démarche intègre l’environnement à la décision plutôt que de le traiter comme un désagrément dont on s’occupera ensuite.",
+   "bridgePrompt": "Comment savoir si une méthode qui a fait ses preuves convient à ma propre situation ?",
+   "question": "Pourquoi examiner ce qui nous entoure au moment de planifier ?",
+   "options": [
+    "Une méthode efficace devrait créer son propre environnement",
+    "La pertinence d’une méthode dépend en partie du contexte",
+    "Le contexte importe surtout après l’échec d’un projet"
+   ]
+  },
+  "art-of-war-006": {
+   "headline": "Des règles équitables peuvent renforcer une organisation",
+   "insight": "Des procédures justes aident une organisation à bien fonctionner. Sun Tzu compte la justice dans les récompenses et les sanctions parmi les conditions qu’un stratège doit examiner. Cet élément importe parce que les gens dépendent de règles qu’ils comprennent, et pas seulement de ressources matérielles. Les organisations modernes ont en outre besoin de garanties qui permettent aux participants de poser des questions et de contester les décisions injustes.",
+   "takeaway": "Demande comment sont décidés les témoignages de reconnaissance ou les retours sur le travail dans un groupe auquel tu appartiens.",
+   "sourceQuote": "La vertu du prince ; la capacité du général ; les avantages naturels ; la discipline des armées ; la force des soldats ; l’entraînement des soldats ; la justice dans la récompense comme dans le châtiment. Connaissant ces choses, je peux prédire le vainqueur.",
+   "sourceCitation": "L’Art de la guerre, chapitre I, Calculs préliminaires (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "L’entraînement, la discipline, les qualités de commandement, les avantages naturels et la justice dans les récompenses et les châtiments figurent dans la liste des facteurs à évaluer au chapitre d’ouverture. C’est un texte militaire, non une théorie moderne de l’équité au travail. Son contexte diffère des institutions démocratiques et de l’emploi moderne. Pourtant, l’attention qu’il porte au traitement des personnes qui accomplissent le travail importe. Des règles arbitraires, obscures ou appliquées de façon incohérente peuvent saper la confiance même lorsqu’un groupe dispose de vastes ressources.\n\nImagine un lieu de travail qui adopte un nouveau système d’évaluation des contributions. Les salariés doivent comprendre comment leur travail est évalué et disposer de moyens de corriger les erreurs. Il faut traiter les cas semblables de la même façon, sans favoritisme. L’équité n’est pas seulement un moyen d’améliorer les résultats ; elle respecte aussi les intérêts des personnes concernées. Le passage reflète les pratiques de son époque. Les organisations d’aujourd’hui ont besoin de règles équitables, comprises de tous, et non d’un contrôle sévère sur les salariés.",
+   "bridgePrompt": "Qu’est-ce qui fait que des règles de reconnaissance et de responsabilité paraissent justes aux membres d’un groupe ?",
+   "question": "Quel facteur d’organisation figure dans le passage ?",
+   "options": [
+    "Des critères différents selon le rang social de chacun",
+    "Des critères fondés sur le rôle de chacun dans l’organisation",
+    "La justice dans les récompenses et les sanctions attribuées"
+   ]
+  },
+  "art-of-war-007": {
+   "headline": "Évaluer avant de s’engager",
+   "insight": "Examine les conditions avant de prendre un engagement important. Le premier chapitre décrit un calcul préalable qui compare les conditions au lieu de s’en remettre à la seule confiance. Peser les conditions favorables et défavorables aide à faire un choix plus éclairé, surtout lorsqu’il reste possible de le modifier à mesure que de nouvelles informations sont disponibles.",
+   "takeaway": "Note la principale raison qui motive un engagement lourd de conséquences et une question qui reste à éclaircir.",
+   "sourceQuote": "Au moment des calculs faits au Sanctuaire avant le combat, la victoire revient au camp qui excelle dans les éléments précédents. Ceux qui en possèdent beaucoup vaincront ; ceux qui en possèdent peu ne vaincront pas ; sans espoir, en vérité, sont ceux qui n’en possèdent aucun. Si l’état des deux camps à cet égard est connu, je peux prédire le vainqueur.",
+   "sourceCitation": "L’Art de la guerre, chapitre I, Calculs préliminaires (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "La dernière partie du chapitre I décrit un calcul au Sanctuaire avant d’agir. L’expression renvoie aux traditions du monde antique, lorsque les souverains pouvaient prendre des décisions de guerre dans le cadre de cérémonies officielles. Le texte souligne qu’une décision doit suivre l’examen des conditions pertinentes, sans substituer la confiance à l’étude des faits. Les organisations modernes organisent des examens ou étudient la faisabilité d’un projet pour une raison semblable. Leurs objectifs et leurs critères sont très différents de ceux du texte ancien.\n\nUn examen utile ne se limite pas à chercher des raisons de soutenir un projet déjà privilégié par ses promoteurs. Il identifie ce qui reste incertain, les autres choix possibles et ce qui pourrait arriver si la décision s’avérait mauvaise. Par exemple, avant de commander un nouveau système informatique, un groupe pourrait se demander si les besoins sont clairs et si le budget proposé tient compte de l’entretien prévisible. Aucun examen ne peut prédire tous les résultats, et de longues discussions peuvent devenir coûteuses en elles-mêmes. Vérifie suffisamment les choses pour justifier une décision tout en te laissant la possibilité de la revoir si tu disposes de meilleures informations.",
+   "bridgePrompt": "Quels faits m’aideraient à éviter de m’engager avant d’être prêt ?",
+   "question": "À quoi servent les calculs préliminaires ?",
+   "options": [
+    "Évaluer les conditions pertinentes avant de prendre un engagement",
+    "Confirmer une décision une fois que l’engagement a été pris",
+    "Estimer la détermination nécessaire pour tenir un engagement"
+   ]
+  },
+  "art-of-war-008": {
+   "headline": "Même une réussite peut épuiser les ressources",
+   "insight": "Atteindre des objectifs visibles ne signifie pas nécessairement qu’un projet est viable dans la durée. Le deuxième chapitre décrit des opérations prolongées qui consomment les ressources nécessaires à leur poursuite, même lorsque le résultat immédiat semble favorable. Le travail quotidien peut exercer une pression semblable sur le temps et l’attention, d’où l’importance de tenir compte des coûts qui perdurent.",
+   "takeaway": "Vérifie si un projet qui atteint ses objectifs actuels utilise aussi des ressources nécessaires ailleurs.",
+   "sourceQuote": "Mais même si l’on remporte la victoire, que les opérations se prolongent et l’ardeur des soldats diminue, les armes s’usent et, si l’on entreprend un siège, les forces s’épuisent. De plus, si la guerre dure longtemps, les ressources du pays ne suffisent pas.",
+   "sourceCitation": "L’Art de la guerre, chapitre II, Les opérations de guerre (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre II déplace l’attention de la décision initiale vers les exigences durables des opérations militaires. Le texte ancien décrit la détérioration du matériel, la baisse du moral et la pression sur les ressources publiques. L’auteur s’adresse aux souverains qui doivent évaluer le coût des longues campagnes militaires. Ces coûts touchent bien d’autres personnes que celles qui sont directement impliquées. Dans une organisation ordinaire, un seul projet de longue durée peut absorber le temps de travail du personnel, l’accès au matériel et l’attention des responsables. Un programme peut produire des résultats utiles tout en évinçant d’autres travaux importants, ou exiger un entretien supplémentaire longtemps après avoir atteint ses objectifs initiaux.\n\nCertains travaux, comme la recherche, l’éducation et la construction d’infrastructures, prennent du temps par nature. Un projet long n’est pas toujours un gaspillage. Distingue celui dont la durée nécessaire a été prévue et financée de celui qui se poursuit sans que personne ne vérifie l’augmentation des coûts. Examine les progrès et les ressources que mobilise le projet. Il peut nécessiter plus de soutien, moins de travail ou un calendrier différent. Une bonne évaluation reconnaît ce qui reste disponible après l’accomplissement visible.",
+   "bridgePrompt": "Comment savoir si un projet qui réussit épuise les ressources dont nous avons besoin ?",
+   "question": "Que peut-il arriver lors d’une activité prolongée malgré une réussite initiale ?",
+   "options": [
+    "Elle peut améliorer ses résultats en réduisant l’importance des coûts passés",
+    "Elle peut consommer les ressources nécessaires à un autre but important",
+    "Elle peut devenir abordable à mesure qu’elle atteint ses objectifs initiaux"
+   ]
+  },
+  "art-of-war-009": {
+   "headline": "Un retard a ses propres coûts",
+   "insight": "Le deuxième chapitre met en garde contre le coût des opérations longues, que leurs résultats finaux peuvent ne pas justifier. L’idée est de se demander si le temps supplémentaire vaut ce qu’il coûte en ressources, en occasions manquées et en incertitude. Prendre plus de temps n’est ni toujours sage ni toujours inutile.",
+   "takeaway": "Demande-toi si prolonger le délai de ton prochain projet apportera un avantage précis qui justifie son coût.",
+   "sourceQuote": "Car, s’il est arrivé qu’une exécution rapide donne la victoire à l’inhabile, jamais un général habile n’a tiré avantage d’opérations prolongées. En fait, jamais un pays n’a bénéficié d’une guerre prolongée.",
+   "sourceCitation": "L’Art de la guerre, chapitre II, Les opérations de guerre (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "L’importance accordée par Sun Tzu à la durée reflète les coûts du maintien en activité des armées antiques, notamment les ressources nécessaires loin de chez elles. La traduction de Calthrop condamne les guerres prolongées en termes très forts. C’est une affirmation sur la guerre, non une règle pour toute activité complexe aujourd’hui. Une étude scientifique approfondie, une consultation publique minutieuse ou la réparation d’un bâtiment mal entretenu demandent du temps pour être bien réalisées. En revanche, continuer à travailler lorsque les principaux objectifs sont atteints peut consommer des ressources sans apporter d’avantages correspondants.\n\nDans un projet moderne, on peut clarifier la distinction en repérant ce qui reste inachevé et ce que le temps supplémentaire rendrait possible. Une équipe qui revoit un rapport peut en améliorer l’exactitude en retrouvant des informations manquantes. Une fois les faits établis, changer à répétition les polices et la mise en page peut n’apporter que peu de valeur. On peut faire bon ou mauvais usage du temps. La question stratégique consiste à savoir quel résultat utile on attend du délai supplémentaire, et avec quelle confiance on peut évaluer cet avantage.",
+   "bridgePrompt": "Comment décider si le temps supplémentaire consacré à un projet en vaut la peine ?",
+   "question": "Quelle est la leçon à propos de la durée ?",
+   "options": [
+    "Prolonger un projet dès qu’une amélioration reste possible",
+    "Conserver le calendrier initial pour limiter les incertitudes futures",
+    "Comparer les bénéfices attendus du temps supplémentaire à son coût"
+   ]
+  },
+  "art-of-war-010": {
+   "headline": "Compter le coût pour la population",
+   "insight": "Les coûts d’une décision ne sont pas toujours supportés par ceux qui la prennent. Sun Tzu décrit le poids que les opérations lointaines à maintenir font peser sur les ménages aussi bien que sur les ressources de l’État. Une évaluation au quotidien doit inclure les effets sur les participants, leur entourage et les ressources extérieures au budget immédiat.",
+   "takeaway": "Repère un coût qu’un changement envisagé pourrait imposer à quelqu’un qui n’a pas participé à la décision.",
+   "sourceQuote": "Le coût du ravitaillement de l’armée sur des champs de bataille lointains est la principale cause d’épuisement des ressources d’un État : si la guerre se déroule au loin, les citoyens s’appauvrissent. Au voisinage d’une armée, les prix sont élevés, et ainsi l’argent des soldats et de ceux qui les accompagnent s’épuise.",
+   "sourceCitation": "L’Art de la guerre, chapitre II, Les opérations de guerre (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre II aborde le coût élevé de la guerre pour la population. L’auteur décrit la hausse des prix, les difficultés des ménages et la pression sur les fonds publics. Il attend du souverain ou du commandant qu’il tienne compte de ces coûts pour décider de sa conduite. Les proportions chiffrées du chapitre appartiennent à un récit ancien et ne doivent pas être considérées comme des statistiques mesurées pour un autre temps ou un autre lieu. La question plus générale de savoir qui paie pour une décision est utile lorsqu’une organisation fait des projets.\n\nImagine une entreprise qui modifie les horaires de son service pour réduire ses dépenses internes. Le changement pourrait rendre le service moins accessible à des usagers qui doivent parcourir de plus grandes distances ou organiser la garde de leurs proches selon les nouveaux horaires. Ces contraintes importent même si elles n’apparaissent pas dans la comptabilité de l’organisation. Toutes les conséquences ne seront pas prévisibles, et certains ajustements peuvent avoir à la fois des avantages et des coûts pour les mêmes personnes. Une équipe peut mieux évaluer une proposition en recensant toutes les personnes concernées et en écoutant leurs expériences. Invite des personnes qui n’ont pas participé à la décision.",
+   "bridgePrompt": "Qui pourrait supporter un coût absent du budget d’un projet ?",
+   "question": "Quels coûts néglige-t-on facilement ?",
+   "options": [
+    "Les contraintes supportées par ceux qui ne décident pas",
+    "Les dépenses qui relèvent du budget approuvé d’une équipe",
+    "Les coûts que les promoteurs du projet ont déjà estimés"
+   ]
+  },
+  "art-of-war-011": {
+   "headline": "Garder l’objectif en vue",
+   "insight": "Un processus bien exécuté peut devenir une fin en soi si l’on cesse de se demander s’il reste utile. Sun Tzu distingue l’objectif d’une entreprise de l’activité qui sert à le poursuivre. Définir le résultat attendu et mesurer les progrès à son aune aide à reconnaître le moment où la poursuite d’une démarche ne sert plus sa raison d’être.",
+   "takeaway": "Rappelle l’objectif lors de ta prochaine réunion de planification avant de discuter du travail supplémentaire.",
+   "sourceQuote": "Or le but de la guerre est la victoire, et non de longues opérations, même habilement conduites. Le bon général est maître de la vie du peuple et gardien de la prospérité du pays.",
+   "sourceCitation": "L’Art de la guerre, chapitre II, Les opérations de guerre (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "À la fin du chapitre II, le texte oppose la victoire à la poursuite des opérations, même lorsque celles-ci sont menées habilement. Il s’agit du jugement militaire antique, et la seconde phrase souligne la responsabilité du commandant pour le bien-être de la population. Dans une organisation moderne, les gens peuvent s’attacher à un processus, à des outils spécialisés ou à une routine établie. L’activité peut alors devenir un objectif en soi. Il importe de distinguer un résultat de l’activité destinée à le produire.\n\nUn programme de formation, par exemple, peut proposer des séances bien organisées dans les délais sans aider les participants à effectuer les tâches concernées. Ces séances constituent une étape, non une preuve en elles-mêmes que la formation a porté ses fruits. Cela ne signifie pas que tout résultat précieux puisse se résumer à un indicateur ni que les procédures fiables soient dépourvues de valeur propre. Des bilans réguliers aident à se demander ce qu’une activité familière a effectivement apporté et si elle mérite encore d’être poursuivie. Lorsque les gens savent pourquoi le travail importe, ils peuvent mieux décider de poursuivre une pratique existante ou d’en élaborer une autre, plus utile.",
+   "bridgePrompt": "Comment savoir si ce travail supplémentaire nous aidera réellement à atteindre notre objectif ?",
+   "question": "Que distingue la fin du chapitre II ?",
+   "options": [
+    "La durée du travail de l’habileté avec laquelle on l’accomplit",
+    "Le but recherché de l’activité employée pour l’atteindre",
+    "L’effort déjà fourni des ressources toujours disponibles"
+   ]
+  },
+  "art-of-war-012": {
+   "headline": "Un pays dépend de ceux qui le soutiennent",
+   "insight": "Les personnes qui accomplissent un travail dépendent du soutien qui rend leurs compétences utiles. Sun Tzu relie la force du pays à la qualité de ce soutien. Dans les organisations ordinaires, le talent individuel compte, mais aussi des systèmes fiables, des ressources sur lesquelles on peut compter et une vision claire des responsabilités de chacun.",
+   "takeaway": "Repère une forme de soutien qui manque pour que les compétences actuelles de ton équipe soient plus utiles.",
+   "sourceQuote": "Le guerrier est le soutien du pays. Si son aide est entière, le pays est nécessairement fort ; si elle présente quelque insuffisance, alors le pays est faible.",
+   "sourceCitation": "L’Art de la guerre, chapitre III, L’attaque par le stratagème (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "La traduction de Calthrop décrit le guerrier comme le soutien du pays et relie la qualité de ce soutien à la force du pays. Le passage original concerne la puissance militaire et l’autorité d’un État ancien. La société moderne dépend de bien davantage. La puissance militaire n’est ni une mesure complète de la société ni un modèle de collaboration ordinaire. L’idée utile ici est que les gens ont besoin d’un soutien solide pour accomplir leur travail. Un enseignant compétent, par exemple, peut être limité par des horaires peu fiables, des ressources pédagogiques insuffisantes ou des responsabilités administratives mal définies.\n\nAméliorer ces dispositions peut permettre à des compétences existantes de bénéficier à plus d’élèves sans exiger d’efforts supplémentaires d’une personne déjà très occupée. Cela ne signifie pas que l’on puisse résoudre toutes les difficultés d’une organisation grâce à de meilleurs systèmes. La formation, le jugement individuel et l’investissement dans le matériel ou les locaux peuvent demeurer nécessaires. Il ne faut pas mesurer non plus la valeur des personnes concernées uniquement à leur utilité pour une institution. Examine le soutien dont disposent celles qui accomplissent le travail. Suffit-il pour qu’elles assument bien leurs responsabilités au fil du temps ?",
+   "bridgePrompt": "Quelles formes de soutien permettent à une personne talentueuse de travailler au mieux ?",
+   "question": "À quoi le passage relie-t-il la force du pays ?",
+   "options": [
+    "Au nombre de personnes disponibles indépendamment de leurs rôles effectifs",
+    "À la réussite de personnes exceptionnelles dans des tâches isolées",
+    "À la qualité de son soutien et à la capacité de le fournir"
+   ]
+  },
+  "art-of-war-013": {
+   "headline": "Confier les responsabilités aux personnes compétentes",
+   "insight": "L’autorité dans un domaine n’apporte pas automatiquement des compétences dans un autre. Le troisième chapitre met en garde contre l’application de méthodes de gouvernement à des activités spécialisées sans en connaître le fonctionnement. Un dirigeant doit expliquer ce que l’organisation cherche à accomplir et laisser les personnes qui ont une expérience pratique décrire ce que le travail exige.",
+   "takeaway": "Demande à ceux qui exercent un métier que tu connais mal d’expliquer comment un changement prévu les toucherait.",
+   "sourceQuote": "Ignorant les affaires militaires, gouverner les armées de la même façon que l’État : c’est jeter le trouble parmi les soldats.",
+   "sourceCitation": "L’Art de la guerre, chapitre III, L’attaque par le stratagème (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Au chapitre III, Sun Tzu décrit la confusion provoquée par un souverain qui tente de diriger une organisation militaire sans comprendre son fonctionnement. L’argument s’inscrit dans un ordre politique où le prince et le commandant jouent des rôles différents. Le passage ne dit pas que les spécialistes doivent travailler sans contrôle. Il ne tranche pas non plus la question de la répartition des pouvoirs dans les démocraties modernes. La distinction entre responsabilité officielle et connaissance du travail demeure néanmoins précieuse. Un responsable qui comprend la finalité d’un projet peut ignorer quelle solution technique y répond le mieux.\n\nAu lieu de dicter aux spécialistes comment accomplir leur tâche, le responsable peut expliquer le résultat recherché et les limites à respecter. Les spécialistes peuvent ensuite décrire les possibilités. L’obligation de rendre des comptes reste importante : ils peuvent disposer d’informations incomplètes, avoir des priorités divergentes ou des intérêts qui nécessitent un examen indépendant. Une équipe doit savoir à qui revient le droit de décider, et chacun doit pouvoir remettre en question les hypothèses. Cette organisation fait de la compréhension une condition nécessaire de l’exercice de l’autorité, plutôt qu’un obstacle à celui-ci.",
+   "bridgePrompt": "Comment un dirigeant peut-il exercer son autorité de façon responsable dans un domaine qu’il connaît mal ?",
+   "question": "Contre quoi ce passage met-il en garde ?",
+   "options": [
+    "Exercer une autorité sans connaître le travail peut semer la confusion",
+    "Un travail spécialisé doit être dirigé comme les affaires générales",
+    "Les connaissances pratiques sont surtout nécessaires après les décisions"
+   ]
+  },
+  "art-of-war-014": {
+   "headline": "Des ordres mal informés peuvent saper la confiance",
+   "insight": "Les gens perdent confiance lorsque les décisions concernant leur travail ne reflètent pas les conditions auxquelles ils sont réellement confrontés. Sun Tzu relie une direction mal informée à la méfiance. Partager les faits pertinents avant les changements et expliquer ensuite les raisons de ceux-ci permet aux participants de comprendre une décision et, si nécessaire, d’aider à y repérer les erreurs.",
+   "takeaway": "Vérifie un changement envisagé auprès des personnes directement concernées avant de l’annoncer.",
+   "sourceQuote": "Ignorant la situation de l’armée, fixer ses dispositions : c’est remplir les soldats de méfiance.",
+   "sourceCitation": "L’Art de la guerre, chapitre III, L’attaque par le stratagème (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre III décrit comment un prince peut entraver le travail d’un commandant. Il peut notamment donner des ordres sans connaître la situation présente. Calthrop traduit la conséquence par la méfiance des soldats. Cet exemple ancien ne signifie pas que la confiance doive remplacer l’obligation de rendre des comptes, ni que les dirigeants doivent toujours s’en remettre aux personnes chargées d’appliquer une décision. Il montre comment des ordres qui font abstraction de la situation réelle peuvent saper la confiance dans l’organisation qui les donne.\n\nL’administration d’une école pourrait modifier les horaires sans consulter les enseignants qui devront les suivre. Elle constaterait alors que certains cours coïncident avec des activités importantes. Le problème n’est pas simplement d’avoir établi un emploi du temps imparfait. La répétition de telles décisions peut donner l’impression que la consultation ne sert à rien et décourager ceux qui pourraient apporter des connaissances utiles. Une meilleure démarche rassemble les faits, explique les motifs des décisions et permet aux gens de signaler et de corriger les erreurs. Il peut toujours y avoir des désaccords, mais chacun peut parler des limites auxquelles il se heurte réellement au lieu de deviner la situation des autres.",
+   "bridgePrompt": "Comment un responsable peut-il regagner la confiance du personnel lorsque ses décisions négligent leurs difficultés réelles ?",
+   "question": "Pourquoi une direction mal informée peut-elle fragiliser une organisation ?",
+   "options": [
+    "Les décisions peuvent trop charger les spécialistes de responsabilités",
+    "Les décisions peuvent être inadaptées et affaiblir la confiance",
+    "Déléguer des décisions peut affaiblir la crédibilité d’un dirigeant"
+   ]
+  },
+  "art-of-war-015": {
+   "headline": "Renforcer d’abord ses propres bases",
+   "insight": "Rends fiables les parties d’un projet que tu maîtrises avant de compter sur des événements favorables qui ne dépendent pas de toi. Le quatrième chapitre distingue la consolidation des bases de l’obtention d’un résultat incertain. Améliorer les systèmes quotidiens et vérifier qu’ils fonctionnent aide les équipes à ne pas supposer que le simple espoir leur rendra les circonstances extérieures favorables.",
+   "takeaway": "Vérifie la fiabilité des systèmes sur lesquels repose un projet avant de l’élargir.",
+   "sourceQuote": "Les anciens maîtres de la guerre rendaient d’abord leurs armées invincibles, puis attendaient que l’adversaire pût être vaincu avec certitude. Les causes de la défaite viennent de l’intérieur ; la victoire naît dans le camp ennemi.",
+   "sourceCitation": "L’Art de la guerre, chapitre IV, L’ordre de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IV distingue les préparatifs qu’un commandant peut maîtriser des circonstances extérieures qui déterminent l’issue d’une entreprise. Le livre formule des affirmations fortes au sujet de la guerre. Dans la vie quotidienne, aucune organisation ne peut se protéger de toutes les difficultés. La distinction entre préparatifs maîtrisables et circonstances incertaines reste toutefois utile. Avant l’ouverture d’une petite manifestation publique, les organisateurs devraient vérifier si tout le monde peut y participer et comment ils communiqueront les informations. Ils ont également besoin de matériel et de solutions de secours.\n\nLes préparatifs peuvent rendre la manifestation plus fiable, mais ne permettent pas de garantir la météo ni les préférences des visiteurs potentiels. Les précautions ont aussi un coût. Se préparer à toutes les difficultés possibles peut laisser trop peu de ressources pour organiser l’événement qu’elles étaient censées permettre. S’occuper en priorité des besoins les plus pertinents et prévisibles offre une approche plus équilibrée. La distinction utile oppose le fait de rendre fiables ses propres projets et celui de supposer que les événements sur lesquels on n’a pas prise se dérouleront bien.",
+   "bridgePrompt": "Quelle partie de mon projet puis-je rendre plus fiable avant de l’élargir ?",
+   "question": "Quelle priorité ce principe souligne-t-il ?",
+   "options": [
+    "Partir du principe que les conditions extérieures vont s’améliorer",
+    "Prendre une prévision favorable pour la preuve de préparatifs suffisants",
+    "Rendre fiable ce que l’on maîtrise avant de compter sur les circonstances"
+   ]
+  },
+  "art-of-war-016": {
+   "headline": "Une possibilité n’est pas une garantie",
+   "insight": "Savoir ce qui permettrait à un projet de réussir ne signifie pas savoir que ces conditions seront remplies. Le quatrième chapitre reconnaît cette distinction. Vérifier séparément ce qui peut être confirmé et ce qui reste incertain évite de confondre un résultat possible et attrayant avec une attente réaliste à propos du projet considéré.",
+   "takeaway": "Énumère une condition vérifiée et une hypothèse incertaine d’un projet que tu envisages.",
+   "sourceQuote": "Les soldats habiles rendent la défaite impossible et, de plus, mettent l’ennemi dans l’impossibilité de vaincre. Mais, comme il est écrit, les conditions nécessaires à la victoire peuvent exister sans qu’on puisse toujours les réunir.",
+   "sourceCitation": "L’Art de la guerre, chapitre IV, L’ordre de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IV emploie des termes forts au sujet des capacités d’un commandant habile. Il apporte aussi une nuance importante : il n’est pas toujours possible de réunir les conditions nécessaires à la réussite. Dans le contexte historique, il s’agit des circonstances changeantes des opérations militaires. Cette distinction aide aussi à planifier au quotidien, sans s’en remettre aux prédictions assurées du livre ancien. Une organisation qui envisage un nouveau service pourrait définir comme conditions nécessaires une demande, un personnel adapté et un financement fiable.\n\nLa présence de ces exigences dans un document de planification ne prouve pas qu’on puisse toutes les satisfaire dans les faits. On peut vérifier certaines choses à l’avance, tandis que d’autres dépendent encore de choix faits ailleurs. Un bon examen distingue les hypothèses confirmées de celles qui paraissent plausibles. Il cerne aussi les questions à résoudre avant que l’équipe puisse choisir. Un projet pilote abordable ou un engagement par étapes peuvent aider une organisation à apprendre avant d’étendre ses obligations. Le but n’est pas d’hésiter indéfiniment, mais d’éviter de faire comme si les conditions d’une idée attrayante étaient déjà remplies.",
+   "bridgePrompt": "Comment savoir si une condition dont dépend mon projet peut effectivement être remplie ?",
+   "question": "Quelle distinction ce passage établit-il ?",
+   "options": [
+    "Connaître les conditions nécessaires ne garantit pas qu’elles soient réunies",
+    "Un ensemble de conditions favorables dispense de toute vérification supplémentaire",
+    "Savoir qu’un résultat favorable est possible signifie qu’il est réalisable"
+   ]
+  },
+  "art-of-war-017": {
+   "headline": "Ne pas confondre applaudissements et réussite",
+   "insight": "Les réalisations les plus visibles ne sont pas nécessairement les plus précieuses. Le quatrième chapitre met en doute que les éloges prouvent la véritable réussite d’un résultat. La reconnaissance peut refléter une valeur réelle, mais elle ne dispense pas de vérifier si un projet a atteint son but et quelles améliorations moins évidentes il a pu apporter.",
+   "takeaway": "Identifie un résultat utile d’un projet qui n’a reçu que peu ou pas de reconnaissance publique.",
+   "sourceQuote": "Une victoire, même proclamée telle par le commun du peuple, peut ne pas être un véritable succès. Vaincre au combat et entendre le royaume dire « Bravo ! » ne marque pas le sommet de l’accomplissement. Soulever une toison d’automne n’est pas une preuve de force ; les yeux qui ne voient que le soleil et la lune ne sont pas ceux de l’aigle ; entendre le tonnerre n’a rien d’extraordinaire.",
+   "sourceCitation": "L’Art de la guerre, chapitre IV, L’ordre de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Sun Tzu se demande si l’éloge populaire suffit à établir la valeur d’une réalisation. Le livre donne des exemples familiers : soulever une toison légère, voir le soleil et la lune, entendre le tonnerre. Ces choses ne prouvent pas en elles-mêmes une capacité exceptionnelle. Dans son contexte militaire, le passage oppose les exploits visibles à un jugement plus discret qui évite d’emblée de grands coûts. Au quotidien, la reconnaissance ne remplace pas la vérification que le travail sert effectivement un but utile.\n\nUne présentation très applaudie, par exemple, peut être magnifiquement exécutée sans établir que la solution proposée fonctionne. À l’inverse, quelqu’un qui améliore discrètement une procédure interne peut recevoir peu de reconnaissance malgré l’allègement des contraintes pesant sur beaucoup d’autres. L’appréciation publique peut néanmoins être significative, surtout lorsqu’elle traduit l’expérience des personnes auxquelles un service est censé profiter. Il s’agit de se garder de prendre les éloges seuls pour une preuve de la qualité du travail. Une évaluation plus solide associe les retours du public à des observations pertinentes sur la qualité du travail et ses conséquences.",
+   "bridgePrompt": "Comment reconnaître un bon travail qui attire peu l’attention ?",
+   "question": "Que dit le passage au sujet de la reconnaissance ?",
+   "options": [
+    "Les éloges d’un vaste public offrent la meilleure mesure de la réussite",
+    "Les applaudissements seuls ne peuvent établir la qualité d’un résultat",
+    "Les résultats largement reconnus sont plus utiles que les progrès discrets"
+   ]
+  },
+  "art-of-war-018": {
+   "headline": "Se préparer plutôt que compter sur le hasard",
+   "insight": "La préparation n’est pas synonyme de certitude, mais elle offre à une décision des bases plus solides que le simple espoir que tout ira bien. Le quatrième chapitre oppose un choix préparé au recours au hasard. Avant de prendre un engagement important, il est utile d’établir quelles conditions et quels faits étayent le résultat attendu.",
+   "takeaway": "Repère les éléments concrets qui justifient ton prochain engagement important au lieu de simplement espérer que tout fonctionnera.",
+   "sourceQuote": "L’armée qui vainc s’assure de la victoire, puis cherche le combat. L’armée vouée à la défaite combat en s’en remettant au hasard pour donner le succès à ses armes.",
+   "sourceCitation": "L’Art de la guerre, chapitre IV, L’ordre de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IV compare deux manières d’aborder une décision de guerre : l’une s’appuie sur la préparation, l’autre sur l’espoir de réussir. Le livre parle de rendre la victoire certaine. Nous ne pouvons généralement pas faire de telles promesses lorsque nous planifions un projet ordinaire. Même lorsque le résultat est incertain, il importe de savoir expliquer la préparation qui sous-tend la décision. Une équipe qui propose un nouveau service éducatif pourrait avoir de l’enthousiasme et une idée plausible, mais aucune information sur les besoins réels des apprenants visés.\n\nConsulter les enseignants et les participants potentiels, mettre au point un petit prototype et déterminer comment évaluer son utilité peut améliorer la qualité de la décision. Ces étapes ne peuvent garantir la réussite du service, et il faut parfois saisir une occasion avant de disposer de toutes les informations pertinentes. Le degré de préparation dépend du coût du travail, de la facilité à revenir sur le choix et du temps disponible. La leçon consiste à distinguer un engagement réfléchi malgré l’incertitude d’un engagement justifié uniquement par l’espoir de réussir.",
+   "bridgePrompt": "Quel type de préparation justifie une décision lorsque le résultat reste incertain ?",
+   "question": "Que souligne la comparaison ?",
+   "options": [
+    "Une possibilité prometteuse est une raison suffisante pour s’engager d’abord",
+    "La préparation importe surtout une fois le choix déjà effectué",
+    "La préparation peut étayer un choix malgré l’incertitude restante"
+   ]
+  },
+  "art-of-war-019": {
+   "headline": "Diviser une tâche complexe en plusieurs parties",
+   "insight": "Diviser un vaste projet en parties bien définies aide les gens à coordonner leurs efforts. Au cinquième chapitre, Sun Tzu relie l’organisation à la communication. Une équipe moderne a besoin de responsabilités que chacun puisse comprendre et d’un moyen fiable de maintenir les liens entre les différents éléments, afin que chaque groupe sache comment il contribue au résultat.",
+   "takeaway": "Confie chaque partie d’une tâche collective complexe à quelqu’un qui comprend comment les différentes parties s’articulent.",
+   "sourceQuote": "Il est possible de diriger un grand nombre comme un petit, si nous le subdivisons. Au moyen du tambour, de la cloche et du drapeau, il est possible de diriger de grandes forces au combat de la même façon que de petites forces.",
+   "sourceCitation": "L’Art de la guerre, chapitre V, L’esprit des troupes (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le cinquième chapitre compare la direction des grands et des petits groupes lorsque chacun connaît ses responsabilités et dispose d’un moyen de communiquer. Les exemples historiques font référence à des formations militaires et à des instruments traditionnels de signalisation. Il ne faut pas les lire comme des instructions pour des activités armées modernes, mais l’observation générale sur la taille des groupes est familière dans les organisations civiles. Lorsque de nombreuses personnes accomplissent des tâches qui dépendent les unes des autres, tenter de coordonner chaque détail par l’intermédiaire d’une seule personne peut créer des blocages.\n\nUne fête de quartier pourrait avoir des équipes distinctes pour les accès, les bénévoles, les équipements et le programme des activités. Elles ont besoin d’un moyen convenu de résoudre les chevauchements et les retards. Diviser le travail ne garantit pas que les équipes coopéreront bien. Elles pourraient faire des hypothèses différentes ou oublier une tâche qui se trouve à la frontière de leurs rôles. Les participants doivent aussi pouvoir soulever des préoccupations qui touchent au projet entier. Des objectifs clairs, des moyens de rester en contact et de gérer les responsabilités qui se recoupent rendent la division d’une tâche importante plus utile. Le but est de réduire la complexité inutile sans perdre de vue l’articulation des différentes parties.",
+   "bridgePrompt": "Comment diviser une grande tâche sans perdre de vue notre objectif commun ?",
+   "question": "Pourquoi répartir les responsabilités peut-il être utile ?",
+   "options": [
+    "Cela facilite la coordination des travaux et des calendriers complexes",
+    "Cela permet à chacune des équipes de définir sa propre finalité",
+    "Cela réduit l’importance de la communication entre les différentes parties"
+   ]
+  },
+  "art-of-war-020": {
+   "headline": "Des éléments simples créent de riches combinaisons",
+   "insight": "De nouvelles possibilités ne nécessitent pas toujours des ressources entièrement nouvelles. Sun Tzu prend l’exemple des notes de musique, des couleurs et des saveurs pour montrer comment un petit ensemble d’éléments engendre de nombreuses combinaisons. Un créateur peut explorer différentes manières d’assembler les éléments existants puis vérifier si les résultats répondent bien à leur but.",
+   "takeaway": "Essaie une nouvelle combinaison des matériaux ou outils dont tu disposes avant d’en acheter davantage pour un projet créatif.",
+   "sourceQuote": "Il y a cinq notes ; mais en les combinant, on produit d’innombrables harmonies. Il n’y a que cinq couleurs ; mais si nous les mêlons, les nuances sont infinies. Il y a cinq goûts ; mais si nous les mêlons, nous obtenons plus de saveurs que le palais ne peut en distinguer.",
+   "sourceCitation": "L’Art de la guerre, chapitre V, L’esprit des troupes (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre V utilise des exemples familiers de notes de musique, de couleurs et de goûts pour décrire les nombreuses variations qu’on peut obtenir à partir d’un ensemble limité d’éléments. Les chiffres reflètent des classifications de l’Antiquité. Il ne faut pas les prendre pour des affirmations scientifiques sur le nombre de couleurs, de notes ou de goûts qui existent aujourd’hui. La comparaison montre comment un petit nombre d’ingrédients peut donner des résultats très variés. Le contexte original concerne les activités militaires, mais ce qui nous intéresse ici touche au travail créatif et à l’organisation dans la vie civile.\n\nUn enseignant qui prépare une activité peut déjà disposer de courtes explications, de questions d’entraînement et d’exemples. Selon les élèves, un ordre différent pourrait être plus profitable. Mélanger des éléments familiers peut faire apparaître une solution négligée parce que l’on supposait avoir besoin de quelque chose d’entièrement nouveau. Beaucoup de combinaisons différentes pourraient cependant n’aboutir à rien d’utile. Leur valeur dépend de ce que l’activité doit apporter aux participants. Choisir quelques solutions prometteuses et les mettre à l’épreuve du résultat attendu rend l’expérimentation plus instructive que la variation pour elle-même.",
+   "bridgePrompt": "Comment créer quelque chose de nouveau avec un petit ensemble de matériaux familiers ?",
+   "question": "Qu’illustrent les analogies avec la musique, les couleurs et les saveurs ?",
+   "options": [
+    "La variété des résultats dépend surtout de l’ajout d’éléments",
+    "Un petit ensemble d’éléments permet de nombreuses combinaisons",
+    "La réutilisation d’éléments familiers produit surtout des résultats identiques"
+   ]
+  },
+  "art-of-war-021": {
+   "headline": "Arriver prêt plutôt que dans la précipitation",
+   "insight": "Un travail précipité laisse moins de temps pour corriger les erreurs et faire face aux imprévus. Le contraste entre la préparation et la précipitation au chapitre VI souligne l’effet de la préparation sur l’effort ultérieur. Prévoir assez de temps pour vérifier les hypothèses, répartir les responsabilités et gérer les complications aide chacun à éviter de se créer des pressions inutiles.",
+   "takeaway": "Réserve du temps de préparation pour ton prochain rendez-vous ou ta prochaine tâche exigeante afin de pouvoir gérer une complication prévisible.",
+   "sourceQuote": "Arriver le premier sur le terrain et y attendre l’ennemi, c’est ménager ses forces. Arriver tard et se hâter d’aller au-devant de l’adversaire, c’est s’épuiser.",
+   "sourceCitation": "L’Art de la guerre, chapitre VI, Le vide et la force (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VI commence par opposer la préparation à l’arrivée précipitée. Le temps et le degré d’effort nécessaire étaient des conditions importantes pour les activités militaires de l’Antiquité. Une interprétation moderne n’a pas besoin de reproduire ces dispositions militaires. Elle peut plutôt porter sur les avantages qu’offre le temps consacré à une tâche avant son échéance. Un groupe qui organise une exposition publique a besoin de temps pour vérifier son matériel et tester l’accessibilité de la présentation. Il doit aussi vérifier qui sera disponible.\n\nLorsque le calendrier permet de faire ces vérifications, on peut parfois résoudre des difficultés en perturbant moins le travail. Commencer trop tôt peut toutefois occasionner des coûts si des informations importantes ne sont pas encore disponibles ou si des ressources sont engagées avant d’être nécessaires. La compétence utile consiste à savoir ce que l’on peut faire d’avance et ce qui doit attendre que les informations nécessaires soient disponibles. Un calendrier réaliste laisse la place aux deux, y compris au repos adéquat et à la possibilité de répondre aux changements ordinaires.",
+   "bridgePrompt": "Combien de temps de préparation dois-je prévoir pour une tâche exigeante ?",
+   "question": "Quelle distinction le passage souligne-t-il ?",
+   "options": [
+    "Commencer plus tôt compte davantage que les résultats des préparatifs",
+    "Travailler vite peut remplacer une préparation suffisante à l’avance",
+    "Le temps de préparation peut éviter un travail précipité par la suite"
+   ]
+  },
+  "art-of-war-022": {
+   "headline": "À trop se disperser, on perd ses forces",
+   "insight": "S’engager partout peut laisser trop peu de ressources pour soutenir correctement chacun de ses engagements. Sun Tzu observe cet effet dans le contexte des opérations antiques. Pour une organisation ordinaire qui dispose d’un temps, d’un argent et d’une attention limités, il est utile de définir les responsabilités essentielles et de chercher à reporter ou à réunir les autres.",
+   "takeaway": "Dresse la liste des engagements qui mobilisent une ressource commune et repère celui que tu pourrais raisonnablement reporter.",
+   "sourceQuote": "Faire partout des préparatifs, c’est être partout faible. L’ennemi s’affaiblit en étendant ses préparatifs, et nous gagnons en force.",
+   "sourceCitation": "L’Art de la guerre, chapitre VI, Le vide et la force (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VI examine ce qui se passe quand on répartit des ressources limitées entre des exigences de plus en plus nombreuses. Cette discussion militaire ne donne pas de directives pour une compétition dans la vie civile ni pour exploiter les vulnérabilités d’autrui. Elle offre une comparaison avec ce qui se passe lorsque plusieurs projets dépendent des mêmes ressources limitées. Une association sans but lucratif, par exemple, peut vouloir offrir de nombreux services en même temps, alors qu’elle ne dispose que d’un petit groupe de bénévoles formés. Développer toutes les activités également pourrait offrir aux participants un accès irrégulier ou un soutien insuffisant.\n\nUn examen minutieux distingue les services essentiels, ce qu’exige chaque activité et les ressources dont on dispose qui peuvent servir à plusieurs fins. Certaines responsabilités ne peuvent pas simplement être reportées parce qu’elles protègent des droits fondamentaux ou la sécurité. D’autres possibilités peuvent être explorées progressivement à mesure que l’on dispose de capacités supplémentaires. Cela ne signifie pas qu’il faille tout concentrer sur un seul objectif. Il faut s’assurer de disposer de ressources suffisantes avant de les engager dans de nombreux projets à la fois.",
+   "bridgePrompt": "Comment savoir si j’ai pris trop d’engagements ?",
+   "question": "Qu’illustre le passage concernant les ressources limitées ?",
+   "options": [
+    "Trop disperser ses moyens peut laisser des besoins essentiels insatisfaits",
+    "Répartir également ses moyens permet de satisfaire tous les besoins",
+    "Le plus grand engagement détermine si les autres besoins sont satisfaits"
+   ]
+  },
+  "art-of-war-023": {
+   "headline": "Une réussite passée peut devenir un échec",
+   "insight": "Une méthode efficace peut devenir une routine à laquelle on ne réfléchit plus. Sun Tzu met en garde contre l’idée qu’une méthode continuera de fonctionner simplement parce qu’elle a fonctionné auparavant. Il s’agit de comprendre pourquoi des décisions antérieures ont produit des résultats utiles, et de déterminer si ces conditions valent encore avant de réutiliser ou d’adapter la méthode.",
+   "takeaway": "Identifie une condition pertinente qui a changé avant de réemployer une méthode qui a déjà réussi.",
+   "sourceQuote": "Si vous remportez une victoire grâce à un certain stratagème, ne le répétez pas. Modifiez le stratagème selon les circonstances.",
+   "sourceCitation": "L’Art de la guerre, chapitre VI, Le vide et la force (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le sixième chapitre dit qu’un plan qui a fonctionné par le passé peut ne plus fonctionner si les circonstances ont changé. Dans une guerre, les conditions peuvent changer à cause de ce qui s’est produit auparavant. Plus généralement, la situation d’un projet reste rarement identique d’une année à l’autre. Une bibliothèque de quartier peut avoir proposé un programme de soirées apprécié et envisager de le reconduire plusieurs années plus tard. L’expérience précédente constitue un indice précieux, mais les habitudes de fréquentation, les transports, les préférences et la disponibilité du personnel peuvent avoir changé.\n\nAvant de reproduire le format, l’organisation pourrait se demander ce qui a contribué au succès du premier événement. Cela ne signifie pas que la répétition soit toujours indésirable. Des pratiques stables peuvent favoriser la fiabilité, et conserver une méthode éprouvée peut être le meilleur choix si les conditions pertinentes restent semblables. La distinction importante oppose la répétition d’une méthode après vérification à sa répétition simplement parce qu’elle est familière. Tirer des leçons des réussites passées implique d’examiner à la fois leurs forces et leurs limites.",
+   "bridgePrompt": "Comment savoir si ce qui a fonctionné la dernière fois fonctionnera encore ?",
+   "question": "Qu’est-ce qui doit guider la réutilisation d’une méthode éprouvée ?",
+   "options": [
+    "Conserver les dispositions antérieures sauf si elles ont manifestement échoué",
+    "Vérifier si les circonstances qui l’ont rendue efficace sont toujours réunies",
+    "Remplacer les méthodes familières dès qu’une autre option est disponible"
+   ]
+  },
+  "art-of-war-024": {
+   "headline": "Comme l’eau, adapter ses méthodes au terrain",
+   "insight": "L’image de l’eau qui coule présente une méthode qui répond à son environnement au lieu d’être fixée à l’avance. Appliquée au travail ordinaire, elle illustre la différence entre changer d’approche et abandonner son but. S’adapter est utile lorsqu’elle répond à un changement réel des circonstances tout en respectant les personnes concernées.",
+   "takeaway": "Essaie une autre façon d’accomplir une tâche habituelle si la méthode ordinaire ne convient plus.",
+   "sourceQuote": "Le cours de l’eau est réglé par la forme du terrain ; la victoire s’obtient en agissant conformément à l’état de l’ennemi. La forme de l’eau est indéterminée ; de même, l’esprit de la guerre n’est pas fixe.",
+   "sourceCitation": "L’Art de la guerre, chapitre VI, Le vide et la force (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Sun Tzu compare la manière dont l’eau épouse les formes du terrain à une démarche qui varie selon son environnement. La traduction de Calthrop distingue le changement de méthode lorsque cela est nécessaire de l’attachement à un modèle fixe. La comparaison a du sens dans le travail quotidien. Une personne ou une organisation peut avoir un but clair sans encore savoir quelle est la meilleure façon de l’atteindre. Un enseignant peut avoir besoin d’expliquer une idée à ses élèves. Certains profiteront d’une illustration, d’autres auront besoin d’un exemple détaillé ou de davantage de temps pour s’exercer.\n\nChanger la façon dont un enseignant explique une chose ne signifie pas renoncer à l’objectif d’apprentissage. De même, on peut mettre à l’essai et affiner une démarche après avoir constaté qu’elle ne fonctionne pas comme prévu. La souplesse a des limites : les normes professionnelles, le traitement équitable et les engagements pris envers les personnes concernées ne peuvent être écartés chaque fois qu’ils sont gênants. L’idée est de changer la manière de poursuivre un objectif lorsque les faits le justifient tout en sachant quels critères il ne faut pas changer.",
+   "bridgePrompt": "Comment modifier mon approche sans abandonner le but que je poursuis ?",
+   "question": "Qu’éclaire l’analogie avec l’eau ?",
+   "options": [
+    "Un changement des circonstances exige de changer le but lui-même",
+    "Une méthode reste efficace surtout en conservant sa forme d’origine",
+    "Les méthodes peuvent changer selon les circonstances tout en servant un but"
+   ]
+  },
+  "art-of-war-025": {
+   "headline": "S’attendre à ce que les conditions changent",
+   "insight": "Les conditions ne restent pas fixes simplement parce qu’un plan a été établi en fonction d’elles. Le sixième chapitre évoque les changements qui se répètent dans la nature pour illustrer les variations au fil du temps. Des occasions régulières de réexaminer un plan permettent de vérifier si les hypothèses initiales restent valables et de faire des modifications lorsqu’on a de bonnes raisons.",
+   "takeaway": "Fixe la date d’un réexamen d’un projet important et indique une condition qui justifierait de le modifier.",
+   "sourceQuote": "Le chef qui change de tactique en fonction de son adversaire et maîtrise ainsi l’issue du combat peut être appelé le dieu de la guerre. Parmi les cinq éléments, il n’existe pas de préséance établie ; les quatre saisons vont et viennent ; les jours sont longs et courts ; la lune croît et décroît. Ainsi, à la guerre, rien n’est fixe.",
+   "sourceCitation": "L’Art de la guerre, chapitre VI, Le vide et la force (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "La conclusion du chapitre VI évoque les cinq éléments, les quatre saisons, la variation de la durée des jours et les phases de la lune. Ces images donnent un aperçu de la façon dont les gens de la Chine ancienne concevaient les cycles et le changement. Le passage n’est pas une explication scientifique moderne des éléments. Il ne signifie pas non plus que tout changement suit un cycle prévisible. Le message plus général est que les conditions qui entourent un plan peuvent être tout autres que celles qui existaient au moment de son élaboration.\n\nUn petit musée pourrait planifier ses expositions en fonction du nombre de visiteurs attendu. La météo, les transports publics et d’autres manifestations locales peuvent tous influer sur ces chiffres. Un réexamen périodique peut aider à distinguer une variation temporaire d’un changement durable qui appelle une autre organisation. Il doit examiner les faits pertinents plutôt que réagir automatiquement à la dernière observation. Certains engagements nécessitent de la stabilité et ne doivent pas être modifiés à la légère, tandis que d’autres se prêtent facilement à des ajustements. Fixe des dates pour réexaminer un plan. Cela permet de profiter des avantages de la stabilité sans supposer que les conditions présentes dureront éternellement.",
+   "bridgePrompt": "Quand dois-je revoir un projet plutôt que de supposer qu’il convient toujours ?",
+   "question": "Pourquoi prévoir un réexamen dans un environnement changeant ?",
+   "options": [
+    "Cela permet de vérifier les hypothèses lorsque les conditions changent",
+    "Cela permet de préserver le projet d’origine malgré les changements",
+    "Cela rend nécessaire un nouveau projet à chaque réexamen"
+   ]
+  },
+  "art-of-war-026": {
+   "headline": "Coordonner le calendrier du travail collectif",
+   "insight": "Une tâche peut dépendre du calendrier d’une autre, même lorsque plusieurs personnes travaillent séparément. Le début du chapitre VII souligne la difficulté de coordonner les personnes, le temps et les distances. Dans les projets civils, repérer ces liens permet de mieux planifier le moment des tâches pour que chaque partie contribue à l’achèvement de l’ensemble.",
+   "takeaway": "Repère un lien entre les tâches prévues et conviens de la manière dont les personnes concernées communiqueront à son sujet.",
+   "sourceQuote": "Le général reçoit les ordres de son seigneur ; il rassemble les forces, établit l’harmonie entre elles et entre en campagne. Rien n’est plus difficile que la tactique de bataille. Sa difficulté réside dans le calcul du temps et des distances, et dans l’art de renverser le cours de l’infortune.",
+   "sourceCitation": "L’Art de la guerre, chapitre VII, Tactique de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VII associe l’organisation des personnes à la nécessité d’estimer le temps et les distances. Dans les activités militaires de l’Antiquité, les grands groupes ne disposaient pas nécessairement de moyens de communiquer rapidement. L’idée a un équivalent utile dans la planification ordinaire, sans qu’il faille copier les pratiques militaires évoquées dans le livre. Imagine un musée qui crée une nouvelle exposition avec des contributions de chercheurs, de concepteurs, de pédagogues et du personnel technique. Un calendrier apparemment efficace pour une équipe peut se révéler irréaliste s’il suppose l’accès à du matériel ou des décisions qu’une autre équipe n’a pas encore fournis.\n\nSavoir quelles tâches dépendent d’autres aide une équipe à organiser le travail dans un ordre réaliste et à s’accorder sur les moments où vérifier les progrès. Cela aide aussi à distinguer les activités qui peuvent avancer indépendamment de celles qui nécessitent la décision ou la contribution d’une autre personne. Une coordination excessive peut elle-même prendre du temps : le but n’est donc pas de tenir des réunions sur chaque détail. Repère les tâches qui doivent s’articuler pour permettre à l’ensemble de réussir. Conviens d’un moyen pour que les personnes chargées de ces tâches restent en contact.",
+   "bridgePrompt": "Comment coordonner plusieurs tâches qui dépendent les unes des autres ?",
+   "question": "Qu’est-ce qui rend difficile la coordination du travail en commun ?",
+   "options": [
+    "Les activités qui se chevauchent exigent moins d’accords entre les équipes",
+    "Les activités peuvent dépendre les unes des autres et de calendriers différents",
+    "Le mieux est de programmer les activités sur des créneaux de même durée"
+   ]
+  },
+  "art-of-war-027": {
+   "headline": "Consulter les connaisseurs du lieu avant de planifier",
+   "insight": "Un projet peut négliger des conditions locales importantes lorsque ses auteurs ne connaissent que des principes généraux. Sun Tzu reconnaît la connaissance du milieu environnant et la valeur des guides expérimentés. Parler avec quelqu’un qui comprend bien le cadre particulier peut révéler des exigences et des limites absentes des descriptions générales.",
+   "takeaway": "Pose une question précise à quelqu’un qui connaît directement un lieu avant d’y préparer un projet.",
+   "sourceQuote": "Le souverain qui ignore les desseins des princes voisins ne peut traiter avec eux. Celui qui ignore les montagnes et les forêts, les défilés et les marais, ne peut conduire une armée. Celui qui n’emploie pas de guide ne peut tirer avantage du terrain.",
+   "sourceCitation": "L’Art de la guerre, chapitre VII, Tactique de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VII indique que mal connaître les souverains voisins et le paysage environnant peut entraîner de mauvaises décisions. Il reconnaît aussi la valeur des personnes qui connaissent le terrain. Ce sont des idées tirées d’un ancien livre sur la guerre, non un fondement pour la collecte clandestine d’informations. Dans le travail civil, la distinction pertinente oppose les connaissances générales sur un sujet et la connaissance approfondie d’un lieu particulier. Une organisation qui envisage un service local peut disposer d’informations solides sur des collectivités semblables. Les habitants et les personnes qui y travaillent peuvent lui signaler des détails locaux qui lui ont échappé.\n\nLes transports, les besoins linguistiques, les exigences d’accès et les services locaux existants peuvent tous influer sur le bon fonctionnement d’un nouveau service. Il faut également examiner les connaissances locales avec un esprit critique : le point de vue d’une personne expérimentée peut être incomplet, et différents participants peuvent comprendre le même cadre différemment. Parler avec des personnes issues de différents milieux de la collectivité aide à faire ressortir ces différences. Explique ouvertement pourquoi tu sollicites leurs connaissances. Une bonne décision associe les informations venues d’ailleurs à ce que l’on sait du lieu où un projet sera réellement mis en œuvre.",
+   "bridgePrompt": "Que pourrait m’apprendre une personne qui connaît bien le lieu et qui échappe à un guide général ?",
+   "question": "Quelle est la valeur des connaissances locales ?",
+   "options": [
+    "Elles établissent que les informations générales ne sont plus nécessaires",
+    "Elles garantissent que la méthode locale la plus familière est la meilleure",
+    "Elles peuvent révéler des détails pertinents absents des descriptions générales"
+   ]
+  },
+  "art-of-war-028": {
+   "headline": "Choisir des signaux que chacun peut recevoir",
+   "insight": "Un message important n’est pas seulement un message envoyé ; ses destinataires doivent pouvoir le recevoir et le comprendre. Le septième chapitre explique pourquoi les instructions orales seules peuvent être insuffisantes lorsqu’elles s’adressent à un groupe important. Au quotidien, différents canaux et des formats accessibles peuvent rendre la communication plus utile aux personnes concernées.",
+   "takeaway": "Vérifie qu’une instruction commune importante existe dans un format que ses destinataires peuvent utiliser.",
+   "sourceQuote": "Selon les anciens livres sur la guerre, on utilise le tambour et la cloche parce que la voix ne porte pas ; on emploie le drapeau pour aider la vue. L’utilité de la cloche, du tambour, de la bannière et du drapeau est d’attirer à la fois l’attention de l’œil et de l’oreille.",
+   "sourceCitation": "L’Art de la guerre, chapitre VII, Tactique de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VII décrit l’usage des sons et des signaux visibles pour communiquer avec un grand groupe de personnes dans l’Antiquité. Les anciens commandants ne pouvaient pas compter sur la portée d’une voix individuelle dans tout le groupe, si bien que la communication dépendait de conventions établies. Nous avons aujourd’hui beaucoup plus de moyens de communiquer. La différence entre envoyer un message et le faire comprendre demeure importante. Une association locale pourrait publier un calendrier dans un système en ligne auquel certains bénévoles accèdent difficilement.\n\nLe fait que l’information soit disponible quelque part ne prouve pas que chaque participant l’ait reçue à temps. Des canaux adaptés, un langage simple, une mise en forme accessible et la possibilité de dissiper les confusions peuvent améliorer la communication. Répéter chaque message sous de nombreuses formes peut aussi distraire. Lorsque les informations sont trop nombreuses, les gens ont du mal à trouver celles dont ils ont besoin. Choisis un moyen de communiquer selon ce que les destinataires doivent savoir et à quel moment. Demander brièvement si le message est bien compris est parfois plus utile qu’une annonce de plus.",
+   "bridgePrompt": "Comment savoir si les destinataires d’un message peuvent le comprendre ?",
+   "question": "Pourquoi choisir les canaux adaptés aux destinataires d’un message ?",
+   "options": [
+    "Pour aider les destinataires à obtenir et comprendre les informations",
+    "Pour faciliter l’envoi des informations par la personne qui les communique",
+    "Pour garantir que chaque destinataire reçoit les informations sous une seule forme"
+   ]
+  },
+  "art-of-war-029": {
+   "headline": "Coordonner différents rythmes de travail",
+   "insight": "Les membres d’un groupe peuvent avoir des responsabilités, des capacités et des manières de travailler différentes. Le septième chapitre décrit l’importance de l’action coordonnée par rapport à des activités individuelles sans lien. Dans le travail civil, un calendrier commun est utile lorsque chacun comprend les étapes importantes et reçoit un soutien adapté à sa situation et aux tâches qui lui sont confiées.",
+   "takeaway": "Conviens d’une étape commune et demande à chacun de quel soutien il a besoin pour l’atteindre.",
+   "sourceQuote": "Lorsque tous sont unis, les forts ne sont pas livrés à leur seule initiative pour avancer, les lâches ne sont pas libres de se retirer sans entrave. C’est ainsi que l’on peut employer une multitude.",
+   "sourceCitation": "L’Art de la guerre, chapitre VII, Tactique de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VII s’intéresse à la cohésion d’un grand groupe dans le contexte militaire antique. Sa stricte hiérarchie militaire n’est pas un modèle pour obliger chacun à travailler au même rythme. Dans le travail collectif ordinaire, il est utile de s’accorder sur des attentes communes et de s’assurer que chacun reçoit le soutien nécessaire. Un groupe chargé de préparer un rapport peut inclure des chercheurs expérimentés, des collègues débutants et des personnes ayant des horaires ou des besoins d’accès différents.\n\nLe calendrier de la personne la plus rapide peut laisser de côté des contributions importantes des autres. Des attentes mal définies peuvent aussi laisser certains travaux nécessaires inachevés. Conviens d’étapes communes et vérifie ce dont chacun a besoin pour les atteindre, sans attendre de tout le monde la même chose. Certaines tâches demanderont davantage de temps ou d’aide, et le groupe devrait reconnaître les différences de capacités et de responsabilités plutôt que de les stigmatiser. Chacun peut exercer son jugement individuel tout en poursuivant un but convenu. Des retours réguliers aident le groupe à résoudre les problèmes avant qu’ils ne deviennent trop difficiles à gérer.",
+   "bridgePrompt": "Comment des personnes qui travaillent à des rythmes différents peuvent-elles respecter une échéance commune ?",
+   "question": "Que permet un calendrier commun adapté ?",
+   "options": [
+    "Il élimine les différences de durée entre les tâches des personnes",
+    "Il coordonne le travail en tenant compte des différents besoins de soutien",
+    "Il donne à chacun la liberté de fixer des échéances sans rapport entre elles"
+   ]
+  },
+  "art-of-war-030": {
+   "headline": "Garder son calme au milieu du tumulte",
+   "insight": "Une atmosphère tendue peut donner l’impression que chaque décision doit être immédiate. Sun Tzu oppose à la confusion et au tumulte l’ordre et la tranquillité. Dans les discussions quotidiennes, parler calmement donne le temps de repérer la véritable question, d’entendre les faits pertinents et de reconnaître les émotions des gens avant de choisir sa réponse.",
+   "takeaway": "Reformule la décision à prendre dans une discussion tendue et invite chacun à parler à son tour.",
+   "sourceQuote": "C’est ainsi qu’il faut tirer parti de la nature de l’énergie. Opposer l’ordre à la confusion, le calme à la clameur, c’est tenir son cœur sous contrôle.",
+   "sourceCitation": "L’Art de la guerre, chapitre VII, Tactique de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VII relie l’état d’un groupe à sa capacité de réagir ensemble. Il oppose la confusion à une réponse ordonnée. Sa finalité militaire originale est distincte des besoins d’une discussion ordinaire. Rester capable de réfléchir sous pression importe également dans une discussion quotidienne. Lors d’une réunion de quartier difficile, les participants peuvent avoir des préoccupations fortes et tout à fait légitimes. Quand une discussion devient difficile à suivre, distingue les questions les unes des autres et donne aux gens la possibilité de s’exprimer. Cela aide chacun à mieux comprendre la décision.\n\nCela n’exige pas de demander aux gens de refouler leurs émotions, d’accepter des comportements nuisibles ou de traiter tous les avis comme également fondés sur des faits. Des émotions fortes peuvent apporter des renseignements importants sur les enjeux. Une conversation ordonnée permet de dire ce qui compte pour soi et de réfléchir aux faits qui étayent chaque réponse possible. Une discussion bien structurée peut réduire la confusion sans prétendre que le principal différend a disparu.",
+   "bridgePrompt": "Comment s’écouter mutuellement lors d’une discussion tendue ?",
+   "question": "Pourquoi un ton réfléchi peut-il être utile sous pression ?",
+   "options": [
+    "Il rend les désaccords antérieurs moins pertinents pour la décision finale",
+    "Il donne au participant le plus calme les meilleures raisons de décider",
+    "Il laisse la place aux faits et aux différents points de vue"
+   ]
+  },
+  "art-of-war-031": {
+   "headline": "Laisser à chacun la possibilité de se retirer",
+   "insight": "Un différend devient plus difficile à résoudre lorsque les participants croient ne disposer d’aucun moyen acceptable de modifier leur position. Sun Tzu reconnaît qu’il y a une limite à la pression exercée sur un adversaire. Dans les relations civiles, une solution respectueuse peut laisser la possibilité de revoir sa position, de solliciter une médiation ou de quitter la discussion sans humiliation ni pression inutile.",
+   "takeaway": "Propose une manière équitable de suspendre une discussion difficile mais sans danger sans que personne ne se sente humilié.",
+   "sourceQuote": "Ne vous opposez pas à un ennemi qui a levé le camp et s’apprête à se retirer. Quand vous cernez un ennemi, laissez-lui une issue. Ne pressez pas un ennemi désespéré.",
+   "sourceCitation": "L’Art de la guerre, chapitre VII, Tactique de bataille (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VII se termine par des conseils sur le traitement des forces adverses dans les guerres de l’Antiquité. La finalité est militaire. Elle ne se confond pas avec un engagement moderne en faveur du consentement ou du règlement pacifique des différends. Dans la vie ordinaire, l’idée pertinente consiste à proposer des moyens équitables et volontaires de mettre fin à un différend stérile. Si une conversation ne laisse que le choix entre céder publiquement et continuer indéfiniment, les participants peuvent avoir du mal à envisager d’autres possibilités.\n\nLes gens peuvent décider d’une pause, demander des renseignements supplémentaires ou faire intervenir quelqu’un qui les aidera à dialoguer. Ils peuvent aussi décider de ne pas parvenir à un accord. Ces dispositions doivent s’appliquer équitablement à tous plutôt que servir à manipuler le comportement d’une personne. Certains désaccords concernent des droits et des responsabilités que l’on ne saurait simplement écarter, et certaines situations peuvent nécessiter des procédures officielles ou des mesures de protection. Il s’agit de reconnaître quand une solution sûre et constructive peut empêcher un différend d’empirer pour les personnes concernées.",
+   "bridgePrompt": "Comment les gens peuvent-ils reconsidérer un différend sans avoir l’impression de perdre la face ?",
+   "question": "Qu’est-ce qui aide à régler un différend ?",
+   "options": [
+    "Une possibilité équitable de faire une pause ou de se retirer",
+    "Un règlement exigeant que chacun retire ses objections",
+    "Un accord plus sûr où chacun s’engage immédiatement"
+   ]
+  },
+  "art-of-war-032": {
+   "headline": "Reconnaître quand une règle demande une interprétation",
+   "insight": "Les règles servent souvent un but qui dépasse l’application d’une procédure fixe. Le huitième chapitre décrit comment des circonstances peuvent rendre inadaptées des procédures familières. Dans le travail professionnel ordinaire, faire preuve de jugement implique de vérifier l’objectif d’une règle, de reconnaître les véritables exceptions et de demander l’autorisation requise avant d’adopter une autre façon de procéder.",
+   "takeaway": "Demande quelle autorisation est nécessaire avant de faire exception à une procédure standard qui ne convient pas.",
+   "sourceQuote": "Il est toujours des routes qu’il faut éviter ; des forces qu’il ne faut pas attaquer ; des forteresses qu’il ne faut pas assiéger ; des terrains qu’il ne faut pas choisir pour l’affrontement ; des ordres du seigneur auxquels il ne faut pas obéir. Le général qui connaît les Neuf Changements comprend l’emploi des troupes ; à l’inverse, celui qui ne les comprend pas ne peut faire usage de ses connaissances topographiques.",
+   "sourceCitation": "L’Art de la guerre, chapitre VIII, Les neuf changements (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le huitième chapitre traite des changements de circonstances et décrit des situations où il ne faudrait pas suivre les procédures militaires ordinaires. Ceux qui édictent une règle ne peuvent pas toujours prévoir toutes les situations où d’autres personnes devront l’appliquer. Les institutions modernes ont des exigences juridiques et éthiques très différentes, et le texte ne peut servir à justifier le non-respect des obligations en vigueur. Décider comment une règle s’applique fait régulièrement partie du travail quotidien. Une bibliothèque publique, par exemple, peut disposer d’une procédure standard de prêt qui ne tient pas suffisamment compte d’un besoin d’accessibilité.\n\nIl ne s’agit pas de savoir si le personnel peut tout simplement ignorer la procédure, mais si une modification autorisée peut servir le but de la bibliothèque tout en respectant toutes les personnes concernées. Des instructions claires, une trace de ce qui a été décidé et la possibilité de revoir ce choix distinguent l’exception justifiée du favoritisme personnel. Les règles générales favorisent l’équité et la prévisibilité : il faut donc en préserver la valeur. Connaître le but de la règle aide à gérer une situation particulière sans faire de la préférence personnelle le motif d’une exception.",
+   "bridgePrompt": "Comment traiter une exception légitime sans négliger le but d’une règle ?",
+   "question": "Qu’implique une bonne interprétation d’une règle ?",
+   "options": [
+    "Suivre la procédure d’origine sans en vérifier les effets",
+    "Comprendre son but et gérer les exceptions de manière responsable",
+    "Remplacer une procédure standard dès qu’une autre paraît plus facile"
+   ]
+  },
+  "art-of-war-033": {
+   "headline": "Connaître le terrain ne suffit pas",
+   "insight": "Connaître un ensemble de faits n’équivaut pas à savoir quel rapport ils ont avec un choix. Le huitième chapitre reconnaît la différence entre information et jugement. Au quotidien, une description détaillée est surtout utile quand on explique quelle décision elle éclaire, sur quelles options elle influe et quelles questions restent sans réponse.",
+   "takeaway": "Demande quelle décision un rapport détaillé éclaire avant de te fier à ses conclusions.",
+   "sourceQuote": "Le général qui connaît les Neuf Changements comprend l’emploi des troupes ; à l’inverse, celui qui ne les comprend pas ne peut faire usage de ses connaissances topographiques. Dans la conduite des armées, si l’art des Neuf Changements est compris, la connaissance des Cinq Avantages ne sert de rien.",
+   "sourceCitation": "L’Art de la guerre, chapitre VIII, Les neuf changements (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VIII distingue la connaissance de la configuration du terrain de la compréhension des circonstances où cette connaissance serait utile. La traduction de Calthrop situe ces idées dans un cadre militaire ancien, avec des catégories historiques propres. La distinction plus générale oppose la connaissance des faits à la compréhension de leur signification pour un choix. Une personne pourrait disposer d’un plan complet des transports locaux. Elle doit encore connaître les stations accessibles, la fréquence des correspondances et les besoins particuliers du voyageur.\n\nLe plan donne des renseignements précieux ; bien s’en servir exige du jugement sur le but du trajet. De même, un chercheur peut préparer une analyse détaillée pour une organisation qui ne sait pas quelles conclusions doivent guider sa décision. Une explication utile montre ce que les éléments concrets signifient pour les choix disponibles. Elle dit aussi ce qu’ils ne permettent pas d’établir. N’utilise pas d’informations pour justifier une décision lorsqu’elles sont sans rapport avec elle. Le savoir technique et le jugement pratique se renforcent mutuellement lorsque les faits sont exacts et leur pertinence minutieusement examinée.",
+   "bridgePrompt": "Comment savoir si les informations d’un rapport éclairent ma décision ?",
+   "question": "Quelle distinction le chapitre met-il en évidence ?",
+   "options": [
+    "Connaître suffisamment de faits isolés établit en soi un jugement solide",
+    "Connaître son option favorite permet d’établir la valeur des faits",
+    "Connaître une information ne signifie pas connaître sa pertinence pratique"
+   ]
+  },
+  "art-of-war-034": {
+   "headline": "Examiner ensemble avantages et inconvénients",
+   "insight": "Une idée prometteuse peut comporter de sérieux inconvénients, tandis qu’une situation difficile peut encore receler des possibilités utiles. Sun Tzu demande à l’homme sage d’examiner les avantages aussi bien que les inconvénients. En les considérant ensemble, on évite de prendre une première impression séduisante ou un premier résultat décevant pour une évaluation complète.",
+   "takeaway": "Nomme un inconvénient important d’une proposition prometteuse et un moyen réaliste d’y remédier avant de décider.",
+   "sourceQuote": "Le sage considère soigneusement l’avantage et le désavantage. Il voit une issue à l’adversité et, au jour de la victoire, n’est pas aveugle au danger.",
+   "sourceCitation": "L’Art de la guerre, chapitre VIII, Les neuf changements (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre VIII demande au chef de regarder les avantages et les inconvénients d’une situation. Dans le traité, cela veut dire que le succès militaire peut dissimuler des dangers persistants et qu’une situation défavorable n’élimine pas forcément toutes les options utiles. Dans les décisions quotidiennes, cela aide à voir ce à quoi il faut renoncer pour obtenir ce que l’on souhaite. Imagine une association à qui l’on propose un lieu plus grand pour ses activités. L’espace peut accueillir davantage de participants tout en augmentant les besoins d’entretien et de déplacement. Un examen équilibré demande à quel point l’agrandissement est intéressant et si le groupe peut gérer ces contraintes supplémentaires.\n\nÀ l’inverse, un manque d’espace inattendu pourrait l’encourager à développer un programme plus modeste et plus accessible. Identifier des avantages potentiels n’oblige ni à balayer les difficultés ni à voir une occasion dans chaque événement défavorable. Certaines situations entraînent un préjudice grave et nécessitent une aide concrète plutôt qu’une interprétation optimiste. Dépasse la première impression favorable ou défavorable. Regarde les faits et ce qui compte pour les personnes qui en subiront les conséquences.",
+   "bridgePrompt": "Comment éviter de négliger les inconvénients quand une idée semble séduisante ?",
+   "question": "Qu’est-ce que le passage recommande d’évaluer ?",
+   "options": [
+    "Les avantages et les inconvénients avant de porter un jugement",
+    "Les inconvénients surtout lorsqu’une entreprise commence à échouer",
+    "Les avantages qui soutiennent le mieux le choix envisagé"
+   ]
+  },
+  "art-of-war-035": {
+   "headline": "Même les qualités peuvent devenir excessives",
+   "insight": "Le courage, la prudence et la sollicitude ont chacun de la valeur, mais leurs effets dépendent de la façon dont les gens les mettent en pratique. Le huitième chapitre énumère des traits qui entravent un chef lorsqu’ils sont poussés à l’excès. Au travail, l’élan qui pousse à agir vite ou à éviter les erreurs peut devenir nuisible lorsqu’il prime sur les besoins des autres.",
+   "takeaway": "Demande à un collègue de confiance si l’une de tes habitudes les plus marquées fait parfois obstacle.",
+   "sourceQuote": "Ces cinq défauts du chef sont désastreux à la guerre. Il en résulte la défaite de l’armée et la mise à mort du général. Il faut donc les considérer avec soin.",
+   "sourceCitation": "L’Art de la guerre, chapitre VIII, Les neuf changements (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Les cinq défauts dangereux du chapitre VIII sont présentés dans la traduction de Calthrop comme des traits qui peuvent fragiliser un commandant. La liste mesure ces qualités principalement en fonction de leurs résultats à la guerre. Certains de ces jugements ne conviennent pas aux dirigeants d’aujourd’hui. En particulier, veiller au bien-être des participants est une responsabilité éthique, non un désagrément à éliminer. La leçon plus générale est que chacun doit savoir quand et comment faire usage de ses qualités.\n\nAgir avec détermination devient un jugement précipité lorsqu’une personne ignore des faits déjà disponibles. La prudence peut devenir un retard habituel lorsqu’une décision est déjà suffisamment justifiée et que l’attente impose des contraintes supplémentaires. L’équité peut devenir rigide quand une procédure n’offre aucun moyen de reconnaître les véritables différences entre les besoins des gens. Un dirigeant efficace peut reconnaître ces tendances en demandant des retours, en examinant les décisions antérieures et en mettant en place des moyens de recueillir d’autres points de vue. Le but est d’équilibrer les différentes qualités, plutôt que de supposer qu’un trait humain particulier est toujours bon ou toujours mauvais.",
+   "bridgePrompt": "Comment une force peut-elle devenir une faiblesse si je m’appuie trop sur elle ?",
+   "question": "Qu’est-ce que la liste des défauts aide à examiner ?",
+   "options": [
+    "Comment une qualité particulière de direction peut remplacer les autres",
+    "Comment des qualités utiles peuvent devenir nuisibles sans équilibre",
+    "Comment un jugement efficace dépend surtout du rejet de la prudence"
+   ]
+  },
+  "art-of-war-036": {
+   "headline": "Les conditions de travail influencent les résultats",
+   "insight": "Les conditions dans lesquelles les gens travaillent contribuent à la qualité de ce qu’ils peuvent accomplir. Le neuvième chapitre associe le milieu physique aux capacités d’un groupe. Dans le travail civil, les instructions et les efforts personnels ne sont qu’une partie du dispositif ; des conditions, des ressources et un soutien adaptés aident chacun à assumer ses responsabilités.",
+   "takeaway": "Demande à un participant quel changement concret rendrait son travail plus sûr ou plus facile.",
+   "sourceQuote": "En règle générale, les soldats préfèrent les hauteurs aux lieux bas. Ils préfèrent les endroits ensoleillés à ceux où le soleil ne pénètre pas. Si l’on se soucie de la santé des troupes en les faisant camper sur un terrain élevé et ensoleillé, on évitera les maladies et l’on rendra la victoire certaine.",
+   "sourceCitation": "L’Art de la guerre, chapitre IX, Mouvements des troupes (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IX relie les conditions physiques d’un camp au bien-être des personnes censées y travailler. Les affirmations sur la santé viennent d’un texte ancien. Elles n’établissent pas comment on prévient ou traite aujourd’hui les maladies. Dans la vie moderne, l’environnement des gens importe pour leur bien-être et leur capacité à prendre part à une activité. Un organisateur qui prépare une longue manifestation collective devrait vérifier quelles installations et quelles pauses seront disponibles. Il devrait aussi s’enquérir des besoins d’accessibilité et des moyens de recevoir de l’aide.\n\nLes réponses peuvent varier selon la situation de chacun et les activités particulières concernées. Prête attention à ces questions parce que les participants ont leurs propres besoins, et pas seulement parce que de meilleures conditions pourraient améliorer leur travail. La santé et la sécurité au travail doivent respecter les normes applicables et les avis de personnes qualifiées, non des comparaisons anciennes. Le passage attire l’attention sur la manière dont le milieu affecte les personnes. Ce sont les données et les mesures de protection modernes, et non les vieilles affirmations sur les maladies, qui déterminent les conditions sûres et adaptées.",
+   "bridgePrompt": "Quelles conditions de travail aident les gens à bien accomplir une tâche ?",
+   "question": "Que suggère le passage quant au travail des personnes ?",
+   "options": [
+    "La motivation d’une personne peut compenser des conditions inadaptées",
+    "Les mêmes conditions de travail donnent les mêmes résultats à tous",
+    "Des conditions adaptées et du soutien comptent aussi, en plus des instructions"
+   ]
+  },
+  "art-of-war-037": {
+   "headline": "Le désordre peut révéler un problème de direction",
+   "insight": "La désorganisation est un indice à étudier, pas une explication complète de ce qui a mal tourné. Le neuvième chapitre relie les signes visibles de confusion à des difficultés internes à une organisation. Les gens peuvent avoir besoin d’une communication plus claire ou d’une procédure différente. Leur demander ce qui s’est produit est plus instructif que de blâmer immédiatement quelqu’un.",
+   "takeaway": "Demande aux personnes chargées d’une tâche confuse à quel moment la procédure devient difficile à comprendre avant de proposer une correction.",
+   "sourceQuote": "Le désordre dans l’armée est signe que le général n’est pas écouté. Des changements de position des drapeaux et des bannières sont signe que l’armée est troublée.",
+   "sourceCitation": "L’Art de la guerre, chapitre IX, Mouvements des troupes (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IX suggère que l’on peut reconnaître l’état d’un groupe militaire d’après ce que l’on voit et entend. Certaines observations reposent sur les outils ou les idées de leur temps. Il ne faut pas les lire comme des règles universelles. Les deux observations choisies ici relient le désordre et les changements de signaux à l’incertitude quant à la direction et à la coordination. Dans une organisation ordinaire, une confusion répétée donne une raison de chercher ce qui ne va pas. Elle ne prouve pas à elle seule que la personne qui dirige a échoué.\n\nUne équipe de bénévoles peut recevoir des consignes différentes de plusieurs organisateurs, ou voir ses responsabilités dépendre de décisions qui n’ont pas encore été communiquées. Constater la confusion des gens aide à savoir où commencer à chercher le problème. Cela n’établit pas qu’ils sont incompétents, ont de mauvaises intentions ou éprouvent tous une confusion pour la même raison. Interroger les personnes concernées sur leur expérience et examiner les informations reçues peut révéler des raisons plus précises. Cela permet de corriger la procédure plutôt que de demander simplement à chacun de redoubler d’efforts.",
+   "bridgePrompt": "Que pourrait m’apprendre une confusion récurrente sur la manière de travailler d’une équipe ?",
+   "question": "Comment un dirigeant doit-il interpréter une désorganisation répétée ?",
+   "options": [
+    "Comme une raison de rechercher les causes qui pourraient en être à l’origine",
+    "Comme la preuve que les gens ont besoin d’instructions plus fréquentes",
+    "Comme le signe que l’organisation a besoin de délais plus stricts"
+   ]
+  },
+  "art-of-war-038": {
+   "headline": "Récompenses et sanctions incessantes peuvent signaler un problème",
+   "insight": "Des changements fréquents dans les récompenses ou les sanctions peuvent indiquer des difficultés non résolues. Sun Tzu y voit des signes que les dirigeants doivent examiner. La reconnaissance et une juste obligation de rendre des comptes ont leur place dans une organisation ordinaire, mais des ajustements répétés ne corrigeront pas forcément des attentes mal définies, un manque de ressources ou d’autres difficultés de travail.",
+   "takeaway": "Demande ce qui oblige à changer fréquemment un système d’incitation avant de le modifier encore.",
+   "sourceQuote": "Une excessive amabilité et familiarité de la part du général montrent qu’il a perdu la confiance des soldats. Des récompenses fréquentes montrent que la discipline a pris fin. Des châtiments fréquents sont signe que le général est en difficulté.",
+   "sourceCitation": "L’Art de la guerre, chapitre IX, Mouvements des troupes (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Dans le chapitre IX, l’auteur présente les récompenses et châtiments fréquents comme des indices possibles de problèmes de discipline militaire. Ces jugements ne peuvent pas devenir des règles automatiques pour une organisation moderne. Il existe souvent de bonnes raisons de modifier les récompenses ou la manière d’évaluer le travail. Si la même difficulté se reproduit, il vaut la peine d’en chercher la cause plutôt que de changer sans cesse la réponse. Une entreprise pourrait offrir à répétition des primes pour accomplir des tâches plus vite, alors que des exigences peu claires et du matériel peu fiable expliquent une partie des retards.\n\nOffrir davantage d’incitations ne répare pas du matériel peu fiable et ne clarifie pas des consignes obscures. Cela peut aussi créer une pression supplémentaire qui nuit à la qualité du travail. En revanche, reconnaître équitablement le bon travail peut aider lorsque chacun sait ce qui est récompensé et pourquoi. Les retours des participants peuvent aider à déterminer si le problème concerne les ressources, les attentes, la formation ou autre chose. Il importe de savoir pourquoi une tâche n’est pas accomplie avant de choisir quelles récompenses ou autres formes de soutien aideraient réellement.",
+   "bridgePrompt": "Pourquoi une organisation pourrait-elle changer sans cesse ses incitations sans améliorer les résultats ?",
+   "question": "Que faire lorsque les incitations changent continuellement ?",
+   "options": [
+    "Augmenter chaque nouvelle incitation par rapport à la précédente",
+    "Examiner les véritables raisons des difficultés rencontrées",
+    "Remplacer les marques de reconnaissance par des sanctions régulières"
+   ]
+  },
+  "art-of-war-039": {
+   "headline": "Plus nombreux ne signifie pas toujours plus forts",
+   "insight": "Un nombre plus important de personnes ou de ressources ne nous dit pas tout de ce qu’un groupe peut accomplir. Le neuvième chapitre distingue les effectifs de la force réelle. Dans les projets ordinaires, le nombre de personnes ou un inventaire peuvent être instructifs, mais il faut aussi des compétences adaptées, des ressources utilisables et des moyens de coordonner le travail.",
+   "takeaway": "Repère une compétence ou un soutien dont ton équipe a besoin au lieu de te fier uniquement à sa taille.",
+   "sourceQuote": "Le nombre n’est pas un signe certain de force. Même dans l’incapacité de lancer un assaut impétueux, si les forces sont unies et la situation de l’ennemi reconnue, la victoire est possible.",
+   "sourceCitation": "L’Art de la guerre, chapitre IX, Mouvements des troupes (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IX distingue la taille d’un groupe de ce qu’il peut accomplir. La comparaison provient d’un livre sur la guerre antique. Ses objectifs et ses règles diffèrent beaucoup de ceux des organisations ordinaires. Pour planifier un projet, compter les personnes ou les ressources disponibles et s’arrêter là constitue également une évaluation incomplète. Une entreprise qui prépare une mise à jour de son système informatique peut compter beaucoup de salariés. Seuls certains d’entre eux auront l’expérience ou le temps nécessaires au travail.\n\nD’autres pourront contribuer plus efficacement si le travail s’accompagne d’une formation appropriée et d’une organisation claire de la collaboration. Il ne s’agit pas de dire que des ressources supplémentaires ne comptent jamais ou qu’un petit groupe est toujours plus capable qu’un grand. Il faut examiner les chiffres parallèlement aux compétences, à la coordination et aux exigences propres au travail. Interroger les participants sur leur situation et examiner les tâches à accomplir peut donner à une évaluation des capacités plus de sens qu’un simple décompte.",
+   "bridgePrompt": "Qu’est-ce qui m’en apprend davantage sur les capacités d’une équipe que son nombre de membres ?",
+   "question": "Quelle est la principale mise en garde à propos des effectifs ?",
+   "options": [
+    "Des effectifs plus élevés renseignent généralement assez sur les capacités",
+    "Un décompte des ressources est surtout utile pour les petits groupes",
+    "La taille est un facteur, non une mesure complète des capacités"
+   ]
+  },
+  "art-of-war-040": {
+   "headline": "Traiter les gens humainement et définir des règles",
+   "insight": "Des attentes claires et un traitement humain ne sont pas forcément des approches opposées de l’organisation. Sun Tzu relie ces qualités dans le neuvième chapitre. Pour coopérer aujourd’hui, les gens doivent comprendre ce qu’ils ont accepté de faire tout en conservant la dignité et la liberté de poser des questions, de recevoir un soutien adapté et de soulever des préoccupations relatives à leur situation.",
+   "takeaway": "Explique clairement une tâche commune et indique aux personnes concernées comment elles peuvent demander de l’aide.",
+   "sourceQuote": "Par un traitement humain nous obtenons l’obéissance ; l’autorité apporte l’uniformité. C’est ainsi que nous obtenons la victoire.",
+   "sourceCitation": "L’Art de la guerre, chapitre IX, Mouvements des troupes (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IX avance qu’un traitement humain et une autorité cohérente soutiennent une organisation militaire antique. Le livre mesure la réussite par l’obéissance et l’efficacité. Il ne présente pas une théorie moderne des droits humains ni de la participation démocratique. Dans la coopération ordinaire, le bien-être de ceux qui accomplissent le travail importe, tout comme la nécessité d’avoir des attentes claires et justes. Dans un projet collectif, les participants peuvent avoir besoin de connaître leurs responsabilités, les délais pertinents et la manière dont les décisions sont prises.\n\nIls doivent aussi savoir qu’on peut discuter équitablement des erreurs et que les besoins ou préoccupations individuels seront pris au sérieux. De telles dispositions peuvent favoriser une collaboration fiable sans exiger d’obéissance aveugle. Une personne peut avoir légitimement le pouvoir de prendre des décisions dans un certain rôle. Elle doit néanmoins répondre à des normes et à un contrôle appropriés. Il faut que chacun dispose d’un moyen équitable de questionner des attentes obscures ou déplacées. La bienveillance et les règles claires ne sont pas opposées. Toutes deux peuvent aider les gens à coopérer lorsqu’ils sont traités avec respect.",
+   "bridgePrompt": "Comment une équipe peut-elle fixer des attentes claires tout en traitant les gens avec respect ?",
+   "question": "Quelle combinaison favorise une coordination respectueuse ?",
+   "options": [
+    "Un traitement juste accompagné d’attentes claires et légitimes",
+    "Des attentes flexibles selon les préférences de chaque responsable",
+    "Des attentes cohérentes qui ne laissent place à aucune question"
+   ]
+  },
+  "art-of-war-041": {
+   "headline": "Définir tôt les attentes communes",
+   "insight": "Il est plus facile d’établir des attentes partagées avant que surviennent des circonstances inattendues. La conclusion du neuvième chapitre relie la formation antérieure et les relations entre les gens à leur coordination ultérieure. Un accueil moderne doit rendre les responsabilités et les procédures compréhensibles tout en permettant aux nouveaux participants d’éclaircir ce qu’ils n’ont pas encore compris.",
+   "takeaway": "Explique les procédures communes et la façon de poser des questions lorsque tu accueilles quelqu’un dans une activité.",
+   "sourceQuote": "Si les gens ont été formés à l’obéissance dès le début, ils respectent les ordres de leur chef. S’ils n’ont pas été formés de bonne heure à l’obéissance, ils ne respectent pas les ordres de leur chef. On obéit toujours aux ordres lorsqu’il y a entente entre le général et les soldats.",
+   "sourceCitation": "L’Art de la guerre, chapitre IX, Mouvements des troupes (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre IX se termine en reliant les habitudes acquises à la relation des gens avec leur responsable. Dans le contexte historique, le résultat recherché est l’obéissance aux ordres. Les organisations modernes ne peuvent invoquer cette importance de l’obéissance pour retirer aux gens le droit de faire leurs propres choix ou d’exprimer un désaccord légitime. Il est utile de connaître les attentes d’un groupe avant que survienne une situation où des décisions rapides sont nécessaires. Une association qui accueille des bénévoles peut expliquer la finalité de son travail et les personnes auxquelles adresser les questions. Elle devrait aussi préciser qui est responsable de quoi.\n\nUne présentation du travail peut aider les gens à contribuer avec confiance. Elle leur donne aussi l’occasion de demander des explications sur les points obscurs. Des retours réguliers aident à garantir que les procédures restent adaptées à mesure que l’organisation change. Une compréhension commune ne garantit pas l’accord dans chaque situation et ne doit jamais supprimer les moyens d’exprimer des préoccupations. Elle aide à éliminer la confusion inutile et donne à chacun une idée plus claire de la manière de participer de façon responsable.",
+   "bridgePrompt": "Que devrait expliquer une présentation utile à une nouvelle équipe ?",
+   "question": "Qu’est-ce qui rend utile un accueil dès le début ?",
+   "options": [
+    "Il établit des procédures fixes qui nécessitent peu d’examens ultérieurs",
+    "Il établit des attentes communes et des possibilités de clarification",
+    "Il ne permet aux participants d’apprendre qu’après l’apparition des difficultés"
+   ]
+  },
+  "art-of-war-042": {
+   "headline": "Facile d’entrer, difficile de sortir",
+   "insight": "Il peut être facile de prendre un engagement même si s’en dégager entraîne des contraintes considérables. Dans le dixième chapitre, Sun Tzu distingue la difficulté d’entrer dans un lieu de celle d’en sortir. Une différence semblable vaut pour les engagements ordinaires : il faut comprendre ses obligations à long terme avant de se fier à la facilité du départ.",
+   "takeaway": "Vérifie les conditions de résiliation ou de modification d’un arrangement à long terme avant de t’y engager.",
+   "sourceQuote": "L’avance est facile, mais la retraite y est difficile. Ici, si l’ennemi n’est pas préparé, nous pouvons vaincre ; mais s’il est préparé, qu’il nous batte et que la retraite soit impossible, alors c’est le désastre.",
+   "sourceCitation": "L’Art de la guerre, chapitre X, Le terrain (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre X classe différents types de terrain et décrit les conséquences que chacun peut avoir pour un commandant. Le passage sur le terrain accidenté distingue la facilité d’accéder à un endroit de la difficulté éventuelle d’en repartir. Il concerne les opérations militaires. Une distinction comparable existe dans la planification quotidienne : prendre un engagement peut être beaucoup plus facile que le défaire ensuite. Une association pourrait signer rapidement un bail de longue durée, mais avoir du mal à modifier ses dispositions si ses besoins changent.\n\nRenseigne-toi sur ce à quoi une personne s’engage, sur ce qu’elle peut modifier et sur les personnes concernées. Ces questions aident à déterminer ce qu’il faut vérifier avant de trancher. Certains engagements précieux sont difficiles à annuler et ne doivent pas être rejetés pour cette seule raison. D’autres décisions sont peu coûteuses à modifier, si bien qu’un essai limité peut être utile. Il faut reconnaître la différence entre la facilité de commencer et la souplesse ultérieure. Un choix simple au début ne le reste pas nécessairement tout le temps qu’il dure.",
+   "bridgePrompt": "Que vérifier avant de prendre un engagement dont il pourrait être difficile de sortir ?",
+   "question": "Qu’est-ce qui compte lorsqu’il est difficile de revenir sur une décision ?",
+   "options": [
+    "Savoir si l’on peut prendre la décision initiale sans grand effort",
+    "Savoir si l’accord offre des avantages immédiats au moment d’y entrer",
+    "Comprendre les obligations futures et les possibilités de sortie"
+   ]
+  },
+  "art-of-war-043": {
+   "headline": "Chercher les problèmes au sein de son organisation",
+   "insight": "Certains problèmes proviennent des conditions extérieures, tandis que d’autres viennent de la manière de gérer un groupe. Le dixième chapitre établit explicitement cette distinction. L’examen d’un projet civil peut déterminer à la fois les circonstances extérieures que les gens ne maîtrisaient pas et les choix qu’ils peuvent améliorer, au lieu de rejeter automatiquement sur une seule personne la faute de chaque problème.",
+   "takeaway": "Distingue les contraintes extérieures des problèmes internes sur lesquels on peut agir lors de ton prochain bilan de projet.",
+   "sourceQuote": "De plus, six calamités frappent les troupes, dues non aux défauts du terrain ou au manque d’occasion, mais à l’incapacité du général. Ce sont : le refoulement, le relâchement, la détresse, la désorganisation, la confusion et la déroute.",
+   "sourceCitation": "L’Art de la guerre, chapitre X, Le terrain (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Au chapitre X, Calthrop énumère de graves problèmes que l’auteur attribue à un mauvais commandement. Le chapitre les oppose aux problèmes qui proviennent des circonstances extérieures. Les catégories reflètent le monde antique plutôt que de fournir une explication complète des difficultés rencontrées par les organisations modernes. Lors du bilan d’un projet ordinaire, il est utile de distinguer les conditions qui entourent le projet de ce que les membres du groupe choisissent de faire. Un projet qui cherche à mobiliser la population locale peut toucher moins de gens que prévu à cause de perturbations des transports, de changements d’horaires, d’une communication confuse ou de plusieurs facteurs combinés.\n\nBlâmer les responsables de chaque difficulté est une erreur. Supposer que tous les problèmes proviennent de circonstances sur lesquelles l’organisation n’a aucune prise en est une autre. Un bilan plus instructif indique ce que l’on sait, ce qui reste incertain et les dispositions que l’on pourrait raisonnablement modifier. Cette démarche aide les gens à prendre leurs responsabilités sans simplement chercher un coupable. Elle reconnaît aussi lorsqu’une aide extérieure ou des changements dépassant le cadre de l’organisation sont nécessaires pour résoudre le problème principal.",
+   "bridgePrompt": "Comment distinguer les problèmes que nous pouvons régler des contraintes que nous ne maîtrisons pas ?",
+   "question": "En quoi est-il utile de distinguer les facteurs internes et externes ?",
+   "options": [
+    "Cela révèle des améliorations possibles sans ignorer les limites extérieures",
+    "Cela désigne la direction comme cause principale de chaque difficulté",
+    "Cela exclut les problèmes apparus avant le début du projet actuel"
+   ]
+  },
+  "art-of-war-044": {
+   "headline": "Des équipes solides exigent des compétences complémentaires",
+   "insight": "Être très performant dans un rôle ne compense pas automatiquement un manque de soutien ou de compétences dans un autre. Le dixième chapitre oppose les capacités respectives des participants et des chefs. Dans le travail civil, cerner les connaissances et les ressources nécessaires à chaque rôle aide les gens à se compléter plutôt que de juger chaque personne selon un seul critère.",
+   "takeaway": "Vérifie si chaque personne qui contribue à une tâche commune dispose des informations et du soutien nécessaires à son rôle.",
+   "sourceQuote": "Des soldats forts avec des officiers faibles causent le relâchement. Des officiers capables avec des soldats faibles causent la détresse.",
+   "sourceCitation": "L’Art de la guerre, chapitre X, Le terrain (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre X décrit les difficultés qui apparaissent lorsque les capacités de personnes occupant différents rôles sont mal assorties. La hiérarchie militaire antique diffère des conditions de l’emploi moderne et de l’engagement bénévole actuel. La question plus générale est celle de la manière dont s’articulent les différentes compétences nécessaires à une organisation. Celle-ci pourrait employer des personnes compétentes qui rencontrent des difficultés en accomplissant leur travail. Le personnel responsable des systèmes administratifs peut ne pas comprendre de quoi elles ont besoin.\n\nÀ l’inverse, une bonne gestion ne peut pas remplacer les connaissances particulières requises pour accomplir une tâche spécialisée. Les gens n’ont pas tous besoin des mêmes capacités. Avoir besoin d’aide pour une tâche précise n’est pas un défaut de caractère. Les organisations profitent souvent précisément des compétences différentes que les gens apportent et qui se complètent bien. Un examen réfléchi révèle quels rôles dépendent les uns des autres, ce que chacun exige et dans quels domaines un soutien concret ou un perfectionnement professionnel peut être utile. Combler les lacunes du soutien fourni peut améliorer la collaboration tout en respectant les différences de rôles et de situations des personnes concernées.",
+   "bridgePrompt": "Comment des personnes aux rôles et compétences différents peuvent-elles se soutenir au travail ?",
+   "question": "Qu’illustre le contraste entre officiers et soldats ?",
+   "options": [
+    "Les compétences de direction peuvent probablement compenser toutes les autres lacunes",
+    "Les différents rôles demandent des compétences complémentaires et un soutien adapté",
+    "Les participants ont besoin de compétences identiques pour contribuer également"
+   ]
+  },
+  "art-of-war-045": {
+   "headline": "Clarifier les responsabilités avant le début du travail",
+   "insight": "Des instructions mal définies et des responsabilités qui se recoupent peuvent semer la confusion même quand les gens veulent accomplir leur travail. Le dixième chapitre attire l’attention sur ce problème au sein d’un groupe organisé. Un projet moderne bénéficie du fait que les participants connaissent les décisions qu’ils peuvent prendre, le moment où ils ont besoin de l’avis d’autrui et la façon dont le travail est coordonné.",
+   "takeaway": "Note qui a la responsabilité d’une tâche commune et précise comment gérer les chevauchements de responsabilités.",
+   "sourceQuote": "Les officiers supérieurs irrités, qui se jettent sur l’ennemi sans ordre et n’obéissent pas au général parce qu’il ne reconnaît pas leurs capacités, produisent la désorganisation. Les généraux faibles et aimables, dont les instructions et le commandement sont vagues, dont les devoirs des officiers et des hommes ne sont pas fixés et dont les dispositions se contredisent, produisent la confusion.",
+   "sourceCitation": "L’Art de la guerre, chapitre X, Le terrain (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre X examine comment la confusion dans un groupe peut résulter de consignes et de tâches mal définies. Dans le cadre militaire antique, le texte s’intéresse particulièrement aux erreurs des chefs et à la question de savoir si les personnes qu’ils dirigent suivent leurs ordres. Dans le travail ordinaire, les gens peuvent partager l’autorité. Une participation efficace n’exige pas forcément une chaîne de commandement stricte. La distinction utile concerne la compréhension par les participants de leurs responsabilités respectives et de la manière dont leurs contributions s’articulent. Une association qui prévoit une publication doit s’entendre sur qui vérifiera les faits, préparera la mise en page et obtiendra les autorisations. Elle doit aussi convenir de la façon de prendre des décisions.\n\nSi deux personnes pensent chacune que l’autre a la responsabilité d’une étape essentielle, la lacune peut n’apparaître que tard dans le projet. Des dispositions claires peuvent prévenir cette confusion, tout en permettant aux participants de s’aider ou de redéfinir les responsabilités quand cela convient. Le but est de faciliter la coordination des tâches sans créer de paperasse inutile ni empêcher les gens de faire preuve d’une initiative raisonnable. Note ce qui suffit à la taille et à la difficulté du travail plutôt que de créer des documents pour eux-mêmes.",
+   "bridgePrompt": "Comment une équipe évite-t-elle les malentendus sur la responsabilité de chaque tâche ?",
+   "question": "Qu’est-ce que la clarté des responsabilités peut aider à prévenir ?",
+   "options": [
+    "Les divergences d’opinion sur les priorités et les objectifs du projet",
+    "Les changements de responsabilités lorsque de nouvelles circonstances surviennent",
+    "Les lacunes et malentendus sur qui doit coordonner les tâches"
+   ]
+  },
+  "art-of-war-046": {
+   "headline": "Décider selon le but, non pour les éloges",
+   "insight": "Une décision doit servir un objectif solide plutôt que le prestige personnel de celui qui la prend. Le dixième chapitre fait l’éloge d’un commandant soucieux du bien-être du peuple plutôt que de sa gloire personnelle ou de la crainte d’un châtiment. Les décisions modernes exigent aussi des raisons compréhensibles, la responsabilité des décideurs et le respect des limites de l’autorité de chaque participant.",
+   "takeaway": "Demande-toi si le motif d’un choix lourd de conséquences tiendrait toujours si personne ne t’en attribuait le mérite.",
+   "sourceQuote": "Si la victoire est certaine du point de vue militaire, combattez même si le seigneur l’interdit. Si la défaite est certaine du point de vue militaire, ne combattez pas même si le seigneur l’ordonne. Le général qui avance sans penser à sa propre gloire, ou qui se retire sans égard au châtiment, et qui s’efforce seulement d’assurer le bien-être du peuple et l’avantage de son seigneur, est un trésor pour l’État.",
+   "sourceCitation": "L’Art de la guerre, chapitre X, Le terrain (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre X décrit un commandant qui doit prendre des décisions difficiles à propos d’actions envisagées. L’auteur dit que celles-ci ne doivent pas être motivées par un désir de gloire personnelle. Dans la traduction de Calthrop, ce jugement est lié au bien-être du peuple et aux intérêts du souverain. Ces préoccupations reflètent la politique du monde antique, non les règles selon lesquelles les organisations modernes accordent ou limitent l’autorité. Un dirigeant moderne doit respecter les instructions légales, les responsabilités de son rôle et les procédures appropriées pour contester une décision inadaptée.\n\nIl y a une différence entre faire un choix parce qu’il sert les personnes concernées et le faire pour obtenir des éloges ou éviter la critique. Un membre d’un comité qui examine une nouvelle proposition impressionnante peut avoir des réserves. Les bénéfices du projet pourraient ne pas justifier tout le travail supplémentaire qu’il créerait. Une participation responsable implique de présenter ces raisons équitablement même si cela peut le rendre impopulaire. Cela ne veut pas dire qu’il a automatiquement raison, et il faut toujours discuter de ses arguments. Le but est de relier les décisions à la finalité commune et aux intérêts des personnes concernées.",
+   "bridgePrompt": "Comment savoir si ma décision sert le groupe plutôt que ma réputation ?",
+   "question": "Qu’est-ce qui doit guider la décision décrite ici ?",
+   "options": [
+    "Le but légitime et le bien-être des personnes concernées",
+    "Le désir d’éviter les critiques de ceux qui autorisent les décisions",
+    "La reconnaissance personnelle obtenue par celui qui prend la décision"
+   ]
+  },
+  "art-of-war-047": {
+   "headline": "Bienveillance et responsabilité peuvent coexister",
+   "insight": "Se soucier des gens et fixer des attentes justes peuvent se renforcer mutuellement. Sun Tzu fait l’éloge de l’attention portée aux participants tout en mettant en garde contre une indulgence excessive. Dans les activités civiles, un dirigeant peut reconnaître les situations individuelles, apporter son aide et convenir des responsabilités sans laisser un traitement imprévisible fragiliser les besoins légitimes du groupe.",
+   "takeaway": "Conviens d’attentes raisonnables avec quelqu’un que tu soutiens et décide comment les réexaminer.",
+   "sourceQuote": "Le bon général prend soin de ses soldats et les traite avec amour comme ses enfants ; en conséquence, ils le suivent à travers de profondes vallées et restent à ses côtés dans la mort. Néanmoins, prendre trop soin des soldats peut causer la désobéissance ; trop d’attention peut les rendre inaptes au service ; trop d’indulgence peut produire le désordre : ils deviennent comme des enfants gâtés et ne peuvent être employés.",
+   "sourceCitation": "L’Art de la guerre, chapitre X, Le terrain (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre X fait l’éloge d’un chef qui se soucie des gens participant à une entreprise. Il met aussi en garde contre ce qu’il appelle un excès d’indulgence. Le chapitre compare les soldats à des enfants et les envisage en fonction de la réussite militaire. Ces présupposés n’ont pas leur place dans les relations de travail entre adultes aujourd’hui. Une institution moderne devrait traiter les gens comme des individus qui ont des droits, des responsabilités et leur propre jugement. Les aider à satisfaire leurs besoins est une chose. Laisser des attentes raisonnables dans le flou ou les appliquer de façon incohérente en est une autre.\n\nUn membre d’une équipe peut avoir besoin de modifier ses tâches à cause d’un changement dans sa situation personnelle. Répondre à ce besoin respectueusement peut aller de pair avec un accord clair sur la façon dont l’équipe remplira ses autres engagements. L’équité peut nécessiter des dispositions différentes pour différentes personnes, si bien qu’un traitement identique ne convient pas toujours. L’organisation doit offrir des possibilités adaptées de consultation et protéger les informations personnelles. La bienveillance ne devrait pas dépendre de l’obéissance. Offre aux gens le soutien dont ils ont besoin, conviens de responsabilités équitables et veille à ce qu’il soit possible de revoir l’accord.",
+   "bridgePrompt": "Comment répondre aux besoins d’une personne en restant juste envers toutes les personnes concernées ?",
+   "question": "Quelle combinaison aide les gens à bien accomplir leur travail ?",
+   "options": [
+    "Une sollicitude personnelle avec des attentes modifiées sans explication",
+    "Un soutien respectueux assorti de responsabilités justes et claires",
+    "Un traitement identique sans attention aux besoins individuels"
+   ]
+  },
+  "art-of-war-048": {
+   "headline": "Maintenir les voies et les liens communs",
+   "insight": "Une voie ou un équipement communs peuvent relier des personnes aux besoins et intérêts différents. Le onzième chapitre reconnaît la valeur du maintien des accès et des relations. Dans la vie quotidienne, décider de modifier un service, un équipement commun ou un canal de communication exige d’écouter les personnes dont les activités en dépendent.",
+   "takeaway": "Demande aux groupes qui utilisent un service commun quels sont leurs besoins avant de proposer des changements.",
+   "sourceQuote": "Sur un terrain sillonné de voies, n’interrompez pas les grandes routes. Au croisement des grandes routes, cultivez les relations.",
+   "sourceCitation": "L’Art de la guerre, chapitre XI, Les neuf terrains (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XI classe les situations selon les caractéristiques du terrain. Certains terrains sont accessibles à plusieurs groupes ou contiennent des voies qui relient différents lieux. Les conseils originaux concernent les activités politiques et militaires antiques. Le passage ne donne pas de règles de gestion des transports et autres infrastructures modernes. Il n’affirme pas que chacun doit avoir un accès illimité. L’observation plus générale est que certaines ressources ont de l’importance parce qu’elles relient les gens et soutiennent les activités communes. Une collectivité qui modifie les horaires des transports publics doit connaître la destination des lignes. Elles peuvent relier des lieux de travail, des écoles, des hôpitaux et d’autres destinations dont différentes personnes dépendent.\n\nNe considérer une ligne que du point de vue d’un groupe peut masquer d’autres manières importantes dont les gens en dépendent. Les modalités d’accès peuvent imposer des exigences concurrentes, notamment l’entretien, la sécurité et l’accessibilité, qui appellent une consultation adaptée. Le passage invite à remarquer les liens qui existent dans une situation au lieu d’envisager chaque lieu ou institution isolément. Aujourd’hui, les décisions de maintenir ou de modifier des ressources publiques doivent reposer sur les faits, un traitement équitable et l’écoute de ceux qui les utilisent.",
+   "bridgePrompt": "Qui pourrait dépendre d’un équipement commun qui me paraît sans importance ?",
+   "question": "Pourquoi considérer le rôle plus large des équipements communs ?",
+   "options": [
+    "Ils fonctionnent mieux lorsqu’ils servent leur groupe d’usagers le plus nombreux",
+    "Il faut les évaluer uniquement d’après leurs dépenses directes de fonctionnement",
+    "Ils relient différentes personnes et soutiennent plusieurs activités"
+   ]
+  },
+  "art-of-war-049": {
+   "headline": "Une tempête peut unir d’anciens rivaux",
+   "insight": "Les gens n’ont pas besoin d’être d’accord sur tout pour coopérer sur un besoin commun particulier. Sun Tzu décrit des membres de communautés rivales qui s’entraident lorsqu’ils voyagent ensemble en pleine tempête. Dans les relations civiles, repérer un objectif commun offre une occasion de coopérer volontairement, même quand les différences entre les personnes concernées demeurent.",
+   "takeaway": "Identifie un besoin commun auquel deux groupes pourraient répondre ensemble malgré un autre différend.",
+   "sourceQuote": "Si l’on me demande si l’on peut faire agir les hommes comme ces serpents, je réponds que oui. Les hommes de Wu et de Yueh se haïssent ; pourtant, s’ils traversent un fleuve dans le même bateau et qu’une tempête les surprend, ils s’entraident comme les deux mains.",
+   "sourceCitation": "L’Art de la guerre, chapitre XI, Les neuf terrains (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XI décrit des habitants de Wu et de Yueh, deux États rivaux, qui s’entraident en voyageant dans le même bateau. Dans la traduction de Calthrop, cette image montre que des gens qui se considèrent d’ordinaire comme adversaires peuvent quand même coopérer. L’exemple ne prouve pas que la rivalité disparaît toujours lorsque des groupes sont confrontés à un problème commun. De véritables différences d’intérêts, de ressources ou de droits peuvent subsister, et la coopération ne devrait pas dépendre du fait de placer des gens sous une pression évitable.\n\nAu quotidien, cherche les besoins communs qui donnent aux gens une raison de coopérer volontairement. Deux associations de quartier aux priorités différentes, par exemple, pourraient toutes deux profiter d’informations plus claires sur la disponibilité des équipements publics. Travailler ensemble sur cette question particulière n’oblige pas l’une ou l’autre à abandonner ses opinions distinctes sur d’autres sujets. Un accord clair sur qui accomplira le travail et qui en bénéficiera aide les groupes à poursuivre leur coopération. Il s’agit de reconnaître que les gens peuvent être en désaccord sur une question sans perdre la possibilité de collaborer sur autre chose.",
+   "bridgePrompt": "Comment des personnes en désaccord peuvent-elles coopérer sur quelque chose dont elles ont toutes deux besoin ?",
+   "question": "Qu’illustre l’exemple du bateau ?",
+   "options": [
+    "Un besoin commun peut favoriser la coopération malgré les différences",
+    "Les désaccords antérieurs doivent être réglés pour que la coopération dure",
+    "Les gens s’entraident surtout quand leurs points de vue coïncident déjà"
+   ]
+  },
+  "art-of-war-050": {
+   "headline": "Permettre à chacun de contribuer",
+   "insight": "Une organisation réfléchie permet aux personnes ayant des capacités différentes de contribuer. Le onzième chapitre relie les résultats du groupe aux conditions dans lesquelles les gens participent. Une activité civile peut offrir différentes sortes de soutien et différentes façons d’aider plutôt que de supposer que chacun doit faire les mêmes choses pour apporter une contribution utile.",
+   "takeaway": "Adapte une partie d’une activité commune qui limite inutilement les possibilités de participation de quelqu’un.",
+   "sourceQuote": "Le courage de tous et l’unité dépendent d’une bonne direction. On obtient les meilleurs résultats des faibles comme des forts par un usage approprié du terrain.",
+   "sourceCitation": "L’Art de la guerre, chapitre XI, Les neuf terrains (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XI relie la capacité d’un groupe à travailler ensemble à la façon dont il est dirigé. Le passage original concerne l’organisation militaire. Il ne justifie pas de juger la valeur d’une personne en fonction de ses capacités physiques ou d’autres compétences. L’idée utile au quotidien est que l’organisation d’une activité influe sur les personnes qui peuvent y participer. Un atelier éducatif, par exemple, peut accueillir des personnes aux niveaux d’expérience, préférences de communication et besoins d’accessibilité différents.\n\nOffrir aux gens différentes façons de participer les aide à montrer ce qu’ils ont compris sans les obliger à utiliser tous une seule méthode. Certains peuvent avoir besoin de soutien, et d’autres peuvent apporter une expérience spécialisée. Ces différences ne doivent pas déterminer si un individu mérite le respect. Il importe aussi de demander aux participants quelles dispositions seraient utiles au lieu de supposer que les organisateurs comprennent tous les besoins. Une activité bien conçue a un but clair et tient compte des besoins des personnes concernées afin qu’un plus grand nombre d’entre elles puissent apporter une contribution utile.",
+   "bridgePrompt": "Comment rendre une activité commune accessible à des gens aux capacités différentes ?",
+   "question": "Que suggère le passage au sujet de la participation de chacun ?",
+   "options": [
+    "Une contribution égale exige que chaque participant fasse le même travail",
+    "Les dispositions peuvent favoriser différentes formes de contribution utile",
+    "Une bonne coordination dépend surtout de quelques personnes qualifiées"
+   ]
+  },
+  "art-of-war-051": {
+   "headline": "Comprendre ce que la situation exige des gens",
+   "insight": "Un changement de circonstances peut influer à la fois sur les dispositions pratiques d’un groupe et sur les personnes qui en sont responsables. Le onzième chapitre demande aux lecteurs d’étudier ensemble le cadre, la pertinence de la méthode et l’état des participants. Cela donne aux organisations civiles une raison utile de revoir tous les trois au lieu de se concentrer sur un seul séparément.",
+   "takeaway": "Demande comment un changement de circonstances touche à la fois une tâche commune et les personnes qui l’accomplissent.",
+   "sourceQuote": "Les particularités des Neuf Terrains ; l’adaptation des moyens à l’occasion ; le cœur des hommes : voilà ce qu’il faut étudier. Loin dans l’intérieur d’un pays hostile, il y a cohésion ; sur les seules frontières, il y a dispersion. Quitter son pays et franchir les frontières, c’est être libre d’entraves.",
+   "sourceCitation": "L’Art de la guerre, chapitre XI, Les neuf terrains (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XI réunit le cadre, la démarche et les sentiments des personnes concernées dans la même discussion. Ses affirmations à propos des soldats dans différentes circonstances appartiennent au récit militaire antique. On ne peut pas les appliquer à des groupes civils sans éléments concrets. L’idée plus générale est que les changements de détails pratiques influent sur l’expérience que vivent les personnes. Si l’on organise un atelier dans un nouveau lieu, il faut vérifier que les installations et les transports conviennent à tous. Il faut aussi dire aux participants à quoi s’attendre.\n\nLe déménagement pourrait avoir des effets différents selon les personnes, leurs besoins et leurs ressources. Une réponse plus complète consiste à examiner si les dispositions initiales conviennent toujours et à interroger les participants sur les difficultés nouvelles. Elle ne suppose pas qu’un changement dans les détails pratiques touche chacun de la même façon. De même, comprendre les préoccupations des participants ne dispense pas d’examiner les conditions pratiques. Fais le point sur ce qui a changé, la manière dont le travail est accompli et les effets sur les personnes, en t’appuyant sur des faits et en donnant aux participants la possibilité de s’exprimer.",
+   "bridgePrompt": "Comment les changements autour d’un projet affectent-ils ceux qui y travaillent ?",
+   "question": "Quels éléments le passage relie-t-il ?",
+   "options": [
+    "L’environnement physique comme influence principale sur les méthodes",
+    "Les capacités des participants indépendamment des conditions pratiques",
+    "Le cadre, l’adaptation des méthodes et l’état des participants"
+   ]
+  },
+  "art-of-war-052": {
+   "headline": "Certaines responsabilités ont un lourd coût humain",
+   "insight": "Des responsabilités exigeantes peuvent faire peser une lourde charge personnelle sur ceux qui les assument. Le onzième chapitre décrit les privations attendues des soldats durant les guerres antiques. Les organisations modernes doivent cerner le coût humain de leurs attentes, remédier aux charges évitables et offrir un soutien adapté, plutôt que de considérer les épreuves elles-mêmes comme un signe de dévouement.",
+   "takeaway": "Demande à quelqu’un qui assume une responsabilité exigeante s’il a besoin de davantage de soutien ou de temps.",
+   "sourceQuote": "Les richesses sont refusées aux soldats, non parce que l’argent est une mauvaise chose ; la vieillesse leur est interdite, mais non parce qu’une longue vie est un mal. Les privations et le danger sont le propre lot du soldat.",
+   "sourceCitation": "L’Art de la guerre, chapitre XI, Les neuf terrains (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XI évoque les privations vécues par les soldats pendant les campagnes militaires antiques. L’auteur décrit ces épreuves comme caractéristiques du rôle de soldat. Les lecteurs modernes ne devraient pas prendre ce jugement pour une raison de juger acceptables des difficultés inutiles au travail, dans une collectivité ou d’autres institutions. Au quotidien, reconnais que certains rôles peuvent exposer les personnes à des exigences qui ne sont pas immédiatement visibles pour ceux qui prennent les décisions. Une organisation qui anime un événement public peut dépendre de personnes dont le travail impose des horaires lourds, une préparation importante ou des exigences émotionnelles.\n\nLes projets doivent faire place à l’aide dont les gens ont besoin pour répondre à ces exigences. Respecte les protections applicables et les choix des participants eux-mêmes. Il arrive que des personnes choisissent d’assumer des responsabilités utiles mais difficiles. Les raisons pour lesquelles elles le font ne rendent pas leur bien-être moins important. Interroger les participants sur leurs expériences peut révéler des problèmes qu’un examen axé uniquement sur la bonne réalisation de l’activité manquerait. La leçon utile consiste à examiner les conséquences humaines d’un projet plutôt que seulement ce qu’il semble avoir accompli.",
+   "bridgePrompt": "Comment les organisations peuvent-elles reconnaître les charges que leur organisation habituelle fait peser sur les gens ?",
+   "question": "Comment une organisation devrait-elle réagir lorsque les responsabilités sont pénibles pour les personnes ?",
+   "options": [
+    "Elle doit reconnaître les difficultés que vivent les gens et chercher à y remédier",
+    "Elle doit considérer les circonstances difficiles comme des marques de dévouement",
+    "Elle doit se concentrer sur le fait que le résultat attendu a été atteint ou non"
+   ]
+  },
+  "art-of-war-053": {
+   "headline": "Se demander pourquoi une pratique subsiste",
+   "insight": "Une pratique familière peut perdurer longtemps après que l’on a cessé d’examiner pourquoi elle existe. Sun Tzu décrit un chef qui n’est pas toujours lié par les pratiques antérieures. Dans une organisation civile, examiner ce qu’une routine devait accomplir aide à proposer des changements responsables dans le respect des règles légitimes et de l’équité.",
+   "takeaway": "Demande ce qu’une routine établie vise à accomplir avant de suggérer un changement autorisé.",
+   "sourceQuote": "Dans l’attribution des récompenses ou dans ses ordres, il n’est pas lié par les règles anciennes. Il dirige ses forces comme si elles étaient un seul homme.",
+   "sourceCitation": "L’Art de la guerre, chapitre XI, Les neuf terrains (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le onzième chapitre décrit un commandant dont les décisions relatives aux récompenses et aux ordres ne restent pas nécessairement fixées par les conventions antérieures. C’est un récit des choix faits par un commandant de l’Antiquité. Les règles modernes relatives à l’équité et aux obligations juridiques sont différentes. L’idée plus générale est que le but d’une procédure compte davantage que le simple fait de savoir qu’elle a été utilisée auparavant. Par exemple, une organisation peut conserver un formulaire papier mis au point à une époque où existaient d’autres technologies et besoins d’information.\n\nExaminer la manière dont le formulaire sert les participants aujourd’hui pourrait révéler des étapes inutiles ou une possibilité de le rendre plus accessible. Lors du réexamen du formulaire, il faut vérifier quelles informations sont réellement nécessaires, quelles protections s’appliquent et ce que tout changement envisagé implique pour les utilisateurs. Certaines pratiques établies méritent de subsister parce qu’elles favorisent un traitement fiable ou protègent des droits importants. Lorsque d’autres pratiques ne fonctionnent plus, on peut solliciter l’autorisation de les réviser. La vraie question est de savoir si une pratique sert toujours un but utile, non si elle est ancienne ou nouvelle.",
+   "bridgePrompt": "Comment savoir quand une pratique ancienne n’a plus de raison d’être ?",
+   "question": "Comment examiner une pratique familière ?",
+   "options": [
+    "Conserver les pratiques familières parce qu’elles ont fonctionné dans le passé",
+    "Revoir son but et sa pertinence tout en respectant les exigences",
+    "Remplacer les dispositions établies dès que de nouvelles solutions apparaissent"
+   ]
+  },
+  "art-of-war-054": {
+   "headline": "Agir dans un but clair et légitime",
+   "insight": "Avoir l’occasion de faire quelque chose ne dit pas en soi si cela est utile ou justifié. Le douzième chapitre appelle à réfléchir aux objectifs et aux conditions avant d’agir. Dans les décisions civiles, définir le but d’un changement envisagé et examiner les faits donne aux autres une raison qu’ils peuvent évaluer.",
+   "takeaway": "Énonce le but d’un changement envisagé et les éléments qui le justifient avant de demander son approbation.",
+   "sourceQuote": "Que le seigneur éclairé examine bien la situation ; que le bon général garde le but principal en vue. S’il n’y a là aucun avantage à obtenir, ne bougez pas ; sans perspective de victoire, n’employez pas les soldats ; ne combattez pas à moins que l’État ne soit en danger.",
+   "sourceCitation": "L’Art de la guerre, chapitre XII, L’attaque par le feu (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XII concerne des activités destructrices dans les guerres antiques. Il se termine par des mises en garde sur les raisons qui pourraient justifier une action. Le passage choisi dit de ne pas perdre de vue le but principal plutôt que de faire quelque chose simplement parce que l’occasion se présente. Il ne doit pas être lu comme une explication moderne des conditions dans lesquelles l’usage de la force armée est légal ou éthique. Dans la vie civile, la comparaison s’applique aux décisions importantes qui concernent d’autres personnes.\n\nUne organisation peut être en mesure d’introduire rapidement une procédure, sans disposer de beaucoup d’éléments indiquant qu’elle résoudra un problème réel. Expliquer le bénéfice attendu et la façon dont le changement y contribuerait aide les participants à déterminer si la proposition mérite d’être poursuivie. Il faut aussi tenir compte des coûts pertinents, des autres démarches et des intérêts des personnes concernées. L’inaction peut parfois avoir des conséquences importantes et doit être examinée en même temps que l’action. Expose clairement le but et les raisons du changement au lieu de supposer qu’il mérite d’être entrepris simplement pour donner l’image d’une personne active.",
+   "bridgePrompt": "Qu’est-ce qui rend une occasion digne d’être saisie plutôt que simplement disponible ?",
+   "question": "Sur quoi doit reposer une décision importante ?",
+   "options": [
+    "Une occasion qui offre plusieurs avantages possibles",
+    "La confiance que les ressources disponibles permettent de réaliser l’activité",
+    "Un objectif solide étayé par des raisons et des éléments pertinents"
+   ]
+  },
+  "art-of-war-055": {
+   "headline": "Ne pas laisser la colère décider pour soi",
+   "insight": "Une émotion forte peut révéler un problème sans nous indiquer la meilleure réponse. Sun Tzu distingue la colère passagère du souverain des considérations qui doivent déterminer les décisions majeures. Lorsque le temps permet une pause, repérer la préoccupation sous-jacente aide à examiner ses choix sans écarter ce que l’on ressent.",
+   "takeaway": "Fais une pause avant de répondre à un message bouleversant mais non urgent et identifie la préoccupation à laquelle tu veux répondre.",
+   "sourceQuote": "On ne doit pas entreprendre une guerre parce que le seigneur connaît un instant de passion. Le général ne doit pas combattre parce que la colère habite son cœur.",
+   "sourceCitation": "L’Art de la guerre, chapitre XII, L’attaque par le feu (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XII dit que la passion momentanée d’un souverain ou la colère d’un commandant ne doivent pas déterminer une grande décision militaire. Le contexte original concerne les guerres antiques, où les décisions pouvaient avoir de graves conséquences pour beaucoup de gens. La distinction vaut aussi pour les grandes décisions quotidiennes, sans pour autant traiter les émotions humaines comme nécessairement déraisonnables. La colère peut être une réaction raisonnable à un mauvais traitement ou à une injustice et indiquer qu’une situation mérite attention. Il faut se demander si la réponse envisagée traite la véritable préoccupation et respecte les personnes et obligations en jeu.\n\nUn responsable qui reçoit des retours bouleversants pourrait gagner à vérifier les faits pertinents et à cerner le problème avant de prendre une décision concernant un collègue. En cas de danger immédiat ou de véritable nécessité d’une mesure de protection rapide, attendre peut ne pas convenir. Quand le temps le permet, fais une pause pour réfléchir et parle à quelqu’un qui peut t’aider. La préoccupation derrière une émotion n’a pas à déterminer la première réponse qui vient à l’esprit. Cela favorise une réaction réfléchie sans nier l’émotion elle-même.",
+   "bridgePrompt": "Comment prendre ma colère au sérieux sans la laisser choisir ma réponse ?",
+   "question": "Quelle est l’idée pratique concernant la colère ?",
+   "options": [
+    "Un sentiment fort mérite attention sans dicter la réponse",
+    "Agir rapidement sous le coup de la colère éclaire le problème",
+    "Mettre les sentiments de côté résout la cause d’un désaccord"
+   ]
+  },
+  "art-of-war-056": {
+   "headline": "La colère passe, certaines conséquences restent",
+   "insight": "Les émotions changent, mais certaines conséquences sont irréversibles. La fin du douzième chapitre établit cette distinction dans sa discussion des actions destructrices. Au quotidien, les choix aux effets durables méritent une attention particulière, notamment pour les personnes concernées et la possibilité d’une solution réversible qui réponde aussi bien à la préoccupation.",
+   "takeaway": "Repère une autre solution réversible avant de prendre une décision qui aurait des effets durables.",
+   "sourceQuote": "Ne faites pas la guerre à moins de pouvoir y gagner la victoire ; s’il existe une perspective de victoire, mettez-vous en mouvement ; s’il n’y en a pas, ne bougez pas. Car la passion peut se changer en joie, la colère se dissipe ; mais un pays, une fois renversé, ne peut être restauré ; les morts ne peuvent être ramenés à la vie.",
+   "sourceCitation": "L’Art de la guerre, chapitre XII, L’attaque par le feu (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "La dernière partie du chapitre XII oppose la nature changeante des émotions humaines aux conséquences durables des actions destructrices. La discussion originale concerne la sécurité d’un État ancien et les terribles conséquences humaines de la guerre. Dans la vie quotidienne, le contraste utile oppose une humeur passagère à un acte dont les conséquences peuvent se faire sentir bien après qu’elle a disparu. Le dirigeant d’une association, par exemple, pourrait envisager de mettre fin à un accord ancien après une discussion difficile.\n\nAvant d’agir, repère les raisons de modifier l’accord indépendamment de la tension passagère. Vérifie quelles seraient les conséquences pour les personnes concernées et pour tout accord en vigueur. Cela ne signifie pas que tout arrangement de longue durée doive continuer ni que les décisions difficiles doivent être reportées indéfiniment. Certaines circonstances exigent d’agir avec détermination. Demande-toi quelle serait la gravité des conséquences, si le changement serait réversible et si davantage de discussions ou de vérifications seraient utiles. Le passage nous rappelle de prendre au sérieux les conséquences durables. Les circonstances qui ont motivé une décision peuvent durer bien moins longtemps que ses effets.",
+   "bridgePrompt": "Quelles conséquences pourraient persister même après un changement de mes sentiments à propos d’une décision ?",
+   "question": "En quoi les conséquences irréversibles importent-elles ?",
+   "options": [
+    "Elles font de la première réponse raisonnable la meilleure option disponible",
+    "Elles peuvent durer au-delà des sentiments ou hypothèses à l’origine d’une action",
+    "Elles signifient que tout retard dans la décision aura de plus lourdes conséquences"
+   ]
+  },
+  "art-of-war-057": {
+   "headline": "De bonnes informations valent leur coût",
+   "insight": "Une question bien choisie peut valoir le temps et l’effort exigés par sa réponse si les conséquences d’une action mal informée sont bien plus importantes. Le treizième chapitre critique le fait de négliger les renseignements pour réaliser de petites économies. Les recherches civiles exigent des éléments pertinents et fiables obtenus de manière légale et éthique.",
+   "takeaway": "Identifie une question sans réponse qu’il vaudrait la peine d’éclaircir avant un projet coûteux.",
+   "sourceQuote": "De plus, les armées peuvent se faire face pendant des années ; pourtant, l’issue peut dépendre de la victoire d’une seule journée. Aussi, rester dans l’ignorance de la situation de l’ennemi en lésinant sur la faible dépense en titres et salaires destinés aux espions, c’est manquer d’humanité. Un tel homme n’est pas un général ; il n’apporte aucune aide à son seigneur ; il n’est pas maître de la victoire.",
+   "sourceCitation": "L’Art de la guerre, chapitre XIII, L’emploi des espions (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XIII commence par opposer le coût élevé des campagnes militaires antiques à la dépense bien moindre nécessaire pour obtenir des renseignements. Le texte traite d’espions à la guerre. Il ne justifie pas la collecte secrète ou intrusive d’informations privées dans la vie quotidienne. Dans la vie civile, compare le coût d’une recherche autorisée à l’importance d’une décision qui reste à prendre. Une organisation qui achète du matériel peut connaître le prix d’achat mais pas son coût d’utilisation. Le matériel fonctionnera-t-il avec les systèmes existants et répondra-t-il aux besoins des utilisateurs ?\n\nVérifier la documentation du produit et parler à ses futurs utilisateurs aide à déterminer si le matériel leur conviendra. L’ampleur des recherches dépend de l’importance des questions sans réponse. Recueille les informations ouvertement et avec l’autorisation requise. Recueillir davantage d’informations peut devenir coûteux ou retarder une décision raisonnable si leur pertinence est mal définie. Compare le coût de la recherche avec l’amélioration que la réponse pourrait apporter à la décision. Les informations privées ne doivent pas être recueillies sans consentement.",
+   "bridgePrompt": "Comment déterminer si des recherches complémentaires valent leur coût ?",
+   "question": "Quand consacrer du temps ou de l’argent à une recherche est-il probablement utile ?",
+   "options": [
+    "Quand elle produit de nouvelles informations sur un sujet pertinent",
+    "Quand elle reporte une décision jusqu’à dissiper toutes les préoccupations",
+    "Quand elle lève une incertitude importante à un coût proportionné"
+   ]
+  },
+  "art-of-war-058": {
+   "headline": "Vérifier ce qui se passe réellement maintenant",
+   "insight": "Une décision fondée sur l’expérience passée exige des informations nouvelles lorsque les circonstances ont changé. Le treizième chapitre reconnaît la valeur des connaissances fournies par les gens plutôt que le recours aux seules prévisions. Dans la vie civile, des observations pertinentes et des témoignages crédibles aident à confirmer, à préciser ou à remettre en question les hypothèses relatives à la situation particulière.",
+   "takeaway": "Vérifie une hypothèse importante auprès d’une source d’informations actuelle et crédible.",
+   "sourceQuote": "Le souverain éclairé et le général sage, qui agissent, vainquent et se distinguent du commun, sont renseignés d’avance. Cette connaissance ne s’obtient pas en invoquant dieux et démons ; elle ne vient ni de l’expérience passée ni du calcul. C’est par les hommes que l’on acquiert la connaissance de l’ennemi.",
+   "sourceCitation": "L’Art de la guerre, chapitre XIII, L’emploi des espions (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XIII dit qu’il est précieux de découvrir ce qui se passe avant de prendre une décision. Les seules prévisions ou expériences ne fournissent pas toujours cette information. Le passage traite des renseignements dans la guerre antique, non des méthodes de recherche modernes. Les organisations modernes peuvent exploiter cette distinction grâce à des recherches menées ouvertement et légalement. Imagine une bibliothèque qui estime la demande pour un nouveau service. Les statistiques et l’expérience antérieure peuvent constituer un point de départ utile. Parler aux usagers potentiels ou vérifier les chiffres de fréquentation récents pourrait révéler un changement des besoins.\n\nLe témoignage peut être incomplet ou erroné : il ne doit donc pas automatiquement prévaloir sur une analyse solidement étayée. Les mesures et modèles peuvent aussi fournir des indices précieux plutôt que de simples hypothèses. Il faut se demander ce que nous dit chaque type d’information, ce qu’il laisse incertain et ce qu’il ne peut pas établir. Une recherche doit respecter le consentement et la vie privée, surtout lorsqu’elle concerne des personnes identifiables. Un bon jugement associe les sources avec réflexion au lieu de traiter un type de preuve comme infaillible.",
+   "bridgePrompt": "Comment savoir si mon expérience passée correspond toujours à ce qui se passe aujourd’hui ?",
+   "question": "Qu’encourage le passage avant d’agir ?",
+   "options": [
+    "Vérifier les hypothèses importantes à partir de faits actuels pertinents",
+    "Donner la priorité aux anciennes observations sur les témoignages récents",
+    "Tenir les informations fournies par des personnes pour plus fiables que d’autres éléments"
+   ]
+  },
+  "art-of-war-059": {
+   "headline": "Traiter ses sources équitablement et préserver leur confiance",
+   "insight": "Ceux qui fournissent des informations méritent un traitement équitable et des protections adaptées à ce qu’ils communiquent. Sun Tzu évoque le traitement des personnes qui fournissent des renseignements dans le contexte des guerres antiques. Dans les recherches civiles modernes, les participants doivent comprendre pourquoi on leur demande des informations, quel usage en sera fait et quelles garanties s’appliquent.",
+   "takeaway": "Explique le but et le traitement des informations avant de demander à quelqu’un de contribuer à une enquête légitime.",
+   "sourceQuote": "Dans tout ce qui touche aux armées, les espions doivent être traités avec la plus grande bonté ; et dans la distribution des récompenses, il faut leur réserver le traitement le plus généreux. Toutes les affaires relatives aux espions sont secrètes.",
+   "sourceCitation": "L’Art de la guerre, chapitre XIII, L’emploi des espions (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XIII décrit comment, selon l’auteur, ceux qui donnent des renseignements à un commandant antique doivent être traités. Il appelle à un traitement généreux et décrit le secret qui entoure cette tâche. Le contexte militaire ne doit pas fournir les règles de la recherche ou du travail modernes. Aujourd’hui, il faut respecter la vie privée des gens, leur consentement et le traitement légal des informations. Ceux qui partagent ce qu’ils savent méritent un traitement juste. Ce ne sont pas de simples sources à utiliser.\n\nPar exemple, une organisation sans but lucratif qui évalue un programme peut inviter les participants à expliquer leurs expériences. Elle devrait préciser pourquoi elle demande ces informations, obtenir toute autorisation nécessaire, protéger les détails sensibles et communiquer la manière dont elle utilisera ses conclusions. Certaines circonstances peuvent exiger la confidentialité, tandis que d’autres informations devraient être communiquées ouvertement pour rendre compte des responsabilités. Conviens de la façon de traiter les contributions avant de les recueillir. Réexamine ces dispositions si le but de la recherche change. La valeur de l’enquête ne prime pas sur les intérêts et les droits des personnes qui la rendent possible.",
+   "bridgePrompt": "Comment préserver la confiance de quelqu’un qui me communique des informations ?",
+   "question": "Qu’est-ce qui importe le plus lors de la collecte d’informations auprès des gens ?",
+   "options": [
+    "Recueillir efficacement les informations avant d’en expliquer le but aux participants",
+    "Traiter équitablement les gens et protéger ce qu’ils te confient",
+    "Transmettre les informations données volontairement aux autres qui les demandent"
+   ]
+  },
+  "art-of-war-060": {
+   "headline": "Vérifier les informations avant de s’y fier",
+   "insight": "Il ne suffit pas que quelqu’un t’ait remis un rapport ; tu dois encore le vérifier. Le treizième chapitre reconnaît l’importance du jugement dans l’évaluation des renseignements. Une recherche ordinaire doit déterminer ce que la source pouvait raisonnablement savoir, quels éléments étayent chaque affirmation et où ses conclusions nécessitent des vérifications supplémentaires.",
+   "takeaway": "Distingue dans un rapport important les affirmations directement étayées de celles qui demeurent incertaines.",
+   "sourceQuote": "Sans des capacités infinies chez le général, l’emploi des espions est impossible. Leur traitement requiert la bienveillance et la droiture. À moins de les observer avec la plus grande attention, on n’obtiendra pas d’eux la vérité.",
+   "sourceCitation": "L’Art de la guerre, chapitre XIII, L’emploi des espions (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "Le chapitre XIII souligne le jugement nécessaire pour évaluer les informations dans le cadre militaire antique. Pour l’auteur, prêter attention à ceux qui fournissent les renseignements fait partie de l’acquisition de connaissances fiables. La recherche civile moderne exige des méthodes éthiques et autorisées et ne devrait pas transformer le texte en instructions pour l’espionnage ou la surveillance intrusive. Sa leçon plus générale concerne la qualité de l’information. Une organisation qui examine les retours sur un programme peut recevoir plusieurs témoignages divergents parce que les participants ont fait l’expérience de différents aspects de l’activité.\n\nComprendre ce que chacun a pu observer aide à déterminer quelles conclusions sont étayées et où il faut davantage d’éléments. Une divergence entre les témoignages ne signifie pas nécessairement que quelqu’un a été malhonnête. Les souvenirs, les circonstances, les définitions et les questions posées peuvent tous influencer les expériences rapportées. Lorsque tu lis des rapports, explique les critères que tu utilises. Distingue ce qui a été établi de l’interprétation d’une personne, et donne la possibilité d’éclaircir les détails. Tire les conclusions que les preuves permettent tout en continuant de respecter les personnes qui ont contribué au témoignage par leurs expériences.",
+   "bridgePrompt": "Quelles questions m’aident à déterminer si un rapport est fiable ?",
+   "question": "Qu’implique une évaluation réfléchie d’un rapport ?",
+   "options": [
+    "S’appuyer surtout sur l’impression de compétence qu’inspire la personne",
+    "Accepter les témoignages qui confirment les observations faites par d’autres",
+    "Examiner les preuves, les sources et les limites des affirmations pertinentes"
+   ]
+  },
+  "art-of-war-061": {
+   "headline": "Accorder à la recherche le temps qu’elle mérite",
+   "insight": "Trouver des informations fiables est une tâche importante en soi, non une chose à ajouter une fois le choix fait. La conclusion du treizième chapitre souligne le rôle de ceux qui obtiennent les renseignements. Les projets modernes ont besoin de questions claires, de compétences adaptées et de limites convenues pour la recherche, fondée sur des méthodes légales et éthiques.",
+   "takeaway": "Confie une question de recherche légitime à quelqu’un et conviens de la façon dont ses conclusions éclaireront la décision.",
+   "sourceQuote": "Ainsi, les souverains intelligents et les généraux sages emploient comme espions les hommes les plus habiles et acquièrent invariablement de grands mérites. L’espion est une nécessité pour l’armée. C’est de lui que dépend le mouvement de l’armée.",
+   "sourceCitation": "L’Art de la guerre, chapitre XIII, L’emploi des espions (traduction anglaise de E. F. Calthrop, 1908 ; Project Gutenberg #44024)",
+   "deepDive": "La fin du chapitre XIII souligne le rôle de ceux qui recueillent des renseignements dans le contexte militaire antique. Ces rôles historiques ne constituent pas un modèle pour les organisations modernes. Le chapitre ne présente pas les règles actuelles de la collecte d’informations. Au quotidien, il est utile d’accorder à la recherche légale et pertinente une place définie dans les décisions importantes. Imagine une institution locale qui évalue l’opportunité d’étendre un programme.\n\nSi la responsabilité d’examiner les chiffres de participation et de consulter les usagers n’est pas définie, on risque de prendre une décision d’après des impressions incomplètes. Conviens de qui fera les recherches, des questions qui comptent et des informations autorisées qu’il pourra utiliser. Expose clairement les conclusions et leurs limites. Donne aux personnes concernées la possibilité de les vérifier elles-mêmes. Les chercheurs ne devraient pas se substituer à ceux qui sont responsables de prendre et d’expliquer la décision finale. Une bonne recherche fournit à ces décideurs des faits fiables qu’ils pourront examiner. Elle ne devrait pas servir à habiller un choix déjà fait.",
+   "bridgePrompt": "Comment la recherche peut-elle devenir un élément utile d’une décision importante ?",
+   "question": "Que peut apporter une place définie pour la recherche ?",
+   "options": [
+    "Un lien plus clair entre des éléments légitimes et des décisions éclairées",
+    "Une quantité supérieure d’informations indépendantes de la décision en question",
+    "Une organisation où les chercheurs tranchent eux-mêmes la décision finale"
+   ]
+  }
+ }
+}
