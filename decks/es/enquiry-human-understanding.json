@@ -3,7 +3,7 @@
  "book": "enquiry-human-understanding",
  "title": "Investigación sobre el entendimiento humano",
  "author": "David Hume",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "enquiry-human-understanding-001": {
    "headline": "La anatomía ayuda al pintor a representar el cuerpo",
@@ -96,7 +96,7 @@
    ]
   },
   "enquiry-human-understanding-007": {
-   "headline": "Las pruebas matemáticas y los hechos son distintos",
+   "headline": "Demostrar en matemáticas no es probar hechos",
    "insight": "Una relación matemática y una afirmación sobre lo que ocurre en la realidad necesitan distintas clases de pruebas. Una igualdad numérica no exige que encontremos objetos físicos dispuestos de esa manera. Una afirmación sobre el clima o sobre lo que existe no puede resolverse del mismo modo. Hume distingue las relaciones de ideas de las cuestiones de hecho.",
    "takeaway": "Revisa en una cuenta tanto las operaciones como los precios: que unas estén bien no significa que los otros también.",
    "sourceQuote": "Todos los objetos de la razón o la investigación humana pueden dividirse naturalmente en dos clases, a saber, relaciones de ideas y cuestiones de hecho. A la primera clase pertenecen las ciencias de la geometría, el álgebra y la aritmética; y, en suma, toda afirmación que es intuitiva o demostrativamente cierta. Que el cuadrado de la hipotenusa es igual al cuadrado de los dos lados es una proposición que expresa una relación entre estas figuras. Que tres veces cinco es igual a la mitad de treinta expresa una relación entre estos números. Las proposiciones de esta clase pueden descubrirse por la mera operación del pensamiento, sin depender de lo que exista en cualquier parte del universo.",
@@ -141,7 +141,7 @@
    ]
   },
   "enquiry-human-understanding-010": {
-   "headline": "¿Por qué esperar que el futuro imite al pasado?",
+   "headline": "¿Por qué esperar que el futuro se parezca al pasado?",
    "insight": "Parece natural esperar que mañana se parezca a ayer. Hume pregunta cómo podríamos demostrar esa expectativa solo con la experiencia. Apelar al pasado supone que el pasado sirve de guía para lo que vendrá, que es justo lo que está en discusión. No propone que la gente deje de confiar en la experiencia.",
    "takeaway": "Identifica un supuesto detrás de un plan basado en el éxito de un intento anterior.",
    "sourceQuote": "Hemos dicho que todos los argumentos sobre la existencia se fundan en la relación de causa y efecto; que nuestro conocimiento de esa relación se deriva enteramente de la experiencia; y que todas nuestras conclusiones experimentales proceden del supuesto de que el futuro será conforme al pasado. Por tanto, intentar probar este último supuesto con argumentos probables, o argumentos sobre la existencia, es evidentemente moverse en círculo y dar por sentado lo que constituye precisamente el punto en cuestión.",
@@ -157,12 +157,12 @@
   },
   "enquiry-human-understanding-011": {
    "headline": "Cosas parecidas pueden comportarse de forma distinta",
-   "insight": "Dos objetos pueden verse iguales y, sin embargo, diferir en los rasgos que producen un resultado particular. Hume pregunta por qué la experiencia con un objeto nos lleva a esperar un efecto similar de otro. Esa expectativa es un paso adicional del pensamiento. No se sigue solo del parecido visible.",
+   "insight": "Dos objetos pueden parecerse y, sin embargo, diferir en los rasgos que producen un resultado particular. Hume pregunta por qué la experiencia con un objeto nos lleva a esperar un efecto similar de otro. Esa expectativa es un paso adicional del pensamiento. No se sigue solo del parecido visible.",
    "takeaway": "Revisa la etiqueta de cuidado de una prenda nueva en vez de lavarla como otra de aspecto parecido.",
    "sourceQuote": "Todo el mundo admite que no se conoce ninguna conexión entre las cualidades sensibles y los poderes secretos; y, por consiguiente, que nada de lo que la mente sabe de la naturaleza de unas y otros la lleva a formar semejante conclusión sobre su conjunción constante y regular. En cuanto a la experiencia pasada, puede admitirse que da información directa y cierta solo de aquellos objetos precisos, y de aquel período preciso de tiempo, que cayeron bajo su conocimiento; pero por qué esta experiencia habría de extenderse a tiempos futuros y a otros objetos, que, por lo que sabemos, pueden ser semejantes solo en apariencia: esta es la cuestión principal en la que quiero insistir. El pan que comí antes me alimentó; es decir, un cuerpo de tales cualidades sensibles estaba, en aquel momento, dotado de tales poderes secretos; pero ¿se sigue de ahí que otro pan deba también alimentarme en otro momento, y que cualidades sensibles semejantes deban ir siempre acompañadas de poderes secretos semejantes? La consecuencia no parece en modo alguno necesaria. Al menos, debe reconocerse que aquí la mente extrae una consecuencia; que se da cierto paso; un proceso del pensamiento y una inferencia que necesitan ser explicados.",
    "sourceCitation": "Investigación sobre el entendimiento humano, Sección IV Dudas escépticas acerca de las operaciones del entendimiento / Parte II (1748; Standard Ebooks)",
    "deepDive": "La distinción de Hume entre cualidades sensibles y poderes ocultos forma parte de su investigación sobre el fundamento de la experiencia. Una persona se encuentra con un objeto particular en circunstancias particulares. Más tarde, unos rasgos superficiales conocidos la llevan a esperar un resultado conocido de un objeto distinto, aunque no sabe directamente si todas las cualidades relevantes de ambos coinciden. El problema filosófico no es que esa proyección tenga que ser errónea. Es que la información adquirida al principio es más limitada que la expectativa posterior.\n\nPiensa en dos aparatos electrónicos con carcasas casi idénticas. Su aspecto puede indicar que ambos caben en el mismo soporte, pero dice poco sobre sus circuitos internos. Esperar que los dos realicen igual de bien una tarea requiere más conocimientos o una analogía que se pueda defender. Hume plantea un problema parecido con su conocido ejemplo del pan, sin ofrecer consejos sobre nutrición. La cuestión de fondo es qué pruebas autorizan a alguien a trasladar a un ejemplo nuevo una asociación ya establecida entre propiedades. Una buena comparación separa la observación de un parecido de la conclusión sobre el comportamiento que ese parecido predice.",
-   "bridgePrompt": "¿En qué se comportan distinto a veces las cosas que se ven iguales?",
+   "bridgePrompt": "¿En qué se comportan distinto a veces las cosas que se parecen?",
    "question": "¿Qué paso adicional señala Hume tras observar un caso pasado?",
    "options": [
     "Reconocer que dos objetos similares tienen las mismas características visibles",
@@ -173,7 +173,7 @@
   "enquiry-human-understanding-012": {
    "headline": "Una observación frente a cien",
    "insight": "La experiencia repetida puede crear una expectativa más fuerte que una sola observación. Hume usa el ejemplo de los huevos, que se parecen muchísimo pero no tienen por qué saber igual. Muchas experiencias uniformes llevan a la gente a esperar con más confianza un resultado conocido. Él pregunta qué explica ese aumento de confianza, en lugar de darlo por sentado.",
-   "takeaway": "Anota el resultado de varios intentos normales antes de decidir que una nueva rutina funciona bien.",
+   "takeaway": "Anota el resultado de varios intentos normales antes de decidir que una nueva rutina funciona de manera confiable.",
    "sourceQuote": "Nada hay tan parecido como los huevos; sin embargo, nadie, a causa de esta aparente semejanza, espera el mismo gusto y sabor en todos ellos. Solo tras una larga serie de experimentos uniformes de cualquier clase alcanzamos una firme confianza y seguridad respecto de un suceso particular. Ahora bien, ¿dónde está ese proceso de razonamiento que de un solo caso extrae una conclusión tan distinta de la que infiere de cien casos que en nada difieren de aquel único? Planteo esta pregunta tanto para informarme como con la intención de suscitar dificultades.",
    "sourceCitation": "Investigación sobre el entendimiento humano, Sección IV Dudas escépticas acerca de las operaciones del entendimiento / Parte II (1748; Standard Ebooks)",
    "deepDive": "Hume compara las conclusiones que sacamos de la experiencia con lo que en otros lugares llama razonamiento demostrativo: la prueba por puro razonamiento, como en las matemáticas. Una relación establecida por una demostración matemática válida no se vuelve más válida porque se repita muchas veces una demostración idéntica. En cambio, quien observa un resultado una sola vez suele tener expectativas distintas de quien lo observa en muchas ocasiones. Hume usa parecidos familiares y pruebas repetidas para que esta diferencia sea inconfundible.\n\nLa cuestión es cómo se explica la inferencia; no se recomienda contar cualquier repetición sin distinguir. Un punto importante es que los casos de su ejemplo son comparables; repetir un error o registrar el mismo suceso en muchas copias no da un respaldo equivalente. Al investigar las fallas repetidas de un aparato, se podrían distinguir varios casos realmente separados de muchas descripciones de un solo incidente. Este ejemplo moderno destaca la estructura que Hume investiga sin convertir sus observaciones en una regla estadística formal. ¿Qué explica que el resultado esperado nos venga a la mente con más facilidad a medida que se acumulan experiencias comparables?",
@@ -188,7 +188,7 @@
   "enquiry-human-understanding-013": {
    "headline": "Nombrar un hábito no explica por qué existe",
    "insight": "Ponerle nombre a un hábito no es lo mismo que explicar su causa más profunda. Hume llama costumbre a la inclinación a repetir algo después de haberlo experimentado muchas veces. El término identifica un principio por el efecto que parece producir. Él deja claro que con eso no pretende haber hallado su causa última.",
-   "takeaway": "Fíjate cuando llamar hábito a algo deje sin responder la pregunta de por qué ocurre.",
+   "takeaway": "Fíjate en los casos en que llamar hábito a algo deja sin responder por qué ocurre.",
    "sourceQuote": "Porque siempre que la repetición de un acto u operación particular produce una propensión a renovar el mismo acto u operación, sin que nos impulse ningún razonamiento o proceso del entendimiento, decimos siempre que esta propensión es el efecto de la costumbre. Al emplear esa palabra, no pretendemos haber dado la razón última de tal propensión. Solo señalamos un principio de la naturaleza humana, universalmente reconocido y bien conocido por sus efectos. Quizá no podamos llevar más lejos nuestras investigaciones ni pretender dar la causa de esta causa, sino que debamos contentarnos con ella como el principio último que podemos asignar a todas nuestras conclusiones extraídas de la experiencia. Es satisfacción suficiente que podamos llegar hasta aquí, sin lamentarnos de la estrechez de nuestras facultades porque no nos lleven más lejos.",
    "sourceCitation": "Investigación sobre el entendimiento humano, Sección V Solución escéptica de estas dudas / Parte I (1748; Standard Ebooks)",
    "deepDive": "Lo que Hume dice sobre la costumbre incluye una salvedad que es fácil pasar por alto. El nombre describe una propensión reconocible que surge de la repetición y le asigna un papel en su teoría sobre las expectativas. Se niega expresamente a sugerir que, al nombrarla, explique también su origen último. La distinción importa porque una explicación puede aclarar legítimamente un nivel de una pregunta y dejar otro abierto. Imagina que descubres que los usuarios esperan una y otra vez que una interfaz responda como lo hacían las versiones anteriores.\n\nUna asociación conocida describe parte del fenómeno y puede explicar hacia dónde apunta su expectativa. Por sí sola, no ofrece una explicación completa de los procesos responsables del aprendizaje o de la memoria. Hume no cuenta con los recursos de la investigación actual sobre esos procesos, y su objetivo en esta sección es filosófico. Su modesta afirmación ilustra una disciplina al explicar: identificar lo que una explicación realmente establece y reconocer lo que queda sin explicar. La investigación puede llegar a un punto de descanso útil sin pretender que ha eliminado todas las preguntas más profundas.",
@@ -201,7 +201,7 @@
    ]
   },
   "enquiry-human-understanding-014": {
-   "headline": "¿Qué hace que creer sea más fuerte que imaginar?",
+   "headline": "¿Por qué creer se siente más fuerte que imaginar?",
    "insight": "Creer e imaginar pueden tener por objeto la misma idea, pero quien lo vive los siente distintos. Hume describe la creencia como una manera de concebir más firme e intensa que la simple invención. Su explicación es un intento filosófico de dar cuenta de ese sentimiento. No convierte la fuerza de una convicción en prueba de que la idea sea verdadera.",
    "takeaway": "Separa la fuerza con que crees una afirmación sorprendente de las pruebas que tienes a su favor.",
    "sourceQuote": "Abarquemos, pues, todo el alcance de esta doctrina y admitamos que el sentimiento de creencia no es sino una concepción más intensa y firme que la que acompaña a las meras ficciones de la imaginación, y que esta manera de concebir surge de una conjunción habitual del objeto con algo presente a la memoria o a los sentidos: creo que no será difícil, bajo estos supuestos, hallar otras operaciones de la mente análogas a ella, y remontar estos fenómenos a principios aún más generales.",
@@ -219,11 +219,11 @@
    "headline": "Un retrato despierta sentimientos por alguien ya conocido",
    "insight": "La pintura de un amigo puede despertar sentimientos porque quien la mira ya cree en la persona retratada. Hume dice que la fuerza emocional de la imagen depende de una convicción anterior a ella. La viveza de un cuadro no demuestra por sí sola que su modelo sea real ni que haya ocurrido todo lo que representa.",
    "takeaway": "Disfruta la foto de alguien que conoces y distingue el sentimiento que te provoca de lo que la imagen muestra en realidad.",
-   "sourceQuote": "Podemos observar que, en estos fenómenos, siempre se presupone la creencia en el objeto correlativo, sin la cual la relación no podría tener efecto alguno. La influencia del retrato supone que creemos que nuestro amigo existió alguna vez. La cercanía del hogar nunca puede excitar nuestras ideas del hogar, a menos que creamos que existe realmente.",
+   "sourceQuote": "Podemos observar que, en estos fenómenos, siempre se presupone la creencia en el objeto correlativo, sin la cual la relación no podría tener efecto alguno. La influencia del retrato supone que creemos que nuestro amigo existió alguna vez. La contigüidad con el hogar nunca puede despertar nuestras ideas del hogar, a menos que creamos que existe realmente.",
    "sourceCitation": "Investigación sobre el entendimiento humano, Sección V Solución escéptica de estas dudas / Parte II (1748; Standard Ebooks)",
    "deepDive": "En esta sección, Hume investiga cómo las relaciones entre ideas pueden dar más viveza a lo que concebimos. Un retrato puede hacer especialmente vivo el pensamiento de un amigo lejano. Pero esa experiencia se da sobre un fondo: la creencia en que el amigo existe. Sentir la viveza, sin más, no resuelve si esa creencia de fondo estaba bien fundada. La distinción es especialmente importante cuando una representación evocadora se toma como prueba de la situación que muestra.\n\nUna imagen conmemorativa realista puede producir una impresión de familiaridad aunque quien la mira no sepa nada más de la persona representada. La observación de Hume nos invita a preguntarnos si la fuerza adicional viene en parte de una convicción que ya teníamos. También distingue entre una señal que recupera o fortalece una idea ya existente y un encuentro con el objeto mismo. Las representaciones familiares pueden ser significativas e importantes sin servir como verificación independiente de todo lo que se afirma sobre ellas. La investigación trata de la relación entre asociación y creencia, no de juzgar si son legítimos los sentimientos de alguien hacia un objeto ausente.",
    "bridgePrompt": "¿Por qué la imagen de alguien que conoces puede sentirse más significativa?",
-   "question": "¿Por qué el retrato de un amigo ausente puede avivar el pensamiento de él?",
+   "question": "¿Por qué el retrato de un amigo ausente puede avivar lo que pensamos de él?",
    "options": [
     "Quien lo mira toma el retrato como la primera prueba de ese amigo",
     "Quien lo mira confunde el retrato pintado con un encuentro real",
@@ -231,7 +231,7 @@
    ]
   },
   "enquiry-human-understanding-016": {
-   "headline": "Cómo las marcas de un dado cambian expectativas",
+   "headline": "Cómo las marcas de un dado cambian las expectativas",
    "insight": "La probabilidad puede favorecer un resultado sin volverlo seguro. Hume imagina un dado con dos marcas repartidas en distinto número de caras. Si todas las caras tienen la misma posibilidad de quedar hacia arriba, es más probable que salga la marca que está en más caras. Él pregunta cómo el balance de posibilidades influye en las expectativas.",
    "takeaway": "Prueba con un dado de seis caras, asigna un resultado a cuatro y otro a dos, y fíjate en que ambos siguen siendo posibles.",
    "sourceQuote": "Ciertamente existe una probabilidad que surge de la superioridad de posibilidades de un lado; y a medida que esta superioridad aumenta y sobrepasa las posibilidades contrarias, la probabilidad recibe un aumento proporcional y engendra un grado aún mayor de creencia o asentimiento hacia el lado en que descubrimos la superioridad. Si un dado estuviera marcado con una figura o número de puntos en cuatro lados, y con otra figura o número de puntos en los dos lados restantes, sería más probable que saliera lo primero que lo segundo; aunque, si tuviera mil lados marcados de la misma manera y solo uno diferente, la probabilidad sería mucho mayor, y nuestra creencia o expectativa del suceso más firme y segura. Este proceso del pensamiento o razonamiento puede parecer trivial y obvio; pero a quienes lo consideren más de cerca quizá pueda ofrecerles materia para una curiosa especulación.",
@@ -261,7 +261,7 @@
    ]
   },
   "enquiry-human-understanding-018": {
-   "headline": "¿Discuten por las palabras o por las ideas?",
+   "headline": "¿Discutes por las palabras o por las ideas?",
    "insight": "Un desacuerdo puede durar si dos personas usan la misma palabra para ideas distintas. Al comenzar su análisis de la libertad y la necesidad, Hume plantea que una controversia obstinada puede tener justamente ese problema. Aclarar a qué se refieren las palabras puede revelar si el desacuerdo es tan profundo como parece al principio.",
    "takeaway": "Pregúntale a un amigo qué significa para él un término cotidiano en disputa antes de responder a su argumento.",
    "sourceQuote": "Pero si consideramos el asunto más de cerca, tenderemos a sacar una conclusión totalmente opuesta. De la sola circunstancia de que una controversia se haya mantenido viva durante largo tiempo y siga sin decidirse, podemos presumir que hay alguna ambigüedad en la expresión, y que los contendientes atribuyen ideas diferentes a los términos empleados en la controversia. Pues como se supone que las facultades de la mente son por naturaleza semejantes en todos los individuos —de otro modo nada podría ser más infructuoso que razonar o disputar juntos—, sería imposible, si los hombres atribuyeran las mismas ideas a sus términos, que pudieran sostener durante tanto tiempo opiniones distintas sobre un mismo asunto; en especial cuando comunican sus puntos de vista y cada parte se vuelve hacia todos lados en busca de argumentos que puedan darle la victoria sobre sus adversarios.",
@@ -270,9 +270,9 @@
    "bridgePrompt": "¿Qué desacuerdo podría deberse en parte al significado de las palabras?",
    "question": "¿Qué posibilidad plantea Hume cuando una controversia sigue sin resolverse?",
    "options": [
-    "Que la gente una las mismas ideas a palabras diferentes",
+    "Que la gente asocie las mismas ideas a palabras diferentes",
     "Que a la gente haya dejado de importarle el tema en sí",
-    "Que la gente una ideas diferentes a las mismas palabras"
+    "Que la gente asocie ideas diferentes a las mismas palabras"
    ]
   },
   "enquiry-human-understanding-019": {
@@ -306,7 +306,7 @@
    ]
   },
   "enquiry-human-understanding-021": {
-   "headline": "Fíjate en qué influye en un testimonio",
+   "headline": "Fíjate en lo que influye en un testimonio",
    "insight": "No todas las declaraciones de testigos pesan lo mismo. Hume analiza los relatos que se contradicen, el número y el carácter de los testigos, sus intereses y la forma en que cuentan lo ocurrido. Confiar en quien narra no resuelve una disputa sobre los hechos. Las circunstancias en que se dio un relato importan para su valor como prueba.",
    "takeaway": "Comprueba si dos informes que parecen independientes en realidad vienen de la misma persona.",
    "sourceQuote": "Esta contrariedad de las pruebas, en el caso presente, puede derivarse de varias causas distintas: de la oposición de testimonios contrarios; del carácter o número de los testigos; de su manera de presentar el testimonio; o de la unión de todas estas circunstancias. Abrigamos sospechas sobre cualquier cuestión de hecho cuando los testigos se contradicen entre sí; cuando son pocos, o de carácter dudoso; cuando tienen interés en lo que afirman; cuando prestan su testimonio con vacilación o, por el contrario, con aseveraciones demasiado vehementes. Hay muchos otros detalles de la misma clase que pueden disminuir o destruir la fuerza de cualquier argumento derivado del testimonio humano.",
@@ -322,7 +322,7 @@
   },
   "enquiry-human-understanding-022": {
    "headline": "Desconocido no significa imposible",
-   "insight": "Algo que está fuera de nuestra experiencia no tiene por qué contradecir lo que hemos vivido. Hume imagina a un gobernante que nunca ha visto la escarcha y al que le cuesta creer la primera descripción. Piensa que el gobernante puede pedir con razón testimonios sólidos. Que un fenómeno sea desconocido no demuestra por sí solo que sea imposible.",
+   "insight": "Algo que está fuera de nuestra experiencia no tiene por qué contradecir lo que hemos vivido. Hume imagina a un gobernante que nunca ha visto la helada y al que le cuesta creer la primera descripción. Piensa que el gobernante puede pedir con razón testimonios sólidos. Que un fenómeno sea desconocido no demuestra por sí solo que sea imposible.",
    "takeaway": "Busca informes confiables sobre un fenómeno natural que no conozcas antes de descartarlo como imposible.",
    "sourceQuote": "El príncipe indio que se negó a creer los primeros relatos sobre los efectos de la helada razonó correctamente; y, como es natural, se requería un testimonio muy fuerte para lograr su asentimiento a hechos que surgían de un estado de la naturaleza que él desconocía, y que guardaban tan poca analogía con los sucesos de los que había tenido experiencia constante y uniforme. Aunque no eran contrarios a su experiencia, no eran conformes a ella.",
    "sourceCitation": "Investigación sobre el entendimiento humano, Sección X De los milagros / Parte I (1748; Standard Ebooks)",
@@ -330,9 +330,9 @@
    "bridgePrompt": "¿Qué suceso poco común simplemente nunca te ha tocado vivir?",
    "question": "En el ejemplo de la helada, ¿cómo ve Hume el relato de algo desconocido?",
    "options": [
-    "Pueden ir más allá de la experiencia sin contradecirla directamente",
-    "Contradicen la experiencia porque quien observa nunca vio nada igual",
-    "Superan a la experiencia porque los sucesos nuevos pesan más"
+    "Puede ir más allá de la experiencia sin contradecirla directamente",
+    "Contradice la experiencia porque quien observa nunca vio nada igual",
+    "Confirma la experiencia porque describe una clase de suceso conocida"
    ]
   },
   "enquiry-human-understanding-023": {
@@ -369,7 +369,7 @@
    "headline": "Hume halla un punto medio para la duda",
    "insight": "La duda puede ayudarnos a revisar nuestros juicios sin impedirnos actuar. Hume defiende un escepticismo moderado, en el que la reflexión y el sentido común templan la duda excesiva. Ser conscientes de nuestros límites también puede frenar el exceso de confianza. Su recomendación se refiere al grado de seguridad con que investigamos y tomamos decisiones cotidianas.",
    "takeaway": "Escribe qué te haría cambiar de opinión sobre una afirmación incierta antes de decidir si vas a fiarte de ella.",
-   "sourceQuote": "Hay, en efecto, un escepticismo más mitigado o filosofía académica, que puede ser a la vez duradero y útil, y que puede ser en parte el resultado de este pirronismo, o escepticismo excesivo, cuando sus dudas indiscriminadas son corregidas en alguna medida por el sentido común y la reflexión. La mayor parte de la humanidad tiende naturalmente a ser categórica y dogmática en sus opiniones; y como ven los objetos por un solo lado y no tienen idea de ningún argumento que sirva de contrapeso, se lanzan precipitadamente a los principios hacia los que se inclinan, y no tienen ninguna indulgencia con quienes sostienen opiniones opuestas. Vacilar o sopesar confunde su entendimiento, frena su pasión y suspende su acción.",
+   "sourceQuote": "Hay, en efecto, un escepticismo más mitigado o filosofía académica, que puede ser a la vez duradero y útil, y que puede ser en parte el resultado de este pirronismo, o escepticismo excesivo, cuando sus dudas indiscriminadas son corregidas en alguna medida por el sentido común y la reflexión. La mayor parte de los hombres tienden naturalmente a ser categóricos y dogmáticos en sus opiniones; y como ven los objetos por un solo lado y no tienen idea de ningún argumento que sirva de contrapeso, se lanzan precipitadamente a los principios hacia los que se inclinan, y no tienen ninguna indulgencia con quienes sostienen opiniones opuestas. Vacilar o sopesar confunde su entendimiento, frena su pasión y suspende su acción.",
    "sourceCitation": "Investigación sobre el entendimiento humano, Sección XII De la filosofía académica o escéptica / Parte III (1748; Standard Ebooks)",
    "deepDive": "La duda puede extenderse tanto que quien la practica ya no ve fundamento para ninguna conclusión. La seguridad puede irse al extremo opuesto y hacer que los argumentos contrarios parezcan indignos de atención. El escepticismo mitigado de Hume encuentra algo valioso en reconocer que el entendimiento humano es imperfecto, sin tomar eso como razón para dejar de pensar. La experiencia práctica y la reflexión ayudan a transformar la sospecha indiscriminada en un hábito intelectual que sabe distinguir mejor.\n\nQuien da el peso debido a los límites de una investigación puede seguir confiando en las pruebas y, a la vez, estar abierto a una explicación mejor. Esta postura exige más esfuerzo que descartarlo todo o aceptar con confianza un solo punto de vista, porque cada juicio debe sopesarse según sus motivos particulares. También tiene consecuencias para la conversación: reconocer que otra persona puede ver una parte del asunto que se nos ha escapado hace que el desacuerdo sea más tolerable y quizá instructivo. El reto es mantener activa la cautela después de tomar una decisión. Una conclusión puede guiar la conducta por ahora sin quedar a salvo de un nuevo examen.",
    "bridgePrompt": "¿Cuánta confianza conviene tener cuando aún te faltan pruebas?",
