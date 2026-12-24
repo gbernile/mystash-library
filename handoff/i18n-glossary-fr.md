@@ -85,3 +85,8 @@ Use the established French forms consistently in titles, citations and body text
 | Hermocrates | Hermocrate |
 | Archidamus | Archidamos |
 | Nicias | Nicias |
+| Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals — William James | Causeries pédagogiques et causeries aux étudiants sur quelques idéaux de la vie — William James (full title translated descriptively) |
+| association by contiguity / similarity (James) | association par contiguïté / similitude |
+| apperception (James) | aperception |
+| field of consciousness / stream of consciousness (James) | champ de conscience / courant de la conscience |
+| Orphalese (Gibran) | Orphalèse |
