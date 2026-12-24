@@ -53,7 +53,8 @@ def check(book, catalog):
             return False
         if any(c in value for c in ("'", '"', '--')):
             err(where, 'straight apostrophe/quotation or double hyphen')
-        if value.count('«') != value.count('»'):
+        # Quotation excerpts can begin or end inside an extended speech.
+        if not where.endswith('.sourceQuote') and value.count('«') != value.count('»'):
             err(where, 'unbalanced guillemets')
         return True
 
