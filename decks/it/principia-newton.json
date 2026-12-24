@@ -7,8 +7,8 @@
  "cards": {
   "principia-newton-001": {
    "headline": "La velocità del suono dipende dal mezzo",
-   "insight": "Il suono viaggia a una velocità che dipende da ciò che attraversa. Newton la lega a due cose: con quanta forza il fluido reagisce quando viene compresso, e quanto è denso. Un fluido che reagisce con più forza trasmette un impulso più in fretta, uno più pesante lo trasmette più lentamente.",
-   "takeaway": "Mescola della polvere in una cioccolata calda, poi continua a picchiettare la tazza con il cucchiaino e senti il suono farsi più acuto.",
+   "insight": "Il suono viaggia a una velocità che dipende da ciò che attraversa. Newton la lega a due cose: con quanta forza il fluido reagisce quando viene compresso, e quanto è denso. Un fluido che, compresso, reagisce con più forza trasmette un impulso più in fretta, uno più denso lo trasmette più lentamente.",
+   "takeaway": "Sciogli il preparato per cioccolata in latte o acqua calda, poi continua a picchiettare la tazza con il cucchiaino e senti il suono farsi più acuto.",
    "sourceQuote": "Le velocità degli impulsi propagati in un fluido elastico sono in ragione composta della ragione sudduplicata della forza elastica direttamente, e della ragione sudduplicata della densità inversamente; supponendo che la forza elastica del fluido sia proporzionale alla sua condensazione.",
    "sourceCitation": "Principi matematici della filosofia naturale, Libro II, Sezione VIII, Proposizione XLVIII, Teorema XXXVIII (traduzione inglese di Andrew Motte, ristampa del 1846; Project Gutenberg #76404)",
    "deepDive": "Nel Libro II dei Principia, Newton tratta il suono come impulsi di pressione che si muovono in un fluido elastico come l’aria. Ogni porzione d’aria viene compressa, si riespande di scatto e comprime la porzione successiva. L’aria di per sé quasi non si sposta: a viaggiare è la compressione. Nel linguaggio del suo tempo, la velocità cresce con la radice quadrata della forza elastica e cala con la radice quadrata della densità.\n\nPoi usò la regola per calcolare la velocità del suono nell’aria. Il suo primo risultato fu di circa 979 piedi al secondo, molto meno di quanto si era misurato. Propose diverse ragioni per spiegare la differenza.\n\nLa vera ragione arrivò più tardi. L’aria compressa si scalda, e questo la fa reagire con più forza di quanto Newton avesse supposto; lo scienziato francese Pierre-Simon Laplace aggiunse questa correzione. Il rapporto di base tra forza elastica, densità e velocità si insegna ancora oggi, e spiega perché il suono si muove a velocità diverse nell’aria, nell’acqua e nell’acciaio.",
@@ -36,7 +36,7 @@
    ]
   },
   "principia-newton-003": {
-   "headline": "Stimare il moto senza la resistenza circostante",
+   "headline": "Calcolare il moto come se l’aria non ci fosse",
    "insight": "L’aria rallenta ogni pendolo reale, perciò nessuno può semplicemente guardarne uno oscillare nel vuoto. Newton trovò un modo per aggirare l’ostacolo. Si cronometrano le oscillazioni su archi ampi e su archi stretti, si guarda in che cosa differiscono, e la differenza permette di calcolare quale sarebbe il tempo senza alcuna resistenza.",
    "takeaway": "Appendi una chiave a un filo e cronometra dieci piccole oscillazioni, poi dieci più ampie, per scoprire se c’è differenza.",
    "sourceQuote": "Di qui, dai tempi delle oscillazioni in archi disuguali in un mezzo resistente, si possono conoscere i tempi delle oscillazioni in un mezzo non resistente della medesima gravità specifica.",
@@ -172,7 +172,7 @@
   },
   "principia-newton-012": {
    "headline": "La quantità di moto passa da un corpo all’altro",
-   "insight": "Quando dei corpi si spingono a vicenda, il moto totale resta lo stesso. Uno accelera esattamente tanto quanto un altro viene frenato, se si tiene conto della direzione. La regola di Newton vale per urti di ogni tipo, purché nulla interferisca dall’esterno, e permette di prevedere l’insieme senza seguire ogni dettaglio.",
+   "insight": "Quando dei corpi si spingono a vicenda, il moto totale resta lo stesso. La quantità di moto (massa per velocità) che un corpo guadagna, altri la perdono, se si tiene conto della direzione. La regola di Newton vale per urti di ogni tipo, purché nulla interferisca dall’esterno, e permette di prevedere il moto totale senza seguire ogni dettaglio.",
    "takeaway": "Guarda una biglia o una palla da biliardo colpirne un’altra e osserva quale rallenta mentre l’altra accelera.",
    "sourceQuote": "La quantità di moto, che si ricava prendendo la somma dei moti diretti verso le medesime parti, e la differenza di quelli diretti verso parti contrarie, non subisce alcun mutamento dall’azione dei corpi tra loro.",
    "sourceCitation": "Principi matematici della filosofia naturale, Libro I, Assiomi, o leggi del moto, Corollario III (traduzione inglese di Andrew Motte, ristampa del 1846; Project Gutenberg #76404)",
@@ -246,8 +246,8 @@
    ]
   },
   "principia-newton-017": {
-   "headline": "Il limite: avvicinarsi senza sosta",
-   "insight": "Due quantità possono avvicinarsi l’una all’altra con tale costanza che nessuna distanza che nomini è al sicuro. Scegli lo spessore di un capello, e si avvicinano ancora di più; scegli meno, e superano anche quello. Newton dice che tali quantità finiscono per essere uguali, perché ogni differenza residua sarebbe una distanza mai superabile.",
+   "headline": "Più vicine di ogni distanza: allora uguali",
+   "insight": "Due quantità possono continuare ad avvicinarsi finché la differenza tra loro diventa più piccola di qualsiasi differenza che tu possa nominare. Scegli lo spessore di un capello, e si avvicinano ancora di più; scegli qualcosa di più piccolo, e si avvicinano anche più di così. Newton dice che tali quantità finiscono per essere uguali, perché ogni differenza residua sarebbe una distanza mai superabile.",
    "takeaway": "Piega a metà una striscia di carta più e più volte, e guarda la parte visibile ridursi verso il nulla.",
    "sourceQuote": "Le quantità, e le ragioni delle quantità, che in un qualunque tempo finito convergono continuamente all’uguaglianza, e prima della fine di quel tempo si avvicinano l’una all’altra più di qualsiasi differenza data, diventano in ultimo uguali.",
    "sourceCitation": "Principi matematici della filosofia naturale, Libro I, Sezione I, Lemma I (traduzione inglese di Andrew Motte, ristampa del 1846; Project Gutenberg #76404)",
@@ -291,7 +291,7 @@
    ]
   },
   "principia-newton-020": {
-   "headline": "Un vortice ipotetico deve rispettare le orbite",
+   "headline": "La teoria dei vortici deve rispettare le orbite",
    "insight": "Una bella storia su come funziona qualcosa deve comunque fare i conti con i numeri. Molti credevano che i pianeti fossero trascinati in giro da grandi vortici di materia invisibile. Newton dice che, se è così, i vortici devono girare proprio alle velocità che i pianeti hanno davvero, e usa questa prova contro l’idea.",
    "takeaway": "Prendi la tua ipotesi sul perché il latte finisce in anticipo e confrontala con quello che succede ogni giorno.",
    "sourceQuote": "Perciò, se quei pianeti sono trasportati in giro in vortici che ruotano intorno a Giove e al sole, i vortici devono ruotare secondo quella legge.",
