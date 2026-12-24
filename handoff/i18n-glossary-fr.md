@@ -128,3 +128,7 @@ Use the established French forms consistently in titles, citations and body text
 | Self-Help — Samuel Smiles | Self-Help — Samuel Smiles (multiple French editorial titles) |
 | practical wisdom / moral choice (Aristotle) | sagesse pratique / choix moral |
 | unity of sentiment (Aristotle) | concorde |
+| Plutarch’s Lives — Plutarch | Vies parallèles — Plutarque |
+| Lycurgus / Aristides / Phocion | Lycurgue / Aristide / Phocion |
+| Cato the Elder / Satyrus | Caton l’Ancien / Satyros |
+| jugerum (Roman measure) | jugère |
