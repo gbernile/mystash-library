@@ -3,13 +3,13 @@
  "book": "space-time-gravitation",
  "title": "Espacio, tiempo y gravitación",
  "author": "Arthur Stanley Eddington",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "space-time-gravitation-001": {
    "headline": "La carrera de la luz terminó empatada",
    "insight": "Michelson y Morley pusieron a prueba si la luz que viaja en distintas direcciones tarda tiempos diferentes en completar sus recorridos. Al girar el aparato, las dos rutas se intercambiaban, pero la diferencia esperada siguió sin aparecer.",
-   "takeaway": "Gira la regla al revisar un dibujo cualquiera para ver si su orientación cambia lo que lees.",
-   "sourceQuote": "Para comprobarlo, se giró todo el aparato un ángulo recto, de modo que lo que había sido el recorrido de ida y vuelta vertical pasó a ser el recorrido transversal, y viceversa. Nuestros dos competidores intercambiaron recorridos, pero aun así el resultado fue un empate.",
+   "takeaway": "Gira una regla al revisar un dibujo cualquiera para ver si su orientación cambia lo que lees.",
+   "sourceQuote": "Para comprobarlo, se giró todo el aparato un ángulo recto, de modo que lo que había sido el recorrido río arriba y río abajo pasó a ser el recorrido transversal, y viceversa. Nuestros dos competidores intercambiaron recorridos, pero aun así el resultado fue un empate.",
    "sourceCitation": "Espacio, tiempo y gravitación, Capítulo I: La contracción de FitzGerald, p. 16 (Cambridge University Press, 1920; Project Gutenberg #29782, página 28 del PDF)",
    "deepDive": "Los físicos Albert Michelson y Edward Morley investigaron una consecuencia que cabía esperar de la hipótesis de que la luz viajaba a través de un medio inmóvil llamado éter. El movimiento del laboratorio respecto a ese supuesto medio podía afectar de manera distinta a dos recorridos de la luz perpendiculares entre sí. Si era así, el aparato debía revelar la diferencia.\n\nEddington presenta el resultado nulo comparándolo con dos competidores que llegan juntos a la meta. El giro fue una parte importante de la investigación porque intercambiaba cuál de los caminos físicos correspondía a cada orientación. No era fácil descartar el resultado suponiendo que una de las direcciones originales había salido favorecida por casualidad.\n\nEl resultado nulo no demostró por sí solo todos los rasgos de la teoría posterior de Einstein, pero fue un aporte importante al estudio del movimiento y de la propagación de la luz. En este ejemplo, cambiar a propósito la dirección del aparato hizo más fácil poner a prueba con un experimento una expectativa matemática.",
    "bridgePrompt": "¿Por qué intercambiar dos direcciones sirve para probar una diferencia que se había previsto?",
@@ -36,8 +36,8 @@
    ]
   },
   "space-time-gravitation-003": {
-   "headline": "Por qué dos observadores discrepan sobre los relojes",
-   "insight": "En la relatividad especial, dos observadores que se mueven de manera uniforme uno respecto del otro miden con normalidad la duración en su propio reloj y atribuyen una duración mayor al mismo proceso del otro. Eddington ilustra la simetría entre las dos mediciones.",
+   "headline": "Por qué observadores en movimiento discrepan sobre los relojes",
+   "insight": "En la relatividad especial, dos observadores que se mueven de manera uniforme uno respecto del otro miden con normalidad la duración en su propio reloj y atribuyen una duración mayor al proceso correspondiente del otro. Eddington ilustra la simetría entre las dos mediciones.",
    "takeaway": "Anota con qué reloj tomaste tus horas de salida y de llegada al llevar un diario de viaje.",
    "sourceQuote": "Él juzga, por lo tanto, que nuestro cigarro duró 60 minutos, o sea, el doble que el suyo. Su cigarro duró 30 minutos según su reloj (porque el mismo retraso afecta tanto al reloj como al cigarro); y eso fue, en nuestra opinión, el doble que el nuestro, porque su reloj marchaba a media velocidad.",
    "sourceCitation": "Espacio, tiempo y gravitación, Capítulo I: La contracción de FitzGerald, p. 22 (Cambridge University Press, 1920; Project Gutenberg #29782, página 34 del PDF)",
@@ -69,7 +69,7 @@
    "headline": "Un suceso indica dónde y también cuándo",
    "insight": "Un suceso en el espacio-tiempo incluye un lugar determinado y un instante determinado. Eddington también usa la palabra suceso para el hecho físico que identifica ese lugar y ese momento, como una luz que se enciende.",
    "takeaway": "Escribe el lugar y la hora junto a una anotación de tu diario.",
-   "sourceQuote": "Un punto de este espacio-tiempo, es decir, un instante dado en un lugar dado, se llama un “suceso”. Un suceso, en su significado habitual, sería el hecho físico que ocurre en un lugar y un momento determinados y los identifica. Sin embargo, usaremos la palabra en ambos sentidos, porque es casi imposible pensar en un punto del espacio-tiempo sin imaginar algún hecho que lo identifique.",
+   "sourceQuote": "Un punto de este espacio-tiempo, es decir, un instante dado en un lugar dado, se llama “suceso”. Un suceso, en su significado habitual, sería el hecho físico que ocurre en un lugar y un momento determinados y los identifica. Sin embargo, usaremos la palabra en ambos sentidos, porque es casi imposible pensar en un punto del espacio-tiempo sin imaginar algún hecho que lo identifique.",
    "sourceCitation": "Espacio, tiempo y gravitación, Capítulo III: El mundo de cuatro dimensiones, p. 41 (Cambridge University Press, 1920; Project Gutenberg #29782, página 53 del PDF)",
    "deepDive": "Dos luces que se encienden en la misma habitación en momentos distintos pueden estar muy cerca en el espacio y, aun así, ser sucesos diferentes. Del mismo modo, unas luces que se encienden en lugares distintos al mismo tiempo, según un sistema de relojes determinado, son sucesos diferentes en otro sentido. En la física relativista, las coordenadas de lugar y de tiempo identifican juntas un suceso dentro de una descripción en coordenadas.\n\nLa historia de un objeto físico puede representarse entonces como una serie de sucesos, y no como una forma espacial considerada sin referencia al tiempo. Eddington señala que la gente suele pensar en estos puntos a través de los hechos físicos que los identifican, como la emisión de un pulso de luz o un reloj que marca cierta hora.\n\nLos valores numéricos concretos de las coordenadas de un suceso dependen del sistema de coordenadas elegido. Pero no hay que confundir el suceso con esos números: otro observador puede asignar coordenadas distintas al mismo hecho. Esta distinción de conceptos es central en la manera geométrica en que la relatividad describe el mundo.",
    "bridgePrompt": "¿Por qué necesitamos el lugar y el momento para identificar un suceso?",
@@ -111,7 +111,7 @@
    ]
   },
   "space-time-gravitation-008": {
-   "headline": "No todos coinciden en qué ocurre a la vez",
+   "headline": "Observadores en movimiento pueden discrepar sobre la simultaneidad",
    "insight": "La relatividad especial no ofrece, para sucesos en lugares distintos, un único momento presente que valga para todos los observadores. Eddington muestra que distintos sistemas de relojes sincronizados asocian un mismo suceso cercano con sucesos lejanos diferentes.",
    "takeaway": "Fíjate en la zona horaria al comparar las horas de dos citas en lugares lejanos.",
    "sourceQuote": "Aunque hay un pasado y un futuro absolutos, entre ellos se extiende una amplia zona neutral; y la simultaneidad de sucesos en lugares distintos no tiene un significado absoluto. Para el observador que hemos elegido, todos los sucesos a lo largo de OX son simultáneos entre sí; para otro observador, la línea de sucesos simultáneos con O tendría una dirección diferente. La negación de la simultaneidad absoluta es un complemento natural de la negación del movimiento absoluto.",
@@ -261,7 +261,7 @@
    ]
   },
   "space-time-gravitation-018": {
-   "headline": "Dos sitios para un eclipse, menos riesgo",
+   "headline": "Dos sitios para el eclipse, menos riesgo de mal tiempo",
    "insight": "El mal tiempo puede hacer imposible en un lugar una observación astronómica poco común. Eddington explica que durante el eclipse de 1919 se enviaron dos expediciones a lugares distintos para que un contratiempo local no arruinara toda la oportunidad.",
    "takeaway": "Planea una alternativa cercana y bajo techo para una salida al aire libre que el mal tiempo pueda afectar.",
    "sourceQuote": "Se enviaron dos expediciones a distintos lugares de la línea de totalidad para reducir al mínimo el riesgo de fracaso por el mal tiempo.",
@@ -276,12 +276,12 @@
    ]
   },
   "space-time-gravitation-019": {
-   "headline": "Los cometas ayudaron a explicar la luz desviada",
+   "headline": "Cometas para comprobar por qué se desvía la luz",
    "insight": "Eddington analiza si una atmósfera densa alrededor del Sol podría desviar la luz de las estrellas por refracción. Usa el comportamiento de los cometas que atraviesan esa región para comprobar otro efecto que un medio tan denso produciría.",
    "takeaway": "Cuando algo se comporte de forma inesperada en casa, busca otra señal que tu explicación también debería justificar.",
    "sourceQuote": "Se sabe de varios cometas que se han acercado al Sol dentro de los límites de distancia aquí considerados. Si hubieran tenido que atravesar una atmósfera con la densidad necesaria para explicar el desplazamiento, habrían sufrido una resistencia enorme. El Dr. Crommelin ha demostrado que el estudio de estos cometas fija un límite superior a la densidad de la corona, que hace del todo insignificante el efecto de refracción.",
    "sourceCitation": "Espacio, tiempo y gravitación, Capítulo VII: Pesar la luz, p. 111 (Cambridge University Press, 1920; Project Gutenberg #29782, página 123 del PDF)",
-   "deepDive": "La desviación de la luz, por sí sola, puede dejar abierta la pregunta de qué mecanismo produjo el cambio de dirección observado. La refracción en un medio material es conocida porque se observa cuando la luz pasa por lentes o por capas de distinta densidad. Eddington comenta la idea de que un medio alrededor del Sol podría explicar los desplazamientos aparentes de las estrellas registrados durante el eclipse.\n\nSi ese medio tuviera la densidad necesaria para producir la desviación requerida, los cometas que lo atraviesan también habrían encontrado una resistencia considerable. Eddington informa que el comportamiento de esos cometas fijaba a la densidad unos límites incompatibles con la explicación por refracción. Es un ejemplo histórico de cómo distinguir entre los mecanismos propuestos examinando sus consecuencias en otro terreno.\n\nSu fuerza depende de las propiedades que se suponen en el medio propuesto y de la exactitud de las comparaciones. Una explicación verosímil de un efecto medido resulta menos satisfactoria cuando además tendría que producir otro efecto que otras observaciones limitan. Varias clases de pruebas pueden afinar un examen más allá de la medición original.",
+   "deepDive": "La desviación de la luz, por sí sola, puede dejar abierta la pregunta de qué mecanismo produjo el cambio de dirección observado. La refracción en un medio material es conocida porque se observa cuando la luz pasa por lentes o por capas de distinta densidad. Eddington comenta la idea de que un medio alrededor del Sol podría explicar los desplazamientos aparentes de las estrellas registrados durante el eclipse.\n\nSi ese medio tuviera la densidad necesaria para producir la desviación requerida, los cometas que lo atravesaran también habrían encontrado una resistencia considerable. Eddington informa que el comportamiento de esos cometas fijaba a la densidad unos límites incompatibles con la explicación por refracción. Es un ejemplo histórico de cómo distinguir entre los mecanismos propuestos examinando sus consecuencias en otro terreno.\n\nSu fuerza depende de las propiedades que se suponen en el medio propuesto y de la exactitud de las comparaciones. Una explicación verosímil de un efecto medido resulta menos satisfactoria cuando además tendría que producir otro efecto que otras observaciones limitan. Varias clases de pruebas pueden afinar un examen más allá de la medición original.",
    "bridgePrompt": "¿Cómo se prueba una explicación buscando otro efecto que ella predice?",
    "question": "¿Qué observación independiente usó Eddington para probar la explicación por refracción?",
    "options": [
@@ -332,7 +332,7 @@
    "options": [
     "Las vibraciones regulares propias de un átomo",
     "Las etiquetas cambiantes de una malla de referencia",
-    "El paso del tiempo que calcula sentir un observador"
+    "El paso del tiempo que un observador cree sentir"
    ]
   },
   "space-time-gravitation-023": {
@@ -351,7 +351,7 @@
    ]
   },
   "space-time-gravitation-024": {
-   "headline": "La luz desviada quizá no mueva la estrella",
+   "headline": "La luz desviada no siempre desplaza visiblemente la estrella",
    "insight": "El ángulo en que se dobla un rayo de luz y el desplazamiento que se observa en la posición de una estrella no tienen por qué ser iguales. Eddington explica que el efecto aparente cambia según cómo estén dispuestos la fuente, la masa que se interpone y el observador.",
    "takeaway": "Mira un lápiz metido en parte en agua desde dos ángulos normales y compara su posición aparente.",
    "sourceQuote": "Solo en estas condiciones el desplazamiento aparente del objeto es igual a la desviación que sufre su luz. Es fácil ver que, cuando esta proporción se invierte, como en el caso de la estrella doble, el desplazamiento aparente es una fracción extremadamente pequeña de la desviación de la luz. Sería del todo imperceptible para la observación.",
@@ -375,7 +375,7 @@
    "bridgePrompt": "¿Cómo ayuda tratar juntas la energía y la cantidad de movimiento a entender su relación?",
    "question": "¿Cuántas ecuaciones de conservación identifica Eddington en total?",
    "options": [
-    "Cuatro: una para la energía y tres para el movimiento en cada dirección",
+    "Cuatro: una para la energía y tres para la cantidad de movimiento",
     "Tres: una para la cantidad de movimiento en cada dirección del espacio",
     "Dos: una para la energía y otra para todo el movimiento en el espacio"
    ]

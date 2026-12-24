@@ -3,7 +3,7 @@
  "book": "self-reliance",
  "title": "La confianza en uno mismo",
  "author": "Ralph Waldo Emerson",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "self-reliance-001": {
    "headline": "Imitar puede esconder lo que te hace único",
@@ -26,7 +26,7 @@
    "takeaway": "Reconoce abiertamente cuando nuevas pruebas te hagan cambiar una vieja creencia.",
    "sourceQuote": "Una coherencia necia es el duende de las mentes pequeñas, adorado por pequeños estadistas, filósofos y teólogos. Con la coherencia, un alma grande sencillamente no tiene nada que hacer.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo que comienza “A foolish consistency” (1841; Project Gutenberg #2944)",
-   "deepDive": "En La confianza en uno mismo, publicado por primera vez en 1841, Emerson critica la presión por mantener en público una identidad coherente incluso cuando el pensamiento de una persona ha cambiado. Sus palabras, atrevidas a propósito, encajan con la defensa del pensamiento independiente que hace el ensayo. El adjetivo importa: critica la coherencia que pone las apariencias por encima del juicio honesto, no afirma que todo compromiso firme sea un defecto. Las normas constantes, las promesas confiables y los métodos cuidadosos permiten a las personas cooperar y evaluar afirmaciones. Estas formas de coherencia pueden hacer más creíble un cambio de opinión. Los demás pueden ver que se usaron los mismos criterios en circunstancias distintas.\n\nLa ciencia ofrece una comparación útil cuando las pruebas llevan a los investigadores a reconsiderar una hipótesis: revisar una conclusión no es lo mismo que cambiar las reglas a mitad del juego. Del mismo modo, un cambio de postura en el trabajo o en la vida pública merece una explicación. El reto de Emerson es distinguir entre pensar con honestidad y tratar de tener siempre la apariencia de estar en lo correcto. Estar abierto a corregirse puede convivir con un compromiso firme con la exactitud, la justicia y la responsabilidad, sin desplazarlo.",
+   "deepDive": "En La confianza en uno mismo, publicado por primera vez en 1841, Emerson critica la presión por mantener en público una identidad coherente incluso cuando el pensamiento de una persona ha cambiado. Sus palabras, atrevidas a propósito, encajan con la defensa del pensamiento independiente que hace el ensayo. El adjetivo importa: critica la coherencia que pone las apariencias por encima del juicio honesto, no afirma que todo compromiso firme sea un defecto. Los criterios constantes, las promesas confiables y los métodos cuidadosos permiten a las personas cooperar y evaluar afirmaciones. Estas formas de coherencia pueden hacer más creíble un cambio de opinión. Los demás pueden ver que se usaron los mismos criterios en circunstancias distintas.\n\nLa ciencia ofrece una comparación útil cuando las pruebas llevan a los investigadores a reconsiderar una hipótesis: revisar una conclusión no es lo mismo que cambiar las reglas a mitad del juego. Del mismo modo, un cambio de postura en el trabajo o en la vida pública merece una explicación. El reto de Emerson es distinguir entre pensar con honestidad y querer aparentar que siempre tienes la razón. Estar abierto a corregirse puede convivir con un compromiso firme con la exactitud, la justicia y la responsabilidad, sin desplazarlo.",
    "bridgePrompt": "¿Cómo puedo cambiar de opinión sin parecer poco confiable?",
    "question": "¿Por qué critica Emerson la “coherencia necia”?",
    "options": [
@@ -37,17 +37,17 @@
   },
   "self-reliance-003": {
    "headline": "Escucha el pensamiento que nace en ti",
-   "insight": "A veces descartamos una idea solo porque salió de nosotros, y luego la admiramos cuando la expresa un escritor famoso. Emerson pide a sus lectores que escuchen con justicia sus primeras impresiones. Trata tus observaciones como ideas que vale la pena poner a prueba, no como algo inferior de entrada.",
+   "insight": "A veces descartamos una idea solo porque salió de nosotros, y luego la admiramos cuando la expresa un escritor famoso. Emerson pide a sus lectores que den una oportunidad justa a sus primeras impresiones. Trata tus observaciones como ideas que vale la pena poner a prueba, no como algo inferior de entrada.",
    "takeaway": "Anota una idea incipiente antes de consultar las interpretaciones de otros.",
    "sourceQuote": "El hombre debería aprender a descubrir y observar ese destello de luz que cruza su mente desde dentro, más que el brillo del firmamento de bardos y sabios. Sin embargo, desecha sin más su pensamiento porque es suyo.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo en prosa 1 (sin contar los epígrafes) (1841; Project Gutenberg #2944)",
    "deepDive": "Emerson abre el ensayo con la experiencia de leer un poema original. El poema importa por algo más que sus palabras: le recuerda al lector que sus propios pensamientos también importan. El destello de luz representa un pensamiento que llega antes de que lo comparemos con las ideas de un escritor famoso. Lo que critica es la forma injusta y desigual en que tratamos las ideas: pueden parecer más valiosas solo porque alguien prestigioso las ha expresado. Un investigador independiente podría escribir primero una explicación provisional de algo que observó, y después leer lo publicado y comparar tanto las coincidencias como las diferencias.\n\nAsí queda constancia de lo que el investigador realmente notó, y se evita que las lecturas posteriores reemplacen por completo la pregunta original. Eso no significa que las impresiones personales cuenten más que las pruebas examinadas con cuidado. El conocimiento externo puede revelar errores que alguien que piensa aislado no detecta. Emerson nos invita a tomar nuestros pensamientos lo bastante en serio como para compartirlos y ponerlos a prueba con otros. No necesitamos esperar permiso para pensar.",
-   "bridgePrompt": "¿Cómo puedo tomar en serio mis propias observaciones?",
+   "bridgePrompt": "¿Cómo puedo darles una oportunidad justa a mis propias observaciones?",
    "question": "¿Qué representa el destello de luz?",
    "options": [
     "Un pensamiento guía tomado de maestros de confianza",
     "Una impresión cuya verdad se conoce de inmediato",
-    "Una idea que surge y merece atención y prueba"
+    "Una idea naciente que conviene notar y probar"
    ]
   },
   "self-reliance-004": {
@@ -82,13 +82,13 @@
   },
   "self-reliance-006": {
    "headline": "Fíjate en el precio de la conformidad",
-   "insight": "Pertenecer a un grupo puede costar independencia. Emerson compara la sociedad con una sociedad por acciones en la que la gente cambia parte de su libertad por seguridad compartida. Cooperar puede traer beneficios reales, pero un grupo que espera que todos repitan sus opiniones deja poco espacio para cuestionarlas.",
-   "takeaway": "Pregunta por qué existe una regla que no entiendes en un grupo al que perteneces.",
+   "insight": "Pertenecer a un grupo puede costar independencia. Emerson compara la sociedad con una compañía por acciones en la que la gente cambia parte de su libertad por seguridad compartida. Cooperar puede traer beneficios reales, pero un grupo que espera que todos repitan sus opiniones deja poco espacio para cuestionarlas.",
+   "takeaway": "Pregunta por qué existe una regla nueva para ti en un grupo al que perteneces.",
    "sourceQuote": "La sociedad es una compañía por acciones en la que los miembros acuerdan, para asegurar mejor el pan de cada accionista, entregar la libertad y la cultura de quien lo come. La virtud más solicitada es la conformidad. La confianza en uno mismo es lo que ella aborrece.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo en prosa 6 (sin contar los epígrafes) (1841; Project Gutenberg #2944)",
-   "deepDive": "La sociedad por acciones era una forma conocida de llevar un negocio compartido en el siglo de Emerson. Su metáfora une las ventajas prácticas de pertenecer y sentirse seguro con el riesgo de renunciar al juicio propio. A quienes dependen de una institución puede costarles cuestionar sus costumbres. Sin embargo, a la institución le podría servir escuchar esas opiniones. En una cooperativa, por ejemplo, los miembros pueden valorar los procedimientos previsibles porque coordinarse es esencial.\n\nEl problema surge cuando nadie puede cuestionar una regla solo porque existe desde hace mucho. Algunas reglas protegen a los miembros, sostienen compromisos o ayudan a organizar el trabajo común. Otras son simples hábitos que vale la pena cuestionar. La crítica tajante de Emerson no describe a todos los grupos. De hecho, muchos ayudan a las personas a pensar y actuar con independencia. Los lectores pueden usar su comparación para preguntarse qué ofrece un grupo, qué exige razonablemente y si participar en él todavía deja espacio para disentir con fundamento. Pertenecer y pensar por cuenta propia no tienen por qué excluirse.",
+   "deepDive": "La compañía por acciones era una forma conocida de llevar un negocio compartido en el siglo de Emerson. Su metáfora une las ventajas prácticas de pertenecer y sentirse seguro con el riesgo de renunciar al juicio propio. A quienes dependen de una institución puede costarles cuestionar sus costumbres. Sin embargo, a la institución le podría servir escuchar esas opiniones. En una cooperativa, por ejemplo, los miembros pueden valorar los procedimientos previsibles porque coordinarse es esencial.\n\nEl problema surge cuando nadie puede cuestionar una regla solo porque existe desde hace mucho. Algunas reglas protegen a los miembros, sostienen compromisos o ayudan a organizar el trabajo común. Otras son simples hábitos que vale la pena cuestionar. La crítica tajante de Emerson no describe a todos los grupos. De hecho, muchos ayudan a las personas a pensar y actuar con independencia. Los lectores pueden usar su comparación para preguntarse qué ofrece un grupo, qué exige razonablemente y si participar en él todavía deja espacio para disentir con fundamento. Pertenecer y pensar por cuenta propia no tienen por qué excluirse.",
    "bridgePrompt": "¿Cómo puede un grupo dar espacio al desacuerdo?",
-   "question": "¿Qué intercambio describe la comparación de Emerson con la sociedad por acciones?",
+   "question": "¿Qué intercambio describe la comparación de Emerson con la compañía por acciones?",
    "options": [
     "Compartir recursos para que cada miembro juzgue por su cuenta",
     "Aceptar deberes comunes para reforzar la autoridad personal",
@@ -99,7 +99,7 @@
    "headline": "Mira más allá de la etiqueta de virtud",
    "insight": "Una etiqueta respetada no basta para saber si una acción es responsable. Emerson reta a mirar más allá del lenguaje moral que recibe aprobación automática. Su argumento nos pide juzgar lo que la gente hace en realidad, por qué lo hace y cómo afecta a los demás.",
    "takeaway": "Pregunta qué ha logrado realmente una organización benéfica o un grupo antes de respaldar lo que dice.",
-   "sourceQuote": "Quien quiera recoger palmas inmortales no debe dejarse detener por el nombre del bien, sino que debe explorar si de verdad es el bien. Al final, nada es sagrado salvo la integridad de tu propia mente.",
+   "sourceQuote": "Quien quiera recoger palmas inmortales no debe dejarse detener por el nombre de la bondad, sino que debe explorar si es bondad. Al final, nada es sagrado salvo la integridad de tu propia mente.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo en prosa 7 (sin contar los epígrafes) (1841; Project Gutenberg #2944)",
    "deepDive": "El ensayo contrapone una y otra vez el juicio moral propio a las ideas heredadas sobre el bien. En este pasaje, Emerson reta al lector a mirar más allá de una etiqueta que una comunidad establecida ya ha aprobado. No expone un sistema detallado de deberes morales. Pide a las personas que hagan sus propios juicios morales en vez de fiarse de una etiqueta impresionante. Piensa en una organización que presenta un nuevo programa como socialmente responsable. Puede que la descripción sea sincera, pero por sí sola no muestra si el programa ayuda a quienes debe servir.\n\nPreguntar por el diseño, el consentimiento de los participantes, los recursos y los resultados medibles puede revelar si el nombre corresponde a lo que se hace. Ese examen debe incluir escuchar a las personas afectadas, en vez de suponer que sabemos qué les conviene. La independencia moral da más frutos cuando va unida a la rendición de cuentas y a las pruebas. El reto de Emerson no es simplemente desconfiar de las palabras respetables. Es preguntar si las acciones de las personas merecen su buena reputación.",
    "bridgePrompt": "¿Cómo saber si una etiqueta respetada coincide con lo que alguien hace?",
@@ -121,7 +121,7 @@
    "question": "¿Qué contraste es central en este pasaje?",
    "options": [
     "El bien en privado frente al servicio público en todos los casos",
-    "La conducta sincera y constante frente a los gestos vistosos ocasionales",
+    "La constancia sincera frente a los gestos vistosos ocasionales",
     "Los logros modestos frente a las empresas ambiciosas"
    ]
   },
@@ -129,9 +129,9 @@
    "headline": "Conserva tu propio juicio entre la multitud",
    "insight": "Puede ser fácil estar de acuerdo con uno mismo a solas y fácil adoptar la opinión dominante en medio de la gente. Emerson aprecia una capacidad más difícil: seguir siendo cortés y pensar con independencia mientras se participa en la vida social. Ese ideal permite relacionarse con otros sin que el acuerdo social sea la única medida de la verdad.",
    "takeaway": "Expresa tu opinión con respeto en una conversación de grupo aunque difiera de la mayoría.",
-   "sourceQuote": "Es lo más difícil, porque siempre encontrarás a quienes creen saber mejor que tú cuál es tu deber. En el mundo es fácil vivir según la opinión del mundo; en la soledad es fácil vivir según la nuestra; pero el gran hombre es el que en medio de la multitud conserva con perfecta dulzura la independencia de la soledad.",
+   "sourceQuote": "Es tanto más difícil porque siempre encontrarás a quienes creen saber mejor que tú cuál es tu deber. En el mundo es fácil vivir según la opinión del mundo; en la soledad es fácil vivir según la nuestra; pero el gran hombre es el que en medio de la multitud conserva con perfecta dulzura la independencia de la soledad.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo en prosa 9 (sin contar los epígrafes) (1841; Project Gutenberg #2944)",
-   "deepDive": "Este pasaje une la independencia con la amabilidad. Emerson describe a una persona capaz de mantener su opinión meditada sin evitar a los demás ni tratar el desacuerdo como hostilidad. En un comité que decide cómo gastar tiempo y dinero, alguien podría preguntar si el plan favorito de verdad cumple su propósito. La pregunta puede ser precisa y a la vez colaborativa: ¿qué se está dando por hecho, qué alternativas se estudiaron y qué justificaría decidir otra cosa? Eso es más útil que atacar la propuesta solo para demostrar independencia.\n\nEste equilibrio también exige escuchar con atención cuando otra persona tiene información importante o cuando el argumento propio es débil. Emerson escribía contra las presiones para conformarse, no ofrecía un modelo moderno para toda decisión colectiva. Las decisiones conjuntas a veces exigen ceder y cumplir los papeles acordados. El carácter independiente que él admira puede convivir con esas obligaciones. Las personas pueden sopesar bien los acuerdos, expresar sus objeciones con honestidad y seguir abiertas a cambiar de opinión.",
+   "deepDive": "Este pasaje une la independencia con la amabilidad. Emerson describe a una persona capaz de mantener su opinión meditada sin evitar a los demás ni tratar el desacuerdo como hostilidad. En un comité que decide cómo gastar tiempo y dinero, alguien podría preguntar si el plan favorito de verdad cumple su propósito. La pregunta puede ser precisa y a la vez colaborativa: ¿qué se está dando por hecho, qué alternativas se estudiaron y qué justificaría decidir otra cosa? Eso es más útil que atacar la propuesta solo para demostrar independencia.\n\nEste equilibrio también exige escuchar con atención cuando otra persona tiene información importante o cuando el argumento propio es débil. Emerson escribía contra la presión de amoldarse a los demás, no ofrecía un modelo moderno para toda decisión colectiva. Las decisiones conjuntas a veces exigen ceder y cumplir los papeles acordados. El carácter independiente que él admira puede convivir con esas obligaciones. Las personas pueden sopesar bien los acuerdos, expresar sus objeciones con honestidad y seguir abiertas a cambiar de opinión.",
    "bridgePrompt": "¿Cómo puedo disentir de un grupo sin volverme hostil?",
    "question": "¿Qué es lo difícil de la independencia que Emerson admira?",
    "options": [
@@ -203,7 +203,7 @@
   "self-reliance-014": {
    "headline": "Toma la intuición como punto de partida",
    "insight": "Emerson distingue la percepción inmediata de la doctrina aprendida y da a la intuición un lugar importante en la vida intelectual. Lo que notas a primera vista puede plantear una pregunta que la explicación habitual pasa por alto. Hoy, lo mejor es tratar esa primera impresión como un punto de partida para observar y probar, no como una prueba de que puedes dejar de mirar.",
-   "takeaway": "Anota una corazonada y di una forma de ponerla a prueba.",
+   "takeaway": "Anota una corazonada y una forma de ponerla a prueba.",
    "sourceQuote": "La indagación nos lleva a esa fuente, a la vez esencia del genio, de la virtud y de la vida, que llamamos Espontaneidad o Instinto. A esta sabiduría primera la denominamos Intuición, mientras que todas las enseñanzas posteriores son instrucciones.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo en prosa 21 (sin contar los epígrafes) (1841; Project Gutenberg #2944)",
    "deepDive": "En el centro de La confianza en uno mismo, Emerson une la visión personal con lo que considera una fuente común de vida e inteligencia. Su juego entre las palabras inglesas intuition (intuición) y tuition (instrucción) distingue una especie de reconocimiento directo del saber que se recibe por enseñanza. La distinción forma parte de un argumento religioso y filosófico, no de una explicación científica de cómo funciona el cerebro. Aun así, plantea una pregunta útil sobre cómo aprendemos. Un científico puede notar un patrón inesperado. Un diseñador puede sentir que un proceso conocido es más difícil de lo necesario. Ambos pueden tener una buena corazonada antes de poder explicarla.\n\nRegistrar la observación y formular una pregunta razonable permite poner la idea a prueba. Después se puede respaldar, revisar o abandonar. En las impresiones inmediatas también influyen la experiencia previa, las expectativas y unos sesgos que quizá no vea la propia persona. Por eso importan las comprobaciones externas, la colaboración y la apertura a la crítica. Una corazonada puede ser una buena fuente de preguntas. Eso no la pone a salvo de las pruebas, ni convierte una creencia fuerte en un hecho.",
@@ -278,8 +278,8 @@
   "self-reliance-019": {
    "headline": "Un tropiezo no cierra todas las puertas",
    "insight": "Un proyecto que sale mal no tiene por qué ser un veredicto definitivo sobre las capacidades de alguien. Emerson contrasta una idea estrecha del éxito con las experiencias variadas que permiten desarrollar habilidades. Probar otro camino responsable puede revelar oportunidades que un plan de carrera rígido quizá ocultaría.",
-   "takeaway": "Haz una lista de dos alternativas realistas cuando el camino que preferías ya no parezca adecuado.",
-   "sourceQuote": "Camina a la par de sus días y no siente vergüenza de no ‘estudiar una profesión’, porque no aplaza su vida, sino que ya la vive. No tiene una oportunidad, sino cien.",
+   "takeaway": "Anota dos alternativas realistas cuando el camino que preferías ya no parezca adecuado.",
+   "sourceQuote": "Camina a la par de sus días y no siente vergüenza de no “estudiar una profesión”, porque no aplaza su vida, sino que ya la vive. No tiene una oportunidad, sino cien.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo en prosa 34 (sin contar los epígrafes) (1841; Project Gutenberg #2944)",
    "deepDive": "El ejemplo de Emerson, del siglo XIX, sigue a un joven que prueba una ocupación tras otra en vez de atarse a una sola carrera convencional. Su contraste apunta a la presión por ver los primeros resultados profesionales como un juicio permanente sobre la capacidad o el valor de alguien. Alguien que sigue estudiando puede descubrir que un curso no le va. Un proyecto corto en otra materia podría revelar habilidades útiles que ambas comparten. La experiencia da más información sobre los caminos posibles que la sola especulación.\n\nEl optimismo de Emerson no debe ocultar las barreras que enfrenta la gente. Las obligaciones familiares, el acceso a la formación, el dinero, la salud, la discriminación y las oportunidades locales influyen en lo que es posible. Separa un camino concreto de la meta más amplia. Sopesa los costos y beneficios de probar otro, y busca consejo o apoyo cuando te sirva. El reto del ensayo es no dar por hecho que una sola secuencia aprobada por la sociedad es la única forma posible de hacer un aporte valioso.",
    "bridgePrompt": "¿Qué podría ayudarme a hallar un nuevo camino tras un tropiezo?",
@@ -293,7 +293,7 @@
   "self-reliance-020": {
    "headline": "Lo que Emerson entendía por oración",
    "insight": "Emerson reinterpreta la oración como una contemplación de la vida y como una cualidad de la acción, no solo como pedir un beneficio privado. Su lenguaje religioso anima a notar cómo tu propia participación puede expresar lo que valoras. El trabajo corriente puede tener un sentido que no depende de las recompensas que traiga.",
-   "takeaway": "Di a qué persona o propósito sirve una tarea diaria que estés haciendo.",
+   "takeaway": "Identifica a qué persona o propósito sirve una de tus tareas diarias.",
    "sourceQuote": "La oración es la contemplación de los hechos de la vida desde el punto de vista más elevado. Es el soliloquio de un alma que contempla y se regocija. Es el espíritu de Dios que declara buenas sus obras.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo en prosa 36 (sin contar los epígrafes) (1841; Project Gutenberg #2944)",
    "deepDive": "La primera aplicación numerada que Emerson hace de la confianza en uno mismo trata la vida religiosa. Contrasta pedir cosas concretas con reflexionar sobre el sentido y la unidad de la vida. El pasaje pertenece a su teología trascendentalista; no habla por todas las tradiciones religiosas. Más adelante en el párrafo, describe a un agricultor que trabaja en un campo y a un remero que da una palada. Son sus imágenes de la oración en la acción corriente.\n\nQuien cuida un huerto compartido hace más que cultivar alimentos. Ese trabajo también puede expresar cariño por un lugar y fortalecer los lazos con otros. Personas con otras creencias pueden sacar algo práctico del pasaje sin adoptar la teología de Emerson. Actuar con sentido no hace que pedir ayuda sea un defecto, ni significa que toda tarea deba sentirse espiritualmente importante. El pasaje invita, más bien, a reflexionar sobre cómo los compromisos de una persona se hacen visibles en su actividad diaria, y si sus propósitos van más allá de obtener una recompensa personal.",
@@ -308,8 +308,8 @@
   "self-reliance-021": {
    "headline": "Viaja para aprender, no para ser otro",
    "insight": "Emerson acepta expresamente viajar por estudio, arte y benevolencia, pero duda de que otro lugar dé sin más una identidad o un rumbo interior. Cambiar de entorno puede ofrecer un aprendizaje auténtico. Su valor puede depender de las preguntas, las habilidades y la apertura que el viajero lleve consigo.",
-   "takeaway": "Di una razón para tu próximo viaje que no sea la fama del destino.",
-   "sourceQuote": "No tengo ninguna objeción malhumorada a que se dé la vuelta al globo con fines de arte, estudio y benevolencia, siempre que el hombre haya echado primero raíces en su casa, o no salga al extranjero con la esperanza de hallar algo más grande de lo que conoce. Quien viaja para divertirse, o para conseguir algo que no lleva consigo, viaja alejándose de sí mismo, y envejece aun en la juventud entre cosas viejas.",
+   "takeaway": "Piensa en una razón para tu próximo viaje que no sea la fama del destino.",
+   "sourceQuote": "No tengo ninguna objeción malhumorada a que se dé la vuelta al globo con fines de arte, estudio y benevolencia, siempre que el hombre se sienta primero en casa, o no salga al extranjero con la esperanza de hallar algo más grande de lo que conoce. Quien viaja para divertirse, o para conseguir algo que no lleva consigo, viaja alejándose de sí mismo, y envejece aun en la juventud entre cosas viejas.",
    "sourceCitation": "La confianza en uno mismo, Ensayos: primera serie, párrafo en prosa 41 (sin contar los epígrafes) (1841; Project Gutenberg #2944)",
    "deepDive": "Emerson critica la fascinación de los estadounidenses cultos por los lugares extranjeros famosos. Eso no significa que se oponga a todo viaje. Este pasaje aclara la diferencia entre viajar con un propósito y buscar un prestigio prestado. Un viajero interesado en la arquitectura puede visitar edificios históricos para aprender de los especialistas locales. Puede ver cómo distintos edificios responden al clima y a la vida diaria. Esa exploración puede dar conocimientos que no están disponibles en casa. Coleccionar destinos famosos solo para mostrar lo culto que eres es muy distinto de aprender sobre ellos.\n\nEmerson también hace una afirmación espiritual más amplia: cambiar de lugar no cambia automáticamente quién eres. Los lectores de hoy no tienen que aceptar su rechazo a viajar por diversión: el descanso, el placer, los lazos familiares y la curiosidad pueden justificar un viaje. Cambiar de lugar puede traer además oportunidades importantes y alivio. Su pregunta sigue siendo útil si nos centramos en el propósito del viaje. ¿Qué puede enseñarnos un lugar nuevo? ¿Cómo participaremos en la vida de allí?",
    "bridgePrompt": "¿Qué hace que un viaje valga la pena aunque el destino no impresione?",
@@ -375,7 +375,7 @@
    "bridgePrompt": "¿Cómo valorar lo que alguien aporta más allá de lo que posee?",
    "question": "¿Qué distinción hace Emerson?",
    "options": [
-    "Lo que alguien posee es distinto de quien es",
+    "Lo que alguien posee es distinto de quién es",
     "Lo que alguien posee refleja lo bien que vive",
     "Lo que alguien posee importa sobre todo para su posición"
    ]
