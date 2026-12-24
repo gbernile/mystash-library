@@ -180,3 +180,6 @@ Use the established French forms consistently in titles, citations and body text
 | Mutakallimun / Sabeans (Maimonides) | Motécallemîn / Sabéens |
 | The Varieties of Religious Experience — William James | L’Expérience religieuse — William James |
 | ineffability / noetic quality / overbelief (James) | ineffabilité / qualité noétique / surcroyance |
+| The Consolation of Philosophy — Boethius | La Consolation de la philosophie — Boèce |
+| divine foreknowledge / free will (Boethius) | prescience divine / libre arbitre |
+| absolute / conditional necessity (Boethius) | nécessité absolue / nécessité conditionnelle |
