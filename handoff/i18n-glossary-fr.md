@@ -1,0 +1,52 @@
+# Glossaire français — Museum of Human Ideas
+
+Use the established French forms consistently in titles, citations and body text. The English edition remains the authority for the quoted passage. Add entries only when they help avoid inconsistent terminology.
+
+| English | Français |
+|---|---|
+| Self-Reliance — Ralph Waldo Emerson | La Confiance en soi — Ralph Waldo Emerson |
+| A Christmas Carol — Charles Dickens | Un chant de Noël — Charles Dickens |
+| On the Origin of Species — Charles Darwin | L’Origine des espèces — Charles Darwin |
+| Tiny Tim | le petit Tim |
+| Ghost of Christmas Past / Present / Yet to Come | Spectre du Noël passé / présent / des Noëls à venir |
+| natural selection / descent with modification | sélection naturelle / descendance avec modification |
+| fitness (evolution) | valeur sélective |
+| Meditations — Marcus Aurelius | Pensées pour moi-même — Marc Aurèle |
+| The Art of War — Sun Tzu | L’Art de la guerre — Sun Tzu |
+| The Enchiridion — Epictetus | Manuel — Épictète |
+| Stoic / Stoicism | stoïcien / stoïcisme |
+| Walden — Henry David Thoreau | Walden — Henry David Thoreau |
+| On the Shortness of Life — Seneca | De la brièveté de la vie — Sénèque |
+| The Prince — Niccolò Machiavelli | Le Prince — Nicolas Machiavel |
+| The Republic — Plato | La République — Platon |
+| chapter / book / part / paragraph | chapitre / livre / partie / paragraphe |
+| English translation by NAME | traduction anglaise de NAME |
+| Project Gutenberg / Standard Ebooks / Internet Archive | unchanged |
+| Tao Te Ching — Laozi | Tao Te King — Lao Tseu |
+| Analects — Confucius | Entretiens — Confucius |
+| The Wealth of Nations — Adam Smith | La Richesse des nations — Adam Smith |
+| Capital, Volume I — Karl Marx | Le Capital, livre I — Karl Marx |
+| Aesop’s Fables — Aesop | Fables d’Ésope — Ésope |
+| Mutual Aid: A Factor of Evolution — Peter Kropotkin | L’Entraide, un facteur de l’évolution — Pierre Kropotkine |
+| Discourses on Livy — Niccolò Machiavelli | Discours sur la première décade de Tite-Live — Nicolas Machiavel |
+| Democracy in America — Alexis de Tocqueville | De la démocratie en Amérique — Alexis de Tocqueville |
+| History of the Peloponnesian War — Thucydides | Histoire de la guerre du Péloponnèse — Thucydide |
+| The Prophet — Kahlil Gibran | Le Prophète — Khalil Gibran |
+| Confessions — Augustine of Hippo | Les Confessions — saint Augustin |
+| The Age of Reason — Thomas Paine | Le Siècle de la raison — Thomas Paine |
+| Economic Sophisms — Frédéric Bastiat | Sophismes économiques — Frédéric Bastiat |
+| What Is Property? — Pierre-Joseph Proudhon | Qu’est-ce que la propriété ? — Pierre-Joseph Proudhon |
+| On Liberty — John Stuart Mill | De la liberté — John Stuart Mill |
+| The Communist Manifesto — Marx and Engels | Manifeste du parti communiste — Karl Marx et Friedrich Engels |
+| The Theory of the Leisure Class — Thorstein Veblen | Théorie de la classe de loisir — Thorstein Veblen |
+| On War — Carl von Clausewitz | De la guerre — Carl von Clausewitz |
+| Nicomachean Ethics — Aristotle | Éthique à Nicomaque — Aristote |
+| virtue (Stoic ethics) | vertu |
+| judgment (Stoic ethics) | jugement |
+| impressions (Stoic ethics) | représentations |
+| ruling faculty (Stoic ethics) | faculté directrice |
+| nature (Stoic ethics) | nature |
+| natural selection (biology) | sélection naturelle |
+| division of labour (economics) | division du travail |
+| surplus value (Marx) | plus-value |
+| use value / exchange value (economics) | valeur d’usage / valeur d’échange |
