@@ -8,9 +8,9 @@ Style: "tu", warm and plain. Quotation marks « », and “ ” inside them. Apo
 
 | English | Italian |
 |---|---|
-| The Museum of Human Ideas | Il Museo delle Idee Umane |
+| The Museum of Human Ideas | Museo delle Idee Umane (labels carry no article: G, 24 Dec) |
 | Today's window on classic ideas | La finestra di oggi sulle idee classiche |
-| Today's Special | Lo speciale del giorno |
+| Today's Special | Speciale del giorno |
 | Topic Rooms | Sale tematiche |
 | Lecture Hall | Aula magna |
 | the window | la finestra |
@@ -98,10 +98,10 @@ These words are part of pictures, so the app can't translate them. Until there a
 | Picture | English | Italian |
 |---|---|---|
 | `app/assets/museum/reception.jpg`, over the doors | THE MUSEUM OF HUMAN IDEAS | IL MUSEO DELLE IDEE UMANE |
-| | Today's Special | Lo speciale del giorno (two lines: Lo speciale / del giorno) |
+| | Today's Special | Speciale del giorno (two lines: Speciale / del giorno) |
 | | Topic Rooms | Sale tematiche |
 | | Lecture Hall | Aula magna |
-| `app/assets/museum/desk.jpg`, on the wall | The Museum of / Human Ideas | Il Museo delle / Idee Umane |
+| `app/assets/museum/desk.jpg`, on the wall | The Museum of / Human Ideas | Museo delle / Idee Umane |
 | `app/assets/museum/my-content.jpg` | MY CONTENT | I MIEI CONTENUTI |
 | | Analyze | Analizza |
 | | Contribute | Contribuisci |
