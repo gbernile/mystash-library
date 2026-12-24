@@ -125,3 +125,6 @@ Use the established French forms consistently in titles, citations and body text
 | Sight Recognition (Abbott) | reconnaissance par la vue |
 | friction / moral forces (Clausewitz) | friction / grandeurs morales |
 | methodism / tact (Clausewitz) | méthodisme / tact |
+| Self-Help — Samuel Smiles | Self-Help — Samuel Smiles (multiple French editorial titles) |
+| practical wisdom / moral choice (Aristotle) | sagesse pratique / choix moral |
+| unity of sentiment (Aristotle) | concorde |
