@@ -139,3 +139,6 @@ Use the established French forms consistently in titles, citations and body text
 | humbug / Moon Hoax (Barnum) | fumisterie or fumiste / canular lunaire |
 | The Voyage of the Beagle — Charles Darwin | Voyage d’un naturaliste autour du monde — Charles Darwin |
 | viscacha / burrowing owl / fringing reef (Darwin) | viscache / chevêche des terriers / récif frangeant |
+| The Book of Tea — Okakura Kakuzō | Le Livre du thé — Okakura Kakuzō |
+| Teaism / roji / machiai (Okakura) | théisme / roji / machiai |
+| Sen no Rikyū | Sen no Rikyū |
