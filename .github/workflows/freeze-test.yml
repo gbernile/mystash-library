@@ -1,0 +1,52 @@
+name: Freeze test
+
+# Runs 1 and 2 of the testing plan against the LIVE museum: every kind of screen in every offered language at phone and
+# laptop size, and every book, translation, picture, talk and outside link. It changes nothing; the reports are kept
+# with the run for 30 days (Summary > Artifacts). Runs every night and whenever started by hand (Actions > Freeze test).
+
+on:
+  schedule:
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sweep:
+    name: Sweep the live museum
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: tools/freeze-test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: tools/freeze-test/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - name: Run 2, library sweep
+        id: library
+        continue-on-error: true
+        run: node library-sweep.mjs
+      - name: Run 1, screen sweep
+        id: screens
+        continue-on-error: true
+        env:
+          CHROME: /usr/bin/google-chrome
+        run: node screen-sweep.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: freeze-test-reports
+          path: tools/freeze-test/report-*.md
+          retention-days: 30
+      - name: Put the reports on the run's page
+        if: always()
+        run: cat report-*.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Fail when either sweep found a problem
+        if: steps.library.outcome == 'failure' || steps.screens.outcome == 'failure'
+        run: exit 1
