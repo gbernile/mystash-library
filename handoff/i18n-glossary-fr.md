@@ -243,3 +243,4 @@ Use the established French forms consistently in titles, citations and body text
 - *La Bhagavad-Gita (Le Chant céleste)* — Arjuna, Krishna, Vyasa ; dharma, yoga, karma.
 - Platon — *Apology* : *Apologie de Socrate* ; Mélétos, Anytos, Lycon ; le signe divin de Socrate (daimôn).
 - Thomas Henry Huxley — *Science and Education* : titre anglais conservé (titre français d’édition non confirmé).
+- Homère — *The Odyssey* : *L’Odyssée* ; Ulysse, Pénélope, Télémaque, Nausicaa, Circé, Calypso, Polyphème, Ithaque.
