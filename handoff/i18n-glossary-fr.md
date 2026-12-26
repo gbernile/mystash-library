@@ -233,3 +233,4 @@ Use the established French forms consistently in titles, citations and body text
 | On the Principles of Political Economy and Taxation — David Ricardo | Des principes de l’économie politique et de l’impôt — David Ricardo |
 | quarter / pipe (historical units) | quarter / pipe |
 - Thomas Robert Malthus — *An Essay on the Principle of Population* : *Essai sur le principe de population*.
+- John Stuart Mill — *Principles of Political Economy* : *Principes d’économie politique*.
