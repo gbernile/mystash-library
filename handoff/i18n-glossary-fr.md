@@ -230,3 +230,5 @@ Use the established French forms consistently in titles, citations and body text
 | Progress and Poverty — Henry George | Progrès et pauvreté — Henry George |
 | economic rent (George) | rente (foncière) |
 | colonial or metayer system (George) | système du colonat ou du métayage |
+| On the Principles of Political Economy and Taxation — David Ricardo | Des principes de l’économie politique et de l’impôt — David Ricardo |
+| quarter / pipe (historical units) | quarter / pipe |
