@@ -255,3 +255,4 @@ Use the established French forms consistently in titles, citations and body text
 - Les Trois Initiés — *The Kybalion* : *Le Kybalion* ; mentalisme, correspondance, vibration, polarité, rythme, causalité, genre.
 - Sénèque — *On Benefits* : *Des bienfaits* ; bienfait, reconnaissance, ingratitude.
 - Arnold Bennett — *The Human Machine* : *La Machine humaine* (titre d’édition à confirmer).
+- Carl Hilty — *Happiness: Essays on the Meaning of Life* : *Le Bonheur : essais sur le sens de la vie* (titre d’édition à confirmer).
