@@ -294,3 +294,4 @@ Use the established French forms consistently in titles, citations and body text
 - Homère — *The Iliad* : *L’Iliade*.
 - Inazo Nitobe — *Bushido: The Soul of Japan* : *Bushido, l’âme du Japon*.
 - Vālmīki — *The Ramayana* : *Le Rāmāyaṇa*.
+- Yei Theodora Ozaki — *Japanese Fairy Tales* : *Contes de fées japonais*.
