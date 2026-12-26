@@ -23,11 +23,14 @@ Texts from Standard Ebooks need the lines of each stanza kept together, with a b
   - `sweated-industry.txt`: without the introduction by A. G. Gardiner (died 1946).
   - `conquest-fear.txt`: without the introduction by Henry C. Link (died 1952).
   - `principia-newton.txt`: made from the web page, without the American introduction and the life of Newton.
-- Six misprints in the downloaded texts are corrected here and in the quotations, because other copies of the same translations have the right wording:
+- These misprints in the downloaded texts are corrected here and in the quotations, because other copies of the same translations have the right wording:
   - `meditations.txt`: "that which perishes is", "do that which is according" (no comma) and "the skill of art. Now".
   - `the-prince.txt`: "Thus it happens in affairs of state".
   - `aesops-fables.txt`: "his neck—a small bag in front", in The Two Bags.
   - `confessions-augustine.txt`: "a froward will", in Book VIII.
+  - `theory-leisure-class.txt`: "leisure-class proprieties" and "the code of proprieties. These latter", in Chapter III, and "Whether it is the one", in Chapter VIII.
+  - `as-a-man-thinketh.txt`: "vary so vastly" and "all heavenly environment", both without a stray comma.
+  - `on-war.txt`: "has not seen War. Suppose", in Friction in War, and "Here, therefore, voids must occur", in Criticism.
 - When a book's formulas are lost in the text, set `formulasGarbled` to `true` in its `.source.json`. The app then links to the original instead of showing the text (`laws-of-thought`, `history-of-mathematics-ball`, `principia-newton`, `alphabet-economic-science`).
 - For scanned books, use the Internet Archive's text of the same edition and set `machineReadScan` to `true`. These files contain scanning errors, so don't show them to readers or copy quotes from them without checking the page image.
 - Don't store modern reprints, introductions or notes that may still be in copyright.
