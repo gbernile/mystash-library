@@ -212,3 +212,5 @@ Use the established French forms consistently in titles, citations and body text
 | federative power (Locke) | pouvoir fédératif |
 | The English Constitution — Walter Bagehot | La Constitution anglaise — Walter Bagehot |
 | dignified / efficient parts of the constitution (Bagehot) | parties dignifiées / parties efficaces |
+| Some Thoughts Concerning Education — John Locke | Quelques pensées sur l’éducation — John Locke |
+| tutor (Locke) | précepteur |
