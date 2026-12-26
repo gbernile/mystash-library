@@ -297,3 +297,4 @@ Use the established French forms consistently in titles, citations and body text
 - Yei Theodora Ozaki — *Japanese Fairy Tales* : *Contes de fées japonais*.
 - Ferdowsi — *The Shah Nameh (Atkinson abridgment)* : *Le Livre des rois (version abrégée d’Atkinson)*.
 - Conteurs anonymes de la tradition — *The Thousand and One Nights (Lane, Volume I)* : *Les Mille et Une Nuits (Lane, volume I)*.
+- Dante Alighieri — *The Divine Comedy* : *La Divine Comédie*.
