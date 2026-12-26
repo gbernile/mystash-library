@@ -202,3 +202,6 @@ Use the established French forms consistently in titles, citations and body text
 | Four Noble Truths / eightfold path | Quatre Nobles Vérités / voie octuple |
 | arhat / muni / brahmin (Buddhist vocabulary) | arhat / muni / brahmane |
 | the Uncreated / Dharma / craving | l’incréé / Loi (Dharma) / soif |
+| The Lives of the Caesars — Suetonius | Vie des douze Césars — Suétone |
+| Deified Julius / Augustus / Claudius / Vespasian | Le divin Jules / Auguste / Claude / Vespasien |
+| trust (Roman inheritance) | fidéicommis |
