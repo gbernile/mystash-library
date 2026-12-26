@@ -274,3 +274,4 @@ Use the established French forms consistently in titles, citations and body text
 - Samuel Smiles — *Thrift* : *L’Épargne*.
 - Auteurs anciens — *The Bible (King James Version)* : *La Bible (version du roi Jacques)*.
 - Texte coranique traditionnel — *The Koran* : *Le Coran*.
+- Auteurs anciens — *The Upanishads (Paramananda selection)* : *Les Upanishads (sélection de Paramananda)*.
