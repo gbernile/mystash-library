@@ -236,3 +236,4 @@ Use the established French forms consistently in titles, citations and body text
 - John Stuart Mill — *Principles of Political Economy* : *Principes d’économie politique*.
 - Oscar Wilde — *The Importance of Being Earnest* : *L’Importance d’être Constant* ; womanthrope : féminanthrope (néologisme).
 - Charles Darwin — *The Expression of the Emotions in Man and Animals* : *L’Expression des émotions chez l’homme et les animaux* ; antithesis : antithèse.
+- Diogène Laërce — *Epicurus: Life, Letters and Principal Doctrines* : *Épicure : vie, lettres et maximes capitales (livre X)* ; ataraxie ; aponie.
