@@ -195,3 +195,4 @@ Use the established French forms consistently in titles, citations and body text
 | city-state / property qualification / magistracy (Aristotle) | cité / cens / magistrature |
 | leisure / liberality (Aristotle) | loisir / libéralité |
 | Reflections on the Revolution in France — Edmund Burke | Réflexions sur la Révolution de France — Edmund Burke |
+| A Vindication of the Rights of Woman — Mary Wollstonecraft | Défense des droits de la femme — Mary Wollstonecraft |
