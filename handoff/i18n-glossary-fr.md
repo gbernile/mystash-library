@@ -226,3 +226,4 @@ Use the established French forms consistently in titles, citations and body text
 | duties of perfect / imperfect obligation (Mill) | devoirs d’obligation parfaite / imparfaite |
 | external / internal sanctions (Mill) | sanctions externes / internes |
 | Wonderful Adventures of Mrs. Seacole in Many Lands — Mary Seacole | Wonderful Adventures of Mrs. Seacole in Many Lands — Mary Seacole (French title unverified) |
+| Illusions — James Sully | Les Illusions des sens et de l’esprit — James Sully |
