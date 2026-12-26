@@ -205,3 +205,5 @@ Use the established French forms consistently in titles, citations and body text
 | The Lives of the Caesars — Suetonius | Vie des douze Césars — Suétone |
 | Deified Julius / Augustus / Claudius / Vespasian | Le divin Jules / Auguste / Claude / Vespasien |
 | trust (Roman inheritance) | fidéicommis |
+| Leviathan — Thomas Hobbes | Léviathan — Thomas Hobbes |
+| commonwealth / sovereign (Hobbes) | État / souverain |
