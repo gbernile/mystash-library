@@ -20,3 +20,6 @@
 | political-economy-jevons | 025 | “Having said that prediction is impossible” (deepDive) | “Having said that prediction with certainty is impossible” (the source and insight specify the impossibility of certainty, not of making any prediction). |
 
 | king-james-bible | 002 | “Both commands end with the words ‘I am the LORD your God,’” (deepDive) | “The instructions end with the words ‘I am the LORD your God,’” — Leviticus 19:9 does not itself end with these words; they close the combined instruction at 19:10. |
+
+| light-of-asia | 010 | « so large his love Then » (sourceQuote) | Possible missing punctuation between love and Then; verify against the cited Gutenberg edition before changing the quotation. |
+| light-of-asia | 025 | « the gilded clouds are curled By steep or gentle slopes » (sourceQuote) | Possible missing punctuation between curled and By; verify against the cited Gutenberg edition before changing the quotation. |

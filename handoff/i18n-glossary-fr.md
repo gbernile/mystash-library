@@ -275,3 +275,4 @@ Use the established French forms consistently in titles, citations and body text
 - Auteurs anciens — *The Bible (King James Version)* : *La Bible (version du roi Jacques)*.
 - Texte coranique traditionnel — *The Koran* : *Le Coran*.
 - Auteurs anciens — *The Upanishads (Paramananda selection)* : *Les Upanishads (sélection de Paramananda)*.
+- Edwin Arnold — *The Light of Asia* : *La Lumière de l’Asie*.
