@@ -280,3 +280,4 @@ Use the established French forms consistently in titles, citations and body text
 - saint Augustin — *The City of God* : *La Cité de Dieu*.
 - Baruch Spinoza — *Ethics* : *L’Éthique*.
 - Emmanuel Kant — *Critique of Pure Reason* : *Critique de la raison pure*.
+- Friedrich Nietzsche — *Thus Spake Zarathustra* : *Ainsi parlait Zarathoustra*.
