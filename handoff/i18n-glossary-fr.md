@@ -271,3 +271,4 @@ Use the established French forms consistently in titles, citations and body text
 - Olive Schreiner — *Woman and Labour* : *La Femme et le travail*.
 - William Stanley Jevons — *Political Economy* : *Économie politique*.
 - Charles Babbage — *On the Economy of Machinery and Manufactures* : *Traité sur l’économie des machines et des manufactures*.
+- Samuel Smiles — *Thrift* : *L’Épargne*.
