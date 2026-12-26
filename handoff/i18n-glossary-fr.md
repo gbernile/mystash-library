@@ -261,3 +261,4 @@ Use the established French forms consistently in titles, citations and body text
 - Havelock Ellis — *The Dance of Life* : *La Danse de la vie*.
 - John Lubbock — *The Pleasures of Life* : titre anglais conservé.
 - Orison Swett Marden — *Pushing to the Front* : titre anglais conservé.
+- Arthur Quiller-Couch — *On the Art of Writing* : titre anglais conservé.

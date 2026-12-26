@@ -10,3 +10,5 @@
 - the-pleasures-of-life-024, insight: “Within a few years scientists were finding out.” — The cited dates (1842 and around 1860 in the deepDive) are nearly 18 years apart. Suggested wording: “Within two decades scientists were finding out.” Leave the original quotation unchanged.
 
 | pushing-to-the-front | 020 | « extravagance of foolish expenditures » (sourceQuote) | Possible typographical error: « extravagance or foolish expenditures ». Verify against the 1911 edition before changing; the French renders the apparent combined meaning. |
+
+| art-of-writing | 016 | sourceQuote: “its’s” | Possible typo for “is’s” in the quotation (the insight refers to “is” and “was”; verify the cited edition before editing the quotation). |
