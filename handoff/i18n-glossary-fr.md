@@ -214,3 +214,5 @@ Use the established French forms consistently in titles, citations and body text
 | dignified / efficient parts of the constitution (Bagehot) | parties dignifiées / parties efficaces |
 | Some Thoughts Concerning Education — John Locke | Quelques pensées sur l’éducation — John Locke |
 | tutor (Locke) | précepteur |
+| The Principles of Scientific Management — Frederick Winslow Taylor | Principes d’organisation scientifique du travail — Frederick Winslow Taylor |
+| scientific management / time study (Taylor) | organisation scientifique du travail / étude des temps |
