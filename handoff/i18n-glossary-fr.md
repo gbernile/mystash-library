@@ -220,3 +220,5 @@ Use the established French forms consistently in titles, citations and body text
 | spinning jenny / reserve army (Engels) | machine à filer Jenny / armée de réserve |
 | The Happy Prince — Oscar Wilde | Le Prince heureux — Oscar Wilde |
 | The Remarkable Rocket (Wilde) | La Fusée remarquable (editorial title variants exist) |
+| Six Lectures on Light — John Tyndall | Six Lectures on Light — John Tyndall (historical French title unverified) |
+| polarization / refraction (Tyndall) | polarisation / réfraction |
