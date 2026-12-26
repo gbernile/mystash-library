@@ -198,3 +198,7 @@ Use the established French forms consistently in titles, citations and body text
 | A Vindication of the Rights of Woman — Mary Wollstonecraft | Défense des droits de la femme — Mary Wollstonecraft |
 | The Kural — Thiruvalluvar | Le Kural — Thiruvalluvar |
 | anitcham flower (Kural) | fleur d’anitcha |
+| Dhammapada | Le Dhammapada |
+| Four Noble Truths / eightfold path | Quatre Nobles Vérités / voie octuple |
+| arhat / muni / brahmin (Buddhist vocabulary) | arhat / muni / brahmane |
+| the Uncreated / Dharma / craving | l’incréé / Loi (Dharma) / soif |
