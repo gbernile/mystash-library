@@ -253,3 +253,4 @@ Use the established French forms consistently in titles, citations and body text
 - Nancy Prince — *A Narrative of the Life and Travels of Mrs. Nancy Prince* : titre anglais conservé (titre français d’édition non confirmé).
 - John Tyndall — *Forms of Water* : *Les Formes de l’eau : nuages et rivières, glace et glaciers* (titre d’édition à confirmer).
 - Les Trois Initiés — *The Kybalion* : *Le Kybalion* ; mentalisme, correspondance, vibration, polarité, rythme, causalité, genre.
+- Sénèque — *On Benefits* : *Des bienfaits* ; bienfait, reconnaissance, ingratitude.
