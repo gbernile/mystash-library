@@ -289,3 +289,4 @@ Use the established French forms consistently in titles, citations and body text
 - Thomas a Kempis — *The Imitation of Christ* : *L’Imitation de Jésus-Christ*.
 - Auteurs bouddhiques anciens — *The Diamond Sutra (Vajracchedikā, Beal translation)* : *Le Sūtra du diamant (Vajracchedikā, traduction de Beal)*.
 - Francis Bacon — *The Advancement of Learning* : *Du progrès et de la promotion des savoirs*.
+- Friedrich Nietzsche — *Beyond Good and Evil* : *Par-delà le bien et le mal*.
