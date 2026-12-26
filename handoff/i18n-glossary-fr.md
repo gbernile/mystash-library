@@ -247,3 +247,4 @@ Use the established French forms consistently in titles, citations and body text
 - Jane Addams — *Twenty Years at Hull-House* : titre anglais conservé (titre français d’édition non confirmé) ; Hull-House ; settlement : centre social de quartier selon contexte.
 - Aristote — *Poetics* : *Poétique* ; mimesis : imitation ; catharsis : catharsis ; péripétie, reconnaissance.
 - Gilbert White — *The Natural History of Selborne* : *Histoire naturelle de Selborne* (titre d’édition à confirmer).
+- Yung Wing — *My Life in China and America* : titre anglais conservé (titre français d’édition non confirmé) ; Yung Wing, Hong Kong, Canton.
