@@ -234,3 +234,4 @@ Use the established French forms consistently in titles, citations and body text
 | quarter / pipe (historical units) | quarter / pipe |
 - Thomas Robert Malthus — *An Essay on the Principle of Population* : *Essai sur le principe de population*.
 - John Stuart Mill — *Principles of Political Economy* : *Principes d’économie politique*.
+- Oscar Wilde — *The Importance of Being Earnest* : *L’Importance d’être Constant* ; womanthrope : féminanthrope (néologisme).
