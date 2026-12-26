@@ -1,5 +1,7 @@
 # Glossaire français — Museum of Human Ideas
 
+**Title rule:** never use a dated title that is offensive today. Use a modern published title or retain the English title. Within quotations, translate the author’s own words faithfully.
+
 **Headline rule:** when the English headline is an instruction, use the French *tu* imperative, never the infinitive (e.g. « Compare les faits avant de décider », not « Comparer les faits avant de décider »). Keep statements and questions in their original mode.
 
 Use the established French forms consistently in titles, citations and body text. The English edition remains the authority for the quoted passage. Add entries only when they help avoid inconsistent terminology.
@@ -146,7 +148,7 @@ Use the established French forms consistently in titles, citations and body text
 | propriety / merit / demerit (Smith) | convenance / mérite / démérite |
 | beneficence / self-command (Smith) | bienfaisance / maîtrise de soi |
 | invisible hand (Smith) | main invisible |
-| Up from Slavery — Booker T. Washington | Ma vie de nègre — Booker T. Washington (historical published title; alternate titles exist) |
+| Up from Slavery — Booker T. Washington | Up from Slavery : Ascension d’un esclave émancipé — Booker T. Washington |
 | Unto This Last — John Ruskin | Jusqu’à ce dernier — John Ruskin (alternative titles exist) |
 | mercantile economy / chaldron (Ruskin) | économie mercantile / chaldron |
 | The Devil’s Dictionary — Ambrose Bierce | Le Dictionnaire du diable — Ambrose Bierce |
