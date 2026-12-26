@@ -222,3 +222,6 @@ Use the established French forms consistently in titles, citations and body text
 | The Remarkable Rocket (Wilde) | La Fusée remarquable (editorial title variants exist) |
 | Six Lectures on Light — John Tyndall | Six Lectures on Light — John Tyndall (historical French title unverified) |
 | polarization / refraction (Tyndall) | polarisation / réfraction |
+| Utilitarianism — John Stuart Mill | L’Utilitarisme — John Stuart Mill |
+| duties of perfect / imperfect obligation (Mill) | devoirs d’obligation parfaite / imparfaite |
+| external / internal sanctions (Mill) | sanctions externes / internes |
