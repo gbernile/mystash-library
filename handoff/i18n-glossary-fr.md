@@ -293,3 +293,4 @@ Use the established French forms consistently in titles, citations and body text
 - William James — *The Will to Believe and Other Essays in Popular Philosophy* : *La Volonté de croire*.
 - Homère — *The Iliad* : *L’Iliade*.
 - Inazo Nitobe — *Bushido: The Soul of Japan* : *Bushido, l’âme du Japon*.
+- Vālmīki — *The Ramayana* : *Le Rāmāyaṇa*.
