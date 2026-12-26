@@ -250,3 +250,4 @@ Use the established French forms consistently in titles, citations and body text
 - Yung Wing — *My Life in China and America* : titre anglais conservé (titre français d’édition non confirmé) ; Yung Wing, Hong Kong, Canton.
 - Sigmund Freud — *Dream Psychology* : titre anglais conservé (titre français d’édition non confirmé) ; travail du rêve, contenu manifeste, contenu latent, refoulement.
 - Zhuangzi — *Zhuangzi (Tchouang-tseu : mystique, moraliste et réformateur social)* ; Tao (Dao), Tchouang-tseu (Zhuangzi) ; sous-titre français d’édition à confirmer.
+- Nancy Prince — *A Narrative of the Life and Travels of Mrs. Nancy Prince* : titre anglais conservé (titre français d’édition non confirmé).
