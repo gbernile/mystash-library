@@ -284,3 +284,4 @@ Use the established French forms consistently in titles, citations and body text
 - Paul Carus — *The Gospel of Buddha* : *L’Évangile du Bouddha*.
 - Rabindranath Tagore — *Gitanjali: Song Offerings* : *L’Offrande lyrique*.
 - Arthur Schopenhauer — *The Wisdom of Life* : *Aphorismes sur la sagesse dans la vie*.
+- Épictète — *Discourses* : *Entretiens*.
