@@ -227,3 +227,6 @@ Use the established French forms consistently in titles, citations and body text
 | external / internal sanctions (Mill) | sanctions externes / internes |
 | Wonderful Adventures of Mrs. Seacole in Many Lands — Mary Seacole | Wonderful Adventures of Mrs. Seacole in Many Lands — Mary Seacole (French title unverified) |
 | Illusions — James Sully | Les Illusions des sens et de l’esprit — James Sully |
+| Progress and Poverty — Henry George | Progrès et pauvreté — Henry George |
+| economic rent (George) | rente (foncière) |
+| colonial or metayer system (George) | système du colonat ou du métayage |
