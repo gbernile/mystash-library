@@ -273,3 +273,4 @@ Use the established French forms consistently in titles, citations and body text
 - Charles Babbage — *On the Economy of Machinery and Manufactures* : *Traité sur l’économie des machines et des manufactures*.
 - Samuel Smiles — *Thrift* : *L’Épargne*.
 - Auteurs anciens — *The Bible (King James Version)* : *La Bible (version du roi Jacques)*.
+- Texte coranique traditionnel — *The Koran* : *Le Coran*.
