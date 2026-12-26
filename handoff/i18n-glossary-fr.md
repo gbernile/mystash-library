@@ -241,3 +241,4 @@ Use the established French forms consistently in titles, citations and body text
 - O. Henry — *Short Fiction* : *Nouvelles* ; traductions descriptives des titres d’histoires, à confirmer selon édition.
 - Galilée — *Sidereus Nuncius* : *Le Messager des étoiles* (aussi *Le Messager céleste*).
 - *La Bhagavad-Gita (Le Chant céleste)* — Arjuna, Krishna, Vyasa ; dharma, yoga, karma.
+- Platon — *Apology* : *Apologie de Socrate* ; Mélétos, Anytos, Lycon ; le signe divin de Socrate (daimôn).
