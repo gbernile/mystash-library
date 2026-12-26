@@ -8,3 +8,5 @@
 
 - the-pleasures-of-life-005, deepDive: “the law of 1871 that gave working people in Britain bank holidays” — Suggested precision: “the 1871 law that established bank holidays in Britain”; designation of bank holidays is not necessarily a universal entitlement to paid leave or days off.
 - the-pleasures-of-life-024, insight: “Within a few years scientists were finding out.” — The cited dates (1842 and around 1860 in the deepDive) are nearly 18 years apart. Suggested wording: “Within two decades scientists were finding out.” Leave the original quotation unchanged.
+
+| pushing-to-the-front | 020 | « extravagance of foolish expenditures » (sourceQuote) | Possible typographical error: « extravagance or foolish expenditures ». Verify against the 1911 edition before changing; the French renders the apparent combined meaning. |

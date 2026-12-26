@@ -260,3 +260,4 @@ Use the established French forms consistently in titles, citations and body text
 - Carl Hilty — *Happiness: Essays on the Meaning of Life* : *Le Bonheur : essais sur le sens de la vie* (titre d’édition à confirmer).
 - Havelock Ellis — *The Dance of Life* : *La Danse de la vie*.
 - John Lubbock — *The Pleasures of Life* : titre anglais conservé.
+- Orison Swett Marden — *Pushing to the Front* : titre anglais conservé.
