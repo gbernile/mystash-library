@@ -266,3 +266,4 @@ Use the established French forms consistently in titles, citations and body text
 - William Graham Sumner — *What Social Classes Owe to Each Other* : titre anglais conservé.
 - Pierre Kropotkine — *The Conquest of Bread* : *La Conquête du pain*.
 - Andrew Carnegie — *The Gospel of Wealth and Other Timely Essays* : titre anglais conservé.
+- Ida M. Tarbell — *The History of the Standard Oil Company* : titre anglais conservé.
