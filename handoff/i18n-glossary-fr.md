@@ -269,3 +269,4 @@ Use the established French forms consistently in titles, citations and body text
 - Ida M. Tarbell — *The History of the Standard Oil Company* : titre anglais conservé.
 - Frédéric Bastiat — *Harmonies of Political Economy* : *Harmonies économiques*.
 - Olive Schreiner — *Woman and Labour* : *La Femme et le travail*.
+- William Stanley Jevons — *Political Economy* : *Économie politique*.

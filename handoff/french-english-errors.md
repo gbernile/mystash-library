@@ -16,3 +16,5 @@
 | physics-and-politics | 009 | “He wrote these essays between 1867 and 1872, while Prussia was winning a run of short wars and Germany was becoming an empire.” | “He wrote these essays between 1867 and 1872, in the wake of Prussia’s victories over Denmark (1864) and Austria (1866) and during its war with France (1870–1871), which accompanied German unification.” The first two wars predate the stated writing period. |
 
 | what-social-classes-owe-to-each-other | 017 | “Who elected these legislators.” | “Who elected these legislators?” (question mark; verify against the cited English edition; quotation may reproduce its punctuation) |
+
+| political-economy-jevons | 025 | “Having said that prediction is impossible” (deepDive) | “Having said that prediction with certainty is impossible” (the source and insight specify the impossibility of certainty, not of making any prediction). |
