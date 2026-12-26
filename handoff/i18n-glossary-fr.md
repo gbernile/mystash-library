@@ -239,3 +239,5 @@ Use the established French forms consistently in titles, citations and body text
 - Diogène Laërce — *Epicurus: Life, Letters and Principal Doctrines* : *Épicure : vie, lettres et maximes capitales (livre X)* ; ataraxie ; aponie.
 - Olaudah Equiano — *The Interesting Narrative of the Life of Olaudah Equiano* : *Le Récit intéressant de la vie d’Olaudah Equiano* (titre français retenu, intitulé d’édition à confirmer).
 - O. Henry — *Short Fiction* : *Nouvelles* ; traductions descriptives des titres d’histoires, à confirmer selon édition.
+- Galilée — *Sidereus Nuncius* : *Le Messager des étoiles* (aussi *Le Messager céleste*).
+- *La Bhagavad-Gita (Le Chant céleste)* — Arjuna, Krishna, Vyasa ; dharma, yoga, karma.
