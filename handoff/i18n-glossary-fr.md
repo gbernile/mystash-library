@@ -237,3 +237,4 @@ Use the established French forms consistently in titles, citations and body text
 - Oscar Wilde — *The Importance of Being Earnest* : *L’Importance d’être Constant* ; womanthrope : féminanthrope (néologisme).
 - Charles Darwin — *The Expression of the Emotions in Man and Animals* : *L’Expression des émotions chez l’homme et les animaux* ; antithesis : antithèse.
 - Diogène Laërce — *Epicurus: Life, Letters and Principal Doctrines* : *Épicure : vie, lettres et maximes capitales (livre X)* ; ataraxie ; aponie.
+- Olaudah Equiano — *The Interesting Narrative of the Life of Olaudah Equiano* : *Le Récit intéressant de la vie d’Olaudah Equiano* (titre français retenu, intitulé d’édition à confirmer).
