@@ -277,3 +277,4 @@ Use the established French forms consistently in titles, citations and body text
 - Auteurs anciens — *The Upanishads (Paramananda selection)* : *Les Upanishads (sélection de Paramananda)*.
 - Edwin Arnold — *The Light of Asia* : *La Lumière de l’Asie*.
 - Mencius — *The Sayings of Mencius (selection in Chinese Literature)* : *Les Paroles de Mencius (sélection dans Chinese Literature)*.
+- saint Augustin — *The City of God* : *La Cité de Dieu*.
