@@ -207,3 +207,6 @@ Use the established French forms consistently in titles, citations and body text
 | trust (Roman inheritance) | fidéicommis |
 | Leviathan — Thomas Hobbes | Léviathan — Thomas Hobbes |
 | commonwealth / sovereign (Hobbes) | État / souverain |
+| Two Treatises of Government — John Locke | Deux traités du gouvernement — John Locke |
+| express / tacit consent (Locke) | consentement exprès / tacite |
+| federative power (Locke) | pouvoir fédératif |
