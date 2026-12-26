@@ -299,3 +299,7 @@ Use the established French forms consistently in titles, citations and body text
 - Conteurs anonymes de la tradition — *The Thousand and One Nights (Lane, Volume I)* : *Les Mille et Une Nuits (Lane, volume I)*.
 - Dante Alighieri — *The Divine Comedy* : *La Divine Comédie*.
 - William Shakespeare — *Hamlet* : titre anglais conservé.
+
+- Johann Wolfgang von Goethe — *Faust, Part I* : *Faust, première partie* ; Méphistophélès, Marguerite.
+- Miguel de Cervantes — *Don Quixote* : *Don Quichotte* ; Sancho Panza, Dulcinée.
+- Léon Tolstoï — *War and Peace* : *Guerre et Paix* ; Pierre Bezoukhov, André, Marie, Natacha, Nicolas, Sonia, Lyssia Gory.
