@@ -278,3 +278,4 @@ Use the established French forms consistently in titles, citations and body text
 - Edwin Arnold — *The Light of Asia* : *La Lumière de l’Asie*.
 - Mencius — *The Sayings of Mencius (selection in Chinese Literature)* : *Les Paroles de Mencius (sélection dans Chinese Literature)*.
 - saint Augustin — *The City of God* : *La Cité de Dieu*.
+- Baruch Spinoza — *Ethics* : *L’Éthique*.
