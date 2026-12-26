@@ -290,3 +290,4 @@ Use the established French forms consistently in titles, citations and body text
 - Auteurs bouddhiques anciens — *The Diamond Sutra (Vajracchedikā, Beal translation)* : *Le Sūtra du diamant (Vajracchedikā, traduction de Beal)*.
 - Francis Bacon — *The Advancement of Learning* : *Du progrès et de la promotion des savoirs*.
 - Friedrich Nietzsche — *Beyond Good and Evil* : *Par-delà le bien et le mal*.
+- William James — *The Will to Believe and Other Essays in Popular Philosophy* : *La Volonté de croire*.
