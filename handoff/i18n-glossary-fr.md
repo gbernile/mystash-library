@@ -1,6 +1,6 @@
 # Glossaire français — Museum of Human Ideas
 
-**Title rule:** never use a dated title that is offensive today. Use a modern published title or retain the English title. Within quotations, translate the author’s own words faithfully.
+**Title rule:** use the published French title when it can be confirmed. Otherwise, translate it only if it is plain and works word for word in French (e.g. Histoire naturelle de Selborne); if not, retain the English title. Never invent descriptive titles or use old titles with offensive words. Do not stop to ask. Within quotations, translate the author’s own words faithfully.
 
 **Headline rule:** when the English headline is an instruction, use the French *tu* imperative, never the infinitive (e.g. « Compare les faits avant de décider », not « Comparer les faits avant de décider »). Keep statements and questions in their original mode.
 
@@ -55,7 +55,7 @@ Use the established French forms consistently in titles, citations and body text
 | surplus value (Marx) | plus-value |
 | use value / exchange value (economics) | valeur d’usage / valeur d’échange |
 | How to Live on 24 Hours a Day — Arnold Bennett | Comment vivre 24 heures par jour — Arnold Bennett |
-| The New State — Mary Parker Follett | The New State — Mary Parker Follett (no established French title verified) |
+| The New State — Mary Parker Follett | The New State — Mary Parker Follett |
 | The Art of War — ancient Calthrop ranks | Lu, Tsu, Wu (retain cited edition’s forms where meaning is uncertain) |
 | old measures: yard | verge (retain number and historic unit) |
 | Stoic: what is within our power | ce qui dépend de nous |
@@ -75,7 +75,7 @@ Use the established French forms consistently in titles, citations and body text
 | The Federalist Papers — Alexander Hamilton, James Madison, and John Jay | Le Fédéraliste — Alexander Hamilton, James Madison et John Jay |
 | junzi (Confucius) | homme de bien |
 | li (Confucius) | rites |
-| Newer Ideals of Peace — Jane Addams | Newer Ideals of Peace — Jane Addams (no established French title verified) |
+| Newer Ideals of Peace — Jane Addams | Newer Ideals of Peace — Jane Addams |
 | mutual benefit societies (Addams) | sociétés de secours mutuels |
 | settlement work (Addams) | travail des centres sociaux de quartier |
 | labor museum (Addams) | musée du travail |
@@ -89,7 +89,7 @@ Use the established French forms consistently in titles, citations and body text
 | Hermocrates | Hermocrate |
 | Archidamus | Archidamos |
 | Nicias | Nicias |
-| Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals — William James | Causeries pédagogiques et causeries aux étudiants sur quelques idéaux de la vie — William James (full title translated descriptively) |
+| Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals — William James | Causeries pédagogiques — William James |
 | association by contiguity / similarity (James) | association par contiguïté / similitude |
 | apperception (James) | aperception |
 | field of consciousness / stream of consciousness (James) | champ de conscience / courant de la conscience |
@@ -120,7 +120,7 @@ Use the established French forms consistently in titles, citations and body text
 | conspicuous leisure / conspicuous consumption (Veblen) | loisir ostentatoire / consommation ostentatoire |
 | pecuniary emulation (Veblen) | émulation pécuniaire |
 | instinct of workmanship (Veblen) | instinct du travail bien fait |
-| Narrative of the Life of Frederick Douglass — Frederick Douglass | Récit de la vie de Frederick Douglass — Frederick Douglass (editorial title variants exist) |
+| Narrative of the Life of Frederick Douglass — Frederick Douglass | La Vie de Frederick Douglass, esclave américain, écrite par lui-même — Frederick Douglass |
 | As a Man Thinketh — James Allen | L’Homme est le reflet de ses pensées — James Allen (other editorial titles exist) |
 | Flatland — Edwin A. Abbott | Flatland — Edwin A. Abbott |
 | Spaceland / Lineland / Pointland (Abbott) | Spaceland / Lineland / Pointland |
@@ -137,7 +137,7 @@ Use the established French forms consistently in titles, citations and body text
 | Discourse on the Method — René Descartes | Discours de la méthode — René Descartes |
 | provisional morality / methodical doubt (Descartes) | morale par provision / doute méthodique |
 | cogito | cogito |
-| The Humbugs of the World — P. T. Barnum | The Humbugs of the World — P. T. Barnum (no established French title verified) |
+| The Humbugs of the World — P. T. Barnum | The Humbugs of the World — P. T. Barnum |
 | humbug / Moon Hoax (Barnum) | fumisterie or fumiste / canular lunaire |
 | The Voyage of the Beagle — Charles Darwin | Voyage d’un naturaliste autour du monde — Charles Darwin |
 | viscacha / burrowing owl / fringing reef (Darwin) | viscache / chevêche des terriers / récif frangeant |
@@ -149,7 +149,7 @@ Use the established French forms consistently in titles, citations and body text
 | beneficence / self-command (Smith) | bienfaisance / maîtrise de soi |
 | invisible hand (Smith) | main invisible |
 | Up from Slavery — Booker T. Washington | Up from Slavery : Ascension d’un esclave émancipé — Booker T. Washington |
-| Unto This Last — John Ruskin | Jusqu’à ce dernier — John Ruskin (alternative titles exist) |
+| Unto This Last — John Ruskin | À ce dernier — John Ruskin |
 | mercantile economy / chaldron (Ruskin) | économie mercantile / chaldron |
 | The Devil’s Dictionary — Ambrose Bierce | Le Dictionnaire du diable — Ambrose Bierce |
 | On Friendship and On Old Age — Cicero | De l’amitié et de la vieillesse — Cicéron |
@@ -157,7 +157,7 @@ Use the established French forms consistently in titles, citations and body text
 | Science and Hypothesis — Henri Poincaré | La Science et l’Hypothèse — Henri Poincaré |
 | mathematical induction / mathematical continuum (Poincaré) | raisonnement par récurrence / continu mathématique |
 | conventionalism / frame of reference (Poincaré) | conventionnalisme / référentiel |
-| The Mind in the Making — James Harvey Robinson | The Mind in the Making — James Harvey Robinson (no established French title verified) |
+| The Mind in the Making — James Harvey Robinson | The Mind in the Making — James Harvey Robinson |
 | rationalization / reverie / creative thought (Robinson) | rationalisation / rêverie / pensée créatrice |
 | Lombard Street — Walter Bagehot | Lombard Street ou le marché financier en Angleterre — Walter Bagehot |
 | bill of exchange / discounting (Bagehot) | effet de commerce / escompte |
@@ -171,7 +171,7 @@ Use the established French forms consistently in titles, citations and body text
 | custom / mitigated skepticism (Hume) | habitude / scepticisme mitigé |
 | Cyropaedia — Xenophon | Cyropédie : L’Éducation de Cyrus — Xénophon |
 | Astyages / Cambyses / Pheraulas / Cyaxares / Sacas | Astyage / Cambyse / Phéraulas / Cyaxare / Sace |
-| The Fairy-Land of Science — Arabella B. Buckley | The Fairy-Land of Science — Arabella B. Buckley (French title to verify) |
+| The Fairy-Land of Science — Arabella B. Buckley | The Fairy-Land of Science — Arabella B. Buckley |
 | roches moutonnées / flower constancy / pollinia (Buckley) | roches moutonnées / constance florale / pollinies |
 | Psychology: Briefer Course — William James | Précis de psychologie — William James |
 | knowledge by acquaintance / social self (James) | connaissance directe / moi social |
@@ -221,13 +221,13 @@ Use the established French forms consistently in titles, citations and body text
 | The Condition of the Working Class in England — Friedrich Engels | La Situation de la classe laborieuse en Angleterre — Friedrich Engels |
 | spinning jenny / reserve army (Engels) | machine à filer Jenny / armée de réserve |
 | The Happy Prince — Oscar Wilde | Le Prince heureux — Oscar Wilde |
-| The Remarkable Rocket (Wilde) | La Fusée remarquable (editorial title variants exist) |
-| Six Lectures on Light — John Tyndall | Six Lectures on Light — John Tyndall (historical French title unverified) |
+| The Remarkable Rocket (Wilde) | La Fameuse Fusée |
+| Six Lectures on Light — John Tyndall | La Lumière : six leçons faites en Amérique — John Tyndall |
 | polarization / refraction (Tyndall) | polarisation / réfraction |
 | Utilitarianism — John Stuart Mill | L’Utilitarisme — John Stuart Mill |
 | duties of perfect / imperfect obligation (Mill) | devoirs d’obligation parfaite / imparfaite |
 | external / internal sanctions (Mill) | sanctions externes / internes |
-| Wonderful Adventures of Mrs. Seacole in Many Lands — Mary Seacole | Wonderful Adventures of Mrs. Seacole in Many Lands — Mary Seacole (French title unverified) |
+| Wonderful Adventures of Mrs. Seacole in Many Lands — Mary Seacole | Wonderful Adventures of Mrs. Seacole in Many Lands — Mary Seacole |
 | Illusions — James Sully | Les Illusions des sens et de l’esprit — James Sully |
 | Progress and Poverty — Henry George | Progrès et pauvreté — Henry George |
 | economic rent (George) | rente (foncière) |
@@ -239,25 +239,25 @@ Use the established French forms consistently in titles, citations and body text
 - Oscar Wilde — *The Importance of Being Earnest* : *L’Importance d’être Constant* ; womanthrope : féminanthrope (néologisme).
 - Charles Darwin — *The Expression of the Emotions in Man and Animals* : *L’Expression des émotions chez l’homme et les animaux* ; antithesis : antithèse.
 - Diogène Laërce — *Epicurus: Life, Letters and Principal Doctrines* : *Épicure : vie, lettres et maximes capitales (livre X)* ; ataraxie ; aponie.
-- Olaudah Equiano — *The Interesting Narrative of the Life of Olaudah Equiano* : *Le Récit intéressant de la vie d’Olaudah Equiano* (titre français retenu, intitulé d’édition à confirmer).
-- O. Henry — *Short Fiction* : *Nouvelles* ; traductions descriptives des titres d’histoires, à confirmer selon édition.
+- Olaudah Equiano — *The Interesting Narrative of the Life of Olaudah Equiano* : *Ma véridique histoire*.
+- O. Henry — *Short Fiction* : *Nouvelles* ; traductions descriptives des titres d’histoires.
 - Galilée — *Sidereus Nuncius* : *Le Messager des étoiles* (aussi *Le Messager céleste*).
 - *La Bhagavad-Gita (Le Chant céleste)* — Arjuna, Krishna, Vyasa ; dharma, yoga, karma.
 - Platon — *Apology* : *Apologie de Socrate* ; Mélétos, Anytos, Lycon ; le signe divin de Socrate (daimôn).
-- Thomas Henry Huxley — *Science and Education* : titre anglais conservé (titre français d’édition non confirmé).
+- Thomas Henry Huxley — *Science and Education* : titre anglais conservé.
 - Homère — *The Odyssey* : *L’Odyssée* ; Ulysse, Pénélope, Télémaque, Nausicaa, Circé, Calypso, Polyphème, Ithaque.
-- Jane Addams — *Twenty Years at Hull-House* : titre anglais conservé (titre français d’édition non confirmé) ; Hull-House ; settlement : centre social de quartier selon contexte.
+- Jane Addams — *Twenty Years at Hull-House* : titre anglais conservé ; Hull-House ; settlement : centre social de quartier selon contexte.
 - Aristote — *Poetics* : *Poétique* ; mimesis : imitation ; catharsis : catharsis ; péripétie, reconnaissance.
-- Gilbert White — *The Natural History of Selborne* : *Histoire naturelle de Selborne* (titre d’édition à confirmer).
-- Yung Wing — *My Life in China and America* : titre anglais conservé (titre français d’édition non confirmé) ; Yung Wing, Hong Kong, Canton.
-- Sigmund Freud — *Dream Psychology* : titre anglais conservé (titre français d’édition non confirmé) ; travail du rêve, contenu manifeste, contenu latent, refoulement.
-- Zhuangzi — *Zhuangzi (Tchouang-tseu : mystique, moraliste et réformateur social)* ; Tao (Dao), Tchouang-tseu (Zhuangzi) ; sous-titre français d’édition à confirmer.
-- Nancy Prince — *A Narrative of the Life and Travels of Mrs. Nancy Prince* : titre anglais conservé (titre français d’édition non confirmé).
-- John Tyndall — *Forms of Water* : *Les Formes de l’eau : nuages et rivières, glace et glaciers* (titre d’édition à confirmer).
+- Gilbert White — *The Natural History of Selborne* : *Histoire naturelle de Selborne*.
+- Yung Wing — *My Life in China and America* : titre anglais conservé ; Yung Wing, Hong Kong, Canton.
+- Sigmund Freud — *Dream Psychology* : titre anglais conservé ; travail du rêve, contenu manifeste, contenu latent, refoulement.
+- Zhuangzi — *Zhuangzi* ; Tao (Dao), Tchouang-tseu (Zhuangzi).
+- Nancy Prince — *A Narrative of the Life and Travels of Mrs. Nancy Prince* : titre anglais conservé.
+- John Tyndall — *Forms of Water* : *Les Glaciers et les transformations de l’eau*.
 - Les Trois Initiés — *The Kybalion* : *Le Kybalion* ; mentalisme, correspondance, vibration, polarité, rythme, causalité, genre.
 - Sénèque — *On Benefits* : *Des bienfaits* ; bienfait, reconnaissance, ingratitude.
-- Arnold Bennett — *The Human Machine* : *La Machine humaine* (titre d’édition à confirmer).
-- Carl Hilty — *Happiness: Essays on the Meaning of Life* : *Le Bonheur : essais sur le sens de la vie* (titre d’édition à confirmer).
+- Arnold Bennett — *The Human Machine* : *La Machine humaine*.
+- Carl Hilty — *Happiness: Essays on the Meaning of Life* : *Le Bonheur : essais sur le sens de la vie*.
 - Havelock Ellis — *The Dance of Life* : *La Danse de la vie*.
 - John Lubbock — *The Pleasures of Life* : titre anglais conservé.
 - Orison Swett Marden — *Pushing to the Front* : titre anglais conservé.
