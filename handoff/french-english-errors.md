@@ -25,3 +25,5 @@
 | light-of-asia | 025 | « the gilded clouds are curled By steep or gentle slopes » (sourceQuote) | Possible missing punctuation between curled and By; verify against the cited Gutenberg edition before changing the quotation. |
 
 | sayings-of-mencius | 011 | « Hwan of Ts’e and Wan of Ts’in » (deepDive) | Possible ambiguity in historical romanization: the opening of Mencius 1A7 refers to Duke Huan of Qi and Duke Wen of Jin (晉文, not Qin 秦). Verify the cited Legge edition before correcting; use standardized Huan of Qi and Wen of Jin if it is an edition/transcription issue. |
+
+| critique-pure-reason | 004 | “which, however, we have itself borrowed from experience” (sourceQuote) | Possible grammatical transcription error in the Meiklejohn quotation: “which, however, we have borrowed from experience” or “which, however, is itself borrowed from experience”. Verify against the cited English edition before changing; the French preserves the intended meaning. |

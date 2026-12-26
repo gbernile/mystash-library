@@ -279,3 +279,4 @@ Use the established French forms consistently in titles, citations and body text
 - Mencius — *The Sayings of Mencius (selection in Chinese Literature)* : *Les Paroles de Mencius (sélection dans Chinese Literature)*.
 - saint Augustin — *The City of God* : *La Cité de Dieu*.
 - Baruch Spinoza — *Ethics* : *L’Éthique*.
+- Emmanuel Kant — *Critique of Pure Reason* : *Critique de la raison pure*.
