@@ -218,3 +218,5 @@ Use the established French forms consistently in titles, citations and body text
 | scientific management / time study (Taylor) | organisation scientifique du travail / étude des temps |
 | The Condition of the Working Class in England — Friedrich Engels | La Situation de la classe laborieuse en Angleterre — Friedrich Engels |
 | spinning jenny / reserve army (Engels) | machine à filer Jenny / armée de réserve |
+| The Happy Prince — Oscar Wilde | Le Prince heureux — Oscar Wilde |
+| The Remarkable Rocket (Wilde) | La Fusée remarquable (editorial title variants exist) |
