@@ -262,3 +262,4 @@ Use the established French forms consistently in titles, citations and body text
 - John Lubbock — *The Pleasures of Life* : titre anglais conservé.
 - Orison Swett Marden — *Pushing to the Front* : titre anglais conservé.
 - Arthur Quiller-Couch — *On the Art of Writing* : titre anglais conservé.
+- Walter Bagehot — *Physics and Politics* : titre anglais conservé.
