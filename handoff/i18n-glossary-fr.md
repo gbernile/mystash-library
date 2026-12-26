@@ -282,3 +282,4 @@ Use the established French forms consistently in titles, citations and body text
 - Emmanuel Kant — *Critique of Pure Reason* : *Critique de la raison pure*.
 - Friedrich Nietzsche — *Thus Spake Zarathustra* : *Ainsi parlait Zarathoustra*.
 - Paul Carus — *The Gospel of Buddha* : *L’Évangile du Bouddha*.
+- Rabindranath Tagore — *Gitanjali: Song Offerings* : *L’Offrande lyrique*.
