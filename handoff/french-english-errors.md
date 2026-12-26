@@ -14,3 +14,5 @@
 | art-of-writing | 016 | sourceQuote: “its’s” | Possible typo for “is’s” in the quotation (the insight refers to “is” and “was”; verify the cited edition before editing the quotation). |
 
 | physics-and-politics | 009 | “He wrote these essays between 1867 and 1872, while Prussia was winning a run of short wars and Germany was becoming an empire.” | “He wrote these essays between 1867 and 1872, in the wake of Prussia’s victories over Denmark (1864) and Austria (1866) and during its war with France (1870–1871), which accompanied German unification.” The first two wars predate the stated writing period. |
+
+| what-social-classes-owe-to-each-other | 017 | “Who elected these legislators.” | “Who elected these legislators?” (question mark; verify against the cited English edition; quotation may reproduce its punctuation) |

@@ -263,3 +263,4 @@ Use the established French forms consistently in titles, citations and body text
 - Orison Swett Marden — *Pushing to the Front* : titre anglais conservé.
 - Arthur Quiller-Couch — *On the Art of Writing* : titre anglais conservé.
 - Walter Bagehot — *Physics and Politics* : titre anglais conservé.
+- William Graham Sumner — *What Social Classes Owe to Each Other* : titre anglais conservé.
