@@ -1,0 +1,384 @@
+{
+  "language": "fr",
+  "book": "six-lectures-light",
+  "title": "Six Lectures on Light",
+  "author": "John Tyndall",
+  "reviewed": false,
+  "cards": {
+    "six-lectures-light-001": {
+      "headline": "Un miroir peut doubler la déviation d’un faisceau",
+      "insight": "Tourne un miroir plan : le faisceau réfléchi pivote d’un angle deux fois plus grand que celui du miroir. Cela vaut si le faisceau incident reste fixe et que le miroir tourne dans le plan des rayons incident et réfléchi.",
+      "takeaway": "Observe à quelle vitesse se déplace le reflet d’un objet immobile quand tu inclines un petit miroir sous l’éclairage ordinaire d’une pièce.",
+      "sourceQuote": "En portant l’index du miroir à 1, le faisceau réfléchi coupe l’arc en 2 ; en portant l’index à 2, l’arc est coupé en 4 ; en portant l’index à 3, l’arc est coupé en 6 ; en portant l’index à 4, l’arc est coupé en 8 ; enfin, en portant l’index à 5, l’arc est coupé en 10 (comme sur la figure). Dans chaque cas, le faisceau réfléchi parcourt un angle double de celui parcouru par le miroir.",
+      "sourceCitation": "Six Lectures on Light, conférence I, section 3 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Imagine une droite perpendiculaire à la surface d’un miroir plan. La lumière arrive en formant un angle avec cette droite et repart en formant le même angle de l’autre côté. Tourne le miroir, et la droite tourne avec lui. Si le faisceau incident reste fixe et que la loi de la réflexion s’applique toujours, le faisceau réfléchi doit pivoter deux fois plus que le miroir.\n\nTyndall montre cet effet en indiquant les positions successives du faisceau réfléchi sur une échelle graduée. Son dispositif permet de voir facilement cette relation. Il aide aussi à comprendre pourquoi un miroir est utile pour détecter de très petits mouvements qu’il serait difficile de remarquer directement.\n\nLa règle s’applique au miroir plan et à la disposition géométrique décrite ici. La position exacte d’une tache de lumière réfléchie dépend de la distance et de l’orientation de la surface sur laquelle elle se projette. Il faut distinguer l’angle, qui suit la règle, de la distance, qui dépend aussi de la disposition des éléments.",
+      "bridgePrompt": "Pourquoi un tout petit mouvement du miroir change-t-il autant son reflet ?",
+      "question": "Que fait le faisceau réfléchi dans le dispositif de Tyndall quand le miroir tourne ?",
+      "options": [
+        "Il pivote d’un angle double de celui du miroir",
+        "Il pivote d’un angle exactement égal à celui du miroir",
+        "Il pivote de la moitié de l’angle du miroir"
+      ]
+    },
+    "six-lectures-light-002": {
+      "headline": "Quand une surface transparente devient un miroir",
+      "insight": "Quand la lumière passe d’un milieu qui la réfracte davantage vers un milieu qui la réfracte moins, elle peut être renvoyée tout entière vers l’intérieur au lieu de traverser la surface qui les sépare, si elle l’atteint sous un angle assez oblique.",
+      "takeaway": "Cherche des reflets semblables à ceux d’un miroir à l’intérieur d’un verre d’eau en le regardant de plusieurs positions sous l’éclairage ordinaire d’une pièce.",
+      "sourceQuote": "La réflexion totale ne se produit jamais que lorsqu’un rayon tend à passer d’un milieu plus réfringent à un milieu moins réfringent ; mais, dans ce cas, lorsque l’obliquité est suffisante, elle se produit toujours. Le mirage du désert et d’autres apparitions fantomatiques dans l’atmosphère lui sont en partie dus. Lorsque, par exemple, le soleil chauffe une étendue de sable, la couche d’air en contact avec le sable devient plus légère et moins réfringente que l’air qui la surmonte : par conséquent, les rayons qui proviennent d’un objet éloigné et frappent très obliquement la surface de la couche échauffée sont parfois totalement réfléchis vers le haut, produisant ainsi des images semblables à celles que produit l’eau.",
+      "sourceCitation": "Six Lectures on Light, conférence I, section 4 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Nous avons tendance à penser que les matériaux transparents laissent passer la lumière. Mais la lumière change de direction quand elle passe de certains matériaux à d’autres. Quand elle va d’un milieu plus réfringent vers un milieu qui l’est moins, l’angle sous lequel elle peut passer de l’un à l’autre a une limite. Au-delà de cet angle, elle est entièrement réfléchie vers son milieu d’origine.\n\nTyndall se sert de cet effet pour expliquer en partie certains phénomènes étranges de l’atmosphère, dont les mirages. Il décrit la lumière qui rencontre, près du sol, de l’air plus chaud dont le pouvoir de réfraction diffère de celui de l’air plus froid au-dessus. Un véritable mirage peut aussi se former lorsque la lumière se courbe progressivement au fil des variations de température de l’air.\n\nCe principe a une importance pratique : il explique comment une surface de séparation peut avoir différents effets sur des rayons selon leur direction. Une surface qui laisse normalement passer la lumière peut se comporter comme un miroir dans d’autres conditions. Ce qui compte, c’est la différence de pouvoir de réfraction et l’angle sous lequel la lumière arrive à la surface.",
+      "bridgePrompt": "Pourquoi la surface qui sépare deux milieux transparents peut-elle réfléchir la lumière comme un miroir ?",
+      "question": "Dans quel cas, selon Tyndall, la réflexion totale interne peut-elle se produire ?",
+      "options": [
+        "D’un milieu moins réfringent vers un milieu plus réfringent, sous un angle assez grand",
+        "Entre deux milieux de même pouvoir de réfraction, si l’angle est assez grand",
+        "D’un milieu plus réfringent vers un milieu moins réfringent, sous un angle assez grand"
+      ]
+    },
+    "six-lectures-light-003": {
+      "headline": "La lumière d’une lune de Jupiter n’arrive pas instantanément",
+      "insight": "Rømer a remarqué que les éclipses d’une lune de Jupiter semblaient se produire de plus en plus tard à mesure que la Terre s’éloignait. Il a expliqué ce retard par le temps que mettait la lumière à parcourir la distance supplémentaire.",
+      "takeaway": "Attends un peu avant de renvoyer un message par une connexion lente pour te rappeler qu’un signal qui tarde ne signifie pas forcément qu’un événement a été manqué.",
+      "sourceQuote": "Environ six mois plus tard, la Terre se trouvant alors de l’autre côté de son orbite, lorsque la petite lune aurait dû faire sa centième apparition, on constata qu’elle n’était pas ponctuelle : elle avait 15 bonnes minutes de retard sur l’heure calculée. Son apparition avait d’ailleurs été graduellement retardée à mesure que la Terre se retirait vers la partie de son orbite la plus éloignée de Jupiter. Rømer raisonna ainsi : « Si j’avais pu rester de l’autre côté de l’orbite de la Terre, la lune aurait peut-être toujours paru à l’instant voulu ; un observateur placé là aurait probablement vu la lune il y a 15 minutes, le retard dans mon cas tenant au fait qu’il faut 15 minutes à la lumière pour aller du lieu où j’ai fait ma première observation jusqu’à ma position actuelle. »",
+      "sourceCitation": "Six Lectures on Light, conférence I, section 5 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Un observateur qui s’attend à voir un événement régulier à une heure donnée compte sur le signal qui lui parvient. Tyndall raconte comment les apparitions d’une lune de Jupiter se sont répétées avec un retard croissant sur l’heure prévue, à mesure que la Terre s’éloignait de la planète. Rømer a estimé que l’événement lui-même n’avait pas forcément changé.\n\nIl a plutôt avancé que la lumière devait parcourir une plus grande distance pour atteindre l’observateur. Tyndall inclut ce récit dans sa première conférence pour montrer que la lumière ne traverse pas instantanément l’espace. Les valeurs numériques données dans ce récit historique ne correspondent pas aux valeurs précises actuelles. L’intérêt de ce raisonnement est de relier la distance au temps que met une information à nous parvenir.\n\nPour expliquer le phénomène ainsi, il faut distinguer deux instants : celui où un événement se produit réellement et celui où son signal parvient à l’observateur. Cette différence est parfois sans importance quand les distances sont très courtes. À l’échelle du système solaire, elle peut nous renseigner sur la vitesse de propagation de la lumière.",
+      "bridgePrompt": "Comment le temps de trajet d’un signal peut-il faire paraître un événement en retard ?",
+      "question": "Comment Rømer a-t-il expliqué le retard croissant des apparitions d’une lune de Jupiter ?",
+      "options": [
+        "La lumière devait aller plus loin quand la Terre s’éloignait",
+        "Les horloges marchaient autrement quand la Terre s’éloignait",
+        "La lune tournait plus lentement quand la Terre s’éloignait"
+      ]
+    },
+    "six-lectures-light-004": {
+      "headline": "Chacun voit un arc-en-ciel légèrement différent",
+      "insight": "L’arc-en-ciel que tu vois dépend de la position de tes yeux. Une autre personne à côté de toi voit la lumière qui lui arrive d’autres gouttes d’eau, même si les deux arcs se ressemblent presque parfaitement.",
+      "takeaway": "Contemple un arc-en-ciel avec quelqu’un et remarque comment chacun de vous décrit l’endroit où il apparaît.",
+      "sourceQuote": "D’après ce qui vient d’être dit, il est clair que deux observateurs placés côte à côte ou l’un au-dessus de l’autre, et même les deux yeux d’un même observateur, ne voient pas exactement le même arc. La position de la base du cône change avec celle de son sommet. Et il ne nous est pas difficile ici de répondre à une question souvent posée : celle de savoir si l’on voit jamais un arc-en-ciel se refléter dans l’eau.",
+      "sourceCitation": "Six Lectures on Light, conférence I, section 6 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Un arc-en-ciel apparaît dans une direction qui dépend du trajet de la lumière, du Soleil à une goutte d’eau, puis jusqu’à un observateur. On peut se représenter l’arc visible comme une partie d’un cône dont le sommet se trouve à l’œil de l’observateur.\n\nTyndall explique que quand l’œil change de position, le cône change lui aussi. Même les deux yeux d’un observateur voient des arcs-en-ciel légèrement différents. Cet effet tient à la relation entre l’observateur, la lumière et les gouttes d’eau. L’arc-en-ciel n’est pas un objet solide suspendu à une distance fixe de tous ceux qui le regardent.\n\nCela explique pourquoi un arc-en-ciel peut sembler suivre quelqu’un qui traverse un champ. À mesure que l’œil change de position, d’autres gouttes envoient les rayons qui conviennent dans sa direction. Les gouttes elles-mêmes ne se déplacent pas nécessairement de la même façon que l’observateur. Ce n’est pas parce qu’un arc lumineux semble apparaître au même endroit du ciel pour tous que chacun reçoit exactement les mêmes rayons.",
+      "bridgePrompt": "Pourquoi un arc-en-ciel semble-t-il se déplacer lorsque tu changes de position ?",
+      "question": "Qu’est-ce qui détermine le sommet du cône imaginaire de l’arc-en-ciel décrit par Tyndall ?",
+      "options": [
+        "La position du nuage le plus proche au-dessus",
+        "La position d’une goutte de pluie particulière",
+        "La position de l’œil de la personne qui regarde"
+      ]
+    },
+    "six-lectures-light-005": {
+      "headline": "Deux prismes dévient la lumière sans disperser ses couleurs",
+      "insight": "Dévier la lumière et disperser ses couleurs sont deux effets différents. Dollond a associé des verres différents pour annuler la dispersion des couleurs tout en conservant une certaine déviation de la lumière.",
+      "takeaway": "Cherche des franges colorées au bord d’objets ordinaires en les regardant à travers une loupe sous l’éclairage d’une pièce.",
+      "sourceQuote": "Dollond prouva par la suite qu’en combinant deux espèces de verre différentes, on peut éteindre les couleurs tout en conservant un résidu de réfraction, et il employa ce résidu dans la construction de lentilles achromatiques (lentilles ne produisant aucune couleur), que Newton croyait impossibles. En opposant à un prisme d’eau, c’est-à-dire de l’eau contenue dans un vase en forme de coin aux parois de verre (B, fig. 8), un coin de verre (à droite de B), on peut vous en faire ici la démonstration. Nous avons d’abord sur l’écran la position (en pointillé) du faisceau non réfracté ; puis nous produisons l’étroit spectre de l’eau (W) ; enfin, en introduisant un prisme de flint, nous ramenons le faisceau par réfraction jusqu’à ce que la couleur disparaisse (en A).",
+      "sourceCitation": "Six Lectures on Light, conférence I, section 7 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Un prisme dévie la lumière à son entrée et à sa sortie. La déviation varie selon les couleurs, ce qui peut créer des franges colorées quand des lentilles doivent former une image nette. Newton croyait impossible de corriger ce problème tout en tirant parti de la déviation.\n\nTyndall raconte comment Dollond a exploité des matériaux qui dispersent les couleurs à des degrés différents. En opposant deux verres de natures différentes, il pouvait annuler une grande partie de la séparation des couleurs et conserver une partie de la déviation générale. Il s’est servi de cette idée dans des lentilles destinées à atténuer les franges colorées indésirables.\n\nVoilà un exemple de deux effets qui semblent indissociables quand on ne les observe que dans un seul type de matériau, mais que l’on parvient à distinguer. En associant des matériaux aux propriétés optiques différentes, on peut compenser ces effets l’un par l’autre. Les lentilles réelles peuvent encore présenter des imperfections. Ce procédé ne garantit pas une correction parfaite des couleurs dans toutes les conditions, mais il a contribué à produire des images plus nettes.",
+      "bridgePrompt": "Comment une lentille peut-elle dévier la lumière sans laisser de frange colorée ?",
+      "question": "Qu’a montré Dollond en associant différents types de verre ?",
+      "options": [
+        "La dispersion des couleurs augmentait toujours si on ramenait le faisceau par réfraction",
+        "On pouvait annuler la dispersion des couleurs en gardant une certaine déviation",
+        "On pouvait annuler la dispersion des couleurs seulement en supprimant la déviation"
+      ]
+    },
+    "six-lectures-light-006": {
+      "headline": "Mélanger des lumières n’est pas mélanger des pigments",
+      "insight": "Mélanger des pigments bleus et jaunes peut donner du vert, mais additionner des lumières bleue et jaune peut donner du blanc. Mélanger des lumières colorées et mélanger des matières colorées sont deux procédés différents.",
+      "takeaway": "Cherche les minuscules points colorés d’une image imprimée et compare son aspect à celui d’une image en couleurs sur ton écran.",
+      "sourceQuote": "Vous trouverez affirmé dans bien des livres que la lumière bleue et la lumière jaune, mêlées, produisent du vert. Mais nous venons de prouver que le bleu et le jaune sont des couleurs complémentaires, dont le mélange produit du blanc. Le mélange des pigments bleus et jaunes produit incontestablement du vert, mais mélanger des pigments est tout autre chose que mélanger des lumières.",
+      "sourceCitation": "Six Lectures on Light, conférence I, section 8 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall relève une erreur dans certains livres de son époque. Les lumières bleue et jaune peuvent donner ensemble une impression de blanc si leurs teintes et quantités sont bien choisies. En revanche, des pigments bleus et jaunes donnent souvent un mélange vert. Les deux procédés ne sont pas équivalents.\n\nQuand plusieurs faisceaux de lumière atteignent un œil ensemble, leurs apports s’additionnent. Un pigment joue un autre rôle : il absorbe une partie de la lumière qui tombe sur lui, laissant le reste être réfléchi ou diffusé. Quand on mélange des pigments, chacun peut absorber une partie de la lumière que l’autre aurait sinon réfléchie.\n\nLes couleurs obtenues dépendent des propriétés précises des lumières et des pigments en jeu. Toutes les lumières bleues et jaunes ne donneront pas du blanc, et tous les pigments bleus et jaunes ne donneront pas le même vert. La distinction entre additionner les apports de lumière et en retrancher une partie est utile pour comparer les couleurs produites par les écrans, les lampes, la peinture et l’imprimerie. Elles peuvent se ressembler sans avoir été formées de la même façon.",
+      "bridgePrompt": "Pourquoi mélanger des peintures donne-t-il des résultats différents du mélange de lumières colorées ?",
+      "question": "Quelle différence explique les exemples de mélange de couleurs de Tyndall ?",
+      "options": [
+        "Les lumières colorées retirent de la lumière, alors que les pigments en ajoutent",
+        "Les lumières colorées s’additionnent, alors que les pigments en absorbent une partie",
+        "Les pigments colorés agissent tout comme des faisceaux de lumière additionnés"
+      ]
+    },
+    "six-lectures-light-007": {
+      "headline": "Deux notes proches produisent un son pulsé",
+      "insight": "Deux notes de hauteurs légèrement différentes peuvent se combiner en un battement régulier. Leurs vibrations renforcent et affaiblissent tour à tour le son qui en résulte, à mesure que l’une prend de l’avance sur l’autre.",
+      "takeaway": "Écoute, à un volume confortable, les variations régulières d’intensité du son dans un enregistrement où l’on accorde des instruments.",
+      "sourceQuote": "À la 101e vibration du diapason le plus rapide, ils coïncideront de nouveau, ce diapason ayant alors gagné sur l’autre une vibration entière, ou une longueur d’onde entière. Mais un peu de réflexion montrera clairement qu’à la 50e vibration, [l’un des deux diapasons tend à produire une] condensation là où l’autre tend à produire une raréfaction ; sous l’action conjointe des deux diapasons, le son s’éteint donc, et nous avons un instant de silence. Cela se produit lorsque l’un des diapasons a gagné une demi-longueur d’onde sur l’autre.",
+      "sourceCitation": "Six Lectures on Light, conférence II, section 5 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall part de deux diapasons qui donnent des notes de hauteurs légèrement différentes. Au début, leurs vibrations coïncident et se renforcent donc mutuellement. Le diapason qui vibre le plus vite prend progressivement de l’avance. Quand l’un est en avance d’un demi-cycle, son mouvement tend à s’opposer à celui de l’autre, et le son qui en résulte s’affaiblit.\n\nÀ mesure que le diapason le plus rapide continue de prendre de l’avance, leurs mouvements coïncident de nouveau. On entend une variation répétée de l’intensité du son, sans que ni l’un ni l’autre ait besoin de cesser de vibrer. Tyndall se sert des ondes sonores dans ses conférences sur la lumière parce qu’elles constituent un exemple familier pour introduire la notion d’interférence.\n\nQuand deux sources ont la même amplitude et que les ondes en jeu sont en opposition de phase, leurs effets peuvent s’annuler en un point donné. Si les amplitudes sont inégales, le son qui résulte de leur combinaison peut ne pas disparaître complètement. Le rythme des battements dépend de la différence de hauteur des deux notes. Les musiciens peuvent se servir de ce battement pour remarquer que deux notes censées être identiques ne le sont pas encore tout à fait.",
+      "bridgePrompt": "Pourquoi le son varie-t-il régulièrement quand on joue ensemble deux notes presque identiques ?",
+      "question": "Qu’est-ce qui produit les battements de deux notes de hauteurs proches ?",
+      "options": [
+        "Les vibrations s’arrêtent brièvement ensemble aux mêmes instants bien précis",
+        "Les vibrations finissent peu à peu par donner deux notes de même hauteur",
+        "Les vibrations se renforcent et s’affaiblissent alternativement"
+      ]
+    },
+    "six-lectures-light-008": {
+      "headline": "Pourquoi les films de savon chatoient",
+      "insight": "Une partie de la lumière se réfléchit sur la première surface d’un film de savon et une autre sur la seconde. Quand les deux ondes réfléchies se rencontrent, elles peuvent augmenter ou diminuer l’intensité de la lumière.",
+      "takeaway": "Observe les couleurs qui se déplacent à la surface d’une bulle de savon lorsqu’elle change sous l’éclairage ordinaire d’une pièce.",
+      "sourceQuote": "Mais une grande partie du faisceau pénètre dans le film, atteint sa seconde surface et se réfléchit de nouveau en partie. Les ondes issues de la seconde surface rebroussent ainsi chemin et talonnent celles de la première surface. Et, si l’épaisseur du film est telle qu’elle occasionne le retard nécessaire, les deux systèmes d’ondes interfèrent l’un avec l’autre, produisant, selon le cas, une lumière accrue ou diminuée.",
+      "sourceCitation": "Six Lectures on Light, conférence II, section 7 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Un film mince a deux surfaces. La lumière qui rencontre la première est réfléchie en partie, tandis qu’une autre partie traverse le film. Une fraction de cette dernière se réfléchit alors sur la seconde surface et traverse le film en sens inverse. Les deux ondes réfléchies parcourent des distances différentes avant de se retrouver.\n\nTyndall explique que lorsque l’épaisseur du film donne lieu à la différence de trajet nécessaire, les ondes peuvent se renforcer mutuellement ou s’annuler en partie. L’effet obtenu dépend de l’épaisseur, de l’angle et de la longueur d’onde de la lumière. La manière dont le film change contribue donc à expliquer les couleurs changeantes d’une bulle de savon.\n\nCe phénomène ne nécessite aucun colorant. C’est le comportement des ondes lumineuses au niveau du film qui rend certaines couleurs plus ou moins visibles par réflexion. Cet effet illustre aussi pourquoi un changement trop petit pour être perçu comme une différence de forme ou d’épaisseur d’un objet peut modifier fortement son aspect.",
+      "bridgePrompt": "Pourquoi voit-on parfois des couleurs vives et mouvantes sur un film de savon transparent ?",
+      "question": "D’où viennent les ondes qui interfèrent dans l’exemple du film chez Tyndall ?",
+      "options": [
+        "Uniquement de deux sources lumineuses distinctes, extérieures au film mince",
+        "De la première et de la seconde surface du film",
+        "Uniquement de la matière colorée qui se trouve à l’intérieur du film mince"
+      ]
+    },
+    "six-lectures-light-009": {
+      "headline": "Newton a mesuré de minuscules écarts grâce aux anneaux",
+      "insight": "Newton s’est servi de la courbure connue d’une surface de verre et des positions d’anneaux colorés pour calculer l’écart extraordinairement faible entre une surface plane et une surface courbe.",
+      "takeaway": "Mets une règle à côté d’un minuscule objet de la maison sur la photo que tu partages, pour donner une idée de sa taille.",
+      "sourceQuote": "Le calcul de Newton était précisément semblable. Son verre plan était tangent à son verre courbe. À partir de l’indice de réfraction et de la distance focale de ce dernier, il détermina le diamètre de la sphère dont son verre courbe formait un segment, mesura les distances de ses anneaux au point de contact et calcula l’écart entre le plan tangent et la surface courbe, exactement comme l’ingénieur calculerait la distance entre son plan tangent et la surface de la mer.",
+      "sourceCitation": "Six Lectures on Light, conférence II, section 8 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall explique un calcul que permet la disposition d’un morceau de verre plan contre un morceau courbe. L’écart entre leurs surfaces augmente d’une manière que l’on peut calculer à partir de la courbure connue. Les anneaux observés à différentes distances du point de contact fournissent des positions auxquelles Newton a pu calculer l’épaisseur de l’espace entre les verres.\n\nTyndall compare cette opération à celle d’un ingénieur qui calcule des distances entre un plan tangent et une surface courbe. Cette analogie vise à rendre le raisonnement plus facile à visualiser. Une forme aux dimensions connues peut servir de lien entre une distance directement mesurable et une autre qui, sans elle, serait difficile à mesurer.\n\nCette méthode importe parce qu’elle nous permet de voir dans les positions des motifs lumineux des indices sur des distances très petites. Le calcul suppose de connaître la géométrie exacte et de savoir ce que représente le motif. Un élément visible ne permet de mesurer un écart invisible qu’une fois le lien entre les deux établi.",
+      "bridgePrompt": "Comment une forme connue peut-elle nous aider à mesurer un écart trop petit pour être visible ?",
+      "question": "Quelles données ont permis à Newton de calculer les faibles écarts ?",
+      "options": [
+        "La courbure du verre et la position des anneaux observés",
+        "La couleur du verre et l’intensité lumineuse des anneaux",
+        "La distance de l’observateur et la largeur des anneaux"
+      ]
+    },
+    "six-lectures-light-010": {
+      "headline": "La vitesse de la lumière départage deux théories",
+      "insight": "Deux anciennes théories donnaient des réponses opposées à la question de savoir si la lumière se propageait plus vite dans l’eau ou dans l’air. La mesure a donné raison à la théorie ondulatoire de la lumière face à l’ancienne théorie de l’émission.",
+      "takeaway": "Note les résultats différents que tu attends de deux causes possibles d’un problème à la maison avant de chercher à l’expliquer.",
+      "sourceQuote": "Il a déjà été dit que la théorie de l’émission attribuait à la lumière dans le verre et l’eau une vitesse plus grande que dans l’air ou l’espace stellaire ; et que sur ce point elle était en opposition directe avec la théorie des ondulations, selon laquelle la vitesse dans l’air ou l’espace stellaire est plus grande que dans le verre ou l’eau. Par une expérience proposée par Arago et exécutée avec une habileté consommée par Foucault et Fizeau, cette question fut soumise à une épreuve décisive et tranchée en faveur de la théorie des ondulations.",
+      "sourceCitation": "Six Lectures on Light, conférence II, section 9 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "On peut utilement comparer deux théories quand elles conduisent à des prédictions opposées. Tyndall décrit deux théories historiques de la lumière qui divergeaient sur sa vitesse dans l’eau ou le verre. L’une lui attribuait une vitesse plus grande dans le milieu le plus réfringent, et l’autre une vitesse plus faible.\n\nL’expérience proposée par Arago et menée par Foucault et Fizeau a permis de mettre directement à l’épreuve ce point de désaccord. Tyndall présente le résultat comme un argument de poids en faveur de la théorie ondulatoire de son époque. La physique a ensuite approfondi notre compréhension de la lumière, dont les propriétés sont à la fois ondulatoires et corpusculaires. L’ancienne théorie de l’émission évoquée ici n’est pas identique à la description moderne des photons.\n\nL’intérêt de cette expérience, c’est qu’elle pose une question à laquelle les deux explications concurrentes apportent des réponses différentes. Trouver simplement une autre observation que les deux théories peuvent expliquer ne permettrait pas de déterminer laquelle décrit le mieux le phénomène. Plus les prédictions sont précises avant le moment de l’observation, plus il est facile de voir ce que le résultat nous apprend réellement.",
+      "bridgePrompt": "Qu’est-ce qui fait d’une observation une bonne épreuve pour départager deux explications concurrentes ?",
+      "question": "Quel résultat a donné raison à l’ancienne théorie ondulatoire face à la théorie de l’émission ?",
+      "options": [
+        "La lumière se propage à la même vitesse dans l’eau et dans l’air",
+        "La lumière se propage plus vite dans l’eau que dans l’air",
+        "La lumière se propage moins vite dans l’eau que dans l’air"
+      ]
+    },
+    "six-lectures-light-011": {
+      "headline": "Une fente plus étroite élargit les bandes lumineuses",
+      "insight": "Rétrécir une fente peut élargir et écarter les bandes lumineuses formées par diffraction. L’effet dépend de la largeur de l’ouverture, contrairement à ce que laisserait prévoir l’idée simple selon laquelle une ouverture plus étroite donne toujours un faisceau plus étroit.",
+      "takeaway": "Repère la différence entre des contours nets et des halos diffus sur des photos ordinaires de sources lumineuses.",
+      "sourceQuote": "On voit la largeur de ces bandes varier avec celle de la fente tenue devant l’œil. Lorsque la fente s’élargit, les bandes deviennent plus étroites et se serrent davantage les unes contre les autres ; lorsque la fente se rétrécit, les bandes s’élargissent chacune et s’écartent aussi les unes des autres, laissant entre elles des espaces obscurs plus larges qu’auparavant.",
+      "sourceCitation": "Six Lectures on Light, conférence II, section 10 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Il paraît naturel de s’attendre à ce qu’une ouverture plus étroite produise toujours une tache lumineuse plus étroite. Tyndall demande à ses auditeurs d’observer la série de bandes claires et sombres que forme la lumière en traversant une fente étroite. Rétrécis la fente, et les bandes s’élargissent et s’écartent.\n\nCe motif relève du comportement des ondes qui rencontrent une ouverture, appelé diffraction. Les ondes qui se propagent depuis différentes parties d’une ouverture peuvent se renforcer ou s’affaiblir dans différentes directions. La taille de l’ouverture par rapport à la longueur d’onde influe sur les directions dans lesquelles les bandes se forment.\n\nC’est pourquoi de simples lignes géométriques ne suffisent pas à décrire toutes les caractéristiques d’une image optique. À grande échelle, un faisceau peut sembler avoir des bords bien nets. Avec de petites ouvertures ou de fins détails, l’étalement et les interférences prennent de l’importance. La comparaison de Tyndall montre qu’il est nécessaire d’observer la manière dont le motif change plutôt que la seule taille de l’ouverture qu’a traversée la lumière.",
+      "bridgePrompt": "Pourquoi la lumière peut-elle s’étaler davantage quand elle traverse une ouverture plus petite ?",
+      "question": "Que se passe-t-il quand la fente devient plus étroite dans la démonstration de Tyndall ?",
+      "options": [
+        "Les bandes s’élargissent et s’écartent les unes des autres",
+        "Les bandes se rétrécissent et se rapprochent les unes des autres",
+        "Les bandes s’élargissent mais gardent le même espacement"
+      ]
+    },
+    "six-lectures-light-012": {
+      "headline": "Un cristal peut dédoubler l’image d’un point",
+      "insight": "Le spath d’Islande peut produire deux images d’un seul point. Quand on tourne le cristal, l’une des images tourne autour de l’autre ; l’image ordinaire reste fixe.",
+      "takeaway": "Photographie un objet à travers un ornement en verre sous l’éclairage normal d’une pièce et remarque comment son image change.",
+      "sourceQuote": "Placez un morceau de spath d’Islande sur un point d’encre ; on voit deux points, dont l’un paraît plus proche de l’œil que l’autre. Le plus proche appartient au rayon le plus fortement réfracté, de même que le fond de tasse le plus proche appartient au liquide le plus réfringent. Lorsque vous faites tourner le spath, l’image extraordinaire du point tourne autour de l’image ordinaire, qui reste fixe.",
+      "sourceCitation": "Six Lectures on Light, conférence III, section 4 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall décrit l’observation d’un point à travers un morceau de spath d’Islande, une forme de calcite. Deux images apparaissent, alors qu’il n’y a qu’une seule marque sur le papier. Quand on fait tourner le cristal, l’une des images tourne autour de l’autre. Il appelle l’image fixe ordinaire, et l’image mobile extraordinaire.\n\nDans un tel cristal, la lumière peut se propager de deux façons selon sa polarisation et sa direction. Ces deux trajets expliquent pourquoi la marque apparaît à deux endroits. En faisant tourner le cristal, Tyndall attire l’attention sur le fait que l’une des images change en fonction de l’orientation du cristal, tandis que l’autre ne se déplace pas de la même façon.\n\nLes deux images ne prouvent pas qu’il y a deux objets sous le cristal. Elles nous renseignent sur les trajets que la lumière emprunte en le traversant. Un objet apparemment transparent et uniforme peut avoir des propriétés optiques qui diffèrent selon la direction. Son aspect seul ne nous dit pas comment un rayon de lumière donné va traverser le matériau.",
+      "bridgePrompt": "Pourquoi la rotation d’un cristal peut-elle faire tourner une image autour d’une autre ?",
+      "question": "Que se passe-t-il quand on fait tourner le spath d’Islande au-dessus du point ?",
+      "options": [
+        "Les deux images tournent ensemble à la même vitesse",
+        "Les deux images se rapprochent et finissent par se confondre",
+        "Une image tourne autour de l’autre, qui reste fixe"
+      ]
+    },
+    "six-lectures-light-013": {
+      "headline": "Deux filtres polarisants croisés peuvent bloquer la lumière",
+      "insight": "La lumière qui traverse deux lames polarisantes diminue d’intensité à mesure qu’on tourne l’une par rapport à l’autre. Quand leurs axes de transmission sont perpendiculaires, très peu de lumière traverse les deux.",
+      "takeaway": "Fais tourner des lunettes de soleil polarisantes devant tes yeux en regardant un écran ordinaire à l’intérieur pour remarquer tout changement de luminosité.",
+      "sourceQuote": "Je place parallèlement à cette lame une autre lame (t’ t’) : le vert du cristal s’accentue un peu, rien de plus ; ceci s’accorde avec notre conclusion. Au moyen d’une vis sans fin, je fais maintenant tourner graduellement l’un des cristaux, et vous observez que tant que les deux lames sont obliques l’une par rapport à l’autre, une certaine portion de lumière passe ; mais que lorsqu’elles sont à angle droit l’une de l’autre, l’espace commun aux deux est un espace d’obscurité (fig. 28). Notre conclusion, à laquelle nous sommes parvenus avant l’expérience, est ainsi vérifiée.",
+      "sourceCitation": "Six Lectures on Light, conférence III, section 5 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall place une deuxième lame de tourmaline sur le trajet de la lumière qui a traversé la première. Lorsque leurs axes coïncident, la seconde lame laisse passer une grande partie de la lumière restante. Quand on tourne l’une des lames, il en passe moins. Croise leurs axes à angle droit, et la partie du dispositif où les lames se superposent devient sombre.\n\nUn filtre polarisant sélectionne la lumière selon l’orientation de son champ électrique. Deux filtres dont les axes coïncident peuvent laisser passer la lumière sélectionnée, mais un second filtre placé à angle droit la bloque en grande partie. Les matériaux réels ne sont pas parfaits et de faibles quantités de lumière peuvent encore passer.\n\nTyndall formule une prédiction sur cet effet avant de faire tourner la lame. Le changement de luminosité permet ensuite de voir comment l’orientation des lames agit sur la lumière. Il y a là une distinction utile pour interpréter un changement de luminosité. Il ne signifie pas forcément qu’une source de lumière s’est affaiblie : le matériau qui se trouve entre la source et l’observateur peut avoir modifié la lumière qui passe.",
+      "bridgePrompt": "Pourquoi faire tourner un filtre transparent peut-il faire disparaître la lumière ?",
+      "question": "Que se passe-t-il quand Tyndall croise à angle droit les axes de ses deux lames de tourmaline ?",
+      "options": [
+        "C’est là que le plus de lumière traverse les deux lames",
+        "Très peu de lumière traverse les deux lames",
+        "La même quantité de lumière passe quel que soit l’angle"
+      ]
+    },
+    "six-lectures-light-014": {
+      "headline": "Un angle de réflexion peut polariser la lumière",
+      "insight": "Brewster a découvert un angle pour lequel le rayon réfléchi et le rayon réfracté forment un angle droit. À cet angle, la lumière réfléchie est polarisée. La valeur de cet angle varie selon les matériaux.",
+      "takeaway": "Observe comment les reflets d’une fenêtre changent quand tu te places ailleurs à la lumière du jour ordinaire.",
+      "sourceQuote": "Sir David Brewster prouva que l’angle de polarisation d’un milieu est cet angle particulier pour lequel les rayons réfracté et réfléchi forment un angle droit. L’angle de polarisation augmente avec l’indice de réfraction. Pour l’eau il est de 52½° ; pour le verre, comme on l’a déjà dit, de 58° ; tandis que pour le diamant il est de 68°.",
+      "sourceCitation": "Six Lectures on Light, conférence III, section 5 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "La lumière qui frappe la surface séparant deux matériaux transparents se divise normalement. Une partie est réfléchie et une autre est réfractée en pénétrant dans le second matériau. Brewster a identifié un angle particulier pour lequel les deux rayons qui en résultent forment un angle droit. La lumière réfléchie par la surface sous cet angle est particulièrement polarisée.\n\nTyndall donne différents angles de polarisation pour l’eau, le verre et le diamant. Les valeurs exactes dépendent des propriétés de réfraction des matériaux en jeu. Sa description concerne des dispositifs optiques idéalisés, et le type de verre utilisé influe également sur le résultat. Ce qui compte, c’est la relation entre les trajets des deux rayons, plutôt qu’un angle fixe valable pour toutes les surfaces.\n\nCette observation montre pourquoi l’angle sous lequel on regarde une surface influe sur les propriétés de la lumière réfléchie. Les reflets ordinaires d’une fenêtre ou de l’eau peuvent présenter des différences de luminosité et de polarisation selon la position de l’observateur. Il n’est pas nécessaire que le matériau lui-même ait changé pour que ces différences apparaissent.",
+      "bridgePrompt": "Pourquoi les reflets du verre et de l’eau sont-ils différents sous certains angles de vue ?",
+      "question": "Quelle relation géométrique caractérise l’angle de polarisation de Brewster ?",
+      "options": [
+        "Le rayon réfracté et le rayon incident forment un angle droit",
+        "Le rayon réfléchi et le rayon incident forment un angle droit",
+        "Le rayon réfléchi et le rayon réfracté forment un angle droit"
+      ]
+    },
+    "six-lectures-light-015": {
+      "headline": "La lumière polarisée révèle les contraintes du verre",
+      "insight": "Le motif lumineux que forme un verre soumis à des contraintes peut révéler où agissent les forces. Dans l’exemple de Tyndall, la bande centrale sombre indique la partie de la barre qui ne subit ni traction ni compression dans le sens de la longueur.",
+      "takeaway": "Repère les motifs changeants sur des emballages de plastique transparent en les regardant à travers des lunettes de soleil polarisantes sous l’éclairage ordinaire d’une pièce.",
+      "sourceQuote": "Les deux côtés de la barre sont éclairés, surtout les bords, car c’est là que la traction et la pression sont les plus grandes. En passant de la traction longitudinale à la pression longitudinale, nous traversons une portion du verre où ne s’exerce ni l’une ni l’autre. C’est ce qu’on appelle l’axe neutre de la barre de verre, et le long de cet axe vous voyez une bande sombre, indiquant que le verre n’exerce le long de cet axe aucune action sur la lumière.",
+      "sourceCitation": "Six Lectures on Light, conférence IV, section 4 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Le verre semble souvent bien uniforme à l’œil. Pourtant, dans un dispositif approprié d’éclairage polarisé, les forces mécaniques peuvent produire des motifs liés à la façon dont le matériau agit sur la lumière. Tyndall décrit une barre où la traction et la compression sont les plus fortes près des bords. Une bande sombre indique l’axe neutre où, dans ce dispositif, ne s’exerce ni l’une ni l’autre dans le sens de la longueur.\n\nCet effet tient au fait que les contraintes modifient différemment selon la direction le comportement optique d’un matériau. Les motifs lumineux observés dans un dispositif adapté peuvent renseigner sur des contraintes internes qui seraient autrement difficiles à voir. La description de Tyndall est historique et ne doit pas servir à elle seule à juger de la sécurité d’une structure en verre.\n\nIl est utile de distinguer le motif lumineux des forces qu’il représente. Il faut comprendre un motif en fonction de l’échantillon et du dispositif d’éclairage. Cette observation donne un exemple d’une méthode scientifique plus générale : étudier ce qui arrive à la lumière quand elle traverse quelque chose pour connaître des propriétés que l’on ne peut pas observer directement.",
+      "bridgePrompt": "Comment la lumière peut-elle rendre visibles les changements que les forces provoquent dans le verre ?",
+      "question": "Pourquoi voit-on différentes parties lumineuses sur la barre de verre soumise à des contraintes chez Tyndall ?",
+      "options": [
+        "Les contraintes mécaniques modifient les propriétés optiques du verre",
+        "Un changement chimique permanent modifie la couleur du verre sous contrainte",
+        "La seule réfraction ordinaire aux surfaces extérieures du verre"
+      ]
+    },
+    "six-lectures-light-016": {
+      "headline": "Certains cristaux laissent passer la lumière sans dédoublement",
+      "insight": "Les cristaux biaxes présentent deux directions dans lesquelles la lumière ne se divise pas en deux. Tyndall les compare aux cristaux qui ne divisent jamais la lumière et à ceux pour lesquels il n’existe qu’une seule direction sans dédoublement.",
+      "takeaway": "Fais tourner un cristal décoratif transparent en regardant le même objet à travers lui et observe comment la vue change.",
+      "sourceQuote": "Outre les cristaux réguliers qui ne produisent la double réfraction dans aucune direction, et les cristaux uniaxes qui la produisent dans toutes les directions sauf une, Brewster découvrit que, dans une vaste classe de cristaux, il existe deux directions dans lesquelles la double réfraction n’a pas lieu. On les appelle cristaux biaxes. Lorsque l’on place des lames de ces cristaux, convenablement taillées, entre le polariseur et l’analyseur, on voit les axes (A A’, fig. 47) entourés non de cercles, mais de courbes d’un autre ordre et d’un caractère mathématique parfaitement défini.",
+      "sourceCitation": "Six Lectures on Light, conférence IV, section 9 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall distingue les cristaux selon le nombre de directions dans lesquelles la double réfraction ne se produit pas. Certains cristaux ne présentent aucune double réfraction. Dans les cristaux uniaxes, elle se produit sauf le long d’un axe. La classe qu’il appelle biaxe présente deux directions dans lesquelles la double réfraction est absente.\n\nIl décrit également les courbes caractéristiques qui apparaissent lorsqu’on observe, à l’aide d’un dispositif optique polarisant, des morceaux de ces cristaux taillés comme il convient. Ces courbes aident à rendre visibles les propriétés optiques des cristaux. Le motif exact tient à la façon dont le matériau agit sur la lumière qui se propage dans différentes directions.\n\nCette classification montre comment on peut décrire un matériau en se demandant non seulement ce qui arrive à la lumière, mais aussi comment la réponse dépend de sa direction. Une seule observation pourrait masquer entièrement les différences si elle est faite dans l’une des directions particulières. Ces détails importent pour interpréter les effets optiques dans les cristaux et comprendre pourquoi une mesure faite dans une orientation donnée n’est pas forcément représentative de toutes les autres.",
+      "bridgePrompt": "Pourquoi le comportement optique d’un cristal peut-il dépendre de la direction de la lumière ?",
+      "question": "Quelle caractéristique décrit les cristaux biaxes dans la conférence de Tyndall ?",
+      "options": [
+        "Ils présentent deux directions sans aucune double réfraction",
+        "Ils ne présentent aucune double réfraction, quelle que soit la direction",
+        "Ils présentent une seule direction sans double réfraction"
+      ]
+    },
+    "six-lectures-light-017": {
+      "headline": "Pourquoi le ciel dégagé paraît bleu",
+      "insight": "Tyndall explique le bleu du ciel par la manière dont de très petites particules diffusent la lumière. Les longueurs d’onde visibles les plus courtes sont davantage diffusées que les plus longues.",
+      "takeaway": "Remarque la différence de couleur du ciel près de l’horizon et au-dessus de toi par temps clair en gardant les yeux dirigés loin du Soleil.",
+      "sourceQuote": "Nous sommes ainsi arrivés par le raisonnement à cette conclusion que, si des particules, petites en comparaison de la grandeur des ondes de l’éther, étaient semées dans notre atmosphère, la lumière diffusée par ces particules serait exactement telle que nous l’observons dans nos cieux d’azur. Et, en effet, lorsqu’on analyse cette lumière, on y trouve toutes les couleurs du spectre dans les proportions indiquées par notre conclusion.",
+      "sourceCitation": "Six Lectures on Light, conférence IV, section 11 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall déduit de son raisonnement que des particules suffisamment petites dans l’atmosphère pourraient expliquer le bleu du ciel que nous observons. Au lieu de faire ressortir toutes les couleurs visibles de la même façon, les petites particules diffusent plus fortement les longueurs d’onde visibles les plus courtes. Il compare le mélange de couleurs attendu avec une analyse de la lumière du ciel.\n\nSa mention des ondes de l’éther relève d’une théorie historique que les physiciens n’utilisent plus. La physique moderne explique en grande partie le bleu d’un ciel dégagé par la diffusion de la lumière du Soleil par les molécules de l’air. Les longueurs d’onde visibles les plus courtes, notamment celles du bleu et du violet, sont davantage diffusées que les plus longues. La manière dont l’œil réagit au mélange obtenu influe aussi sur la couleur que nous voyons.\n\nL’explication n’est pas que l’air doit contenir un pigment bleu. La lumière qui provient d’une direction éloignée de celle du Soleil a été déviée par l’atmosphère. Sa couleur nous renseigne sur les interactions de la lumière avec le milieu qu’elle traverse. Des conditions d’éclairage et d’atmosphère différentes donnent des résultats différents.",
+      "bridgePrompt": "Pourquoi le ciel dégagé paraît-il bleu alors que la lumière du Soleil contient beaucoup de couleurs ?",
+      "question": "Quelle explication l’argument de Tyndall sur le ciel bleu vient-il appuyer ?",
+      "options": [
+        "Les petites particules diffusent surtout les longueurs d’onde courtes",
+        "Les petites particules renvoient toutes les longueurs d’onde de la même façon",
+        "Les petites particules diffusent surtout les longueurs d’onde longues"
+      ]
+    },
+    "six-lectures-light-018": {
+      "headline": "Un filtre tournant révèle la polarisation du ciel bleu",
+      "insight": "La lumière du ciel peut être polarisée et l’ampleur de cet effet dépend de la direction. Tyndall situe la polarisation la plus forte dans les directions perpendiculaires aux rayons du Soleil.",
+      "takeaway": "Fais tourner des lunettes de soleil polarisantes en regardant une portion du ciel bleu bien éloignée du Soleil, ce dernier étant masqué par un bâtiment.",
+      "sourceQuote": "En regardant divers points du firmament bleu à travers un prisme de Nicol, et en faisant tourner le prisme autour de son axe, nous remarquons bientôt des variations d’éclat. Dans certaines positions du prisme, et pour certains points du firmament, la lumière paraît être transmise tout entière, tandis qu’il suffit de faire tourner le prisme autour de son axe d’un angle de quatre-vingt-dix degrés pour diminuer sensiblement l’intensité de la lumière. Les expériences de ce genre prouvent que la lumière bleue que nous envoie le firmament est polarisée, et un examen attentif révèle également que la direction de la polarisation la plus parfaite est perpendiculaire aux rayons solaires.",
+      "sourceCitation": "Six Lectures on Light, conférence IV, section 13 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall décrit l’observation de la lumière bleue du ciel à travers un prisme de Nicol, qui sélectionne une direction de polarisation. Quand il le tourne, la luminosité apparente change. Il constate que l’effet est particulièrement marqué pour les parties du ciel situées à angle droit par rapport à la direction des rayons du Soleil.\n\nCe dispositif nous renseigne sur la lumière qui arrive à un observateur après avoir été diffusée dans l’atmosphère. Si la lumière qui atteint le prisme a une polarisation privilégiée, faire tourner le prisme modifie la quantité de lumière qui passe. Cette variation dépend de la direction dans laquelle regarde l’observateur.\n\nLe ciel réel est plus complexe qu’un seul phénomène idéalisé de diffusion. La brume, les nuages et les reflets peuvent modifier le motif, et aucune observation ne doit impliquer de regarder le Soleil ou une source lumineuse intense. L’idée importante est que la lumière diffusée porte des informations sur la direction dans laquelle elle a été déviée. Sa luminosité et sa polarisation révèlent différents aspects de l’interaction entre la lumière du Soleil et l’atmosphère.",
+      "bridgePrompt": "Pourquoi la polarisation de la lumière du jour est-elle plus forte dans certaines directions que dans d’autres ?",
+      "question": "Où Tyndall a-t-il trouvé la polarisation la plus forte de la lumière du ciel dégagé ?",
+      "options": [
+        "Dans les directions perpendiculaires aux rayons incidents du Soleil",
+        "Avec une intensité égale dans toutes les directions du ciel",
+        "Dans les directions parallèles aux rayons incidents du Soleil"
+      ]
+    },
+    "six-lectures-light-019": {
+      "headline": "La fluorescence rend visible un rayonnement invisible",
+      "insight": "Certaines substances peuvent absorber un rayonnement invisible et émettre à une fréquence plus basse une lumière que l’œil peut voir. Tyndall se sert de la fluorescence pour illustrer les différences possibles entre le comportement des rayonnements visibles et invisibles.",
+      "takeaway": "Remarque la couleur particulièrement vive d’un trait de surligneur fluorescent à la lumière du jour ordinaire.",
+      "sourceQuote": "Mais lorsqu’on fait tomber de telles ondes invisibles sur les molécules de certaines substances, par exemple sur celles du sulfate de quinine, elles contraignent ces molécules, ou les atomes qui les constituent, à vibrer ; et la particularité est que les vibrations ainsi produites ont un rythme plus lent que celles des ondes excitatrices. Par cet abaissement de la fréquence des vibrations dû à l’intermédiaire du sulfate de quinine, les rayons invisibles sont amenés dans les limites de la vision. Nous aurons par la suite ample occasion d’apprendre que la transparence aux rayons visibles n’implique nullement la transparence aux rayons invisibles.",
+      "sourceCitation": "Six Lectures on Light, conférence V, section 2 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall décrit comment une partie invisible du spectre devient perceptible quand elle atteint certaines substances. Selon son explication, les ondes incidentes suscitent dans la substance des vibrations à un rythme plus lent. Le rayonnement qui en résulte se situe dans le domaine visible à l’œil.\n\nSon récit porte sur le phénomène appelé fluorescence. Selon l’explication moderne, un matériau absorbe de l’énergie puis émet de la lumière, souvent à une fréquence plus basse que celle du rayonnement absorbé. L’image historique de molécules qui vibrent ne rend pas pleinement compte de l’explication moderne, mais elle saisit la distinction importante entre le rayonnement qui arrive au matériau et celui qui en repart.\n\nTyndall avertit également qu’un matériau transparent à la lumière visible ne transmet pas nécessairement les rayonnements invisibles. L’œil ne peut pas nous dire ce qui se produit dans toutes les parties du spectre. La couleur éclatante d’un matériau fluorescent peut nous renseigner sur ses interactions avec la lumière sans en donner une explication complète. Des exemples ordinaires à la lumière du jour, tels que les traits de surligneur, permettent de remarquer plus facilement la différence entre lumière émise et lumière réfléchie.",
+      "bridgePrompt": "Comment un rayonnement que nos yeux ne détectent pas peut-il produire une lueur visible ?",
+      "question": "Quel changement Tyndall associe-t-il à la fluorescence ?",
+      "options": [
+        "Une substance émet un rayonnement à une fréquence plus élevée",
+        "Une substance réfléchit un rayonnement à la même fréquence",
+        "Une substance émet un rayonnement à une fréquence plus basse"
+      ]
+    },
+    "six-lectures-light-020": {
+      "headline": "Un thermomètre détecte un rayonnement au-delà du rouge",
+      "insight": "Herschel a découvert un effet thermique dans une région sombre au-delà de l’extrémité rouge du spectre visible. Un thermomètre a révélé un rayonnement que ses yeux ne pouvaient pas voir.",
+      "takeaway": "Remarque la chaleur que tu ressens près d’une fenêtre fermée et ensoleillée sans regarder directement le Soleil.",
+      "sourceQuote": "Il trouva que l’effet calorifique augmentait du violet au rouge ; il ne s’arrêta cependant pas au rouge, mais poussa son thermomètre dans l’espace obscur situé au-delà. Il trouva là une température effectivement plus élevée que dans n’importe quelle partie du spectre visible. Par cette importante observation, il prouva que le soleil émettait des rayons calorifiques absolument impropres à la vision.",
+      "sourceCitation": "Six Lectures on Light, conférence V, section 5 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall relate l’examen par Herschel d’un spectre dans lequel l’effet thermique mesuré augmentait du violet vers le rouge. Au lieu de s’arrêter au rouge visible, Herschel a déplacé le thermomètre au-delà de cette limite. Il a constaté une nouvelle hausse de température alors même que la zone paraissait sombre.\n\nLe résultat a montré que la lumière du Soleil contient des rayonnements qui échappent à la vision humaine. Aujourd’hui, nous appelons infrarouge le rayonnement situé juste au-delà du rouge visible. L’ampleur de l’effet dans un dispositif donné dépend de la source lumineuse, du système optique et de la façon dont l’instrument mesure l’énergie. Il ne faut pas supposer que la répartition précise des températures obtenues avec l’appareil de Herschel vaut pour tous les spectres.\n\nEn pratique, la seule visibilité ne permet pas de savoir si un rayonnement est présent. Quelque chose d’invisible à l’œil peut tout de même interagir avec un matériau, et des instruments peuvent réagir à des effets que l’œil ne détecte pas. En continuant à faire des mesures au-delà de la limite du visible, Herschel a pu remarquer un phénomène qu’un examen purement visuel aurait laissé échapper.",
+      "bridgePrompt": "Comment un thermomètre peut-il nous renseigner sur un rayonnement que l’œil ne voit pas ?",
+      "question": "Qu’a révélé le thermomètre de Herschel au-delà de l’extrémité rouge du spectre visible ?",
+      "options": [
+        "Le rayonnement n’y produisait qu’une lumière rouge visible",
+        "Le rayonnement y produisait un échauffement mesurable",
+        "Le rayonnement y produisait l’échauffement le plus faible"
+      ]
+    },
+    "six-lectures-light-021": {
+      "headline": "La chaleur peut produire un signal électrique mesurable",
+      "insight": "L’échauffement d’un détecteur peut produire un signal électrique qu’un instrument peut afficher. Tyndall décrit une façon de mesurer un rayonnement sans dépendre de sa visibilité directe.",
+      "takeaway": "Observe la valeur affichée sur un thermomètre numérique de la maison et identifie le changement physique qu’elle indique.",
+      "sourceQuote": "L’action du dispositif est la suivante : la chaleur, tombant sur la pile, produit un courant électrique ; le courant, passant dans la bobine, dévie les aiguilles, et l’amplitude de la déviation peut servir de mesure de la chaleur. L’aiguille supérieure se meut sur un cadran gradué beaucoup trop petit pour être vu directement. Mais celui-ci est à présent fortement éclairé ; et au-dessus de lui se trouve une lentille qui, si on la laissait agir, formerait au plafond une image de l’aiguille et du cadran.",
+      "sourceCitation": "Six Lectures on Light, conférence V, section 6 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall veut montrer à ses auditeurs la réaction d’un instrument lorsqu’il reçoit de la chaleur rayonnante. L’échauffement de la pile produit un courant électrique. Le courant traverse une bobine et fait tourner une aiguille. Une rotation plus ou moins grande renseigne sur l’effet thermique.\n\nL’aiguille et son échelle sont trop petites pour qu’une salle pleine d’auditeurs puisse les voir, et son récit mentionne donc aussi un dispositif pour agrandir leur image. Il en résulte une série de transformations. Le rayonnement produit de la chaleur, la chaleur entraîne un changement électrique et ce dernier produit un mouvement observable.\n\nCette suite de transformations permet de comprendre pourquoi un instrument n’a pas besoin de détecter un phénomène en faisant appel aux mêmes sens qu’une personne utilise normalement. Il peut transformer un effet en un signal d’une autre nature. Il faut toutefois étalonner la mesure et la relier au phénomène que l’on mesure réellement. Une image agrandie ou plus nette de la valeur mesurée est utile aux observateurs, mais ne suffit pas à établir l’exactitude de l’instrument.",
+      "bridgePrompt": "Comment transformer un changement physique minuscule en signal lisible ?",
+      "question": "Quel est le rôle du dispositif thermoélectrique de Tyndall ?",
+      "options": [
+        "Il mesure la couleur du rayonnement grâce à une réponse électrique",
+        "Il transforme l’échauffement dû au rayonnement en réponse électrique",
+        "Il produit un rayonnement visible sans changement de température"
+      ]
+    },
+    "six-lectures-light-022": {
+      "headline": "Le rayonnement infrarouge peut former une image",
+      "insight": "Un rayonnement invisible à l’œil peut former un motif qui reproduit sa source. Tyndall montre que la lumière visible et la chaleur rayonnante peuvent avoir des comportements optiques semblables.",
+      "takeaway": "Lis la légende d’une image obtenue avec une caméra thermique et distingue ce que représentent les couleurs affichées des couleurs visibles à l’œil.",
+      "sourceQuote": "Peut-être aucune expérience ne prouve-t-elle d’une manière plus concluante l’identité fondamentale de la lumière et de la chaleur rayonnante que la formation d’images calorifiques invisibles. En employant le miroir dont nous nous sommes déjà servis pour amener le faisceau à son plus haut degré de concentration, nous obtenons, comme on le sait, une image renversée des pointes de charbon, formée par les rayons lumineux au foyer. En arrêtant la lumière au moyen du filtre de rayons, et en plaçant au foyer une mince feuille de platine platiné, les rayons invisibles révèlent leur présence et leur distribution en imprimant sur le platine une image des charbons chauffée à blanc.",
+      "sourceCitation": "Six Lectures on Light, conférence V, section 7 (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall décrit un miroir qui dirige un rayonnement de manière à produire une image de sa source. Il arrête ensuite la lumière visible tout en laissant passer certains rayons invisibles. Par leur effet thermique, les rayons invisibles révèlent un motif qui correspond à la source.\n\nC’est une expérience historique qui fait intervenir des températures très élevées et un rayonnement intense. Il ne faut pas la reproduire comme une démonstration ordinaire. Le point important est que même les rayons invisibles peuvent être concentrés pour former une image. Au lieu de voir le rayonnement lui-même, l’observateur détecte un effet qu’il produit sur un matériau récepteur.\n\nCette distinction reste importante lorsque nous regardons des images obtenues à partir de rayonnements infrarouges. Afficher un motif invisible sous forme de couleurs que nous pouvons voir ne signifie pas que ces couleurs ont été émises à l’origine en tant que lumière visible. La façon dont l’image se forme et celle dont elle est affichée sont deux choses distinctes. Il importe d’expliquer les deux pour comprendre ce que nous apprend une telle image.",
+      "bridgePrompt": "Comment former une image à partir d’un rayonnement que nous ne pouvons pas voir directement ?",
+      "question": "Que démontre l’expérience de Tyndall sur les images calorifiques ?",
+      "options": [
+        "Le rayonnement invisible ne peut que chauffer uniformément toute la surface d’un détecteur",
+        "Le rayonnement invisible peut être concentré en conservant la forme de sa source",
+        "Le rayonnement invisible peut être détecté mais ne peut pas dessiner une image"
+      ]
+    },
+    "six-lectures-light-023": {
+      "headline": "La lumière révèle les deux métaux du laiton",
+      "insight": "Les raies spectrales caractéristiques du cuivre et du zinc sont toutes deux présentes dans le spectre du laiton. La lumière peut révéler les matériaux constitutifs d’un objet, même quand ils sont réunis dans un alliage.",
+      "takeaway": "Lis l’étiquette indiquant la matière d’un objet métallique de la maison plutôt que de présumer de sa composition d’après son aspect.",
+      "sourceQuote": "Il s’ensuit donc que ces spectres peuvent servir de critère sûr de la présence ou de l’absence de tel ou tel métal. Si nous passons des métaux à leurs alliages, nous ne trouvons aucune confusion. Le cuivre donne des bandes vertes ; le zinc donne des bandes bleues et rouges ; le laiton, alliage de cuivre et de zinc, donne les bandes des deux métaux, parfaitement inchangées en position et en caractère.",
+      "sourceCitation": "Six Lectures on Light, conférence VI (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall décrit comment certains métaux produisent dans un spectre des motifs reconnaissables de bandes colorées. Le cuivre donne un ensemble de bandes caractéristiques, le zinc un autre. Il fait remarquer que le spectre du laiton, constitué de cuivre et de zinc, comprend des raies appartenant aux deux métaux.\n\nCet exemple fait partie de la dernière conférence, qui décrit comment les spectres peuvent apporter des éléments d’information au-delà de la couleur globale d’une source lumineuse. Les observateurs peuvent comparer les positions de chaque raie spectrale avec les motifs associés à des éléments connus. Il n’est pas nécessaire que le matériau ressemble à ses composants à l’œil nu pour que ceux-ci soient détectables dans de bonnes conditions.\n\nC’est là la force de la méthode : des caractéristiques distinctives peuvent rester identifiables au sein d’un mélange complexe. Les détails du spectre dépendent de la façon dont le rayonnement est produit, et l’interprétation suppose de connaître les conditions et les instruments. On ne peut pas s’attendre à ce que le seul aspect d’un morceau de métal permette d’établir sa composition comme le peut un spectre bien analysé.",
+      "bridgePrompt": "Comment un spectre peut-il aider à reconnaître des matériaux qui se ressemblent à l’œil ?",
+      "question": "Que révèle le spectre du laiton dans l’exemple de Tyndall ?",
+      "options": [
+        "Des raies spectrales appartenant au cuivre comme au zinc",
+        "Des raies spectrales n’appartenant ni au cuivre ni au zinc",
+        "Des raies spectrales appartenant seulement au cuivre présent"
+      ]
+    },
+    "six-lectures-light-024": {
+      "headline": "Le sodium émet et absorbe aux mêmes longueurs d’onde",
+      "insight": "Le sodium peut absorber la lumière aux mêmes longueurs d’onde que celle qu’il émet. Tyndall montre comment l’équilibre entre la lumière ajoutée par le matériau et celle qu’il absorbe détermine si les raies apparaissent claires ou sombres.",
+      "takeaway": "Compare une lampe lumineuse devant un fond clair à la même lampe devant un fond sombre sans la fixer directement.",
+      "sourceQuote": "Tant que le spectre demeurait faible, deux raies brillantes, provenant de la flamme, apparaissaient toujours à la place des deux raies sombres D du spectre. Dans ce cas, l’absorption qu’exerçait la flamme sur la lumière solaire était plus que compensée par le rayonnement de la flamme. Cependant, lorsque l’on rendit le spectre solaire suffisamment intense, les bandes brillantes disparurent, et les deux raies sombres de Fraunhofer apparurent avec une netteté et une précision bien plus grandes que lorsque la flamme n’était pas employée.",
+      "sourceCitation": "Six Lectures on Light, conférence VI (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall décrit l’observation d’un spectre qui combine la lumière du Soleil et celle d’une flamme. Lorsque le spectre solaire est relativement faible, deux raies brillantes provenant de la flamme apparaissent. Lorsque le spectre d’arrière-plan devient beaucoup plus intense, des raies sombres apparaissent à leur place.\n\nL’exemple illustre l’idée de Kirchhoff sur le lien entre émission et absorption. Le sodium peut ajouter de la lumière à des longueurs d’onde caractéristiques, mais il peut aussi absorber à ces longueurs d’onde la lumière d’une source extérieure. Le spectre observé dépend de l’équilibre de ces effets dans le dispositif utilisé.\n\nCette expérience historique a fourni un moyen d’interpréter les motifs de raies sombres dans la lumière qui a traversé de la matière. La position d’une raie sombre donne une information que l’on peut comparer aux raies brillantes associées à des matériaux connus. L’obscurité à une longueur d’onde donnée n’est donc pas simplement une absence d’information. Dans des circonstances appropriées, elle nous renseigne sur les interactions de la lumière avec la matière rencontrée sur son trajet.",
+      "bridgePrompt": "Comment la même substance peut-elle produire à la fois des raies claires et des raies sombres dans un spectre ?",
+      "question": "Quelle relation la comparaison de Kirchhoff a-t-elle permis d’établir ?",
+      "options": [
+        "Le sodium n’absorbe de la lumière que là où aucune lumière n’a été émise",
+        "Le sodium absorbe la lumière à des longueurs d’onde différentes de celles de ses raies d’émission",
+        "Le sodium absorbe la lumière aux longueurs d’onde de ses propres raies d’émission"
+      ]
+    },
+    "six-lectures-light-025": {
+      "headline": "Comment les prismes révèlent de faibles raies spectrales",
+      "insight": "Étale un spectre continu, semblable à un arc-en-ciel, sur une plus grande surface et il devient moins lumineux. Une raie spectrale très fine reste assez nette et ressort donc plus facilement sur ce fond.",
+      "takeaway": "Essaie de prendre une photo avec un arrière-plan moins chargé pour voir à quel point le sujet principal ressort plus nettement.",
+      "sourceQuote": "Vous avez vu dans ces conférences un prisme employé seul pour produire un spectre, et vous avez vu employer deux prismes. Dans ce dernier cas, la lumière blanche dispersée, étant répartie sur une surface environ deux fois plus grande, avait toutes ses couleurs affaiblies dans la même proportion. Vous avez également vu un prisme, puis deux, employés pour produire les bandes des vapeurs incandescentes ; mais ici la lumière de chaque bande, étant absolument monochromatique, n’était susceptible d’aucune dispersion supplémentaire par le second prisme, et ne pouvait donc être affaiblie par une telle dispersion.",
+      "sourceCitation": "Six Lectures on Light, conférence VI (1873, Longmans, Green and Co., 6e tirage, 1906 ; Project Gutenberg #14000)",
+      "deepDive": "Tyndall compare les effets de l’ajout d’un second prisme à deux types différents de spectres. La lumière blanche contient beaucoup de longueurs d’onde, et une dispersion supplémentaire les écarte davantage les unes des autres sur l’écran. La quantité de lumière répartie sur une petite surface est donc réduite.\n\nUne raie très étroite issue d’un matériau incandescent est différente. Son rayonnement occupe une gamme limitée de longueurs d’onde, de sorte que le prisme supplémentaire ne l’étale pas de la même façon que le fond étendu. La raie reste relativement concentrée, ce qui fait davantage ressortir la différence entre elle et le fond de moindre intensité.\n\nC’est l’une des raisons pour lesquelles un instrument qui sépare la lumière selon ses longueurs d’onde peut révéler des caractéristiques autrement difficiles à voir. Les raies spectrales réelles ont une largeur finie, et le matériel réel impose ses propres limites. Dans son exemple, Tyndall considère les raies comme monochromatiques pour illustrer clairement le principe. L’utilité d’une mesure ne dépend pas seulement de la collecte d’un signal, mais aussi de la capacité à distinguer ce signal des autres apports.",
+      "bridgePrompt": "Pourquoi étaler la lumière de fond peut-il faire ressortir une raie spectrale étroite ?",
+      "question": "Quelle différence Tyndall décrit-il lorsqu’on ajoute un autre prisme ?",
+      "options": [
+        "Les raies étroites s’étalent tandis que le fond continu reste concentré",
+        "Le fond continu s’étale tandis que les raies étroites restent concentrées",
+        "Le fond continu et les raies étroites s’étalent dans la même mesure"
+      ]
+    }
+  }
+}
