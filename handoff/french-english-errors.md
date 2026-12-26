@@ -18,3 +18,5 @@
 | what-social-classes-owe-to-each-other | 017 | “Who elected these legislators.” | “Who elected these legislators?” (question mark; verify against the cited English edition; quotation may reproduce its punctuation) |
 
 | political-economy-jevons | 025 | “Having said that prediction is impossible” (deepDive) | “Having said that prediction with certainty is impossible” (the source and insight specify the impossibility of certainty, not of making any prediction). |
+
+| king-james-bible | 002 | “Both commands end with the words ‘I am the LORD your God,’” (deepDive) | “The instructions end with the words ‘I am the LORD your God,’” — Leviticus 19:9 does not itself end with these words; they close the combined instruction at 19:10. |
