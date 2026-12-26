@@ -29,3 +29,5 @@
 | critique-pure-reason | 004 | “which, however, we have itself borrowed from experience” (sourceQuote) | Possible grammatical transcription error in the Meiklejohn quotation: “which, however, we have borrowed from experience” or “which, however, is itself borrowed from experience”. Verify against the cited English edition before changing; the French preserves the intended meaning. |
 
 | gospel-of-buddha | 015 | “it emits the same land of light” (sourceQuote) | “it emits the same kind of light” (apparent typo; verify against the cited 1915 edition before changing the quotation; French translates the evident intended meaning). |
+
+| fundamental-principles-morals | 016 | “since such a will would contradict itself It is easily seen” (sourceQuote) | “since such a will would contradict itself. It is easily seen” (missing full stop between independent sentences; check the cited 1881 English edition before altering the quotation) |
