@@ -5,3 +5,6 @@
 
 | dance-of-life | 021 | “The first number will be larger” | “The numbers measure different things” (visits are not necessarily more numerous than books borrowed, as one visitor can borrow several books). |
 | dance-of-life | 023 | “God works for six days, and on the seventh he rests and sees that the work is good.” | “God works for six days, sees that his work is good, and on the seventh he rests.” Genesis 1:31 places the judgment of goodness on day six; Genesis 2:2 places rest on day seven. |
+
+- the-pleasures-of-life-005, deepDive: “the law of 1871 that gave working people in Britain bank holidays” — Suggested precision: “the 1871 law that established bank holidays in Britain”; designation of bank holidays is not necessarily a universal entitlement to paid leave or days off.
+- the-pleasures-of-life-024, insight: “Within a few years scientists were finding out.” — The cited dates (1842 and around 1860 in the deepDive) are nearly 18 years apart. Suggested wording: “Within two decades scientists were finding out.” Leave the original quotation unchanged.
