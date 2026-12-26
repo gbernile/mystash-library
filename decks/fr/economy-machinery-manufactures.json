@@ -1,0 +1,399 @@
+{
+  "language": "fr",
+  "book": "economy-machinery-manufactures",
+  "title": "Traité sur l’économie des machines et des manufactures",
+  "author": "Charles Babbage",
+  "reviewed": false,
+  "cards": {
+    "economy-machinery-manufactures-001": {
+      "headline": "Un outil bien conçu peut accélérer l’apprentissage",
+      "insight": "Autrefois, apprendre à couper le verre prenait des années, au prix beaucoup de verre brisé. Puis quelqu’un a intégré à l’outil la partie la plus délicate du geste : tenir le diamant sous le bon angle. Dès le premier jour, un débutant pouvait désormais réussir ce qui exigeait auparavant une longue pratique.",
+      "takeaway": "Sers-toi d’un gabarit simple pour tracer des formes répétées sur du papier cadeau avant de les découper.",
+      "sourceQuote": "L’emploi d’un outil perfectionné permet désormais d’épargner presque tout le temps consacré à acquérir l’art de couper le verre et presque tout le verre détruit durant cet apprentissage.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 1 : Origine des avantages que procurent les machines et les manufactures (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage ouvre son livre sur les avantages des outils ; le diamant du vitrier est l’un de ses premiers exemples. Avec l’ancienne méthode, la pierre était montée sur un support rond. Les apprentis devaient trouver au toucher l’angle exact de coupe et s’y tenir. Au bout de sept ans, dit-il, beaucoup ne maîtrisaient encore le geste que passablement.\n\nDans la nouvelle version, le diamant était monté dans un petit carré de laiton. Une personne qualifiée limait le laiton jusqu’à ce que la pierre coupe nettement quand on appuyait le laiton contre une règle. Ensuite, n’importe qui pouvait appuyer le laiton contre une règle et obtenir le même angle, même avec une main peu sûre.\n\nLe savoir-faire n’avait pas disparu. Ce n’était plus à chaque utilisateur de le posséder, mais à la personne qui préparait l’outil. Il fallait encore savoir reconnaître une bonne coupe, et un tel outil demande toujours de l’entretien et des vérifications. Le gain que relève Babbage porte sur le temps d’apprentissage et le verre cassé, plus que sur la vitesse du geste d’un expert.",
+      "bridgePrompt": "Quelle partie d’une tâche un bon guide pourrait-il te faciliter ?",
+      "question": "Qu’économise l’outil perfectionné pour couper le verre ?",
+      "options": [
+        "Le temps et le verre consacrés à préparer la vitre pour la vente",
+        "Le temps et le verre consacrés à apprendre à couper le verre",
+        "Le temps et le verre consacrés à fabriquer chaque lame de coupe"
+      ]
+    },
+    "economy-machinery-manufactures-002": {
+      "headline": "Les aiguilles s’alignent grâce à leur forme",
+      "insight": "Il faudrait des heures pour aligner une par une vingt mille aiguilles emmêlées. Secouées dans un bac peu profond, elles le font seules en quelques minutes, car les objets longs et fins ont tendance à se placer côte à côte. Un outil simple peut épargner beaucoup de travail manuel minutieux quand il laisse agir la forme du matériau.",
+      "takeaway": "Trie les ustensiles d’un tiroir d’après leur forme avant d’essayer de les ranger un par un.",
+      "sourceQuote": "C’est pourtant une opération qu’il faut exécuter bien des fois dans la fabrication des aiguilles ; et elle s’accomplit en quelques minutes à l’aide d’un outil fort simple",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 1 : Origine des avantages que procurent les machines et les manufactures (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage choisit cet exemple parmi les outils les plus simples qu’il connaisse. Les aiguilles sont en désordre dans une boîte, orientées dans tous les sens. Un ouvrier les place dans un petit plateau de tôle légèrement creux au fond et l’agite d’un léger mouvement dans le sens de la longueur. Quand deux aiguilles se croisent, elles tombent et viennent se placer côte à côte. Trois ou quatre minutes suffisent.\n\nL’exemple apparaît au début du premier chapitre, juste après qu’il a expliqué la différence entre un outil et une machine. Un outil est généralement plus simple et manié à la main. Celui-ci n’a aucune pièce mobile.\n\nCela fonctionne parce que les aiguilles sont lisses, minces et sans aspérité qui pourrait s’accrocher. Des objets d’une autre forme demanderaient une autre astuce. Le bon réflexe consiste à observer comment se comportent les objets quand on les fait basculer, qu’on les secoue ou qu’on les verse, avant de les manipuler séparément.",
+      "bridgePrompt": "Quels objets pourrais-tu trier plus facilement grâce à leur forme ou à leur taille ?",
+      "question": "Pourquoi le simple outil de tri des aiguilles est-il utile ?",
+      "options": [
+        "Il peut orienter toutes les aiguilles, le chas en avant",
+        "Il peut redresser beaucoup d’aiguilles tordues à la fois",
+        "Il peut aligner beaucoup d’aiguilles en un seul lot"
+      ]
+    },
+    "economy-machinery-manufactures-003": {
+      "headline": "La régularité importe plus que la seule vitesse",
+      "insight": "Une machine qui accélère et ralentit travaille moins bien et s’use plus vite. Un rythme uniforme préserve à la fois le résultat et l’équipement. C’est pourquoi les ingénieurs ont conçu des pièces dont le seul rôle est de maintenir une vitesse constante : elles n’ajoutent aucune puissance, mais rendent toute la machine plus utile.",
+      "takeaway": "Règle ton batteur sur une vitesse constante adaptée à la pâte au lieu d’accélérer et de ralentir sans cesse.",
+      "sourceQuote": "L’uniformité et la constance de la vitesse à laquelle fonctionnent les machines sont essentielles, tant à leur bon fonctionnement qu’à leur durée.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 3 : Régulation de la puissance (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Cette phrase ouvre le court chapitre que Babbage consacre à la régulation de la puissance. Il prend d’abord l’exemple du régulateur de la machine à vapeur, un dispositif qui l’empêche de fonctionner trop vite. La même idée, dit-il, s’appliquait aux roues hydrauliques qui actionnaient les métiers à filer et aux moulins à vent qui asséchaient les marais anglais.\n\nIl y ajoute un exemple tiré du chantier naval de Chatham, où une lourde plateforme servant à soulever le bois redescendait sous le contrôle d’un régulateur. Le poids était si considérable qu’on ralentissait le régulateur lui-même en le faisant tourner dans l’eau.\n\nLes machines à vapeur, les moulins et les chantiers navals en avaient grand besoin, car des changements brusques de vitesse mettaient les pièces à rude épreuve et pouvaient être dangereux. Toutes les tâches ne demandent pas une seule vitesse fixe, et certains travaux exigent de modifier le rythme avec précision. Babbage parle de maîtrise : il faut une vitesse adaptée au travail et qui ne fluctue pas. Ses machines ont presque deux siècles ; les exemples appartiennent à l’histoire, mais le principe demeure.",
+      "bridgePrompt": "Dans quelles tâches un rythme régulier donne-t-il un meilleur résultat que la précipitation ?",
+      "question": "Qu’est-ce qui favorise le bon fonctionnement et la durée de vie d’une machine ?",
+      "options": [
+        "Une vitesse constante adaptée au travail",
+        "Une augmentation régulière de la vitesse en cours de travail",
+        "Une vitesse très élevée pour chaque tâche donnée"
+      ]
+    },
+    "economy-machinery-manufactures-004": {
+      "headline": "Les nouvelles peuvent précéder les navires au port",
+      "insight": "Les nouvelles peuvent voyager plus vite que les marchandises qu’elles concernent. À Liverpool, les négociants pouvaient échanger des signaux avec leurs propres navires bien avant leur arrivée au port. La cargaison n’arrivait pas plus tôt, mais ceux qui l’attendaient avaient le temps de se préparer, et cela valait la peine de payer pour ce temps gagné.",
+      "takeaway": "Envoie ton heure d’arrivée prévue avant une visite pour permettre à ton hôte de prendre les dispositions nécessaires.",
+      "sourceQuote": "Il existe à Liverpool un système de signaux établi pour les besoins du commerce, si bien que chaque négociant peut communiquer avec son propre navire longtemps avant son arrivée au port.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 4 : Augmentation et diminution de la vitesse (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage raconte cela à la fin d’un chapitre sur la vitesse. Il vient de décrire les télégraphes de son époque, qui n’étaient pas électriques. Ils se composaient de lignes de stations qui se relayaient des signaux visuels, installées principalement pour transmettre les nouvelles en temps de guerre. Il s’attendait à ce que des besoins croissants conduisent à les employer à des fins pacifiques.\n\nL’un de ses exemples est personnel. Une comète avait été découverte à Marseille, et la nouvelle est parvenue à Paris par télégraphe pendant une réunion de scientifiques. On a remis le billet au grand astronome Laplace alors que Babbage était assis à côté de lui.\n\nLe passage dit seulement que les négociants pouvaient communiquer très tôt avec leurs navires. Au lecteur d’imaginer ce qu’ils faisaient du temps ainsi gagné, même si l’on peut penser à trouver des ouvriers, un lieu de stockage ou des acheteurs. Les nouvelles reçues à l’avance ont aussi leurs limites. Elles ne servent que si elles sont exactes et qu’il reste quelque chose à changer avant l’entrée du navire au port.",
+      "bridgePrompt": "Quelles informations préférerais-tu recevoir avant une livraison ?",
+      "question": "Quel avantage y a-t-il à communiquer avec un navire avant son arrivée ?",
+      "options": [
+        "Un négociant peut préparer l’arrivée du navire",
+        "Un négociant peut augmenter sa cargaison au cours du voyage",
+        "Un négociant peut raccourcir son trajet jusqu’à Liverpool"
+      ]
+    },
+    "economy-machinery-manufactures-005": {
+      "headline": "Mesure la production en cours de travail",
+      "insight": "Quand un travail rapporte très peu par verge, le seul temps passé à mesurer peut absorber le bénéfice. La réponse que décrit Babbage consiste à effectuer les mesures pendant le travail. Un dispositif enregistre la longueur du tissu à mesure qu’il passe entre les mains de l’ouvrier ; le relevé ne coûte presque rien et personne n’a besoin de le faire deux fois.",
+      "takeaway": "Place un verre doseur à côté des ingrédients pour pouvoir noter les quantités en préparant la recette.",
+      "sourceQuote": "On a donc imaginé une machine pour mesurer et enregistrer la longueur des étoffes à mesure qu’elles passent rapidement entre les mains de l’ouvrier",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 8 : Enregistrement des opérations (1832 ; Project Gutenberg #4238)",
+      "deepDive": "La scène se passe dans un atelier où l’on pressait et gaufrait des étoffes. Plusieurs centaines de milliers de verges y passaient chaque semaine, et le prix de chaque pièce était faible. Arrêter le travail pour tout mesurer à la main aurait absorbé une part non négligeable des gains. La machine éliminait aussi tout risque d’erreur de comptage, dit Babbage.\n\nLe chapitre est consacré aux instruments qui enregistrent les opérations. D’autres y comptent les coups d’une machine à vapeur ou les pièces de monnaie frappées par une presse. L’un d’eux, appelé contrôleur de ronde, indiquait au propriétaire si le veilleur de nuit avait tiré sur sa ficelle une fois par heure.\n\nLa même idée se retrouve partout aujourd’hui, du compteur kilométrique d’une voiture au compteur d’une imprimante. Encore faut-il que le comptage automatique soit exact. Un compteur déréglé répétera son erreur toute la journée sans protester ; une vérification manuelle de temps en temps reste donc utile.",
+      "bridgePrompt": "Que pourrais-tu mesurer au fur et à mesure plutôt que de revenir le mesurer plus tard ?",
+      "question": "Pourquoi mesurer l’étoffe pendant qu’elle passe entre les mains de l’ouvrier ?",
+      "options": [
+        "Pour réduire la quantité de tissu nécessaire au travail",
+        "Pour relever séparément les mesures de chaque type de tissu",
+        "Pour éviter le temps et le coût d’une mesure à part"
+      ]
+    },
+    "economy-machinery-manufactures-006": {
+      "headline": "Les compteurs relient la facture à la consommation",
+      "insight": "Un compteur à gaz indique ce que chaque foyer consomme réellement. Babbage espérait que payer selon cette quantité encouragerait les gens à ne plus gaspiller le gaz. Le producteur pourrait alors le facturer moins cher tout en réalisant le même bénéfice ; le client économe ne paierait plus pour le client négligent.",
+      "takeaway": "Lis les relevés de consommation de ta dernière facture d’énergie ou d’eau pour voir si tu as consommé plus ou moins que le mois précédent.",
+      "sourceQuote": "Il en existe de diverses formes, mais tous ces compteurs ont pour objet d’enregistrer le nombre de pieds cubes de gaz qui a été livré.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 8 : Enregistrement des opérations (1832 ; Project Gutenberg #4238)",
+      "deepDive": "L’éclairage au gaz était encore une nouveauté quand Babbage écrivait en 1832, et il avait souvent constaté un grand gaspillage de gaz. Son remède était simple : réduire le prix des compteurs et en installer un dans chaque foyer. Les modèles variaient, mais tous enregistraient les pieds cubes livrés.\n\nIl place le compteur à gaz dans son chapitre sur les machines qui comptent et enregistrent. Quelques lignes plus loin, il propose la même chose aux compagnies londoniennes de distribution d’eau. Selon lui, mesurer l’eau consommée permettrait d’économiser une bonne partie de celle qui se perdait et de mettre fin aux écarts injustifiés entre les tarifs appliqués aux différents foyers.\n\nIl ne propose là qu’une prévision, sans chiffres pour l’étayer. Installer et relever des compteurs coûte de l’argent, et tous ne réagissent pas de la même façon à leur facture. Un compteur ne dit pas non plus ce qu’est un prix équitable. Il fournit aux deux parties un chiffre qu’elles peuvent vérifier et qui peut servir de point de départ à la discussion sur le prix.",
+      "bridgePrompt": "Qu’est-ce qu’un chiffre de consommation réelle t’indique qu’un forfait ne peut pas t’indiquer ?",
+      "question": "Qu’est-ce que le compteur à gaz enregistre ?",
+      "options": [
+        "La pression du gaz qui est livré",
+        "La quantité de gaz qui a été livrée",
+        "Le coût du gaz qui a été livré"
+      ]
+    },
+    "economy-machinery-manufactures-007": {
+      "headline": "Des coupes précises laissent davantage de bois utilisable",
+      "insight": "Un travail précis gaspille moins. Quand chaque coupe est nette et que toutes les pièces sortent identiques, une plus grande quantité de matière première se retrouve dans le produit fini et moins de matière finit par terre. Les machines ne font donc pas que gagner du temps. Avec une matière coûteuse, un outil précis peut s’amortir grâce à ce qu’il ne gaspille pas.",
+      "takeaway": "Prévois tes coupes avant de découper du papier cadeau pour que les chutes soient assez grandes pour servir à nouveau.",
+      "sourceQuote": "La précision avec laquelle toutes les opérations sont exécutées par les machines, et la parfaite similitude des articles ainsi obtenus, produisent une économie dans la consommation de matière première qui est, en certains cas, d’une grande importance.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 9 : Économie des matériaux employés (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage ouvre son chapitre sur l’économie des matériaux par cette affirmation et la démontre avec un arbre. À l’origine, dit-il, on fendait un tronc en quelques parties et on aplanissait chacune à la hachette ou à l’herminette. Il se perdait probablement au moins autant de bois qu’on en transformait en planches. Pour les planches minces, la perte était encore plus grande.\n\nLa scie a inversé la situation. Scier des planches épaisses gaspillait très peu. Même à un pouce d’épaisseur, la perte ne dépassait pas un huitième du bois.\n\nIl reconnaît la limite. Quand on débite le bois en feuilles très fines pour le placage, la sciure représente de nouveau une grande part de la matière, car chaque trait de scie est large par rapport à la feuille produite. Le bénéfice dépend donc du travail. Les économies que procure un meilleur outil doivent se calculer au cas par cas, en tenant compte du prix de l’outil et de celui du matériau.",
+      "bridgePrompt": "Quel matériau pourrais-tu utiliser avec plus de soin en le marquant avant de le couper ?",
+      "question": "Quelle économie de matière permet une coupe précise dans cet exemple ?",
+      "options": [
+        "Davantage de planches finies deviennent uniformes",
+        "Une plus grande part du bois donne des planches utilisables",
+        "Il faut moins de soin pour choisir le bois"
+      ]
+    },
+    "economy-machinery-manufactures-008": {
+      "headline": "Tout couvercle s’adapte à toute boîte",
+      "insight": "Règle l’outil une seule fois, avec soin, et les mille boîtes suivantes ne demandent aucune précaution supplémentaire. L’outil de coupe s’arrête toujours au même endroit ; chaque boîte s’adapte donc à chaque couvercle. Plus besoin d’assortir les paires à la main, et on peut remplacer un couvercle perdu ou cassé par n’importe quel autre de la même série.",
+      "takeaway": "Range ensemble les récipients et leurs couvercles compatibles pour trouver rapidement ceux qui s’adaptent.",
+      "sourceQuote": "Après ce réglage, si l’on fabrique mille boîtes, aucune précaution de plus n’est nécessaire ; l’outil est toujours poussé jusqu’à la butée, et chaque boîte s’ajustera aussi bien à n’importe quel couvercle.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 10 : De l’identité des ouvrages de même nature et de leur précision lorsqu’ils sont de natures différentes (1832 ; Project Gutenberg #4238)",
+      "deepDive": "L’exemple de Babbage est une simple boîte ronde façonnée au tour. L’artisan avance peu à peu l’outil de coupe et essaie le couvercle jusqu’à ce qu’il ferme sans jeu. Il fixe ensuite cette position à l’aide d’une butée. Dès lors, l’outil vient tout simplement contre la butée chaque fois.\n\nIl juge remarquable, mais sans surprise, la ressemblance des objets fabriqués avec un même outil. L’impression fonctionne de la même façon : chaque épreuve tirée d’une même plaque de cuivre porte les mêmes petits traits, et un ouvrier négligent ne peut en oublier aucun.\n\nLes pièces qui s’adaptent les unes aux autres sans avoir été appariées sont devenues l’un des fondements de l’industrie moderne, des vis aux pièces automobiles. En pratique, deux pièces ne sont jamais parfaitement identiques. Les outils s’usent, le bois gonfle avec l’humidité ; les fabricants font donc des vérifications de temps en temps et prévoient une petite marge. L’essentiel est que les pièces se ressemblent assez pour être interchangeables.",
+      "bridgePrompt": "Quels objets deviennent plus faciles à utiliser quand leurs pièces sont interchangeables ?",
+      "question": "Que peut obtenir un fabricant en poussant l’outil de coupe jusqu’à la même butée pour chaque boîte ?",
+      "options": [
+        "Toute boîte peut s’adapter à chacun des couvercles",
+        "Toute boîte peut recevoir des couvercles de plusieurs tailles",
+        "Toute boîte peut être taillée à une dimension différente"
+      ]
+    },
+    "economy-machinery-manufactures-009": {
+      "headline": "Plus de copies peuvent justifier un meilleur modèle",
+      "insight": "Plus tu prévois de réaliser de copies, plus l’original mérite de soin. Les heures supplémentaires consacrées au modèle se répartissent entre toutes les copies : le coût devient donc minime pour chacune. Toute amélioration de l’original réapparaît aussi sur chacune des pièces qui en sont tirées.",
+      "takeaway": "Prépare un bon modèle d’invitation avant d’en tirer les exemplaires destinés à tes nombreux invités.",
+      "sourceQuote": "On apporte, en certains cas, des soins presque illimités à l’original dont doit être tirée une série de copies ; et plus le nombre de ces copies est grand, plus le fabricant peut se permettre de prodiguer de soins et d’efforts à l’original.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 11 : De la reproduction (1832 ; Project Gutenberg #4238)",
+      "deepDive": "C’est le début du plus long chapitre du livre de Babbage. Il voit à l’œuvre dans la plupart des industries la reproduction au sens le plus large : l’impression, le coulage, le moulage, l’estampage et le poinçonnage répètent tous un même original un grand nombre de fois. C’est de là, croit-il, que vient en grande partie le bas prix des produits manufacturés.\n\nLes chiffres peuvent surprendre. Un outil, dit-il, peut coûter cinq ou même dix mille fois le prix d’un seul des objets qu’il produit, et constituer pourtant un achat raisonnable. Un poinçon d’acier ou une plaque de cuivre gravée s’amortissent sur une très longue série.\n\nLa même règle joue contre un fabricant négligent, car un défaut du modèle se reproduit tout aussi fidèlement. Et si l’on n’a besoin que de quelques copies, tant de soin ne sera peut-être jamais rentable. C’est le nombre de copies qui détermine le soin qu’il vaut la peine d’y consacrer ; mieux vaut donc l’estimer honnêtement avant de commencer.",
+      "bridgePrompt": "Quel objet gagnerait à être réalisé à partir d’un modèle préparé avec soin ?",
+      "question": "Pourquoi un fabricant pourrait-il apporter davantage de soin à un original destiné à produire de nombreuses copies ?",
+      "options": [
+        "Chaque copie exige une version distincte du modèle",
+        "Chaque copie augmente le prix de vente du modèle",
+        "Chaque copie profite du modèle et en partage le coût"
+      ]
+    },
+    "economy-machinery-manufactures-010": {
+      "headline": "Emporte des formulaires vierges pour visiter une usine",
+      "insight": "Tu peux apprendre bien plus d’une visite courte si tu écris d’abord tes questions. Laisse un espace après chacune : la plupart des réponses tiennent dans un seul nombre. Tu gardes les yeux sur les machines, et tu as les faits sur le papier avant d’avoir le temps de les oublier.",
+      "takeaway": "Emporte une courte liste de questions avec de la place pour tes notes la prochaine fois que tu visites un logement à louer.",
+      "sourceQuote": "Il convient donc, en pareils cas, d’avoir préparé d’avance les questions à poser et de laisser des blancs pour les réponses, qui peuvent être inscrites promptement, car dans une foule de cas ce ne sont que des nombres.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 12 : De la méthode d’observation des manufactures (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage avait parcouru un grand nombre d’ateliers, et il transmet ici sa méthode aux lecteurs curieux. Il faut prendre les informations en note le plus tôt possible, dit-il, surtout quand il s’agit de chiffres. Pourtant, écrire pendant que quelqu’un parle gêne l’observation, qui est la raison même de la visite.\n\nIl reproduit donc sa propre liste de questions dans le chapitre. Il propose même de relier une centaine de formulaires vierges dans un carnet de poche à emporter partout. Chaque métier demande sa propre liste, que l’on peut améliorer après la première visite, une fois que l’on sait ce qui importe.\n\nUn formulaire a une faiblesse facile à négliger. Il recueille ce à quoi tu as pensé auparavant et ne dit rien de la surprise qui t’attend dans un coin de la pièce. Un chiffre donné par un guide ne repose aussi que sur la parole de cette personne. Les espaces prévus font gagner du temps, mais le visiteur doit toujours regarder autour de lui et poser une question de plus.",
+      "bridgePrompt": "Lors de quelle visite une liste de questions préparée t’aiderait-elle à mieux observer ?",
+      "question": "Pourquoi emporter une feuille de questions préparée lors d’une visite d’usine ?",
+      "options": [
+        "Elle aide le visiteur à limiter son enquête à un seul procédé",
+        "Elle aide le visiteur à noter les détails sans trop d’interruptions",
+        "Elle aide le visiteur à se passer de toute autre note écrite"
+      ]
+    },
+    "economy-machinery-manufactures-011": {
+      "headline": "Une grosse commande peut changer l’équipement",
+      "insight": "Fabriquer un objet et en fabriquer des milliers sont deux travaux différents. Pour un seul réservoir de fer, des outils ordinaires suffisaient. Une commande de deux mille réservoirs justifiait la fabrication d’outils spéciaux, qui ont ensuite réduit le coût de chaque réservoir. L’ampleur de la commande a changé la façon de travailler.",
+      "takeaway": "Compare le prix d’un emporte-pièce à celui de la découpe manuelle de chaque biscuit avant d’en préparer des dizaines.",
+      "sourceQuote": "L’importance de la commande rendit avantageux pour lui d’entreprendre la fabrication et de confectionner des outils spécialement destinés à cette entreprise.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 13 : Distinction entre confection et fabrication en série (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage tire cette histoire d’un témoignage présenté au Parlement par Henry Maudslay, célèbre ingénieur de Londres. Le Conseil de la marine lui demanda des réservoirs d’eau en fer destinés aux navires. Il n’en avait guère envie, car ce n’était pas son domaine, mais il en réalisa un à titre d’essai. Poinçonner les 1 680 trous destinés aux rivets lui coûta sept shillings.\n\nLa marine lui proposa ensuite une commande importante et régulière. Maudslay fabriqua des outils à cet effet, et le coût des trous tomba à neuf pence par réservoir. Il livra quatre-vingt-dix-huit réservoirs par semaine pendant six mois, et le prix de chacun passa de dix-sept à quinze livres sterling.\n\nBabbage y voit la frontière entre l’artisan et le fabricant. L’artisan cherche à bien réaliser le travail ; le fabricant doit de plus organiser l’ensemble du système pour maîtriser le coût. Les outils spéciaux constituent toutefois un pari. Si les commandes cessent, une machine destinée à un seul produit risque de ne plus avoir aucun autre usage.",
+      "bridgePrompt": "Quel outil devient intéressant quand tu répètes assez souvent la même tâche ?",
+      "question": "Qu’est-ce que la commande plus importante de réservoirs a rendu avantageux ?",
+      "options": [
+        "Fabriquer des outils destinés à produire les réservoirs",
+        "Acheter des réservoirs supplémentaires pour tester le modèle initial",
+        "Acheter des réservoirs finis auprès d’une autre usine"
+      ]
+    },
+    "economy-machinery-manufactures-012": {
+      "headline": "Une part de la qualité échappe au regard",
+      "insight": "On ne peut vérifier certaines caractéristiques sans abîmer l’objet. Un acheteur peut examiner une pièce de quincaillerie brillante sous tous ses angles sans savoir ce qui se trouve dessous : pour le découvrir, il faudrait la gratter. Il doit se fier à autre chose qu’à ses yeux, et un mauvais produit peut passer pour un bon.",
+      "takeaway": "Cherche des essais indépendants de durabilité avant de choisir des appareils dont tu ne peux examiner la construction interne.",
+      "sourceQuote": "Il existe de nombreux articles de quincaillerie dont l’acheteur ne peut vérifier la qualité au moment de l’achat, ni même par la suite, sans les détériorer.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 15 : De l’influence de la vérification sur le prix (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage prend l’exemple des ferrures des harnais et des voitures hippomobiles. Les bonnes pièces étaient en fer forgé résistant, couvert d’argent fermement fixé par une brasure forte. Les moins chères étaient faites de fonte moins résistante et d’une feuille d’argent très mince, fixée par une soudure tendre qu’un peu de chaleur pouvait détacher. En boutique, elles avaient le même aspect.\n\nLa différence était importante. Babbage dit que de graves accidents se produisaient souvent lorsqu’un harnais cédait sur la route.\n\nCela figure dans un chapitre sur l’influence des difficultés de contrôle des marchandises sur leur prix. Si la qualité est difficile à vérifier, cette difficulté entre dans ce que paie l’acheteur. Babbage ne prétend pas que tous les vendeurs trompent leurs clients ou que tout ce qui coûte peu soit mauvais. Aujourd’hui, nous tentons de combler cette lacune par des essais, des garanties et la réputation du fabricant ; chacun de ces moyens ne vaut que par la fiabilité des personnes qui en répondent.",
+      "bridgePrompt": "Quelle qualité recherches-tu dans un produit sans pouvoir la juger à l’œil ?",
+      "question": "À quel problème l’acheteur d’un article de quincaillerie fini est-il confronté ?",
+      "options": [
+        "Il peut être nécessaire de comparer sa finition à d’autres produits",
+        "Le coût de l’achat peut dépasser le coût d’une mise à l’épreuve",
+        "Vérifier certaines qualités peut exiger d’endommager l’article"
+      ]
+    },
+    "economy-machinery-manufactures-013": {
+      "headline": "Le produit des uns, matière première des autres",
+      "insight": "Ce qu’on appelle matière première dépend de notre point de vue. Pour le fondeur qui traite le minerai, une barre de fer est un produit fini. Pour le fabricant d’outils qui l’achète, c’est le point de départ du travail. La plupart de nos matières premières sont déjà passées entre les mains de quelqu’un d’autre.",
+      "takeaway": "Regarde la liste des ingrédients d’un plat préparé et repère ceux qui arrivent déjà transformés.",
+      "sourceQuote": "Ainsi le fer, lorsqu’il a été extrait du minerai par réduction et rendu malléable, se trouve dans un état propre à une multitude d’usages utiles, et constitue la matière première dont sont faits la plupart de nos outils.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 18 : Des matières premières (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage commence ce chapitre par une idée courante chez les économistes de son temps : le coût de toute chose peut, en dernière analyse, se ramener au travail qui a servi à la produire. Dans les échanges courants, observe-t-il, on s’arrête plus tôt. À un certain stade, on appelle simplement la substance matière première et on compte son propre travail à partir de là.\n\nIl étudie ensuite quelle part du prix revient à la matière et quelle part au travail. Dans la feuille d’or, l’or vaut presque les deux tiers du produit fini. Dans la feuille d’argent, le travail coûte bien plus que l’argent.\n\nL’idée que toute valeur se ramène au travail a fait l’objet de débats pendant le reste du siècle, et la plupart des économistes actuels ne la partagent pas. L’observation plus simple reste valable indépendamment de cette théorie. La farine est un produit pour le meunier et un ingrédient pour le boulanger, et chaque prix reflète le travail accompli en amont.",
+      "bridgePrompt": "Quelle matière d’usage courant demande déjà beaucoup de travail avant que tu ne l’utilises ?",
+      "question": "Pourquoi le fer transformé peut-il être appelé matière première ?",
+      "options": [
+        "Le fabricant d’outils peut s’en servir pour fabriquer ses outils",
+        "Le fabricant d’outils peut exclure les coûts du travail effectué en amont",
+        "Le fabricant d’outils peut extraire du métal pur de son minerai"
+      ]
+    },
+    "economy-machinery-manufactures-014": {
+      "headline": "Vérifie les calculs sans refaire chaque étape",
+      "insight": "Vérifier un gros calcul n’oblige pas toujours à le refaire. Les mathématiciens de ce projet avaient des moyens de contrôler les chiffres obtenus sans même examiner tout le travail. Quand la vérification est prévue dès le départ, quelques personnes peuvent attester le travail de beaucoup d’autres.",
+      "takeaway": "Compare les prix de deux articles sur un long ticket de caisse avec leurs prix en rayon au lieu de supposer qu’un total exact prouve que tous les prix le sont.",
+      "sourceQuote": "Les membres de cette seconde section avaient certains moyens de vérifier les calculs sans devoir répéter ni même examiner l’ensemble du travail accompli par la troisième section.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 20 : De la division du travail (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage décrit un vaste projet français dirigé par Gaspard de Prony pour produire de nouvelles tables mathématiques. Le travail était divisé entre trois sections. Quelques grands mathématiciens choisissaient les formules. Sept ou huit personnes qualifiées les traduisaient en nombres et les transmettaient. Soixante à quatre-vingts autres effectuaient alors les calculs, en ne pratiquant que des additions et des soustractions.\n\nLa plupart de ces dernières personnes ne connaissaient pas d’autres opérations arithmétiques, et Babbage dit qu’elles étaient généralement plus précises que celles qui en connaissaient davantage. Leurs résultats remplissaient dix-sept gros volumes, et c’était la deuxième section qui les vérifiait.\n\nBabbage admirait ce projet, car il cherchait à construire une machine qui accomplirait le même travail, sa machine à différences. Le passage n’explique pas comment se faisaient les contrôles ni ne prétend qu’ils décelaient toutes les erreurs. Beaucoup de tâches n’offrent pas de pareil raccourci ; dans ce cas, le seul contrôle sûr est de refaire le travail une deuxième fois.",
+      "bridgePrompt": "Quel résultat pourrais-tu contrôler sans répéter toutes les étapes ?",
+      "question": "Que pouvait faire la deuxième section du projet de calcul numérique ?",
+      "options": [
+        "Choisir les formules sans consulter les principaux experts",
+        "Former les personnes chargées du calcul sans préparer de tâches numériques",
+        "Vérifier les calculs sans répéter toutes les opérations"
+      ]
+    },
+    "economy-machinery-manufactures-015": {
+      "headline": "Le plus grand gain de temps rapporte parfois peu",
+      "insight": "Avant d’améliorer quelque chose, regarde où va l’argent. Pour la fabrication d’épingles, réduire d’un quart le temps passé à une étape coûteuse diminuerait le coût total d’environ treize pour cent. Diviser par deux le temps d’une étape peu coûteuse passerait presque inaperçu. Un petit gain au bon endroit vaut mieux qu’un gros gain ailleurs.",
+      "takeaway": "Passe en revue tes dépenses mensuelles les plus importantes avant de chercher à économiser quelques centimes sur beaucoup de petits achats.",
+      "sourceQuote": "Si l’on pouvait imaginer un procédé qui diminuât d’un quart le temps nécessaire pour fixer les têtes des épingles, les frais de fabrication seraient réduits d’environ treize pour cent ; tandis qu’une réduction de moitié du temps employé à enrouler le fil métallique dans lequel sont découpées ces têtes ferait à peine une différence sensible dans le coût de fabrication de l’article entier.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 21 : Du coût de chaque opération distincte dans une manufacture (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage vient de détailler la fabrication d’une épingle, étape par étape, et le coût de chacune. Les épingles étaient alors fabriquées à la main par plusieurs ouvriers. La fixation des têtes était lente et coûteuse, alors que l’enroulement du fil destiné à ces têtes ne coûtait presque rien.\n\nIl dit que c’est l’un des premiers avantages de la connaissance des coûts : elle indique vers quoi orienter les efforts d’amélioration. L’épingle était déjà célèbre en économie, puisqu’Adam Smith s’en était servi en 1776 pour expliquer la division du travail. Babbage est allé plus loin en chiffrant chaque étape.\n\nSes chiffres concernent un seul métier, avec les salaires et les procédés de l’époque. Une étape peu coûteuse peut aussi être importante pour d’autres raisons, par exemple si elle retarde toutes les suivantes. Le calcul est néanmoins simple à faire pour un foyer ou un magasin, et le résultat surprend souvent.",
+      "bridgePrompt": "Quel coût important mérite ton attention avant plusieurs coûts plus petits ?",
+      "question": "Pourquoi réduire d’un quart le temps de fixation des têtes d’épingle importerait-il davantage que de diviser par deux le temps d’enroulement ?",
+      "options": [
+        "La fixation des têtes représente bien plus d’étapes de production",
+        "La fixation des têtes représente une part bien plus grande du coût total",
+        "La fixation des têtes représente une part bien plus grande du fil utilisé"
+      ]
+    },
+    "economy-machinery-manufactures-016": {
+      "headline": "L’impression peut coûter plus cher par paliers",
+      "insight": "Un prix peut augmenter par paliers. Les imprimeurs de Babbage facturaient par lots de 250 feuilles, et toute fraction de lot comptait pour un lot entier. Commander 251 feuilles pouvait donc coûter autant que 500, et en commander trois autant que 250. La règle est simple, mais elle pénalise ceux qui n’en veulent que quelques-unes.",
+      "takeaway": "Fais chiffrer ta prochaine commande d’un gros tirage pour deux quantités voisines afin de voir si le passage d’un palier coûte plus cher.",
+      "sourceQuote": "Le travail de presse, ou tirage, se paie à un prix convenu par lot de deux cent cinquante feuilles ; et toute fraction de ce nombre est toujours comptée pour deux cent cinquante.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 21 : Du coût de chaque opération distincte dans une manufacture (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Il le savait par expérience avec son propre livre, dont il prend les coûts pour exemple. Il indique aux lecteurs à quel prix on lui avait facturé l’impression du volume qu’ils tiennent entre les mains. Chaque feuille revenait à 5 shillings 10 pence pour 250 exemplaires, grâce à l’importance du tirage. Pour seulement 250 exemplaires, elle aurait coûté onze shillings.\n\nIl voit le bon côté de la règle : elle ne laisse rien à discuter. Ce qui le gêne, c’est que les ouvriers refusaient de l’assouplir, même pour trois ou quatre exemplaires tirés à titre d’essai. Il propose de facturer moitié prix tout tirage inférieur à cinquante, ce qui, croit-il, avantagerait les deux parties.\n\nLa règle est en partie logique du point de vue de l’imprimeur, puisque préparer la presse prend du temps même pour un tout petit nombre de feuilles. On retrouve aujourd’hui le même type de palier dans le poids des colis, les heures de stationnement et les produits vendus par lots. Il vaut la peine de repérer où commence le palier suivant.",
+      "bridgePrompt": "Quand une commande minimale ou une facturation par lot a-t-elle changé la quantité que tu as achetée ?",
+      "question": "Comment facture-t-on un lot incomplet de feuilles imprimées ?",
+      "options": [
+        "Comme un lot plus petit facturé selon sa taille réelle",
+        "Comme un lot de 250 feuilles même si l’on en imprime moins",
+        "Comme un lot d’essai avec des frais d’impression distincts"
+      ]
+    },
+    "economy-machinery-manufactures-017": {
+      "headline": "Une usine a besoin d’effectifs bien répartis",
+      "insight": "La meilleure répartition des ouvriers dans un atelier de cent personnes peut être inadaptée dans un autre de cinq cents. Grandir, ce n’est pas seulement multiplier les effectifs. Babbage admet aussi que cette répartition exacte n’a rien de sacré : une usine peut s’en écarter un peu sans que ses produits deviennent beaucoup plus chers.",
+      "takeaway": "Ajuste le nombre de personnes qui préparent et servent les plats lors d’une fête de famille animée si un poste prend du retard.",
+      "sourceQuote": "La proportion exacte qui est plus avantageuse pour une manufacture employant cent ouvriers n’est peut-être pas tout à fait le meilleur là où ils sont cinq cents ; et les deux organisations peuvent probablement admettre des variations sans accroître sensiblement le coût de leurs produits.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 22 : Des causes et des conséquences des grandes manufactures (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Juste avant ce passage, il a énoncé une règle d’apparence stricte. Si la meilleure façon de diviser le travail consiste à prévoir certaines étapes qui demandent un certain nombre de personnes, la manufacture doit employer ce nombre de personnes, ou deux ou trois fois ce nombre. Tout effectif intermédiaire laisse quelqu’un partiellement inoccupé et augmente le coût.\n\nIl assouplit ensuite la règle. Aucun lieu de travail réel ne peut la suivre rigoureusement, dit-il, bien qu’il faille la garder à l’esprit. Les ouvriers les plus qualifiés doivent être comptés en premier, car ce sont les plus difficiles à occuper à plein temps aux tâches qu’ils maîtrisent le mieux.\n\nLe passage fait partie de sa réponse à une question que l’on se posait en 1832 : pourquoi les manufactures prenaient-elles tant d’ampleur ? Son raisonnement traite les ouvriers comme des nombres dans un calcul et ne tient pas compte de leurs souhaits. Il suppose aussi que le travail lui-même reste inchangé. Réorganiser une tâche, ou former les gens à en accomplir deux, peut changer complètement le calcul.",
+      "bridgePrompt": "Pourquoi une organisation qui convient à trois personnes peut-elle ne plus convenir à dix ?",
+      "question": "Comment Babbage nuance-t-il sa règle sur la répartition des effectifs ?",
+      "options": [
+        "Les proportions peuvent varier selon la taille de l’usine sans grand surcoût",
+        "Les effectifs de chaque service doivent augmenter également avec l’usine",
+        "Les proportions doivent rester fixes quelle que soit la taille de l’usine"
+      ]
+    },
+    "economy-machinery-manufactures-018": {
+      "headline": "Les chutes d’un atelier en alimentent un autre",
+      "insight": "Ce qu’un métier jette, un autre peut l’utiliser. Quand une manufacture veille à ne rien gaspiller, il est parfois judicieux de réunir sous un même toit deux métiers qui seraient autrement restés séparés. Les chutes trouvent alors un usage à quelques pas, et les produits finis peuvent être vendus moins cher.",
+      "takeaway": "Récupère les parures de légumes propres qui se prêtent à la préparation d’un bouillon et mets-les rapidement au réfrigérateur.",
+      "sourceQuote": "Le souci de cette circonstance entraîne quelquefois la réunion, dans une même manufacture, de deux métiers qui, sans cela, auraient pu rester séparés.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 22 : Des causes et des conséquences des grandes manufactures (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage prend l’exemple de la corne des bovins et suit une corne entre les mains de plusieurs artisans. Le tanneur achète les peaux puis revend les cornes. Un coup contre un bloc de bois déloge le noyau osseux. On scie la corne extérieure en trois parties. On aplatit la partie inférieure pour fabriquer des peignes. On fend celle du milieu en feuilles fines et transparentes qui servaient à la place du verre dans des lanternes bon marché.\n\nLe passage provient de son chapitre sur les raisons d’être des grandes manufactures. Éviter les pertes est l’une des raisons qu’il donne, avec une meilleure utilisation du temps des personnes qualifiées et la réduction des transports.\n\nIl précise que cela se produit « quelquefois », et ce mot compte. Dans son propre exemple, les cornes sont revendues à d’autres fabricants : partager un bâtiment n’est donc qu’un moyen parmi d’autres d’arriver au même résultat. Réunir des métiers demande aussi de la place, du matériel et des personnes qui connaissent les deux. Les chutes doivent valoir davantage que la peine qu’on se donne pour les utiliser.",
+      "bridgePrompt": "Qu’as-tu tendance à jeter alors que cela pourrait servir ailleurs ?",
+      "question": "Pourquoi deux métiers pourraient-ils gagner à exercer dans une même manufacture ?",
+      "options": [
+        "Les deux métiers peuvent se passer d’acheter de nouvelles matières premières",
+        "Chaque métier utilise déjà les mêmes outils pour produire ses marchandises",
+        "Un métier peut exploiter les matériaux laissés par l’autre"
+      ]
+    },
+    "economy-machinery-manufactures-019": {
+      "headline": "Les usines s’enracinent et se déplacent difficilement",
+      "insight": "Une usine installée au même endroit depuis des années est difficile à déplacer. Son argent est immobilisé dans les machines et dans les bâtiments prévus pour les accueillir. Les personnes qui vivent alentour ont appris les méthodes de travail, et ce savoir ne rentre pas dans des cartons. Il faudra une raison de poids pour l’emporter sur tout cela.",
+      "takeaway": "Dresse la liste des services utiles, du matériel et des contacts locaux que tu perdrais avant de décider de déménager.",
+      "sourceQuote": "Quand un capital a été investi dans les machines et dans les bâtiments qui les abritent, et que les habitants des environs ont acquis la connaissance des méthodes de travail sur ces machines, il faut des raisons d’un poids considérable pour entraîner leur déplacement.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 23 : De l’emplacement des grandes manufactures (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage se demande pourquoi les industries se regroupent dans certaines régions et y restent. Il a fait remarquer précédemment qu’un ensemble de manufactures attire des acheteurs de loin et contribue à créer un marché régulier. Les nouvelles circulent, et les prix deviennent plus stables.\n\nDes déplacements ont bien eu lieu. L’industrie lainière avait en grande partie quitté le sud de l’Angleterre pour le nord, où le charbon des machines à vapeur coûtait bien moins cher. Il cite à ce sujet un rapport parlementaire, qui reproche aussi à certains ouvriers d’avoir fait partir les employeurs en refusant ce qu’il appelle des conditions raisonnables. C’était le point de vue d’une commission ; les ouvriers de l’époque auraient souvent raconté les choses autrement.\n\nIl ajoute que les ouvriers sont ceux qui ont le plus intérêt à comprendre pourquoi des industries s’en vont, car leurs salaires en dépendent. Le passage ne dit rien de ce qu’une ville devrait faire quand les raisons de rester disparaissent, question à laquelle bien des localités se sont heurtées depuis.",
+      "bridgePrompt": "Quel savoir local ou quel contact serait difficile à remplacer après un déménagement ?",
+      "question": "Qu’est-ce qui rend difficile le déplacement d’une manufacture déjà bien implantée ?",
+      "options": [
+        "Sa dépendance aux matières premières trouvées près du site initial",
+        "Sa dépendance aux clients qui vivent à proximité des locaux",
+        "Sa dépendance aux bâtiments spécialisés, au matériel et aux compétences locales"
+      ]
+    },
+    "economy-machinery-manufactures-020": {
+      "headline": "Combien de clients ont besoin de cet article ?",
+      "insight": "Avant de te mettre à fabriquer quelque chose de nouveau, cherche à savoir en quelle quantité les gens l’utiliseront. Le plus petit objet peut faire vivre une grande entreprise si l’on en a besoin en grande quantité, et un produit impressionnant peut être un échec si peu de gens en veulent. Prévois dès le début les quantités que tu peux espérer vendre pour orienter ton projet.",
+      "takeaway": "Demande à quelques clients potentiels ce qu’ils utiliseraient réellement avant d’acheter les fournitures pour un produit fait maison.",
+      "sourceQuote": "La quantité d’un article nouveau qui sera vraisemblablement consommée est un sujet du plus grand intérêt pour celui qui projette une manufacture nouvelle.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 25 : Recherches préalables à l’établissement d’une manufacture (1832 ; Project Gutenberg #4238)",
+      "deepDive": "C’est l’une des questions que Babbage invite à trancher avant d’ouvrir une usine. Il a déjà cité le coût des outils, le prix des matières premières et la fiabilité des approvisionnements. Il en vient à la demande.\n\nIl laisse un homme de métier s’expliquer. M. Ostler, fabricant de perles de verre et de jouets à Birmingham, avait parlé de son commerce devant une commission du Parlement. Babbage le cite pour montrer combien le commerce d’objets en apparence insignifiants peut être considérable. Une perle de verre semble bien peu de chose tant qu’on n’a pas compté le nombre de perles vendues.\n\nIl ne donne aucune formule et dit ouvertement que son livre se veut une vue d’ensemble et non un manuel pour les fabricants. La demande d’un produit réellement nouveau est difficile à prévoir, puisque personne ne l’a encore acheté. Ce que les gens se déclarent prêts à acheter et ce qu’ils paient ensuite peuvent être très différents.",
+      "bridgePrompt": "Comment découvrirais-tu si les gens utiliseraient un objet que tu voudrais fabriquer ?",
+      "question": "Que doit étudier une personne qui veut commencer à fabriquer un nouveau produit ?",
+      "options": [
+        "Le nombre d’exemplaires dont les gens pourraient avoir besoin",
+        "Le nombre de procédés de production qu’elle peut remplacer",
+        "Le nombre d’heures de fonctionnement probable des machines"
+      ]
+    },
+    "economy-machinery-manufactures-021": {
+      "headline": "Les périodes creuses se prêtent aux réparations",
+      "insight": "Quand les marchandises invendues s’accumulent, en produire davantage ne sert à personne. Babbage propose d’employer plutôt une partie du temps des ouvriers à réparer et à améliorer leurs outils, avec de l’argent mis de côté auparavant. La production baisse pendant que le marché est saturé, et l’usine est mieux préparée au retour des commandes.",
+      "takeaway": "Programme l’entretien de ton vélo pendant une période où tu prévois de moins t’en servir.",
+      "sourceQuote": "Lorsqu’une circonstance quelconque provoquerait un engorgement du marché, on mettrait davantage d’habileté à diminuer le coût de production ; une partie du temps des ouvriers pourrait alors être occupée à réparer et à perfectionner leurs outils, aux frais d’un fonds de réserve, ce qui freinerait la production présente tout en facilitant la production future.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 26 : D’un nouveau système de fabrication (1832 ; Project Gutenberg #4238)",
+      "deepDive": "C’est l’un des avantages qu’il attend d’une nouvelle façon de diriger les manufactures. Dans son projet, une part du salaire de chacun dépendrait des bénéfices de l’entreprise. Chaque travailleur ressentirait alors directement les effets d’une bonne ou d’une mauvaise semaine et aurait une raison d’éviter le gaspillage et de proposer des améliorations.\n\nIl croyait que cela mettrait aussi fin aux conflits âpres entre propriétaires et ouvriers, puisque les deux auraient un intérêt commun. Il admet que les propriétaires pourraient craindre de céder une part trop importante. Il leur répond que le total des bénéfices augmenterait suffisamment pour que chacun y gagne.\n\nC’était une proposition écrite en 1832, et il ne montre pas sa mise en œuvre dans une manufacture. Le partage des bénéfices a fait l’objet de nombreux essais depuis, aux résultats mitigés. L’idée des périodes creuses reste valable en elle-même, à une condition ferme : il faut mettre l’argent de côté quand tout va bien, car une longue crise peut épuiser toute réserve.",
+      "bridgePrompt": "Quel entretien utile pourrais-tu effectuer pendant une période plus calme de l’année ?",
+      "question": "Que propose Babbage de faire lorsque l’offre est excessive sur le marché ?",
+      "options": [
+        "Utiliser les réserves pour augmenter la production et reporter les réparations",
+        "Payer les réparations avec les réserves et réduire la production",
+        "Utiliser les revenus des nouvelles ventes pour maintenir la production et le matériel"
+      ]
+    },
+    "economy-machinery-manufactures-022": {
+      "headline": "Une invention abandonnée mérite parfois un nouvel essai",
+      "insight": "Une idée qui a échoué une fois peut malgré tout être bonne. Peut-être le premier essai était-il mal conduit, ou les outils de l’époque ne permettaient-ils pas de fabriquer les pièces avec assez de précision. À mesure que les techniques s’améliorent, certaines inventions abandonnées remportent de grands succès : un ancien échec mérite donc un nouvel examen.",
+      "takeaway": "Reprends une idée de bricolage inachevée si tu as désormais le matériel nécessaire pour surmonter le problème initial.",
+      "sourceQuote": "C’est en partie à l’imperfection des premières tentatives, et en partie aux perfectionnements graduels de l’art de construire les machines, qu’il faut attribuer le succès éminent obtenu, à une autre époque, par maintes inventions essayées puis abandonnées à un certain stade de développement de cet art.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 27 : De la conception des machines (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage prend l’exemple de l’imprimerie. On a retrouvé des tampons portant des mots entiers dans les ruines de Pompéi. Quelqu’un, dit-il, a certainement eu l’idée de séparer les lettres et de les assembler en mots nouveaux. Mais les artisans de cette époque n’auraient jamais su fabriquer des milliers de minuscules pièces qui s’ajustent avec tant de régularité.\n\nIl donne un second exemple. Le principe sur lequel repose la presse de Bramah, qui se sert de l’eau pour produire une force énorme, était connu environ un siècle et demi avant que l’on ne construise la machine.\n\nIl parlait d’expérience, car sa propre machine à calculer avait mis à rude épreuve les meilleurs ateliers de Londres. Il conseille de mettre à nouveau les bonnes idées à l’essai chaque fois que l’art de construire des machines fait un grand pas. À condition toutefois que l’idée soit bonne. Quantité d’inventions ont échoué parce qu’elles étaient mal conçues ou que personne n’en avait besoin, et de meilleurs outils n’y changent rien.",
+      "bridgePrompt": "Quel ancien essai serait plus facile avec les outils que tu possèdes maintenant ?",
+      "question": "Pourquoi une invention rejetée auparavant pourrait-elle réussir plus tard ?",
+      "options": [
+        "Le rejet initial peut avoir contribué à accroître la demande",
+        "Le modèle initial peut s’être simplifié au fil des années",
+        "De nouveaux essais ou outils peuvent lever les difficultés initiales"
+      ]
+    },
+    "economy-machinery-manufactures-023": {
+      "headline": "Une machine qui fonctionne peut rester inutilisée",
+      "insight": "Une machine peut être bien dessinée, bien construite et tenir toutes ses promesses, et pourtant rester inutilisée. La raison habituelle tient au coût : on peut faire le même travail à moindre prix autrement. Prouver qu’une invention fonctionne répond à une question, et savoir si les gens l’adopteront en pose une autre.",
+      "takeaway": "Compare les frais d’utilisation d’un nouvel appareil de cuisine à ceux de ta méthode actuelle plutôt que de le juger sur ses seules fonctions.",
+      "sourceQuote": "Lorsque les dessins d’une machine ont été convenablement faits, que les pièces ont été bien exécutées, et même lorsque le travail qu’elle accomplit possède toutes les qualités que l’on en attendait, l’invention peut cependant échouer ; c’est-à-dire qu’elle peut ne point entrer dans la pratique générale.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 27 : De la conception des machines (1832 ; Project Gutenberg #4238)",
+      "deepDive": "L’observation vient du chapitre consacré par Babbage à la conception de machines. Il vient d’exhorter les inventeurs à établir des plans soignés et à procéder à de bons essais. Il les avertit ici que même des résultats parfaits à ce stade ne suffisent pas.\n\nIl faut donc calculer le coût total de fonctionnement d’une machine avant sa construction, dit-il, tout en reconnaissant que c’est presque toujours très difficile. Plus la machine est complexe, plus l’estimation est délicate. Il transmet à titre de règle approximative que la première machine d’un type nouveau coûte environ cinq fois le prix de la seconde.\n\nIl y a quelque ironie là-dedans. La propre machine à différences de Babbage n’a jamais été terminée de son vivant, et son coût était l’une des raisons de cet échec. Son argument porte sur la fabrication de marchandises destinées à être vendues à un certain prix. Une machine coûteuse peut malgré tout être le bon choix quand rien d’autre ne peut faire le travail, et il le dit lui-même un chapitre plus loin.",
+      "bridgePrompt": "Quel appareil prometteur perdrait de son attrait si tu comparais son coût à celui de ta méthode actuelle ?",
+      "question": "Quelle comparaison de coûts peut expliquer qu’une machine efficace ne soit pas utilisée ?",
+      "options": [
+        "La nouvelle machine fabrique à un coût plus élevé un produit tout aussi bon",
+        "La nouvelle machine fabrique à un coût moindre un produit tout aussi bon",
+        "La nouvelle machine fabrique un meilleur produit pour le même prix"
+      ]
+    },
+    "economy-machinery-manufactures-024": {
+      "headline": "Parfois, la précision prime sur le coût",
+      "insight": "Économiser de l’argent n’est pas toujours la raison principale de construire une machine. Certaines pièces doivent être réalisées avec une extrême précision, ou être parfaitement identiques, ce que même les ouvriers les plus habiles accomplissent difficilement. Un outil spécial mérite alors d’être fabriqué, même s’il coûte plus cher que les quelques pièces qu’il produit.",
+      "takeaway": "Choisis des pièces de rechange qui s’ajustent correctement pour tes réparations à la maison plutôt que de te contenter de pièces moins chères aux mauvaises dimensions.",
+      "sourceQuote": "Il existe toutefois de nombreux cas où des machines ou des outils doivent être construits, et dans lesquels produire à moindres frais n’est pas le but principal.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 28 : Des circonstances favorables à l’application des machines (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Jusqu’ici, Babbage expliquait dans quels cas les machines sont rentables. Il faut prendre des aiguilles à tricoter pour faire une paire de bas, mais construire un métier pour en fabriquer des milliers. Quelques copies d’une lettre reviennent moins cher à la plume, et des centaines de milliers en demandent une imprimerie. Tout dépend des quantités.\n\nIl signale ici une exception. Pour certaines pièces mécaniques, la première question est de savoir si elles sont assez bonnes pour fonctionner, et le prix vient ensuite. Il ajoute une autre exception : la vitesse. Les journaux imprimaient les débats du Parlement terminés quelques heures auparavant, et une méthode lente et bon marché aurait ôté toute valeur aux nouvelles.\n\nIl est facile d’abuser de cette règle, puisque « il faut que ce soit parfait » peut servir à justifier presque n’importe quelle dépense. Le critère de Babbage est plus strict. La précision doit être véritablement nécessaire au travail et impossible à obtenir par des moyens plus simples.",
+      "bridgePrompt": "Quand vaut-il la peine de payer davantage pour un ajustement parfait ?",
+      "question": "Qu’admet Babbage concernant la fabrication de certains outils ?",
+      "options": [
+        "Fabriquer l’outil doit réduire le prix de chaque article",
+        "Le faible coût de production n’est pas forcément l’objectif principal",
+        "La fabrication de l’outil nécessite forcément une grosse commande"
+      ]
+    },
+    "economy-machinery-manufactures-025": {
+      "headline": "Une machine dépassée peut trouver preneur",
+      "insight": "Une vieille machine peut être une bonne affaire pour son prochain propriétaire. Celui qui paie cinquante livres pour une machine à vapeur qui en coûtait cent obtient la même production avec la moitié de la somme investie. Avec moins de capital immobilisé, le bénéfice est plus élevé, même si un modèle plus récent et meilleur existe déjà.",
+      "takeaway": "Compare le prix et l’état du matériel domestique d’occasion à ceux des modèles récents avant d’acheter un appareil de remplacement.",
+      "sourceQuote": "Mais l’acheteur qui ne donne que cinquante livres pour les anciennes machines à vapeur n’a pas engagé dans sa manufacture un capital fixe aussi considérable que celui qui les lui a vendues ; et comme il produit la même quantité d’articles manufacturés, ses bénéfices seront plus considérables.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 29 : De la durée des machines (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage imagine un fabricant qui possède plusieurs machines d’une valeur de cent livres chacune. Le propriétaire invente un meilleur modèle, mais il ne peut adapter les anciennes. Les machines nouvelles s’amortiraient en trois ans, avant que la plupart des concurrents ne rattrapent leur retard. Il a donc intérêt à vendre les anciennes à moitié prix et à en construire de nouvelles. Le vendeur et l’acheteur y gagnent, et Babbage prévoit une baisse du prix des marchandises.\n\nIl prend soin d’ajouter que cela ne peut durer. Vient un moment où l’ancienne machine, bien qu’en bon état, ne vaut plus rien. Dans l’industrie du tulle, rapporte-t-il, une machine qui avait coûté 1 200 livres s’est vendue 60 quelques années plus tard. Certaines étaient abandonnées avant même d’être terminées.\n\nLes chiffres sont inventés pour rendre le raisonnement clair, et ils ne tiennent pas compte des réparations et des frais de fonctionnement. Quiconque achète aujourd’hui du matériel d’occasion doit les ajouter, car un prix d’achat bas n’est que le début du coût total.",
+      "bridgePrompt": "Quand un ancien produit bien entretenu t’a-t-il paru plus judicieux qu’un modèle plus récent ?",
+      "question": "Comment l’acheteur des anciennes machines à vapeur pourrait-il obtenir un avantage ?",
+      "options": [
+        "En produisant la même quantité avec moins d’argent investi",
+        "En payant le prix d’achat initial en plusieurs petites sommes",
+        "En produisant davantage pour le prix d’achat initial"
+      ]
+    },
+    "economy-machinery-manufactures-026": {
+      "headline": "Les nouveaux emplois peuvent exiger d’autres travailleurs",
+      "insight": "Les machines nouvelles peuvent créer plus d’emplois qu’elles n’en détruisent tout en laissant certaines personnes de côté. À mesure que les métiers à tisser mécaniques se répandaient, le nombre total de travailleurs augmentait, mais les tisserands privés de leurs moyens de subsistance n’étaient pour la plupart pas ceux qui étaient recrutés. Une hausse globale peut masquer le fait que les uns perdent et que d’autres gagnent.",
+      "takeaway": "Demande quelles nouvelles compétences te seront nécessaires si des machines ou des logiciels changent ton métier, avant de supposer que les tiennes suffisent.",
+      "sourceQuote": "En considérant cet accroissement de l’emploi, il faut reconnaître que les deux mille personnes privées de travail ne sont pas exactement de la même catégorie que celles à qui les métiers à tisser mécaniques ont procuré du travail.",
+      "sourceCitation": "Traité sur l’économie des machines et des manufactures, chapitre 32 : De l’effet des machines sur la réduction de la demande de travail (1832 ; Project Gutenberg #4238)",
+      "deepDive": "Babbage s’appuie sur un dénombrement établi dans 65 manufactures à Stockport, près de Manchester, en 1822 et 1832. Le nombre de tisserands manuels est tombé de 2 800 à 800. Les emplois sur les métiers mécaniques et dans la préparation du fil ont augmenté de près de 2 700. Au total, l’effectif comptait 692 travailleurs de plus, qui produisaient environ trois fois et demie la quantité de tissu de 1822.\n\nIl apporte alors cette précision. Le tissage manuel exigeait de la force physique, contrairement au métier mécanique ; les manufactures recrutaient donc des femmes et des jeunes de quinze à dix-sept ans. Il compte aussi les emplois qualifiés dans la construction des usines, des machines à vapeur et des métiers à tisser.\n\nIl est dans l’ensemble optimiste à l’égard des machines, et ses chiffres ne couvrent qu’une seule ville sur dix ans. Il ne dit pas ce que sont devenues ces deux mille personnes. Les tisserands sur métiers manuels anglais ont gravement souffert pendant ces décennies. La question de savoir qui gagne et qui paie revient avec chaque nouvelle technologie, et un total unique ne la tranche pas.",
+      "bridgePrompt": "Qu’est-ce qui pourrait empêcher une personne qui perd son emploi d’occuper un poste nouvellement créé ?",
+      "question": "Quelle nuance apporte Babbage à propos de l’augmentation de l’emploi due aux métiers à tisser mécaniques ?",
+      "options": [
+        "Les nouveaux emplois peuvent faire renaître des métiers plus anciens",
+        "Les nouveaux emplois peuvent revenir à d’autres personnes que celles qui ont perdu le leur",
+        "Les nouveaux emplois peuvent être rémunérés aux mêmes tarifs que les précédents"
+      ]
+    }
+  }
+}
