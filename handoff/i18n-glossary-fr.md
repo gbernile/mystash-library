@@ -248,3 +248,4 @@ Use the established French forms consistently in titles, citations and body text
 - Aristote — *Poetics* : *Poétique* ; mimesis : imitation ; catharsis : catharsis ; péripétie, reconnaissance.
 - Gilbert White — *The Natural History of Selborne* : *Histoire naturelle de Selborne* (titre d’édition à confirmer).
 - Yung Wing — *My Life in China and America* : titre anglais conservé (titre français d’édition non confirmé) ; Yung Wing, Hong Kong, Canton.
+- Sigmund Freud — *Dream Psychology* : titre anglais conservé (titre français d’édition non confirmé) ; travail du rêve, contenu manifeste, contenu latent, refoulement.
