@@ -191,3 +191,7 @@ Use the established French forms consistently in titles, citations and body text
 | momentum / four-vector (Eddington) | quantité de mouvement / quadrivecteur |
 | allegory of the cave / temperance (Plato) | allégorie de la caverne / tempérance |
 | becoming / being (Plato) | devenir / être |
+| Politics — Aristotle | La Politique — Aristote |
+| city-state / property qualification / magistracy (Aristotle) | cité / cens / magistrature |
+| leisure / liberality (Aristotle) | loisir / libéralité |
+| Reflections on the Revolution in France — Edmund Burke | Réflexions sur la Révolution de France — Edmund Burke |
