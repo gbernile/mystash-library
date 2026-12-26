@@ -267,3 +267,4 @@ Use the established French forms consistently in titles, citations and body text
 - Pierre Kropotkine — *The Conquest of Bread* : *La Conquête du pain*.
 - Andrew Carnegie — *The Gospel of Wealth and Other Timely Essays* : titre anglais conservé.
 - Ida M. Tarbell — *The History of the Standard Oil Company* : titre anglais conservé.
+- Frédéric Bastiat — *Harmonies of Political Economy* : *Harmonies économiques*.
