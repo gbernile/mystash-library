@@ -264,3 +264,4 @@ Use the established French forms consistently in titles, citations and body text
 - Arthur Quiller-Couch — *On the Art of Writing* : titre anglais conservé.
 - Walter Bagehot — *Physics and Politics* : titre anglais conservé.
 - William Graham Sumner — *What Social Classes Owe to Each Other* : titre anglais conservé.
+- Pierre Kropotkine — *The Conquest of Bread* : *La Conquête du pain*.
