@@ -295,3 +295,4 @@ Use the established French forms consistently in titles, citations and body text
 - Inazo Nitobe — *Bushido: The Soul of Japan* : *Bushido, l’âme du Japon*.
 - Vālmīki — *The Ramayana* : *Le Rāmāyaṇa*.
 - Yei Theodora Ozaki — *Japanese Fairy Tales* : *Contes de fées japonais*.
+- Ferdowsi — *The Shah Nameh (Atkinson abridgment)* : *Le Livre des rois (version abrégée d’Atkinson)*.
