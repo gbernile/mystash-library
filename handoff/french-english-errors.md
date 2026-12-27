@@ -36,3 +36,7 @@
 
 | conjure-woman | Title | “The Conjure Woman” | Established French title of the collection not confirmed; the French scholarly study by Cécile Cottenet (ENS Éditions, 2012) uses the English title. Original English title and story titles retained. |
 | conjure-woman | 024 | “Each account reaches him indirectly” (headline) | John directly overhears part of the quarrel, then hears Mabel’s version through Annie. Suggested “He hears fragments and secondhand accounts”. |
+
+| folk-stories-southern-nigeria | 015 | “The audience mistakes cunning for strength” (headline) | The insight, quotation and deepDive all distinguish the audience (which knows the trick) from the deceived elephant and hippopotamus. Suggested “The animals mistake cunning for strength”. The French headline preserves the English subject for now. |
+| folk-stories-southern-nigeria | Title | “Folk Stories from Southern Nigeria, West Africa” | Established published French title not confirmed. Plain direct translation used: « Contes populaires du sud du Nigeria, Afrique de l’Ouest »; the shortened title in citations is « Contes populaires du sud du Nigeria ». |
+| folk-stories-southern-nigeria | 025 | “His affection leads him to act differently from what the stated custom requires.” (insight) | The quotation says the elder son was entitled to the whole estate, not obliged to retain it. Suggested: “His affection leads him to share more than the stated custom entitles his brother to receive.” The French preserves the distinction between entitlement and obligation. |

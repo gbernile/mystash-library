@@ -311,3 +311,6 @@ Use the established French forms consistently in titles, citations and body text
 - Sol T. Plaatje — *Native Life in South Africa* : titre anglais conservé ; Natives’ Land Act : loi de 1913 sur les terres indigènes ; État libre d’Orange.
 
 - Charles W. Chesnutt — *The Conjure Woman* : titre anglais conservé ; John, Annie, oncle Julius ; goophered : ensorcelé ; conjure traditions : traditions de magie.
+
+- Robert Louis Stevenson — *Strange Case of Dr Jekyll and Mr Hyde* : *L’Étrange Cas du docteur Jekyll et de M. Hyde*.
+- Elphinstone Dayrell — *Folk Stories from Southern Nigeria, West Africa* : *Contes populaires du sud du Nigeria, Afrique de l’Ouest* ; Calabar, foufou, Ju Ju, Ibibio, Etim Ekeng, Affiong, Edet, Eyo Ier.
