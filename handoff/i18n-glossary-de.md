@@ -55,6 +55,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | on-liberty | Über die Freiheit | John Stuart Mill | settled |
 | communist-manifesto | Manifest der Kommunistischen Partei | Karl Marx und Friedrich Engels | settled |
 | man-versus-the-state | Mensch versus Staat | Herbert Spencer | settled |
+| art-of-money-getting | Die Kunst Geld zu machen | P. T. Barnum | settled |
 | theory-leisure-class | Theorie der feinen Leute | Thorstein Veblen | settled |
 | narrative-frederick-douglass | Mein Leben als amerikanischer Sklave | Frederick Douglass | settled |
 | as-a-man-thinketh | Wie der Mensch denkt | James Allen | check |
