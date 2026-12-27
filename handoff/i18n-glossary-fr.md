@@ -316,3 +316,6 @@ Use the established French forms consistently in titles, citations and body text
 - Elphinstone Dayrell — *Folk Stories from Southern Nigeria, West Africa* : *Contes populaires du sud du Nigeria, Afrique de l’Ouest* ; Calabar, foufou, Ju Ju, Ibibio, Etim Ekeng, Affiong, Edet, Eyo Ier.
 
 - Joseph Jacobs — *Indian Fairy Tales* : *Contes de fées indiens* ; Jātaka, Brahma-datta, Gangazara, Harisarman, Jihva, rajah, Pendjab, Cachemire, Bénarès, ghi.
+
+- Boccace — *Decameron* : *Le Décaméron* ; Pampinée, Filomène, Philostrate, Laurette, Fiammetta, Neifile, Pamphile, Élise, Dionée, Saladin, Melchisédech.
+- Omar Khayyâm — *Rubáiyát* : *Les Quatrains d’Omar Khayyâm* ; Djamchid, Kaïkobad, Mahmoud, Iram, Saki (échanson).
