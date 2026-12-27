@@ -324,3 +324,4 @@ Use the established French forms consistently in titles, citations and body text
 - Jonathan Swift — *Gulliver’s Travels* : *Les Voyages de Gulliver* ; Lilliputiens, Mildendo, Reldresal, Tramecksan, Slamecksan, Brobdingnag, Laputa, Lagado, seigneur Munodi, climenole (frappeur), Luggnagg, struldbrugs, Houyhnhnms.
 - Mary Shelley — *Frankenstein* : *Frankenstein* ; Robert Walton, Victor Frankenstein, Margaret, Cornélius Agrippa, Waldman, Clerval, Justine, Élisabeth, Félix, Safie, De Lacey.
 - Jane Austen — *Pride and Prejudice* : *Orgueil et Préjugés* ; Elizabeth Bennet, Jane Bennet, M. et Mme Bennet, Darcy, Bingley, Wickham, Charlotte Lucas, lady Catherine de Bourgh, Collins, Georgiana, Longbourn, Netherfield, Pemberley, Rosings, Lambton.
+- George Eliot — *Middlemarch* : *Middlemarch* ; Dorothea Brooke, M. Brooke, sir James, Casaubon, Will Ladislaw, Lydgate, Rosamond, Fred et Mme Vincy, Caleb et Susan Garth, Farebrother, Bulstrode, Lowick.
