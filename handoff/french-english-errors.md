@@ -31,3 +31,5 @@
 | gospel-of-buddha | 015 | “it emits the same land of light” (sourceQuote) | “it emits the same kind of light” (apparent typo; verify against the cited 1915 edition before changing the quotation; French translates the evident intended meaning). |
 
 | fundamental-principles-morals | 016 | “since such a will would contradict itself It is easily seen” (sourceQuote) | “since such a will would contradict itself. It is easily seen” (missing full stop between independent sentences; check the cited 1881 English edition before altering the quotation) |
+
+| native-life-south-africa | Title | “Native Life in South Africa” | No established French title confirmed; original English title retained. A literal translation would be « La vie des indigènes en Afrique du Sud », but do not use it as a published title without verification. |

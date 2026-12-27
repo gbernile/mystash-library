@@ -306,3 +306,6 @@ Use the established French forms consistently in titles, citations and body text
 
 - Emily Brontë — *Wuthering Heights* : *Les Hauts de Hurlevent* ; Thrushcross Grange.
 - Herman Melville — *Moby-Dick* : *Moby Dick* ; Ismaël, Achab, Élie, Queequeg, Starbuck, Pequod.
+
+- Charles A. Eastman — *The Soul of the Indian* : *L’Âme de l’Indien : une interprétation* ; Dakota, Grand Mystère, bambeday, Unk-to-mee (l’Araignée).
+- Sol T. Plaatje — *Native Life in South Africa* : titre anglais conservé ; Natives’ Land Act : loi de 1913 sur les terres indigènes ; État libre d’Orange.
