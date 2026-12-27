@@ -338,3 +338,4 @@ Use the established French forms consistently in titles, citations and body text
 
 - Thomas Paine — *Rights of Man* : *Les Droits de l’homme* ; Edmund Burke, Lord North, Charles James Fox, Montesquieu, Voltaire, Rousseau, Raynal, Quesnay, Turgot, Calonne, marquis de Lafayette, Assemblée des notables, États généraux, Déclaration des droits de l’homme et du citoyen, dîme, droits naturels/droits civils, Jacques Necker, Grande Charte, Chambre des communes, taxes d’assistance aux pauvres, serment d’allégeance, duc de Richmond.
 - John Stuart Mill — *The Subjection of Women* : *L’Assujettissement des femmes* ; Harriet Taylor Mill, Élisabeth Ire d’Angleterre, Ovide, Horace, Sappho, Jane Austen, George Eliot, sœurs Brontë, Clara Schumann, Fanny Mendelssohn Hensel.
+- Thomas More — *Utopia* : *L’Utopie* ; Raphaël Hythlodée, Pierre Gilles, cardinal Morton, Amaurote, Anydre, Utopus, les Anémoliens.
