@@ -25,6 +25,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | shortness-of-life | Von der Kürze des Lebens | Seneca | settled |
 | how-to-live-24-hours | Wie man von 24 Stunden am Tag leben kann | Arnold Bennett | settled |
 | the-prince | Der Fürst | Niccolò Machiavelli | settled |
+| the-new-state | Der neue Staat | Mary Parker Follett | settled |
 | tao-te-ching | Tao Te King | Laotse | settled |
 | wealth-of-nations | Der Wohlstand der Nationen | Adam Smith | settled |
 | capital-volume-1 | Das Kapital, Band I | Karl Marx | settled |
