@@ -321,3 +321,4 @@ Use the established French forms consistently in titles, citations and body text
 - Omar Khayyâm — *Rubáiyát* : *Les Quatrains d’Omar Khayyâm* ; Djamchid, Kaïkobad, Mahmoud, Iram, Saki (échanson).
 
 - Voltaire — *Candide* : *Candide ou l’Optimisme* ; baron de Thunder-ten-tronckh, Pangloss, Cacambo, Cunégonde, Eldorado, Vanderdendur, Martin, Pococuranté.
+- Jonathan Swift — *Gulliver’s Travels* : *Les Voyages de Gulliver* ; Lilliputiens, Mildendo, Reldresal, Tramecksan, Slamecksan, Brobdingnag, Laputa, Lagado, seigneur Munodi, climenole (frappeur), Luggnagg, struldbrugs, Houyhnhnms.
