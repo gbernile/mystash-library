@@ -322,3 +322,4 @@ Use the established French forms consistently in titles, citations and body text
 
 - Voltaire — *Candide* : *Candide ou l’Optimisme* ; baron de Thunder-ten-tronckh, Pangloss, Cacambo, Cunégonde, Eldorado, Vanderdendur, Martin, Pococuranté.
 - Jonathan Swift — *Gulliver’s Travels* : *Les Voyages de Gulliver* ; Lilliputiens, Mildendo, Reldresal, Tramecksan, Slamecksan, Brobdingnag, Laputa, Lagado, seigneur Munodi, climenole (frappeur), Luggnagg, struldbrugs, Houyhnhnms.
+- Mary Shelley — *Frankenstein* : *Frankenstein* ; Robert Walton, Victor Frankenstein, Margaret, Cornélius Agrippa, Waldman, Clerval, Justine, Élisabeth, Félix, Safie, De Lacey.
