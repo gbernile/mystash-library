@@ -2,6 +2,10 @@
 
 The German forms to use in titles, citations and body text. The English edition stays the authority for the quoted passage.
 
+## Terminology
+
+- Biology: use „Hybriden“, not „Bastarde“, for hybrids in every book.
+
 ## Title rule
 
 1. Use the published German title when it can be confirmed.
