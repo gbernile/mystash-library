@@ -319,3 +319,5 @@ Use the established French forms consistently in titles, citations and body text
 
 - Boccace — *Decameron* : *Le Décaméron* ; Pampinée, Filomène, Philostrate, Laurette, Fiammetta, Neifile, Pamphile, Élise, Dionée, Saladin, Melchisédech.
 - Omar Khayyâm — *Rubáiyát* : *Les Quatrains d’Omar Khayyâm* ; Djamchid, Kaïkobad, Mahmoud, Iram, Saki (échanson).
+
+- Voltaire — *Candide* : *Candide ou l’Optimisme* ; baron de Thunder-ten-tronckh, Pangloss, Cacambo, Cunégonde, Eldorado, Vanderdendur, Martin, Pococuranté.
