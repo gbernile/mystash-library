@@ -33,3 +33,6 @@
 | fundamental-principles-morals | 016 | “since such a will would contradict itself It is easily seen” (sourceQuote) | “since such a will would contradict itself. It is easily seen” (missing full stop between independent sentences; check the cited 1881 English edition before altering the quotation) |
 
 | native-life-south-africa | Title | “Native Life in South Africa” | No established French title confirmed; original English title retained. A literal translation would be « La vie des indigènes en Afrique du Sud », but do not use it as a published title without verification. |
+
+| conjure-woman | Title | “The Conjure Woman” | Established French title of the collection not confirmed; the French scholarly study by Cécile Cottenet (ENS Éditions, 2012) uses the English title. Original English title and story titles retained. |
+| conjure-woman | 024 | “Each account reaches him indirectly” (headline) | John directly overhears part of the quarrel, then hears Mabel’s version through Annie. Suggested “He hears fragments and secondhand accounts”. |

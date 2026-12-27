@@ -309,3 +309,5 @@ Use the established French forms consistently in titles, citations and body text
 
 - Charles A. Eastman — *The Soul of the Indian* : *L’Âme de l’Indien : une interprétation* ; Dakota, Grand Mystère, bambeday, Unk-to-mee (l’Araignée).
 - Sol T. Plaatje — *Native Life in South Africa* : titre anglais conservé ; Natives’ Land Act : loi de 1913 sur les terres indigènes ; État libre d’Orange.
+
+- Charles W. Chesnutt — *The Conjure Woman* : titre anglais conservé ; John, Annie, oncle Julius ; goophered : ensorcelé ; conjure traditions : traditions de magie.
