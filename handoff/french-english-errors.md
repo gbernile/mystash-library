@@ -215,3 +215,6 @@
 | behind-the-scenes-keckley | 018 | “Why does Keckley say Mrs. Lincoln wanted the promenade custom changed?” (quiz) | The displayed quotation recounts the change without giving Mrs. Lincoln’s stated reason for wanting it. The deepDive supplies the reason; consider extending the quotation to include her objection so the correct option is directly supported. |
 
 | diary-pepys | 016 | “he had credit for £100,000 of Sir W. Rider how he rose; and others.” (sourceQuote) | The repository’s English text has the same ambiguous punctuation. The probable sense is that Cutler described his own £100,000 credit, then how Sir W. Rider and others rose. Suggested verification of a semicolon after “£100,000” in a printed edition; French follows this probable reading. |
+
+| history-mary-prince | Title | “The History of Mary Prince, a West Indian Slave” | Published French edition title of this wording not independently confirmed; the literal title “Histoire de Mary Prince, esclave antillaise” is used. |
+| history-mary-prince | 009 | “cut up mangoes to burn lime with” (sourceQuote) | “Mangoes” in the context of fuel for lime-making appears to refer to trees or their wood, not the fruit; the French renders it as cutting mango trees for their wood. Verify the interpretation in the cited edition. |
