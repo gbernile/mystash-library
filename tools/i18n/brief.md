@@ -62,4 +62,5 @@ has a headline, a short explanation, something to try, a quotation from the book
 - **fr** French. Guillemets « » with ordinary spaces inside them and before ; : ! ? as French typography asks. Tu for
   the reader. Avoid anglicisms where a French word is natural.
 - **de** German. Quotation marks „ “ and ‚ ‘ inside. Du for the reader, written lower-case. New spelling (dass, ß after long vowels).
+  The dash is – with a space on each side, not —.
   Prefer verbs to noun chains.

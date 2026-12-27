@@ -1,0 +1,6 @@
+# English errors noticed during German translation
+
+One row per finding. Do not change the English decks. Claude checks the list against the sources.
+
+| Book | Idea | English wording | Suggested fix |
+|---|---|---|---|

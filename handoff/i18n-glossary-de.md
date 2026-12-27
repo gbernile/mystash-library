@@ -1,0 +1,273 @@
+# Deutsches Glossar: Museum of Human Ideas
+
+The German forms to use in titles, citations and body text. The English edition stays the authority for the quoted passage.
+
+## Title rule
+
+1. Use the published German title when it can be confirmed.
+2. If it cannot, translate the title only when it is plain and works word for word in German.
+3. Otherwise keep the English title. Never invent a descriptive title, and never use an old title with an offensive word.
+
+The titles below were proposed by Claude from the known German editions. "settled": use it as it is. "check": look it up once
+(Deutsche Nationalbibliothek, a publisher or a library catalogue). If it is confirmed, or is a plain word-for-word translation, keep it
+and write "settled"; otherwise apply rule 3 and correct the row. For a book that is not in the table, apply the three rules and add a row.
+Do not stop to ask. `check-de.py` compares each deck's title and author with this table, so keep the table and the deck in step.
+
+## Titles and authors
+
+| Book | German title | Author | Status |
+|---|---|---|---|
+| meditations | Selbstbetrachtungen | Mark Aurel | settled |
+| art-of-war | Die Kunst des Krieges | Sunzi | settled |
+| enchiridion | Handbüchlein der Moral | Epiktet | settled |
+| self-reliance | Selbstvertrauen | Ralph Waldo Emerson | settled |
+| walden | Walden | Henry David Thoreau | settled |
+| shortness-of-life | Von der Kürze des Lebens | Seneca | settled |
+| how-to-live-24-hours | Wie man mit vierundzwanzig Stunden am Tag auskommt | Arnold Bennett | check |
+| the-prince | Der Fürst | Niccolò Machiavelli | settled |
+| tao-te-ching | Tao Te King | Laotse | settled |
+| wealth-of-nations | Der Wohlstand der Nationen | Adam Smith | settled |
+| capital-volume-1 | Das Kapital, Band I | Karl Marx | settled |
+| aesops-fables | Fabeln | Äsop | settled |
+| origin-of-species | Über die Entstehung der Arten | Charles Darwin | settled |
+| mutual-aid | Gegenseitige Hilfe in der Tier- und Menschenwelt | Peter Kropotkin | settled |
+| autobiography-benjamin-franklin | Autobiographie | Benjamin Franklin | settled |
+| extraordinary-popular-delusions | Zeichen und Wunder | Charles Mackay | check |
+| essays-bacon | Essays | Francis Bacon | settled |
+| analects | Gespräche | Konfuzius | settled |
+| discourses-on-livy | Discorsi | Niccolò Machiavelli | settled |
+| federalist-papers | Die Federalist Papers | Alexander Hamilton, James Madison und John Jay | settled |
+| democracy-in-america | Über die Demokratie in Amerika | Alexis de Tocqueville | settled |
+| history-peloponnesian-war | Der Peloponnesische Krieg | Thukydides | settled |
+| chemical-history-candle | Naturgeschichte einer Kerze | Michael Faraday | settled |
+| talks-to-teachers | Psychologie und Erziehung | William James | settled |
+| the-prophet | Der Prophet | Khalil Gibran | settled |
+| confessions-augustine | Bekenntnisse | Augustinus | settled |
+| age-of-reason | Das Zeitalter der Vernunft | Thomas Paine | settled |
+| economic-sophisms | Ökonomische Sophismen | Frédéric Bastiat | settled |
+| what-is-property | Was ist das Eigentum? | Pierre-Joseph Proudhon | settled |
+| on-liberty | Über die Freiheit | John Stuart Mill | settled |
+| communist-manifesto | Manifest der Kommunistischen Partei | Karl Marx und Friedrich Engels | settled |
+| theory-leisure-class | Theorie der feinen Leute | Thorstein Veblen | settled |
+| narrative-frederick-douglass | Mein Leben als amerikanischer Sklave | Frederick Douglass | settled |
+| as-a-man-thinketh | Wie der Mensch denkt | James Allen | check |
+| flatland | Flächenland | Edwin A. Abbott | settled |
+| on-war | Vom Kriege | Carl von Clausewitz | settled |
+| nicomachean-ethics | Nikomachische Ethik | Aristoteles | settled |
+| a-christmas-carol | Eine Weihnachtsgeschichte | Charles Dickens | settled |
+| self-help | Selbsthilfe | Samuel Smiles | settled |
+| plutarch-lives | Große Griechen und Römer | Plutarch | settled |
+| discourse-on-method | Abhandlung über die Methode | René Descartes | settled |
+| voyage-of-beagle | Die Fahrt der Beagle | Charles Darwin | settled |
+| book-of-tea | Das Buch vom Tee | Okakura Kakuzō | settled |
+| theory-moral-sentiments | Theorie der ethischen Gefühle | Adam Smith | settled |
+| unto-this-last | Diesem Letzten | John Ruskin | settled |
+| friendship-and-old-age | Über die Freundschaft und Über das Alter | Cicero | check |
+| devils-dictionary | Des Teufels Wörterbuch | Ambrose Bierce | settled |
+| science-and-hypothesis | Wissenschaft und Hypothese | Henri Poincaré | settled |
+| lombard-street | Lombard Street | Walter Bagehot | settled |
+| essays-montaigne | Essais | Michel de Montaigne | settled |
+| enquiry-human-understanding | Eine Untersuchung über den menschlichen Verstand | David Hume | settled |
+| cyropaedia | Kyrupädie: Die Erziehung des Kyros | Xenophon | check |
+| psychology-briefer-course | Psychologie | William James | settled |
+| a-confession | Meine Beichte | Leo Tolstoi | settled |
+| confessions-al-ghazzali | Der Erretter aus dem Irrtum | Al-Ghazali | settled |
+| guide-for-the-perplexed | Führer der Unschlüssigen | Moses Maimonides | settled |
+| varieties-religious-experience | Die Vielfalt religiöser Erfahrung | William James | settled |
+| consolation-of-philosophy | Trost der Philosophie | Boethius | settled |
+| histories-herodotus | Historien | Herodot | settled |
+| space-time-gravitation | Raum, Zeit und Schwere | Arthur Stanley Eddington | settled |
+| the-republic | Der Staat | Platon | settled |
+| politics | Politik | Aristoteles | settled |
+| reflections-revolution-france | Betrachtungen über die Französische Revolution | Edmund Burke | settled |
+| vindication-rights-of-woman | Eine Verteidigung der Rechte der Frau | Mary Wollstonecraft | check |
+| the-kural | Tirukkural | Tiruvalluvar | settled |
+| dhammapada | Dhammapada | Überliefert | settled |
+| lives-of-the-caesars | Kaiserbiographien | Sueton | settled |
+| leviathan | Leviathan | Thomas Hobbes | settled |
+| two-treatises-government | Zwei Abhandlungen über die Regierung | John Locke | settled |
+| english-constitution | Die englische Verfassung | Walter Bagehot | settled |
+| some-thoughts-concerning-education | Gedanken über Erziehung | John Locke | settled |
+| principles-scientific-management | Die Grundsätze wissenschaftlicher Betriebsführung | Frederick Winslow Taylor | settled |
+| condition-working-class | Die Lage der arbeitenden Klasse in England | Friedrich Engels | settled |
+| happy-prince | Der glückliche Prinz und andere Märchen | Oscar Wilde | settled |
+| six-lectures-light | Das Licht | John Tyndall | settled |
+| utilitarianism | Der Utilitarismus | John Stuart Mill | settled |
+| illusions | Die Illusionen | James Sully | settled |
+| progress-and-poverty | Fortschritt und Armut | Henry George | settled |
+| principles-political-economy-taxation | Über die Grundsätze der politischen Ökonomie und der Besteuerung | David Ricardo | settled |
+| principle-of-population | Das Bevölkerungsgesetz | Thomas Robert Malthus | settled |
+| political-economy-mill | Grundsätze der politischen Ökonomie | John Stuart Mill | settled |
+| importance-of-being-earnest | Ernst sein ist alles | Oscar Wilde | settled |
+| expression-of-emotions | Der Ausdruck der Gemütsbewegungen bei dem Menschen und den Tieren | Charles Darwin | settled |
+| epicurus | Leben und Meinungen berühmter Philosophen (Buch X) | Diogenes Laertios | check |
+| interesting-narrative-equiano | Merkwürdige Lebensgeschichte des Sklaven Olaudah Equiano | Olaudah Equiano | settled |
+| sidereal-messenger | Sidereus Nuncius: Nachricht von neuen Sternen | Galileo Galilei | settled |
+| bhagavad-gita | Bhagavad Gita | Anonymer altindischer Sanskrittext, traditionell Vyasa zugeschrieben | settled |
+| apology | Apologie des Sokrates | Platon | settled |
+| the-odyssey | Odyssee | Homer | settled |
+| twenty-years-hull-house | Zwanzig Jahre sozialer Frauenarbeit in Chicago | Jane Addams | settled |
+| poetics | Poetik | Aristoteles | settled |
+| zhuangzi | Zhuangzi | Zhuangzi | settled |
+| forms-of-water | Das Wasser in seinen Formen | John Tyndall | settled |
+| the-kybalion | Kybalion | Drei Eingeweihte | settled |
+| on-benefits | Über die Wohltaten | Seneca | settled |
+| happiness-hilty | Glück | Carl Hilty | settled |
+| the-pleasures-of-life | Die Freuden des Lebens | John Lubbock | settled |
+| dance-of-life | Der Tanz des Lebens | Havelock Ellis | settled |
+| physics-and-politics | Der Ursprung der Nationen | Walter Bagehot | settled |
+| conquest-of-bread | Die Eroberung des Brotes | Peter Kropotkin | check |
+| gospel-of-wealth | Das Evangelium des Reichtums | Andrew Carnegie | check |
+| harmonies-political-economy | Volkswirtschaftliche Harmonien | Frédéric Bastiat | settled |
+| woman-and-labour | Die Frau und die Arbeit | Olive Schreiner | settled |
+| thrift-smiles | Die Sparsamkeit | Samuel Smiles | settled |
+| king-james-bible | Die Bibel | Antike Autoren | settled |
+| quran-rodwell | Der Koran | Überlieferter Text des Korans | settled |
+| upanishads-paramananda | Upanishaden | Antike Autoren | check |
+| light-of-asia | Die Leuchte Asiens | Edwin Arnold | settled |
+| sayings-of-mencius | Mengzi | Mengzi | settled |
+| city-of-god | Vom Gottesstaat | Augustinus | settled |
+| ethics-spinoza | Ethik | Baruch de Spinoza | settled |
+| critique-pure-reason | Kritik der reinen Vernunft | Immanuel Kant | settled |
+| thus-spake-zarathustra | Also sprach Zarathustra | Friedrich Nietzsche | settled |
+| gospel-of-buddha | Das Evangelium des Buddha | Paul Carus | check |
+| gitanjali | Gitanjali | Rabindranath Tagore | settled |
+| wisdom-of-life-schopenhauer | Aphorismen zur Lebensweisheit | Arthur Schopenhauer | settled |
+| discourses-epictetus | Unterredungen | Epiktet | settled |
+| fundamental-principles-morals | Grundlegung zur Metaphysik der Sitten | Immanuel Kant | settled |
+| imitation-of-christ | Nachfolge Christi | Thomas von Kempen | settled |
+| diamond-sutra-beal | Diamant-Sutra | Antike buddhistische Autoren | settled |
+| beyond-good-and-evil | Jenseits von Gut und Böse | Friedrich Nietzsche | settled |
+| will-to-believe | Der Wille zum Glauben | William James | settled |
+| iliad | Ilias | Homer | settled |
+| ramayana-griffith | Ramayana | Valmiki | settled |
+| bushido-nitobe | Bushido: Die Seele Japans | Inazo Nitobe | settled |
+| japanese-fairy-tales | Japanische Märchen | Yei Theodora Ozaki | check |
+| shah-nameh-atkinson | Schahname | Firdausi | settled |
+| arabian-nights-lane-vol-1 | Tausendundeine Nacht | Anonyme Erzähler | settled |
+| divine-comedy | Die Göttliche Komödie | Dante Alighieri | settled |
+| don-quixote | Don Quijote | Miguel de Cervantes | settled |
+| hamlet | Hamlet | William Shakespeare | settled |
+| faust-part-one | Faust. Der Tragödie erster Teil | Johann Wolfgang von Goethe | settled |
+| war-and-peace | Krieg und Frieden | Leo Tolstoi | settled |
+| wuthering-heights | Sturmhöhe | Emily Brontë | settled |
+| moby-dick | Moby-Dick | Herman Melville | settled |
+| soul-of-the-indian | Die Seele des Indianers | Charles A. Eastman | settled |
+| jekyll-and-hyde | Der seltsame Fall des Dr. Jekyll und Mr. Hyde | Robert Louis Stevenson | settled |
+| indian-fairy-tales | Indische Märchen | Joseph Jacobs | check |
+| decameron | Das Dekameron | Giovanni Boccaccio | settled |
+| rubaiyat | Rubaiyat | Omar Chayyam | settled |
+| candide | Candide | Voltaire | settled |
+| gullivers-travels | Gullivers Reisen | Jonathan Swift | settled |
+| frankenstein | Frankenstein | Mary Shelley | settled |
+| pride-and-prejudice | Stolz und Vorurteil | Jane Austen | settled |
+| middlemarch | Middlemarch | George Eliot | settled |
+| silas-marner | Silas Marner | George Eliot | settled |
+| representative-government | Betrachtungen über die Repräsentativregierung | John Stuart Mill | check |
+| heroes-hero-worship | Über Helden, Heldenverehrung und das Heldentümliche in der Geschichte | Thomas Carlyle | settled |
+| civil-disobedience | Über die Pflicht zum Ungehorsam gegen den Staat | Henry David Thoreau | settled |
+| anarchism-and-other-essays | Anarchismus und andere Essays | Emma Goldman | check |
+| influence-of-sea-power | Der Einfluss der Seemacht auf die Geschichte | Alfred Thayer Mahan | settled |
+| common-sense-paine | Common Sense | Thomas Paine | settled |
+| rights-of-man | Die Rechte des Menschen | Thomas Paine | settled |
+| subjection-of-women | Die Hörigkeit der Frau | John Stuart Mill | settled |
+| utopia-more | Utopia | Thomas Morus | settled |
+| vindication-rights-of-men | Verteidigung der Menschenrechte | Mary Wollstonecraft | check |
+| opticks-newton | Optik | Isaac Newton | settled |
+| principia-newton | Mathematische Prinzipien der Naturlehre | Isaac Newton | settled |
+| experimental-researches-electricity-vol-1 | Experimental-Untersuchungen über Elektrizität, Band I | Michael Faraday | settled |
+| principles-of-geology | Grundsätze der Geologie | Charles Lyell | settled |
+| history-astronomy-clerke | Geschichte der Astronomie während des neunzehnten Jahrhunderts | Agnes M. Clerke | check |
+| radio-active-substances | Untersuchungen über die radioaktiven Substanzen | Marie Curie | settled |
+| anatomy-of-melancholy | Anatomie der Melancholie | Robert Burton | settled |
+| malay-archipelago | Der Malayische Archipel | Alfred Russel Wallace | settled |
+| novum-organum | Neues Organon | Francis Bacon | settled |
+| tesla-inventions-researches | Nikola Teslas Untersuchungen über Mehrphasenströme | Nikola Tesla und Thomas Commerford Martin | settled |
+| descent-of-man | Die Abstammung des Menschen und die geschlechtliche Zuchtwahl | Charles Darwin | settled |
+| motion-heart-blood | Die Bewegung des Herzens und des Blutes | William Harvey | settled |
+| popular-lectures-scientific-subjects-2 | Populäre wissenschaftliche Vorträge | Hermann von Helmholtz | settled |
+| geographical-distribution-animals | Die geographische Verbreitung der Tiere | Alfred Russel Wallace | settled |
+| the-crowd | Psychologie der Massen | Gustave Le Bon | settled |
+| evolution-and-ethics | Evolution und Ethik | Thomas Henry Huxley | check |
+| history-civilization-england | Geschichte der Civilisation in England | Henry Thomas Buckle | settled |
+| decline-and-fall-roman-empire | Verfall und Untergang des Römischen Reiches | Edward Gibbon | settled |
+| diary-pepys | Tagebuch | Samuel Pepys | settled |
+| brief-account-destruction-indies | Kurzgefasster Bericht von der Verwüstung der Westindischen Länder | Bartolomé de Las Casas | settled |
+| conquest-of-mexico | Die Eroberung von Mexiko | William Hickling Prescott | settled |
+| germania-tacitus | Germania | Tacitus | settled |
+| histories-polybius | Geschichte | Polybios | settled |
+| anabasis-xenophon | Anabasis | Xenophon | settled |
+| travels-marco-polo | Die Wunder der Welt | Marco Polo | settled |
+| life-of-johnson-vol-1 | Dr. Samuel Johnson: Leben und Meinungen | James Boswell | settled |
+| incidents-life-slave-girl | Erlebnisse aus dem Leben eines Sklavenmädchens | Harriet Jacobs | settled |
+| psychology-industrial-efficiency | Psychologie und Wirtschaftsleben | Hugo Münsterberg | settled |
+| human-nature-politics | Politik und menschliche Natur | Graham Wallas | settled |
+| book-of-courtier | Das Buch vom Hofmann | Baldassare Castiglione | settled |
+| fields-factories-workshops | Landwirtschaft, Industrie und Handwerk | Peter Kropotkin | settled |
+| women-and-economics | Mann und Frau | Charlotte Perkins Gilman | settled |
+| roscher-political-economy | Grundlagen der Nationalökonomie | Wilhelm Roscher | settled |
+| liberalism-hobhouse | Liberalismus | Leonard Trelawny Hobhouse | check |
+| new-freedom | Die neue Freiheit | Woodrow Wilson | settled |
+| evolution-modern-capitalism | Die Entwicklung des modernen Kapitalismus | John Atkinson Hobson | check |
+| principles-political-oeconomy | Untersuchung über die Grundsätze der Staatswirtschaft | James Steuart | check |
+| money-trade-considered | Handel und Geld betrachtet | John Law | settled |
+| other-peoples-money | Das Geld der anderen | Louis D. Brandeis | settled |
+| socialism-utopian-scientific | Die Entwicklung des Sozialismus von der Utopie zur Wissenschaft | Friedrich Engels | settled |
+| government-england | Die englische Verfassung | Abbott Lawrence Lowell | settled |
+| on-compromise | Über Kompromiss | John Morley | check |
+| areopagitica | Areopagitica | John Milton | settled |
+| theologico-political-treatise | Theologisch-politischer Traktat | Baruch de Spinoza | settled |
+| art-of-controversy | Eristische Dialektik oder Die Kunst, Recht zu behalten | Arthur Schopenhauer | settled |
+| laughter-bergson | Das Lachen | Henri Bergson | settled |
+| practical-education | Praktische Erziehung | Maria Edgeworth und Richard Lovell Edgeworth | check |
+| counsels-and-maxims | Paränesen und Maximen | Arthur Schopenhauer | settled |
+| reflections-moral-maxims | Maximen und Reflexionen | François de La Rochefoucauld | settled |
+| letters-to-his-son | Briefe an seinen Sohn | Lord Chesterfield | settled |
+| conduct-of-life | Lebensführung | Ralph Waldo Emerson | settled |
+| secrets-self | Die Geheimnisse des Selbst | Muhammad Iqbal | check |
+| jnana-yoga-vivekananda | Jnana-Yoga | Swami Vivekananda | check |
+| jewish-theology | Grundriss einer systematischen Theologie des Judentums auf geschichtlicher Grundlage | Kaufmann Kohler | settled |
+| practical-mysticism | Praktische Mystik | Evelyn Underhill | check |
+| improvement-human-reason | Der Philosoph als Autodidakt | Ibn Tufail | settled |
+| life-teresa-avila | Das Buch meines Lebens | Teresa von Ávila | settled |
+| life-fly | Bilder aus der Insektenwelt | Jean-Henri Fabre | check |
+| naturalist-river-amazons | Der Naturforscher am Amazonenstrom | Henry Walter Bates | settled |
+| warfare-science-theology | Geschichte der Fehde zwischen Wissenschaft und Theologie in der Christenheit | Andrew Dickson White | settled |
+| travels-west-africa | Die grünen Mauern meiner Flüsse | Mary Kingsley | settled |
+| noli-me-tangere | Noli me tangere | José Rizal | settled |
+| home-and-world | Das Heim und die Welt | Rabindranath Tagore | settled |
+| story-african-farm | Geschichte einer afrikanischen Farm | Olive Schreiner | check |
+| north-and-south | Norden und Süden | Elizabeth Gaskell | settled |
+| bliss-other-stories | Seligkeit | Katherine Mansfield | check |
+| anne-green-gables | Anne auf Green Gables | Lucy Maud Montgomery | settled |
+| great-expectations | Große Erwartungen | Charles Dickens | settled |
+| little-women | Betty und ihre Schwestern | Louisa May Alcott | settled |
+| jane-eyre | Jane Eyre | Charlotte Brontë | settled |
+| picture-dorian-gray | Das Bildnis des Dorian Gray | Oscar Wilde | settled |
+
+## Recurring words
+
+| English | Deutsch |
+|---|---|
+| chapter / book / part / section / paragraph | Kapitel / Buch / Teil / Abschnitt / Absatz |
+| preface / introduction / letter / essay / lecture | Vorwort / Einleitung / Brief / Essay / Vorlesung |
+| English translation by NAME | englische Übersetzung von NAME |
+| edition of 1893 | Ausgabe von 1893 |
+| Project Gutenberg / Standard Ebooks / Internet Archive | unchanged |
+| Stoic / Stoicism | Stoiker, stoisch / Stoa |
+| virtue (ethics) | Tugend |
+| impressions (Stoic ethics) | Vorstellungen |
+| ruling faculty (Stoic ethics) | das leitende Prinzip |
+| daemon (Marcus Aurelius, Socrates) | Daimon |
+| natural selection / descent with modification | natürliche Auslese / Abstammung mit Abänderung |
+| fitness (evolution) | Angepasstheit |
+| division of labour | Arbeitsteilung |
+| surplus value | Mehrwert |
+| use value / exchange value | Gebrauchswert / Tauschwert |
+| self-love (Adam Smith) | Eigenliebe |
+| old measures: yard, mile, pound, shilling | Yard, Meile, Pfund, Schilling (keep the number and the historic unit) |
+
+## Names and terms added while translating
+
+| English | Deutsch |
+|---|---|
