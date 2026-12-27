@@ -314,3 +314,5 @@ Use the established French forms consistently in titles, citations and body text
 
 - Robert Louis Stevenson — *Strange Case of Dr Jekyll and Mr Hyde* : *L’Étrange Cas du docteur Jekyll et de M. Hyde*.
 - Elphinstone Dayrell — *Folk Stories from Southern Nigeria, West Africa* : *Contes populaires du sud du Nigeria, Afrique de l’Ouest* ; Calabar, foufou, Ju Ju, Ibibio, Etim Ekeng, Affiong, Edet, Eyo Ier.
+
+- Joseph Jacobs — *Indian Fairy Tales* : *Contes de fées indiens* ; Jātaka, Brahma-datta, Gangazara, Harisarman, Jihva, rajah, Pendjab, Cachemire, Bénarès, ghi.
