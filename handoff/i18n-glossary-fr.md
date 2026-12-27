@@ -303,3 +303,6 @@ Use the established French forms consistently in titles, citations and body text
 - Johann Wolfgang von Goethe — *Faust, Part I* : *Faust, première partie* ; Méphistophélès, Marguerite.
 - Miguel de Cervantes — *Don Quixote* : *Don Quichotte* ; Sancho Panza, Dulcinée.
 - Léon Tolstoï — *War and Peace* : *Guerre et Paix* ; Pierre Bezoukhov, André, Marie, Natacha, Nicolas, Sonia, Lyssia Gory.
+
+- Emily Brontë — *Wuthering Heights* : *Les Hauts de Hurlevent* ; Thrushcross Grange.
+- Herman Melville — *Moby-Dick* : *Moby Dick* ; Ismaël, Achab, Élie, Queequeg, Starbuck, Pequod.
