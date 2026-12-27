@@ -44,6 +44,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | federalist-papers | Die Federalist Papers | Alexander Hamilton, James Madison und John Jay | settled |
 | democracy-in-america | Über die Demokratie in Amerika | Alexis de Tocqueville | settled |
 | history-peloponnesian-war | Der Peloponnesische Krieg | Thukydides | settled |
+| newer-ideals-of-peace | Neuere Ideale des Friedens | Jane Addams | settled |
 | chemical-history-candle | Naturgeschichte einer Kerze | Michael Faraday | settled |
 | talks-to-teachers | Psychologie und Erziehung | William James | settled |
 | the-prophet | Der Prophet | Khalil Gibran | settled |
