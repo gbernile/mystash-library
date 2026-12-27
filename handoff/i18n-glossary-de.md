@@ -37,7 +37,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | origin-of-species | Über die Entstehung der Arten | Charles Darwin | settled |
 | mutual-aid | Gegenseitige Hilfe in der Tier- und Menschenwelt | Peter Kropotkin | settled |
 | autobiography-benjamin-franklin | Autobiographie | Benjamin Franklin | settled |
-| extraordinary-popular-delusions | Zeichen und Wunder | Charles Mackay | check |
+| extraordinary-popular-delusions | Zeichen und Wunder | Charles Mackay | settled |
 | essays-bacon | Essays | Francis Bacon | settled |
 | analects | Gespräche | Konfuzius | settled |
 | discourses-on-livy | Discorsi | Niccolò Machiavelli | settled |
