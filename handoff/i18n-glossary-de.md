@@ -23,7 +23,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | self-reliance | Selbstvertrauen | Ralph Waldo Emerson | settled |
 | walden | Walden | Henry David Thoreau | settled |
 | shortness-of-life | Von der Kürze des Lebens | Seneca | settled |
-| how-to-live-24-hours | Wie man mit vierundzwanzig Stunden am Tag auskommt | Arnold Bennett | check |
+| how-to-live-24-hours | Wie man von 24 Stunden am Tag leben kann | Arnold Bennett | settled |
 | the-prince | Der Fürst | Niccolò Machiavelli | settled |
 | tao-te-ching | Tao Te King | Laotse | settled |
 | wealth-of-nations | Der Wohlstand der Nationen | Adam Smith | settled |
