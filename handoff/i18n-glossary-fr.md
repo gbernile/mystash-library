@@ -327,3 +327,5 @@ Use the established French forms consistently in titles, citations and body text
 - George Eliot — *Middlemarch* : *Middlemarch* ; Dorothea Brooke, M. Brooke, sir James, Casaubon, Will Ladislaw, Lydgate, Rosamond, Fred et Mme Vincy, Caleb et Susan Garth, Farebrother, Bulstrode, Lowick.
 
 - George Eliot — *Silas Marner* : *Silas Marner* ; Raveloe, Lantern Yard, Silas Marner, William Dane, Jem Rodney, Tookey, Macey, Godfrey et Dunstan Cass, juge Malam, Dolly Winthrop, Eppie, Aaron, Nancy, M. Paston, Shoe Lane, auberge de l’Arc-en-ciel (Rainbow).
+
+- John Stuart Mill — *Considerations on Representative Government* : *Le Gouvernement représentatif* ; Thomas Hare, vote unique transférable, élection à deux degrés, suffrage universel mais gradué, Compagnie des Indes orientales, Chambre des communes, L’Assujettissement des femmes, système des dépouilles, loi Pendleton, Articles de la Confédération.
