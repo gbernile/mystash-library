@@ -243,6 +243,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | home-and-world | Das Heim und die Welt | Rabindranath Tagore | settled |
 | story-african-farm | Geschichte einer afrikanischen Farm | Olive Schreiner | check |
 | north-and-south | Norden und Süden | Elizabeth Gaskell | settled |
+| south | Mit der Endurance ins ewige Eis | Ernest Shackleton | settled |
 | bliss-other-stories | Seligkeit | Katherine Mansfield | check |
 | anne-green-gables | Anne auf Green Gables | Lucy Maud Montgomery | settled |
 | great-expectations | Große Erwartungen | Charles Dickens | settled |
