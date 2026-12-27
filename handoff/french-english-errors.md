@@ -43,3 +43,5 @@
 
 | indian-fairy-tales | Title | “Indian Fairy Tales” | Established published French title of Jacobs’s collection not confirmed; plain direct translation « Contes de fées indiens » used. |
 | indian-fairy-tales | 020 | “He is not a willing partner in an arrangement he regards as equitable.” (deepDive) | Scope of negation is awkward and can suggest he considers the imposed arrangement equitable, contrary to the insight and following sentence. Suggested “He neither enters into the arrangement willingly nor regards its terms as equitable.” |
+
+| rubaiyat | 024 | “The unwritten future invites an editor” (headline) | The deepDive describes the imagined future as already fixed in writing but not yet revealed, and the verse imagines changing what is recorded. Suggested “The unrevealed future invites an editor”. The French headline preserves the English wording pending review. |
