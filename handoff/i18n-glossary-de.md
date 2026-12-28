@@ -281,3 +281,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 
 | English | Deutsch |
 |---|---|
+| up-from-slavery | Vom Sklaven empor | Booker T. Washington | settled |
