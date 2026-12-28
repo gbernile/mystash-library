@@ -315,3 +315,5 @@
 | creative-unity | 027 | Brahmaputra described as a tributary of the Ganges (sourceQuote) | Geographic caveat: modern descriptions generally identify the rivers as joining in Bangladesh. Author's statement retained in the translation; not a transcription error. |
 | secrets-self | Title | “The Secrets of the Self (Asrar-i Khudi)” | “Les Secrets du Moi (Asrar-i Khudi)” appears conventional; exact French edition title/capitalization not verified. |
 | secrets-self | 026 | “he then founded a state and laws” (deepDive) | “he then founded a state and established laws” (laws are established, not founded). |
+| jnana-yoga-vivekananda | Title | “Jnâna Yoga, Part II: Seven Lectures” | “Jnâna Yoga, deuxième partie : Sept conférences” is literal for this edition; exact French edition title not verified. |
+| jnana-yoga-vivekananda | 012 | “freedom begins at the moment it is recognized” (insight) | “freedom begins the moment one recognizes that one is free” (clarifies pronoun per sourceQuote). |
