@@ -135,7 +135,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | thrift-smiles | Die Sparsamkeit | Samuel Smiles | settled |
 | king-james-bible | Die Bibel | Antike Autoren | settled |
 | quran-rodwell | Der Koran | Überlieferter Text des Korans | settled |
-| upanishads-paramananda | Upanishaden | Antike Autoren | check |
+| upanishads-paramananda | Upanishaden | Antike Autoren | settled |
 | light-of-asia | Die Leuchte Asiens | Edwin Arnold | settled |
 | sayings-of-mencius | Mengzi | Mengzi | settled |
 | city-of-god | Vom Gottesstaat | Augustinus | settled |
