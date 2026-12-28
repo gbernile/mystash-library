@@ -358,3 +358,6 @@
 | diversions-naturalist | Cross-reference title | “Old Creole Days” (George Cable) | Published French edition title not confirmed; English title retained. |
 | diversions-naturalist | 011 | achat/a cat etymology asserted as fact (insight) | DeepDive explicitly calls it a conjecture; insight should qualify the etymology as a hypothesis. French retained. |
 | diversions-naturalist | 023 | “here is a great system...” (sourceQuote) | Possible missing initial T: “There is a great system...” Original edition unverified; French conveys the likely sense. |
+| history-jews-deutsch | Title | “The History of the Jews” | Published French edition title not confirmed; literal “Histoire des Juifs” used. |
+| history-jews-deutsch | 003 | “king and high priest” (deepDive, John Hyrcanus I) | Possibly imprecise: Hasmonean ruler/high priest; royal title usually first attributed to Aristobulus I. Not externally verified here; French retained. |
+| history-jews-deutsch | 018 | “1481-1513” (sourceQuote, Bayezid II) | Reign commonly dated 1481–1512. Historical quotation preserved exactly; edition not externally verified here. |
