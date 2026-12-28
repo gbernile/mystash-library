@@ -278,3 +278,4 @@
 | women-and-economics | Title | “Women and Economics” | Published French edition title not confirmed; literal “Les Femmes et l’économie” used. |
 | sweated-industry | Title | “Sweated Industry and the Minimum Wage” | Published French edition title not confirmed; English title retained because “sweated industry” is an idiom not readily translated word for word. |
 | experiments-government | Title | “Experiments in Government and the Essentials of the Constitution” | Published French edition title not confirmed; literal “Expériences de gouvernement et principes essentiels de la Constitution” used. |
+| promise-american-life | Title | “The Promise of American Life” | Published French edition title not confirmed; literal “La Promesse de la vie américaine” used. |
