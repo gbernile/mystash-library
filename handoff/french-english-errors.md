@@ -302,3 +302,5 @@
 | practical-education | 021 | “without the help of any heat” (quiz) | “without adding heat” (cold water still has thermal energy). |
 | parents-children-mason | Title | “Parents and Children” | Published French edition title not confirmed; literal “Parents et enfants” used. |
 | parents-children-mason | 007 | “The word discipline comes from disciple” (insight) | “The words discipline and disciple share a Latin root” (discipline derives from Latin disciplina, not from the English word disciple). |
+| counsels-and-maxims | Title | “Counsels and Maxims” | Published French edition title of Saunders’s collection not confirmed; literal “Conseils et maximes” used. |
+| counsels-and-maxims | 002 | “he is not formerly announced” (sourceQuote) | Possible source-edition typo for “formally”; unconfirmed. French retains the sense of advance announcement. |
