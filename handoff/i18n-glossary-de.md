@@ -256,6 +256,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | picture-dorian-gray | Das Bildnis des Dorian Gray | Oscar Wilde | settled |
 
 | mind-in-the-making | The Mind in the Making | James Harvey Robinson | settled |
+| personal-memoirs-grant | Memoiren des Generals U. S. Grant | Ulysses S. Grant | settled |
 
 ## Recurring words
 
