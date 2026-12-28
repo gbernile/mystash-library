@@ -287,3 +287,4 @@
 | tariff-in-our-times | Title | “The Tariff in Our Times” | Published French edition title not confirmed; literal “Le tarif douanier à notre époque” used. |
 | other-peoples-money | Title | “Other People's Money and How the Bankers Use It” | “L’Argent des autres et comment les banquiers s’en servent” attested in French scholarship; published French edition not confirmed. |
 | banking-scott | Title | “Banking” | Published French edition title not confirmed; literal “La Banque” used. |
+| basic-facts-economics | Title | “The Basic Facts of Economics” | Published French edition title not confirmed; literal “Les Faits fondamentaux de l’économie” used. |
