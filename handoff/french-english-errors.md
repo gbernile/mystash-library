@@ -284,3 +284,4 @@
 | indian-unrest | Title | “Indian Unrest” | Published French edition title not confirmed; literal “L’Agitation indienne” used. |
 | india-for-indians | Title | “India for Indians” | Published French edition title not confirmed; literal “L’Inde aux Indiens” used. |
 | evolution-modern-capitalism | Title | “The Evolution of Modern Capitalism” | Published French edition title not confirmed; literal “L’Évolution du capitalisme moderne” used. |
+| tariff-in-our-times | Title | “The Tariff in Our Times” | Published French edition title not confirmed; literal “Le tarif douanier à notre époque” used. |
