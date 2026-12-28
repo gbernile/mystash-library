@@ -71,7 +71,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | book-of-tea | Das Buch vom Tee | Okakura Kakuzō | settled |
 | theory-moral-sentiments | Theorie der ethischen Gefühle | Adam Smith | settled |
 | unto-this-last | Diesem Letzten | John Ruskin | settled |
-| friendship-and-old-age | Über die Freundschaft und Über das Alter | Cicero | check |
+| friendship-and-old-age | Über die Freundschaft und Über das Alter | Cicero | settled |
 | devils-dictionary | Des Teufels Wörterbuch | Ambrose Bierce | settled |
 | science-and-hypothesis | Wissenschaft und Hypothese | Henri Poincaré | settled |
 | lombard-street | Lombard Street | Walter Bagehot | settled |
