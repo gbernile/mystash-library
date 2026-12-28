@@ -288,3 +288,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 |---|---|
 | up-from-slavery | Vom Sklaven empor | Booker T. Washington | settled |
 | Sabeans (Maimonides, Guide III, XXIX) | Sabier |
+| furlong (Macaulay, Herodotus) | Stadion (Macaulay’s English rendering of the ancient Greek unit; retain the numerical values) |
