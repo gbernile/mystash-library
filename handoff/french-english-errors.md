@@ -313,3 +313,5 @@
 | quest-simple-life | 001 | “What has changed is that you no longer chose to be there” (insight) | “What has changed is that you no longer choose to be there” (present tense). |
 | creative-unity | Title | “Creative Unity” | Published French edition title not confirmed; literal “L’Unité créatrice” used. |
 | creative-unity | 027 | Brahmaputra described as a tributary of the Ganges (sourceQuote) | Geographic caveat: modern descriptions generally identify the rivers as joining in Bangladesh. Author's statement retained in the translation; not a transcription error. |
+| secrets-self | Title | “The Secrets of the Self (Asrar-i Khudi)” | “Les Secrets du Moi (Asrar-i Khudi)” appears conventional; exact French edition title/capitalization not verified. |
+| secrets-self | 026 | “he then founded a state and laws” (deepDive) | “he then founded a state and established laws” (laws are established, not founded). |
