@@ -291,3 +291,4 @@
 | unsolved-riddle-social-justice | Title | “The Unsolved Riddle of Social Justice” | Published French edition title not confirmed; literal “L’Énigme non résolue de la justice sociale” used. |
 | unsolved-riddle-social-justice | 009 | “What does the hired boat and bought bait show?” (quiz) | “What do the hired boat and bought bait show?” |
 | government-england | Title | “The Government of England” | Published French edition title not confirmed; literal “Le Gouvernement de l’Angleterre” used. |
+| on-compromise | Title | “On Compromise” | Published French edition title not confirmed; literal “Du compromis” used. |
