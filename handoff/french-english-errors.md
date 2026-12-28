@@ -364,3 +364,7 @@
 | moors-in-spain | Title | “The Moors in Spain” | Published French edition title not confirmed; literal “Les Maures en Espagne” used. |
 | moors-in-spain | 007 | “sultan” of Cordova (deepDive, Abd al-Rahman I) | Historically more precisely emir of Córdoba; source terminology retained. |
 | moors-in-spain | 014 | “The pomegranate came this way” (insight) | May overgeneralize cultivar diffusion vs prior Iberian presence of pomegranate; not externally verified here, French retained. |
+| ancient-egypt-rawlinson | Title | “Ancient Egypt” | Published French edition title not confirmed; literal “L’Égypte ancienne” retained. |
+| india-through-ages | Title | “India Through the Ages: A Popular and Picturesque History of Hindustan” | Published French edition title not confirmed; literal “L’Inde à travers les âges : histoire populaire et pittoresque de l’Hindoustan” used. |
+| india-through-ages | 022 | “a very close value for the ratio between a circle’s edge and its width” (deepDive) | Prefer “a very close approximation of the ratio of a circle’s circumference to its diameter”; French uses approximation très précise. |
+| india-through-ages | 029 | “Culcutta” (sourceQuote) | Likely spelling error in source; French uses Calcutta. |
