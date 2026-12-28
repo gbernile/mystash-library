@@ -340,3 +340,7 @@
 | naturalist-river-amazons | 021 | “storks” (insight) vs “crane” (deepDive) | Possible inconsistency if referring to the same birds; unconfirmed, retained in French. |
 | story-of-hills | Title | “The Story of the Hills” | Published French edition title not confirmed; literal “L’Histoire des collines” used. |
 | story-of-hills | Cross-reference title | “Words and Places” (Isaac Taylor) | Published French edition title not confirmed; English title retained. |
+| botany-for-ladies | Title | “Botany for Ladies” | Published French edition title not confirmed; literal “La Botanique pour les dames” used. |
+| botany-for-ladies | Cross-reference titles | “Ladies’ Botany” (Lindley), “British Flora” (Hooker) | Published French edition titles not confirmed; English titles retained. |
+| botany-for-ladies | 005 | “ovary with its young seeds” | Technically imprecise before fertilization: ovules rather than seeds. Historical/source wording preserved. |
+| botany-for-ladies | 027 | “detach themselves from the soil” (sourceQuote) | Historical anatomical imprecision: male flowers detach from the cluster at the base, as the deepDive clarifies. Quote retained faithfully. |
