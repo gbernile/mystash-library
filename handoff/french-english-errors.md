@@ -268,3 +268,5 @@
 
 | democracy-leadership | Title | “Democracy and Leadership” | Published French edition title not confirmed; English title retained because a literal rendering (« Démocratie et direction ») is awkward and misleading. |
 | democracy-leadership | 026 | “He links the first view with George Washington and the Constitution, and the second with Thomas Jefferson and the Declaration of Independence.” (deepDive) | The insight puts the immediate view first, whereas this sentence uses the opposite order. Chapter VII confirms Washington’s constitutional, filtered will and Jefferson’s direct, immediate will. Suggested: “He links the more considered view with George Washington and the Constitution, and the immediate view with Thomas Jefferson and the Declaration of Independence.” |
+
+| perry-political-economy | Title | “Principles of Political Economy (Perry)” | Published French edition title not confirmed; literal “Principes d’économie politique (Perry)” used. |
