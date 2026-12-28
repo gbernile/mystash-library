@@ -338,3 +338,5 @@
 | life-fly | Title | “The Life of the Fly, with Which Are Interspersed Some Chapters of Autobiography” | Literal “La Vie de la mouche, entrecoupée de quelques chapitres autobiographiques” used for the English compilation of French *Souvenirs entomologiques* chapters; no exact corresponding French edition/chapter mapping verified. |
 | naturalist-river-amazons | Title | “The Naturalist on the River Amazons” | Exact French edition title not confirmed; literal “Un Naturaliste sur l’Amazone” used. |
 | naturalist-river-amazons | 021 | “storks” (insight) vs “crane” (deepDive) | Possible inconsistency if referring to the same birds; unconfirmed, retained in French. |
+| story-of-hills | Title | “The Story of the Hills” | Published French edition title not confirmed; literal “L’Histoire des collines” used. |
+| story-of-hills | Cross-reference title | “Words and Places” (Isaac Taylor) | Published French edition title not confirmed; English title retained. |
