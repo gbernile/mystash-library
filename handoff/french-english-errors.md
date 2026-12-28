@@ -348,3 +348,5 @@
 | sea-shore-furneaux | Title | “The Sea Shore” | Published French edition title not confirmed; literal “Le Rivage de la mer” used. |
 | sea-shore-furneaux | 018 | “attach themselves to floating bodies” (sourceQuote) | Historical overgeneralization: many cirripedes, including acorn barnacles, attach to fixed surfaces. Source wording retained. |
 | sea-shore-furneaux | 023 | “family” of soles, plaice, flounders and halibut (deepDive) | Taxonomically imprecise: different families within order Pleuronectiformes. French faithfully retained. |
+| common-objects-country | Title | “The Common Objects of the Country” | Published French edition title not confirmed; literal “Les Choses ordinaires de la campagne” used. |
+| common-objects-country | Cross-reference title | “Eyes and No Eyes” | Published French edition title not confirmed; literal “Des yeux et pas d’yeux” used. |
