@@ -300,3 +300,5 @@
 | practical-education | Title | “Practical Education” | Published French edition title not confirmed; literal “Éducation pratique” used. |
 | practical-education | 021 | “Then the same lump is dropped into cold water” (insight) | “Then an identical lump is dropped into cold water” (the first lump has already dissolved). |
 | practical-education | 021 | “without the help of any heat” (quiz) | “without adding heat” (cold water still has thermal energy). |
+| parents-children-mason | Title | “Parents and Children” | Published French edition title not confirmed; literal “Parents et enfants” used. |
+| parents-children-mason | 007 | “The word discipline comes from disciple” (insight) | “The words discipline and disciple share a Latin root” (discipline derives from Latin disciplina, not from the English word disciple). |
