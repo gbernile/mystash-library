@@ -354,3 +354,7 @@
 | evolutionist-at-large | 004 | “red part is a swollen stalk” (deepDive) | Anatomically imprecise: the strawberry’s fleshy red part is the swollen floral receptacle (expanded floral axis). French faithfully retained. |
 | evolutionist-at-large | 011 | “Most of its solid substance is carbon” (insight) | Overgeneralizes elemental carbon content; plant dry biomass often contains roughly 45–50% carbon, not necessarily a majority. Carbon compounds are a different claim. French retained. |
 | evolutionist-at-large | 014 | “simple backbone” of the ascidian larva (deepDive) | Anatomically imprecise: notochord rather than vertebral column. French retained. |
+| diversions-naturalist | Title | “Diversions of a Naturalist” | Published French edition title not confirmed; literal “Les Divertissements d’un naturaliste” used. |
+| diversions-naturalist | Cross-reference title | “Old Creole Days” (George Cable) | Published French edition title not confirmed; English title retained. |
+| diversions-naturalist | 011 | achat/a cat etymology asserted as fact (insight) | DeepDive explicitly calls it a conjecture; insight should qualify the etymology as a hypothesis. French retained. |
+| diversions-naturalist | 023 | “here is a great system...” (sourceQuote) | Possible missing initial T: “There is a great system...” Original edition unverified; French conveys the likely sense. |
