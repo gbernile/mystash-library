@@ -309,3 +309,5 @@
 | education-daughters | 024 | “The Fair Penitent” | Published French title not confirmed; literal “La Belle Pénitente” used. |
 | conquest-fear | Title | “The Conquest of Fear” | Published French edition title not confirmed; literal “La Conquête de la peur” used. |
 | conquest-fear | 013 | “Main Street” (Sinclair Lewis) | French edition title not confirmed; English title retained. |
+| quest-simple-life | Title | “The Quest of the Simple Life” | Published French edition title not confirmed; literal “La Quête d’une vie simple” used. |
+| quest-simple-life | 001 | “What has changed is that you no longer chose to be there” (insight) | “What has changed is that you no longer choose to be there” (present tense). |
