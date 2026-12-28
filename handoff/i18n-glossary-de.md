@@ -300,3 +300,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | pushing-to-the-front | Wie man an die Spitze kommt | Orison Swett Marden | settled |
 | art-of-writing | Über die Kunst des Schreibens | Arthur Quiller-Couch | settled |
 | what-social-classes-owe-to-each-other | Was die sozialen Klassen einander schulden | William Graham Sumner | settled |
+| history-standard-oil | Die Geschichte der Standard Oil Company | Ida M. Tarbell | settled |
