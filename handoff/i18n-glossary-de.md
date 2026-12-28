@@ -77,7 +77,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | lombard-street | Lombard Street | Walter Bagehot | settled |
 | essays-montaigne | Essais | Michel de Montaigne | settled |
 | enquiry-human-understanding | Eine Untersuchung über den menschlichen Verstand | David Hume | settled |
-| cyropaedia | Kyrupädie: Die Erziehung des Kyros | Xenophon | check |
+| cyropaedia | Kyrupädie: Die Erziehung des Kyros | Xenophon | settled |
 | psychology-briefer-course | Psychologie | William James | settled |
 | a-confession | Meine Beichte | Leo Tolstoi | settled |
 | confessions-al-ghazzali | Der Erretter aus dem Irrtum | Al-Ghazali | settled |
