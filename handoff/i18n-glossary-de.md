@@ -102,6 +102,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | happy-prince | Der glückliche Prinz und andere Märchen | Oscar Wilde | settled |
 | six-lectures-light | Das Licht | John Tyndall | settled |
 | utilitarianism | Der Utilitarismus | John Stuart Mill | settled |
+| wonderful-adventures-mary-seacole | Die wunderbaren Abenteuer von Frau Seacole in vielen Ländern | Mary Seacole | settled |
 | illusions | Die Illusionen | James Sully | settled |
 | progress-and-poverty | Fortschritt und Armut | Henry George | settled |
 | principles-political-economy-taxation | Über die Grundsätze der politischen Ökonomie und der Besteuerung | David Ricardo | settled |
