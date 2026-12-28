@@ -307,3 +307,5 @@
 | conduct-of-life | 028 | “It had been carved in the shape of a rabbit” (quiz option 0) | “It had been given the shape of a rabbit” (the source establishes the shape but not the carving method). |
 | education-daughters | Title | “Thoughts on the Education of Daughters” | Published French edition title not confirmed; literal “Pensées sur l’éducation des filles” used. |
 | education-daughters | 024 | “The Fair Penitent” | Published French title not confirmed; literal “La Belle Pénitente” used. |
+| conquest-fear | Title | “The Conquest of Fear” | Published French edition title not confirmed; literal “La Conquête de la peur” used. |
+| conquest-fear | 013 | “Main Street” (Sinclair Lewis) | French edition title not confirmed; English title retained. |
