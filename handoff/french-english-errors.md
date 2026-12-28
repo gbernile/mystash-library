@@ -246,3 +246,5 @@
 | life-of-johnson-vol-1 | 018 | “Which kind of writing did Warton’s invitation concern?” (quiz) | The displayed quotation merely lists three types of contribution, any of which could answer the question; it does not identify which one Warton was invited to supply. Consider extending the verified excerpt to include Johnson’s invitation to Warton to undertake literary criticism, as explained in the deepDive. |
 
 | incidents-life-slave-girl | 023 | “Dr. Flint’s death did not soften her personal judgment of him” (correct quiz option) | The quotation expressly says that the news of his death did not soften her feelings toward him, rather than describing a change in her judgment. Suggested wording: “News of Dr. Flint’s death did not soften her feelings toward him.” The French quiz uses the more precise term. |
+
+| mind-its-education | 009 | “The eye catches only a dark blur and a few sounds” (deepDive) | An eye cannot perceive sound. Suggested wording: “The eye catches only a dark blur, and the ear catches a few sounds.” The French separates the visual and auditory impressions. |
