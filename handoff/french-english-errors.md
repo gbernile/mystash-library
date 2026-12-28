@@ -368,3 +368,5 @@
 | india-through-ages | Title | “India Through the Ages: A Popular and Picturesque History of Hindustan” | Published French edition title not confirmed; literal “L’Inde à travers les âges : histoire populaire et pittoresque de l’Hindoustan” used. |
 | india-through-ages | 022 | “a very close value for the ratio between a circle’s edge and its width” (deepDive) | Prefer “a very close approximation of the ratio of a circle’s circumference to its diameter”; French uses approximation très précise. |
 | india-through-ages | 029 | “Culcutta” (sourceQuote) | Likely spelling error in source; French uses Calcutta. |
+| history-japanese-people | Title | “A History of the Japanese People” | Published French edition title not confirmed; literal “Histoire du peuple japonais” retained. |
+| history-japanese-people | 001, 030 | “Englishman” (deepDive, Brinkley) | Possible biographical imprecision: Brinkley was reportedly Irish-born and served Britain; not independently verified here. |
