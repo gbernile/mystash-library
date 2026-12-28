@@ -274,3 +274,5 @@
 | trade-union-woman | Title | “The Trade Union Woman” | Published French edition title not confirmed; literal “La Femme syndicaliste” used. |
 
 | alphabet-economic-science | Title | “The Alphabet of Economic Science: Elements of the Theory of Value or Worth” | Published French edition title not confirmed; English title retained because the value/worth distinction cannot be rendered distinctly word-for-word. |
+
+| women-and-economics | Title | “Women and Economics” | Published French edition title not confirmed; literal “Les Femmes et l’économie” used. |
