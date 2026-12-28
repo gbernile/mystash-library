@@ -58,7 +58,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | art-of-money-getting | Die Kunst Geld zu machen | P. T. Barnum | settled |
 | theory-leisure-class | Theorie der feinen Leute | Thorstein Veblen | settled |
 | narrative-frederick-douglass | Mein Leben als amerikanischer Sklave | Frederick Douglass | settled |
-| as-a-man-thinketh | Wie der Mensch denkt | James Allen | check |
+| as-a-man-thinketh | Wie der Mensch denkt, so lebt er | James Allen | settled |
 | flatland | Flächenland | Edwin A. Abbott | settled |
 | on-war | Vom Kriege | Carl von Clausewitz | settled |
 | nicomachean-ethics | Nikomachische Ethik | Aristoteles | settled |
