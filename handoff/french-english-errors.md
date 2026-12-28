@@ -323,3 +323,4 @@
 | religion-samurai | Title | “The Religion of the Samurai” | Published French edition title not confirmed; literal “La Religion des samouraïs” used. |
 | religion-samurai | 028 | “So then, putting on the comforters, now putting it beneath them” (sourceQuote) | Verified verbatim in local source lines 8134–35; apparent source typo, likely “So, now putting it on the comforters, now putting it beneath them”. French preserves intended parallelism. |
 | improvement-human-reason | Title | “The Improvement of Human Reason (Hayy ibn Yaqzan)” | “Le Philosophe autodidacte (Hayy ibn Yaqzan)” is a conventional French work title, but the exact title for this edition is unverified; French editions also use Hayy ben Yaqdhân. |
+| life-teresa-avila | Title | “The Life of St. Teresa of Jesus” | Traditional French title “Vie de sainte Thérèse de Jésus” used; also published as “Le Livre de la vie”; exact matching French edition title not verified. |
