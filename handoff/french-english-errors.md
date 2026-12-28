@@ -333,3 +333,5 @@
 | story-living-machine | Title | “The Story of the Living Machine” | Published French edition title not confirmed; literal “L’Histoire de la machine vivante” used. |
 | story-germ-life | Title | “The Story of Germ Life” | Published French edition title not confirmed; literal “L’Histoire de la vie microbienne” used. |
 | story-germ-life | 004 | “At one division every half hour, Conn counts over sixteen million descendants after a day” (deepDive) | 48 doublings in 24 hours would yield 2^48 ≈ 281 trillion, whereas 16.8 million corresponds to 24 doublings (one per hour). “Over” is technically true, but the implied calculation may be misleading; original source rate/count unverified, French faithfully retained. |
+| winners-life-race | Title | “The Winners in Life’s Race” | Published French edition title not confirmed; literal “Les Vainqueurs dans la course de la vie” used. |
+| winners-life-race | Cross-reference title | “Life and Her Children” | Published French edition title not confirmed; literal “La Vie et ses enfants” used. |
