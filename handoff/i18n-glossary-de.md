@@ -295,3 +295,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | natural-history-selborne | Die Naturgeschichte von Selborne | Gilbert White | settled |
 | my-life-china-america | Mein Leben in China und Amerika | Yung Wing | settled |
 | dream-psychology | Traumpsychologie: Psychoanalyse für Anfänger | Sigmund Freud | settled |
+| narrative-nancy-prince | Bericht über das Leben und die Reisen von Frau Nancy Prince | Nancy Prince | settled |
