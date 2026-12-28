@@ -255,6 +255,8 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | jane-eyre | Jane Eyre | Charlotte Brontë | settled |
 | picture-dorian-gray | Das Bildnis des Dorian Gray | Oscar Wilde | settled |
 
+| mind-in-the-making | The Mind in the Making | James Harvey Robinson | settled |
+
 ## Recurring words
 
 | English | Deutsch |
