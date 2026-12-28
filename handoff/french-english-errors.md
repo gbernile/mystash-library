@@ -320,3 +320,5 @@
 | judaism-abrahams | Title | “Judaism” | Published French edition title not confirmed; literal “Le Judaïsme” used. |
 | jewish-theology | Title | “Jewish Theology, Systematically and Historically Considered” | Published French edition title not confirmed; literal “Théologie juive, considérée d’un point de vue systématique et historique” used. |
 | practical-mysticism | Title | “Practical Mysticism” | Published French edition title not confirmed; literal “Mysticisme pratique” used. |
+| religion-samurai | Title | “The Religion of the Samurai” | Published French edition title not confirmed; literal “La Religion des samouraïs” used. |
+| religion-samurai | 028 | “So then, putting on the comforters, now putting it beneath them” (sourceQuote) | Verified verbatim in local source lines 8134–35; apparent source typo, likely “So, now putting it on the comforters, now putting it beneath them”. French preserves intended parallelism. |
