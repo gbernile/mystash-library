@@ -254,3 +254,6 @@
 | how-to-study | 010 | “Why does a debater with fifteen points fail to win the judges over?” (quiz) | The displayed quotation says the judges will not be enthusiastic but does not state why; the insight and deepDive explain the lack of room for each argument to make an impression. Consider extending the source excerpt to the explanation of how two or three well-supported points make a stronger impression. |
 
 | human-nature-social-order | Title | “Human Nature and the Social Order” | Published French edition title not confirmed; literal “La Nature humaine et l’ordre social” used. |
+
+| art-conversation | Title | “The Principles of the Art of Conversation” | Published French edition title not confirmed; literal “Les Principes de l’art de la conversation” used. |
+| art-conversation | 022 | “The best talks with old people often come from someone quiet who seems to have little to say.” (insight) | The opening sentence is ambiguous as to whether the quiet person is the older guest or their interlocutor. The quotation and deepDive establish that it is the older guest. Suggested: “The best talks with older people often come from a quiet older guest who seems to have little to say.” French makes the intended referent explicit. |
