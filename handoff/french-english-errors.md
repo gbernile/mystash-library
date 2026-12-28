@@ -373,3 +373,4 @@
 | history-negro-race-america | Title | “History of the Negro Race in America” | Published French edition title not confirmed; historical English title retained under glossary title rule. |
 | south-american-republics | Title | “The South American Republics” | Published French edition title not confirmed; literal “Les Républiques sud-américaines” used. |
 | south-american-republics | 019 | “cocoa palm” (sourceQuote) | Historical spelling may refer to coconut palm rather than cacao tree; French uses cocotier, interpretation not independently verified. |
+| emancipation-south-america | Title | “The Emancipation of South America” | Published French edition title not confirmed; literal “L’Émancipation de l’Amérique du Sud” used. |
