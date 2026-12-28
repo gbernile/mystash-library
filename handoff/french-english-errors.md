@@ -257,3 +257,5 @@
 
 | art-conversation | Title | “The Principles of the Art of Conversation” | Published French edition title not confirmed; literal “Les Principes de l’art de la conversation” used. |
 | art-conversation | 022 | “The best talks with old people often come from someone quiet who seems to have little to say.” (insight) | The opening sentence is ambiguous as to whether the quiet person is the older guest or their interlocutor. The quotation and deepDive establish that it is the older guest. Suggested: “The best talks with older people often come from a quiet older guest who seems to have little to say.” French makes the intended referent explicit. |
+
+| freedom-life | Title | “The Freedom of Life” | Published French title not confirmed; English title retained because a literal rendering (« La liberté de la vie ») is unnatural. |
