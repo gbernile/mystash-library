@@ -345,3 +345,6 @@
 | botany-for-ladies | 005 | “ovary with its young seeds” | Technically imprecise before fertilization: ovules rather than seeds. Historical/source wording preserved. |
 | botany-for-ladies | 027 | “detach themselves from the soil” (sourceQuote) | Historical anatomical imprecision: male flowers detach from the cluster at the base, as the deepDive clarifies. Quote retained faithfully. |
 | birds-and-man | Title | “Birds and Man” | Published French edition title not confirmed; literal “Les Oiseaux et l’homme” used. |
+| sea-shore-furneaux | Title | “The Sea Shore” | Published French edition title not confirmed; literal “Le Rivage de la mer” used. |
+| sea-shore-furneaux | 018 | “attach themselves to floating bodies” (sourceQuote) | Historical overgeneralization: many cirripedes, including acorn barnacles, attach to fixed surfaces. Source wording retained. |
+| sea-shore-furneaux | 023 | “family” of soles, plaice, flounders and halibut (deepDive) | Taxonomically imprecise: different families within order Pleuronectiformes. French faithfully retained. |
