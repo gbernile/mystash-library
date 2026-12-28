@@ -317,3 +317,4 @@
 | secrets-self | 026 | “he then founded a state and laws” (deepDive) | “he then founded a state and established laws” (laws are established, not founded). |
 | jnana-yoga-vivekananda | Title | “Jnâna Yoga, Part II: Seven Lectures” | “Jnâna Yoga, deuxième partie : Sept conférences” is literal for this edition; exact French edition title not verified. |
 | jnana-yoga-vivekananda | 012 | “freedom begins at the moment it is recognized” (insight) | “freedom begins the moment one recognizes that one is free” (clarifies pronoun per sourceQuote). |
+| judaism-abrahams | Title | “Judaism” | Published French edition title not confirmed; literal “Le Judaïsme” used. |
