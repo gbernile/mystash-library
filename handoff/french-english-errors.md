@@ -319,3 +319,4 @@
 | jnana-yoga-vivekananda | 012 | “freedom begins at the moment it is recognized” (insight) | “freedom begins the moment one recognizes that one is free” (clarifies pronoun per sourceQuote). |
 | judaism-abrahams | Title | “Judaism” | Published French edition title not confirmed; literal “Le Judaïsme” used. |
 | jewish-theology | Title | “Jewish Theology, Systematically and Historically Considered” | Published French edition title not confirmed; literal “Théologie juive, considérée d’un point de vue systématique et historique” used. |
+| practical-mysticism | Title | “Practical Mysticism” | Published French edition title not confirmed; literal “Mysticisme pratique” used. |
