@@ -263,3 +263,5 @@
 | psychology-industrial-efficiency | Title | “Psychology and Industrial Efficiency” | Published French edition title not confirmed; literal “Psychologie et efficacité industrielle” used. |
 | psychology-industrial-efficiency | 002 | “other points, of view.” (sourceQuote) | Confirmed in Project Gutenberg #15154; apparent source-edition punctuation error, not a deck transcription error. French omits the stray comma. |
 | psychology-industrial-efficiency | 021 | “about twelve tons to more than forty-seven” (deepDive) | Specify long tons (2,240 lb). Taylor’s primary text gives 47½ long tons. Taylor reports 42% under load whereas Münsterberg reports 43%; attribute 43% explicitly to Münsterberg’s account of Taylor. |
+
+| human-nature-politics | Title | “Human Nature in Politics” | French title “La Nature humaine en politique” attested by Fondation Descartes for its summary; full French published translation not confirmed. |
