@@ -66,6 +66,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | self-help | Selbsthilfe | Samuel Smiles | settled |
 | plutarch-lives | Große Griechen und Römer | Plutarch | settled |
 | discourse-on-method | Abhandlung über die Methode | René Descartes | settled |
+| humbugs-of-the-world | Die Schwindeleien der Welt | P. T. Barnum | settled |
 | voyage-of-beagle | Die Fahrt der Beagle | Charles Darwin | settled |
 | book-of-tea | Das Buch vom Tee | Okakura Kakuzō | settled |
 | theory-moral-sentiments | Theorie der ethischen Gefühle | Adam Smith | settled |
