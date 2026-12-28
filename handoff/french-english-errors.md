@@ -305,3 +305,5 @@
 | counsels-and-maxims | Title | “Counsels and Maxims” | Published French edition title of Saunders’s collection not confirmed; literal “Conseils et maximes” used. |
 | counsels-and-maxims | 002 | “he is not formerly announced” (sourceQuote) | Possible source-edition typo for “formally”; unconfirmed. French retains the sense of advance announcement. |
 | conduct-of-life | 028 | “It had been carved in the shape of a rabbit” (quiz option 0) | “It had been given the shape of a rabbit” (the source establishes the shape but not the carving method). |
+| education-daughters | Title | “Thoughts on the Education of Daughters” | Published French edition title not confirmed; literal “Pensées sur l’éducation des filles” used. |
+| education-daughters | 024 | “The Fair Penitent” | Published French title not confirmed; literal “La Belle Pénitente” used. |
