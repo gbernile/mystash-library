@@ -296,3 +296,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | my-life-china-america | Mein Leben in China und Amerika | Yung Wing | settled |
 | dream-psychology | Traumpsychologie: Psychoanalyse für Anfänger | Sigmund Freud | settled |
 | narrative-nancy-prince | Bericht über das Leben und die Reisen von Frau Nancy Prince | Nancy Prince | settled |
+| human-machine-bennett | Die menschliche Maschine | Arnold Bennett | settled |
