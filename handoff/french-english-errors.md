@@ -371,3 +371,5 @@
 | history-japanese-people | Title | “A History of the Japanese People” | Published French edition title not confirmed; literal “Histoire du peuple japonais” retained. |
 | history-japanese-people | 001, 030 | “Englishman” (deepDive, Brinkley) | Possible biographical imprecision: Brinkley was reportedly Irish-born and served Britain; not independently verified here. |
 | history-negro-race-america | Title | “History of the Negro Race in America” | Published French edition title not confirmed; historical English title retained under glossary title rule. |
+| south-american-republics | Title | “The South American Republics” | Published French edition title not confirmed; literal “Les Républiques sud-américaines” used. |
+| south-american-republics | 019 | “cocoa palm” (sourceQuote) | Historical spelling may refer to coconut palm rather than cacao tree; French uses cocotier, interpretation not independently verified. |
