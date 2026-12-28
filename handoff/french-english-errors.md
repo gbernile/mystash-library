@@ -350,3 +350,7 @@
 | sea-shore-furneaux | 023 | “family” of soles, plaice, flounders and halibut (deepDive) | Taxonomically imprecise: different families within order Pleuronectiformes. French faithfully retained. |
 | common-objects-country | Title | “The Common Objects of the Country” | Published French edition title not confirmed; literal “Les Choses ordinaires de la campagne” used. |
 | common-objects-country | Cross-reference title | “Eyes and No Eyes” | Published French edition title not confirmed; literal “Des yeux et pas d’yeux” used. |
+| evolutionist-at-large | Title | “The Evolutionist at Large” | Published French edition title not confirmed; idiomatic English title retained. |
+| evolutionist-at-large | 004 | “red part is a swollen stalk” (deepDive) | Anatomically imprecise: the strawberry’s fleshy red part is the swollen floral receptacle (expanded floral axis). French faithfully retained. |
+| evolutionist-at-large | 011 | “Most of its solid substance is carbon” (insight) | Overgeneralizes elemental carbon content; plant dry biomass often contains roughly 45–50% carbon, not necessarily a majority. Carbon compounds are a different claim. French retained. |
+| evolutionist-at-large | 014 | “simple backbone” of the ascidian larva (deepDive) | Anatomically imprecise: notochord rather than vertebral column. French retained. |
