@@ -265,3 +265,6 @@
 | psychology-industrial-efficiency | 021 | “about twelve tons to more than forty-seven” (deepDive) | Specify long tons (2,240 lb). Taylor’s primary text gives 47½ long tons. Taylor reports 42% under load whereas Münsterberg reports 43%; attribute 43% explicitly to Münsterberg’s account of Taylor. |
 
 | human-nature-politics | Title | “Human Nature in Politics” | French title “La Nature humaine en politique” attested by Fondation Descartes for its summary; full French published translation not confirmed. |
+
+| democracy-leadership | Title | “Democracy and Leadership” | Published French edition title not confirmed; English title retained because a literal rendering (« Démocratie et direction ») is awkward and misleading. |
+| democracy-leadership | 026 | “He links the first view with George Washington and the Constitution, and the second with Thomas Jefferson and the Declaration of Independence.” (deepDive) | The insight puts the immediate view first, whereas this sentence uses the opposite order. Chapter VII confirms Washington’s constitutional, filtered will and Jefferson’s direct, immediate will. Suggested: “He links the more considered view with George Washington and the Constitution, and the immediate view with Thomas Jefferson and the Declaration of Independence.” |
