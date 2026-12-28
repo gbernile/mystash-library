@@ -294,3 +294,5 @@
 | on-compromise | Title | “On Compromise” | Published French edition title not confirmed; literal “Du compromis” used. |
 | political-obligation | Title | “Lectures on the Principles of Political Obligation” | Published French edition title not confirmed; literal “Leçons sur les principes de l’obligation politique” used. |
 | areopagitica | 025 | “sumptuous bride” (sourceQuote) | Apparent source-edition anomaly for “sumptuous bribe”; already explained in the English deepDive. French translates the intended bribe while preserving the edition-anomaly note. |
+| origin-political-parties | Title | “Inquiry into the Origin and Course of Political Parties in the United States” | Published French edition title not confirmed; literal “Enquête sur l’origine et l’évolution des partis politiques aux États-Unis” used. |
+| origin-political-parties | 025 | “federal judges keep their seats unless they are impeached” (deepDive) | “federal judges keep their seats unless they are removed through impeachment” (impeachment by the House alone does not remove a judge; conviction by the Senate is required). |
