@@ -128,7 +128,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | the-pleasures-of-life | Die Freuden des Lebens | John Lubbock | settled |
 | dance-of-life | Der Tanz des Lebens | Havelock Ellis | settled |
 | physics-and-politics | Der Ursprung der Nationen | Walter Bagehot | settled |
-| conquest-of-bread | Die Eroberung des Brotes | Peter Kropotkin | check |
+| conquest-of-bread | Die Eroberung des Brotes | Peter Kropotkin | settled |
 | gospel-of-wealth | Das Evangelium des Reichtums | Andrew Carnegie | check |
 | harmonies-political-economy | Volkswirtschaftliche Harmonien | Frédéric Bastiat | settled |
 | woman-and-labour | Die Frau und die Arbeit | Olive Schreiner | settled |
