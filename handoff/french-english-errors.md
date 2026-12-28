@@ -283,3 +283,4 @@
 | liberalism-hobhouse | Title | “Liberalism” | Published French edition title not confirmed; literal “Le Libéralisme” used. |
 | indian-unrest | Title | “Indian Unrest” | Published French edition title not confirmed; literal “L’Agitation indienne” used. |
 | india-for-indians | Title | “India for Indians” | Published French edition title not confirmed; literal “L’Inde aux Indiens” used. |
+| evolution-modern-capitalism | Title | “The Evolution of Modern Capitalism” | Published French edition title not confirmed; literal “L’Évolution du capitalisme moderne” used. |
