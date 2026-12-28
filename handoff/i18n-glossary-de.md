@@ -112,6 +112,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | expression-of-emotions | Der Ausdruck der Gemütsbewegungen bei dem Menschen und den Tieren | Charles Darwin | settled |
 | epicurus | Leben und Meinungen berühmter Philosophen (Buch X) | Diogenes Laertios | settled |
 | interesting-narrative-equiano | Merkwürdige Lebensgeschichte des Sklaven Olaudah Equiano | Olaudah Equiano | settled |
+| short-fiction-o-henry | Kurzgeschichten | O. Henry | settled |
 | sidereal-messenger | Sidereus Nuncius: Nachricht von neuen Sternen | Galileo Galilei | settled |
 | bhagavad-gita | Bhagavad Gita | Anonymer altindischer Sanskrittext, traditionell Vyasa zugeschrieben | settled |
 | apology | Apologie des Sokrates | Platon | settled |
