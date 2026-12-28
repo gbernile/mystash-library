@@ -18,3 +18,8 @@ One row per finding. Do not change the English decks. Claude checks the list aga
 | theory-leisure-class | theory-leisure-class-029 | This does not make that knowledge useless in its own right, as Veblen’s more heated remarks suggest. | This does not make that knowledge useless in its own right, despite what Veblen’s more heated remarks suggest. (The scope of “as” is ambiguous.) |
 | nicomachean-ethics | nicomachean-ethics-005 | nor could file again be brought to descend | nor could fire again be brought to descend (apparent transcription error; verify the edition); the German follows the intended meaning. |
 | nicomachean-ethics | nicomachean-ethics-005 | a capacity for receiving themu | a capacity for receiving them (apparent transcription error; verify the edition). |
+| discourse-on-method | discourse-on-method-022 | turning over in my mind I the objects | turning over in my mind the objects (apparent transcription error; verify the cited edition). |
+| discourse-on-method | discourse-on-method-022 | by the principles had discovered | by the principles I had discovered (apparent omission of pronoun; verify the cited edition). |
+| discourse-on-method | discourse-on-method-022 | in man different modes | in many different modes (apparent transcription error; verify the cited edition). |
+| discourse-on-method | discourse-on-method-022 | out of this difficulty cannot otherwise extricate myself | out of this difficulty I cannot otherwise extricate myself (apparent omission of pronoun; verify the cited edition). |
+| discourse-on-method | discourse-on-method-022 | if it is in the one of these modes at we must explain it | if it is in the one of these modes that we must explain it (apparent transcription error; verify the cited edition). |
