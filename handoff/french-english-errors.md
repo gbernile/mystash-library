@@ -361,3 +361,6 @@
 | history-jews-deutsch | Title | “The History of the Jews” | Published French edition title not confirmed; literal “Histoire des Juifs” used. |
 | history-jews-deutsch | 003 | “king and high priest” (deepDive, John Hyrcanus I) | Possibly imprecise: Hasmonean ruler/high priest; royal title usually first attributed to Aristobulus I. Not externally verified here; French retained. |
 | history-jews-deutsch | 018 | “1481-1513” (sourceQuote, Bayezid II) | Reign commonly dated 1481–1512. Historical quotation preserved exactly; edition not externally verified here. |
+| moors-in-spain | Title | “The Moors in Spain” | Published French edition title not confirmed; literal “Les Maures en Espagne” used. |
+| moors-in-spain | 007 | “sultan” of Cordova (deepDive, Abd al-Rahman I) | Historically more precisely emir of Córdoba; source terminology retained. |
+| moors-in-spain | 014 | “The pomegranate came this way” (insight) | May overgeneralize cultivar diffusion vs prior Iberian presence of pomegranate; not externally verified here, French retained. |
