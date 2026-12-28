@@ -117,6 +117,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | bhagavad-gita | Bhagavad Gita | Anonymer altindischer Sanskrittext, traditionell Vyasa zugeschrieben | settled |
 | apology | Apologie des Sokrates | Platon | settled |
 | the-odyssey | Odyssee | Homer | settled |
+| science-and-education | Wissenschaft und Bildung: Essays | Thomas Henry Huxley | settled |
 | twenty-years-hull-house | Zwanzig Jahre sozialer Frauenarbeit in Chicago | Jane Addams | settled |
 | poetics | Poetik | Aristoteles | settled |
 | zhuangzi | Zhuangzi | Zhuangzi | settled |
