@@ -297,3 +297,6 @@
 | origin-political-parties | Title | “Inquiry into the Origin and Course of Political Parties in the United States” | Published French edition title not confirmed; literal “Enquête sur l’origine et l’évolution des partis politiques aux États-Unis” used. |
 | origin-political-parties | 025 | “federal judges keep their seats unless they are impeached” (deepDive) | “federal judges keep their seats unless they are removed through impeachment” (impeachment by the House alone does not remove a judge; conviction by the Senate is required). |
 | story-of-the-mind | Title | “The Story of the Mind” | Published French edition title not confirmed; literal “L’Histoire de l’esprit” used. |
+| practical-education | Title | “Practical Education” | Published French edition title not confirmed; literal “Éducation pratique” used. |
+| practical-education | 021 | “Then the same lump is dropped into cold water” (insight) | “Then an identical lump is dropped into cold water” (the first lump has already dissolved). |
+| practical-education | 021 | “without the help of any heat” (quiz) | “without adding heat” (cold water still has thermal energy). |
