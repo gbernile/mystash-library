@@ -293,3 +293,4 @@
 | government-england | Title | “The Government of England” | Published French edition title not confirmed; literal “Le Gouvernement de l’Angleterre” used. |
 | on-compromise | Title | “On Compromise” | Published French edition title not confirmed; literal “Du compromis” used. |
 | political-obligation | Title | “Lectures on the Principles of Political Obligation” | Published French edition title not confirmed; literal “Leçons sur les principes de l’obligation politique” used. |
+| areopagitica | 025 | “sumptuous bride” (sourceQuote) | Apparent source-edition anomaly for “sumptuous bribe”; already explained in the English deepDive. French translates the intended bribe while preserving the edition-anomaly note. |
