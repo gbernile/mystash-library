@@ -294,3 +294,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | furlong (Macaulay, Herodotus) | Stadion (Macaulay’s English rendering of the ancient Greek unit; retain the numerical values) |
 | natural-history-selborne | Die Naturgeschichte von Selborne | Gilbert White | settled |
 | my-life-china-america | Mein Leben in China und Amerika | Yung Wing | settled |
+| dream-psychology | Traumpsychologie: Psychoanalyse für Anfänger | Sigmund Freud | settled |
