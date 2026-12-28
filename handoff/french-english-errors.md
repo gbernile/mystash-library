@@ -285,3 +285,4 @@
 | india-for-indians | Title | “India for Indians” | Published French edition title not confirmed; literal “L’Inde aux Indiens” used. |
 | evolution-modern-capitalism | Title | “The Evolution of Modern Capitalism” | Published French edition title not confirmed; literal “L’Évolution du capitalisme moderne” used. |
 | tariff-in-our-times | Title | “The Tariff in Our Times” | Published French edition title not confirmed; literal “Le tarif douanier à notre époque” used. |
+| other-peoples-money | Title | “Other People's Money and How the Bankers Use It” | “L’Argent des autres et comment les banquiers s’en servent” attested in French scholarship; published French edition not confirmed. |
