@@ -142,7 +142,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | ethics-spinoza | Ethik | Baruch de Spinoza | settled |
 | critique-pure-reason | Kritik der reinen Vernunft | Immanuel Kant | settled |
 | thus-spake-zarathustra | Also sprach Zarathustra | Friedrich Nietzsche | settled |
-| gospel-of-buddha | Das Evangelium des Buddha | Paul Carus | check |
+| gospel-of-buddha | Das Evangelium des Buddha | Paul Carus | settled |
 | gitanjali | Gitanjali | Rabindranath Tagore | settled |
 | wisdom-of-life-schopenhauer | Aphorismen zur Lebensweisheit | Arthur Schopenhauer | settled |
 | discourses-epictetus | Unterredungen | Epiktet | settled |
