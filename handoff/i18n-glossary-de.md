@@ -89,7 +89,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | the-republic | Der Staat | Platon | settled |
 | politics | Politik | Aristoteles | settled |
 | reflections-revolution-france | Betrachtungen über die Französische Revolution | Edmund Burke | settled |
-| vindication-rights-of-woman | Eine Verteidigung der Rechte der Frau | Mary Wollstonecraft | check |
+| vindication-rights-of-woman | Eine Verteidigung der Rechte der Frau | Mary Wollstonecraft | settled |
 | the-kural | Tirukkural | Tiruvalluvar | settled |
 | dhammapada | Dhammapada | Überliefert | settled |
 | lives-of-the-caesars | Kaiserbiographien | Sueton | settled |
