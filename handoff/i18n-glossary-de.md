@@ -258,6 +258,8 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | mind-in-the-making | The Mind in the Making | James Harvey Robinson | settled |
 | personal-memoirs-grant | Memoiren des Generals U. S. Grant | Ulysses S. Grant | settled |
 
+| fairy-land-of-science | Das Feenreich der Wissenschaft | Arabella Buckley | settled |
+
 ## Recurring words
 
 | English | Deutsch |
