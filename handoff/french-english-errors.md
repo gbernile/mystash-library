@@ -259,3 +259,7 @@
 | art-conversation | 022 | “The best talks with old people often come from someone quiet who seems to have little to say.” (insight) | The opening sentence is ambiguous as to whether the quiet person is the older guest or their interlocutor. The quotation and deepDive establish that it is the older guest. Suggested: “The best talks with older people often come from a quiet older guest who seems to have little to say.” French makes the intended referent explicit. |
 
 | freedom-life | Title | “The Freedom of Life” | Published French title not confirmed; English title retained because a literal rendering (« La liberté de la vie ») is unnatural. |
+
+| psychology-industrial-efficiency | Title | “Psychology and Industrial Efficiency” | Published French edition title not confirmed; literal “Psychologie et efficacité industrielle” used. |
+| psychology-industrial-efficiency | 002 | “other points, of view.” (sourceQuote) | Confirmed in Project Gutenberg #15154; apparent source-edition punctuation error, not a deck transcription error. French omits the stray comma. |
+| psychology-industrial-efficiency | 021 | “about twelve tons to more than forty-seven” (deepDive) | Specify long tons (2,240 lb). Taylor’s primary text gives 47½ long tons. Taylor reports 42% under load whereas Münsterberg reports 43%; attribute 43% explicitly to Münsterberg’s account of Taylor. |
