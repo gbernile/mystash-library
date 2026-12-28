@@ -329,3 +329,4 @@
 | development-metaphysics-persia | Title | “The Development of Metaphysics in Persia” | Published French edition title not confirmed; literal “Le Développement de la métaphysique en Perse” used. |
 | religions-ancient-china | Title | “Religions of Ancient China” | Published French edition title not confirmed; literal “Les Religions de la Chine ancienne” used. |
 | religions-ancient-china | 018 | “All!” (sourceQuote, opening) | Possible OCR typo for “Ah!”; unconfirmed against original edition. Literal « Tout ! » retained. |
+| religion-ancient-egypt | Title | “The Religion of Ancient Egypt” | Published French edition title not confirmed; literal “La Religion de l’Égypte ancienne” used. |
