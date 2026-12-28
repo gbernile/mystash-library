@@ -327,3 +327,5 @@
 | lectures-ingersoll | Title | “The Works of Robert G. Ingersoll: Lectures, Volume I” | Published French edition title of this collection not confirmed; literal “Œuvres de Robert G. Ingersoll : conférences, tome I” used. |
 | lectures-ingersoll | 009 | “French Assembly” / “national assembly in 1792” | Refers specifically to the National Convention (precision rather than definite factual error). |
 | development-metaphysics-persia | Title | “The Development of Metaphysics in Persia” | Published French edition title not confirmed; literal “Le Développement de la métaphysique en Perse” used. |
+| religions-ancient-china | Title | “Religions of Ancient China” | Published French edition title not confirmed; literal “Les Religions de la Chine ancienne” used. |
+| religions-ancient-china | 018 | “All!” (sourceQuote, opening) | Possible OCR typo for “Ah!”; unconfirmed against original edition. Literal « Tout ! » retained. |
