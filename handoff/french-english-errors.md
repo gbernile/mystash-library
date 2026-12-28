@@ -326,3 +326,4 @@
 | life-teresa-avila | Title | “The Life of St. Teresa of Jesus” | Traditional French title “Vie de sainte Thérèse de Jésus” used; also published as “Le Livre de la vie”; exact matching French edition title not verified. |
 | lectures-ingersoll | Title | “The Works of Robert G. Ingersoll: Lectures, Volume I” | Published French edition title of this collection not confirmed; literal “Œuvres de Robert G. Ingersoll : conférences, tome I” used. |
 | lectures-ingersoll | 009 | “French Assembly” / “national assembly in 1792” | Refers specifically to the National Convention (precision rather than definite factual error). |
+| development-metaphysics-persia | Title | “The Development of Metaphysics in Persia” | Published French edition title not confirmed; literal “Le Développement de la métaphysique en Perse” used. |
