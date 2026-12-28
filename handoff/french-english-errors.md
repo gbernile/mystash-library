@@ -304,3 +304,4 @@
 | parents-children-mason | 007 | “The word discipline comes from disciple” (insight) | “The words discipline and disciple share a Latin root” (discipline derives from Latin disciplina, not from the English word disciple). |
 | counsels-and-maxims | Title | “Counsels and Maxims” | Published French edition title of Saunders’s collection not confirmed; literal “Conseils et maximes” used. |
 | counsels-and-maxims | 002 | “he is not formerly announced” (sourceQuote) | Possible source-edition typo for “formally”; unconfirmed. French retains the sense of advance announcement. |
+| conduct-of-life | 028 | “It had been carved in the shape of a rabbit” (quiz option 0) | “It had been given the shape of a rabbit” (the source establishes the shape but not the carving method). |
