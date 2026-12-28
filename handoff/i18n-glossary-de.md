@@ -303,3 +303,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | history-standard-oil | Die Geschichte der Standard Oil Company | Ida M. Tarbell | settled |
 
 | political-economy-jevons | Politische Ökonomie | William Stanley Jevons | settled |
+| economy-machinery-manufactures | Über Maschinen- und Fabrikenwesen | Charles Babbage | settled |
