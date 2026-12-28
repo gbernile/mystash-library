@@ -298,3 +298,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | narrative-nancy-prince | Bericht über das Leben und die Reisen von Frau Nancy Prince | Nancy Prince | settled |
 | human-machine-bennett | Die menschliche Maschine | Arnold Bennett | settled |
 | pushing-to-the-front | Wie man an die Spitze kommt | Orison Swett Marden | settled |
+| art-of-writing | Über die Kunst des Schreibens | Arthur Quiller-Couch | settled |
