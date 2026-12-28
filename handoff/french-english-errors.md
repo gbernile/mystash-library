@@ -281,3 +281,4 @@
 | promise-american-life | Title | “The Promise of American Life” | Published French edition title not confirmed; literal “La Promesse de la vie américaine” used. |
 | american-republic-brownson | Title | “The American Republic: Its Constitution, Tendencies, and Destiny” | Published French edition title not confirmed; literal “La République américaine : sa Constitution, ses tendances et sa destinée” used. |
 | liberalism-hobhouse | Title | “Liberalism” | Published French edition title not confirmed; literal “Le Libéralisme” used. |
+| indian-unrest | Title | “Indian Unrest” | Published French edition title not confirmed; literal “L’Agitation indienne” used. |
