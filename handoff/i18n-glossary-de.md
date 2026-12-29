@@ -184,7 +184,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | rights-of-man | Die Rechte des Menschen | Thomas Paine | settled |
 | subjection-of-women | Die Hörigkeit der Frau | John Stuart Mill | settled |
 | utopia-more | Utopia | Thomas Morus | settled |
-| vindication-rights-of-men | Verteidigung der Menschenrechte | Mary Wollstonecraft | check |
+| vindication-rights-of-men | Zur Verteidigung der Menschenrechte | Mary Wollstonecraft | settled |
 | opticks-newton | Optik | Isaac Newton | settled |
 | principia-newton | Mathematische Prinzipien der Naturlehre | Isaac Newton | settled |
 | experimental-researches-electricity-vol-1 | Experimental-Untersuchungen über Elektrizität, Band I | Michael Faraday | settled |
