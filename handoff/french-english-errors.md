@@ -396,3 +396,4 @@
 | bliss-other-stories | 026 | “Kindness can make a stranger feel known” (headline) | Ambiguous: the insight and quiz concern perceived familiarity rather than feeling recognized. French follows the intended meaning. |
 | anne-green-gables | 006 | “for a lifetime” (quiz option) | The quotation explicitly says the sting went away at fifty. French retains the option as written. |
 | anne-green-gables | 008 / 013 / 023 | Source quotation excerpts | Begin inside a speech without an opening quotation mark and include an attribution mid-quote; French preserves extract structure. |
+| great-expectations | 001 | “Pip never tests that belief here” (deepDive) | “That belief” has an unclear antecedent: Pip fears losing Joe’s trust. |
