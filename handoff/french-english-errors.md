@@ -390,3 +390,5 @@
 | letters-from-egypt | Title | “Letters from Egypt” | Published French edition title not confirmed; literal “Lettres d’Égypte” used. |
 | travels-west-africa | Title | “Travels in West Africa” | Published French edition title not confirmed; literal “Voyages en Afrique occidentale” used. |
 | travels-west-africa | 020 | Excess weight made a pendulum clock run fast (insight/deepDive) | Historical anecdote; mechanical explanation uncertain, not independently verified. French retained. |
+| australian-in-china | 003 | “At Wanhsien he turns down seven fingers of ten to boast that the trip took only a week.” (deepDive) | Gesture potentially ambiguous; seven fingers folded rather than raised. Check original; French preserves it. |
+| australian-in-china | 026 | “which, even less than in the case of the Chinese, had little bearing upon his future work” (sourceQuote) | Awkward comparative construction; French preserves the intended comparison. |
