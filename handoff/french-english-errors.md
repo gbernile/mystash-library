@@ -383,3 +383,5 @@
 | story-ireland | 005 | Bede’s testimony juxtaposed with Charlemagne’s domains (sourceQuote) | Historical quotation’s chronology ambiguous; modern deepDive dates Bede appropriately. Original preserved. |
 | warfare-science-theology | Title | “A History of the Warfare of Science with Theology in Christendom” | Published French edition title not confirmed; literal “Histoire de la lutte entre la science et la théologie dans la chrétienté” used. |
 | warfare-science-theology | 029 | “two famous verses” (insight) | DeepDive identifies one entire passage and a single word, not two whole verses. French retained. |
+| eighty-years-and-more | Title | “Eighty Years and More: Reminiscences 1815–1897” | Published French edition title not confirmed; literal “Quatre-vingts ans et plus : souvenirs 1815–1897” used. |
+| eighty-years-and-more | Chapter title | “Lyceums and Lecturers” | Translated “Sociétés de conférences et conférenciers”; published French title unconfirmed. |
