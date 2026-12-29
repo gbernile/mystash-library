@@ -317,3 +317,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | history-of-mathematics-ball | Kurze Darstellung der Geschichte der Mathematik | W. W. Rouse Ball | settled |
 
 | genuine-works-hippocrates-vol-1 | Die echten Werke des Hippokrates, Band I | Hippokrates und das antike Corpus | settled |
+
+| preliminary-discourse-natural-philosophy | Einleitende Abhandlung über das Studium der Naturphilosophie | John F. W. Herschel | settled |
