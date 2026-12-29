@@ -178,7 +178,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | representative-government | Betrachtungen über die Repräsentativregierung | John Stuart Mill | settled |
 | heroes-hero-worship | Über Helden, Heldenverehrung und das Heldentümliche in der Geschichte | Thomas Carlyle | settled |
 | civil-disobedience | Über die Pflicht zum Ungehorsam gegen den Staat | Henry David Thoreau | settled |
-| anarchism-and-other-essays | Anarchismus und andere Essays | Emma Goldman | check |
+| anarchism-and-other-essays | Anarchismus und andere Essays | Emma Goldman | settled |
 | influence-of-sea-power | Der Einfluss der Seemacht auf die Geschichte | Alfred Thayer Mahan | settled |
 | common-sense-paine | Common Sense | Thomas Paine | settled |
 | rights-of-man | Die Rechte des Menschen | Thomas Paine | settled |
