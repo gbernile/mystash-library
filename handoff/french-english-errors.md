@@ -381,3 +381,5 @@
 | story-ireland | Title | “The Story of Ireland” | Published French edition title not confirmed; literal “Histoire de l’Irlande” used. |
 | story-ireland | 019 | “Under the same laws in England” (insight) | Internal tension: deepDive qualifies the laws as similar rather than identical. French retained. |
 | story-ireland | 005 | Bede’s testimony juxtaposed with Charlemagne’s domains (sourceQuote) | Historical quotation’s chronology ambiguous; modern deepDive dates Bede appropriately. Original preserved. |
+| warfare-science-theology | Title | “A History of the Warfare of Science with Theology in Christendom” | Published French edition title not confirmed; literal “Histoire de la lutte entre la science et la théologie dans la chrétienté” used. |
+| warfare-science-theology | 029 | “two famous verses” (insight) | DeepDive identifies one entire passage and a single word, not two whole verses. French retained. |
