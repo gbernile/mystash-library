@@ -192,6 +192,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | history-astronomy-clerke | Geschichte der Astronomie während des neunzehnten Jahrhunderts | Agnes M. Clerke | settled |
 | radio-active-substances | Untersuchungen über die radioaktiven Substanzen | Marie Curie | settled |
 | anatomy-of-melancholy | Anatomie der Melancholie | Robert Burton | settled |
+| principles-of-psychology-james | Die Prinzipien der Psychologie | William James | settled |
 | malay-archipelago | Der Malayische Archipel | Alfred Russel Wallace | settled |
 | novum-organum | Neues Organon | Francis Bacon | settled |
 | tesla-inventions-researches | Nikola Teslas Untersuchungen über Mehrphasenströme | Nikola Tesla und Thomas Commerford Martin | settled |
