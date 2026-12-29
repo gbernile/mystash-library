@@ -11,6 +11,7 @@ import { roomLook } from '../rooms';
 import { colors, fonts, sheet, useStage } from '../theme';
 import { Icon } from './Icon';
 import { useScrollArrows } from './ScrollArrows';
+import { MusicButton } from '../music/MusicButton';
 
 /** The phone-wide column every screen is drawn in. */
 export function Stage({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
@@ -112,6 +113,7 @@ export function TopBar({ children }: { children: ReactNode }) {
   return (
     <View pointerEvents="box-none" style={[styles.bar, { paddingTop: top + 10 }]}>
       {children}
+      <MusicButton top={top + 10} />
     </View>
   );
 }

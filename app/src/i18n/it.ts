@@ -727,5 +727,8 @@ const words: Dictionary = {
   Debate: 'Dibattito',
   Quiz: 'Quiz',
   Farewell: 'Saluto',
+  'Music': 'Musica',
+  'public domain': 'pubblico dominio',
+  'One piece for each room, played softly. The button beside “Back” switches it off on every screen. All the recordings are free to use:': 'Un brano per ogni sala, a volume basso. Il pulsante accanto a «Indietro» la spegne su ogni schermata. Tutte le registrazioni sono di libero uso:',
 };
 export default words;

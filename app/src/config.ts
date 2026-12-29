@@ -28,5 +28,7 @@ export const DEFAULT_FEATURES = {
   contributors: true,
   /** The testers' note tab. Switch it off at launch. */
   notes: true,
+  /** Quiet music in the rooms, one piece for each, with a button on every screen to switch it off. */
+  music: true,
 };
 export type Features = typeof DEFAULT_FEATURES;
