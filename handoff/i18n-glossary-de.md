@@ -331,3 +331,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | history-mary-prince | Very sweet to be free: Die Geschichte der Mary Prince – Zeugnis einer Versklavten | Mary Prince | settled |
 
 | mind-its-education | Der Geist und seine Erziehung | George Herbert Betts | settled |
+
+| how-to-study | Wie man lernt und wie man das Lernen lehrt | Frank Morton McMurry | settled |
