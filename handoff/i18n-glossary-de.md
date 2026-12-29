@@ -335,3 +335,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | how-to-study | Wie man lernt und wie man das Lernen lehrt | Frank Morton McMurry | settled |
 
 | human-nature-social-order | Menschliche Natur und soziale Ordnung | Charles Horton Cooley | settled |
+
+| art-conversation | Die Grundsätze der Gesprächskunst | John Pentland Mahaffy | settled |
