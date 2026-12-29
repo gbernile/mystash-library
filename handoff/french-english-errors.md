@@ -374,3 +374,5 @@
 | south-american-republics | Title | “The South American Republics” | Published French edition title not confirmed; literal “Les Républiques sud-américaines” used. |
 | south-american-republics | 019 | “cocoa palm” (sourceQuote) | Historical spelling may refer to coconut palm rather than cacao tree; French uses cocotier, interpretation not independently verified. |
 | emancipation-south-america | Title | “The Emancipation of South America” | Published French edition title not confirmed; literal “L’Émancipation de l’Amérique du Sud” used. |
+| canadian-dominion | Title | “The Canadian Dominion” | Published French edition title not confirmed; literal “Le Dominion du Canada” used. |
+| canadian-dominion | 020 | “twelve thousand Métis of the Red River Valley” (insight) | May conflate total Red River settlement population with the Métis population; not independently verified. French retained. |
