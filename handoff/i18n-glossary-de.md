@@ -325,3 +325,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | evolution-modern-medicine | Die Entwicklung der modernen Medizin | William Osler | settled |
 
 | record-buddhistic-kingdoms | Bericht über buddhistische Königreiche | Faxian | settled |
+
+| higher-education-women | Die höhere Bildung der Frauen | Emily Davies | settled |
