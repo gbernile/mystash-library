@@ -398,3 +398,5 @@
 | anne-green-gables | 008 / 013 / 023 | Source quotation excerpts | Begin inside a speech without an opening quotation mark and include an attribution mid-quote; French preserves extract structure. |
 | great-expectations | 001 | “Pip never tests that belief here” (deepDive) | “That belief” has an unclear antecedent: Pip fears losing Joe’s trust. |
 | great-expectations | 022 | “prison visitors pointed him out as a hardened criminal” (insight) | Reverses roles in the quotation (“they says to prison wisitors, picking out me”): he was pointed out to prison visitors, not by them. French uses the quotation-supported construction without specifying the subject. |
+| jane-eyre | 003 | “she lives looking to the end” (deepDive) | Opaque without religious context; “she lives with the end of her life in mind” would be clearer. |
+| jane-eyre | 013 | “a good companion could cure his restless past” (insight) | Awkward; “a good companion could help him put his troubled past behind him” is clearer. |
