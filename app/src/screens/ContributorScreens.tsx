@@ -72,7 +72,7 @@ export function ContributeScreen() {
           <View>
             <Way
               picture={painting && <Artwork book={painting} size="small" style={styles.fill} />}
-              name={t('A classic idea')}
+              name={t('Classic idea')}
               line={t('By any author who died before 1946, from any book, whether we have it or not. Your AI app can prepare it with you.')}
               open={() => nav.navigate('Classic')}
             />
@@ -83,11 +83,11 @@ export function ContributeScreen() {
                   <View style={[styles.fill, styles.dark]} />
                 </>
               }
-              name={t('A story for a dark window')}
+              name={t('Story for a dark window')}
               line={t('Found something in the news that fits an idea? Send the link, and open its window.')}
               open={() => nav.navigate('OfferStory', {})}
             />
-            <Way picture={<Image source={require('../../assets/museum/plaque.jpg')} contentFit="cover" style={styles.fill} />} name={t('An idea of your own')} line={t('Original ideas deserve a room of their own. We’re preparing it with care.')} />
+            <Way picture={<Image source={require('../../assets/museum/plaque.jpg')} contentFit="cover" style={styles.fill} />} name={t('Your own idea')} line={t('Original ideas deserve a room of their own. We’re preparing it with care.')} />
           </View>
           {brought.length > 0 && (
             <View>
@@ -179,7 +179,7 @@ export function BroughtScreen({ route }: StaticScreenProps<Routes['Brought']>) {
                 <Body delta={-0.5}>{idea.today}</Body>
                 <Go label={t('Read it online')} onPress={() => Linking.openURL(idea.link)} />
               </Fold>
-              <Fold title={t('The question')}>
+              <Fold title={t('Question')}>
                 <Body>{idea.question}</Body>
                 <Small>{t('Right: {answer}', { answer: idea.right })}</Small>
                 <Small>{t('Wrong: {answer}', { answer: idea.wrong1 })}</Small>

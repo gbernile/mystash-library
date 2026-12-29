@@ -44,7 +44,7 @@ const words = 'Short ideas from classic books, hung in a museum of paintings. Ch
 const about = [
   `<meta name="description" content="${words}">`,
   '<meta property="og:type" content="website">',
-  '<meta property="og:title" content="The Museum of Human Ideas">',
+  '<meta property="og:title" content="Museum of Human Ideas">',
   `<meta property="og:description" content="${words}">`,
   `<meta property="og:url" content="${webUrl}/">`,
   `<meta property="og:image" content="${webUrl}/share.jpg">`,
@@ -63,7 +63,7 @@ writeFileSync(
     .replace('href="/', 'href="./')
     .replace(
       /<title>.*<\/title>/,
-      () => `<title>The Museum of Human Ideas</title>${about}`,
+      () => `<title>Museum of Human Ideas</title>${about}`,
     ),
 );
 

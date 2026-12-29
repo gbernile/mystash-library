@@ -136,7 +136,7 @@ test('a question for an AI app carries the idea, its original words and the stor
   assert.ok(!/news|undefined|museum/.test(plain));
   assert.ok(messageFor('Why?', { card: { ...idea, id: 'walden-001' }, book, webUrl: 'https://example.com/museum/' }).includes('https://example.com/museum/#idea-walden-001'));
   const real = messageFor('Why?', { card: idea, book, story: { title: 'S1', source: 'BBC', url: 'https://example.com/1' } });
-  for (const part of ['recent news story', 'S1', 'BBC', 'https://example.com/1']) assert.ok(real.includes(part), part);
+  for (const part of ['Recent news story:', 'S1', 'BBC', 'https://example.com/1']) assert.ok(real.includes(part), part);
 
   // Looking for a story leaves the one in view out, and asks for a real one
   const search = messageFor(NEWS_OPENER, { card: idea, book, story: { title: 'S1', source: 'BBC', url: 'https://example.com/1' } });

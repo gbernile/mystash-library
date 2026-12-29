@@ -134,7 +134,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
               style={here && styles.passage}
               onLayout={here ? (event) => scroll.current?.scrollTo?.({ y: Math.max(0, event.nativeEvent.layout.y - top - 8), animated: false }) : undefined}
             >
-              {here && <Small style={{ color: colors.amber, marginBottom: 6 }}>{t('The words behind the idea')}</Small>}
+              {here && <Small style={{ color: colors.amber, marginBottom: 6 }}>{t('Words behind the idea')}</Small>}
               <BlockView block={block} />
               {!here &&
                 ideas.map((idea) => (

@@ -15,7 +15,7 @@ export function PluginChoice({ handed }: { handed: string }) {
   const { plugin } = settings;
   return (
     <View accessibilityRole="radiogroup" accessibilityLabel={t('What your AI can see')} style={styles.choice}>
-      {([[false, handed, t('Any AI app')], [true, t('The whole museum'), t('AI with our plugin')]] as const).map(([added, name, who]) => (
+      {([[false, handed, t('Any AI app')], [true, t('Whole museum'), t('AI with our plugin')]] as const).map(([added, name, who]) => (
         <Pressable
           key={name}
           accessibilityRole="radio"

@@ -187,7 +187,7 @@ export function ClassicScreen() {
           <Animated.View entering={FadeIn.duration(350)} style={{ gap: 20 }}>
             <Part n={3} title={t('Check the card')} />
             <Small>{t('An AI can invent a quotation. Open the link, and make sure the words are really there.')}</Small>
-            <Field label={t('The idea in one line')} placeholder={t('Such as: Ask before you help')} {...field('headline')} />
+            <Field label={t('Idea in one line')} placeholder={t('Such as: Ask before you help')} {...field('headline')} />
             <Field label={t('What it means')} hint={t('Two to four sentences, in plain words.')} multiline {...field('insight')} />
             <View style={styles.pair}>
               <View style={{ flex: 1.7 }}>
@@ -206,18 +206,18 @@ export function ClassicScreen() {
                 <Field label={t('Published')} {...field('year')} />
               </View>
             </View>
-            <Field label={t('The author’s exact words')} multiline style={{ fontFamily: fonts.italic }} {...field('quote')} />
+            <Field label={t('Author’s exact words')} multiline style={{ fontFamily: fonts.italic }} {...field('quote')} />
             <Field label={t('Where in the book')} placeholder={t('Such as: Book 4, chapter 3')} {...field('place')} />
-            <Field label={t('A link to that page')} placeholder="https://" autoCapitalize="none" autoCorrect={false} inputMode="url" {...field('link')} />
+            <Field label={t('Link to that page')} placeholder="https://" autoCapitalize="none" autoCorrect={false} inputMode="url" {...field('link')} />
             <Field label={t('Why it matters today')} multiline style={{ minHeight: 170 }} {...field('today')} />
             <Field label={t('Something to try')} multiline style={{ minHeight: 76 }} {...field('takeaway')} />
-            <Field label={t('A question about it')} {...field('question')} />
-            <Field label={t('The right answer')} {...field('right')} />
-            <Field label={t('A wrong answer')} {...field('wrong1')} />
+            <Field label={t('Question about it')} {...field('question')} />
+            <Field label={t('Right answer')} {...field('right')} />
+            <Field label={t('Wrong answer')} {...field('wrong1')} />
             <Field label={t('Another wrong answer')} {...field('wrong2')} />
             <View style={{ gap: 10 }}>
-              <Body>{t('The room it belongs in')}</Body>
-              <View accessibilityRole="radiogroup" accessibilityLabel={t('The room it belongs in')} style={styles.rooms}>
+              <Body>{t('Room it belongs in')}</Body>
+              <View accessibilityRole="radiogroup" accessibilityLabel={t('Room it belongs in')} style={styles.rooms}>
                 {ROOM_NAMES.map((room) => {
                   const chosen = idea.room === room;
                   return (
@@ -238,7 +238,7 @@ export function ClassicScreen() {
               </View>
             </View>
             <Part n={4} title={t('Your plaque')} />
-            <Field label={t('The name on it')} hint={t('Everyone will see it. A first name or a pen name is fine.')} autoComplete="name" {...field('name')} />
+            <Field label={t('Name on it')} hint={t('Everyone will see it. A first name or a pen name is fine.')} autoComplete="name" {...field('name')} />
             <View style={{ marginHorizontal: -24 }}>
               <Plaque name={idea.name.trim() || t('Your name here')} thanks={idea.author.trim() ? t('Who brought us {author}’s words', { author: idea.author.trim() }) : t('With the museum’s thanks')} width={width} />
             </View>
@@ -279,7 +279,7 @@ export function OfferStoryScreen({ route }: StaticScreenProps<Routes['OfferStory
   const id = route.params?.id;
   const { cards, loading } = useDeck(id ? bookIdOf(id) : '');
   const card = id ? cards.find((c) => c.id === id) : undefined;
-  if (!canContribute) return <OnlyWeb title={t('A story for a dark window')} />;
+  if (!canContribute) return <OnlyWeb title={t('Story for a dark window')} />;
   if (step === 'thanks') {
     return (
       <Thanks
@@ -302,7 +302,7 @@ export function OfferStoryScreen({ route }: StaticScreenProps<Routes['OfferStory
   });
   const state = card && ready ? windowFor(card).state : undefined;
   return (
-    <DimPage key="writing" title={t('A story for a dark window')}>
+    <DimPage key="writing" title={t('Story for a dark window')}>
       <View style={{ gap: 20 }}>
         <Body>{t('Some ideas have no story beside them yet. If you’ve read one that fits, send its link, and the window may open.')}</Body>
         {!id ? (
@@ -310,7 +310,7 @@ export function OfferStoryScreen({ route }: StaticScreenProps<Routes['OfferStory
         ) : state === 'dark' && card ? (
           <>
             <View style={styles.about}>
-              <Small>{t('The idea')}</Small>
+              <Small>{t('Idea')}</Small>
               <Text style={styles.headline}>{card.headline}</Text>
               <Small>
                 {card.author}, {card.book}
@@ -320,7 +320,7 @@ export function OfferStoryScreen({ route }: StaticScreenProps<Routes['OfferStory
               </Body>
               <Go quiet label={t('Choose another idea')} onPress={() => nav.setParams({ id: undefined } as never)} />
             </View>
-            <Field label={t('The story’s link')} hint={t('From a trusted news source, free to read, and no older than two months. No party politics, violence or tragedy: the window is a calm place.')} placeholder="https://" autoCapitalize="none" autoCorrect={false} inputMode="url" {...words('link')} />
+            <Field label={t('Link to the story')} hint={t('From a trusted news source, free to read, and no older than two months. No party politics, violence or tragedy: the window is a calm place.')} placeholder="https://" autoCapitalize="none" autoCorrect={false} inputMode="url" {...words('link')} />
             <Field label={t('How do they meet?')} hint={t('One or two sentences.')} multiline {...words('why')} />
             <Field label={t('Your name beside it')} hint={t('Everyone will see it. A first name or a pen name is fine.')} autoComplete="name" {...words('name')} />
             <Agree

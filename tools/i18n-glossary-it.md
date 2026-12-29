@@ -8,7 +8,7 @@ Style: "tu", warm and plain. Quotation marks « », and “ ” inside them. Apo
 
 | English | Italian |
 |---|---|
-| The Museum of Human Ideas | Museo delle Idee Umane (labels carry no article: G, 24 Dec) |
+| Museum of Human Ideas | Museo delle Idee Umane (labels carry no article: G, 24 Dec) |
 | Today's window on classic ideas | La finestra di oggi sulle idee classiche |
 | Today's Special | Speciale del giorno |
 | Topic Rooms | Sale tematiche |
@@ -54,7 +54,7 @@ Style: "tu", warm and plain. Quotation marks « », and “ ” inside them. Apo
 | Markets and money | Mercati e denaro |
 | Rich and poor | Ricchi e poveri |
 | Work and industry | Lavoro e industria |
-| The great histories | I grandi storici |
+| Great histories | Grandi storici |
 | Lives | Vite |
 | Habits and character | Abitudini e carattere |
 | How the mind works | Come funziona la mente |
@@ -101,7 +101,7 @@ These words are part of pictures, so the app can't translate them. Until there a
 | | Today's Special | Speciale del giorno (two lines: Speciale / del giorno) |
 | | Topic Rooms | Sale tematiche |
 | | Lecture Hall | Aula magna |
-| `app/assets/museum/desk.jpg`, on the wall | The Museum of / Human Ideas | Museo delle / Idee Umane |
+| `app/assets/museum/desk.jpg`, on the wall | Museum of / Human Ideas | Museo delle / Idee Umane |
 | `app/assets/museum/my-content.jpg` | MY CONTENT | I MIEI CONTENUTI |
 | | Analyze | Analizza |
 | | Contribute | Contribuisci |

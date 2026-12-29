@@ -72,7 +72,7 @@ const NAMES: Record<string, string> = {
   MyContent: phrase('My content'),
   Contribute: phrase('Contribute to the museum'),
   Classic: phrase('Bring a classic idea'),
-  OfferStory: phrase('A story for a dark window'),
+  OfferStory: phrase('Story for a dark window'),
   Collection: phrase('Private collection'),
   Bring: phrase('What you bring'),
   Take: phrase('What you take'),

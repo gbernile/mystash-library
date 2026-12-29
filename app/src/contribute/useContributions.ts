@@ -72,7 +72,7 @@ const actions = {
     const { codes } = now;
     const offer = { ...now.offer, card: card.id };
     const answer = await sendOffer(LETTER_BOX!, offer, codes.offer);
-    if (answer === 'arrived') keep({ offer: { ...NO_OFFER, name: offer.name }, codes: { ...now.codes, offer: newCodes() }, sent: remember({ ...codes.offer, headline: t('A story for “{idea}”', { idea: card.headline }), offer }) });
+    if (answer === 'arrived') keep({ offer: { ...NO_OFFER, name: offer.name }, codes: { ...now.codes, offer: newCodes() }, sent: remember({ ...codes.offer, headline: t('Story for “{idea}”', { idea: card.headline }), offer }) });
     return answer;
   },
   /** The museum lets go of it; the visitor's own copy stays. */

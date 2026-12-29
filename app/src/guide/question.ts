@@ -66,13 +66,13 @@ export function messageFor(question: string, { card, book, story: inView, webUrl
   return [
     question.trim(),
     t('I’m reading about an idea from {book}, by {author}.', { book: book.title, author: book.author }),
-    `${t('The idea:')} ${card.headline}\n${card.insight}\n${card.takeaway}`,
+    `${t('Idea:')} ${card.headline}\n${card.insight}\n${card.takeaway}`,
     wordsOf(card),
     link && `${t('This idea in the museum:')} ${link}`,
     plugin
       ? [t('Use the Museum of Human Ideas, which I’ve added to you as a plugin or connector.'), t('This idea’s ID there is {id}.', { id: card.id }), t(LINK_ALL)].join(' ')
       : link && t('If you mention the museum, use only that link. Don’t guess others.'),
-    story && `${t('A recent news story:')} “${story.title}” (${story.source})\n${story.url}`,
+    story && `${t('Recent news story:')} “${story.title}” (${story.source})\n${story.url}`,
     findStory && t(SEARCH_NEWS),
     [
       answerIn(plugin ? 200 : 120),

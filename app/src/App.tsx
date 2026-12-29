@@ -99,7 +99,7 @@ function Museum() {
       initialState={start}
       onReady={onStateChange}
       onStateChange={onStateChange}
-      documentTitle={{ formatter: () => t('The Museum of Human Ideas') }}
+      documentTitle={{ formatter: () => t('Museum of Human Ideas') }}
     >
       <StatusBar style="light" />
       <Stack.Navigator screenOptions={{ headerShown: false, animation: 'fade', contentStyle: { backgroundColor: colors.night } }}>
