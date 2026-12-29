@@ -2,7 +2,7 @@ import de from './de.ts';
 import es from './es.ts';
 import fr from './fr.ts';
 import it from './it.ts';
-import type { Language } from './languages.ts';
+import { spaced, type Language } from './languages.ts';
 import ru from './ru.ts';
 
 export { LANGUAGES, NATIVE, type Language } from './languages.ts';
@@ -12,7 +12,10 @@ export type Forms = { one?: string; few?: string; many?: string; other: string }
 /** The museum's words in one language. The key is the English sentence. What is missing shows in English. */
 export type Dictionary = Record<string, string | Forms>;
 
-const DICTIONARIES: Record<Language, Dictionary> = { en: {}, it, es, ru, fr, de };
+const inFrench: Dictionary = Object.fromEntries(
+  Object.entries(fr).map(([key, words]) => [key, typeof words === 'string' ? spaced(words) : (Object.fromEntries(Object.entries(words).map(([form, text]) => [form, spaced(text)])) as Forms)]),
+);
+const DICTIONARIES: Record<Language, Dictionary> = { en: {}, it, es, ru, fr: inFrench, de };
 
 /**
  * The language on show. It is chosen in content/LibraryProvider.tsx, which draws the whole museum again when it changes,

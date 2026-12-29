@@ -1,5 +1,5 @@
 import { LIBRARY_BASE } from '../config';
-import type { Language } from '../i18n/languages';
+import { spaced, type Language } from '../i18n/languages';
 import bundledArt from './bundled/art.json';
 import bundledCatalog from './bundled/catalog.json';
 import bundledContributions from './bundled/contributions.json';
@@ -143,9 +143,9 @@ async function findTranslation(book: Book, language: Language): Promise<Translat
 /** What the museum has in another language: the names of the translated books, and the words of the lecture hall (talks/<language>.json, if there is one). */
 export type Overlay = { language: Language; names: Names; hall: unknown };
 
-const parsed = (text: string | null): unknown => {
+const parsed = (text: string | null, language?: Language): unknown => {
   try {
-    return text ? JSON.parse(text) : null;
+    return text ? JSON.parse(language === 'fr' ? spaced(text) : text) : null;
   } catch {
     return null;
   }
@@ -154,8 +154,8 @@ const parsed = (text: string | null): unknown => {
 /** What this device already knows of a language, or null. */
 export async function savedOverlay(language: Language): Promise<Overlay | null> {
   const [index, hall] = await Promise.all([readCached(`decks/${language}/index.json`), readCached(`talks/${language}.json`)]);
-  const names = namesIn(parsed(index) ?? builtInNames(language));
-  return names.size ? { language, names, hall: parsed(hall) } : null;
+  const names = namesIn(parsed(index, language) ?? builtInNames(language));
+  return names.size ? { language, names, hall: parsed(hall, language) } : null;
 }
 
 export async function latestOverlay(language: Language): Promise<Overlay> {
@@ -163,10 +163,10 @@ export async function latestOverlay(language: Language): Promise<Overlay> {
     download(`${LIBRARY_BASE}/decks/${language}/index.json`, FRESH),
     download(`${LIBRARY_BASE}/talks/${language}.json`, FRESH).catch(() => null),
   ]);
-  const names = namesIn(parsed(index));
+  const names = namesIn(parsed(index, language));
   if (names.size) writeCached(`decks/${language}/index.json`, index);
   if (hall && parsed(hall)) writeCached(`talks/${language}.json`, hall);
-  return { language, names, hall: parsed(hall) };
+  return { language, names, hall: parsed(hall, language) };
 }
 
 async function findDeck(book: Book): Promise<{ cards: Card[]; complete: boolean }> {
