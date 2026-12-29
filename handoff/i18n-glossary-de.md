@@ -305,3 +305,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | political-economy-jevons | Politische Ökonomie | William Stanley Jevons | settled |
 | economy-machinery-manufactures | Über Maschinen- und Fabrikenwesen | Charles Babbage | settled |
 | advancement-of-learning | Der Fortschritt der Wissenschaft | Francis Bacon | settled |
+
+| native-life-south-africa | Native Life in South Africa | Sol T. Plaatje | settled |
