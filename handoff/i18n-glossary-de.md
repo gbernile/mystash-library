@@ -202,7 +202,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | preliminary-dissertation-mechanisms-heavens | Einleitende Abhandlung über die Himmelsmechanik | Mary Somerville | settled |
 | geographical-distribution-animals | Die geographische Verbreitung der Tiere | Alfred Russel Wallace | settled |
 | the-crowd | Psychologie der Massen | Gustave Le Bon | settled |
-| evolution-and-ethics | Evolution und Ethik | Thomas Henry Huxley | check |
+| evolution-and-ethics | Evolution und Ethik | Thomas Henry Huxley | settled |
 | history-civilization-england | Geschichte der Civilisation in England | Henry Thomas Buckle | settled |
 | decline-and-fall-roman-empire | Verfall und Untergang des Römischen Reiches | Edward Gibbon | settled |
 | diary-pepys | Tagebuch | Samuel Pepys | settled |
