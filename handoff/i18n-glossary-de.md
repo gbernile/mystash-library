@@ -309,3 +309,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | native-life-south-africa | Native Life in South Africa | Sol T. Plaatje | settled |
 
 | conjure-woman | Die Zauberfrau | Charles W. Chesnutt | settled |
+
+| folk-stories-southern-nigeria | Volksmärchen aus Südnigeria, Westafrika | Elphinstone Dayrell | settled |
