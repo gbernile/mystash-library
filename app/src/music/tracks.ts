@@ -12,7 +12,7 @@ export const ROOM_MUSIC: Record<string, Track> = {
   Science: { id: 'science', source: require('../../assets/music/science.mp3') },
   Literature: { id: 'literature', source: require('../../assets/music/literature.mp3') },
   History: { id: 'history', source: require('../../assets/music/history.mp3') },
-  // Economics: Dvořák, American Quartet, Finale. Its file follows; until then the room plays the reception's piece.
+  Economics: { id: 'economics', source: require('../../assets/music/economics.mp3') },
   Psychology: { id: 'psychology', source: require('../../assets/music/psychology.mp3') },
   Strategy: { id: 'strategy', source: require('../../assets/music/strategy.mp3') },
 };
