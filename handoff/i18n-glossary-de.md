@@ -323,3 +323,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | preliminary-discourse-natural-philosophy | Einleitende Abhandlung über das Studium der Naturphilosophie | John F. W. Herschel | settled |
 
 | evolution-modern-medicine | Die Entwicklung der modernen Medizin | William Osler | settled |
+
+| record-buddhistic-kingdoms | Bericht über buddhistische Königreiche | Faxian | settled |
