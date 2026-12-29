@@ -339,3 +339,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | art-conversation | Die Grundsätze der Gesprächskunst | John Pentland Mahaffy | settled |
 
 | freedom-life | Die Freiheit des Lebens | Annie Payson Call | settled |
+
+| mental-efficiency | Geistige Leistungsfähigkeit und andere Ratschläge für Männer und Frauen | Arnold Bennett | settled |
