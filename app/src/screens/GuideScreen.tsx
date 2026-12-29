@@ -21,7 +21,7 @@ export function GuideScreen() {
   const [copied, setCopied] = useState<string | null>(null);
   // Grave ideas are kept away from the news, here as at the window
   const timely = ideas?.filter(({ card }) => card.echoEnabled === true);
-  const missing = (what?: unknown[]) => (plugin || what?.length ? null : what ? t('Today’s ideas aren’t available for this. Try “The whole museum”, or come back online.') : t('Fetching today’s ideas…'));
+  const missing = (what?: unknown[]) => (plugin || what?.length ? null : what ? t('Today’s ideas aren’t available for this. Try “Whole museum”, or come back online.') : t('Fetching today’s ideas…'));
 
   return (
     <DimPage title={t('AI guide')}>
@@ -46,7 +46,7 @@ export function GuideScreen() {
               <HandOver openers={[deskNewsOpener(plugin)]} filled messageFor={(question) => deskMessageFor(question, { ideas: timely, webUrl, plugin, news: true })} />
             )}
           </Fold>
-          <Fold title={t('Give your AI the whole museum')} line={t('A free plugin, added once')}>
+          <Fold title={t('Give your AI the whole museum')} line={t('Free plugin, added once')}>
             <Small>{t('Then your AI can search every room, plan a visit and link you to each idea. In your AI’s settings for connectors or plugins, add this address:')}</Small>
             <Body selectable delta={-1.5} style={{ color: colors.amber }}>
               {PLUGIN_ADDRESS}
@@ -59,7 +59,7 @@ export function GuideScreen() {
               <Go quiet label={t('Step by step')} onPress={() => Linking.openURL(PLUGIN_PAGE)} />
             </View>
             {copied && <Small style={{ color: colors.amber }}>{copied}</Small>}
-            {plugin ? <Small>{t('You chose “The whole museum” above, so your questions use the plugin.')}</Small> : <Go quiet label={t('I’ve added it')} onPress={() => toggleSetting('plugin')} />}
+            {plugin ? <Small>{t('You chose “Whole museum” above, so your questions use the plugin.')}</Small> : <Go quiet label={t('I’ve added it')} onPress={() => toggleSetting('plugin')} />}
           </Fold>
         </View>
         <Small>{t('The answers come from that app, not from the museum. AI can be wrong.')}</Small>

@@ -8,7 +8,7 @@ Style: neutral Latin American Spanish as read in the United States. "Tú" for th
 
 | English | Spanish |
 |---|---|
-| The Museum of Human Ideas | Museo de las Ideas Humanas (labels carry no article) |
+| Museum of Human Ideas | Museo de las Ideas Humanas (labels carry no article) |
 | Today's window on classic ideas | La ventana de hoy a las ideas clásicas |
 | Today's Special | Especial del día |
 | Topic Rooms | Salas temáticas |
@@ -54,7 +54,7 @@ Style: neutral Latin American Spanish as read in the United States. "Tú" for th
 | Markets and money | Mercados y dinero |
 | Rich and poor | Ricos y pobres |
 | Work and industry | Trabajo e industria |
-| The great histories | Grandes historiadores |
+| Great histories | Grandes historiadores |
 | Lives | Vidas |
 | Habits and character | Hábitos y carácter |
 | How the mind works | Cómo funciona la mente |
@@ -104,7 +104,7 @@ These words are part of pictures, so the app can't translate them. Until there a
 | | Today's Special | Especial del día (two lines: Especial / del día) |
 | | Topic Rooms | Salas temáticas |
 | | Lecture Hall | Auditorio |
-| `app/assets/museum/desk.jpg`, on the wall | The Museum of / Human Ideas | Museo de las / Ideas Humanas |
+| `app/assets/museum/desk.jpg`, on the wall | Museum of / Human Ideas | Museo de las / Ideas Humanas |
 | `app/assets/museum/my-content.jpg` | MY CONTENT | MIS CONTENIDOS |
 | | Analyze | Analiza |
 | | Contribute | Contribuye |

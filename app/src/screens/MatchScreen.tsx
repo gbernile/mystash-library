@@ -148,7 +148,7 @@ export function MatchScreen() {
                 {close.map((match) => (
                   <MatchRow key={match.card.id} match={match} />
                 ))}
-                {further.length > 0 && <Title style={styles.sub}>{close.length ? t('Further away') : t('The closest the museum has')}</Title>}
+                {further.length > 0 && <Title style={styles.sub}>{close.length ? t('Further away') : t('Closest the museum has')}</Title>}
                 {further.map((match) => (
                   <MatchRow key={match.card.id} match={match} />
                 ))}
@@ -163,7 +163,7 @@ export function MatchScreen() {
           <Small>{t('Matching a text works in the web version for now: museum.continuami.com')}</Small>
         )}
         <View style={{ marginTop: 8 }}>
-          <Fold title={t('A video or a recording')} line={t('Your own AI app listens for you')}>
+          <Fold title={t('Video or recording')} line={t('Your own AI app listens for you')}>
             <Recording url={it.kind === 'recording' ? it.url : undefined} plugin={settings.plugin} webUrl={catalog.webUrl} />
           </Fold>
         </View>
