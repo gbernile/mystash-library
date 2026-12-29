@@ -378,3 +378,6 @@
 | canadian-dominion | 020 | “twelve thousand Métis of the Red River Valley” (insight) | May conflate total Red River settlement population with the Métis population; not independently verified. French retained. |
 | long-white-cloud | Title | “The Long White Cloud (Ao Tea Roa)” | Published French edition title not confirmed; literal “Le Long Nuage blanc (Ao Tea Roa)” used. |
 | long-white-cloud | 016 | “station-bread” (sourceQuote) | Historical pastoral term interpreted as “pain de ferme d’élevage”; not independently verified. |
+| story-ireland | Title | “The Story of Ireland” | Published French edition title not confirmed; literal “Histoire de l’Irlande” used. |
+| story-ireland | 019 | “Under the same laws in England” (insight) | Internal tension: deepDive qualifies the laws as similar rather than identical. French retained. |
+| story-ireland | 005 | Bede’s testimony juxtaposed with Charlemagne’s domains (sourceQuote) | Historical quotation’s chronology ambiguous; modern deepDive dates Bede appropriately. Original preserved. |
