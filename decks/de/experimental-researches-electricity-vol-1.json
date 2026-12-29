@@ -1,0 +1,459 @@
+{
+  "language": "de",
+  "book": "experimental-researches-electricity-vol-1",
+  "title": "Experimental-Untersuchungen über Elektrizität, Band I",
+  "author": "Michael Faraday",
+  "reviewed": false,
+  "cards": {
+    "experimental-researches-electricity-vol-1-001": {
+      "headline": "Induktion reagiert auf Veränderungen",
+      "insight": "Ein Strom in einem Draht kann einen zweiten Strom in einem danebenliegenden Draht erzeugen, allerdings nur für einen Augenblick. Faraday stellte fest, dass der zweite Strom entsteht, wenn der erste einsetzt oder aufhört, und verschwindet, solange der erste gleichmäßig fließt. Entscheidend für die Wirkung ist eine Veränderung: Ein starker, aber unveränderlicher Strom bewirkt nichts.",
+      "takeaway": "Bleib in der Küche, bis der Kühlschrank aufhört zu brummen, und achte darauf, wie dir die Veränderung stärker auffällt als das Brummen selbst.",
+      "sourceQuote": "Das Ergebnis ist die Erzeugung anderer Ströme (die aber nur von augenblicklicher Dauer sind), welche parallel zum induzierenden Strom verlaufen oder sich einer parallelen Richtung nähern.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 26 (1839; Project Gutenberg #14986)",
+      "deepDive": "Dies stammt aus der ersten Reihe von Faradays Untersuchungen, die 1831 erstmals vor der Royal Society vorgetragen wurde. Er hatte zwei lange Drähte nebeneinander aufgewickelt und den einen an eine Batterie angeschlossen, den anderen an ein Galvanometer, ein Gerät mit einer Nadel, die einen Strom anzeigt. Die Nadel schlug aus, wenn die Batterie angeschlossen wurde, kehrte in ihre Ruhelage zurück und schlug beim Trennen der Batterie in die andere Richtung aus.\n\nFaraday und andere hatten jahrelang nach einer solchen Wirkung gesucht, und sie war leicht zu übersehen gewesen. Sie erwarteten etwas Dauerhaftes, und ein kurzes Zucken einer Nadel sieht nicht nach einer Entdeckung aus.\n\nHeute sagen wir, dass ein veränderliches Magnetfeld den Strom antreibt, und nennen den Effekt elektromagnetische Induktion. Auf ihr beruhen die Generatoren in Kraftwerken, in denen Magnete und Spulen in Bewegung gehalten werden, damit die Veränderung nie aufhört. Faraday schrieb fast keine Gleichungen. James Clerk Maxwell brachte seine Gedanken später in mathematische Form.",
+      "bridgePrompt": "Was bemerke ich nur in dem Augenblick, in dem es sich verändert?",
+      "question": "Wann entsteht der zweite Strom in Faradays Versuch?",
+      "options": [
+        "Die ganze Zeit, solange der erste Strom fließt",
+        "Kurz, wenn der erste Strom einsetzt oder aufhört",
+        "Nach einiger Zeit, wenn der erste Strom stark geworden ist"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-002": {
+      "headline": "Magnete und Ströme wirken gleich",
+      "insight": "Zwei Dinge, die gleich wirken, könnten durchaus ein und dasselbe sein. Faraday beobachtete, wie gewöhnliche Magnete und elektrische Ströme fast identische Wirkungen hervorriefen. Das sah er als starken Beleg dafür an, dass Magnetismus auf Elektrizität beruht. Der Einfachheit halber behielt er die beiden Bezeichnungen bei, vermutete aber eine gemeinsame Ursache.",
+      "takeaway": "Probiere mit geschlossenen Augen zwei Marken desselben Lebensmittels und prüfe, ob sie sich in mehr als nur dem Namen unterscheiden.",
+      "sourceQuote": "Die Ähnlichkeit der Wirkung, die fast bis zur Identität reicht, von gewöhnlichen Magneten einerseits und Elektromagneten oder voltaelektrischen Strömen andererseits steht in auffallender Übereinstimmung mit der Theorie des Herrn Ampère, bestätigt sie und liefert gewichtige Gründe für die Annahme, dass die Wirkung in beiden Fällen dieselbe ist; da jedoch eine sprachliche Unterscheidung noch notwendig ist, schlage ich vor, die so von gewöhnlichen Magneten ausgeübte Wirkung magneto-elektrische oder magnetelektrische Induktion zu nennen (26).",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 58 (1839; Project Gutenberg #14986)",
+      "deepDive": "Faraday hatte gerade gezeigt, dass ein gewöhnlicher Magnet, den man in der Nähe einer Spule bewegt, einen Strom hervorruft, ganz ähnlich wie beim Ein- und Ausschalten einer Batterie. Eine Batterie war nicht nötig. Er vergleicht die Ergebnisse und bezeichnet die Ähnlichkeit als nahezu vollständige Gleichheit.\n\nDie von ihm erwähnte Theorie stammt vom französischen Wissenschaftler André-Marie Ampère, der vermutete, ein Magnet sei voller winziger, im Kreis fließender elektrischer Ströme. Faraday war bei Theorien grundsätzlich vorsichtig und sagt nur, dass seine Ergebnisse mit dieser übereinstimmen und gewichtige Gründe dafür liefern.\n\nAmpère kam der Sache nahe. Der Magnetismus eines Eisenstabs beruht tatsächlich auf den Elektronen in seinen Atomen, teils auf ihrer Bewegung und teils auf einer ihnen eigenen Eigenschaft namens Spin, die in den 1830er-Jahren niemand hätte erahnen können. Das Bild der kleinen Stromschleifen erklärt also nicht alles. Aber die zentrale Idee, dass Magnete und Ströme zusammengehören, hat sich vollständig bewährt.",
+      "bridgePrompt": "Welche zwei Dinge in meinem Leben haben verschiedene Namen, funktionieren aber auf dieselbe Weise?",
+      "question": "Was legte die Ähnlichkeit von Magneten und Strömen für Faraday nahe?",
+      "options": [
+        "Dass in beiden Fällen dieselbe Art von Wirkung vorliegt",
+        "Dass jedes eine Kraft besitzt, die dem anderen fehlt",
+        "Dass Magnete in der Nähe eines Stroms ihre Kraft verlieren müssen"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-003": {
+      "headline": "Bewegung kann ein Störsignal erzeugen",
+      "insight": "Deine eigenen Bewegungen können in deine Ergebnisse einfließen. Faraday stellte fest, dass Metall, das sich in der Nähe eines Magneten bewegt, von sich aus einen kleinen Strom erzeugt. Und selbst die Erde ist ein Magnet. Wer also Metalle und Magnete untersucht, muss sich vor Signalen schützen, die von der Bewegung und nicht von der untersuchten Sache stammen.",
+      "takeaway": "Schalte den Ventilator aus und schließe das Fenster, bevor du entscheidest, woher ein seltsames Geräusch bei dir zu Hause kommt.",
+      "sourceQuote": "Die Leichtigkeit, mit der elektrische Ströme in Metallen erzeugt werden, wenn diese sich unter dem Einfluss von Magneten bewegen, legt nahe, dass man künftig bei Versuchen mit Metallen und Magneten stets Vorsichtsmaßnahmen gegen derartige Wirkungen treffen sollte.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 180 (1839; Project Gutenberg #14986)",
+      "deepDive": "Die Warnung steht am Ende einer Reihe von Versuchen mit dem Erdmagnetismus. Faraday hatte Spulen gedreht und Metallplatten rotieren lassen, ohne einen Magneten in der Nähe zu haben, und dennoch Ströme gefunden. Der Planet selbst genügte.\n\nEr zieht eine überraschende Schlussfolgerung. Kaum ein Metallstück lässt sich bewegen, während es ein anderes berührt, ohne dass dabei ein Strom entsteht. Er vermutet sogar, dass Dampfmaschinen und andere Maschinen voller merkwürdiger kleiner Ströme sind, die niemand bemerkt oder verstanden hatte.\n\nDie meisten dieser Wirkungen sind äußerst gering, und ein bewegter Löffel bewirkt nichts, was jemand spüren würde. Bei empfindlichen Messungen sind sie jedoch von großer Bedeutung. Ingenieure schirmen noch heute ihre Kabel ab und befestigen sie, weil ein Draht, der in einem Magnetfeld wackelt, dem Signal Störungen hinzufügt. Faradays Rat war neu, weil die Ursache neu war. Vor seiner Entdeckung hätte niemand Bewegung als etwas betrachtet, das einen elektrischen Messwert verfälschen könnte.",
+      "bridgePrompt": "Wie verändern meine eigenen Handlungen das, was ich beobachten will?",
+      "question": "Wovor warnt Faraday diejenigen, die Versuche durchführen?",
+      "options": [
+        "Vor Magneten, die bei jeder Bewegung des Metalls schwächer werden",
+        "Vor Metallen, die durch Bewegung zu Magneten werden",
+        "Vor Strömen, die allein durch die Bewegung des Metalls entstehen"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-004": {
+      "headline": "Faraday gibt eine Erklärung auf",
+      "insight": "Faraday hatte geglaubt, dass ein Draht in der Nähe eines gleichmäßigen Stroms in irgendeinem besonderen Zustand sein müsse. Nun berichtet er, dass seine Gründe dafür weggefallen sind. Er kann sich noch immer schwer vorstellen, dass der Draht nichts von dem Strom spürt, aber er kann dafür keine Tatsachen vorweisen. Also gibt er die Behauptung auf und behält nur die Vermutung.",
+      "takeaway": "Erzähle einem Freund von einer Meinung, die du aufgegeben hast, und davon, was dich dazu bewogen hat.",
+      "sourceQuote": "Somit sind die Gründe, die mich veranlassen, einen besonderen Zustand des Drahts anzunehmen (60.), weggefallen; und obwohl es mir noch immer unwahrscheinlich scheint, dass ein ruhender Draht in der Nähe eines anderen, der einen starken elektrischen Strom führt, diesem gegenüber gänzlich unempfindlich ist, sind mir doch keine eindeutigen Tatsachen bekannt, die zu der Schlussfolgerung berechtigen, er befinde sich in einem besonderen Zustand.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 242 (1839; Project Gutenberg #14986)",
+      "deepDive": "In seiner ersten Reihe hatte Faraday diesem angenommenen Zustand einen Namen gegeben, den elektrotonischen Zustand. Mit ihm schien sich erklären zu lassen, warum kurzzeitig ein Strom entsteht, wenn ein Strom in der Nähe einsetzt, und erneut, wenn er aufhört: Der Draht ging in den Zustand über und verließ ihn wieder. Einige Monate später hatte Faraday eine einfachere Erklärung gefunden. Der Strom entsteht, wenn ein Draht die magnetischen Kraftlinien schneidet.\n\nDamit waren die alten Gründe nicht mehr nötig. Er sagt es in veröffentlichter Form, neben eben der Arbeit, die ihn bekannt gemacht hatte, und trennt, was er vermutet, von dem, was er beweisen kann.\n\nDie Geschichte nimmt eine unerwartete Wendung. Faraday gab die Idee nie ganz auf und kehrte in späteren Jahren zu ihr zurück. Nach ihm fand Maxwell für etwas Ähnliches einen Platz in seiner mathematischen Feldtheorie. Auch eine Vermutung ohne Belege kann sich als wertvoll erweisen. Faradays Regel besagte lediglich, dass sie nicht als Forschungsergebnis ausgegeben werden dürfe.",
+      "bridgePrompt": "Woran glaube ich noch immer, obwohl meine Gründe dafür weggefallen sind?",
+      "question": "Was sagt Faraday über den besonderen Zustand des Drahts?",
+      "options": [
+        "Er hat jetzt Tatsachen gefunden, die seine Existenz beweisen",
+        "Er hat keine Tatsachen mehr, die seine Existenz beweisen",
+        "Er hat jetzt Tatsachen gefunden, die seine Existenz ausschließen"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-005": {
+      "headline": "Zwei Gruppen, nicht zwei Elektrizitäten",
+      "insight": "Dinge zu ordnen ist nützlich, auch wenn die Einteilung nichts Grundlegendes aussagt. Faraday teilt elektrische Wirkungen in zwei Gruppen ein, die der ruhenden und die der bewegten Elektrizität, und fügt sofort hinzu, er tue dies nur der Einfachheit halber. Er möchte sie vergleichen, ohne zu behaupten, dass die Natur selbst dieselbe Grenze zieht.",
+      "takeaway": "Ordne dein Gewürzregal oder Bücherregal für eine Woche anders, einfach um herauszufinden, ob das praktischer ist.",
+      "sourceQuote": "Die verschiedenen Erscheinungen, welche die Elektrizität zeigt, können zum Zwecke des Vergleichs in zwei Gruppen geordnet werden, nämlich jenen, die mit der Spannungselektrizität zusammenhängen, und jenen, die der Elektrizität in Bewegung angehören. Diese Unterscheidung wird vorläufig nicht als philosophisch, sondern bloß als zweckmäßig angesehen.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 267 (1839; Project Gutenberg #14986)",
+      "deepDive": "Der Absatz eröffnet einen langen Vergleich in der dritten Reihe. Damals sprach man von mehreren Arten von Elektrizität: durch Reibung, durch Batterien, durch Magnete, durch Wärme und durch Tiere wie den Zitteraal. Faraday wollte wissen, ob sie wirklich verschieden waren.\n\nAlso stellte er eine Liste auf, anhand derer er jede Art überprüfen konnte. Ruhende Elektrizität zieht an und stößt ab. Bewegte Elektrizität kann Dinge erhitzen, auf Magnete einwirken, chemische Stoffe zersetzen, auf lebende Körper wirken und Funken erzeugen. Wenn jede Art alles leisten kann, was auf der Liste steht, entfällt das Argument für verschiedene Arten.\n\nFaradays Begriff der Spannung (tension) kommt dem nahe, was wir heute darunter verstehen, ist aber nicht ganz dasselbe. Heute entsprechen die beiden Überschriften zwei Kapiteln eines jeden Physikbuchs: statische Elektrizität und elektrischer Strom. Schüler lernen, dass es bei beiden um dieselbe elektrische Ladung geht. Die Sorgfalt, die er hier walten lässt, wird leicht übersehen. Eine praktische Bezeichnung verfestigt sich oft zu der Überzeugung, die darunter gefassten Dinge müssten von Natur aus verschieden sein.",
+      "bridgePrompt": "Welche meiner Kategorien sind einfach nur praktisch, und welche behandle ich als wirklich gegeben?",
+      "question": "Warum teilt Faraday elektrische Wirkungen in zwei Gruppen ein?",
+      "options": [
+        "Weil er glaubt, dass ihnen zwei getrennte Ursachen zugrunde liegen",
+        "Weil eine der beiden Gruppen bereits vollständig erklärt war",
+        "Weil sich die Wirkungen so leichter vergleichen lassen"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-006": {
+      "headline": "Was macht einen elektrischen Strom aus?",
+      "insight": "Sag, was du mit einem Wort meinst, bevor du darüber streitest. Faraday nennt alles einen Strom, was sich fortbewegt, ob es sich nun als Flüssigkeit, als zwei Flüssigkeiten, als Schwingung oder als etwas anderes erweist. Eine bloße Umordnung an Ort und Stelle zählt nicht. So kann er den Fluss untersuchen, bevor er weiß, was da fließt.",
+      "takeaway": "Einige dich mit den Menschen, mit denen du zusammenlebst, darüber, was als sauber gilt, bevor ihr die Hausarbeit aufteilt.",
+      "sourceQuote": "Unter Strom verstehe ich alles, was fortschreitet, sei es eine elektrische Flüssigkeit, seien es zwei in entgegengesetzten Richtungen sich bewegende Flüssigkeiten, bloße Schwingungen oder, noch allgemeiner gesprochen, fortschreitende Kräfte. Unter Anordnung verstehe ich eine örtliche, nicht fortschreitende Verteilung von Teilchen, Flüssigkeiten oder Kräften.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 283 (1839; Project Gutenberg #14986)",
+      "deepDive": "Faraday gibt diese Definition bei der Erörterung der Elektrizität aus einer Batterie. Die Gelehrten seiner Zeit waren sich nicht einig darüber, was Elektrizität sei. Einige sprachen von einer Flüssigkeit, andere von zwei in entgegengesetzte Richtungen strömenden Flüssigkeiten und wieder andere von Schwingungen. Faraday zählt all diese Möglichkeiten auf und legt sich nicht fest.\n\nEines legt er allerdings fest: Etwas bewegt sich von einem Ort zum anderen. Die Wirkungen im Draht und in der Flüssigkeit einer Batterie sehen für ihn nach einer Fortbewegung aus und nicht nach Teilchen, die sich drehen und an ihrem Platz bleiben.\n\nWir wissen heute, dass ein elektrischer Strom bewegte Ladung ist. In einem Metalldraht sind es Elektronen, die sich bewegen; sie wurden 1897 entdeckt. In einer salzhaltigen Flüssigkeit sind es geladene Atome, die sich zum Teil tatsächlich in entgegengesetzten Richtungen bewegen. Mehrere der alten Vermutungen waren also teilweise richtig. Weil seine Definition offen war, mussten Faradays Ergebnisse nicht verworfen werden, als sich schließlich die Antwort fand.",
+      "bridgePrompt": "Meinen meine Freunde und ich dasselbe, wenn wir dasselbe Wort benutzen?",
+      "question": "Was gilt nach Faradays Definition als Strom?",
+      "options": [
+        "Eine Fortbewegung, ganz gleich, was sich bewegt",
+        "Eine Flüssigkeit, die nachweislich im Draht fließt",
+        "Eine Umordnung von Teilchen ohne Fortbewegung"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-007": {
+      "headline": "Viele Quellen, eine Elektrizität",
+      "insight": "Elektrizität bleibt Elektrizität, woher sie auch kommt. Das Reiben von Glas, eine Batterie, ein Magnet und ein elektrischer Fisch scheinen ganz Verschiedenes hervorzubringen. Doch Faraday stellt fest, dass jede Form dasselbe vermag wie die anderen. Sie unterscheiden sich in Menge und Stärke, und er folgert, dass sie ihrem Wesen nach alle eins sind.",
+      "takeaway": "Bereite Tee mit Wasser aus dem Wasserkocher und aus einem Topf zu und prüfe, ob du schmeckst, worin es gekocht wurde.",
+      "sourceQuote": "Die allgemeine Schlussfolgerung, die meines Erachtens aus dieser Sammlung von Tatsachen gezogen werden muss, ist, dass die Elektrizität, welcher Quelle sie auch entstammen mag, ihrem Wesen nach dieselbe ist.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 360 (1839; Project Gutenberg #14986)",
+      "deepDive": "Dies ist das Ergebnis des langen Vergleichs, der die dritte Reihe aus dem Jahr 1833 ausfüllt. Faraday ging fünf Arten von Elektrizität durch und fragte bei jeder, ob sie anziehen, Wärme erzeugen, magnetisieren, chemische Stoffe zersetzen, einen Schlag versetzen und einen Funken erzeugen könne. Er trug die Antworten in eine Tabelle ein, und fast jedes Feld wurde gefüllt. Es blieben einige Lücken, und er erwartete, dass sich diese schließen würden.\n\nEr erklärt die scheinbaren Unterschiede durch Menge und Intensität. Ein Funke von geriebenem Glas ist sehr stark, enthält aber sehr wenig Elektrizität. Eine Batterie liefert viel mehr, aber bei viel geringerer Stärke. Menge und Intensität lassen sich beliebig verändern, können also keine getrennten Arten kennzeichnen.\n\nDie Schlussfolgerung gehört heute zu den Grundlagen der Physik. Sie besagt nicht, dass die Quellen für jede Aufgabe gleich gut geeignet sind, und eine Batterie und ein Kraftwerk sind offensichtlich verschiedene Geräte. Was durch den Draht fließt, ist dasselbe. Die Erkenntnis verband mehrere Forschungsgebiete, die man bis dahin als einander fremd betrachtet hatte.",
+      "bridgePrompt": "Was habe ich bisher als verschiedene Dinge behandelt, obwohl es in Wirklichkeit eins ist?",
+      "question": "Was folgert Faraday über Elektrizität aus verschiedenen Quellen?",
+      "options": [
+        "Sie ist ihrem Wesen nach unabhängig von der Quelle dieselbe",
+        "Sie hat bei allen Quellen dieselbe Stärke und Menge",
+        "Sie bildet bei jeder der fünf Quellen eine eigene Art"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-008": {
+      "headline": "Ein kurzer Impuls kann Ladung messen",
+      "insight": "Dieselbe Menge kann auf einmal oder nach und nach ankommen. Faraday schickte gleiche elektrische Ladungen durch ein Messgerät, manchmal auf einmal und manchmal über mehrere Sekunden. Die Nadel schlug jedes Mal gleich weit aus. Sie erfasste die Gesamtmenge, die hindurchfloss, unabhängig von der Geschwindigkeit.",
+      "takeaway": "Fülle einen Krug einmal bei ganz aufgedrehtem Wasserhahn und einmal mit einem dünnen Strahl und sieh, dass das Wasser beide Male dieselbe Markierung erreicht.",
+      "sourceQuote": "Der Strom muss daher in diesen verschiedenen Fällen außerordentlich in seiner Stärke verschieden gewesen sein, und dennoch war die Ablenkung der Nadel in allen Fällen ohne merklichen Unterschied dieselbe.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 365 (1839; Project Gutenberg #14986)",
+      "deepDive": "In diesem Teil der dritten Reihe sucht Faraday nach einer Möglichkeit, Elektrizität aus einer Reibungsmaschine zu messen. Er zählte die Umdrehungen der Maschine, damit jede Ladung gleich war, und ließ sie dann durch eine dicke nasse Schnur, eine dünne Schnur oder einen einzigen nassen Faden hindurch. Die dicke Schnur ließ sie sofort hindurch. Beim Faden dauerte es zwei oder drei Sekunden.\n\nDie Stärke des Stroms muss in diesen Fällen sehr unterschiedlich gewesen sein. Die Nadel reagierte kaum auf den Unterschied. Daraus leitete er seine Regel ab, dass der Ausschlag der Nadel die gesamte Elektrizitätsmenge misst, sofern diese im Verhältnis zur Ausschlagsdauer schnell hindurchfließt.\n\nDiese Bedingung ist wichtig. Bei einem gleichmäßigen Strom verhält sich die Nadel anders und zeigt an, wie stark der Strom ist. Die Regel lieferte Faraday einen gemeinsamen Maßstab, den er sofort nutzte, um die Elektrizität einer Maschine mit der aus einer Batterie zu vergleichen. Ladung und Strom sind heute in jedem Physikbuch als getrennte Größen definiert.",
+      "bridgePrompt": "Wann zählt für mich die Gesamtmenge mehr als die Geschwindigkeit?",
+      "question": "Was blieb fast gleich, wenn die Ladung unterschiedlich schnell hindurchfloss?",
+      "options": [
+        "Die Zeit, die die Ladung zum Durchlaufen der Schnur benötigte",
+        "Die Strecke, um die sich die Nadel des Messgeräts bewegte",
+        "Die Stärke des Stroms, der durch das Messgerät floss"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-009": {
+      "headline": "Ein Rückschlag enthüllt ein Leitungsgesetz",
+      "insight": "Aufgehalten zu werden kann das Beste sein, was einem bei der Arbeit passiert. Faraday verfolgte ein bestimmtes Ergebnis, als ihm immer wieder etwas in die Quere kam. Er untersuchte das Hindernis selbst und fand ein allgemeines Gesetz darüber, was Elektrizität leitet. Die Enttäuschung hielt nur einen Augenblick an, und das neue Forschungsgebiet war weitaus größer.",
+      "takeaway": "Schreib auf, was dich diese Woche am meisten unterbrochen hat und was es dir vielleicht sagen will.",
+      "sourceQuote": "Im Verlauf von Untersuchungen zur elektrochemischen Zersetzung, die ich der Royal Society noch vorzulegen habe, stieß ich auf Wirkungen, die einem bisher nicht erkannten, sehr allgemeinen Gesetz der elektrischen Leitung zuzuschreiben sind; und obwohl sie mich daran hinderten, den Zustand herzustellen, den ich anstrebte, boten sie reiche Entschädigung für die augenblickliche Enttäuschung durch das neue und bedeutende Interesse, das sie einem weiten Teilgebiet der Elektrizitätslehre verliehen.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 380 (1839; Project Gutenberg #14986)",
+      "deepDive": "Mit diesem Eingeständnis beginnt die vierte Reihe. Im nächsten Absatz erklärt Faraday, was schiefging. Er verwendete Eis bei einem Versuch, bei dem er chemische Stoffe mithilfe von Elektrizität zersetzte, in der Hoffnung, bestimmte Stoffe auf ihrem Weg aufzufangen. Plötzlich kam alles zum Stillstand. Selbst eine dünne Eisschicht blockierte den Strom einer starken Batterie, obwohl Wasser ihn durchließ.\n\nEr hätte das Eis ersetzen und weitermachen können. Stattdessen fragte er, weshalb das Gefrieren einen solchen Unterschied bewirkte und ob sich andere Stoffe genauso verhielten. Bei vielen war das der Fall, und damit befasste sich die ganze Versuchsreihe.\n\nDie Geschichte wird vom Gewinner erzählt und ist daher mit etwas Vorsicht zu genießen. Die meisten Hindernisse im Labor sind nur ein lockerer Draht oder ein verschmutztes Glas, und wer jedem nachginge, hätte für nichts anderes mehr Zeit. Dieses Hindernis trat immer wieder in gleicher Form auf, und das war der Hinweis darauf, dass man etwas daraus lernen konnte.",
+      "bridgePrompt": "Welches Hindernis taucht immer wieder auf, und was könnte es mich lehren?",
+      "question": "Was führte Faraday zu einem neuen Gesetz über die elektrische Leitfähigkeit?",
+      "options": [
+        "Ein Ergebnis, das genau so ausfiel, wie er es geplant hatte",
+        "Eine Aufforderung der Royal Society, Metalle zu untersuchen",
+        "Eine Wirkung, die sein Vorhaben verhinderte"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-010": {
+      "headline": "Leitfähigkeit hängt auch vom Aggregatzustand ab",
+      "insight": "Wasser leitet Elektrizität, Eis dagegen nicht. Faraday bezweifelte, dass dies eine Besonderheit von Wasser sein könne. Also untersuchte er andere Stoffe, die bei Kälte fest sind und bei Erwärmung schmelzen. Immer wieder blockierten sie als Feststoffe den Strom und ließen ihn als Flüssigkeiten durch. Aus einer merkwürdigen Tatsache war eine allgemeine Regel geworden.",
+      "takeaway": "Streiche kalte Butter auf eine Scheibe Brot und weiche Butter auf eine andere und spüre, wie der Zustand das Verhalten verändert.",
+      "sourceQuote": "Da es nicht wahrscheinlich schien, dass dieses Gesetz des Erwerbs der Leitfähigkeit beim Schmelzen und ihres Verlusts beim Erstarren dem Wasser eigentümlich sei, ging ich sogleich dazu über, seine Wirkung in anderen Fällen festzustellen, und fand, dass es sehr allgemein gilt.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 394 (1839; Project Gutenberg #14986)",
+      "deepDive": "Eine Eisschicht hatte Faradays Versuch zum Stillstand gebracht, und hier zeigt er, wie er dem nachging. Er wählte Feststoffe, die leicht schmelzen und ihm aus chemischen Gründen als Ersatz für Wasser geeignet erschienen. Der erste von ihm beschriebene Stoff, eine Verbindung aus Blei und Chlor, ließ den Strom durch, sobald er geschmolzen war. Als er abkühlte und erstarrte, hörte der Strom auf.\n\nDer Grund ist heute gut verstanden. Solche Stoffe bestehen aus geladenen Teilchen, den Ionen. Im Feststoff sitzen sie fest, in der Flüssigkeit können sie sich frei bewegen und die Ladung mitführen. Faraday wusste das nicht, aber seine späteren Arbeiten halfen anderen, es herauszufinden.\n\nDie Regel gilt allgemein, aber nicht ausnahmslos, und er stieß selbst bald auf Ausnahmen. Metalle leiten in festem Zustand sehr gut, weil ihre Elektronen frei beweglich sind. Öl und geschmolzener Zucker leiten selbst als Flüssigkeiten schlecht. Auch Verunreinigungen spielen eine Rolle, denn sehr reines Wasser ist ein eher schlechter Leiter.",
+      "bridgePrompt": "Was verändert sich bei mir völlig, wenn sich meine Umstände ändern?",
+      "question": "Was stellte Faraday fest, als bestimmte Feststoffe schmolzen?",
+      "options": [
+        "Sie begannen, den elektrischen Strom durchzulassen",
+        "Sie begannen, den elektrischen Strom ganz zu blockieren",
+        "Sie begannen, selbst einen elektrischen Strom zu erzeugen"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-011": {
+      "headline": "Leitfähigkeit allein erlaubt keine chemische Einteilung",
+      "insight": "Ein einzelner Test ordnet die Dinge nicht immer so, wie man es sich erhofft. Faraday prüfte, ob sich anhand der elektrischen Leitfähigkeit einfache chemische Elemente von den aus ihnen aufgebauten Verbindungen unterscheiden lassen. Das ist nicht der Fall. Von beiden gibt es leitende und nicht leitende Stoffe, sodass der Test nicht verrät, zu welcher Art dein Stoff gehört.",
+      "takeaway": "Sortiere eine Küchenschublade nach Farben und achte darauf, wie wenig die Farbe darüber verrät, wozu die Dinge dienen.",
+      "sourceQuote": "Bis jetzt lässt sich hinsichtlich der elektrischen Leitfähigkeit keine strenge Unterscheidung zwischen Körpern treffen, die man für elementar hält, und solchen, die man als Verbindungen kennt.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 449 (1839; Project Gutenberg #14986)",
+      "deepDive": "Dieser Satz bildet den Abschluss der vierten Reihe vom April 1833. Faraday hatte eine lange Liste von Materialien in festem und flüssigem Zustand untersucht und gehofft, eine Ordnung unter ihnen zu finden. Abschließend sagt er klar, dass sich auf diese Weise keine Grenze zwischen Elementen und Verbindungen ziehen lässt.\n\nDie Frage war wichtig, weil Chemiker noch herauszufinden versuchten, welche Stoffe tatsächlich elementar waren. Sie hatten keine Vorstellung vom Inneren eines Atoms und stützten sich darauf, ob sich ein Stoff zerlegen ließ. Ein einfacher elektrischer Test wäre sehr willkommen gewesen.\n\nEr sichert sich mit dem Wort bisher ab, das Raum für spätere Arbeiten lässt. Das Ergebnis hat sich gehalten. Kupfer ist ein Element und leitet gut, Schwefel ist ein Element und leitet fast gar nicht. Unter den Verbindungen gibt es einige, die Strom durchlassen, und andere, die man verwendet, um ihn zu blockieren. Heute erklärt man Leitfähigkeit dadurch, wie frei sich Elektronen oder Ionen bewegen können, und das hängt davon ab, wie ein Material aufgebaut ist.",
+      "bridgePrompt": "Auf welchen schnellen Test verlasse ich mich, obwohl er mir nicht das sagt, was ich glaube?",
+      "question": "Was kann ein Test der elektrischen Leitfähigkeit Faraday zufolge nicht leisten?",
+      "options": [
+        "Zeigen, dass ein Metall Strom besser leitet als Eis",
+        "Zeigen, ob ein Feststoff nach dem Schmelzen Strom leitet",
+        "Zeigen, ob ein Stoff ein Element oder eine Verbindung ist"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-012": {
+      "headline": "Ein Sammelpunkt erklärt für sich nichts",
+      "insight": "Es mag nach einer Erklärung klingen, wenn man sagt, dass sich Dinge irgendwo sammeln, weil der Ort sie anzieht. Faraday weist darauf hin, dass ihr Sammeln als einziger Beleg für die Anziehung angeführt wird. Damit dreht sich das Argument im Kreis. Was du erklären willst, kann nicht zugleich als Beweis deiner Erklärung dienen.",
+      "takeaway": "Frag einen Freund, der zu spät kommt, was unterwegs passiert ist, bevor du entscheidest, dass er einfach ein unpünktlicher Mensch ist.",
+      "sourceQuote": "Man könnte sagen, dass die Oberflächen von Luft oder Wasser in diesen Fällen zu Polen werden und anziehende Kräfte ausüben; doch welchen Beweis gibt es dafür außer der Tatsache, dass sich die abgeschiedenen Stoffe dort sammeln, was ja gerade der zu erklärende Punkt ist und nicht mit Recht als seine eigene Erklärung angeführt werden kann?",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 498 (1839; Project Gutenberg #14986)",
+      "deepDive": "In der fünften Reihe untersucht Faraday, was geschieht, wenn Elektrizität einen chemischen Stoff zersetzt. Die Bestandteile treten an zwei Stellen auf, und die meisten Autoren behaupteten, dass die Metallenden, die Pole, sie wie Magnete dorthin ziehen. Faraday erprobte Versuchsanordnungen, in denen der Strom durch Luft oder gewöhnliches Wasser austrat, ohne dass an der Stelle Metall in Berührung war. Die Bestandteile sammelten sich trotzdem dort.\n\nJemand könnte einwenden, Luft oder Wasser seien zum Pol geworden. An diesem Punkt widerspricht er. Wenn man jede Stelle, an der sich Stoffe sammeln, einen Pol nennt und ein Pol das ist, was sie anzieht, dann hat man nichts gelernt.\n\nSeine eigene Erklärung war nur teilweise richtig. Elektrische Kräfte ziehen geladene Teilchen tatsächlich mit, wenn auch auf eine komplexere Weise, als die alte Theorie besagte. Die Logik des Absatzes hängt davon nicht ab. Eine echte Erklärung muss etwas aufs Spiel setzen: Sie muss eine Tatsache vorhersagen, die über jene hinausgeht, für die sie aufgestellt wurde.",
+      "bridgePrompt": "Wann erkläre ich etwas, indem ich es nur mit anderen Worten wiederhole?",
+      "question": "Was stimmt aus Faradays Sicht an der Erklärung durch Anziehung nicht?",
+      "options": [
+        "Sie beruht auf Tatsachen, die noch niemand sonst beobachtet hat",
+        "Sie verwendet die zu erklärende Tatsache als ihren eigenen Beweis",
+        "Sie sagt nicht, an welcher Stelle sich die Bestandteile sammeln"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-013": {
+      "headline": "Faraday verortet Kräfte in der Materie",
+      "insight": "Suche die Ursache in dem, was sich verändert. Viele Menschen glaubten, die Metallenden einer Batterie reichten in eine Flüssigkeit hinein und zögen deren Bestandteile heraus. Faraday vertrat die Auffassung, dass die Kräfte innerhalb der Flüssigkeit von Teilchen zu Teilchen wirken. Die Metallenden seien also nur die Stellen, an denen die Bestandteile schließlich austreten.",
+      "takeaway": "Beobachte, wie Brotteig unter einem Tuch aufgeht, und achte darauf, dass der gesamte Druck von innen kommt.",
+      "sourceQuote": "Ich stelle mir vor, dass die Wirkungen aus Kräften hervorgehen, die im Verhältnis zur Materie, welche zersetzt wird, im Inneren wirken – und nicht von außen, wie man es annehmen könnte, wenn sie unmittelbar von den Polen abhängig wären.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 524 (1839; Project Gutenberg #14986)",
+      "deepDive": "Faraday stellt dies als die klarste Formulierung seiner Ansicht vor, die er geben kann, soweit sich die Ursache gegenwärtig verfolgen lässt. Er stellt sich vor, dass der Strom die Anziehung zwischen benachbarten Teilchen verändert. Jedes lässt einen Partner los und nimmt den nächsten auf. So bewegen sich die Bestandteile in zwei entgegengesetzte Richtungen, bis sie den Rand erreichen und nicht weiter können.\n\nDieser Perspektivwechsel hatte Folgen. Wenn die Enden nichts anziehen, dann ist der alte Name Pol irreführend. Bald darauf führte er ein neues Wort ein, Elektrode, das einen Weg oder eine Tür für die Elektrizität bezeichnet.\n\nDie spätere Wissenschaft stimmt dem teilweise zu und ändert teilweise die Sichtweise. Die Flüssigkeit ist tatsächlich wichtig, und geladene Teilchen bewegen sich durch sie hindurch. Doch sie sind schon frei, bevor der Strom eingeschaltet wird, wie Svante Arrhenius in den 1880er-Jahren darlegte. Auch was unmittelbar an der Metalloberfläche geschieht, ist wichtig. Faraday stellte die Frage an einer geeigneteren Stelle, und andere vervollständigten die Antwort.",
+      "bridgePrompt": "Mache ich äußere Kräfte für Veränderungen verantwortlich, die von innen kommen?",
+      "question": "Wo verortet Faraday die Kräfte, welche die Flüssigkeit zersetzen?",
+      "options": [
+        "Im Inneren der Metallenden, die die Flüssigkeit berühren",
+        "In der zu zersetzenden Flüssigkeit selbst",
+        "Im Inneren der Batterie, die den Strom liefert"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-014": {
+      "headline": "Faraday weist auf Verständnisprobleme hin",
+      "insight": "Faraday tut etwas Seltenes, als er die Idee eines Konkurrenten zusammenfasst. Er warnt, dass seine Zusammenfassung falsch sein könnte. Er kann sich die vom anderen beschriebene Kraft nicht recht vorstellen und hat Mühe, Texte in dessen Sprache zu lesen. Also verweist er die Leser auf das Original und schützt damit sie und seinen Konkurrenten.",
+      "takeaway": "Sag, bei welchem Teil du dir nicht sicher bist, wenn du das nächste Mal einen Artikel wiedergibst, und schicke den Link mit.",
+      "sourceQuote": "Umso mehr war ich darauf bedacht, eine richtige Zusammenfassung der Ansicht von Dr. Fusinieri zu geben, sowohl weil ich mir keine bestimmte Vorstellung von der Kraft bilden kann, auf die er die Erscheinungen zurückführt, als auch wegen meiner mangelhaften Kenntnis der Sprache, in der die Abhandlung geschrieben ist. Ich möchte daher diejenigen, die den Gegenstand weiterverfolgen, auf die Abhandlung selbst verweisen.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 615 (1839; Project Gutenberg #14986)",
+      "deepDive": "Es geht um eine merkwürdige Eigenschaft von Platin. Eine saubere Platte daraus lässt Wasserstoff- und Sauerstoffgas bei gewöhnlichen Temperaturen miteinander reagieren, während das Metall selbst unverändert bleibt. In der sechsten Reihe aus dem Jahr 1834 geht Faraday die Erklärungen anderer Forscher durch. Eine stammt von Ambrogio Fusinieri, einem italienischen Wissenschaftler, dessen Arbeit auf Italienisch verfasst war.\n\nFaraday, der Sohn eines Schmieds, hatte die Schule früh verlassen und das meiste, was er wusste, durch Lesen und Zuhören gelernt. Er war es gewohnt, die Grenzen seines Wissens einzuräumen, und Mathematik war ebenfalls eine davon.\n\nAnschließend gibt er seine eigene Auffassung wieder und sagt bescheiden, dass er das Problem nicht für gelöst hält. Er dachte, die Metalloberfläche halte die Gase dicht beieinander, sodass sie reagieren können. Chemiker nennen diese Art der Unterstützung heute Katalyse, und seine Vorstellung war teilweise richtig. Platin verrichtet noch heute solche Arbeit in den Abgassystemen von Autos.",
+      "bridgePrompt": "Wie gebe ich eine Idee fair weiter, wenn ich sie nicht ganz verstanden habe?",
+      "question": "Warum verweist Faraday seine Leser auf Fusinieris eigenen Text?",
+      "options": [
+        "Er meint, seine Zusammenfassung habe die Sache bereits geklärt",
+        "Er glaubt, dass der Text einen schweren Fehler enthält",
+        "Er ist nicht sicher, ob er ihn richtig verstanden hat"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-015": {
+      "headline": "Begriffe dienen der Wissenschaft, nicht umgekehrt",
+      "insight": "Ein gutes Wort spart Zeit und verhindert Verwirrung, und mehr tut es nicht. Faraday hat gerade mehrere neue Begriffe erfunden und verspricht, sie nur dort zu verwenden, wo sie helfen. Begriffe seien eine Sache und Wissenschaft eine andere, sagt er. Etwas zu benennen bedeutet nicht, es verstanden zu haben.",
+      "takeaway": "Lerne den Namen eines Baumes in deiner Straße und finde dann etwas über ihn heraus, das sein Name dir nicht verrät.",
+      "sourceQuote": "Sind diese Begriffe einmal wohl definiert, so wird ihr Gebrauch mir hoffentlich gestatten, viele Umschreibungen und Zweideutigkeiten des Ausdrucks zu vermeiden. Ich beabsichtige nicht, sie häufiger in Dienst zu nehmen, als erforderlich sein wird, denn ich bin mir völlig bewusst, dass Namen eine Sache und Wissenschaft eine andere sind.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 666 (1839; Project Gutenberg #14986)",
+      "deepDive": "Die Begriffe, die er in diesem Teil der siebten Reihe einführt, werden noch täglich verwendet: Elektrode, Anode, Kathode, Elektrolyt und Ion. Faraday erfand sie nicht allein. Er bat gelehrte Freunde um Hilfe mit dem Griechischen, und der nützlichste Rat kam von William Whewell aus Cambridge, der auch das englische Wort für Wissenschaftler, scientist, prägte.\n\nEr wünschte neue Wörter, weil die alten bereits eine Theorie in sich trugen. Wer Pol sagte, deutete eine Anziehung an, an die Faraday nicht mehr glaubte. Ein neues Wort konnte die Stelle bezeichnen und die Frage nach der Ursache offenlassen.\n\nDarin liegt eine leise Ironie. Die Wörter überdauerten manche seiner Erklärungen bei Weitem, und was wir heute unter einem Ion verstehen, entspricht nicht ganz seiner Vorstellung. Das bestätigt seinen Standpunkt recht gut. Der Name blieb derselbe, während sich das wissenschaftliche Verständnis dahinter änderte. Es ist immer noch leicht, eine Bezeichnung mit einer Antwort zu verwechseln.",
+      "bridgePrompt": "Wann habe ich aufgehört, Fragen zu stellen, nachdem ich einen Namen erfahren hatte?",
+      "question": "Was sollen Faradays neue Begriffe leisten?",
+      "options": [
+        "Seine Aussagen bei Bedarf kurz und klar machen",
+        "Zeigen, dass seine Erklärung die richtige ist",
+        "Einfache Wörter überall dort ersetzen, wo das möglich ist"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-016": {
+      "headline": "Eigenschaften eines Gemischs brauchen eigene Erklärungen",
+      "insight": "Etwas zu erleichtern ist nicht dasselbe wie es selbst zu tun. Ein wenig Säure macht Wasser deutlich leitfähiger und leichter zersetzbar. Faraday warnt, dies beweise nicht, dass die Säure allein dasselbe täte. Was ein Bestandteil in einem Gemisch bewirkt, kann sich stark davon unterscheiden, was er für sich allein tut.",
+      "takeaway": "Streue eine winzige Prise Salz auf ein Stück Melone und achte darauf, dass die Frucht süßer schmeckt.",
+      "sourceQuote": "Dass diese Mineralsäuren dem Wasser die Fähigkeit verleihen, leichter zu leiten und sich leichter zersetzen zu lassen, ist kein Beweis, dass sie imstande sind, diese Wirkungen an sich selbst zu begünstigen und zu erleiden.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 686 (1839; Project Gutenberg #14986)",
+      "deepDive": "In der siebten Reihe versucht Faraday herauszufinden, welche Stoffe durch Elektrizität tatsächlich zersetzt werden können. Mehrere gewöhnliche Säuren standen unter Verdacht, da Wasser, das sie enthält, leicht Gas abgibt, wenn Strom hindurchfließt. Es lag nahe, anzunehmen, dass die Säure zersetzt werde.\n\nEr bringt sofort ein Gegenbeispiel. Auch Borsäure unterstützt Wasser auf diese Weise, obwohl sie selbst nicht durch den Strom zersetzt werden kann. Ein anderer Wissenschaftler hatte darauf hingewiesen, dass Chlor die gleiche Wirkung hat, und Chlor ist ein Element, in dem es folglich nichts zu zerlegen gibt. Die Hilfe und die veränderte Substanz muss man auseinanderhalten.\n\nDie heutige Erklärung lautet, dass solche Stoffe in Wasser geladene Teilchen bilden, und diese tragen den Strom. Die Wirkung kommt Säure und Wasser gemeinsam zu. Im Einzelnen musste Faradays Liste der Stoffe, die sich zersetzen lassen oder nicht, später korrigiert werden. Seine Warnung, einen Teil nicht nach den Fähigkeiten des Ganzen zu beurteilen, war stichhaltig.",
+      "bridgePrompt": "Wer in meiner Umgebung erleichtert Dinge, ohne dass es jemand bemerkt?",
+      "question": "Was beweist die Wirkung von Säure auf Wasser nicht?",
+      "options": [
+        "Dass sich das Wasser bei Zugabe der Säure verändert",
+        "Dass das Gemisch einen elektrischen Strom leichter leitet",
+        "Dass die Säure für sich allein genauso wirken würde"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-017": {
+      "headline": "Ein Produkt kann seinen Entstehungsweg verbergen",
+      "insight": "Wenn du siehst, was herausgekommen ist, weißt du noch nicht, wie es dazu kam. Faraday sagt, dass ein durch einen Strom freigesetzter Stoff unmittelbar durch die Elektrizität entstanden sein oder auch einer späteren Reaktion entstammen kann. Die Art des Stoffs gibt einen guten Hinweis. Sie entscheidet die Frage nicht, denn zwei Wege können zum selben Produkt führen.",
+      "takeaway": "Frag den Koch, wie ein Gericht zubereitet wurde, das dir geschmeckt hat, bevor du anhand des Geschmacks auf die Methode schließt.",
+      "sourceQuote": "Die Natur der abgeschiedenen Stoffe wird oft zu einem richtigen Urteil über ihren primären oder sekundären Charakter führen, reicht jedoch allein nicht aus, um diesen Punkt festzustellen.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 746 (1839; Project Gutenberg #14986)",
+      "deepDive": "Faraday nennt unmittelbare Produkte primär und später entstandene sekundär. In der siebten Reihe muss er diesen Unterschied unbedingt kennen, weil er genau messen will, welche Menge ein Strom zersetzt. Wenn ein Produkt vor dem Auffangen erneut reagiert hat, stimmt die Messung nicht.\n\nSein Beispiel zeugt von Ehrlichkeit, denn er zählt sich selbst zu den Irregeführten. Fließt ein Strom durch eine Kupfer- oder Silberlösung, so erscheint das Metall an einem Ende. Chemiker, unter ihnen Humphry Davy und Faraday, hatten das als Beweis dafür genommen, dass das Metall unmittelbar dorthin gezogen wurde. Jetzt erwartet er zu zeigen, dass das Metall als sekundäres Produkt von Wasserstoff freigesetzt wird, der zuerst dort eingetroffen ist.\n\nBei diesem Beispiel hat ihm die spätere Chemie nicht recht gegeben. In den meisten solchen Fällen geht man davon aus, dass sich das Metall direkt bildet, wenn seine geladenen Teilchen Elektronen aufnehmen. So veranschaulichte der von ihm gewählte Fall letztlich seine eigene Regel gegen ihn: Das Produkt allein verrät nicht den Entstehungsweg, und für eine Entscheidung sind weitere Belege nötig.",
+      "bridgePrompt": "Wann habe ich allein aus dem Ausgang einer Sache darauf geschlossen, wie sie sich abgespielt hat?",
+      "question": "Warum reicht es nicht zu wissen, welcher Stoff aufgetreten ist?",
+      "options": [
+        "Er kann direkt oder durch eine zweite Reaktion entstanden sein",
+        "Seine Menge kann zu gering sein, um sie gut zu wiegen",
+        "Er kann in einer anderen Sprache einen anderen Namen haben"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-018": {
+      "headline": "Die Ladung bestimmt die umgesetzte Stoffmenge",
+      "insight": "Ermittle die Elektrizitätsmenge, die hindurchfließt, und du weißt, wie viel sie chemisch bewirkt hat. Faraday prüfte viele Stoffe und fand bei jedem dieselbe Regel: Doppelt so viel Elektrizität zersetzt doppelt so viel Stoff. Ein schwacher Strom, der lange fließt, kann dasselbe leisten wie ein starker, der nur kurz fließt.",
+      "takeaway": "Wirf diese Woche jeden Tag eine Münze in ein Glas und zähle am Sonntag alle zusammen, statt nur nach einem Tag zu urteilen.",
+      "sourceQuote": "Alle diese Tatsachen vereinigen sich meines Erachtens zu einer erdrückenden Fülle von Beweisen für die Wahrheit des wichtigen Satzes, den ich anfangs aufgestellt habe, nämlich dass die chemische Kraft eines elektrischen Stroms in direktem Verhältnis zu der absoluten Menge der hindurchgehenden Elektrizität steht (377. 783.).",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 821 (1839; Project Gutenberg #14986)",
+      "deepDive": "Faraday hatte diesen Gedanken erstmals in einer früheren Reihe geäußert. Nun trägt er in der siebten Reihe die Belege zusammen und bezeichnet sie als eine erdrückende Fülle. Er hatte die Stärke der Batterie, die Größe der Metallplatten und die Flüssigkeit zwischen ihnen verändert. Die zersetzte Stoffmenge richtete sich allein nach der gesamten Elektrizitätsmenge, und er fand keinen weiteren Einfluss darauf.\n\nEr machte sich das gut zunutze. Wenn die chemische Reaktion so zuverlässig mitzählt, kann sie als Messgerät dienen. Er baute ein Gerät, das das aus dem Wasser freigesetzte Gas auffing, und benutzte dessen Volumen zur Messung von Elektrizität.\n\nDie Regel wird heute als erstes faradaysches Elektrolysegesetz bezeichnet und wird in der Industrie zum Beschichten von Metallen und zur Herstellung von Aluminium genutzt. Er räumt ein, dass Ausnahmen auftreten könnten. In der Praxis kann ein Teil der Elektrizität in Nebenreaktionen fließen, sodass die aufgefangene Menge etwas geringer sein kann als von der Regel vorhergesagt. Gleiche Elektrizitätsmengen bedeuten auch nicht gleiche Gewichte verschiedener Stoffe. Das ist der Gegenstand seines zweiten Gesetzes.",
+      "bridgePrompt": "Was habe ich langsam aufgebaut, was mir niemals in einem einzigen Anlauf gelungen wäre?",
+      "question": "Was entscheidet, wie viel ein Strom zersetzt?",
+      "options": [
+        "Wie stark der Strom bei seinem Höchstwert ist",
+        "Wie viel Elektrizität insgesamt hindurchfließt",
+        "Wie groß die Metallplatten in der Flüssigkeit sind"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-019": {
+      "headline": "Ein chemisches Äquivalent bleibt beim Vergleich gleich",
+      "insight": "Jeder Stoff hat seine eigene Zahl und behält diese unabhängig davon, mit welchen anderen Stoffen er vorkommt. Faraday sah, dass eine bestimmte Elektrizitätsmenge dieselbe Menge Sauerstoff freisetzt, ob er nun von Wasserstoff, Zinn oder Blei getrennt wird. Diese Beständigkeit deutete darauf hin, dass Elektrizität und chemische Materie mengenmäßig in einem festen Verhältnis stehen.",
+      "takeaway": "Miss diese Woche Reis, Haferflocken und Mehl mit derselben Tasse ab und achte darauf, dass sich die Tasse selbst nie verändert.",
+      "sourceQuote": "Die elektrochemischen Äquivalente stimmen stets überein; d. h. dieselbe Zahl, welche das Äquivalent eines Stoffes A darstellt, wenn er sich von einem Stoff B trennt, wird A auch dann darstellen, wenn er sich von einem dritten Stoff C trennt.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 835 (1839; Project Gutenberg #14986)",
+      "deepDive": "Dies ist eine von mehreren nummerierten Aussagen gegen Ende der siebten Reihe, in denen Faraday seine Erkenntnisse zusammenfasst. Er nennt Beispiele: Die Zahl für Sauerstoff ist 8, die für Blei 103,5, unabhängig davon, wovon sie getrennt werden. Die nächste Aussage besagt, dass diese elektrischen Zahlen dieselben sind wie jene, die Chemiker schon durch Wägen ermittelt hatten.\n\nDiese Übereinstimmung war bemerkenswert. Zwei sehr unterschiedliche Arbeitsweisen, die eine mit einer Waage und die andere mit einer Batterie, hatten zur gleichen Tabelle geführt. Das ist heute als zweites faradaysches Elektrolysegesetz bekannt.\n\nDas Wort stets geht etwas zu weit. Heute wissen wir, dass die Zahl davon abhängt, wie viele Elektronen jedes Atom aufnimmt oder abgibt, und manche Elemente können dies auf mehr als eine Weise tun. Eisen und Kupfer haben beispielsweise in verschiedenen Verbindungen unterschiedliche Zahlen. In den Fällen, die Faraday untersucht hatte, galt die Regel, und sie half später zu zeigen, dass elektrische Ladung in festen Einheiten vorkommt.",
+      "bridgePrompt": "Was bleibt an mir gleich, mit wem auch immer ich zusammen bin?",
+      "question": "Was sagt Faraday über die Zahl, die zu einem Stoff gehört?",
+      "options": [
+        "Sie ändert sich jedes Mal, wenn der Partnerstoff wechselt",
+        "Sie ist für jeden Stoff in der Tabelle dieselbe Zahl",
+        "Sie bleibt gleich, wenn der Partnerstoff wechselt"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-020": {
+      "headline": "Er nennt die Herkunft seiner Tabellenwerte",
+      "insight": "Faraday veröffentlicht eine Zahlentabelle und sagt dem Leser sofort, dass die Zahlen nicht genau sind und größtenteils nicht von ihm stammen. Er übernahm sie von Chemikern, deren Messungen er mehr vertraute als seinen eigenen. Der Leser erfährt, wie verlässlich die Zahlen sind und wessen Arbeit dahintersteht.",
+      "takeaway": "Sag, woher eine Zahl stammt, wenn du das nächste Mal eine weitergibst, etwa einen Preis, eine Entfernung oder ein Spielergebnis.",
+      "sourceQuote": "Die Äquivalentzahlen erheben keinen Anspruch auf Genauigkeit und sind fast ausschließlich den chemischen Ergebnissen anderer Naturforscher entnommen, denen ich in diesen Punkten größeres Vertrauen entgegenbringen konnte als mir selbst.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 846 (1839; Project Gutenberg #14986)",
+      "deepDive": "In der Tabelle sind die Ionen, die Bestandteile, in die Stoffe unter Einwirkung eines Stroms zerfallen, jeweils mit einer Zahl aufgeführt. Die damaligen Chemiker waren sich über viele dieser Werte uneinig. Gase zu wiegen und Proben zu reinigen war langwierig und schwierig, und kleine Fehler schlichen sich leicht ein.\n\nFaradays eigene Entdeckung hing nicht von den exakten Zahlen ab. Er wollte zeigen, dass die elektrischen Zahlen zu den chemischen Zahlen passen, und dafür brauchte er die besten verfügbaren chemischen Werte. Also übernahm er sie und sagte das auch. Mit philosophers bezeichnet Faraday Naturforscher, wie es zu seiner Zeit im Englischen üblich war.\n\nManche Zahlen wirken heute merkwürdig. Fluor gibt er mit 18,7 an, nahe dem heutigen Wert von 19, und Brom mit 78,3, wo wir heute etwa 80 sagen würden. Das allgemeine Gesetz überstand all diese Korrekturen. Eine Tabelle ohne einen solchen Hinweis verleitet dazu, jeder Dezimalstelle zu trauen. Außerdem würdigt der Hinweis die geduldige Arbeit von Menschen, deren Namen man sonst leicht vergisst.",
+      "bridgePrompt": "Weiß ich, woher die Zahlen stammen, auf die ich mich verlasse?",
+      "question": "Was sagt Faraday den Lesern über die Zahlen in seiner Tabelle?",
+      "options": [
+        "Sie sind ungenau und stammen meist von anderen Chemikern",
+        "Sie sind exakt und beruhen auf seinen eigenen Wägungen",
+        "Sie sind ungenau, weil ihm kein Chemiker helfen wollte"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-021": {
+      "headline": "Chemische Verhältnisse deuten auf elektrische Struktur hin",
+      "insight": "Wenn eine feste Menge Materie stets mit einer festen Menge Elektrizität einhergeht, muss Elektrizität in irgendeiner grundlegenden Weise zur Materie gehören. Faraday erkennt dies und drückt es vorsichtig aus. Seine Messungen scheinen die Frage zu berühren, wie viel elektrische Kraft jeder Körper in sich trägt.",
+      "takeaway": "Wiege ein Häufchen gleicher Münzen auf einer Küchenwaage und rechne aus, was eine einzelne Münze wiegen muss.",
+      "sourceQuote": "Die Theorie der bestimmten elektrolytischen oder elektrochemischen Wirkung scheint mir unmittelbar an die absolute Menge der Elektrizität oder elektrischen Kraft zu rühren, die den verschiedenen Körpern eigen ist.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 852 (1839; Project Gutenberg #14986)",
+      "deepDive": "Die nächsten Zeilen zeigen, wie hin- und hergerissen er war. Es sei unmöglich, davon zu sprechen, ohne über die Tatsachen hinauszugehen, schreibt er, und ebenso unmöglich, nicht darüber nachzudenken. Wir wissen nichts darüber, was ein Atom ist, und sind über Elektrizität ebenso unwissend. Doch sehr viele Tatsachen deuten darauf hin, dass Atome irgendwie mit elektrischen Kräften ausgestattet sind und diesen ihre chemische Anziehung verdanken.\n\nDann versucht er sich an einigen Berechnungen und vermutet, dass die in einem einzigen Gran Wasser gebundene Elektrizität gewaltig sei, vergleichbar mit einem starken Blitzschlag.\n\nDie Vermutung wies in die richtige Richtung. 1881 schloss der deutsche Wissenschaftler Hermann von Helmholtz aus Faradays Gesetzen, dass die Elektrizität selbst in winzigen Einheiten vorkommen müsse. 1897 wurde das Elektron entdeckt. Faraday tat diesen Schritt nicht. Er stand den Atomen skeptisch gegenüber und sprach lieber von Kräften. Hier zeigt sich anschaulich, wie jemand erkennt, wohin die Belege führen, und sagt, wie weit er zu gehen bereit ist.",
+      "bridgePrompt": "Welches kleine Anzeichen hat mich auf etwas viel Größeres hingewiesen?",
+      "question": "Welche tiefergehende Frage scheinen Faradays Ergebnisse zu berühren?",
+      "options": [
+        "Wie alt die Materie in den verschiedenen Körpern sein muss",
+        "Wie viel Elektrizität den verschiedenen Körpern eigen ist",
+        "Wie schnell Elektrizität von Körper zu Körper fließen kann"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-022": {
+      "headline": "Ein Strom kann seiner Veränderung entgegenwirken",
+      "insight": "Ein Strom steht sich selbst im Weg, wenn er sich verändert. Faraday stellte fest, dass er beim Einsetzen schwächer ist als erwartet und beim Aufhören stärker als erwartet. Der sich verändernde Strom wirkt auf seinen eigenen Draht zurück, hemmt den Anstieg und verzögert den Abfall.",
+      "takeaway": "Rühre eine Suppe in eine Richtung um, führe dann den Löffel in die Gegenrichtung und spüre, wie sich die Flüssigkeit der Veränderung widersetzt.",
+      "sourceQuote": "Der Fall stellt sich unter diesen Umständen also so dar, dass Intensität und Menge der in einem Strom bewegten Elektrizität kleiner sind, wenn der Strom beginnt oder zunimmt, und größer, wenn er abnimmt oder aufhört, als sie wären, wenn die in diesen Augenblicken stattfindende induktive Wirkung unterbliebe; oder als sie im ursprünglichen Stromdraht sind, wenn die induktive Wirkung von diesem Draht auf einen danebenliegenden übertragen wird (1090.).",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1107 (1839; Project Gutenberg #14986)",
+      "deepDive": "Die neunte Reihe begann mit einem Rätsel, das ein junger Mann namens Jenkin Faraday vorgelegt hatte. Wenn jemand einen Stromkreis unterbrach, in dem sich eine lange Drahtspule befand, erhielt er einen überraschenden Schlag, obwohl die Batterie schwach war. Faraday machte sich daran, herauszufinden, woher die zusätzliche Stärke kam.\n\nEr zeigte, dass es sich wieder um die von ihm selbst entdeckte Induktion handelte, nur von einer neuen Seite betrachtet. Ein sich verändernder Strom wirkt auf Drähte in seiner Nähe und auch auf seinen eigenen Draht. Liegt ein zweiter Draht daneben, kann die Wirkung auf diesen übergehen, und der erste Draht verliert sie.\n\nDer Amerikaner Joseph Henry entdeckte dasselbe unabhängig davon, und die Maßeinheit dafür trägt seinen Namen. Die Wirkung heißt heute Selbstinduktion. Sie erzeugt keine Energie aus dem Nichts. Die Energie wird um den Draht herum gespeichert, während der Strom zunimmt, und beim Aufhören wieder abgegeben. Elektrische Geräte vieler Art nutzen Spulen, um abrupte Veränderungen zu glätten.",
+      "bridgePrompt": "Warum ist es so viel schwieriger, anzufangen oder aufzuhören, als weiterzumachen?",
+      "question": "Wie unterscheidet sich der Strom beim Einsetzen von dem, was man erwarten könnte?",
+      "options": [
+        "Er ist stärker, als er in einem kurzen Draht wäre",
+        "Er ist so gleichmäßig wie nach einiger Zeit",
+        "Er ist schwächer, als er ohne Induktion wäre"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-023": {
+      "headline": "Der Isolator ist Teil der Erscheinung",
+      "insight": "Auch Stoffe, die Elektrizität blockieren, spielen eine Rolle. Faraday fragt, ob verschiedene Isolatoren wie Luft, Glas oder Schellack elektrische Einflüsse in unterschiedlichem Maß durchlassen. Wenn das der Fall ist, ist der Stoff dazwischen kein bloßes Füllmaterial. Er bestimmt mit, wie stark ein geladener Körper auf einen anderen wirkt.",
+      "takeaway": "Wickle ein Glas mit Eiswasser in ein Handtuch, lass ein anderes unverhüllt und sieh, in welchem das Eis länger hält.",
+      "sourceQuote": "Ich gehe nun dazu über, die große Frage der spezifischen Induktionskapazität zu untersuchen, d. h. ob verschiedene dielektrische Körper tatsächlich irgendeinen Einfluss auf den Grad der durch sie stattfindenden Induktion besitzen.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1252 (1839; Project Gutenberg #14986)",
+      "deepDive": "Dies ist der Beginn einer neuen Untersuchung in der elften Reihe. Faraday stellt sich eine geladene Metallplatte vor, die zwischen zwei anderen hängt. Befindet sich auf beiden Seiten Luft, so wirkt sie auf beide gleich. Was geschieht, wenn man auf eine Seite eine Schellackplatte bringt? Er baute zwei Metallkugeln, eine im Inneren der anderen, mit einem Zwischenraum, den man mit unterschiedlichen Materialien füllen konnte.\n\nDie Antwort lautete ja. Schellack, Glas und Schwefel lassen alle mehr von der Wirkung durch als Luft. Dies überraschte diejenigen, die glaubten, elektrische Kräfte sprängen einfach über den Raum hinweg und wären nicht davon betroffen, was sich dazwischen befindet. Es bestärkte Faraday in seiner eigenen Auffassung, dass die Kraft durch das Material dazwischen weitergegeben werde.\n\nDer Begriff Dielektrikum stammt von ihm, und die Eigenschaft hat ihre Bedeutung behalten. Ingenieure wählen solche Materialien für Kondensatoren aus, die Ladung in fast jedem elektronischen Gerät speichern. Die Maßeinheit der Kapazität, das Farad, trägt seinen Namen. Elektrische Kräfte wirken auch durch den leeren Raum hindurch. Das Material verändert also die Wirkung, ist aber keine Voraussetzung dafür.",
+      "bridgePrompt": "Was in meiner Umgebung beeinflusst mich, obwohl es scheinbar nichts tut?",
+      "question": "Was will Faraday über isolierende Stoffe wissen?",
+      "options": [
+        "Ob sie die elektrische Wirkung unterschiedlich stark durchlassen",
+        "Ob sich einer von ihnen in einen Leiter umwandeln ließe",
+        "Ob sie Ladung länger festhalten können als ein Metall"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-024": {
+      "headline": "Unterschiede zwischen Gasen können unentdeckt bleiben",
+      "insight": "Keinen Unterschied zu finden ist nicht dasselbe wie zu beweisen, dass es keinen gibt. Faraday verglich ein Gas mit dem anderen, und alle schienen sich gleich zu verhalten. Dann fügt er hinzu, dass sie sich dennoch unterscheiden könnten, und zwar in einem Ausmaß, das sein Gerät nicht anzeigen kann. Die Grenze liegt ebenso am Messgerät wie an den Gasen.",
+      "takeaway": "Sag beim nächsten Vergleich zweier Marken, dass du keinen Unterschied schmecken konntest, statt zu behaupten, es gebe keinen.",
+      "sourceQuote": "Es ist immerhin möglich, dass die Gase sich in ihrer spezifischen Induktionskapazität voneinander unterscheiden, jedoch um so geringe Beträge, dass die Unterschiede mit dem von mir verwendeten Apparat nicht erkannt werden können.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1293 (1839; Project Gutenberg #14986)",
+      "deepDive": "Faraday hatte gerade deutliche Unterschiede zwischen festen Isolatoren gefunden. Bei Gasen erprobte er ein Paar nach dem anderen: Luft, Sauerstoff, Wasserstoff, Kohlendioxid und andere, dünn und dicht, warm und kalt. Die aufgeteilten Ladungen waren jedes Mal nahezu gleich. Er schloss daraus, dass Gase übereinstimmen und dass selbst die Dichte keinen sichtbaren Unterschied macht.\n\nEr belässt es nicht bei einem bloßen Eingeständnis gegenüber dem Leser. Er fügt hinzu, dass die Versuche an Gasen aufgrund der Art, wie das Gerät gefüllt wurde, doppelt so empfindlich waren wie die an Feststoffen. Wir wissen also ungefähr, wie genau er hingeschaut hatte.\n\nEr tat recht daran, vorsichtig zu sein. Spätere Geräte zeigten, dass sich Gase tatsächlich unterscheiden, wenn auch unter gewöhnlichen Bedingungen um weit weniger als ein Hundertstel, viel zu wenig für seine Geräte. Wenn ein Bericht besagt, dass keine Wirkung festgestellt wurde, ist als Nächstes interessant, wie groß eine Wirkung sein musste, damit der Test sie erfassen konnte. Ein schwacher Test, der nichts findet, sagt uns sehr wenig.",
+      "bridgePrompt": "Wann habe ich behauptet, dass da nichts sei, weil ich es nicht sehen konnte?",
+      "question": "Was räumt Faraday hinsichtlich der von ihm verglichenen Gase ein?",
+      "options": [
+        "Sie gleichen einander in jeder Hinsicht, die messbar wäre",
+        "Der Unterschied könnte zu gering für seine Messgeräte sein",
+        "Sie gleichen einander zu sehr, um weitere Untersuchungen zu lohnen"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-025": {
+      "headline": "Muss Induktion über Teilchen weitergegeben werden?",
+      "insight": "Elektrische Einflüsse pflanzen sich für Faraday fort wie ein Stoß entlang einer Reihe von Menschen. Jedes Teilchen wirkt auf seinen Nachbarn, und so ruft eine Ladung an einer Stelle eine gleich große, entgegengesetzte Ladung an einer anderen Stelle hervor. Er wollte keine Kraft gelten lassen, die eine Lücke überspringt, ohne dass etwas dazwischen sie überträgt.",
+      "takeaway": "Lege fünf Münzen so in eine Reihe, dass sie sich berühren, schnippe eine weitere Münze gegen das eine Ende und beobachte, welche Münze sich bewegt.",
+      "sourceQuote": "Somit scheint die Induktion ihrem Wesen nach eine Wirkung benachbarter Teilchen zu sein, durch deren Vermittlung sich die elektrische Kraft, die an einem bestimmten Ort entsteht oder erscheint, in die Ferne fortpflanzt oder dort aufrechterhalten wird, wobei sie sich dort als eine Kraft derselben Art zeigt, von genau derselben Größe, jedoch von entgegengesetzter Richtung und Tendenz (1164.).",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1295 (1839; Project Gutenberg #14986)",
+      "deepDive": "Dies ist seine Schlussfolgerung nach vielen Versuchen in der elften Reihe. Zwei Tatsachen hatten ihn beeindruckt. Das Material zwischen geladenen Körpern macht einen Unterschied, und die Wirkung kann sich um Ecken herum ausbreiten, was bei einer geradlinigen Anziehung durch den Raum nicht der Fall sein dürfte. Beides war einleuchtend, wenn die Wirkung von Teilchen zu Teilchen weitergegeben wird.\n\nDie Auffassung widersprach der vorherrschenden Meinung seiner Zeit. Die meisten mathematischen Physiker arbeiteten nach dem Vorbild von Newtons Schwerkraft mit Kräften, die unmittelbar über eine Entfernung wirken, und ihre Formeln lieferten richtige Ergebnisse.\n\nFaraday hatte halb recht. Die elektrische Kraft wirkt tatsächlich über etwas, das sich im Raum ausbreitet und das wir das Feld nennen, und Maxwell baute seine Theorie auf dieser Erkenntnis auf. Es braucht jedoch keine Teilchen, um sie zu übertragen. Das Feld existiert im vollkommenen Vakuum, und Licht, das eine elektromagnetische Welle ist, erreicht uns von den Sternen durch fast leeren Raum. Er irrte sich darin, was die Kraft überträgt, doch indem er darauf bestand, dass etwas sie übertragen müsse, veränderte er die Physik.",
+      "bridgePrompt": "Wie erreichen mich Einflüsse von Menschen, denen ich nie begegnet bin?",
+      "question": "Wie gelangt der elektrische Einfluss für Faraday an einen entfernten Ort?",
+      "options": [
+        "Er wird von einem Teilchen zum nächsten weitergegeben",
+        "Er überspringt eine Lücke, ohne dabei von etwas getragen zu werden",
+        "Er wird durch eine frei strömende Flüssigkeit übertragen"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-026": {
+      "headline": "Wo sich überschüssige Ladung ansammelt",
+      "insight": "Ladung, die sich auf einem Metallgegenstand ansammelt, sitzt auf der Außenseite und verteilt sich nicht in seinem Inneren. Faraday erklärt das, indem er über das Metall hinaus auf die umgebende Luft blickt. Die Ladung wird seiner Ansicht nach durch einen Spannungszustand im Isolator gehalten und kann deshalb nur dort auftreten, wo das Metall endet und der Isolator beginnt.",
+      "takeaway": "Schäle langsam eine Orange und achte darauf, wie viel von ihrem Duft in der Schale steckt und wie wenig in der Frucht.",
+      "sourceQuote": "Alle Ladung von Leitern befindet sich an ihrer Oberfläche, denn da sie wesentlich induktiver Natur ist, beginnt erst dort das Medium, das den notwendigen induktiven Zustand aufrechtzuerhalten vermag.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1301 (1839; Project Gutenberg #14986)",
+      "deepDive": "Andere hatten bereits festgestellt, dass sich Ladung an der Oberfläche sammelt. Faradays Beitrag bestand darin, das in großem Maßstab zu prüfen und eine Erklärung zu geben. Er ließ einen Würfel von zwölf Fuß Kantenlänge bauen, überzog ihn mit Metalldraht und Metallfolie und begab sich mit seinen Messgeräten hinein, während der Würfel stark geladen war. Im Inneren konnte er überhaupt nichts feststellen.\n\nDieser Versuch ist der Ursprung des faradayschen Käfigs. Der Metallrumpf eines Flugzeugs schützt seine Passagiere bei einem Blitzschlag auf ähnliche Weise, weil der Strom an der Außenseite bleibt.\n\nDie Bedingungen dieser Regel müssen genannt werden. Sie gilt für ruhende Ladung. Ein gewöhnlicher Strom in einem Draht fließt durch das gesamte Metall. Und wenn ein geladener Gegenstand in einen hohlen Leiter gehängt wird, ohne ihn zu berühren, tritt Ladung an der Innenwand auf, wie Faraday selbst später mit einem Eiseimer zeigte. Die heute übliche Erklärung ist, dass gleichnamige Ladungen sich abstoßen und sich möglichst weit voneinander entfernen.",
+      "bridgePrompt": "Was sehen Menschen an meiner Oberfläche, das ihnen nichts über mein Inneres verrät?",
+      "question": "Wo befindet sich Faraday zufolge die Ladung eines Leiters?",
+      "options": [
+        "Gleichmäßig verteilt durch das gesamte Metall",
+        "Im Mittelpunkt, fern von der umgebenden Luft",
+        "An der Oberfläche, wo der Isolator beginnt"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-027": {
+      "headline": "Sichtbares Licht zeigt nicht jede Ladung",
+      "insight": "Der Teil, der leuchtet, ist nicht alles, was sich abspielt. Faraday beschreibt ein Büschel elektrischen Lichts in der Luft und besteht darauf, nie behauptet zu haben, dass die Ladung dort aufhört, wo das Licht aufhört. Ringsum kann sich geladene Luft befinden, die kein Licht abgibt. Was wir sehen, kennzeichnet nur den Bereich mit der stärksten Aktivität.",
+      "takeaway": "Schau bei einem Abendspaziergang über den Rand des Lichtkegels einer Straßenlaterne hinaus und benenne drei Dinge, die im Dunkeln stehen.",
+      "sourceQuote": "Ich habe nirgends gesagt, noch folgt es daraus, dass die Luft nur dort geladen sei, wo das leuchtende Büschel erscheint.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1444 (1839; Project Gutenberg #14986)",
+      "deepDive": "Eine Büschelentladung ist ein schwaches, verzweigtes Leuchten, das an der Spitze eines stark geladenen Gegenstands auftreten kann. Seeleute kannten Ähnliches an den Spitzen von Masten und nannten es Elmsfeuer. In der zwölften Reihe untersuchte Faraday die Form des Leuchtens genau und fertigte Zeichnungen davon an.\n\nHier geht er auf ein mögliches Missverständnis ein. Die hellen Linien leuchten, erklärt er, weil entlang ihrer viel Elektrizität zu anderen Stellen weiterfließt. Die Luft links und rechts davon kann Ladung aufnehmen, ohne viel weiterzugeben, und bleibt daher dunkel. Er stellt sich die sichtbare Gestalt von einer unsichtbaren Schicht umgeben vor.\n\nSpätere Forschungen zeigten, dass das Licht von Gasatomen stammt, die angeregt wurden und anschließend Energie abgeben. Dies erfordert eine gewisse Heftigkeit, und schwächere elektrische Wirkungen hinterlassen für das Auge keine Spur. Genaues Beobachten war eine von Faradays großen Stärken, und dazu gehörte auch die Frage, was dem Auge entgehen würde. Dieselbe Frage lohnt sich bei jedem Bild, das nur den hellsten Teil einer Szene zeigt.",
+      "bridgePrompt": "Was entgeht mir, weil ich nur auf den hellsten Teil schaue?",
+      "question": "Was sagt Faraday über die Luft um das leuchtende Büschel?",
+      "options": [
+        "Sie muss ungeladen sein, weil sie dunkel bleibt",
+        "Auch sie kann geladen sein, obwohl sie dunkel bleibt",
+        "Sie muss zu schwach leuchten, um sichtbar zu sein"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-028": {
+      "headline": "Derselbe Strom kann unterschiedliche Wirkungen haben",
+      "insight": "Verfolgst du einen Strom auf seinem Weg, findest du an jeder Stelle dieselbe Menge. Faraday sagt, dass jeder Querschnitt mit jedem anderen übereinstimme. Die Wirkungen können ganz verschieden aussehen, hier Wärme, dort eine chemische Veränderung, anderswo ein Funke. Doch sie entsprechen einander mengenmäßig, und jede ließe sich in eine andere umwandeln.",
+      "takeaway": "Folge bei einem Spaziergang einem Bach und achte darauf, dass dasselbe Wasser an den engen Stellen schnell und an den breiten langsam fließt.",
+      "sourceQuote": "Daher muss der Querschnitt eines Stroms, verglichen mit anderen Querschnitten desselben Stroms, eine konstante Größe sein, wenn die ausgeübten Wirkungen gleicher Art sind; sind sie aber verschiedener Art, dann sind die Formen, unter welchen die Wirkungen hervorgebracht werden, einander äquivalent und lassen sich experimentell nach Belieben ineinander umwandeln.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1634 (1839; Project Gutenberg #14986)",
+      "deepDive": "Die Aussage stammt aus der dreizehnten Reihe, in der Faraday zu sagen versucht, was ein Strom im Allgemeinen ist. Er hatte die beiden Elektrizitäten stets gemeinsam in gleichen Mengen vorgefunden, niemals die eine ohne die andere. Also muss ein Strom auf seiner ganzen Länge etwas Ungeteiltes sein und kann nicht an einem Ende stärker sein.\n\nAnschließend nutzt er dies, um die Behauptungen anderer zu prüfen. Einige glaubten an Körper, die nur eine Art von Elektrizität leiten. Seiner Auffassung nach konnte das nicht richtig sein, weil dadurch das Gleichgewicht gestört würde.\n\nIn Physikbüchern steht noch heute, dass ein gleichmäßiger Strom an jeder Stelle eines einzelnen unverzweigten Weges gleich ist. Das ist eine Folge davon, dass Ladung nie verloren geht. Zwei Bedingungen sind zu beachten. Verzweigt sich der Weg, wird der Strom auf die Zweige verteilt. Und im Augenblick des Einschaltens muss er nicht überall gleich sein. Die Wirkungen unterscheiden sich, weil die Materialien verschieden sind, sodass ein dünner Glühfaden glüht, während das dicke Zuleitungskabel kühl bleibt.",
+      "bridgePrompt": "Was bleibt in meinem Alltag gleich, während alles um es herum anders aussieht?",
+      "question": "Was gilt für zwei beliebige Querschnitte ein und desselben Stroms?",
+      "options": [
+        "Sie sind nur dort gleich, wo ihre Wirkungen übereinstimmen",
+        "Sie werden kleiner, je weiter der Strom fließt",
+        "Sie sind auch bei verschiedenen Wirkungen gleich"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-029": {
+      "headline": "Ein Kristall ergibt kein allgemeines Gesetz",
+      "insight": "Ein aufregendes Ergebnis beweist etwas über einen Gegenstand. Faraday untersuchte einen Kristallwürfel und glaubte herausgefunden zu haben, dass Elektrizität in verschiedenen Richtungen unterschiedlich wirkt. Doch weitere Würfel verhielten sich nicht ebenso. Er vertraute noch immer dem, was er beim ersten gesehen hatte, wollte es aber nicht als ein Gesetz über Kristalle bezeichnen.",
+      "takeaway": "Kaufe eine zweite Schale Erdbeeren am selben Stand, bevor du Freunden erzählst, es sei der beste der Stadt.",
+      "sourceQuote": "Denn obwohl die Versuche mit dem ersten Würfel große Erwartungen erweckten, haben die folgenden Versuche keine Verallgemeinerung erlaubt.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1696 (1839; Project Gutenberg #14986)",
+      "deepDive": "In der vierzehnten Reihe fragt Faraday, ob die Anordnung der Teilchen in einem Kristall beeinflusst, wie sich die elektrische Wirkung durch ihn hindurch ausbreitet. Der Gedanke lag nahe, da Kristalle Licht in verschiedenen Richtungen unterschiedlich aufspalten und brechen. Der erste Würfel aus Bergkristall schien dies zu bestätigen, und er räumt ein, sich große Hoffnungen gemacht zu haben.\n\nAls die anderen Ergebnisse nicht übereinstimmten, suchte er nach etwas Besonderem am ersten Würfel. Er hatte einige leicht gefärbte Schichten. Könnten sie der Grund sein? Faraday erwägt das, erkennt, dass auch diese Erklärung nicht gut passt, und lässt die Frage offen.\n\nEs ist wichtig zu wissen, dass der Gedanke begründet war. Spätere, feinere Messungen zeigten, dass viele Kristalle, darunter Quarz, in verschiedenen Richtungen tatsächlich etwas unterschiedlich reagieren. Faradays Hoffnung kam der Wahrheit also nahe, und dennoch tat er recht daran, dies anhand seiner Belege nicht zu behaupten. Richtig zu raten ist nicht dasselbe wie etwas zu beweisen, und er berichtete nur, was er zeigen konnte.",
+      "bridgePrompt": "Wie oft muss etwas passieren, bevor ich es eine Regel nenne?",
+      "question": "Warum macht Faraday aus seinem ersten Ergebnis kein allgemeines Gesetz?",
+      "options": [
+        "Die anderen untersuchten Würfel ergaben nicht dasselbe",
+        "Der erste Würfel zerbrach vor Abschluss der Arbeiten",
+        "Der erste Würfel ergab einen Wert, den er für fehlerhaft hielt"
+      ]
+    },
+    "experimental-researches-electricity-vol-1-030": {
+      "headline": "Gleiche Endwerte können unterschiedliche Verläufe verbergen",
+      "insight": "Zwei Läufer können gleichzeitig das Ziel erreichen, obwohl ihr Rennen ganz unterschiedlich verlaufen ist. Faradays Gerät zeigte ihm, dass zwei elektrische Wirkungen dieselbe Endstärke erreichten. Doch es war zu langsam, um zu zeigen, ob sie diese gleich schnell erreichten. Gleiche Endergebnisse sagen nichts darüber aus, was unterwegs geschah.",
+      "takeaway": "Schmelze einen Eiswürfel in kühlem Wasser und einen anderen in warmem und sieh sowohl zwischendurch als auch am Ende nach.",
+      "sourceQuote": "Obwohl ich glaube, dass das Galvanometer, so verwendet, wie ich es beschrieben habe (1711. 1720.), vollkommen ausreicht, um zu beweisen, dass der endgültige Betrag der Wirkung auf jede der beiden Spulen oder der beiden Kerne A und B (1713. 1719.) gleich ist, so gibt es doch eine Wirkung, die aus der verschiedenen Wirkung zweier dazwischengebrachter Körper folgen könnte und die es nicht anzeigen würde.",
+      "sourceCitation": "Experimental-Untersuchungen über Elektrizität, Band I, Absatz 1730 (1839; Project Gutenberg #14986)",
+      "deepDive": "Diese Bemerkung schließt eine Reihe von Vergleichen in der vierzehnten Reihe ab. Faraday hatte unterschiedliche Materialien zwischen Spulen gebracht, etwa Kupfer, Schellack oder gewöhnliche Luft, um herauszufinden, ob sie den hindurchgehenden magnetischen Einfluss veränderten. Die Nadel zeigte, dass dies nicht der Fall war: Der Endbetrag war auf beiden Seiten gleich.\n\nDann denkt er über die Nadel nach. Sie braucht eine gewisse Zeit, um auszuschlagen, und die untersuchten Wirkungen bauen sich in einem winzigen Bruchteil dieser Zeit auf. Wenn sich die eine langsamer aufbaute als die andere, würde die Nadel das nicht anzeigen. Also weist er darauf hin, dass seine Versuche diese Möglichkeit nicht ausschließen können.\n\nEr hatte guten Grund, sich diese Frage zu stellen. Ein Kupferblech verzögert tatsächlich eine sich verändernde magnetische Wirkung, weil in ihm Ströme entstehen. Dies ließ sich zeigen, als schnellere Messgeräte aufkamen. Heute würde ein Ingenieur das Signal auf einem Oszilloskop beobachten, das seinen ganzen Verlauf von Augenblick zu Augenblick darstellt. Viele Messungen liefern aber noch immer nur eine Gesamtmenge, und eine Gesamtmenge verbirgt ihre eigene Vorgeschichte.",
+      "bridgePrompt": "Was entgeht mir, wenn ich nur darauf schaue, wie etwas ausgegangen ist?",
+      "question": "Was hat Faradays Messgerät möglicherweise nicht angezeigt?",
+      "options": [
+        "Dass die beiden Wirkungen am Ende unterschiedlich stark waren",
+        "Dass sich die beiden Wirkungen unterschiedlich schnell aufbauten",
+        "Dass die beiden Wirkungen verschiedene Ursachen hatten"
+      ]
+    }
+  }
+}
