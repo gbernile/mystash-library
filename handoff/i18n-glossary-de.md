@@ -337,3 +337,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | human-nature-social-order | Menschliche Natur und soziale Ordnung | Charles Horton Cooley | settled |
 
 | art-conversation | Die Grundsätze der Gesprächskunst | John Pentland Mahaffy | settled |
+
+| freedom-life | Die Freiheit des Lebens | Annie Payson Call | settled |
