@@ -376,3 +376,5 @@
 | emancipation-south-america | Title | “The Emancipation of South America” | Published French edition title not confirmed; literal “L’Émancipation de l’Amérique du Sud” used. |
 | canadian-dominion | Title | “The Canadian Dominion” | Published French edition title not confirmed; literal “Le Dominion du Canada” used. |
 | canadian-dominion | 020 | “twelve thousand Métis of the Red River Valley” (insight) | May conflate total Red River settlement population with the Métis population; not independently verified. French retained. |
+| long-white-cloud | Title | “The Long White Cloud (Ao Tea Roa)” | Published French edition title not confirmed; literal “Le Long Nuage blanc (Ao Tea Roa)” used. |
+| long-white-cloud | 016 | “station-bread” (sourceQuote) | Historical pastoral term interpreted as “pain de ferme d’élevage”; not independently verified. |
