@@ -1,0 +1,384 @@
+{
+  "language": "fr",
+  "book": "sidereal-messenger",
+  "title": "Le Messager des étoiles",
+  "author": "Galilée",
+  "reviewed": false,
+  "cards": {
+    "sidereal-messenger-001": {
+      "headline": "Galilée améliore ses lunettes par étapes",
+      "insight": "Galilée ne s’arrête pas une fois sa première lunette au point. Elle donne l’impression que les objets sont trois fois plus proches. La deuxième grossit plus de soixante fois, si l’on mesure la surface apparente, et la troisième près de mille fois. Chaque instrument ouvre la voie au suivant. En consacrant davantage de travail et d’argent aux lentilles, Galilée découvre un ciel que personne n’avait encore vu.",
+      "takeaway": "Améliore une caractéristique d’un outil dont tu te sers souvent, puis vérifie si le changement t’est vraiment utile.",
+      "sourceQuote": "Portant alors mon œil à la lentille concave, je vis les objets assez grands et proches à mon gré, car ils semblaient être au tiers de leur distance et neuf fois plus grands que lorsqu’on les voit à l’œil nu. Je construisis peu après une autre lunette avec plus de soin, qui grossissait les objets plus de soixante fois. Enfin, n’épargnant ni travail ni dépense, je réussis à me construire un instrument d’une telle qualité que les objets qu’on regarde à travers lui paraissent près de mille fois plus grands et plus de trente fois plus proches qu’à l’œil nu.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — construction de la lunette (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Au début du livre, Galilée raconte comment il en est venu à construire une lunette. Il avait entendu dire qu’un Hollandais avait fabriqué un appareil qui rapprochait les objets lointains. Il dit en avoir déduit le principe à partir de la théorie de la réfraction, puis avoir construit son propre appareil. C’était un tube de plomb muni de deux lentilles de verre, l’une bombée à l’avant, l’autre creuse du côté de l’œil.\n\nSes chiffres peuvent prêter à confusion, car il emploie deux mesures. Un objet qui semble trois fois plus proche semble aussi trois fois plus large ; il occupe donc neuf fois la surface. « Près de mille fois plus grand » revient ainsi à dire un peu plus de trente fois plus proche. Aujourd’hui, on exprime la puissance d’une lunette de la seconde façon, selon le degré de rapprochement apparent des objets, ce qui donne le chiffre le plus petit.\n\nGalilée n’a pas inventé la lunette et ne le prétend pas. Il se distingue par la rapidité avec laquelle il l’améliore et la braque vers le ciel, nuit après nuit. Un fort grossissement ne suffisait pas. Les lentilles devaient aussi être limpides, et la plupart de celles que l’on fabriquait à l’époque ne l’étaient pas.",
+      "bridgePrompt": "Comment Galilée a-t-il amélioré la lunette astronomique ?",
+      "question": "Quels changements Galilée apporte-t-il à ses lunettes successives ?",
+      "options": [
+        "Il augmente le grossissement à chaque modèle",
+        "Il réduit le grossissement à chaque modèle",
+        "Il garde le même grossissement d’un modèle à l’autre"
+      ]
+    },
+    "sidereal-messenger-002": {
+      "headline": "Un mur permet de tester une lunette",
+      "insight": "Pour vérifier la puissance d’une lunette, il suffit d’un mur et de deux morceaux de papier. Regarde le petit morceau d’un œil à travers la lunette et le grand de l’autre œil. S’ils te semblent de même taille, l’écart entre leurs dimensions te révèle le pouvoir de grossissement de l’instrument.",
+      "takeaway": "Mesure deux objets semblables avant de juger lequel est le plus grand à vue d’œil.",
+      "sourceQuote": "Mais afin que chacun puisse être un peu plus certain du pouvoir de grossissement de son instrument, il façonnera deux cercles, ou deux morceaux de papier carrés, dont l’un sera 400 fois plus grand que l’autre ; ce sera le cas quand le diamètre du plus grand sera vingt fois plus long que celui de l’autre. Puis il observera de loin en même temps les deux surfaces fixées au même mur, la petite d’un œil appliqué à la lunette et la grande de l’autre œil sans aucun secours ; car cela peut se faire sans difficulté au même instant, les deux yeux ouverts. Les deux figures paraîtront alors de même taille si l’instrument grossit les objets dans la proportion voulue.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — mesure du grossissement (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Galilée vient d’avertir ses lecteurs qu’il leur faut une bonne lunette pour voir ce qu’il a vu. Un appareil trop faible, prévient-il, ne leur montrera rien de tel. Il leur indique donc un moyen simple de le vérifier. Le grand carré est vingt fois plus large que le petit, de sorte que sa surface est quatre cents fois plus grande.\n\nL’astuce consiste à garder les deux yeux ouverts. Un œil reçoit l’image agrandie et l’autre l’image normale, et le cerveau les met côte à côte. Sans cette comparaison, on peut seulement dire que les objets semblent « bien plus grands ». Avec elle, on obtient un chiffre.\n\nSes lecteurs étaient dispersés à travers l’Europe, et beaucoup doutaient de ses affirmations. Une expérience que chacun pouvait faire chez soi les aidait à juger par eux-mêmes. Aujourd’hui, les fabricants calculent le grossissement d’après les lentilles et le mesurent à l’aide d’instruments. Sa méthode reste approximative, car les deux images sont rarement aussi nettes l’une que l’autre, mais elle fonctionne.",
+      "bridgePrompt": "Comment vérifier qu’un instrument grossissant agrandit les images autant qu’on le prétend ?",
+      "question": "Quelle est la surface du cercle d’essai le plus grand ?",
+      "options": [
+        "Quatre cents fois celle du petit cercle",
+        "Cent fois la surface du petit cercle",
+        "Deux cents fois la surface du petit cercle"
+      ]
+    },
+    "sidereal-messenger-003": {
+      "headline": "De petits trous mesurent les écarts entre étoiles",
+      "insight": "Pour décrire la position des étoiles, il faut mesurer les écarts qui les séparent. Galilée propose des plaques de métal percées de trous de différentes tailles, à placer sur la lentille de la lunette. Chaque trou laisse voir un champ d’une largeur connue. En changeant de plaque, il peut estimer le petit angle entre deux étoiles à une minute ou deux près.",
+      "takeaway": "Estime la largeur d’une table depuis un point fixe, puis mesure-la pour voir à quel point ton estimation était juste.",
+      "sourceQuote": "Connaissant ainsi le rapport de la distance E H à la ligne H I, nous pourrons trouver, au moyen d’une table de sinus, la grandeur de l’angle sous lequel l’objet H I est vu de l’œil, et nous trouverons qu’il ne mesure que quelques minutes. Mais si nous adaptons à la lentille C D de minces plaques de métal, percées les unes de plus grandes, les autres de plus petites ouvertures, en posant tantôt l’une tantôt l’autre sur la lentille, selon le besoin, nous obtiendrons à notre gré différents angles de vision d’un nombre plus ou moins grand de minutes, à l’aide desquels nous pourrons aisément mesurer les intervalles entre les étoiles séparées par une distance angulaire de quelques minutes, avec une marge d’erreur d’une ou deux minutes.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — distances angulaires (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Ce passage se trouve au début du livre, juste après les instructions pour construire et tester une lunette. L’instrument révèle des choses nouvelles dans le ciel. Il s’agit ensuite d’indiquer précisément où elles se trouvent, pour que quelqu’un d’autre puisse les retrouver et vérifier si elles se sont déplacées.\n\nLes distances dans le ciel se mesurent en angles. Un cercle entier compte 360 degrés, et chaque degré compte 60 minutes. La Lune fait environ 30 minutes de large. Deux étoiles qui semblent proches peuvent être à des distances très différentes de nous, et l’angle ne nous en dit rien. Il indique seulement l’écart apparent entre elles.\n\nGalilée promet d’exposer à une autre occasion la théorie complète de l’instrument. Sous cette forme, la méthode paraît douteuse, car couvrir une partie de la lentille avant réduit surtout la luminosité de l’image et change beaucoup moins sa largeur. Il a par la suite utilisé d’autres méthodes de mesure. Les petits angles sont malgré tout au cœur de son livre. Ils lui permettent de noter les déplacements des lunes de Jupiter d’une nuit à l’autre.",
+      "bridgePrompt": "Pourquoi les astronomes mesurent-ils des angles plutôt que des distances dans le ciel ?",
+      "question": "Que propose Galilée de mesurer avec ces ouvertures ?",
+      "options": [
+        "Les largeurs apparentes des disques des étoiles",
+        "Les petits écarts angulaires entre les étoiles",
+        "L’évolution des différentes phases de la Lune"
+      ]
+    },
+    "sidereal-messenger-004": {
+      "headline": "Une ombre irrégulière révèle les montagnes lunaires",
+      "insight": "Sur une sphère parfaitement lisse, la limite entre lumière et ombre serait une courbe régulière. Sur la Lune, cette ligne est dentelée. Des points lumineux dépassent dans l’obscurité, et des morceaux d’ombre s’avancent dans la lumière. Galilée en conclut que la Lune a des montagnes et des vallées, comme la Terre.",
+      "takeaway": "Observe la limite entre lumière et ombre sur la Lune par une soirée claire et dessine les irrégularités que tu peux discerner.",
+      "sourceQuote": "Les apparences dont nous pouvons tirer ces conclusions sont de la nature suivante : le quatrième ou cinquième jour après la nouvelle lune, lorsque la Lune se présente à nous avec des cornes lumineuses, la limite qui sépare la partie dans l’ombre de la partie éclairée ne s’étend pas en une ellipse continue, comme ce serait le cas pour un corps parfaitement sphérique, mais forme une ligne irrégulière, inégale et fort ondulée, telle que la représente la figure donnée ; car plusieurs excroissances lumineuses, si on peut les nommer ainsi, dépassent la limite entre ombre et lumière jusque dans la partie obscure, et, inversement, des zones d’ombre empiètent sur la lumière. Bien plus, une grande quantité de petites taches noirâtres, tout à fait séparées de la partie obscure, parsèment presque tout l’espace alors inondé de la lumière du Soleil, à l’exception de la seule partie qu’occupent les grandes et anciennes taches. J’ai remarqué que les petites taches dont je viens de parler ont toujours et dans tous les cas cette caractéristique commune : elles ont leur partie obscure du côté où se trouve le Soleil, et, du côté opposé au Soleil, des bords plus lumineux, comme si elles étaient couronnées de sommets brillants.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — irrégularité de la surface lunaire (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "De nombreux savants de l’époque enseignaient que les cieux étaient parfaits et que la Lune était une sphère lisse. Galilée regarde la Lune quatre ou cinq jours après la nouvelle lune, quand elle forme un croissant. Il étudie la limite entre sa partie diurne et sa partie nocturne, que les astronomes appellent aujourd’hui le terminateur.\n\nIl remarque aussi quantité de petites taches sombres dans la partie éclairée. Chacune a son côté obscur tourné vers le Soleil et un bord brillant du côté opposé. C’est exactement l’aspect qu’aurait un creux profond éclairé d’un côté par le Soleil bas sur l’horizon. Il le compare à une vallée terrestre à l’aube, obscure au fond alors que les versants en face du Soleil brillent déjà.\n\nLes taches correspondent à ce que nous appelons aujourd’hui des cratères. Galilée ne pouvait pas savoir que la plupart avaient été creusés par la chute de roches sur la Lune. Il n’était pas non plus le seul à braquer une lunette vers elle. En Angleterre, Thomas Harriot l’avait dessinée quelques mois auparavant, mais Galilée explique ce que signifie la ligne dentelée.",
+      "bridgePrompt": "Pourquoi la limite de l’ombre sur la Lune paraît-elle si inégale ?",
+      "question": "Quel aspect suggère que la surface de la Lune est irrégulière ?",
+      "options": [
+        "La ligne de séparation reste régulièrement courbée",
+        "La ligne de séparation garde une forme fixe",
+        "La ligne de séparation est dentelée et ondulée"
+      ]
+    },
+    "sidereal-messenger-005": {
+      "headline": "La lumière atteint d’abord les sommets",
+      "insight": "Avant le lever du Soleil, les sommets des montagnes sont déjà lumineux alors que les plaines en contrebas sont encore dans l’ombre. Puis la lumière descend les pentes jusqu’à ce que toutes les zones éclairées se rejoignent. Galilée observe le même phénomène sur la Lune, où des points lumineux isolés grandissent et se fondent dans la partie éclairée. La présence de hautes montagnes est l’explication la plus simple.",
+      "takeaway": "Observe dans quel ordre les rayons du Soleil du matin atteignent le sommet et le pied des bâtiments voisins.",
+      "sourceQuote": "Or, n’arrive-t-il pas sur la Terre, avant le lever du Soleil, que, tandis que la plaine est encore dans l’ombre, les cimes des plus hautes montagnes soient éclairées par les rayons du Soleil ? Peu après, la lumière ne s’étend-elle pas davantage, tandis que les parties centrales, plus étendues de ces montagnes s’éclairent ; enfin, une fois le Soleil levé, les parties éclairées des plaines et des collines ne se rejoignent-elles pas ?",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — sommets lunaires éclairés (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Galilée avait remarqué des points lumineux à l’intérieur de la partie obscure de la Lune, à quelque distance de la zone éclairée. Il a continué à observer. Au bout d’une heure ou deux, les points avaient grandi et rejoint le reste de la zone lumineuse, tandis que de nouveaux points apparaissaient plus loin dans l’obscurité.\n\nUn seul coup d’œil ne lui aurait montré que d’étranges petites taches. Leur évolution au fil du temps lui fournit l’indice, car elle correspond à quelque chose que chacun a vu sur Terre. La comparaison joue deux rôles. Elle explique la présence des points et prédit ce qui leur arrivera ensuite.\n\nC’est aussi une affirmation audacieuse. Si la Lune a des montagnes et des levers de soleil, elle ressemble à notre monde, alors que beaucoup de penseurs enseignaient que les cieux étaient faits d’une tout autre substance. La ressemblance a ses limites. La Lune n’a presque pas d’air, si bien que son ciel ne s’illumine pas à l’aube, et que son jour dure environ un mois.",
+      "bridgePrompt": "Pourquoi les montagnes de la Lune peuvent-elles s’illuminer avant le sol qui les entoure ?",
+      "question": "Quel spectacle terrestre aide à expliquer les points lumineux lunaires ?",
+      "options": [
+        "Les versants montagneux dans l’ombre des nuages",
+        "Les sommets éclairés avant les plaines",
+        "Les montagnes reflétées dans un lac tranquille"
+      ]
+    },
+    "sidereal-messenger-006": {
+      "headline": "Les ombres révèlent le relief lunaire",
+      "insight": "La lumière indique si une forme se dresse ou s’enfonce, à condition de savoir d’où elle vient. Une montagne est éclairée du côté tourné vers le Soleil. Un creux est éclairé du côté opposé, là où sa paroi reçoit les rayons. Galilée applique cette règle pour interpréter la surface lunaire.",
+      "takeaway": "Éclaire de côté avec une lampe un bol peu profond et un objet en relief, puis remarque de quel côté chacun brille.",
+      "sourceQuote": "Mais la partie la plus brillante ressort surtout près des taches, si bien qu’avant le premier quartier, comme vers le troisième quartier, autour d’une certaine tache dans la partie supérieure de la figure, c’est-à-dire dans la région septentrionale de la Lune, de vastes proéminences au-dessus et au-dessous de la tache atteignent une hauteur énorme, comme le montrent les illustrations. Avant le troisième quartier, cette même tache paraît ceinte de bords d’une teinte plus sombre qui, à l’image des très hautes cimes des montagnes, semblent plus obscurs du côté opposé au Soleil et plus clairs du côté tourné vers le Soleil. Mais il arrive le contraire dans le cas des cavités, car leur partie du côté opposé au Soleil paraît brillante, et celle qui est du côté le plus proche du Soleil, obscure et dans l’ombre.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — taches et crêtes lunaires (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Galilée décrit l’une des grandes zones sombres dans la partie septentrionale de la Lune et les hauteurs qui l’entourent. Il ne percevait pas la profondeur à travers sa lunette. Il ne disposait que d’une image plane faite de taches claires et sombres, et il devait trouver quelles formes pouvaient la produire.\n\nTu peux observer cette règle chez toi avec un bol et une pomme sous une lampe. Le côté de la pomme le plus proche de la lampe est éclairé. À l’intérieur du bol, la paroi la plus proche de la lampe est dans l’ombre, tandis que la paroi opposée est éclairée. Une fois la direction du Soleil connue, Galilée peut distinguer les deux formes sur la Lune.\n\nL’œil se laisse facilement tromper quand cette direction est inconnue. Beaucoup de gens, devant une photographie de cratères, voient des bosses au lieu de creux, et retourner l’image peut inverser l’effet. Nos yeux ont tendance à supposer que la lumière vient d’en haut. Le soin que Galilée met à noter où se trouve le Soleil l’aide à éviter cette erreur.",
+      "bridgePrompt": "Comment les ombres aident-elles à distinguer une bosse d’un creux ?",
+      "question": "En quoi les crêtes et les cavités diffèrent-elles dans ce passage ?",
+      "options": [
+        "Leurs surfaces sont aussi claires d’un côté que de l’autre",
+        "Leur répartition de lumière et d’ombre est inverse",
+        "Leur répartition de lumière et d’ombre est la même"
+      ]
+    },
+    "sidereal-messenger-007": {
+      "headline": "Pourquoi le rebord d’un cratère s’éclaire d’abord",
+      "insight": "Près du centre de la Lune, Galilée aperçoit un grand creux rond aux bords élevés. Le bord le plus éloigné est déjà éclairé alors que le fond reste en grande partie dans l’ombre. Il l’explique par une image tirée de notre monde : un pays comme la Bohême, entouré de tous côtés par un cercle de hautes montagnes.",
+      "takeaway": "Dirige une lampe vers une assiette creuse et remarque quand le bord le plus éloigné s’éclaire.",
+      "sourceQuote": "Le voici : le milieu de la Lune semble occupé par une certaine cavité, plus grande que toutes les autres et de forme parfaitement ronde. J’ai regardé cette dépression vers le premier comme vers le troisième quartier, et je l’ai représentée de mon mieux dans la seconde illustration déjà donnée. Elle offre, quant aux effets de lumière et d’ombre, le même aspect que sur Terre une région telle que la Bohême, si elle était enfermée de tous côtés par de très hautes montagnes disposées sur la circonférence d’un cercle parfait ; car cette région de la Lune est entourée de pics d’une hauteur si énorme que le côté le plus éloigné, voisin de la partie obscure de la Lune, se voit baigné de la lumière du Soleil avant que la limite de l’ombre et de la lumière n’atteigne le milieu de l’espace circulaire.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — une dépression lunaire circulaire (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Galilée dit qu’il ne doit en aucun cas oublier de mentionner ce trait, car il l’a remarqué avec quelque étonnement. Il l’a observé vers le premier et vers le troisième quartier de la Lune, quand la lumière venait de côtés opposés. Il l’a aussi dessiné pour ses lecteurs.\n\nLa Bohême, qui fait aujourd’hui partie de la République tchèque, forme bien un large bassin ceint de montagnes, si bien que les lecteurs instruits pouvaient aussitôt se représenter la scène. Dans sa comparaison, l’enceinte a la forme d’un cercle parfait et les sommets sont énormes. Ils reçoivent la lumière du Soleil bien avant qu’elle n’atteigne les terres basses au centre.\n\nDans son dessin, le creux est bien plus grand que ne paraît n’importe quel cratère vu depuis la Terre. Peut-être l’a-t-il agrandi pour que les lecteurs puissent bien discerner la forme. Les astronomes débattent encore de l’identité de ce cratère. On a longtemps pensé à Tycho, et beaucoup proposent aujourd’hui Albategnius. Ce n’est que des siècles plus tard qu’on a compris comment ces enceintes se forment, sous l’impact de roches venues de l’espace.",
+      "bridgePrompt": "Pourquoi le bord le plus éloigné d’un cratère lunaire brille-t-il en premier ?",
+      "question": "Comment Galilée décrit-il la grande dépression ?",
+      "options": [
+        "Un plateau circulaire dominant la plaine",
+        "Une plaine circulaire sans bord surélevé",
+        "Un creux circulaire entouré de hauts sommets"
+      ]
+    },
+    "sidereal-messenger-008": {
+      "headline": "Les marques fixes diffèrent des ombres passagères",
+      "insight": "Certaines taches sombres sur la Lune gardent toujours le même aspect, quel que soit l’angle des rayons du Soleil. D’autres bougent, se rétrécissent et disparaissent d’un jour à l’autre. Galilée en déduit que les taches variables sont des ombres, et que les taches stables correspondent à de véritables différences de terrain. En observant ce qui change, tu comprends la nature de ce que tu vois.",
+      "takeaway": "Photographie la même surface extérieure le matin et le soir pour distinguer les marques durables des ombres passagères.",
+      "sourceQuote": "Pourtant, dans les grandes taches, il existe bien quelques espaces un peu moins obscurs que les autres, comme je l’ai indiqué sur les illustrations, mais ces espaces ont toujours le même aspect et leur ombre ne s’accentue ni ne diminue ; il est vrai qu’ils paraissent tantôt un peu plus ombragés, tantôt un peu moins, mais le changement de couleur est très léger, selon que les rayons du Soleil les frappent plus ou moins obliquement ; de plus, ils se rattachent aux parties voisines des taches par une transition très progressive, de sorte que leurs limites se mêlent et se fondent dans la région environnante. Il en va tout autrement des taches qui occupent les parties les plus claires de la surface lunaire : comme si elles étaient des rochers escarpés aux nombreux pics raboteux et dentelés, elles ont des limites bien définies par le vif contraste de lumière et d’ombre. En outre, à l’intérieur de ces grandes taches, on voit certaines autres régions plus brillantes que la région environnante, et même certaines qui sont fort brillantes ; mais l’aspect de celles-ci, comme des parties plus obscures, est toujours le même ; il n’y a aucun changement de forme, de luminosité ou de profondeur d’ombre, de sorte qu’il devient certain et hors de doute que leur aspect est dû à une réelle dissemblance des parties, et non à de simples inégalités dans leur configuration, qui modifient de diverses façons les ombres des mêmes parties selon les variations de leur éclairement par le Soleil, comme il arrive réellement dans le cas des autres taches, plus petites, qui occupent la partie la plus claire de la Lune ; car de jour en jour elles changent, croissent, diminuent ou disparaissent, puisqu’elles n’ont pour origine que les ombres des saillies.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — régions lunaires claires et sombres (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Tout le monde peut voir les grandes zones sombres de la Lune sans lunette. Galilée les appelle les grandes et anciennes taches. Grâce à sa lunette, il découvre aussi beaucoup de petites taches, surtout dans les régions claires, et veut savoir s’il s’agit dans les deux cas du même phénomène.\n\nIl suit donc leur évolution tout au long du mois. Les petites ont des bords nets, elles grossissent puis disparaissent quand le Soleil se déplace au-dessus d’elles. Ce doivent être les ombres des sommets. Les grandes ont des bords aux contours diffus et conservent à peu près la même teinte. On y trouve des zones plus claires qui ne changent jamais non plus.\n\nIl avait raison de penser que le terrain était différent. Les zones sombres, que l’on appelle toujours des mers, sont des plaines de lave ancienne, et les hauts plateaux clairs sont constitués de roches plus pâles. Dans ce livre, Galilée soupçonnait que les zones sombres pouvaient être de l’eau. Cela s’est révélé faux, mais sa distinction entre ombre et surface reste valable.",
+      "bridgePrompt": "Comment Galilée a-t-il distingué les marques fixes des ombres ?",
+      "question": "Quelles marques Galilée estime-t-il ne pas être de simples ombres ?",
+      "options": [
+        "Celles qui changent beaucoup quand l’éclairage varie",
+        "Celles qui disparaissent quand la lumière environnante change",
+        "Celles qui restent reconnaissables quand la lumière change"
+      ]
+    },
+    "sidereal-messenger-009": {
+      "headline": "Une surface accidentée peut sembler lisse de profil",
+      "insight": "Si la Lune est si accidentée, pourquoi son bord paraît-il lisse ? Galilée répond en prenant l’exemple de la mer. Quand elle est agitée, les crêtes des vagues semblent former une ligne horizontale et les creux profonds qui les séparent sont cachés. De la même façon, les sommets de montagnes lointaines masquent les creux des rangées voisines, et le contour paraît continu.",
+      "takeaway": "Regarde de loin le long d’une rangée d’arbres, puis change de point de vue pour voir ce que le premier te cachait.",
+      "sourceQuote": "Ainsi, sur la Terre, les sommets de nombreuses montagnes proches les unes des autres paraissent situés dans un même plan, si le spectateur est très éloigné et placé à la même altitude. Ainsi encore, lorsque la mer est agitée, les crêtes des vagues semblent former un même plan, quoiqu’il se trouve entre les flots bien des gouffres et des abîmes, à ce point profonds que non seulement les coques, mais même les pavois, les mâts et les voiles de majestueux navires y sont cachés. Dès lors, comme à l’intérieur de la Lune, aussi bien que sur son pourtour, il existe un agencement multiple de saillies et de cavités, et que l’œil, qui les regarde de très loin, est situé à peu près dans le même plan que leurs sommets, nul ne doit s’étonner qu’elles se présentent au rayon visuel qui les effleure comme une ligne continue entièrement dépourvue d’inégalités.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — aspect de la circonférence lunaire (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Galilée soulève lui-même cette objection. Il reconnaît qu’elle pourrait sérieusement troubler ses lecteurs, car le bord rond de la Lune ne ressemble pas du tout à une roue dentée. S’il y avait des montagnes partout, on s’attendrait à en voir sur ce bord. Il préfère répondre à ce doute plutôt que de laisser un détracteur le formuler.\n\nSa réponse repose sur le point de vue de l’observateur. Au bord de la Lune, on regarde en rasant la surface, non en la surplombant. Les sommets d’une rangée comblent les intervalles de celle qui se trouve derrière. Des navires entiers peuvent disparaître entre les vagues, dit-il, alors que de loin la mer semble toujours plate.\n\nIl ajoute une seconde raison : une sorte de vapeur autour de la Lune qui brouille son contour. Sur ce point, il se trompait, car la Lune n’a presque pas d’atmosphère. De meilleures lunettes ont aussi montré que son bord présente en fait de légères irrégularités. Lors d’une éclipse totale, les derniers rayons du Soleil brillent à travers les vallées lunaires comme une rangée de grains lumineux.",
+      "bridgePrompt": "Pourquoi une Lune accidentée peut-elle sembler avoir un contour lisse ?",
+      "question": "Pourquoi les montagnes lunaires peuvent-elles former un contour apparemment lisse ?",
+      "options": [
+        "Les crêtes proches masquent les creux entre elles",
+        "Les crêtes éloignées s’aplanissent au bord de la Lune",
+        "Le bord de la Lune est constitué d’un terrain lisse"
+      ]
+    },
+    "sidereal-messenger-010": {
+      "headline": "Un triangle mesure une hauteur lointaine",
+      "insight": "Personne n’a eu besoin de gravir une montagne lunaire pour la mesurer. Galilée voit un sommet éclairé par le Soleil à quelque distance dans la partie sombre de la Lune. Il connaît sa distance à la limite éclairée et la largeur de la Lune. Grâce à un triangle rectangle, ces deux chiffres donnent sa hauteur.",
+      "takeaway": "Dessine un triangle rectangle pour évaluer une hauteur inaccessible à partir de mesures que tu peux prendre sans danger.",
+      "sourceQuote": "Alors l’arc C A ou la ligne droite C D vaudra 100 de ces unités, puisque C E en contient 1000. La somme des carrés de D C et C E est donc de 1 010 000, et le carré de D E lui est égal ; par conséquent, E D tout entier sera supérieur à 1004 et A D sera supérieur à 4 de ces unités, puisque C E en contenait 1000.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — estimation de la hauteur des montagnes lunaires (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "La lumière du Soleil qui atteint le sommet effleure aussi le sol à la limite entre jour et nuit. Ce rayon forme un côté d’un triangle. Le rayon de la Lune en forme un autre. Le troisième va du centre de la Lune au sommet de la montagne. Galilée applique l’ancienne règle de Pythagore : il additionne deux carrés et trouve le côté le plus long.\n\nDans son exemple, le rayon est de 1000 unités et le sommet est éclairé à 100 unités de distance. Le côté long mesure un peu plus de 1004, donc la montagne se dresse à plus de 4 unités au-dessus du sol. Sur la Lune, cela signifie plus de quatre milles italiens, environ 6 kilomètres.\n\nLa méthode est bonne et a longtemps été employée. Sa conclusion comporte une grosse erreur. Il pensait qu’aucune montagne sur Terre n’atteignait même un mille, aussi jugeait-il les sommets lunaires plus hauts que les nôtres. L’Everest mesure près de 9 kilomètres de haut (5,5 milles). Son estimation lunaire était elle aussi un peu élevée pour la plupart des sommets, mais pas de beaucoup.",
+      "bridgePrompt": "Comment la géométrie peut-elle révéler la hauteur d’une montagne sur la Lune ?",
+      "question": "Qu’est-ce que Galilée additionne dans son calcul ?",
+      "options": [
+        "Les carrés de deux côtés d’un triangle",
+        "Les longueurs de deux côtés d’un triangle",
+        "Les angles de deux sommets d’un triangle"
+      ]
+    },
+    "sidereal-messenger-011": {
+      "headline": "Un croissant brillant peut masquer la Lune sombre",
+      "insight": "La partie sombre d’un croissant de Lune luit faiblement, mais les cornes brillantes nous éblouissent et nous ne le remarquons pas. Galilée suggère de se placer de sorte qu’un toit ou une cheminée masque ces cornes. Alors apparaît la douce lumière qui baigne le reste de la Lune. Parfois, masquer ce qu’on a de plus lumineux sous les yeux permet de mieux voir.",
+      "takeaway": "Protège un écran peu lumineux de l’éclat d’une lampe proche pour voir si ses détails deviennent plus lisibles.",
+      "sourceQuote": "Au premier coup d’œil, seul un fin contour paraît briller, à cause de la partie plus sombre du ciel qui le jouxte ; tandis qu’au contraire le reste de la surface semble obscur, en raison de la proximité des cornes lumineuses, qui trouble la netteté de notre vue. Mais si quelqu’un se place de telle sorte que, par l’interposition d’un toit, d’une cheminée ou de quelque autre objet entre sa vue et la Lune, à une distance toutefois considérable de son œil, les cornes lumineuses soient cachées et que le reste du disque lunaire demeure exposé à sa vue, il trouvera alors que cette région de la Lune, quoique privée de la lumière du Soleil, luit aussi d’un éclat considérable, et cela surtout si les ténèbres de la nuit se sont déjà épaissies par l’absence du Soleil ; car sur un fond plus sombre, la même lumière paraît plus brillante.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — observation de la faible clarté de la surface lunaire (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Dans cette partie du livre, Galilée s’intéresse à une lumière pâle que l’on remarquait depuis des siècles. Peu avant et peu après la nouvelle lune, le disque entier est visible, même si le Soleil n’en éclaire qu’un mince croissant. On parle aujourd’hui souvent de lumière cendrée.\n\nIl commence par un conseil pratique, qui ne nécessite aucune lunette. Les cornes sont si brillantes qu’elles gênent notre vue de ce qui se trouve à côté. Le bord d’un toit à quelque distance permet de les dissimuler et de dégager le reste. Attendre qu’il fasse bien nuit aide aussi, car la même lumière paraît plus forte sur un fond plus sombre.\n\nLa cheminée n’ajoute aucune lumière à la Lune. Elle ne fait que supprimer l’éblouissement, et cela suffit à changer ce que nous pouvons voir. Les astronomes emploient toujours le même principe. Un instrument appelé coronographe masque le disque du Soleil ou d’une étoile, afin que l’on puisse photographier un objet beaucoup moins lumineux à côté.",
+      "bridgePrompt": "Pourquoi le fait de masquer une lumière vive permet-il de mieux voir des objets peu lumineux ?",
+      "question": "Qu’est-ce qui aide à faire apparaître la faible lumière de la surface lunaire ?",
+      "options": [
+        "Observer les cornes brillantes en plein midi",
+        "Masquer la région peu lumineuse aux yeux",
+        "Masquer à la vue les cornes brillantes"
+      ]
+    },
+    "sidereal-messenger-012": {
+      "headline": "Pourquoi Galilée dit que la Lune est opaque",
+      "insight": "Certains pensaient que la faible lueur de la Lune venait de la lumière du Soleil qui la traversait de part en part. Galilée repère la faille de cette explication. Le Soleil éclaire toujours une moitié de la Lune, donc une telle lueur resterait constante tout le mois. En réalité, elle s’atténue à mesure que la Lune approche du premier quartier. Une bonne explication doit aussi rendre compte des changements.",
+      "takeaway": "Note ce que prédisent deux explications avant de vérifier laquelle correspond à une observation de la vie quotidienne.",
+      "sourceQuote": "Mais il est tout aussi insoutenable que cette lumière provienne du Soleil qui pénètre de sa lumière la masse solide de la Lune et la rend lumineuse. Car alors cette lumière ne diminuerait jamais, puisque l’hémisphère de la Lune est toujours éclairé par le Soleil, sauf au moment d’une éclipse lunaire ; tandis qu’en réalité elle décroît rapidement quand la Lune approche de la fin de son premier quartier, et lorsqu’elle a dépassé son premier quartier, elle devient tout à fait terne.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — autres explications de la lumière secondaire (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Galilée passe en revue les explications de la pâle lumière sur la partie obscure de la Lune. Certains disaient que la Lune luisait d’elle-même. D’autres disaient que la lumière venait des étoiles ou de Vénus, une idée qu’il qualifie d’enfantine. Il s’intéresse ensuite à la possibilité d’une Lune en partie translucide.\n\nIl ne se contente pas de dire que cela semble improbable. Il se demande ce que nous verrions si c’était vrai, puis il compare ce résultat à ce que nous montre le ciel. Les deux ne concordent pas. Une fois toutes les explications concurrentes écartées de cette manière, il ne reste qu’un corps susceptible d’envoyer de la lumière sur la Lune : la Terre.\n\nProcéder par élimination ne fonctionne que si la liste des possibilités est complète, et il est facile d’en oublier une. Dans ce cas, il avait raison. Les roches lunaires rapportées par les astronautes sont solides et sombres, et aucune lumière du Soleil ne traverse la Lune. La lueur va et vient suivant les phases de la Terre telle qu’on la voit depuis la Lune.",
+      "bridgePrompt": "Pourquoi Galilée a-t-il rejeté l’idée que la lumière du Soleil traverse la Lune ?",
+      "question": "Pourquoi Galilée rejette-t-il l’explication de la lumière qui traverse la Lune ?",
+      "options": [
+        "Elle n’explique pas les variations de la lueur",
+        "Elle n’explique pas la forme de la Lune",
+        "Elle n’explique pas la taille de la Lune"
+      ]
+    },
+    "sidereal-messenger-013": {
+      "headline": "La Terre renvoie la lumière vers la Lune",
+      "insight": "La Lune éclaire nos nuits, et la Terre lui rend la pareille. Vers la nouvelle lune, le côté de la Terre qui fait face à la Lune est en plein soleil et renvoie la lumière vers le sol lunaire obscur. Voilà pourquoi nous distinguons faiblement tout le disque. Lorsque l’angle change, la lueur s’atténue.",
+      "takeaway": "Cherche le contour pâle du disque lunaire à côté du croissant lumineux par une soirée claire.",
+      "sourceQuote": "Mais le bienfait de la lumière de la Lune pour la Terre est compensé en retour par le bienfait de la lumière de la Terre pour elle ; car lorsque la Lune se trouve près du Soleil, au temps de la conjonction, elle a devant elle toute la superficie de l’hémisphère de la Terre qui est exposé au Soleil et vivement éclairé de ses rayons, et elle reçoit ainsi la lumière réfléchie par la Terre. En raison de cette réflexion, l’hémisphère de la Lune le plus proche de nous, quoique privé de la lumière du Soleil, paraît d’un éclat considérable. Ensuite, lorsqu’elle s’est éloignée du Soleil d’un quart de cercle, la Lune ne voit éclairée que la moitié de l’hémisphère de la Terre, c’est-à-dire la moitié occidentale, car l’autre, l’orientale, est couverte des ombres de la nuit ; la Lune est donc moins vivement éclairée par la Terre, et cette lumière secondaire nous paraît en conséquence plus faible.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — lumière de la Terre et phases lunaires (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Voilà la réponse de Galilée à l’énigme de la pâle lumière sur la partie obscure de la Lune. La lumière fait un long détour. Elle va du Soleil à la Terre, de la Terre à la Lune, puis revient jusqu’à nos yeux.\n\nImagine que tu te trouves sur la Lune. La Terre passerait par plusieurs phases, comme la Lune pour nous, mais dans l’ordre inverse. Quand nous voyons la nouvelle lune, là-bas on verrait une Terre pleine. Une semaine plus tard, la moitié de notre globe serait sombre, donc moins de lumière atteindrait la Lune. Cela explique que la lueur s’atténue vers le premier quartier.\n\nD’autres avaient déjà eu la même idée. Léonard de Vinci l’avait consignée dans ses carnets un siècle auparavant environ, mais ceux-ci n’avaient pas été publiés. Pour Galilée, la découverte avait un sens plus large. Si la Terre brille comme les autres planètes, c’est peut-être qu’elle en est une. Les nuages et les océans font de la Terre un miroir bien plus efficace que la Lune couverte de poussière.",
+      "bridgePrompt": "Pourquoi la lumière cendrée est-elle à son maximum vers la nouvelle lune ?",
+      "question": "D’où vient la lumière secondaire de la Lune selon cette explication ?",
+      "options": [
+        "De la lumière du Soleil renvoyée par Mars",
+        "De la lumière du Soleil qui traverse la Lune",
+        "De la lumière du Soleil renvoyée par la Terre"
+      ]
+    },
+    "sidereal-messenger-014": {
+      "headline": "L’éclat d’une étoile la fait paraître plus grande",
+      "insight": "Les étoiles semblent plus grandes la nuit qu’elles ne paraissent en réalité, car chacune porte une couronne de lumière éblouissante. Quand une étoile brillante apparaît au crépuscule, ce n’est qu’un point minuscule. L’étoile n’a pas changé, seule l’obscurité qui l’entoure a changé. La luminosité peut tromper l’œil sur les dimensions.",
+      "takeaway": "Compare l’aspect d’une lumière lointaine et fixe avant et après que le ciel s’assombrisse.",
+      "sourceQuote": "Mais en voici la raison : lorsque nous regardons les étoiles à l’œil nu, elles ne se présentent pas à nous dans leur grandeur réelle et dépouillée, mais rayonnantes d’un certain éclat et bordées de rayons scintillants, surtout lorsque la nuit est fort avancée ; de ce fait, elles paraissent bien plus grandes que si on les dépouillait de ces franges accessoires, car l’angle sous lequel elles se présentent à l’œil est déterminé non par le disque proprement dit de l’étoile, mais par l’éclat qui l’entoure si largement. Peut-être le comprendrez-vous surtout par ce fait bien connu que, lorsque les étoiles se lèvent juste au coucher du Soleil, au début du crépuscule, elles paraissent fort petites, bien qu’il puisse s’agir d’étoiles de première magnitude ; et même la planète Vénus, lorsqu’il arrive qu’elle s’offre à la vue en plein jour, est si petite à voir qu’elle semble à peine égaler une étoile de dernière magnitude. Il en va autrement des autres objets, et même de la Lune, qui, vue dans la lumière de midi ou au plus profond de la nuit, paraît toujours de la même grandeur.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — aspect des étoiles (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Galilée a remarqué quelque chose d’étrange. Sa lunette fait paraître la Lune beaucoup plus grande, alors que les étoiles ne semblent grossir que légèrement. Il l’explique en examinant la manière dont nous voyons les étoiles sans lunette. Les rayons qui semblent en jaillir les font déjà paraître grandes.\n\nIl donne des exemples tirés de l’expérience quotidienne. La planète Vénus est éblouissante la nuit, mais paraît comme un point minuscule quand on peut la repérer de jour. Un nuage mince ou un verre sombre supprime la frange. Une lunette la supprime aussi, dit-il, de sorte qu’il reste moins à grossir. La Lune a, elle, un véritable disque et garde la même taille à midi ou à minuit.\n\nIl avait raison de penser qu’une bonne part de ce que nous voyons est un éblouissement, produit en partie à l’intérieur même de nos yeux. Il pensait encore que la lunette montrait le disque véritable des étoiles. Elles sont si lointaines que même leurs disques vus dans sa lunette étaient un effet d’optique. On n’a pu mesurer les véritables dimensions des étoiles qu’au XXe siècle.",
+      "bridgePrompt": "Pourquoi les étoiles brillantes paraissent-elles plus grandes à mes yeux ?",
+      "question": "Quel aspect ont parfois les étoiles au début du crépuscule ?",
+      "options": [
+        "Elles sont rondes même quand elles sont très pâles",
+        "Elles sont petites même quand elles sont très brillantes",
+        "Elles sont plus grandes même quand elles sont très pâles"
+      ]
+    },
+    "sidereal-messenger-015": {
+      "headline": "Pourquoi les planètes paraissent plus rondes à la lunette",
+      "insight": "À travers une lunette, les planètes deviennent de petits disques ronds, comme de petites lunes. Les étoiles restent des points étincelants avec des rayons, mais plus brillants. La lunette montre donc une différence réelle entre deux sortes de lumières qui se ressemblent beaucoup à l’œil nu. Les observer côte à côte permet de voir ce qui les distingue.",
+      "takeaway": "Compare une photo de planète et une image d’étoile, et repère laquelle laisse voir un disque.",
+      "sourceQuote": "La différence entre l’aspect des planètes et celui des étoiles fixes paraît aussi digne d’attention. Les planètes présentent leurs disques parfaitement ronds, tout comme s’ils avaient été décrits au compas, et paraissent autant de petites lunes entièrement éclairées et de forme globuleuse ; mais les étoiles fixes ne semblent pas, à l’œil nu, limitées par un contour circulaire ; elles ressemblent plutôt à des foyers de lumière jetant de toutes parts des rayons fort scintillants, et à la lunette elles paraissent de la même forme que lorsqu’on les regarde simplement, mais tellement plus grandes qu’une étoile de cinquième ou sixième magnitude semble égaler Sirius, la plus grande de toutes les étoiles fixes.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — planètes et étoiles fixes (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Pour la plupart des gens de l’époque de Galilée, une planète était une étoile errante. Elle ressemblait aux autres, simplement elle se déplaçait. Dans cette partie du livre, Galilée décrit ce qu’ajoute la lunette. Une planète paraît aussi ronde que si on l’avait dessinée au compas. Une étoile garde son scintillement.\n\nLa raison en est la distance. Les planètes appartiennent à notre propre système solaire : elles sont assez proches pour qu’on puisse y distinguer un disque. Les étoiles sont immensément plus éloignées. Même une étoile bien plus grande que le Soleil se réduit à un point. Ce qu’une lunette peut montrer dépend de la taille apparente d’un objet vu d’ici, et sa taille réelle peut être tout autre.\n\nGalilée n’avait pas d’explication complète. Il prenait le surcroît d’éclat des étoiles pour une augmentation de taille, et il n’avait aucun moyen de mesurer leur éloignement. La différence qu’il observait cadrait tout de même avec l’idée, partagée par certains disciples de Copernic, que les étoiles sont très lointaines. L’idée cadrait aussi avec le fait que les planètes brillent en réfléchissant la lumière du Soleil.",
+      "bridgePrompt": "Pourquoi les planètes ressemblent-elles à des disques, et les étoiles à des points le plus souvent ?",
+      "question": "Quel contraste Galilée décrit-il ?",
+      "options": [
+        "Les planètes paraissent rondes, les étoiles scintillantes",
+        "Les étoiles paraissent rondes, les planètes scintillantes",
+        "Les étoiles et les planètes paraissent également rondes"
+      ]
+    },
+    "sidereal-messenger-016": {
+      "headline": "Comment Galilée cartographie les étoiles devenues visibles",
+      "insight": "La lunette de Galilée révèle tant de nouvelles étoiles dans Orion qu’il ne peut pas toutes les dessiner. Il choisit le Baudrier et l’Épée et ajoute quatre-vingts étoiles nouvelles. Les étoiles connues sont grandes et leur contour est double ; les nouvelles sont petites et tracées d’un seul trait. Le lecteur voit aussitôt ce que la lunette a apporté.",
+      "takeaway": "Utilise deux symboles différents sur une carte dessinée à la main pour distinguer les lieux que tu as visités de ceux que tu comptes explorer.",
+      "sourceQuote": "Pour cette raison, j’ai choisi les trois étoiles du Baudrier d’Orion et les six de son Épée, groupes connus depuis longtemps, et j’y ai ajouté quatre-vingts autres étoiles récemment découvertes dans leur voisinage, en conservant le plus exactement possible les intervalles qui les séparent. Les étoiles bien connues ou anciennes, par souci de distinction, je les ai représentées de plus grande taille et j’en ai tracé le contour d’un double trait ; les autres, invisibles à l’œil nu, je les ai marquées plus petites et d’un seul trait. J’ai également conservé autant que je l’ai pu les différences de grandeur.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — carte d’Orion (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Son premier projet était de cartographier toute la constellation. Il y a renoncé, submergé par le nombre d’étoiles et manquant de temps. Dans un ou deux degrés, dit-il, il y a plus de cinq cents étoiles nouvelles près des anciennes. Il choisit donc un petit échantillon et le dessine avec soin.\n\nLe choix de l’endroit est judicieux. Presque tout le monde sait trouver les trois étoiles du Baudrier d’Orion : les lecteurs ont donc un repère familier. Les différents symboles séparent les étoiles connues de longue date des nouvelles. Quelqu’un qui disposait d’une lunette pouvait emporter la page dehors et vérifier.\n\nLa carte indique honnêtement ses limites. Il dit avoir conservé les distances « le plus exactement possible » et les différences d’éclat autant qu’il l’a pu. Elle montre l’aspect des étoiles vues de la Terre sans rien indiquer de leur éloignement. Certaines qui semblent voisines se trouvent loin derrière les autres. Il nous dit aussi qu’il en a laissé beaucoup de côté.",
+      "bridgePrompt": "Comment Galilée a-t-il représenté les étoiles récemment découvertes sur ses cartes ?",
+      "question": "Comment Galilée a-t-il représenté les étoiles déjà connues ?",
+      "options": [
+        "Par de petits symboles à double contour",
+        "Par de grands symboles à double contour",
+        "Par de grands symboles à simple contour"
+      ]
+    },
+    "sidereal-messenger-017": {
+      "headline": "Six étoiles bien connues cachent tout un amas",
+      "insight": "La plupart des gens comptent six étoiles dans les Pléiades. À travers la lunette, Galilée en trouve plus de quarante autres serrées entre elles. Elles avaient toujours été là, trop peu lumineuses pour nos yeux. Ce que nous pouvons voir sans aide ne représente qu’une petite partie de ce qui existe, même dans un endroit que nous connaissons bien.",
+      "takeaway": "Trouve les Pléiades par une soirée claire et compte les points que tu arrives à voir sans instrument.",
+      "sourceQuote": "Pour second exemple, j’ai représenté les six étoiles de la constellation du Taureau appelées Pléiades (je dis six à dessein, car la septième n’est guère jamais visible), groupe d’étoiles enfermé dans les cieux en un espace fort étroit. Près d’elles se trouvent plus de quarante autres étoiles invisibles à l’œil nu, dont aucune n’est éloignée de bien plus d’un demi-degré de l’une quelconque des six susdites ; je n’en ai porté que trente-six sur ma figure. J’ai conservé leurs intervalles, leurs magnitudes et la distinction entre étoiles anciennes et nouvelles, tout comme dans le cas de la constellation d’Orion.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — les Pléiades (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Les Pléiades sont un joli petit groupe d’étoiles dans la constellation du Taureau. On les appelle souvent les Sept Sœurs, du nom de personnages de la mythologie grecque. Galilée précise qu’il écrit six à dessein, parce que la septième n’est presque jamais visible. Il compte ce qu’il voit sans se soucier de la tradition.\n\nC’est son deuxième exemple, après Orion. Il dessine trente-six des étoiles nouvelles et conserve les mêmes symboles, afin que l’on distingue les anciennes des nouvelles. Toutes se trouvent à environ un demi-degré des six étoiles brillantes. Même cette minuscule portion du ciel était bien peuplée.\n\nLe nombre d’étoiles que tu peux compter dépend de ta vue et de l’obscurité du ciel. Certaines personnes qui ont une vue perçante en distinguent sept, huit ou plus. Les astronomes ont depuis découvert que les Pléiades forment une véritable famille. Plus de mille étoiles sont nées ensemble d’un même nuage et voyagent encore ensemble. Galilée ne pouvait pas le savoir d’après un dessin.",
+      "bridgePrompt": "Pourquoi certaines personnes comptent-elles plus d’étoiles que d’autres dans les Pléiades ?",
+      "question": "Pourquoi Galilée précise-t-il qu’il y a six étoiles bien connues ?",
+      "options": [
+        "La septième est en dehors de cette région du ciel",
+        "La septième est rarement visible sans instrument",
+        "La septième est toujours cachée par la Terre"
+      ]
+    },
+    "sidereal-messenger-018": {
+      "headline": "La Voie lactée se décompose en innombrables étoiles",
+      "insight": "Depuis des siècles, on débattait de la nature de la Voie lactée. Galilée y braque sa lunette et voit des étoiles, plus que quiconque ne pourrait en compter. La bande pâle est leur lumière mêlée. Une seule observation précise résout ce que de longues discussions n’avaient pu trancher, et toute personne disposant d’une lunette peut le vérifier.",
+      "takeaway": "Regarde une image détaillée de la Voie lactée et repère les endroits où les étoiles se fondent en une bande lumineuse.",
+      "sourceQuote": "Le prochain objet que j’ai observé est l’essence ou la substance de la Voie lactée. À l’aide d’une lunette, chacun peut la contempler d’une manière qui frappe si distinctement les sens que toutes les disputes qui ont tourmenté les philosophes pendant tant de siècles sont dissipées d’un seul coup par l’irrécusable témoignage de nos yeux, et que nous voilà affranchis des disputes de mots sur ce sujet ; car la Galaxie n’est rien d’autre qu’une masse d’innombrables étoiles groupées en amas. En quelque partie qu’on y dirige la lunette, aussitôt une vaste foule d’étoiles s’offre à la vue ; beaucoup sont assez grandes et extrêmement brillantes, mais le nombre des petites est tout à fait impossible à déterminer.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — la Voie lactée (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "À l’œil nu, la Voie lactée est un pâle fleuve nuageux qui traverse le ciel nocturne. Certains penseurs anciens avaient deviné qu’elle était faite d’étoiles. D’autres, à la suite d’Aristote, croyaient à quelque chose qui brillait dans les hautes couches de l’air. Nul ne pouvait prouver qui avait raison, car personne n’en voyait assez.\n\nGalilée savoure manifestement ce moment. Il écrit que les disputes qui ont « tourmenté les philosophes pendant tant de siècles » sont balayées d’un seul coup. Où qu’il braque l’instrument, une foule d’étoiles apparaît. Certaines sont grandes et brillantes, les petites sont innombrables.\n\n« Rien d’autre » que des étoiles était une formule un peu trop forte. La Voie lactée renferme aussi d’immenses nuages de gaz et de poussière et une grande quantité de matière qui n’a jamais été observée directement. Nous savons maintenant que c’est notre propre galaxie, vue de l’intérieur, et qu’elle compte largement plus de cent milliards d’étoiles. Avec une lunette toute petite, Galilée avait saisi l’essentiel.",
+      "bridgePrompt": "Qu’ont révélé les lunettes astronomiques sur la Voie lactée ?",
+      "question": "Que voit Galilée à travers la lunette ?",
+      "options": [
+        "Une vaste foule d’étoiles distinctes",
+        "Un seul disque planétaire scintillant",
+        "Un vaste nuage de lumière uniforme"
+      ]
+    },
+    "sidereal-messenger-019": {
+      "headline": "Galilée découvre des étoiles dans une tache lumineuse",
+      "insight": "À l’œil nu, Præsepe n’est qu’une petite tache brumeuse. La lunette de Galilée y fait apparaître plus de quarante étoiles distinctes. Ce qu’on appelait un nuage était une foule d’étoiles trop peu lumineuses et trop proches les unes des autres pour que nos yeux les distinguent. Ce qui paraît flou dans son ensemble peut se décomposer en éléments nets si tu disposes d’un meilleur moyen de regarder.",
+      "takeaway": "Agrandis une photo où une zone semble brumeuse et regarde si elle contient des détails distincts.",
+      "sourceQuote": "Le second groupe contient la nébuleuse appelée Præsepe, qui n’est pas une seule étoile, mais un amas de plus de quarante petites étoiles. J’ai relevé trente-six étoiles, outre les Aselli, disposées dans l’ordre de la figure ci-jointe.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — la nébuleuse appelée Præsepe (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Præsepe se trouve dans la constellation du Cancer. Son nom signifie mangeoire, et les deux étoiles qui l’avoisinent sont appelées Aselli, les petits ânes qui y mangent. Aujourd’hui, on le connaît souvent sous le nom de la Ruche. Galilée dessine trente-six de ses étoiles et les ânes, et place ce dessin juste après celui d’un groupe d’étoiles dans la tête d’Orion.\n\nLes astronomes d’autrefois appelaient ces taches des nébuleuses, du mot latin qui désigne la brume. Ce nom décrivait leur aspect. Beaucoup de gens croyaient qu’il s’agissait de parties plus épaisses du ciel qui réfléchissaient la lumière. Galilée dit que ce sont des groupes de petites étoiles dont les rayons se confondent.\n\nIl avait raison dans ce cas, mais il est allé trop loin en appliquant cette explication à toutes les taches brumeuses. Certaines nébuleuses sont bel et bien des nuages de gaz et de poussière, comme celle, brillante, située dans l’Épée d’Orion. D’autres sont des galaxies entières très éloignées de la nôtre. Pour les distinguer, il a fallu aux astronomes trois siècles de plus et de bien meilleurs instruments.",
+      "bridgePrompt": "Pourquoi Galilée appelait-il certains amas d’étoiles des nébuleuses ?",
+      "question": "Qu’est-ce que Galilée a découvert dans Præsepe ?",
+      "options": [
+        "Une tache de lumière dépourvue d’étoiles",
+        "Une grande étoile entourée d’une faible frange",
+        "De nombreuses petites étoiles formant un amas"
+      ]
+    },
+    "sidereal-messenger-020": {
+      "headline": "Les nuages interrompent les observations de Jupiter",
+      "insight": "Galilée découvre de petites étoiles à côté de Jupiter et, le lendemain soir, elles ne sont pas là où elles devraient être. Il a hâte de regarder à nouveau, mais les nuages couvrent le ciel. Il le note tout simplement. Une surprise donne envie d’avoir la réponse tout de suite, mais la nature peut nous obliger à attendre de nouveaux indices.",
+      "takeaway": "Indique clairement les mesures manquantes quand tu tiens un journal ou que tu suis une dépense du foyer.",
+      "sourceQuote": "À ce point, bien que je n’eusse aucunement porté mon attention sur le rapprochement des étoiles les unes des autres, je commençai pourtant à m’étonner de ce que Jupiter pût se trouver un jour à l’est de toutes les étoiles fixes susdites, alors que la veille il se trouvait à l’ouest de deux d’entre elles ; et aussitôt je craignis que la planète ne se fût mue autrement que ne l’avaient calculé les astronomes, et qu’elle n’eût ainsi dépassé ces étoiles par son mouvement propre. J’attendis donc la nuit suivante avec le désir le plus ardent, mais mon espoir fut déçu, car le ciel était couvert de nuages de toutes parts.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — 8–9 janvier 1610 (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Le 7 janvier 1610, Galilée aperçoit trois points brillants près de Jupiter et les prend pour des étoiles ordinaires. Le 8 janvier, tous trois se trouvent de l’autre côté de la planète. Pour lui, cela n’a aucun sens. D’après les tables astronomiques, Jupiter aurait dû se déplacer dans l’autre direction. Sa première pensée est que les tables sont erronées.\n\nLe 9 janvier, le ciel est nuageux. Quand il regarde à nouveau le 10 janvier, il n’y a là que deux points. Peu à peu, il comprend que ce sont les points qui se déplacent, et non Jupiter qui a dévié de sa route. Il a trouvé des lunes en orbite autour d’une autre planète, ce qu’il appelle la plus importante découverte du livre.\n\nIl aurait pu passer sous silence la nuit défavorable. En la consignant, il indique au lecteur très exactement où il manque une observation. Ne pas regarder, ce n’est pas la même chose que regarder et ne rien voir. Le passage le montre aussi se trompant d’abord tant sur les étoiles que sur Jupiter, puis le reconnaissant par écrit.",
+      "bridgePrompt": "Pourquoi noter l’absence d’une observation plutôt que de deviner ce que l’on aurait vu ?",
+      "question": "Qu’est-ce qui empêche Galilée de faire son observation suivante ?",
+      "options": [
+        "Une brume qui n’entoure que la Lune",
+        "Du brouillard qui masque la lentille de la lunette",
+        "Des nuages qui couvrent tout le ciel nocturne"
+      ]
+    },
+    "sidereal-messenger-021": {
+      "headline": "Derrière Jupiter, une lune pourrait se cacher",
+      "insight": "Un soir, à côté de Jupiter, il n’y a que deux points de lumière là où il y en avait trois. Galilée ne conclut pas que le troisième a disparu. Il pense que la planète le cache peut-être. Quelque chose peut disparaître à la vue tout en étant encore là, et cette possibilité le maintient sur la bonne piste.",
+      "takeaway": "Regarde derrière les obstacles proches avant de conclure qu’un objet que tu suivais est allé ailleurs.",
+      "sourceQuote": "Mais le 10 janvier, les étoiles apparurent dans la position suivante par rapport à Jupiter ; il n’y en avait que deux, toutes deux du côté oriental de Jupiter, la troisième étant, à ce que je pensais, cachée par la planète (fig. 3). Elles étaient situées comme auparavant, exactement sur une même ligne droite avec Jupiter et le long du zodiaque.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — 10 janvier 1610 (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Nous sommes le 10 janvier 1610, la troisième nuit où il peut voir Jupiter. Les points ont de nouveau bougé. Ils sont maintenant tous deux à l’est de la planète, et se trouvent toujours sur la même droite. Galilée n’observe ce petit groupe que depuis quelques jours et cherche à le comprendre.\n\nSa supposition s’accorde avec un modèle qu’il n’a pas encore explicitement décrite. Si les points tournent autour de Jupiter, il leur faut parfois passer derrière la planète. Juste après ce passage, il écrit qu’il est passé du doute à la surprise, car il a vu que les changements tenaient aux petites étoiles et non à Jupiter. Quelques nuits plus tard, il en compte quatre.\n\nDans ce cas, la troisième lune pouvait être cachée, perdue dans l’éclat de la planète ou trop proche d’une autre lune pour en être distinguée. Ses mots « à ce que je pensais » laissent place à ces possibilités. Aujourd’hui, on peut recalculer la position des lunes lors de ces nuits mêmes et la comparer à ses dessins, et cette comparaison révèle une bonne concordance.",
+      "bridgePrompt": "Comment les astronomes savent-ils qu’une lune est cachée derrière une planète ?",
+      "question": "Où Galilée pense-t-il que se trouve peut-être le troisième point ?",
+      "options": [
+        "Caché derrière le corps de Jupiter",
+        "Caché derrière le corps de Saturne",
+        "Caché au-delà de l’horizon occidental"
+      ]
+    },
+    "sidereal-messenger-022": {
+      "headline": "Deux corps proches peuvent n’en sembler qu’un",
+      "insight": "En début de soirée, Galilée compte deux lunes près de Jupiter. Quatre heures plus tard, il y en a une troisième. Il pense qu’elle avait toujours été là, si proche d’une autre lune que toutes deux ne paraissaient en faire qu’une. Un seul point lumineux peut cacher plusieurs objets, et le temps peut les séparer.",
+      "takeaway": "Regarde deux petites marques depuis un point de plus en plus éloigné jusqu’à ce qu’elles semblent se confondre, puis rapproche-toi à nouveau.",
+      "sourceQuote": "Mais quatre heures après, c’est-à-dire vers la cinquième heure, un troisième satellite commença à émerger du côté oriental ; avant son apparition, à ce que je pense, il s’était confondu avec le premier des deux autres satellites, et la disposition était de cette sorte (fig. 11). Le satellite du milieu était en effet très près du satellite à l’est, et ne s’en trouvait éloigné que de 20″ ; il était un peu au sud de la droite tracée par les deux satellites extrêmes et Jupiter.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — 17 janvier 1610 (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Le 17 janvier 1610, Galilée suit Jupiter depuis dix jours et appelle les points des satellites. Ce soir-là, il note que la lune à l’est semble deux fois plus grande que celle à l’ouest. Plus tard, une troisième lune apparaît juste à côté de la lune orientale, et l’énigme est résolue.\n\nL’écart entre elles n’était que de 20 secondes d’arc, selon son estimation. C’est environ un quatre-vingt-dixième de la largeur de la pleine lune. Sa petite lunette distinguait à peine deux lumières aussi proches. En regardant deux fois dans la même nuit, il les a surprises en train de s’écarter.\n\nTout instrument a une limite de ce genre. En dessous d’une certaine distance, deux lumières se fondent en une seule. De meilleures lunettes ont repoussé cette limite, et permettent encore de découvrir que certaines étoiles « uniques » sont en fait des paires. Galilée ajoute « à ce que je pense » à son explication. Il a vu le résultat, non la superposition elle-même.",
+      "bridgePrompt": "Pourquoi une lunette peut-elle montrer deux lunes sous la forme d’un seul point ?",
+      "question": "Qu’est-il arrivé d’après Galilée avant que la troisième lune apparaisse ?",
+      "options": [
+        "Elle avait semblé se confondre avec une autre lune",
+        "Elle s’était beaucoup éloignée d’une autre lune",
+        "Elle s’était progressivement déplacée vers l’ouest"
+      ]
+    },
+    "sidereal-messenger-023": {
+      "headline": "Une étoile lointaine aide à suivre Jupiter",
+      "insight": "Pendant des semaines, Galilée mesure la position des lunes de Jupiter uniquement par rapport à Jupiter. Puis il ajoute une étoile fixe comme repère. Il peut maintenant voir deux mouvements : les lunes qui se déplacent autour de la planète, et Jupiter qui se déplace avec ses lunes dans le ciel. Pour voir que tout se déplace ensemble, il faut un point de repère extérieur au groupe.",
+      "takeaway": "Utilise un repère immobile pour suivre le mouvement d’un objet à l’extérieur de ta fenêtre.",
+      "sourceQuote": "Mais le satellite à l’est se voyait plus éloigné qu’auparavant, se trouvant à une distance de 11′ de Jupiter. Cette nuit-là, je résolus pour la première fois d’observer le mouvement de Jupiter et des planètes voisines (ses satellites) le long du zodiaque, par rapport à une étoile fixe ; car une étoile fixe était en vue à l’est de Jupiter, à une distance de 11′ du satellite à l’est, et un peu au sud, de la manière suivante (fig. 59).",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — 26 février 1610 (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Cette note date du 26 février 1610, vers la fin de deux mois de relevés environ. Galilée avait noté à quelle distance de Jupiter et de quel côté se trouvait chaque lune. Cela révélait les changements de position des lunes. Cela ne pouvait pas montrer dans quelle direction Jupiter se déplaçait.\n\nCette nuit-là, une étoile se trouve un peu à l’est de la lune la plus éloignée, à 11 minutes d’arc de celle-ci. Les nuits suivantes, il dessine chaque fois l’étoile en même temps que la planète. Jupiter la dépasse et les lunes l’accompagnent. C’est un indice fort qu’elles appartiennent bien à Jupiter et ne sont pas des étoiles à l’arrière-plan.\n\nLe mot fixe demande une légère correction. Les étoiles se déplacent, mais elles sont si éloignées que le changement est bien trop faible pour être visible au cours de quelques nuits, ou même de toute une vie, sans instruments spéciaux. Pour les besoins de Galilée, l’étoile était pour ainsi dire clouée en place. Les navigateurs s’appuient sur le même fait depuis des siècles.",
+      "bridgePrompt": "Pourquoi Galilée a-t-il pris une étoile fixe comme repère en suivant Jupiter ?",
+      "question": "Pourquoi Galilée relève-t-il aussi la position d’une étoile fixe ?",
+      "options": [
+        "Pour évaluer l’éclat des lunes dans le ciel",
+        "Pour trouver le diamètre des lunes dans le ciel",
+        "Pour suivre le mouvement du système dans le ciel"
+      ]
+    },
+    "sidereal-messenger-024": {
+      "headline": "Les lunes intérieures de Jupiter tournent plus vite",
+      "insight": "Les quatre lunes de Jupiter suivent des cercles de tailles différentes. Galilée le déduit sans voir les cercles. Loin de Jupiter, les lunes ne sont jamais serrées les unes contre les autres, alors qu’elles le sont souvent près de la planète. Les lunes les plus proches de Jupiter passent aussi d’un côté à l’autre en une seule journée : les plus petits cercles sont donc parcourus le plus rapidement.",
+      "takeaway": "Compare des schémas de deux orbites planétaires et repère laquelle est parcourue en moins de temps.",
+      "sourceQuote": "En outre, elles tournent sur des cercles inégaux, ce qui est évidemment la conclusion à tirer du fait qu’il ne m’a jamais été donné de voir deux satellites en conjonction à grande distance de Jupiter, tandis que près de Jupiter, on en a trouvé deux, trois et parfois tous (quatre) étroitement serrés. De plus, on peut remarquer que les révolutions des satellites qui décrivent les plus petits cercles autour de Jupiter sont les plus rapides, car les satellites les plus proches de Jupiter se voient souvent à l’est, alors qu’ils sont apparus la veille à l’ouest, et inversement.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — dimensions et rapidité des orbites (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Après environ deux mois de notes prises nuit après nuit, Galilée résume ce qu’il a appris. Depuis la Terre, nous voyons les trajectoires des lunes presque par la tranche. Elles semblent glisser d’un côté à l’autre le long d’une ligne et ne décrivent jamais de boucle. Il doit imaginer les cercles derrière cette ligne.\n\nSon argument est simple. Si les quatre lunes empruntaient le même cercle, deux d’entre elles se retrouveraient parfois à son extrémité lointaine. Il n’a jamais vu cela se produire. L’une des lunes doit donc s’éloigner davantage que les autres. Les changements rapides près de Jupiter l’informent sur leur vitesse.\n\nÀ ce stade, il n’a pas de durées exactes pour les lunes intérieures, et dit seulement que la lune la plus éloignée met environ un demi-mois à accomplir son orbite. Il publiera plus tard de bons chiffres pour toutes les quatre. Cette régularité valait en fait de façon générale. Johannes Kepler a trouvé une règle précise reliant la taille d’une orbite au temps nécessaire pour la parcourir, valable aussi bien pour les lunes de Jupiter que pour les planètes.",
+      "bridgePrompt": "Pourquoi les lunes intérieures de Jupiter tournent-elles plus vite ?",
+      "question": "Que remarque Galilée au sujet des plus petites orbites ?",
+      "options": [
+        "Leurs satellites achèvent leurs révolutions plus vite",
+        "Leurs satellites achèvent leurs révolutions plus lentement",
+        "Leurs satellites achèvent leurs révolutions ensemble"
+      ]
+    },
+    "sidereal-messenger-025": {
+      "headline": "Des lunes peuvent tourner autour d’une planète mobile",
+      "insight": "Si la Terre bougeait, disaient les critiques, elle laisserait sa Lune derrière elle. Galilée répond en montrant Jupiter. Voilà une planète qui se déplace et entraîne quatre lunes avec elle. Ce qui le rend possible là-bas pourrait le rendre possible pour nous. Ainsi tombe l’une des grandes objections au mouvement de la Terre.",
+      "takeaway": "Dessine un petit cercle autour d’un point, puis trace un second cercle qui représente la trajectoire du point lui-même.",
+      "sourceQuote": "De plus, le satellite qui se meut sur la plus grande orbite me paraît, après mûr examen des moments de son retour aux positions précédemment relevées, avoir une période d’un demi-mois. En outre, nous tenons là un argument remarquable et splendide pour dissiper les scrupules de ceux qui peuvent admettre la révolution des planètes autour du Soleil dans le système de Copernic, mais que trouble à ce point le mouvement d’une seule Lune autour de la Terre, tandis que toutes deux accomplissent une orbite d’une année autour du Soleil, qu’ils considèrent cette théorie de la constitution de l’univers comme devant être renversée parce qu’impossible ; car maintenant ce n’est plus seulement une planète qui tourne autour d’une autre, tandis que toutes deux parcourent une vaste orbite autour du Soleil, mais le sens de la vue nous présente quatre satellites tournant autour de Jupiter, comme la Lune autour de la Terre, tandis que tout le système parcourt une immense orbite autour du Soleil en l’espace de douze ans.",
+      "sourceCitation": "Le Messager des étoiles, Le Messager astronomique — emboîtement des mouvements planétaires (traduction anglaise d’Edward Stafford Carlos, 1880 ; Project Gutenberg #46036)",
+      "deepDive": "Ce passage se trouve vers la fin du livre. En 1543, Copernic avait avancé que la Terre et les autres planètes tournent autour du Soleil. Certains pouvaient accepter l’essentiel de cela, explique Galilée, mais la Lune les embarrassait. Il lui faudrait tourner autour de la Terre pendant que toutes deux tournent autour du Soleil, et personne n’avait jamais vu pareille chose.\n\nDésormais, toute personne possédant une lunette pouvait le voir. Quatre lunes tournent autour de Jupiter et le groupe entier accomplit une grande révolution en douze ans. Cela signifiait aussi que tout dans les cieux ne tournait pas autour de la Terre.\n\nCette découverte levait une objection, mais ne prouvait pas que Copernic avait raison. Jupiter se déplace aussi dans les anciens systèmes centrés sur la Terre, de sorte que leurs défenseurs pouvaient simplement leur ajouter les lunes. Des indices plus solides sont venus par la suite. Galilée a vu les phases de Vénus dans l’année, et la gravitation de Newton a finalement expliqué ce qui retient une lune autour de sa planète. Son soutien à Copernic a conduit Galilée à son procès à Rome en 1633.",
+      "bridgePrompt": "Comment les lunes de Jupiter ont-elles affaibli une objection au modèle de Copernic ?",
+      "question": "À quelle objection les satellites de Jupiter contribuent-ils à répondre ?",
+      "options": [
+        "Que des lunes ne peuvent apparaître près des planètes",
+        "Que des lunes ne peuvent tourner autour de planètes mobiles",
+        "Que les lunes doivent tourner autour d’étoiles lointaines"
+      ]
+    }
+  }
+}

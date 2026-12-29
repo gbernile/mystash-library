@@ -1,4 +1,4 @@
-import { isLanguage, type Language } from '../i18n/languages.ts';
+import { isLanguage, spaced, type Language } from '../i18n/languages.ts';
 import type { Debate, Talk } from './talks';
 import type { Book, Card } from './types';
 
@@ -32,7 +32,7 @@ function read(text: string | null): unknown {
 
 /** Null when the file is damaged or for something else. */
 export function translationIn(text: string | null, language: Language, book: string): Translation | null {
-  const file = read(text);
+  const file = read(text && language === 'fr' ? spaced(text) : text);
   return isRecord(file) && file.language === language && isLanguage(language) && file.book === book && isRecord(file.cards) ? (file as Translation) : null;
 }
 
