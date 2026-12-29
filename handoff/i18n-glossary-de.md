@@ -199,6 +199,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | descent-of-man | Die Abstammung des Menschen und die geschlechtliche Zuchtwahl | Charles Darwin | settled |
 | motion-heart-blood | Die Bewegung des Herzens und des Blutes | William Harvey | settled |
 | popular-lectures-scientific-subjects-2 | Populäre wissenschaftliche Vorträge | Hermann von Helmholtz | settled |
+| preliminary-dissertation-mechanisms-heavens | Einleitende Abhandlung über die Himmelsmechanik | Mary Somerville | settled |
 | geographical-distribution-animals | Die geographische Verbreitung der Tiere | Alfred Russel Wallace | settled |
 | the-crowd | Psychologie der Massen | Gustave Le Bon | settled |
 | evolution-and-ethics | Evolution und Ethik | Thomas Henry Huxley | check |
