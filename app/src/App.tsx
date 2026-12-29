@@ -24,6 +24,7 @@ import { NoteTab } from './notes/NoteTab';
 import { ProgressProvider, useProgress } from './progress/ProgressProvider';
 import { ReminderKeeper } from './reminder/ReminderKeeper';
 import { SpecialKeeper } from './today/SpecialKeeper';
+import { MusicKeeper } from './music/MusicKeeper';
 import { ROOM_NAMES } from './rooms';
 import { ClassicScreen, OfferStoryScreen } from './screens/ContributeForms';
 import { BroughtScreen, ContributeScreen, MyContentScreen, VisitorIdeaScreen, WallScreen } from './screens/ContributorScreens';
@@ -150,6 +151,7 @@ function Museum() {
       </Stack.Navigator>
       <ReminderKeeper />
       <SpecialKeeper />
+      {features.music && <MusicKeeper />}
       {features.notes && <NoteTab />}
     </NavigationContainer>
   );

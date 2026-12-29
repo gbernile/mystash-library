@@ -20,6 +20,7 @@ import { byline, ideaOf, pageOfFilm, siteOf, type Debate, type Film, type Talk }
 import type { Book, Card } from '../content/types';
 import { tick } from '../haptics';
 import { plural, t } from '../i18n';
+import { setBusy } from '../music/state';
 import { useNav, type Routes } from '../navigation/routes';
 import { ROOM_NAMES } from '../rooms';
 import { colors, fonts, sheet, useStage } from '../theme';
@@ -199,6 +200,11 @@ function OnScreen({ film, kind, book, children }: { film: Film; kind: 'talk' | '
   useEffect(() => {
     if (!here) setPlaying(false);
   }, [here]);
+  // The museum's music steps aside while a film plays
+  useEffect(() => {
+    setBusy('film', playing && here);
+    return () => setBusy('film', false);
+  }, [playing, here]);
 
   const site = siteOf(film);
   const top = insets.top + 62;
