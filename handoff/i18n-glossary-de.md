@@ -313,3 +313,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | folk-stories-southern-nigeria | Volksmärchen aus Südnigeria, Westafrika | Elphinstone Dayrell | settled |
 
 | laws-of-thought | Eine Untersuchung der Denkgesetze | George Boole | settled |
+
+| history-of-mathematics-ball | Kurze Darstellung der Geschichte der Mathematik | W. W. Rouse Ball | settled |
