@@ -392,3 +392,5 @@
 | travels-west-africa | 020 | Excess weight made a pendulum clock run fast (insight/deepDive) | Historical anecdote; mechanical explanation uncertain, not independently verified. French retained. |
 | australian-in-china | 003 | “At Wanhsien he turns down seven fingers of ten to boast that the trip took only a week.” (deepDive) | Gesture potentially ambiguous; seven fingers folded rather than raised. Check original; French preserves it. |
 | australian-in-china | 026 | “which, even less than in the case of the Chinese, had little bearing upon his future work” (sourceQuote) | Awkward comparative construction; French preserves the intended comparison. |
+| bliss-other-stories | Title | “Bliss and Other Stories” | French collection editions vary; literal “Félicité et autres nouvelles” used. |
+| bliss-other-stories | 026 | “Kindness can make a stranger feel known” (headline) | Ambiguous: the insight and quiz concern perceived familiarity rather than feeling recognized. French follows the intended meaning. |
