@@ -315,3 +315,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | laws-of-thought | Eine Untersuchung der Denkgesetze | George Boole | settled |
 
 | history-of-mathematics-ball | Kurze Darstellung der Geschichte der Mathematik | W. W. Rouse Ball | settled |
+
+| genuine-works-hippocrates-vol-1 | Die echten Werke des Hippokrates, Band I | Hippokrates und das antike Corpus | settled |
