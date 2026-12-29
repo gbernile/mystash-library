@@ -327,3 +327,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | record-buddhistic-kingdoms | Bericht über buddhistische Königreiche | Faxian | settled |
 
 | higher-education-women | Die höhere Bildung der Frauen | Emily Davies | settled |
+| behind-the-scenes-keckley | Hinter den Kulissen. Oder: Dreißig Jahre Sklave und vier Jahre im Weißen Haus | Elizabeth Keckley | settled |
