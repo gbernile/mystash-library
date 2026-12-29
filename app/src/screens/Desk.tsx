@@ -14,6 +14,7 @@ import { bookIdOf } from '../content/library';
 import { useLibrary } from '../content/LibraryProvider';
 import { useDeck } from '../content/useDeck';
 import { language as shownIn, localeOf, NATIVE, phrase, plural, t } from '../i18n';
+import CREDITS from '../music/credits.json';
 import { useNav } from '../navigation/routes';
 import { today } from '../progress/days';
 import { useProgress } from '../progress/ProgressProvider';
@@ -174,6 +175,7 @@ const ABOUT = [
 ] as const;
 
 export function AboutScreen() {
+  const { features } = useLibrary();
   return (
     <DimPage title={t('About the museum')}>
       {ABOUT.map(([name, text]) => (
@@ -182,6 +184,17 @@ export function AboutScreen() {
           <Small>{t(text)}</Small>
         </View>
       ))}
+      {features.music && (
+        <View style={styles.about}>
+          <Body>{t('Music')}</Body>
+          <Small>{t('One piece for each room, played softly. The button beside “Back” switches it off on every screen. All the recordings are free to use:')}</Small>
+          {CREDITS.map((credit) => (
+            <Small key={credit.id}>
+              {credit.work}. {credit.by}, {credit.license === 'public domain' ? t('public domain') : credit.license}.
+            </Small>
+          ))}
+        </View>
+      )}
       <View style={styles.about}>
         <Body>{t('Privacy')}</Body>
         <Small>{t('No accounts, no advertising, no tracking. What you read and keep stays on your device.')}</Small>
