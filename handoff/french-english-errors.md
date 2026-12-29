@@ -397,3 +397,4 @@
 | anne-green-gables | 006 | “for a lifetime” (quiz option) | The quotation explicitly says the sting went away at fifty. French retains the option as written. |
 | anne-green-gables | 008 / 013 / 023 | Source quotation excerpts | Begin inside a speech without an opening quotation mark and include an attribution mid-quote; French preserves extract structure. |
 | great-expectations | 001 | “Pip never tests that belief here” (deepDive) | “That belief” has an unclear antecedent: Pip fears losing Joe’s trust. |
+| great-expectations | 022 | “prison visitors pointed him out as a hardened criminal” (insight) | Reverses roles in the quotation (“they says to prison wisitors, picking out me”): he was pointed out to prison visitors, not by them. French uses the quotation-supported construction without specifying the subject. |
