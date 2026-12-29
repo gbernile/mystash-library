@@ -175,7 +175,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | pride-and-prejudice | Stolz und Vorurteil | Jane Austen | settled |
 | middlemarch | Middlemarch | George Eliot | settled |
 | silas-marner | Silas Marner | George Eliot | settled |
-| representative-government | Betrachtungen über die Repräsentativregierung | John Stuart Mill | check |
+| representative-government | Betrachtungen über die Repräsentativregierung | John Stuart Mill | settled |
 | heroes-hero-worship | Über Helden, Heldenverehrung und das Heldentümliche in der Geschichte | Thomas Carlyle | settled |
 | civil-disobedience | Über die Pflicht zum Ungehorsam gegen den Staat | Henry David Thoreau | settled |
 | anarchism-and-other-essays | Anarchismus und andere Essays | Emma Goldman | check |
@@ -311,3 +311,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | conjure-woman | Die Zauberfrau | Charles W. Chesnutt | settled |
 
 | folk-stories-southern-nigeria | Volksmärchen aus Südnigeria, Westafrika | Elphinstone Dayrell | settled |
+
