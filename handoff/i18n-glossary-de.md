@@ -333,3 +333,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | mind-its-education | Der Geist und seine Erziehung | George Herbert Betts | settled |
 
 | how-to-study | Wie man lernt und wie man das Lernen lehrt | Frank Morton McMurry | settled |
+
+| human-nature-social-order | Menschliche Natur und soziale Ordnung | Charles Horton Cooley | settled |
