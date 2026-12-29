@@ -166,7 +166,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | moby-dick | Moby-Dick | Herman Melville | settled |
 | soul-of-the-indian | Die Seele des Indianers | Charles A. Eastman | settled |
 | jekyll-and-hyde | Der seltsame Fall des Dr. Jekyll und Mr. Hyde | Robert Louis Stevenson | settled |
-| indian-fairy-tales | Indische Märchen | Joseph Jacobs | check |
+| indian-fairy-tales | Indische Märchen | Joseph Jacobs | settled |
 | decameron | Das Dekameron | Giovanni Boccaccio | settled |
 | rubaiyat | Rubaiyat | Omar Chayyam | settled |
 | candide | Candide | Voltaire | settled |
