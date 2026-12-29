@@ -319,3 +319,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | genuine-works-hippocrates-vol-1 | Die echten Werke des Hippokrates, Band I | Hippokrates und das antike Corpus | settled |
 
 | preliminary-discourse-natural-philosophy | Einleitende Abhandlung über das Studium der Naturphilosophie | John F. W. Herschel | settled |
+
+| evolution-modern-medicine | Die Entwicklung der modernen Medizin | William Osler | settled |
