@@ -189,7 +189,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | principia-newton | Mathematische Prinzipien der Naturlehre | Isaac Newton | settled |
 | experimental-researches-electricity-vol-1 | Experimental-Untersuchungen über Elektrizität, Band I | Michael Faraday | settled |
 | principles-of-geology | Grundsätze der Geologie | Charles Lyell | settled |
-| history-astronomy-clerke | Geschichte der Astronomie während des neunzehnten Jahrhunderts | Agnes M. Clerke | check |
+| history-astronomy-clerke | Geschichte der Astronomie während des neunzehnten Jahrhunderts | Agnes M. Clerke | settled |
 | radio-active-substances | Untersuchungen über die radioaktiven Substanzen | Marie Curie | settled |
 | anatomy-of-melancholy | Anatomie der Melancholie | Robert Burton | settled |
 | malay-archipelago | Der Malayische Archipel | Alfred Russel Wallace | settled |
