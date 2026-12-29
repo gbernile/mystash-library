@@ -385,3 +385,5 @@
 | warfare-science-theology | 029 | “two famous verses” (insight) | DeepDive identifies one entire passage and a single word, not two whole verses. French retained. |
 | eighty-years-and-more | Title | “Eighty Years and More: Reminiscences 1815–1897” | Published French edition title not confirmed; literal “Quatre-vingts ans et plus : souvenirs 1815–1897” used. |
 | eighty-years-and-more | Chapter title | “Lyceums and Lecturers” | Translated “Sociétés de conférences et conférenciers”; published French title unconfirmed. |
+| life-florence-nightingale | Title | “The Life of Florence Nightingale” | Published French edition title not confirmed; literal “La Vie de Florence Nightingale” used. |
+| life-florence-nightingale | Cross-reference title | “A Note on Pauperism”; “Health in the Village” | Literal “Une note sur le paupérisme”; “La Santé au village” used; published French titles unconfirmed. |
