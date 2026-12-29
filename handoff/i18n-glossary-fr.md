@@ -461,3 +461,9 @@ Use the established French forms consistently in titles, citations and body text
 - Charles Dickens — *Great Expectations* : *Les Grandes Espérances* ; Pip, Joe, Estella, Biddy, Miss Havisham, Herbert Pocket, M. Jaggers, Wemmick, Drummle et Satis House (noms conservés) ; Blue Boar : Sanglier bleu ; gentleman : gentleman (terme social anglais) ; expectations (inheritance prospect) : espérances ; half-crown : demi-couronne ; farthing : quart de penny ; whitesmith : ferblantier.
 | Little Women — Louisa May Alcott | Les Quatre Filles du docteur March — Louisa May Alcott |
 | Castles in the air (idiom) | châteaux en Espagne |
+| Jane Eyre — Charlotte Brontë | Jane Eyre — Charlotte Brontë |
+| governess / housekeeper (Jane Eyre) | gouvernante / intendante |
+| History of British Birds — Thomas Bewick | Histoire des oiseaux britanniques — Thomas Bewick (titre traduit littéralement) |
+| Miss Temple / Mrs. Dent / Mr. Rochester | Mlle Temple / Mme Dent / M. Rochester |
+| Lowood, Thornfield, Gateshead, Ferndean, Morton, St. John Rivers | Noms propres anglais conservés |
+| breakfast / dinnertime (chapter VII, Lowood) | petit-déjeuner / heure du repas de midi |
