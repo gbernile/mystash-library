@@ -154,7 +154,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | iliad | Ilias | Homer | settled |
 | ramayana-griffith | Ramayana | Valmiki | settled |
 | bushido-nitobe | Bushido: Die Seele Japans | Inazo Nitobe | settled |
-| japanese-fairy-tales | Japanische Märchen | Yei Theodora Ozaki | check |
+| japanese-fairy-tales | Japanische Märchen | Yei Theodora Ozaki | settled |
 | shah-nameh-atkinson | Schahname | Firdausi | settled |
 | arabian-nights-lane-vol-1 | Tausendundeine Nacht | Anonyme Erzähler | settled |
 | divine-comedy | Die Göttliche Komödie | Dante Alighieri | settled |
