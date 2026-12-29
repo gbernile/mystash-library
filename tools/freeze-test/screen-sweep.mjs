@@ -84,7 +84,7 @@ async function visit(context, language, size, [name, hash]) {
     });
     loads++;
     if (seen.text.trim().length < 15) problems.push('screen is blank or nearly blank');
-    if (hash && hash !== 'entrance' && /^(Come in|Entra|Pasa)$/m.test(seen.text) && seen.text.length < 400) problems.push('deep address fell back to the entrance');
+    if (hash && hash !== 'entrance' && /^(Come in|Entra|Entrer|Pasa)$/m.test(seen.text) && seen.text.length < 400) problems.push('deep address fell back to the entrance');
     if (seen.wide) problems.push('page scrolls sideways');
     for (const img of seen.brokenImages) problems.push(`picture did not load: …${img}`);
     if (seen.small.length) warnings.push({ where: url, size, what: `small tap targets (under 32 px): ${[...new Set(seen.small)].slice(0, 5).join(' | ')}` });
@@ -104,7 +104,7 @@ async function walks(context, language) {
     await page.goto(address(language, ''), { waitUntil: 'load' });
     await page.waitForTimeout(2500);
     const before = page.url();
-    const door = page.getByText(/^(Come in|Entra|Entrar|Pase|Pasa)$/).first();
+    const door = page.getByText(/^(Come in|Entra|Entrar|Entrer|Pase|Pasa)$/).first();
     if (await door.count()) {
       await door.click();
       await page.waitForTimeout(2500);

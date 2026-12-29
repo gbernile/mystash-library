@@ -25,3 +25,6 @@ export function chooseLanguage({ offered, address, chosen, device }: { offered: 
   if (asked) return asked;
   return [languageIn(chosen), languageIn(device)].find((one) => one && offered.includes(one)) ?? 'en';
 }
+
+/** French puts a space inside « » and before ; : ? ! and %. Unbreakable, so that no line starts with the mark alone. */
+export const spaced = (text: string) => text.replace(/ (?=[;:?!%»])/g, '\u00a0').replace(/« /g, '«\u00a0');
