@@ -309,7 +309,7 @@ export function DebateScreen({ route }: StaticScreenProps<Routes['Debate']>) {
       <Small>{t('“{quote}”', { quote: debate.title })}</Small>
       <Small>{byline(debate)}</Small>
       <Body style={{ marginTop: 10 }}>{debate.why}</Body>
-      <Title style={[styles.sub, { marginTop: 10 }]}>{t('The ideas at stake')}</Title>
+      <Title style={[styles.sub, { marginTop: 10 }]}>{t('Ideas at stake')}</Title>
       <View style={{ marginBottom: 12 }}>
         {cards.map((card) => {
           const book = byId.get(bookIdOf(card.id));
@@ -351,7 +351,7 @@ export function TalkPane({ book, cardId }: { book: Book; cardId: string }) {
     <Pressable accessibilityRole="button" onPress={() => nav.navigate('Talk', { bookId: book.id })} style={styles.pane}>
       <Image source={HALL} contentFit="cover" contentPosition="top" style={styles.paneHall} />
       <View style={{ flex: 1 }}>
-        <Text style={styles.paneTitle}>{ideaOf(book.id, talk) === cardId ? t('There’s a talk on this') : t('A talk for this book')}</Text>
+        <Text style={styles.paneTitle}>{ideaOf(book.id, talk) === cardId ? t('There’s a talk on this') : t('Talk for this book')}</Text>
         <Small>{talk.title}</Small>
         <Small style={{ color: colors.amber }}>{byline(talk)}</Small>
       </View>

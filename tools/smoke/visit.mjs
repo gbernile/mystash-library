@@ -65,7 +65,7 @@ try {
   await page.goto(`${home}#ideas-${book.id}`);
   await shows(`the list of ideas from ${book.title}`, second.headline);
   await page.goto(`${home}#contribute`);
-  await shows('the page for contributors', 'A story for a dark window');
+  await shows('the page for contributors', 'Story for a dark window');
   await page.goto(`${home}#bring-classic`);
   await shows('the form for a classic idea', 'Prepare it with your AI');
   await page.goto(`${home}#desk`);

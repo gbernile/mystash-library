@@ -474,7 +474,7 @@ Use the established French forms consistently in titles, citations and body text
 
 | English | Français |
 |---|---|
-| The Museum of Human Ideas | Musée des Idées humaines |
+| Museum of Human Ideas | Musée des Idées humaines |
 | Today’s Special | Menu du jour |
 | Topic Rooms | Salles thématiques |
 | Lecture Hall | Auditorium |

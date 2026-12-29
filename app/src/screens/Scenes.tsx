@@ -40,7 +40,7 @@ export function EntranceScreen() {
   const { language, languages, chooseLanguage } = useLibrary();
   return (
     <Scene image={require('../../assets/museum/hall.jpg')} label={t('A vast imaginary gallery hung with paintings, by Giovanni Paolo Panini')}>
-      <Title style={{ fontSize: 52, lineHeight: 53 }}>{t('The Museum of Human Ideas')}</Title>
+      <Title style={{ fontSize: 52, lineHeight: 53 }}>{t('Museum of Human Ideas')}</Title>
       <Body style={styles.line}>{t('Today’s window on classic ideas.')}</Body>
       <Go label={t('Come in')} onPress={() => nav.navigate('Reception')} />
       {languages.length > 1 && (
