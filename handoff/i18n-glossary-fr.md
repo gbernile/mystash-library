@@ -467,3 +467,5 @@ Use the established French forms consistently in titles, citations and body text
 | Miss Temple / Mrs. Dent / Mr. Rochester | Mlle Temple / Mme Dent / M. Rochester |
 | Lowood, Thornfield, Gateshead, Ferndean, Morton, St. John Rivers | Noms propres anglais conservés |
 | breakfast / dinnertime (chapter VII, Lowood) | petit-déjeuner / heure du repas de midi |
+| The Picture of Dorian Gray — Oscar Wilde | Le Portrait de Dorian Gray — Oscar Wilde |
+| A Woman of No Importance — Oscar Wilde | Une femme sans importance — Oscar Wilde |
