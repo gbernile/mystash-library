@@ -368,3 +368,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | basic-facts-economics | Die Grundtatsachen der Wirtschaftswissenschaft | Louis Freeland Post | settled |
 
 | unsolved-riddle-social-justice | Das ungelöste Rätsel der sozialen Gerechtigkeit | Stephen Leacock | settled |
+
+| political-obligation | Vorlesungen über die Grundsätze politischer Verpflichtung | Thomas Hill Green | settled |
