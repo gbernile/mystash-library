@@ -356,3 +356,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | alphabet-economic-science | The Alphabet of Economic Science: Elements of the Theory of Value or Worth | Philip Henry Wicksteed | settled |
 | sweated-industry | Sweated Industry and the Minimum Wage | Clementina Black | settled |
 | experiments-government | Experiments in Government and the Essentials of the Constitution | Elihu Root | settled |
+| promise-american-life | The Promise of American Life | Herbert David Croly | settled |
