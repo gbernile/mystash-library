@@ -357,3 +357,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | sweated-industry | Sweated Industry and the Minimum Wage | Clementina Black | settled |
 | experiments-government | Experiments in Government and the Essentials of the Constitution | Elihu Root | settled |
 | promise-american-life | The Promise of American Life | Herbert David Croly | settled |
+| american-republic-brownson | The American Republic: Its Constitution, Tendencies, and Destiny | Orestes Augustus Brownson | settled |
