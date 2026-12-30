@@ -345,3 +345,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | psychology-salesmanship | Die Psychologie des Verkaufens | William Walker Atkinson | settled |
 
 | democracy-leadership | Demokratie und Führung | Irving Babbitt | settled |
+
+| democracy-social-ethics | Demokratie und Sozialethik | Jane Addams | settled |
