@@ -361,3 +361,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 
 | indian-unrest | Unruhen in Indien | Valentine Chirol | settled |
 | india-for-indians | Indien für Inder | Chitta Ranjan Das | settled |
+
+| disillusionment-russia | Meine zwei Jahre in Russland | Emma Goldman | settled |
