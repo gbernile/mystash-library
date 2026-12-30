@@ -220,7 +220,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | fields-factories-workshops | Landwirtschaft, Industrie und Handwerk | Peter Kropotkin | settled |
 | women-and-economics | Mann und Frau | Charlotte Perkins Gilman | settled |
 | roscher-political-economy | Grundlagen der Nationalökonomie | Wilhelm Roscher | settled |
-| liberalism-hobhouse | Liberalismus | Leonard Trelawny Hobhouse | check |
+| liberalism-hobhouse | Liberalismus | Leonard Trelawny Hobhouse | settled |
 | new-freedom | Die neue Freiheit | Woodrow Wilson | settled |
 | evolution-modern-capitalism | Die Entwicklung des modernen Kapitalismus | John Atkinson Hobson | check |
 | principles-political-oeconomy | Untersuchung über die Grundsätze der Staatswirtschaft | James Steuart | check |
