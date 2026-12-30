@@ -343,3 +343,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | mental-efficiency | Geistige Leistungsfähigkeit und andere Ratschläge für Männer und Frauen | Arnold Bennett | settled |
 
 | psychology-salesmanship | Die Psychologie des Verkaufens | William Walker Atkinson | settled |
+
+| democracy-leadership | Demokratie und Führung | Irving Babbitt | settled |
