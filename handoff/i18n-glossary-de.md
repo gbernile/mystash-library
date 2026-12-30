@@ -230,7 +230,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | banking-scott | Bankwesen | William Amasa Scott | settled |
 | socialism-utopian-scientific | Die Entwicklung des Sozialismus von der Utopie zur Wissenschaft | Friedrich Engels | settled |
 | government-england | Die englische Verfassung | Abbott Lawrence Lowell | settled |
-| on-compromise | Über Kompromiss | John Morley | check |
+| on-compromise | Über Kompromiss | John Morley | settled |
 | areopagitica | Areopagitica | John Milton | settled |
 | theologico-political-treatise | Theologisch-politischer Traktat | Baruch de Spinoza | settled |
 | art-of-controversy | Eristische Dialektik oder Die Kunst, Recht zu behalten | Arthur Schopenhauer | settled |
