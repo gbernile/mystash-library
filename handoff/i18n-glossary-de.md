@@ -349,3 +349,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | democracy-social-ethics | Demokratie und Sozialethik | Jane Addams | settled |
 
 | essentials-economic-theory | Grundlagen der Wirtschaftstheorie | John Bates Clark | settled |
+
+| perry-political-economy | Grundsätze der politischen Ökonomie | Arthur Latham Perry | settled |
