@@ -227,6 +227,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | tariff-in-our-times | Der Zolltarif unserer Zeit | Ida M. Tarbell | settled |
 | money-trade-considered | Handel und Geld betrachtet | John Law | settled |
 | other-peoples-money | Das Geld der anderen | Louis D. Brandeis | settled |
+| banking-scott | Bankwesen | William Amasa Scott | settled |
 | socialism-utopian-scientific | Die Entwicklung des Sozialismus von der Utopie zur Wissenschaft | Friedrich Engels | settled |
 | government-england | Die englische Verfassung | Abbott Lawrence Lowell | settled |
 | on-compromise | Über Kompromiss | John Morley | check |
