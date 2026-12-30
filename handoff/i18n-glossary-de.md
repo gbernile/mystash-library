@@ -224,6 +224,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | new-freedom | Die neue Freiheit | Woodrow Wilson | settled |
 | evolution-modern-capitalism | Die Entwicklung des modernen Kapitalismus | John Atkinson Hobson | settled |
 | principles-political-oeconomy | Untersuchung der Grundsätze der Staatswirtschaft | James Steuart | settled |
+| tariff-in-our-times | Der Zolltarif unserer Zeit | Ida M. Tarbell | settled |
 | money-trade-considered | Handel und Geld betrachtet | John Law | settled |
 | other-peoples-money | Das Geld der anderen | Louis D. Brandeis | settled |
 | socialism-utopian-scientific | Die Entwicklung des Sozialismus von der Utopie zur Wissenschaft | Friedrich Engels | settled |
