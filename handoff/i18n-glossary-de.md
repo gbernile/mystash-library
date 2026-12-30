@@ -347,3 +347,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | democracy-leadership | Demokratie und Führung | Irving Babbitt | settled |
 
 | democracy-social-ethics | Demokratie und Sozialethik | Jane Addams | settled |
+
+| essentials-economic-theory | Grundlagen der Wirtschaftstheorie | John Bates Clark | settled |
