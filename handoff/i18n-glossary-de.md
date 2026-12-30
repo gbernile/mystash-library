@@ -360,3 +360,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | american-republic-brownson | The American Republic: Its Constitution, Tendencies, and Destiny | Orestes Augustus Brownson | settled |
 
 | indian-unrest | Unruhen in Indien | Valentine Chirol | settled |
+| india-for-indians | Indien für Inder | Chitta Ranjan Das | settled |
