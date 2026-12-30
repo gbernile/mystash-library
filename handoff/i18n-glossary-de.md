@@ -366,3 +366,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 
 | disillusionment-russia | Meine zwei Jahre in Russland | Emma Goldman | settled |
 | basic-facts-economics | Die Grundtatsachen der Wirtschaftswissenschaft | Louis Freeland Post | settled |
+
+| unsolved-riddle-social-justice | Das ungelöste Rätsel der sozialen Gerechtigkeit | Stephen Leacock | settled |
