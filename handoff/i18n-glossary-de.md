@@ -222,7 +222,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | roscher-political-economy | Grundlagen der Nationalökonomie | Wilhelm Roscher | settled |
 | liberalism-hobhouse | Liberalismus | Leonard Trelawny Hobhouse | settled |
 | new-freedom | Die neue Freiheit | Woodrow Wilson | settled |
-| evolution-modern-capitalism | Die Entwicklung des modernen Kapitalismus | John Atkinson Hobson | check |
+| evolution-modern-capitalism | Die Entwicklung des modernen Kapitalismus | John Atkinson Hobson | settled |
 | principles-political-oeconomy | Untersuchung über die Grundsätze der Staatswirtschaft | James Steuart | check |
 | money-trade-considered | Handel und Geld betrachtet | John Law | settled |
 | other-peoples-money | Das Geld der anderen | Louis D. Brandeis | settled |
