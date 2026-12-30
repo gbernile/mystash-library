@@ -351,3 +351,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | essentials-economic-theory | Grundlagen der Wirtschaftstheorie | John Bates Clark | settled |
 
 | perry-political-economy | Grundsätze der politischen Ökonomie | Arthur Latham Perry | settled |
+
+| trade-union-woman | Die Gewerkschafterin | Alice Henry | settled |
