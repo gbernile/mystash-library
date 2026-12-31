@@ -52,6 +52,20 @@ test('a search finds the ideas on a subject, best first', () => {
   assert.deepEqual(search({ ...library, words }, 'constructor __proto__ xyzzy'), []);
 });
 
+test('a question in Italian, Spanish or French finds ideas through the translations', async () => {
+  const client = await connect();
+  for (const [query, expected] of [
+    ['tempo libertà felicità', /happiness|freedom|time/i],
+    ['amistad confianza', /friend|trust/i],
+    ['colère patience', /anger|patience/i],
+  ] as const) {
+    const { answer } = await call(client, 'search_ideas', { query, limit: 3 });
+    assert.ok(answer.ideas.length === 3 && answer.ideas.some((idea) => expected.test(idea.headline)), `${query}: ${answer.ideas.map((idea) => idea.headline).join(' | ')}`);
+  }
+  // An English question is answered from the English words, as before
+  assert.deepEqual((await call(client, 'search_ideas', { query: 'majority tyranny', limit: 3 })).answer.ideas.length, 3);
+});
+
 test('a room or a book narrows the search', () => {
   assert.ok(search(library, 'power', { room: 'Strategy' }).every((one) => one.book.room === 'Strategy'));
   const seneca = search(library, 'time', { book: 'seneca' });

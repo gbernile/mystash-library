@@ -2,12 +2,15 @@ import { McpServer, type ToolErrorResult } from '@modelcontextprotocol/server';
 import * as z from 'zod';
 
 import { linksTo } from './links.ts';
-import { booksNamed, shortlist, search, varied, type Found } from './search.ts';
+import { booksNamed, shortlist, search, varied, type Found, type MoreWords } from './search.ts';
 import type { Card, Library } from './types.ts';
+import { rootsOf } from './words.ts';
 
 type Museum = {
   library: Library;
   loadDeck: (bookId: string) => Promise<Card[]>;
+  /** The translations' entries for these words (Italian, Spanish, French), loaded only when a question needs them. */
+  loadWords?: (words: string[]) => Promise<MoreWords>;
 };
 
 const READS_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
@@ -31,11 +34,20 @@ const NEWS_RULES =
   'Search the web for real stories from the past seven days, from trusted news sources, and give each one’s headline, source, date and link. Choose calm subjects such as science, work, technology, nature or the arts, not deaths, disasters, wars, crimes or party politics. Leave out ideas marked keep_from_news. If you can’t search the web, or nothing fits well, say so and don’t invent a story. If the reader brings their own story, text or subject, none of these limits apply: work with it, whatever it is about. For each pair, say what the idea helps us see in the story and where the comparison breaks down.';
 
 /** The museum as a reader's own AI sees it. Everything here only reads the public collection. */
-export function museumServer({ library, loadDeck }: Museum): McpServer {
+export function museumServer({ library, loadDeck, loadWords }: Museum): McpServer {
   const links = linksTo(library.webUrl);
   const roomNames = library.rooms.map((room) => room.name);
   const room = z.enum(roomNames).optional().describe('Only this room of the museum');
   const count = `${library.ideas.length.toLocaleString('en')} ideas from ${library.books.length} classic books`;
+
+  // Words English doesn't have are looked up in the translations. When most of the question is like that, it is in another
+  // language, and all its words are read as that language's: "tempo" is time in Italian, not a musical speed.
+  const moreFor = async (question: string): Promise<MoreWords> => {
+    const words = [...new Set(rootsOf(question))];
+    const missing = words.filter((word) => !Object.hasOwn(library.words, word));
+    if (!missing.length || !loadWords) return {};
+    return loadWords(missing.length * 2 >= words.length ? words : missing).catch(() => ({}));
+  };
 
   const summary = ({ idea, book }: Found) => ({
     id: idea.id,
@@ -60,7 +72,7 @@ export function museumServer({ library, loadDeck }: Museum): McpServer {
     'search_ideas',
     {
       title: 'Search the museum',
-      description: `Searches ${count} by subject and returns short summaries, best match first. It matches words, not meanings, so a few related words work better than a sentence, such as "anger temper patience".`,
+      description: `Searches ${count} by subject and returns short summaries, best match first. The words may be English, Italian, Spanish or French; the summaries are in English. It matches words, not meanings, so a few related words work better than a sentence, such as "anger temper patience".`,
       inputSchema: z.object({
         query: z.string().trim().min(1).max(300).describe('A few words on the subject, with close synonyms'),
         room,
@@ -72,7 +84,7 @@ export function museumServer({ library, loadDeck }: Museum): McpServer {
     },
     async ({ query, room, book, limit }) => {
       if (book && !booksNamed(library, book).size) return problem(`The museum has no book or author matching “${book}”. list_books shows what it has.`);
-      const found = varied(search(library, query, { room, book }), limit, book ? limit : 2);
+      const found = varied(search(library, query, { room, book }, await moreFor(query)), limit, book ? limit : 2);
       return { structuredContent: { ideas: found.map(summary) } };
     },
   );
@@ -124,7 +136,7 @@ export function museumServer({ library, loadDeck }: Museum): McpServer {
       outputSchema: z.object({ shortlist: z.array(short) }),
       annotations: READS_ONLY,
     },
-    async ({ theme, room }) => ({ structuredContent: { shortlist: shortlist(library, theme, 12, room).map(summary) } }),
+    async ({ theme, room }) => ({ structuredContent: { shortlist: shortlist(library, theme, 12, room, await moreFor(theme)).map(summary) } }),
   );
 
   server.registerTool(
