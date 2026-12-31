@@ -396,3 +396,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | religion-ancient-egypt | Die Religion des alten Ägypten | William Matthew Flinders Petrie | settled |
 
 | story-living-machine | Die Geschichte der lebenden Maschine | Herbert William Conn | settled |
+
+| story-germ-life | Die Geschichte des Keimlebens | Herbert William Conn | settled |
