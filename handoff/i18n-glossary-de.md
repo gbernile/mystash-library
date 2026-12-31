@@ -246,7 +246,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | practical-mysticism | Praktische Mystik | Evelyn Underhill | settled |
 | improvement-human-reason | Der Philosoph als Autodidakt | Ibn Tufail | settled |
 | life-teresa-avila | Das Buch meines Lebens | Teresa von Ávila | settled |
-| life-fly | Bilder aus der Insektenwelt | Jean-Henri Fabre | check |
+| life-fly | Bilder aus der Insektenwelt | Jean-Henri Fabre | settled |
 | naturalist-river-amazons | Der Naturforscher am Amazonenstrom | Henry Walter Bates | settled |
 | warfare-science-theology | Geschichte der Fehde zwischen Wissenschaft und Theologie in der Christenheit | Andrew Dickson White | settled |
 | travels-west-africa | Die grünen Mauern meiner Flüsse | Mary Kingsley | settled |
