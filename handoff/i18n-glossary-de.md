@@ -380,3 +380,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | education-daughters | Gedanken über die Erziehung von Töchtern | Mary Wollstonecraft | settled |
 
 | conquest-fear | Die Überwindung der Angst | Basil King | settled |
+
+| quest-simple-life | Die Suche nach dem einfachen Leben | William James Dawson | settled |
