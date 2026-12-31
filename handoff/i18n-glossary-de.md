@@ -243,7 +243,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | secrets-self | Die Geheimnisse des Selbst | Muhammad Iqbal | settled |
 | jnana-yoga-vivekananda | Jnana-Yoga | Swami Vivekananda | settled |
 | jewish-theology | Grundriss einer systematischen Theologie des Judentums auf geschichtlicher Grundlage | Kaufmann Kohler | settled |
-| practical-mysticism | Praktische Mystik | Evelyn Underhill | check |
+| practical-mysticism | Praktische Mystik | Evelyn Underhill | settled |
 | improvement-human-reason | Der Philosoph als Autodidakt | Ibn Tufail | settled |
 | life-teresa-avila | Das Buch meines Lebens | Teresa von Ávila | settled |
 | life-fly | Bilder aus der Insektenwelt | Jean-Henri Fabre | check |
