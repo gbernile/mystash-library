@@ -383,3 +383,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 
 | quest-simple-life | Die Suche nach dem einfachen Leben | William James Dawson | settled |
 | creative-unity | Schöpferische Einheit | Rabindranath Tagore | settled |
+
+| judaism-abrahams | Das Judentum | Israel Abrahams | settled |
