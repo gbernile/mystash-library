@@ -382,3 +382,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | conquest-fear | Die Überwindung der Angst | Basil King | settled |
 
 | quest-simple-life | Die Suche nach dem einfachen Leben | William James Dawson | settled |
+| creative-unity | Schöpferische Einheit | Rabindranath Tagore | settled |
