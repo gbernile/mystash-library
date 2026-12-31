@@ -235,7 +235,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | theologico-political-treatise | Theologisch-politischer Traktat | Baruch de Spinoza | settled |
 | art-of-controversy | Eristische Dialektik oder Die Kunst, Recht zu behalten | Arthur Schopenhauer | settled |
 | laughter-bergson | Das Lachen | Henri Bergson | settled |
-| practical-education | Praktische Erziehung | Maria Edgeworth und Richard Lovell Edgeworth | check |
+| practical-education | Praktische Erziehung | Maria Edgeworth und Richard Lovell Edgeworth | settled |
 | counsels-and-maxims | Paränesen und Maximen | Arthur Schopenhauer | settled |
 | reflections-moral-maxims | Maximen und Reflexionen | François de La Rochefoucauld | settled |
 | letters-to-his-son | Briefe an seinen Sohn | Lord Chesterfield | settled |
