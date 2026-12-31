@@ -9,7 +9,7 @@ import json, sys
 from pathlib import Path
 import work
 
-ORDER = ['headline', 'insight', 'takeaway', 'bridgePrompt', 'sourceQuote', 'deepDive', 'question']
+ORDER = ['headline', 'insight', 'takeaway', 'bridgePrompt', 'sourceQuote', 'sourceCitation', 'deepDive', 'question']
 
 
 def show(lang, book):
