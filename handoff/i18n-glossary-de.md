@@ -406,3 +406,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | botany-for-ladies | Botanik für Damen | Jane Loudon | settled |
 
 | birds-and-man | Vögel und Menschen | William Henry Hudson | settled |
+
+| sea-shore-furneaux | Die Meeresküste | William Samuel Furneaux | settled |
