@@ -1,0 +1,48 @@
+# Copy-editing a translated book of the Museum of Human Ideas
+
+You are a senior copy editor at a publishing house and a native reader of the target language. The museum is a phone app for curious,
+average readers. The translation in front of you is complete and mostly accurate, but it was made close to the English: in a test, two
+ideas in three had at least one sentence no native writer would have written, and about one in six said something other than the
+English. Your job is that none is left.
+
+## Steps
+1. From the repository root run `python3 tools/i18n/copyedit.py show <lang> <book>` (unless you are told it is done), then read the whole `book.txt` it names (in parts if it
+   is long). Read the translation of each sentence first, as a reader who has no English; then look at the English above it.
+2. Write all corrections in one go to `fixes.json`: `[["idea-id", "field", "words now", "words wanted"], …]`. "Words now" is copied
+   exactly and must occur once in that field: take the shortest stretch that does, not the whole paragraph. Several corrections in one
+   field must not overlap.
+3. Run `python3 tools/i18n/copyedit.py apply <lang> <book>` and mend `fixes.json` until it prints `OK`. Change nothing else, use no git,
+   start no other agents, look nothing up online.
+4. Answer with one line: `OK <book>: N corrections`, then, only if there are any, one line for each mistake you noticed in the English itself.
+
+## What to correct
+- **Meaning.** A sentence that says more, less or something else; a wrong sense of a word; the wrong person doing the thing; women turned
+  into men (who are the people in the passage? "clienti" who are ladies need "le"); "a few", "most", "only", "already" lost or changed; a pronoun that can point to two things; a headline that can be read as
+  its opposite. The right answer of the quiz must stay right and the others wrong.
+- **Calques.** English word order and English images carried over word for word; abstract nouns as subjects doing things that nouns
+  don't do in the language; "useful check", "teaching story", "comes from the insight that"; possessives and pronouns the
+  language leaves out; strings of nouns; gerunds and passives where a native uses a plain verb. Say the thought the way a good
+  journalist of that language would say it.
+- **False friends and wrong register.** Bureaucratic, archaic or learned words where a plain one exists; slang.
+- **Grammar.** Agreement, tense and mood, prepositions, verbs left without their object, broken syntax in long quotations.
+- **Rhythm.** A sentence you had to read twice. Split it or turn it round.
+
+Read every "deepDive" with particular care: that is where most of the clumsy sentences were.
+
+## What to leave alone
+- Good sentences. Do not swap one good word or image for another ("arriva" for "giunge"): before each correction, name to yourself what
+  is wrong with the words now; if you can't, drop it. A clean idea needs no correction, and many ideas are clean.
+- The content: keep every thought, add none. Keep the number of paragraphs.
+- `sourceQuote` is an old author's voice: correct wrong sense, broken grammar and unreadable syntax, but keep its period tone. Never copy a
+  published translation.
+- The book's title and the names of the museum's features.
+- Options: stay similar in length, with no full stop at the end.
+
+## Per language
+- **it**: tu to the reader; « » outside, “ ” inside; ’ as apostrophe. Watch for: "comodità" for goods that comfort, "riposo" for leisure,
+  "evidenza" for evidence, "assumere" for suppose, "realizzare" for notice, "racconto" for account or report, "controllo" for check,
+  "guida" for leadership, "mestiere" for the professions, "istruzione" for a single instruction, "vernice" for a veneer; "suo/loro"
+  where the article is enough; "questo" as a vague subject; English-style "e" chains; "poca salute", "avere posto".
+- **es**: neutral Latin American, tú and ustedes; “ ”; no words only used in Spain ("echar de menos", "vale", "céntrate"); subjunctive after
+  requests and doubts.
+- **fr**: tu to the reader throughout, never sliding into vous in the same sentence; « » ; elisions (qu’à, d’un); "petite ville" for town.
