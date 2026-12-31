@@ -408,3 +408,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | birds-and-man | Vögel und Menschen | William Henry Hudson | settled |
 
 | sea-shore-furneaux | Die Meeresküste | William Samuel Furneaux | settled |
+
+| common-objects-country | Die gewöhnlichen Dinge auf dem Land | John George Wood | settled |
