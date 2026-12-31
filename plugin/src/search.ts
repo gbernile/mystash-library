@@ -3,6 +3,8 @@ import { rootsOf } from './words.ts';
 
 export type Found = { idea: Entry; book: Book; score: number };
 export type Filter = { room?: string; book?: string };
+/** Words from the translations, for a question in another language: idea, weight, idea, weight… They come before English. */
+export type MoreWords = Record<string, number[]>;
 
 const plain = (text: string) => rootsOf(text).join(' ');
 
@@ -18,12 +20,12 @@ export function booksNamed(library: Library, name: string): Set<number> {
 }
 
 /** Every idea that has something to do with the question, best first. */
-export function search(library: Library, question: string, { room, book }: Filter = {}): Found[] {
+export function search(library: Library, question: string, { room, book }: Filter = {}, more: MoreWords = {}): Found[] {
   const words = [...new Set(rootsOf(question))];
   const books = book ? booksNamed(library, book) : undefined;
   const scores = new Map<number, { sum: number; hits: number }>();
   for (const word of words) {
-    const uses = Object.hasOwn(library.words, word) ? library.words[word]! : [];
+    const uses = Object.hasOwn(more, word) ? more[word]! : Object.hasOwn(library.words, word) ? library.words[word]! : [];
     const rarity = Math.log(1 + (library.ideas.length * 2) / (uses.length + 1));
     for (let i = 0; i < uses.length; i += 2) {
       const weight = uses[i + 1]!;
@@ -58,8 +60,8 @@ export function varied(found: Found[], limit: number, perBook: number): Found[] 
 }
 
 /** Ideas on one theme: a different author each time, and different rooms where the ideas are good enough. */
-export function shortlist(library: Library, theme: string, limit: number, room?: string): Found[] {
-  const left = search(library, theme, { room });
+export function shortlist(library: Library, theme: string, limit: number, room?: string, more: MoreWords = {}): Found[] {
+  const left = search(library, theme, { room }, more);
   const chosen: Found[] = [];
   while (chosen.length < limit) {
     const authors = new Set(chosen.map((stop) => plain(stop.book.author)));

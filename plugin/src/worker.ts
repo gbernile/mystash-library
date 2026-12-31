@@ -3,7 +3,9 @@ import { createMcpHandler, type McpHttpHandler } from '@modelcontextprotocol/ser
 import { library } from './generated/library.js';
 import { museumServer } from './museum.ts';
 import { shortlist } from './search.ts';
+import type { MoreWords } from './search.ts';
 import type { Card } from './types.ts';
+import { shardOf } from './words.ts';
 
 export type Env = {
   ASSETS: { fetch: (url: string) => Promise<Response> };
@@ -30,7 +32,19 @@ function handlerFor(env: Env) {
     const response = await env.ASSETS.fetch(`https://museum/decks/${bookId}.json`);
     return response.ok ? ((await response.json()) as Card[]) : [];
   };
-  return createMcpHandler(() => museumServer({ library, loadDeck }), { maxRequestBodySize: 65_536 });
+  // Kept while this copy of the plugin runs, so a file is read once
+  const shards = new Map<string, Promise<MoreWords>>();
+  const shard = (name: string) => {
+    if (!shards.has(name)) shards.set(name, env.ASSETS.fetch(`https://museum/words/${name}.json`).then((r) => (r.ok ? (r.json() as Promise<MoreWords>) : {})));
+    return shards.get(name)!;
+  };
+  const loadWords = async (words: string[]): Promise<MoreWords> => {
+    const files = await Promise.all([...new Set(words.map(shardOf))].map(shard));
+    const found: MoreWords = {};
+    for (const word of words) for (const file of files) if (Object.hasOwn(file, word)) found[word] = file[word]!;
+    return found;
+  };
+  return createMcpHandler(() => museumServer({ library, loadDeck, loadWords }), { maxRequestBodySize: 65_536 });
 }
 
 export default {
