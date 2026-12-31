@@ -43,6 +43,14 @@ Read every "deepDive" with particular care: that is where most of the clumsy sen
   "evidenza" for evidence, "assumere" for suppose, "realizzare" for notice, "racconto" for account or report, "controllo" for check,
   "guida" for leadership, "mestiere" for the professions, "istruzione" for a single instruction, "vernice" for a veneer; "suo/loro"
   where the article is enough; "questo" as a vague subject; English-style "e" chains; "poca salute", "avere posto".
-- **es**: neutral Latin American, tú and ustedes; “ ”; no words only used in Spain ("echar de menos", "vale", "céntrate"); subjunctive after
-  requests and doubts.
-- **fr**: tu to the reader throughout, never sliding into vous in the same sentence; « » ; elisions (qu’à, d’un); "petite ville" for town.
+- **es**: neutral Latin American, tú and ustedes; “ ” outside, ‘ ’ inside; no words only used in Spain ("echar de menos", "vale",
+  "céntrate", "coger", "ordenador", "vosotros"); subjunctive after requests and doubts, one mood through a sentence. Watch for: "protección"
+  for patronage, "gobernante" for one who runs a workshop, "estados antiguos" for long-settled countries, "sigue al relato" for "sigue el
+  relato", a missing "de" after "sobre"/"seguro"/"cuenta", "gana" for "es mejor que", gerunds that hang without a subject, "tu/su" where the article is
+  enough, "eso/esto" as a vague subject, "realizar" for notice, "asumir" for suppose, "evidencia" for proof, "eventualmente" for in the end.
+- **fr**: tu to the reader throughout, never sliding into vous in the same sentence (but "vous deux" for the reader and another person); « » outside,
+  “ ” inside, a plain space inside « » and before ; : ? !; elisions (qu’à, d’un, never "de le"). Watch for: "petite ville" for town, headlines
+  read as their opposite ("personne", "ne … que", a negation lost), a pronoun (il, la, cela) with nobody in sight, "contrôle" for check or
+  command, "évidence" for proof, "réaliser" for notice, "assumer" for suppose, "éventuellement" for in the end, "discuter" for quarrel,
+  "le travail nomme" and other nouns that act, participles hung at the start of a sentence, "Dans le livre 2, XV" for "Au livre II, chapitre XV".
+  A sourceCitation keeps the English edition's title and may add the French one; correct only its French words.

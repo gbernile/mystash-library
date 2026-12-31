@@ -1,459 +1,459 @@
 {
-  "language": "fr",
-  "book": "principia-newton",
-  "title": "Principes mathématiques de la philosophie naturelle",
-  "author": "Isaac Newton",
-  "reviewed": false,
-  "cards": {
-    "principia-newton-001": {
-      "headline": "La vitesse du son dépend du milieu",
-      "insight": "Le son se propage à une vitesse déterminée par le milieu qu’il traverse. Newton relie cette vitesse à deux facteurs : la force avec laquelle le fluide reprend son volume quand on le comprime et sa masse volumique. Un fluide qui résiste davantage à la compression transmet une impulsion plus vite, et un fluide plus dense la transmet plus lentement.",
-      "takeaway": "Mélange du chocolat en poudre à du lait chaud ou à de l’eau chaude, puis continue de tapoter la tasse avec ta cuillère et écoute le son devenir plus aigu.",
-      "sourceQuote": "Les vitesses des impulsions propagées dans un fluide élastique sont en raison composée de la raison sous-doublée directe de la force élastique et de la raison sous-doublée inverse de la masse volumique ; à supposer que la force élastique du fluide soit proportionnelle à sa condensation.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre II, section VIII, proposition XLVIII, théorème XXXVIII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Dans le livre II des Principes, Newton étudie le son comme une suite d’impulsions de pression qui traversent un fluide élastique comme l’air. Chaque portion d’air se comprime, reprend son volume et comprime la suivante. L’air lui-même se déplace à peine ; c’est la compression qui se propage. Dans sa formulation ancienne, la vitesse est proportionnelle à la racine carrée de l’élasticité et inversement proportionnelle à celle de la masse volumique.\n\nIl utilise ensuite cette règle pour calculer la vitesse du son dans l’air. Son premier résultat est d’environ 979 pieds par seconde, bien en dessous des valeurs mesurées à l’époque. Il propose plusieurs raisons pour expliquer cet écart.\n\nLa véritable raison apparaît plus tard. En se comprimant, l’air se réchauffe, ce qui le rend plus élastique que Newton ne l’avait supposé, et le savant français Pierre-Simon Laplace apporte cette correction. La relation fondamentale entre élasticité, masse volumique et vitesse est toujours enseignée et explique pourquoi le son se propage à des vitesses différentes dans l’air, l’eau et l’acier.",
-      "bridgePrompt": "Pourquoi ma voix a-t-elle un son si différent sous l’eau et dans une pièce ?",
-      "question": "Selon Newton, de quoi dépend la vitesse d’une impulsion dans un fluide ?",
-      "options": [
-        "De l’intensité du son à la source et de sa distance",
-        "De l’élasticité du fluide et de sa masse volumique",
-        "De la vitesse de déplacement et de la taille de la source"
-      ]
-    },
-    "principia-newton-002": {
-      "headline": "La quantité de mouvement associe masse et vitesse",
-      "insight": "Un camion lent peut être plus difficile à arrêter qu’un vélo rapide. Newton mesure le mouvement en combinant deux grandeurs : la vitesse du corps et la quantité de matière qu’il contient. La vitesse ne suffit pas à tout expliquer, car à vitesse égale, un corps lourd possède une quantité de mouvement bien plus grande qu’un corps léger.",
-      "takeaway": "Pousse un chariot de supermarché vide, puis un chariot plein à la même allure, et sens lequel est le plus difficile à arrêter.",
-      "sourceQuote": "La quantité de mouvement en est la mesure, résultant conjointement de la vitesse et de la quantité de matière.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, définition II (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "C’est la deuxième définition des Principes. Newton vient de définir la quantité de matière, que nous appelons masse. Il l’associe maintenant à la vitesse et obtient la quantité de mouvement. Il ajoute que le mouvement d’un tout est la somme des mouvements de ses parties.\n\nCes définitions figurent tout au début du livre parce que les lois du mouvement en dépendent. Lorsque la deuxième loi parle d’un changement de mouvement, elle désigne une variation de cette quantité. Une poussée donnée modifie beaucoup la vitesse d’un corps léger et peu celle d’un corps lourd.\n\nDeux précisions pour aujourd’hui. La quantité de mouvement a un sens et une direction, en plus de sa valeur, de sorte que des quantités de mouvement égales et de sens opposés s’annulent. Elle se distingue aussi de l’énergie cinétique, qui augmente avec le carré de la vitesse. La définition de Newton tient compte de la première de ces notions et laisse la seconde de côté.",
-      "bridgePrompt": "Pourquoi une voiture chargée est-elle tellement plus difficile à arrêter qu’une voiture vide ?",
-      "question": "Quelles sont les deux grandeurs qui composent la quantité de mouvement de Newton ?",
-      "options": [
-        "La distance parcourue par un corps et la durée du trajet",
-        "L’intensité de la poussée et la régularité de la trajectoire",
-        "La vitesse du corps et la quantité de matière qu’il contient"
-      ]
-    },
-    "principia-newton-003": {
-      "headline": "Calculer le mouvement comme dans le vide",
-      "insight": "L’air ralentit tout pendule réel, si bien que on ne peut donc pas simplement observer un pendule qui oscille dans le vide. Newton a trouvé un moyen de contourner cette difficulté. Chronomètre les oscillations de grande et de faible amplitude, vois comment elles diffèrent et, à partir de cette différence, calcule combien de temps prendrait une oscillation sans aucune résistance.",
-      "takeaway": "Suspends une clé à un fil et chronomètre dix petites oscillations, puis dix plus amples, pour voir s’il y a une différence.",
-      "sourceQuote": "Ainsi, par les durées des oscillations dans des arcs inégaux au sein d’un milieu résistant, on peut connaître les durées des oscillations dans un milieu non résistant de même pesanteur spécifique.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre II, section VI, proposition XXVII, corollaire 1 (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Le livre II traite du mouvement dans des milieux qui lui opposent une résistance, comme l’air et l’eau. Dans cette section, Newton étudie les pendules. Il suppose un certain type de résistance, calcule de combien elle prolonge les oscillations, puis inverse le résultat : les durées mesurées permettent de retrouver la durée d’une oscillation dans un milieu sans résistance.\n\nLe corollaire qui suit ajoute une précision pratique. La durée des petites oscillations est presque la même qu’en l’absence de résistance, tandis que les grandes prennent un peu plus de temps. C’était important à une époque où l’horloge à pendule était le meilleur instrument disponible pour mesurer le temps.\n\nLa méthode a ses limites. Elle ne s’applique que si la résistance se comporte comme Newton l’a supposé, et les pendules réels présentent d’autres complications, comme le frottement au point de suspension du fil. La démarche reste courante en science. Lorsqu’on ne peut pas réunir des conditions idéales, les chercheurs font des mesures dans plusieurs conditions imparfaites et déterminent vers quelle valeur les résultats tendent.",
-      "bridgePrompt": "Comment juger quelque chose avec justesse si je ne l’observe jamais dans des conditions parfaites ?",
-      "question": "Que peut-on apprendre en chronométrant des oscillations d’amplitudes différentes ?",
-      "options": [
-        "Combien de temps durerait une oscillation sans aucune résistance",
-        "Quel serait le poids du pendule en l’absence de tout air",
-        "Quelle serait la masse volumique de l’air sans aucun pendule"
-      ]
-    },
-    "principia-newton-004": {
-      "headline": "Une orbite change sans cesse de direction",
-      "insight": "Les objets qui décrivent un cercle sont constamment tirés ou poussés vers le centre. Newton a donné à cette tendance un nom, la force centripète, quelle qu’en soit la cause. Sans elle, un corps en mouvement circulaire partirait en ligne droite, si bien que toute trajectoire courbe signale une force qui tire vers l’intérieur.",
-      "takeaway": "Fais rouler une bille à l’intérieur d’un bol et observe comment la paroi la fait sans cesse tourner vers le centre.",
-      "sourceQuote": "Une force centripète est celle par laquelle les corps sont attirés ou poussés, ou tendent de quelque manière que ce soit, vers un point comme vers un centre.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, définition V (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Newton place cette définition parmi celles qui précèdent les lois du mouvement. Il donne trois exemples : la gravité, qui attire les corps vers la Terre, le magnétisme, qui attire le fer vers une pierre d’aimant, et la force encore inconnue qui maintient les planètes sur leurs trajectoires courbes. Il décrit aussi une pierre que l’on fait tourner dans une fronde. La main la retient sans cesse et, une fois libérée, elle s’envole.\n\nLa définition est prudente. Elle indique la direction de la force, sans rien dire de sa cause. Cela permet à Newton d’étudier d’abord les orbites par le calcul et de rechercher ensuite la cause du mouvement. Ce n’est qu’au livre III qu’il annonce que la force qui agit sur les planètes est la gravité.\n\nUn corps qui décrit un cercle à une vitesse constante en valeur change quand même de mouvement, car sa direction change sans cesse. C’est la force dirigée vers l’intérieur qui produit cet effet. Les orbites réelles sont généralement elliptiques plutôt que parfaitement circulaires, et l’intensité de l’attraction varie au cours du trajet.",
-      "bridgePrompt": "Qu’est-ce qui empêche la Lune de partir en ligne droite ?",
-      "question": "Qu’est-ce qui caractérise une force centripète dans la définition de Newton ?",
-      "options": [
-        "Elle attire un corps vers un point central",
-        "Elle pousse un corps en avant sur sa trajectoire",
-        "Elle éloigne un corps du centre"
-      ]
-    },
-    "principia-newton-005": {
-      "headline": "Le repos dépend de ton point de référence",
-      "insight": "Reste assis dans la cabine d’un navire en mouvement : tu es à la fois au repos et en déplacement. Newton appelle cet état de repos le repos relatif : tu gardes la même place dans le navire pendant qu’il avance. Pour savoir si quelque chose est immobile, il faut savoir par rapport à quoi on le mesure.",
-      "takeaway": "Nomme une chose qui est immobile et une autre qui bouge la prochaine fois que tu prends le bus ou le train.",
-      "sourceQuote": "Ainsi, dans un navire qui fait voile, le lieu relatif d’un corps est la partie du navire que ce corps occupe, ou cette partie de sa cavité qu’il remplit et qui se meut par conséquent avec le navire : et le repos relatif est le séjour du corps dans la même partie du navire ou de sa cavité.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Cet exemple vient de la longue note qui suit les définitions, où Newton distingue le mouvement relatif de ce qu’il appelle le mouvement absolu. Le lieu relatif d’un corps est la partie du navire qu’il occupe, et ce lieu se déplace avec le navire. Il ajoute ensuite un marin qui marche sur le pont et calcule le mouvement du marin par rapport au navire, à la Terre et à l’espace lui-même.\n\nNewton croyait que derrière tous ces mouvements relatifs, il existait un espace véritable et fixe qui ne se déplaçait jamais. Pour lui, être véritablement au repos signifiait rester dans la même partie de cet espace.\n\nLes physiciens n’acceptent plus cette idée. Depuis les travaux d’Einstein au début du XXe siècle, ils n’ont plus besoin d’un espace fixe unique auquel rapporter toutes les mesures. L’exemple du navire reste tout aussi parlant. Elle montre pourquoi deux personnes peuvent décrire la même tasse de thé comme immobile ou en mouvement et avoir toutes les deux raison.",
-      "bridgePrompt": "Comment deux personnes peuvent-elles voir la même chose différemment et avoir toutes les deux raison ?",
-      "question": "Que signifie le repos relatif dans l’exemple du navire ?",
-      "options": [
-        "Rester à la même distance du rivage",
-        "Garder la même place à bord du navire",
-        "Rester immobile lorsque le navire est à l’ancre"
-      ]
-    },
-    "principia-newton-006": {
-      "headline": "La durée des jours solaires varie légèrement",
-      "insight": "Les jours mesurés par le Soleil n’ont pas tous la même durée, bien que nous les considérions comme s’ils avaient tous la même durée. Newton rappelle que les astronomes doivent corriger cette différence avant de pouvoir décrire le ciel avec précision. Quelque chose peut sembler parfaitement régulier et servir pourtant d’horloge légèrement irrégulière.",
-      "takeaway": "Marque l’endroit où tombe l’ombre d’une fenêtre à midi aujourd’hui, puis regarde de nouveau à midi la semaine prochaine.",
-      "sourceQuote": "Car les jours naturels sont véritablement inégaux, quoiqu’on les considère communément comme égaux et qu’on s’en serve pour mesurer le temps ; les astronomes corrigent cette inégalité afin de déterminer plus exactement les mouvements célestes.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Dans la note qui suit ses définitions, Newton distingue le temps véritable, qui s’écoule selon lui uniformément de lui-même, des unités que nous employons pour le mesurer, telles que les heures, les jours et les années. Son exemple est le Soleil. La durée qui sépare deux midis successifs varie un peu au cours de l’année, et la correction de cette variation s’appelle l’équation du temps.\n\nDeux faits en sont la cause. La Terre se déplace plus vite à certains endroits de son orbite qu’à d’autres, et son axe est incliné. Les écarts quotidiens ne sont que de quelques secondes, mais ils s’accumulent, si bien qu’un cadran solaire peut avoir environ un quart d’heure d’avance ou de retard sur une horloge.\n\nNewton ajoute qu’il n’existe peut-être nulle part de mouvement parfaitement uniforme pour mesurer le temps. Son idée d’un temps universel unique a été abandonnée plus tard avec la relativité, dans laquelle le temps dépend du mouvement et de la gravité. Son conseil pratique reste valable : vérifie l’horloge avant de lui faire confiance.",
-      "bridgePrompt": "Combien de fois est-ce que je suppose que mes habitudes sont régulières sans le vérifier ?",
-      "question": "Pourquoi les astronomes corrigent-ils la durée du jour naturel ?",
-      "options": [
-        "Sa durée est fixe mais trop longue pour étudier les planètes",
-        "Sa durée ne peut être connue que si le ciel est dégagé",
-        "Sa durée varie un peu alors qu’on la considère comme fixe"
-      ]
-    },
-    "principia-newton-007": {
-      "headline": "Le mouvement uniforme n’exige aucune poussée continue",
-      "insight": "Les objets en mouvement continuent de se déplacer d’eux-mêmes. Selon la première loi de Newton, un corps reste au repos ou poursuit son mouvement en ligne droite à la même vitesse, jusqu’à ce qu’une force change cet état. Il faut donc expliquer pourquoi une balle qui roule s’arrête : la cause en est le frottement, et non la fatigue de la balle.",
-      "takeaway": "Fais glisser une pièce de monnaie sur une table nue, puis sur une nappe, et vois quelle surface l’arrête le plus vite.",
-      "sourceQuote": "Tout corps persévère dans son état de repos ou de mouvement uniforme en ligne droite, à moins que des forces imprimées à ce corps ne le contraignent à changer cet état.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, loi I (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "C’est la première des trois lois qui ouvrent le raisonnement des Principes. Newton la fait suivre d’exemples tirés de la vie quotidienne. Les objets lancés continueraient leur course si l’air ne les ralentissait pas et si la gravité ne les attirait pas vers le bas. Une toupie continuerait de tourner sans la résistance de l’air. Les planètes et les comètes, qui rencontrent beaucoup moins de résistance, conservent leur mouvement bien plus longtemps.\n\nPendant des siècles, la plupart des savants, à la suite d’Aristote, avaient pensé qu’un corps en mouvement avait besoin de quelque chose pour entretenir ce mouvement. Galilée et Descartes s’étaient déjà éloignés de cette idée, et Newton fait de la nouvelle conception le point de départ de tout son système.\n\nCette loi peut sembler fausse, car les frottements et l’air sont presque partout, si bien que sur Terre les choses ralentissent effectivement. Remarque aussi qu’il s’agit d’une ligne droite. Un corps qui décrit un cercle à une vitesse constante en valeur change de direction, ce qui exige qu’une force s’exerce en permanence.",
-      "bridgePrompt": "Pourquoi les choses autour de moi ralentissent-elles si le mouvement n’exige aucune poussée ?",
-      "question": "Que fait un corps en mouvement lorsqu’aucune force ne s’exerce sur lui ?",
-      "options": [
-        "Il poursuit sa course en ligne droite à la même vitesse",
-        "Il ralentit peu à peu jusqu’à s’arrêter",
-        "Il conserve sa vitesse, mais sa trajectoire s’incurve"
-      ]
-    },
-    "principia-newton-008": {
-      "headline": "La force modifie le mouvement dans sa direction",
-      "insight": "Une poussée modifie le mouvement dans sa propre direction, quelle que soit celle dans laquelle le corps se déplaçait déjà. La deuxième loi de Newton ajoute qu’une poussée plus forte produit un changement plus grand, en proportion exacte. Une balle frappée de côté conserve donc une partie de son mouvement initial et acquiert une nouvelle composante latérale.",
-      "takeaway": "Fais rouler une balle sur le sol, donne-lui une seule petite poussée sur le côté et vois dans quel sens sa trajectoire s’incurve.",
-      "sourceQuote": "Le changement du mouvement est toujours proportionnel à la force motrice imprimée ; et il se fait suivant la direction de la ligne droite dans laquelle cette force est imprimée.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, loi II (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "C’est la deuxième loi du mouvement. Dans le passage qui suit, Newton explique que si une force produit un certain mouvement, une force double en produira le double, et une force triple le triple. Si le corps était déjà en mouvement, le nouveau mouvement s’ajoute à l’ancien lorsqu’ils sont de même sens, s’en retranche lorsqu’ils sont de sens contraire, et se compose avec lui lorsqu’ils forment un angle.\n\nLe mouvement désigne ici le produit de la masse par la vitesse, défini quelques pages auparavant. Les manuels scolaires énoncent généralement la loi sous la forme : la force est égale à la masse multipliée par l’accélération. Cette formulation est postérieure à Newton, bien qu’elle découle de la sienne.\n\nLa loi fonctionne merveilleusement bien pour les balles, les ponts et les planètes. À des vitesses proches de celle de la lumière ou à l’échelle des atomes, les physiciens ont en revanche besoin de la relativité et de la mécanique quantique. Pour les mouvements de la vie quotidienne, la différence est bien trop faible pour qu’on la remarque.",
-      "bridgePrompt": "Comment une petite poussée de côté peut-elle changer l’endroit où j’arrive ?",
-      "question": "Dans quelle direction une force modifie-t-elle le mouvement d’un corps ?",
-      "options": [
-        "Suivant la ligne que le corps suit déjà",
-        "Suivant une ligne déterminée par le poids du corps",
-        "Suivant la droite dans laquelle s’exerce la force"
-      ]
-    },
-    "principia-newton-009": {
-      "headline": "Les interactions s’exercent dans les deux sens",
-      "insight": "Tu ne peux pas toucher sans être touché. Selon la troisième loi de Newton, quand deux corps agissent l’un sur l’autre, les deux forces sont égales et de sens opposés. Les poussées s’exercent sur des corps différents : elles ne s’annulent donc pas, et un corps léger peut partir brusquement tandis qu’un corps lourd bouge à peine.",
-      "takeaway": "Appuie la paume de ta main contre un mur pendant quelques secondes et remarque avec quelle force le mur repousse ta main.",
-      "sourceQuote": "À toute action s’oppose toujours une réaction égale ; ou bien les actions mutuelles de deux corps l’un sur l’autre sont toujours égales et dirigées en sens contraires.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, loi III (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Newton explique sa troisième loi à l’aide d’exemples simples. Presse une pierre avec ton doigt, et la pierre presse ton doigt. Si un cheval tire une pierre à l’aide d’une corde, la corde tendue tire le cheval vers la pierre avec autant de force qu’elle tire la pierre vers l’avant.\n\nIl ajoute que les variations produites sont égales en quantité de mouvement, c’est-à-dire en produit de la masse par la vitesse, et non en vitesse. C’est pourquoi le recul d’une arme à feu est bien plus lent que le déplacement de la balle qu’elle projette. Il applique également la loi à l’attraction à distance : la Terre attire la Lune et la Lune attire la Terre avec une force égale.\n\nLa formulation courante, action et réaction, peut induire en erreur. Elle suggère que l’une survient d’abord et que l’autre lui répond. Dans la loi de Newton, les deux ont lieu simultanément et sont les deux aspects d’un même événement. L’expression est aussi utilisée en politique et à propos des querelles personnelles, mais la loi elle-même ne concerne que les forces entre les corps.",
-      "bridgePrompt": "Pourquoi, quand je pousse contre un objet lourd, est-ce moi qui bouge plutôt que lui ?",
-      "question": "Que sait-on des forces que deux corps exercent l’un sur l’autre ?",
-      "options": [
-        "Elles sont de même intensité et s’exercent sur le même corps",
-        "Elles sont de même intensité et de sens opposés",
-        "Elles sont d’intensités différentes et de sens opposés"
-      ]
-    },
-    "principia-newton-010": {
-      "headline": "Le poids varie selon le lieu",
-      "insight": "Ton poids dépend en partie de l’endroit où tu te trouves. Newton remarque qu’un même corps pèse plus près de la Terre que loin d’elle, sans qu’on lui ait rien enlevé. La quantité de matière reste la même, tandis que la force qui l’attire varie avec la distance. Le poids et la quantité de matière sont deux choses distinctes.",
-      "takeaway": "Explique à un enfant pourquoi un astronaute pèse moins sur la Lune, sans avoir perdu un seul cheveu.",
-      "sourceQuote": "Ainsi, le poids est plus grand dans un corps plus grand et moindre dans un corps plus petit ; et, dans un même corps, il est plus grand près de la Terre et moindre à de plus grandes distances.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, définition VIII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "La remarque figure dans la huitième définition de Newton, où il décrit comment mesurer la force totale qui attire un corps. Il prend le poids pour exemple. Un corps plus grand pèse plus qu’un corps plus petit au même endroit, car chacune de ses parties est attirée. Éloigne un corps de la Terre et son poids diminue.\n\nQuelques lignes auparavant, il dit que la gravité est un peu plus faible au sommet des très hautes montagnes que dans les vallées. L’effet est minuscule à l’échelle d’un escalier ou d’une colline, et il ne devient important que sur des distances comparables à la taille de la Terre.\n\nDans le langage courant, on confond les deux notions, sans grandes conséquences, parce que nous vivons tous à peu près à la même distance du centre de la Terre. En science, on distingue les deux mots. La masse est la quantité de matière, et le poids est la force qui l’attire. Une balance de cuisine mesure le second et est graduée pour nous indiquer la première.",
-      "bridgePrompt": "Qu’est-ce qui changerait chez moi si je me tenais sur une autre planète ?",
-      "question": "Qu’advient-il du poids d’un corps loin de la Terre ?",
-      "options": [
-        "Il augmente parce que le corps tombe plus vite",
-        "Il reste le même parce que la quantité de matière ne change pas",
-        "Il diminue bien que le corps soit le même"
-      ]
-    },
-    "principia-newton-011": {
-      "headline": "Deux directions peuvent donner une seule résultante",
-      "insight": "Deux poussées dans des directions différentes produisent un seul mouvement dans une direction intermédiaire. Newton représente ces directions par les côtés d’un quadrilatère oblique, un parallélogramme, et montre que le corps se déplace suivant la diagonale. Il arrive au bout en autant de temps que s’il avait parcouru l’un ou l’autre côté séparément.",
-      "takeaway": "Traverse une pièce en diagonale, d’un coin à l’autre et compte les pas que tu économises par rapport au trajet le long des murs.",
-      "sourceQuote": "Un corps, mû par deux forces conjointes, décrira la diagonale d’un parallélogramme dans le même temps qu’il décrirait les côtés par ces forces séparées.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, corollaire I (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "C’est le premier corollaire, ou conséquence directe, des lois du mouvement. Newton imagine un corps qu’une force porterait de A à B et une autre de A à C, dans le même temps. La première force n’entrave en rien le mouvement produit par la seconde. Au bout de ce temps, le corps doit donc se trouver au coin opposé, D, après avoir suivi la diagonale en ligne droite.\n\nLe corollaire suivant inverse le raisonnement : toute force peut se décomposer en deux forces. Newton s’en sert pour expliquer les leviers, les poulies et les coins. Les ingénieurs font de même aujourd’hui pour calculer les charges sur un toit ou une grue, et appellent cette opération l’addition de vecteurs.\n\nLa diagonale est toujours plus courte que les deux côtés mis bout à bout. C’est pourquoi des poussées qui forment un angle se contrarient en partie, et pourquoi additionner simplement les intensités des forces donne un résultat faux, sauf si elles sont dirigées dans le même sens.",
-      "bridgePrompt": "Que se passe-t-il quand deux personnes me tirent dans des directions différentes ?",
-      "question": "Quelle trajectoire suit un corps soumis à deux forces conjointes ?",
-      "options": [
-        "Le côté le plus long du parallélogramme qu’elles forment",
-        "La diagonale du parallélogramme qu’elles forment",
-        "Le contour extérieur du parallélogramme qu’elles forment"
-      ]
-    },
-    "principia-newton-012": {
-      "headline": "La quantité de mouvement peut se transmettre",
-      "insight": "Lorsque des corps exercent des forces les uns sur les autres, la quantité de mouvement totale reste la même. Toute quantité de mouvement (masse multipliée par la vitesse) gagnée par un corps est perdue par d’autres, une fois la direction prise en compte. La règle de Newton vaut pour toutes sortes de collisions, à condition que rien n’intervienne de l’extérieur. Elle permet de prévoir la quantité de mouvement totale sans suivre chaque détail.",
-      "takeaway": "Observe une bille en heurter une autre dans une partie de billes ou de billard et vois laquelle ralentit tandis que l’autre accélère.",
-      "sourceQuote": "La quantité de mouvement, que l’on obtient en prenant la somme des mouvements dirigés dans le même sens et la différence de ceux qui sont dirigés dans des sens contraires, ne subit aucun changement du fait de l’action des corps entre eux.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, corollaire III (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Ce troisième corollaire découle à la fois de la deuxième et de la troisième loi. Si deux corps agissent l’un sur l’autre avec des forces égales et opposées, toute quantité de mouvement que l’un acquiert vers la droite doit être acquise par l’autre vers la gauche. Additionne les quantités de mouvement de même sens, retranche celles de sens contraire, et le total ne change pas.\n\nNewton développe des exemples chiffrés. Un corps contenant davantage de matière rattrape un corps plus lent ; ils entrent en collision, et Newton énumère plusieurs façons dont la quantité de mouvement peut ensuite se répartir entre eux. Dans tous les cas, le total est le même. Aujourd’hui, on appelle cela la conservation de la quantité de mouvement, et ce principe sert aussi bien pour les fusées que pour les expériences sur les particules.\n\nDeux précautions s’imposent. La règle exige un ensemble de corps laissés à eux-mêmes : une force exercée de l’extérieur, comme le frottement avec le sol, modifiera le total. Et l’énergie cinétique est une autre affaire : dans un accident, une grande partie se transforme en chaleur et en déformation du métal, même si la somme des quantités de mouvement reste la même.",
-      "bridgePrompt": "Quand je donne une poussée à quelqu’un, que m’arrive-t-il à moi ?",
-      "question": "Quand la quantité de mouvement totale d’un ensemble de corps est-elle conservée ?",
-      "options": [
-        "Quand les corps de l’ensemble n’agissent que les uns sur les autres",
-        "Quand chaque corps de l’ensemble conserve sa propre vitesse",
-        "Quand tous les corps se déplacent dans le même sens"
-      ]
-    },
-    "principia-newton-013": {
-      "headline": "Les forces internes préservent le mouvement du barycentre",
-      "insight": "Les éléments d’un ensemble peuvent se pousser et se tirer avec autant de force qu’on veut : rien de cela ne perturbe le mouvement de leur centre de gravité commun. Newton montre qu’il reste au repos ou se déplace en ligne droite à vitesse constante. Seule une action extérieure peut le faire dévier, accélérer ou s’arrêter.",
-      "takeaway": "Observe un plongeur ou un gymnaste et suis le milieu de son corps plutôt que ses bras et ses jambes.",
-      "sourceQuote": "Le centre de gravité commun de deux corps ou davantage ne change point son état de mouvement ou de repos du fait des actions des corps entre eux ; et par conséquent le centre de gravité commun de tous les corps qui agissent les uns sur les autres (à l’exclusion des actions et des obstacles extérieurs) est au repos ou se meut uniformément en ligne droite.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, corollaire IV (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Le quatrième corollaire s’appuie sur le précédent. Puisque les corps qui agissent les uns sur les autres ne peuvent pas modifier leur quantité de mouvement totale, ils ne peuvent pas non plus changer le mouvement de leur centre commun. Ce centre est le point d’équilibre de l’ensemble. Si l’un des corps est plus lourd, le point se trouve plus près de lui.\n\nNewton avait besoin de ce résultat pour étudier le ciel. Plus loin, au livre III, il soutient que le centre de gravité du Soleil et des planètes est le véritable point immobile du système et que le Soleil lui-même se déplace un peu autour de lui.\n\nUn obus qui éclate dans l’air illustre bien cette idée. Les fragments volent dans toutes les directions, mais leur centre commun poursuit, un instant, la trajectoire de l’obus entier. Il faut toutefois bien tenir compte des forces extérieures. La gravité et la résistance de l’air agissent sur tout objet lancé, si bien que sur Terre le centre suit généralement une courbe et non une ligne droite.",
-      "bridgePrompt": "Un groupe peut-il modifier sa course à force de se pousser et de se tirer de l’intérieur ?",
-      "question": "Qu’est-ce qui peut modifier le mouvement du centre commun d’un ensemble ?",
-      "options": [
-        "Une forte attraction entre deux de ses éléments",
-        "Une force qui vient de l’extérieur de l’ensemble",
-        "Une collision entre ses éléments les plus lourds"
-      ]
-    },
-    "principia-newton-014": {
-      "headline": "Un mouvement uniforme commun ne modifie aucune interaction",
-      "insight": "Verse-toi une boisson dans un train qui roule sans à-coups, et elle tombe dans le verre comme elle le ferait chez toi. Newton énonce la règle qui explique ce phénomène. Les corps contenus dans un espace se meuvent les uns par rapport aux autres de la même façon, que cet espace reste immobile ou se déplace en ligne droite à une vitesse constante.",
-      "takeaway": "Laisse tomber une pièce dans la paume de ta main dans un train qui roule sans à-coups et constate qu’elle tombe au même endroit que chez toi.",
-      "sourceQuote": "Les mouvements des corps compris dans un espace donné sont les mêmes entre eux, soit que cet espace soit au repos, soit qu’il se meuve uniformément en ligne droite, sans aucun mouvement circulaire.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, corollaire V (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "C’est le cinquième corollaire des lois du mouvement. La démonstration de Newton est courte. Une même vitesse constante pour tous les corps laisse inchangées les différences entre leurs mouvements, et les collisions ne dépendent que de ces différences. Il cite un navire comme preuve manifeste : tous les mouvements se déroulent de la même façon à bord, que le navire soit au repos ou qu’il avance uniformément.\n\nGalilée avait utilisé le même exemple dans son Dialogue sur les deux grands systèmes du monde, en invitant le lecteur à imaginer des papillons et des gouttes d’eau dans une cabine fermée. Cette idée permettait de répondre à ceux qui disaient que si la Terre bougeait, nous le sentirions.\n\nNewton indique précisément les limites de la règle. Le mouvement doit être uniforme, en ligne droite, et sans rotation. Lorsque le train freine ou prend un virage serré, la boisson se renverse bel et bien. Einstein a ensuite étendu le principe à la lumière, ce qui est devenu le point de départ de sa théorie de la relativité restreinte.",
-      "bridgePrompt": "Pourquoi est-ce que je ne sens pas la Terre filer autour du Soleil ?",
-      "question": "Quand les choses à bord d’un navire se déplacent-elles comme s’il était au repos ?",
-      "options": [
-        "Quand le navire décrit un grand cercle à vitesse constante",
-        "Quand le navire accélère lentement en ligne droite",
-        "Quand le navire avance en ligne droite à vitesse constante"
-      ]
-    },
-    "principia-newton-015": {
-      "headline": "Les collisions réelles peuvent être imparfaitement élastiques",
-      "insight": "Newton devance une objection : peut-être sa règle des collisions ne vaut-elle que pour des billes parfaitement dures ou élastiques, qui n’existent pas. Il répond qu’elle vaut tout aussi bien pour des billes molles. Leur souplesse modifie l’ampleur du rebond, mais elle ne change rien à l’égalité des échanges entre elles.",
-      "takeaway": "Lâche une balle en caoutchouc et une paire de chaussettes roulée depuis la hauteur de ta taille et observe comment elles atterrissent différemment.",
-      "sourceQuote": "Mais pour prévenir une objection que l’on pourrait peut-être faire à la règle pour la démonstration de laquelle cette expérience fut faite, comme si cette règle supposait les corps absolument durs, ou du moins parfaitement élastiques (alors qu’il ne se trouve dans la nature aucun corps de la sorte), je dois ajouter que les expériences que nous venons de décrire, ne dépendant nullement de cette propriété de dureté, réussissent aussi bien avec des corps mous qu’avec des corps durs.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Dans la note qui suit les lois du mouvement, Newton décrit des expériences avec des billes suspendues à des fils comme des pendules. Il les laisse osciller l’une vers l’autre, mesure à quelle hauteur chacune remonte après le choc et corrige même l’effet de ralentissement dû à l’air. Toute quantité de mouvement que perd une bille est gagnée par l’autre.\n\nPuis il essaie différents matériaux : laine serrée en boule, acier, liège et verre. Les billes d’acier repartent presque à la vitesse à laquelle elles se sont rencontrées. Le verre restitue environ quinze seizièmes de la vitesse et la laine seulement cinq neuvièmes environ. Chaque matériau présente un taux de rebond qui lui est propre et qui reste stable, et la troisième loi vaut pour tous.\n\nLes physiciens disent aujourd’hui que la quantité de mouvement se conserve lors de toute collision, tandis que l’énergie cinétique ne se conserve intégralement que dans les collisions parfaitement élastiques. Newton n’emploie pas ces termes. Il reconnaît que son cas idéal ne se rencontre jamais dans la nature, puis montre à l’aide de matériaux réels quelle différence cela fait.",
-      "bridgePrompt": "Comment savoir si une règle vaut encore hors des conditions idéales ?",
-      "question": "Que dit Newton de l’utilisation de corps mous dans ses expériences ?",
-      "options": [
-        "Ils confirment la règle aussi bien que les corps durs",
-        "Ils rebondissent aussi vite que les corps durs",
-        "Ils contredisent la règle parce qu’ils ne rebondissent pas"
-      ]
-    },
-    "principia-newton-016": {
-      "headline": "Les machines échangent distance contre force",
-      "insight": "Un levier ou une poulie ne te donne rien gratuitement. Newton dit que toutes les machines fonctionnent selon un même échange : réduis la vitesse du mouvement et la force s’accroît ; augmente la vitesse et la force diminue. C’est ainsi qu’un petit effort constant permet de soulever un poids lourd, à condition d’accepter que celui-ci monte lentement.",
-      "takeaway": "Pousse une porte près de ses gonds pour l’ouvrir, puis près de sa poignée, et remarque quel geste demande le plus d’effort.",
-      "sourceQuote": "La puissance et l’usage des machines consistent uniquement en ceci, qu’en diminuant la vitesse nous pouvons augmenter la force, et réciproquement : d’où, dans toutes sortes de machines convenables, nous tenons la solution de ce problème : mouvoir un poids donné avec une puissance donnée, ou vaincre toute autre résistance donnée avec une force donnée.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "La note qui suit les lois du mouvement se termine par les machines. Newton passe en revue la balance, la poulie, les rouages de l’horloge, la vis et le coin, et montre que chacun obéit à la même règle. La personne qui actionne la poignée la déplace loin ou vite ; la charge avance un peu et lentement. Quand les vitesses et les forces s’équilibrent de cette manière, la machine reste immobile, et un petit effort supplémentaire la met en mouvement.\n\nIl ne prétend pas enseigner la mécanique ici. Son but est de montrer toute l’étendue du domaine d’application de la troisième loi, car la poussée de la personne qui travaille et la résistance de la charge se répondent toujours.\n\nDans le langage moderne, on dit que le travail est le produit de la force par la distance, et qu’une machine simple ne peut pas restituer davantage de travail qu’on ne lui en fournit. En pratique, elle en restitue moins, car le frottement entre ses pièces en dissipe une partie. Newton le remarque également et dit qu’une force supplémentaire est nécessaire pour vaincre les frottements.",
-      "bridgePrompt": "Où, chez moi, est-ce que j’échange une plus grande distance contre un moindre effort ?",
-      "question": "Que nous permettent les machines selon Newton ?",
-      "options": [
-        "Gagner en force en perdant un peu de vitesse",
-        "Gagner en force et en vitesse pour un même effort",
-        "Gagner en force sans que la vitesse change"
-      ]
-    },
-    "principia-newton-017": {
-      "headline": "À la limite, aucun écart ne subsiste",
-      "insight": "Deux quantités peuvent continuer à se rapprocher jusqu’à ce que leur différence soit inférieure à n’importe quel écart que tu puisses indiquer. Choisis l’épaisseur d’un cheveu : leur écart devient inférieur à cette épaisseur ; choisis quelque chose d’encore plus petit : il devient également inférieur à ce nouvel écart. Newton dit que de telles quantités finissent par être égales, car toute différence restante serait un écart qu’elles ne pourraient jamais franchir.",
-      "takeaway": "Plie une bande de papier en deux encore et encore, et observe la partie visible se réduire jusqu’à presque disparaître.",
-      "sourceQuote": "Les quantités et les rapports de quantités qui, en un temps fini quelconque, convergent continuellement vers l’égalité, et qui, avant la fin de ce temps, se rapprochent les uns des autres à une distance moindre que toute différence donnée, deviennent finalement égaux.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, section I, lemme I (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Il s’agit du lemme I, la première étape du raisonnement mathématique du livre I. La démonstration de Newton tient en une phrase. Suppose que les quantités ne soient pas égales au terme du processus et appelle D leur différence. Elles ne pourraient donc jamais se rapprocher à moins de D, ce qui contredirait ce que l’on a dit à leur sujet.\n\nIl avait besoin de cette idée parce que le mouvement le long d’une courbe change à chaque instant. En étudiant ce qui se produit lorsque les intervalles de temps diminuent, il pouvait traiter les trajectoires courbes de manière exacte plutôt qu’approximative. Ce type de raisonnement relève du calcul infinitésimal, que Newton et Leibniz ont chacun élaboré au XVIIe siècle.\n\nLes expressions de Newton sur les grandeurs ultimes et évanouissantes ont troublé certains lecteurs, et le philosophe George Berkeley s’en est moqué au XVIIIe siècle. Au XIXe siècle, les mathématiciens ont donné une définition plus rigoureuse des limites. Le cœur du raisonnement reste reconnaissable dans ce lemme : se rapprocher ne suffit pas ; il faut que la différence devienne inférieure à tout écart que l’on puisse indiquer.",
-      "bridgePrompt": "Quand se rapprocher indéfiniment revient-il à arriver ?",
-      "question": "Pourquoi les deux quantités doivent-elles finir par être égales, selon le lemme de Newton ?",
-      "options": [
-        "Elles étaient égales au départ et ne se sont jamais beaucoup écartées",
-        "Elles se rapprochent à moins de tout écart que tu puisses indiquer",
-        "Elles se rapprochent à un faible écart, puis le conservent"
-      ]
-    },
-    "principia-newton-018": {
-      "headline": "De fines bandes mesurent les figures curvilignes",
-      "insight": "Les formes délimitées par des courbes sont difficiles à mesurer, contrairement aux bandes rectilignes. Newton remplit une figure curviligne avec de fines bandes verticales, puis les rend plus minces et plus nombreuses. Leur bord en dents de scie épouse la courbe de plus en plus près, jusqu’à ce qu’à la limite les bandes et la figure couvrent exactement la même aire.",
-      "takeaway": "Trace le contour d’une tasse sur du papier quadrillé, puis compte les carreaux à l’intérieur pour estimer l’aire du cercle.",
-      "sourceQuote": "Ainsi, la somme ultime de ces parallélogrammes évanouissants coïncidera dans toutes ses parties avec la figure curviligne.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, section I, lemme III, corollaire 1 (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Ce corollaire vient juste après deux lemmes consacrés au remplissage d’une figure courbe par des bandes. Newton trace un ensemble de bandes à l’intérieur de la courbe et un autre qui dépasse un peu à l’extérieur. Les différences entre les deux ensembles peuvent être empilées en un seul bloc mince, qui se réduit à rien à mesure que les bandes se font plus étroites. La figure courbe est prise entre les deux.\n\nL’idée a des racines anciennes. Près de deux mille ans plus tôt, Archimède avait mesuré le cercle en l’enserrant entre des figures aux côtés rectilignes. La version de Newton appartient à la naissance du calcul infinitésimal, et les élèves la rencontrent encore aujourd’hui lorsqu’ils apprennent à calculer l’aire sous une courbe.\n\nUn détail passe facilement inaperçu. Aucun nombre fini de bandes n’est jamais exactement égal à la figure curviligne. La coïncidence se produit à la limite, à la valeur dont les sommes se rapprochent. Newton l’indique par son mot évanouissants, qui désigne les bandes en train de disparaître. En pratique, un ordinateur utilise un grand nombre de bandes fines et s’arrête quand l’erreur est suffisamment faible.",
-      "bridgePrompt": "Comment mesure-t-on une forme qui n’a pas de côtés droits ?",
-      "question": "Que se passe-t-il lorsque les bandes deviennent plus minces et plus nombreuses ?",
-      "options": [
-        "Leur aire totale devient supérieure à celle de toute figure curviligne",
-        "Leur aire totale diminue jusqu’à disparaître complètement",
-        "Leur aire totale tend vers celle de la figure curviligne"
-      ]
-    },
-    "principia-newton-019": {
-      "headline": "La résistance dépend du fluide environnant",
-      "insight": "L’eau ralentit bien plus une balle en mouvement que l’air, principalement parce qu’elle est plus dense. Newton calcule cette résistance sur le papier, puis vérifie son résultat en faisant tomber des sphères. Pour des balles de même taille et de même vitesse, il constate que la résistance augmente en proportion de la masse volumique du fluide.",
-      "takeaway": "Déplace ta main ouverte dans l’air, puis dans l’eau du bain à la même vitesse, et ressens la résistance.",
-      "sourceQuote": "Notre théorie représente donc avec fort peu d’erreur toute la résistance qu’éprouvent les globes qui se meuvent soit dans l’air, soit dans l’eau ; laquelle paraît être proportionnelle aux masses volumiques des fluides, pour des globes de vitesses et de grandeurs égales.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre II, section VII, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Cette phrase résume une longue série d’expériences du livre II. Newton a fait tomber de petites sphères dans un haut récipient de bois rempli d’eau et a chronométré leur chute. Il rapporte aussi des essais à la cathédrale Saint-Paul de Londres, où l’on a lâché ensemble, du sommet de l’église, des globes de verre dont les uns étaient remplis de mercure et les autres d’air. Il compare les durées mesurées à celles que donne sa théorie.\n\nQuelques lignes plus loin, il rapproche ces expériences de ses précédents essais avec des pendules dans l’air, l’eau et le mercure. Ils aboutissent au même constat, bien qu’il fasse davantage confiance aux chutes des corps, puisqu’un pendule remue sans cesse le fluide dans lequel il oscille.\n\nLa règle est valable dans certaines limites. À des vitesses ordinaires, la résistance du fluide au mouvement d’une balle augmente effectivement avec sa masse volumique. Pour les objets très petits ou lents, comme un grain de poussière ou une perle qui s’enfonce dans du miel, la viscosité compte davantage. La texture de la surface a aussi son importance : c’est pourquoi les balles de golf présentent des alvéoles.",
-      "bridgePrompt": "Pourquoi est-il tellement plus difficile de courir dans l’eau que sur la terre ferme ?",
-      "question": "De quoi dépend la résistance rencontrée par des globes de même taille et de même vitesse ?",
-      "options": [
-        "Du poids de la matière contenue dans les globes",
-        "De la masse volumique du fluide qui entoure les globes",
-        "De la profondeur du fluide sous les globes"
-      ]
-    },
-    "principia-newton-020": {
-      "headline": "La théorie des tourbillons doit correspondre aux orbites",
-      "insight": "Une explication séduisante du fonctionnement d’une chose doit tout de même correspondre aux chiffres. Beaucoup croyaient que les planètes étaient entraînées par de grands tourbillons de matière invisible. Newton dit que, si c’est le cas, les tourbillons doivent tourner exactement aux vitesses qu’ont les planètes, et il se sert de cette vérification pour contester la théorie.",
-      "takeaway": "Pars de ton idée sur la raison pour laquelle le lait vient à manquer si tôt et confronte-la à ce que tu observes chaque jour.",
-      "sourceQuote": "Si donc ces planètes sont entraînées par des tourbillons qui tournent autour de Jupiter et du Soleil, ces tourbillons doivent tourner selon cette loi.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre II, section IX, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "La théorie des tourbillons vient du philosophe français René Descartes et est largement admise en Europe. Elle est facile à imaginer, puisque les feuilles emportées par un cours d’eau tournent effectivement dans un remous. Vers la fin du livre II, Newton la prend assez au sérieux pour calculer comment un tel tourbillon tournerait.\n\nLes astronomes connaissaient déjà une règle, découverte par Kepler, qui relie la distance d’une planète au Soleil au temps nécessaire pour en faire le tour. La même règle vaut pour les lunes de Jupiter. Le tourbillon de Newton donne une autre relation entre la distance et le temps, qui ne convient donc pas. Il laisse à d’autres le soin de trouver un moyen de sauver la théorie.\n\nSon calcul reposait sur des hypothèses concernant le comportement des fluides, et des mathématiciens ultérieurs y ont trouvé des failles. La théorie des tourbillons a tout de même été abandonnée, surtout parce que la gravité expliquait bien davantage de phénomènes. Ce qui a perduré, c’est l’exigence elle-même : toute explication du mouvement des planètes doit donner les bonnes durées, et une image séduisante ne suffit pas.",
-      "bridgePrompt": "Lesquelles de mes explications n’ai-je jamais confrontées aux faits ?",
-      "question": "Que doivent faire les tourbillons s’ils entraînent vraiment les planètes ?",
-      "options": [
-        "Tourner à des vitesses qui correspondent aux périodes orbitales connues",
-        "Tourner à une seule et même vitesse à toutes les distances",
-        "Tourner de plus en plus vite à mesure que les planètes vieillissent"
-      ]
-    },
-    "principia-newton-021": {
-      "headline": "La gravité terrestre s’étend aux orbites célestes",
-      "insight": "La force qui fait tomber une pomme maintient aussi la Lune sur sa trajectoire. Newton utilisait jusque-là un terme neutre, force centripète, pour désigner ce qui retient les planètes sur leur orbite. Ici, il l’abandonne. Les preuves montrent maintenant que cette force est la gravité : il l’appellera donc ainsi.",
-      "takeaway": "Lève les yeux vers la Lune ce soir et imagine-la tomber autour de la Terre comme une balle qui ne touche jamais le sol.",
-      "sourceQuote": "La force qui retient les corps célestes dans leurs orbites a été appelée jusqu’ici force centripète ; mais puisqu’il est à présent manifeste que ce ne peut être autre chose qu’une force de gravitation, nous l’appellerons désormais gravité.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, proposition V, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Cette courte note se trouve au début du livre III, où Newton passe des mathématiques pures au système solaire réel. Juste avant, il a établi sa célèbre comparaison. Il a calculé à quelle vitesse la Lune tombe vers la Terre, en tenant compte de sa distance, et découvert que l’attraction correspond au poids des objets ordinaires à la surface de la Terre.\n\nIl applique ensuite le même raisonnement aux lunes de Jupiter et de Saturne et aux planètes autour du Soleil. Ses règles de raisonnement, énoncées au début du livre III, disent qu’il faut attribuer des causes semblables à des effets semblables. Une seule force suffit donc dans tous ces cas.\n\nAvant Newton, beaucoup pensaient que les cieux obéissaient à des lois qui leur étaient propres, différentes de celles de la Terre. Cette étape a contribué à mettre fin à cette conception. La relativité générale d’Einstein décrit aujourd’hui la gravité avec plus d’exactitude, comme une courbure de l’espace et du temps, mais elle donne presque les mêmes résultats dans la plus grande partie du système solaire.",
-      "bridgePrompt": "Quelles autres choses qui semblent distinctes pourraient en réalité n’en former qu’une ?",
-      "question": "Que dit maintenant Newton de la force qui retient les planètes sur leur orbite ?",
-      "options": [
-        "C’est une force que l’on ne rencontre que parmi les corps célestes",
-        "C’est une force dont la nature est encore totalement inconnue",
-        "C’est la même gravité que nous connaissons sur Terre"
-      ]
-    },
-    "principia-newton-022": {
-      "headline": "Gravité et magnétisme se comportent différemment",
-      "insight": "La gravité attire toutes choses, en proportion de la quantité de matière. Un aimant est plus sélectif. Il attire fortement le fer, faiblement certaines autres choses et pas du tout la plupart. Newton y voit la preuve qu’il s’agit de deux forces de nature différente, bien que l’une et l’autre attirent les corps à distance.",
-      "takeaway": "Approche un aimant de réfrigérateur de cinq objets de ta cuisine et vois combien d’entre eux n’y réagissent pas.",
-      "sourceQuote": "La puissance de la gravité est d’une nature différente de celle du magnétisme ; car l’attraction magnétique n’est pas proportionnelle à la matière attirée.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, proposition VI, corollaire 5 (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "La comparaison figure dans le livre III, après que Newton a montré que le poids est proportionnel à la quantité de matière. Il vérifie ce point avec des pendules faits d’or, d’argent, de plomb, de verre, de sable, de sel, de bois, d’eau et de blé, qui se comportent tous de la même façon. Aucune substance n’échappe à la gravité ni ne subit une attraction supérieure à sa part.\n\nLe magnétisme ne satisfait pas à ce critère. Newton ajoute deux autres différences. Le magnétisme d’un corps peut être renforcé ou affaibli, et il décroît avec la distance à un rythme différent. Il estime ce rythme d’après ce qu’il appelle quelques observations approximatives, sans prétendre à une grande précision.\n\nLe contraste était nécessaire parce que les aimants constituaient le cas le mieux connu d’attraction à distance et que des auteurs antérieurs, dont Kepler, avaient émis l’hypothèse qu’un phénomène magnétique déplaçait les planètes. Les physiciens considèrent aujourd’hui le magnétisme comme une composante de l’électromagnétisme et la gravité comme un phénomène distinct : la distinction faite par Newton a donc résisté à l’épreuve du temps.",
-      "bridgePrompt": "Pourquoi un aimant soulève-t-il un clou mais pas une pièce de monnaie ?",
-      "question": "En quoi l’attraction d’un aimant diffère-t-elle de la gravité, selon Newton ?",
-      "options": [
-        "Elle ne s’exerce pas à travers l’espace qui sépare deux corps",
-        "Elle ne diminue pas lorsqu’on éloigne les corps l’un de l’autre",
-        "Elle ne dépend pas seulement de la quantité de matière"
-      ]
-    },
-    "principia-newton-023": {
-      "headline": "Même le Soleil se déplace autour d’un centre",
-      "insight": "Même le Soleil n’est pas parfaitement immobile. Les planètes l’attirent comme il les attire, de sorte qu’il oscille autour du point d’équilibre de tout le système. Comme le Soleil est bien plus lourd que toutes les planètes réunies, ce point ne se trouve jamais loin de lui et son mouvement reste de faible amplitude.",
-      "takeaway": "Fais tenir une cuillère en équilibre sur un doigt et remarque à quel point le point d’équilibre est proche de l’extrémité lourde.",
-      "sourceQuote": "Que le Soleil est agité d’un mouvement perpétuel, mais ne s’éloigne jamais beaucoup du centre de gravité commun de toutes les planètes.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XII, théorème XII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Dans les pages précédentes, Newton soutient que le centre de gravité commun du Soleil et des planètes est le point fixe du système. Il calcule maintenant où se trouve le Soleil. En comparant le Soleil à Jupiter, il situe leur point d’équilibre juste au-delà de la surface du Soleil. Si toutes les planètes se trouvaient du même côté, dit-il, ce point se situerait à peine à une largeur de Soleil du centre de l’astre.\n\nSa proposition apporte une réponse nouvelle à une ancienne querelle. Les uns disaient que la Terre se tenait au centre, les autres que c’était le Soleil. Pour Newton, ni l’un ni l’autre n’est immobile exactement au centre, bien que le Soleil en soit très proche.\n\nLes astronomes utilisent aujourd’hui le même effet pour trouver des planètes autour d’autres étoiles. La planète est généralement trop peu lumineuse pour être visible, mais l’étoile oscille légèrement lorsque toutes deux tournent autour de leur point d’équilibre commun. Newton considérait ce centre lui-même comme véritablement immobile, tandis que nous savons que l’ensemble du système solaire se déplace dans la galaxie.",
-      "bridgePrompt": "Qui ou quoi est-ce que je tiens pour immobile alors qu’il se déplace aussi ?",
-      "question": "Comment le Soleil se déplace-t-il, selon Newton ?",
-      "options": [
-        "Il se déplace toujours mais reste près du centre commun",
-        "Il tourne loin du centre commun aux planètes",
-        "Il reste exactement au centre tandis que les planètes tournent"
-      ]
-    },
-    "principia-newton-024": {
-      "headline": "La rotation modifie la forme des planètes",
-      "insight": "La gravité attire uniformément de tous côtés la matière d’une planète, ce qui devrait en faire une sphère parfaite. Mais les planètes tournent sur elles-mêmes, et la rotation pousse leur partie médiane vers l’extérieur. Newton en conclut qu’elles doivent être renflées à l’équateur et un peu aplaties aux pôles : la forme d’une planète nous apprend donc quelque chose sur sa rotation.",
-      "takeaway": "Tourne sur toi-même avec un manteau ou une jupe ample et observe comment le bas du vêtement s’écarte vers l’extérieur.",
-      "sourceQuote": "L’égale gravitation des parties de tous côtés donnerait aux planètes une figure sphérique, si ce n’était leur révolution diurne en cercle.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XVIII, théorème XVI (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Un nouveau sujet s’ouvre ici dans le livre III : la forme des planètes. Newton imagine que la matière proche de l’équateur tend à s’élever à cause de la rotation quotidienne. Si cette matière est fluide, elle formera un renflement à cet endroit et s’abaissera aux pôles, jusqu’à atteindre un équilibre. Il cite Jupiter : les astronomes avaient déjà constaté qu’elle était plus large à l’équateur que d’un pôle à l’autre.\n\nPour la Terre, il calcule ensuite que le diamètre équatorial est au diamètre polaire à peu près comme 230 est à 229. Tous ne sont pas d’accord. Dans les années 1730, des expéditions françaises se rendent en Laponie et au Pérou pour effectuer des mesures sur le terrain, et leurs résultats montrent que la Terre est effectivement aplatie.\n\nLa valeur moderne est un peu plus faible, environ une partie sur 298, car la Terre est plus dense en son centre que Newton ne le supposait. Le renflement est trop faible pour être visible sur une photographie prise depuis l’espace, où la Terre paraît toujours parfaitement ronde.",
-      "bridgePrompt": "Qu’est-ce qui a donné une forme de globe à la terre sur laquelle je vis ?",
-      "question": "Pourquoi les planètes ne sont-elles pas des sphères parfaites, selon Newton ?",
-      "options": [
-        "Leur éloignement du Soleil les étire vers l’extérieur",
-        "Leur rotation quotidienne modifie leur forme ronde",
-        "Leur propre gravité les attire plus fortement d’un côté"
-      ]
-    },
-    "principia-newton-025": {
-      "headline": "Une orbite circulaire est une approximation",
-      "insight": "Newton indique à ses lecteurs où s’arrête son propre calcul. Il avait étudié une irrégularité du mouvement de la Lune comme si celle-ci restait toujours à la même distance moyenne de nous. Sa distance réelle varie, si bien que l’irrégularité sera un peu plus ou moins marquée, et il laisse aux astronomes qui observent le ciel le soin de la déterminer.",
-      "takeaway": "Ajoute une phrase sur ce qui pourrait changer le résultat la prochaine fois que tu transmets ta recette préférée à un ami.",
-      "sourceQuote": "Nous avons jusqu’ici recherché la variation dans une orbite non excentrique, dans laquelle, en effet, la Lune est toujours, à ses octants, à sa distance moyenne de la Terre. Si la Lune, en raison de son excentricité, est plus ou moins éloignée de la Terre que si elle se trouvait sur cette orbite, la variation pourra être quelque peu plus grande ou quelque peu plus petite que suivant cette règle. Mais je laisse aux astronomes le soin de déterminer cet excès ou ce défaut d’après les phénomènes.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XXIX, problème X (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Le mouvement de la Lune est difficile à prévoir parce que la Terre et le Soleil l’attirent tous deux. Newton consacre de nombreuses pages du livre III à ses irrégularités. La variation en est une : la Lune prend un peu d’avance ou de retard à certains moments du mois. Il résout d’abord le problème pour une orbite presque circulaire, avec la Terre en son centre.\n\nVient ensuite ce paragraphe d’une grande franchise. L’orbite de la Lune est en réalité allongée, si bien que celle-ci est parfois plus proche, parfois plus éloignée que ne le suppose ce modèle simplifié. Newton indique dans quel sens l’erreur peut aller et désigne les personnes à qui il revient de la mesurer.\n\nLe mouvement complet de la Lune a donné du fil à retordre aux mathématiciens pendant des générations après lui. Il avait aussi une importance pratique, car les marins espéraient utiliser la Lune pour connaître leur position en mer. La version simplifiée restait utile. Elle donne l’essentiel de la réponse, et une remarque honnête sur ce qui a été laissé de côté rend son utilisation plus sûre.",
-      "bridgePrompt": "Comment indiquer aux autres ce dont mon estimation ne tient pas compte ?",
-      "question": "De quoi Newton n’a-t-il pas tenu compte dans ce calcul ?",
-      "options": [
-        "Des changements de vitesse de la Lune au cours du mois",
-        "De l’attraction du Soleil sur la Lune et sur la Terre",
-        "Des variations de la distance qui nous sépare de la Lune"
-      ]
-    },
-    "principia-newton-026": {
-      "headline": "Les marées révèlent deux influences gravitationnelles",
-      "insight": "La mer garde la trace des corps qui l’attirent. La Lune et le Soleil provoquent tous deux des marées, en conjuguant parfois leurs effets et parfois en les contrariant. Newton compare les marées les plus fortes aux plus faibles et calcule à partir de cette différence l’importance de l’attraction de la Lune sur l’eau par rapport à celle du Soleil.",
-      "takeaway": "Consulte un tableau des marées pour la ville côtière de ton choix et repère les jours de ce mois où l’eau monte le plus haut.",
-      "sourceQuote": "La force de la Lune pour mouvoir la mer doit se déduire de son rapport à la force du Soleil, et ce rapport doit se tirer du rapport des mouvements de la mer, qui sont les effets de ces forces.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XXXVII, problème XVIII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Newton a déjà expliqué au livre III pourquoi les marées se produisent. Il veut maintenant obtenir un chiffre. À la nouvelle lune et à la pleine lune, le Soleil et la Lune sont alignés et leurs effets s’ajoutent. Aux quartiers de Lune, leurs effets se contrarient. Les marées les plus fortes indiquent donc la somme des deux forces, et les plus faibles leur différence.\n\nPour les données, il se tourne vers Samuel Sturmy, qui avait observé la marée en aval de Bristol. Elle montait d’environ quarante-cinq pieds lors des plus grandes marées de printemps et d’automne, et de vingt-cinq pieds seulement aux quartiers de Lune. Après quelques corrections, Newton estime que l’effet de la Lune est environ quatre fois et demie celui du Soleil.\n\nC’était trop élevé. Aujourd’hui, on estime que l’effet de la Lune est un peu plus du double de celui du Soleil. La méthode était valable, mais les marées dans un chenal étroit comme celui de Bristol sont amplifiées par la forme des côtes, ce qui en fait un mauvais indicateur des forces célestes. Le raisonnement tient, mais la règle graduée qu’il a utilisée était faussée.",
-      "bridgePrompt": "Comment distinguer deux causes quand elles agissent toujours ensemble ?",
-      "question": "Comment Newton calcule-t-il l’attraction de la Lune sur la mer ?",
-      "options": [
-        "En comparant les marées les plus fortes aux plus faibles",
-        "En chronométrant le temps que met la mer à monter chaque jour",
-        "En mesurant la profondeur de la mer dans plusieurs ports"
-      ]
-    },
-    "principia-newton-027": {
-      "headline": "La Lune tourne au rythme de son orbite",
-      "insight": "Nous voyons toujours la même face de la Lune, et Newton dit qu’elle ne pourrait pas rester dans une autre position. Si elle était orientée de côté, de faibles forces la ramèneraient lentement, comme un pendule d’une grande lenteur. Pour garder une face dirigée vers nous, la Lune doit également tourner une fois sur elle-même à chaque révolution autour de la Terre.",
-      "takeaway": "Fais le tour d’une chaise en la regardant tout le temps et remarque que tu fais successivement face à chacun des murs.",
-      "sourceQuote": "De là vient que la même face de la Lune regarde toujours la Terre ; et le corps de la Lune ne saurait demeurer en aucune autre position, mais reviendrait toujours par un mouvement de libration à cette situation ; toutefois ces librations doivent être extrêmement lentes, à cause de la faiblesse des forces qui les excitent ; de sorte que la face de la Lune, qui devrait toujours être tournée vers la Terre, peut, pour la raison assignée dans la prop. XVII, se tourner vers l’autre foyer de l’orbite de la Lune sans être aussitôt ramenée et tournée de nouveau vers la Terre.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, proposition XXXVIII, corollaire (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Juste avant ce passage, Newton calcule la forme de la Lune. Il déduit que l’attraction de la Terre devrait l’étirer légèrement suivant la ligne qui la relie à nous, comme l’attraction de la Lune soulève les marées chez nous. Un corps de cette forme a une position de repos naturelle, où son grand axe est dirigé vers la Terre.\n\nIl savait aussi que la face visible n’était pas parfaitement stable. Parce que les forces qui font tourner la Lune sont si faibles, elle peut regarder un peu de côté sans être aussitôt ramenée en place. Ce lent balancement s’appelle la libration, et grâce à lui les habitants de la Terre peuvent voir au fil du temps un peu plus de la moitié de la surface lunaire.\n\nLes astronomes s’accordent sur le fait que la gravité maintient la Lune dans cette position et expliquent aussi comment cela s’est produit : sur une période très longue, les marées à l’intérieur de la Lune ont ralenti sa rotation jusqu’à ce qu’elle corresponde à son mouvement orbital. La face cachée est un véritable endroit, avec ses propres jours et nuits. Personne ne l’avait vue avant qu’une sonde spatiale soviétique la photographie en 1959.",
-      "bridgePrompt": "Pourquoi n’ai-je jamais vu l’autre face de la Lune ?",
-      "question": "Que se passerait-il si la face de la Lune était orientée de côté ?",
-      "options": [
-        "Elle resterait orientée de côté pour toujours",
-        "Elle oscillerait lentement pour refaire face à la Terre",
-        "Elle reviendrait à sa position initiale presque aussitôt"
-      ]
-    },
-    "principia-newton-028": {
-      "headline": "Les comètes obéissent à la même mécanique",
-      "insight": "Les comètes semblaient autrefois des visiteuses qui n’obéissaient à aucune loi. Newton les soumet aux mêmes règles que les planètes. Elles suivent des courbes telles que des ellipses allongées qui ont le Soleil pour foyer, et balayent des aires égales en des temps égaux. C’est pourquoi une comète file près du Soleil et avance très lentement quand elle en est loin.",
-      "takeaway": "Dirige une lampe de poche droit vers un mur, puis incline-la lentement et regarde le cercle s’allonger pour former un ovale.",
-      "sourceQuote": "Que les comètes se meuvent suivant l’une ou l’autre des sections coniques, ayant leurs foyers au centre du Soleil ; et décrivent, par des rayons menés au Soleil, des aires proportionnelles aux temps.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XL, théorème XX (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Les courbes dont parle Newton s’appellent les sections coniques, parce qu’on les obtient en coupant un cône. Une coupe horizontale donne un cercle, une coupe oblique une ellipse, et des coupes plus inclinées donnent des courbes ouvertes qui ne se referment jamais. Dans le livre I, il a démontré qu’un corps attiré vers le Soleil par la gravité doit suivre l’une de ces courbes.\n\nLes comètes permettent de mettre la loi à l’épreuve. Les planètes ont des orbites presque circulaires qui se trouvent toutes à peu près dans un même plan, tandis que les comètes arrivent de toutes les directions et suivent des trajectoires très longues. Si une même loi convient aux unes et aux autres, c’est une loi solide. Newton a étudié en détail la grande comète de 1680 à partir d’observations faites dans plusieurs pays.\n\nSon ami Edmond Halley utilise cette méthode pour soutenir que les comètes observées en 1531, 1607 et 1682 n’en formaient qu’une seule. Il prédit son retour, et on l’observe de nouveau à la fin de 1758, après la mort des deux hommes. Les comètes réelles s’écartent légèrement des courbes parfaites, parce que les planètes les attirent et parce que le gaz qui s’en échappe leur imprime une légère poussée.",
-      "bridgePrompt": "Qu’est-ce qui me paraissait aléatoire avant que je découvre la régularité qui s’y cachait ?",
-      "question": "Comment les comètes se déplacent-elles, selon Newton ?",
-      "options": [
-        "Sur des courbes qui ont le Soleil pour foyer",
-        "Sur des lignes droites qui passent près du Soleil",
-        "Sur des cercles qui ont le Soleil pour centre"
-      ]
-    },
-    "principia-newton-029": {
-      "headline": "Le retour des comètes n’est pas toujours exact",
-      "insight": "Une comète qui revient en retard n’a pas enfreint la loi de la gravitation. Newton s’attend à ce que les comètes s’attirent mutuellement dans les parties lointaines et lentes de leurs trajectoires, où une force faible dispose de beaucoup de temps pour agir. Chaque voyage peut donc prendre un peu plus ou un peu moins de temps que le précédent.",
-      "takeaway": "Indique à un ami une fourchette d’heures pour ta prochaine visite et précise ce qui pourrait te retarder.",
-      "sourceQuote": "Mais, à cause du grand nombre des comètes, de la grande distance de leurs aphélies au Soleil et de la lenteur de leurs mouvements à l’aphélie, elles se perturberont par leurs gravitations réciproques ; de sorte que leurs excentricités et les temps de leurs révolutions seront tantôt un peu augmentés, tantôt diminués.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XLII, problème XXII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Cette remarque figure près de la fin du livre III, après que Newton a montré comment calculer la trajectoire d’une comète à partir de quelques observations. Il tire lui-même la conclusion dans la phrase suivante. Il ne faut pas s’attendre à ce qu’une même comète revienne exactement suivant la même orbite ou au bout de la même durée. Il suffit que les écarts ne soient pas plus grands que ceux que de telles attractions peuvent causer.\n\nL’exemple le plus connu est venu plus tard. Avant le retour de la comète de Halley en 1759, des astronomes français dirigés par Alexis Clairaut ont calculé que Jupiter et Saturne la retarderaient. Elle est revenue à un mois environ de la date qu’ils avaient indiquée.\n\nDeux précisions s’imposent aujourd’hui. Newton parlait surtout de comètes qui perturbaient d’autres comètes, mais l’attraction des grandes planètes compte beaucoup plus, car les comètes sont très légères. Et cette idée n’excuse pas toutes les erreurs de prévision. Il faut calculer la perturbation et montrer qu’elle convient aux résultats ; sinon la théorie est bel et bien en difficulté.",
-      "bridgePrompt": "Quel écart dois-je prévoir avant de conclure que quelque chose ne va pas ?",
-      "question": "Pourquoi la durée qui sépare deux passages d’une comète peut-elle varier un peu ?",
-      "options": [
-        "L’attraction du Soleil sur la comète s’affaiblit à chaque tour",
-        "D’autres comètes l’attirent et perturbent sa longue trajectoire",
-        "La comète n’obéit à aucune loi fixe une fois très éloignée"
-      ]
-    },
-    "principia-newton-030": {
-      "headline": "Décrire la gravité laisse une question plus profonde",
-      "insight": "Tu peux savoir exactement comment une chose se comporte sans savoir pourquoi. À la fin de son grand ouvrage, Newton dit que la gravité explique les mouvements des planètes et les marées, puis reconnaît qu’il n’a pas trouvé la cause de la gravité elle-même. Il sépare ce qu’il a démontré de ce qu’il n’a pas démontré.",
-      "takeaway": "Réponds aux prochains « pourquoi » d’un enfant et dis-lui clairement quand tu arrives à une question dont tu ignores la réponse.",
-      "sourceQuote": "Nous avons jusqu’ici expliqué les phénomènes des cieux et de notre mer par la puissance de la gravité, mais nous n’avons pas encore assigné la cause de cette puissance.",
-      "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, scolie général (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
-      "deepDive": "Ce passage vient du Scolie général, un essai final que Newton ajoute à la deuxième édition des Principes en 1713. Quelques lignes plus loin, il écrit la célèbre phrase : « Je ne feins point d’hypothèses. » Il entend par là qu’il ne présentera pas une conjecture sur la cause comme s’il s’agissait d’une découverte. Il suffit, dit-il, que la gravité existe réellement et agisse suivant les lois qu’il a expliquées.\n\nDes critiques sur le continent européen s’en étaient plaints. Leibniz et d’autres pensaient qu’une attraction à travers l’espace vide, sans rien pour la transmettre, ressemblait à de la magie. Newton ne pouvait pas leur répondre en décrivant un mécanisme ; il leur a donc répondu avec des résultats.\n\nEn 1915, Einstein donne une explication plus profonde, dans laquelle la matière courbe l’espace et le temps et les corps suivent cette courbure. Cela explique davantage de phénomènes que la loi de Newton. Pourtant, de nouvelles questions restent ouvertes, notamment celle de savoir comment concilier gravité et physique quantique. Savoir comment les choses se produisent, tout en continuant à se demander pourquoi, reste une situation normale en science.",
-      "bridgePrompt": "Puis-je faire confiance à une explication qui admet ne pas être complète ?",
-      "question": "Qu’est-ce que Newton reconnaît ne pas avoir encore trouvé ?",
-      "options": [
-        "Quels mouvements célestes la gravité permet d’expliquer",
-        "Quel effet la gravité a sur les marées de notre mer",
-        "Ce qui cause la gravité elle-même"
-      ]
-    }
+ "language": "fr",
+ "book": "principia-newton",
+ "title": "Principes mathématiques de la philosophie naturelle",
+ "author": "Isaac Newton",
+ "reviewed": true,
+ "cards": {
+  "principia-newton-001": {
+   "headline": "La vitesse du son dépend du milieu",
+   "insight": "Le son se propage à une vitesse déterminée par le milieu qu’il traverse. Newton relie cette vitesse à deux facteurs : la force avec laquelle le fluide reprend son volume quand on le comprime et sa masse volumique. Un fluide qui résiste davantage à la compression transmet une impulsion plus vite, et un fluide plus dense la transmet plus lentement.",
+   "takeaway": "Mélange du chocolat en poudre à du lait chaud ou à de l’eau chaude, puis continue de tapoter la tasse avec ta cuillère et écoute le son devenir plus aigu.",
+   "sourceQuote": "Les vitesses des impulsions propagées dans un fluide élastique sont en raison composée de la raison sous-doublée directe de la force élastique et de la raison sous-doublée inverse de la masse volumique ; à supposer que la force élastique du fluide soit proportionnelle à sa condensation.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre II, section VIII, proposition XLVIII, théorème XXXVIII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Dans le livre II des Principes, Newton étudie le son comme une suite d’impulsions de pression qui traversent un fluide élastique comme l’air. Chaque portion d’air se comprime, reprend son volume et comprime la suivante. L’air lui-même se déplace à peine ; c’est la compression qui se propage. Dans sa formulation ancienne, la vitesse est proportionnelle à la racine carrée de l’élasticité et inversement proportionnelle à celle de la masse volumique.\n\nIl utilise ensuite cette règle pour calculer la vitesse du son dans l’air. Son premier résultat est d’environ 979 pieds par seconde, bien en dessous des valeurs mesurées à l’époque. Il propose plusieurs raisons pour expliquer cet écart.\n\nLa véritable raison apparaît plus tard. En se comprimant, l’air se réchauffe, ce qui le rend plus élastique que Newton ne l’avait supposé, et le savant français Pierre-Simon Laplace apporte cette correction. La relation fondamentale entre élasticité, masse volumique et vitesse est toujours enseignée et explique pourquoi le son se propage à des vitesses différentes dans l’air, l’eau et l’acier.",
+   "bridgePrompt": "Pourquoi ma voix a-t-elle un son si différent sous l’eau et dans une pièce ?",
+   "question": "Selon Newton, de quoi dépend la vitesse d’une impulsion dans un fluide ?",
+   "options": [
+    "De l’intensité du son à la source et de sa distance",
+    "De l’élasticité du fluide et de sa masse volumique",
+    "De la vitesse de déplacement et de la taille de la source"
+   ]
+  },
+  "principia-newton-002": {
+   "headline": "La quantité de mouvement associe masse et vitesse",
+   "insight": "Un camion lent peut être plus difficile à arrêter qu’un vélo rapide. Newton mesure le mouvement en combinant deux grandeurs : la vitesse du corps et la quantité de matière qu’il contient. La vitesse ne suffit pas à tout expliquer, car à vitesse égale, un corps lourd possède une quantité de mouvement bien plus grande qu’un corps léger.",
+   "takeaway": "Pousse un chariot de supermarché vide, puis un chariot plein à la même allure, et sens lequel est le plus difficile à arrêter.",
+   "sourceQuote": "La quantité de mouvement en est la mesure, résultant conjointement de la vitesse et de la quantité de matière.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, définition II (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "C’est la deuxième définition des Principes. Newton vient de définir la quantité de matière, que nous appelons masse. Il l’associe maintenant à la vitesse et obtient la quantité de mouvement. Il ajoute que le mouvement d’un tout est la somme des mouvements de ses parties.\n\nCes définitions figurent tout au début du livre parce que les lois du mouvement en dépendent. Lorsque la deuxième loi parle d’un changement de mouvement, elle désigne une variation de cette quantité. Une poussée donnée modifie beaucoup la vitesse d’un corps léger et peu celle d’un corps lourd.\n\nDeux précisions pour aujourd’hui. La quantité de mouvement a un sens et une direction, en plus de sa valeur, de sorte que des quantités de mouvement égales et de sens opposés s’annulent. Elle se distingue aussi de l’énergie cinétique, qui augmente avec le carré de la vitesse. La définition de Newton tient compte de la première de ces notions et laisse la seconde de côté.",
+   "bridgePrompt": "Pourquoi une voiture chargée est-elle tellement plus difficile à arrêter qu’une voiture vide ?",
+   "question": "Quelles sont les deux grandeurs qui composent la quantité de mouvement de Newton ?",
+   "options": [
+    "La distance parcourue par un corps et la durée du trajet",
+    "L’intensité de la poussée et la régularité de la trajectoire",
+    "La vitesse du corps et la quantité de matière qu’il contient"
+   ]
+  },
+  "principia-newton-003": {
+   "headline": "Calculer le mouvement comme dans le vide",
+   "insight": "L’air ralentit tout pendule réel, si bien qu’on ne peut pas simplement observer un pendule qui oscille dans le vide. Newton a trouvé un moyen de contourner cette difficulté. Chronomètre les oscillations de grande et de faible amplitude, vois comment elles diffèrent et, à partir de cette différence, calcule combien de temps prendrait une oscillation sans aucune résistance.",
+   "takeaway": "Suspends une clé à un fil et chronomètre dix petites oscillations, puis dix plus amples, pour voir s’il y a une différence.",
+   "sourceQuote": "Ainsi, par les durées des oscillations dans des arcs inégaux au sein d’un milieu résistant, on peut connaître les durées des oscillations dans un milieu non résistant de même pesanteur spécifique.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre II, section VI, proposition XXVII, corollaire 1 (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Le livre II traite du mouvement dans des milieux qui lui opposent une résistance, comme l’air et l’eau. Dans cette section, Newton étudie les pendules. Il suppose un certain type de résistance, calcule de combien elle prolonge les oscillations, puis inverse le résultat : les durées mesurées permettent de retrouver la durée d’une oscillation dans un milieu sans résistance.\n\nLe corollaire qui suit ajoute une précision pratique. La durée des petites oscillations est presque la même qu’en l’absence de résistance, tandis que les grandes prennent un peu plus de temps. C’était important à une époque où l’horloge à pendule était le meilleur instrument disponible pour mesurer le temps.\n\nLa méthode a ses limites. Elle ne s’applique que si la résistance se comporte comme Newton l’a supposé, et les pendules réels présentent d’autres complications, comme le frottement au point de suspension du fil. La démarche reste courante en science. Lorsqu’on ne peut pas réunir des conditions idéales, les chercheurs font des mesures dans plusieurs conditions imparfaites et déterminent vers quelle valeur les résultats tendent.",
+   "bridgePrompt": "Comment juger quelque chose avec justesse si je ne l’observe jamais dans des conditions parfaites ?",
+   "question": "Que peut-on apprendre en chronométrant des oscillations d’amplitudes différentes ?",
+   "options": [
+    "Combien de temps durerait une oscillation sans aucune résistance",
+    "Quel serait le poids du pendule en l’absence de tout air",
+    "Quelle serait la masse volumique de l’air sans aucun pendule"
+   ]
+  },
+  "principia-newton-004": {
+   "headline": "Une orbite change sans cesse de direction",
+   "insight": "Les objets qui décrivent un cercle sont constamment tirés ou poussés vers le centre. Newton a donné à cette tendance un nom, la force centripète, et y fait entrer n’importe quelle cause. Sans elle, un corps en mouvement circulaire partirait en ligne droite, si bien que toute trajectoire courbe signale une force qui tire vers l’intérieur.",
+   "takeaway": "Fais rouler une bille à l’intérieur d’un bol et observe comment la paroi la fait sans cesse tourner vers le centre.",
+   "sourceQuote": "Une force centripète est celle par laquelle les corps sont attirés ou poussés, ou tendent de quelque manière que ce soit, vers un point comme vers un centre.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, définition V (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Newton place cette définition parmi celles qui précèdent les lois du mouvement. Il donne trois exemples : la gravité, qui attire les corps vers la Terre, le magnétisme, qui attire le fer vers une pierre d’aimant, et la force encore inconnue qui maintient les planètes sur leurs trajectoires courbes. Il décrit aussi une pierre que l’on fait tourner dans une fronde. La main la ramène sans cesse vers elle ; une fois lâchée, la pierre s’envole.\n\nLa définition est prudente. Elle indique la direction de la force, sans rien dire de sa cause. Cela permet à Newton d’étudier d’abord les orbites par le calcul et de rechercher ensuite la cause du mouvement. Ce n’est qu’au livre III qu’il annonce que la force qui agit sur les planètes est la gravité.\n\nUn corps qui décrit un cercle à vitesse constante change quand même de mouvement, car sa direction change sans cesse. C’est la force dirigée vers l’intérieur qui produit cet effet. Les orbites réelles sont généralement elliptiques plutôt que parfaitement circulaires, et l’intensité de l’attraction varie au cours du trajet.",
+   "bridgePrompt": "Qu’est-ce qui empêche la Lune de partir en ligne droite ?",
+   "question": "Qu’est-ce qui caractérise une force centripète dans la définition de Newton ?",
+   "options": [
+    "Elle attire un corps vers un point central",
+    "Elle pousse un corps en avant sur sa trajectoire",
+    "Elle éloigne un corps du centre"
+   ]
+  },
+  "principia-newton-005": {
+   "headline": "Le repos dépend de ton point de référence",
+   "insight": "Reste assis dans la cabine d’un navire en mouvement : tu es à la fois au repos et en déplacement. Newton appelle ce premier état le repos relatif : tu gardes la même place dans le navire pendant qu’il avance. Pour savoir si quelque chose est immobile, il faut savoir par rapport à quoi on le mesure.",
+   "takeaway": "Nomme une chose qui est immobile et une autre qui bouge la prochaine fois que tu prends le bus ou le train.",
+   "sourceQuote": "Ainsi, dans un navire qui fait voile, le lieu relatif d’un corps est la partie du navire que ce corps occupe, ou cette partie de sa cavité qu’il remplit et qui se meut par conséquent avec le navire : et le repos relatif est le séjour du corps dans la même partie du navire ou de sa cavité.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Cet exemple vient de la longue note qui suit les définitions, où Newton distingue le mouvement relatif de ce qu’il appelle le mouvement absolu. Le lieu relatif d’un corps est la partie du navire qu’il occupe, et ce lieu se déplace avec le navire. Il ajoute ensuite un marin qui marche sur le pont et calcule le mouvement du marin par rapport au navire, à la Terre et à l’espace lui-même.\n\nNewton croyait que derrière tous ces mouvements relatifs, il existait un espace véritable et fixe qui ne se déplaçait jamais. Pour lui, être véritablement au repos signifiait rester dans la même partie de cet espace.\n\nLes physiciens n’acceptent plus cette idée. Depuis les travaux d’Einstein au début du XXe siècle, ils n’ont plus besoin d’un espace fixe unique auquel rapporter toutes les mesures. L’exemple du navire reste tout aussi parlant. Il montre pourquoi deux personnes peuvent décrire la même tasse de thé comme immobile ou en mouvement et avoir toutes les deux raison.",
+   "bridgePrompt": "Comment deux personnes peuvent-elles voir la même chose différemment et avoir toutes les deux raison ?",
+   "question": "Que signifie le repos relatif dans l’exemple du navire ?",
+   "options": [
+    "Rester à la même distance du rivage",
+    "Garder la même place à bord du navire",
+    "Rester immobile lorsque le navire est à l’ancre"
+   ]
+  },
+  "principia-newton-006": {
+   "headline": "La durée des jours solaires varie légèrement",
+   "insight": "Les jours mesurés par le Soleil n’ont pas tous la même durée, bien que nous les considérions comme si c’était le cas. Newton rappelle que les astronomes doivent corriger cette différence avant de pouvoir décrire le ciel avec précision. Quelque chose peut sembler parfaitement régulier et servir pourtant d’horloge légèrement irrégulière.",
+   "takeaway": "Marque l’endroit où tombe l’ombre d’une fenêtre à midi aujourd’hui, puis regarde de nouveau à midi la semaine prochaine.",
+   "sourceQuote": "Car les jours naturels sont véritablement inégaux, quoiqu’on les considère communément comme égaux et qu’on s’en serve pour mesurer le temps ; les astronomes corrigent cette inégalité afin de déterminer plus exactement les mouvements célestes.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Dans la note qui suit ses définitions, Newton distingue le temps véritable, qui s’écoule selon lui uniformément de lui-même, des unités que nous employons pour le mesurer, telles que les heures, les jours et les années. Son exemple est le Soleil. La durée qui sépare deux midis successifs varie un peu au cours de l’année, et la correction de cette variation s’appelle l’équation du temps.\n\nDeux faits en sont la cause. La Terre se déplace plus vite à certains endroits de son orbite qu’à d’autres, et son axe est incliné. Les écarts quotidiens ne sont que de quelques secondes, mais ils s’accumulent, si bien qu’un cadran solaire peut avoir environ un quart d’heure d’avance ou de retard sur une horloge.\n\nNewton ajoute qu’il n’existe peut-être nulle part de mouvement parfaitement uniforme pour mesurer le temps. Son idée d’un temps universel unique a été abandonnée plus tard avec la relativité, dans laquelle le temps dépend du mouvement et de la gravité. Son conseil pratique reste valable : vérifie l’horloge avant de lui faire confiance.",
+   "bridgePrompt": "Combien de fois est-ce que je suppose que mes habitudes sont régulières sans le vérifier ?",
+   "question": "Pourquoi les astronomes corrigent-ils la durée du jour naturel ?",
+   "options": [
+    "Sa durée est fixe mais trop longue pour étudier les planètes",
+    "Sa durée ne peut être connue que si le ciel est dégagé",
+    "Sa durée varie un peu alors qu’on la considère comme fixe"
+   ]
+  },
+  "principia-newton-007": {
+   "headline": "Le mouvement uniforme n’exige aucune poussée continue",
+   "insight": "Les objets en mouvement continuent de se déplacer d’eux-mêmes. Selon la première loi de Newton, un corps reste au repos ou poursuit son mouvement en ligne droite à la même vitesse, jusqu’à ce qu’une force change cet état. Il faut donc expliquer pourquoi une balle qui roule s’arrête : la cause en est le frottement, et non la fatigue de la balle.",
+   "takeaway": "Fais glisser une pièce de monnaie sur une table nue, puis sur une nappe, et vois quelle surface l’arrête le plus vite.",
+   "sourceQuote": "Tout corps persévère dans son état de repos ou de mouvement uniforme en ligne droite, à moins que des forces imprimées à ce corps ne le contraignent à changer cet état.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, loi I (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "C’est la première des trois lois qui ouvrent le raisonnement des Principes. Newton la fait suivre d’exemples tirés de la vie quotidienne. Les objets lancés continueraient leur course si l’air ne les ralentissait pas et si la gravité ne les attirait pas vers le bas. Une toupie continuerait de tourner sans la résistance de l’air. Les planètes et les comètes, qui rencontrent beaucoup moins de résistance, conservent leur mouvement bien plus longtemps.\n\nPendant des siècles, la plupart des savants, à la suite d’Aristote, avaient pensé qu’un corps en mouvement avait besoin de quelque chose pour entretenir ce mouvement. Galilée et Descartes s’étaient déjà éloignés de cette idée, et Newton fait de la nouvelle conception le point de départ de tout son système.\n\nCette loi peut sembler fausse, car les frottements et l’air sont presque partout, si bien que sur Terre les choses ralentissent effectivement. Remarque aussi qu’elle parle d’une ligne droite. Un corps qui décrit un cercle à vitesse constante change de direction, ce qui exige qu’une force s’exerce en permanence.",
+   "bridgePrompt": "Pourquoi les choses autour de moi ralentissent-elles si le mouvement n’exige aucune poussée ?",
+   "question": "Que fait un corps en mouvement lorsqu’aucune force ne s’exerce sur lui ?",
+   "options": [
+    "Il poursuit sa course en ligne droite à la même vitesse",
+    "Il ralentit peu à peu jusqu’à s’arrêter",
+    "Il conserve sa vitesse, mais sa trajectoire s’incurve"
+   ]
+  },
+  "principia-newton-008": {
+   "headline": "La force change le mouvement dans sa propre direction",
+   "insight": "Une poussée modifie le mouvement dans sa propre direction, quelle que soit celle dans laquelle le corps se déplaçait déjà. La deuxième loi de Newton ajoute qu’une poussée plus forte produit un changement plus grand, en proportion exacte. Une balle frappée de côté conserve donc une partie de son mouvement initial et acquiert une nouvelle composante latérale.",
+   "takeaway": "Fais rouler une balle sur le sol, donne-lui une seule petite poussée sur le côté et vois dans quel sens sa trajectoire s’incurve.",
+   "sourceQuote": "Le changement du mouvement est toujours proportionnel à la force motrice imprimée ; et il se fait suivant la direction de la ligne droite dans laquelle cette force est imprimée.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, loi II (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "C’est la deuxième loi du mouvement. Dans le passage qui suit, Newton explique que si une force produit un certain mouvement, une force double en produira le double, et une force triple le triple. Si le corps était déjà en mouvement, le nouveau mouvement s’ajoute à l’ancien lorsqu’ils sont de même sens, s’en retranche lorsqu’ils sont de sens contraire, et se compose avec lui lorsqu’ils forment un angle.\n\nLe mouvement désigne ici le produit de la masse par la vitesse, défini quelques pages auparavant. Les manuels scolaires énoncent généralement la loi sous la forme : la force est égale à la masse multipliée par l’accélération. Cette formulation est postérieure à Newton, bien qu’elle découle de la sienne.\n\nLa loi fonctionne merveilleusement bien pour les balles, les ponts et les planètes. À des vitesses proches de celle de la lumière ou à l’échelle des atomes, les physiciens ont en revanche besoin de la relativité et de la mécanique quantique. Pour les mouvements de la vie quotidienne, la différence est bien trop faible pour qu’on la remarque.",
+   "bridgePrompt": "Comment une petite poussée de côté peut-elle changer l’endroit où j’arrive ?",
+   "question": "Dans quelle direction une force modifie-t-elle le mouvement d’un corps ?",
+   "options": [
+    "Suivant la ligne que le corps suit déjà",
+    "Suivant une ligne déterminée par le poids du corps",
+    "Suivant la droite dans laquelle s’exerce la force"
+   ]
+  },
+  "principia-newton-009": {
+   "headline": "Les interactions s’exercent dans les deux sens",
+   "insight": "Tu ne peux pas toucher sans être touché. Selon la troisième loi de Newton, quand deux corps agissent l’un sur l’autre, les deux forces sont égales et de sens opposés. Les poussées s’exercent sur des corps différents : elles ne s’annulent donc pas, et un corps léger peut partir brusquement tandis qu’un corps lourd bouge à peine.",
+   "takeaway": "Appuie la paume de ta main contre un mur pendant quelques secondes et remarque avec quelle force le mur repousse ta main.",
+   "sourceQuote": "À toute action s’oppose toujours une réaction égale ; ou bien les actions mutuelles de deux corps l’un sur l’autre sont toujours égales et dirigées en sens contraires.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, loi III (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Newton explique sa troisième loi à l’aide d’exemples simples. Presse une pierre avec ton doigt, et la pierre presse ton doigt. Si un cheval tire une pierre à l’aide d’une corde, la corde tendue tire le cheval vers la pierre avec autant de force qu’elle tire la pierre vers l’avant.\n\nIl ajoute que les variations produites sont égales en quantité de mouvement, c’est-à-dire en produit de la masse par la vitesse, et non en vitesse. C’est pourquoi le recul d’une arme à feu est bien plus lent que le déplacement de la balle qu’elle projette. Il applique également la loi à l’attraction à distance : la Terre attire la Lune et la Lune attire la Terre avec une force égale.\n\nLa formulation courante, action et réaction, peut induire en erreur. Elle suggère que l’une survient d’abord et que l’autre lui répond. Dans la loi de Newton, les deux ont lieu simultanément et sont les deux aspects d’un même événement. L’expression est aussi utilisée en politique et à propos des querelles personnelles, mais la loi elle-même ne concerne que les forces entre les corps.",
+   "bridgePrompt": "Pourquoi, quand je pousse contre un objet lourd, est-ce moi qui bouge plutôt que lui ?",
+   "question": "Que sait-on des forces que deux corps exercent l’un sur l’autre ?",
+   "options": [
+    "Elles sont de même intensité et s’exercent sur le même corps",
+    "Elles sont de même intensité et de sens opposés",
+    "Elles sont d’intensités différentes et de sens opposés"
+   ]
+  },
+  "principia-newton-010": {
+   "headline": "Le poids varie selon le lieu",
+   "insight": "Ton poids dépend en partie de l’endroit où tu te trouves. Newton remarque qu’un même corps pèse plus près de la Terre que loin d’elle, sans qu’on lui ait rien enlevé. La quantité de matière reste la même, tandis que la force qui l’attire varie avec la distance. Le poids et la quantité de matière sont deux choses distinctes.",
+   "takeaway": "Explique à un enfant pourquoi un astronaute pèse moins sur la Lune, alors qu’il n’a pas perdu un seul cheveu.",
+   "sourceQuote": "Ainsi, le poids est plus grand dans un corps plus grand et moindre dans un corps plus petit ; et, dans un même corps, il est plus grand près de la Terre et moindre à de plus grandes distances.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, définitions, définition VIII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "La remarque figure dans la huitième définition de Newton, où il décrit comment mesurer la force totale qui attire un corps. Il prend le poids pour exemple. Un corps plus grand pèse plus qu’un corps plus petit au même endroit, car chacune de ses parties est attirée. Éloigne un corps de la Terre et son poids diminue.\n\nQuelques lignes auparavant, il dit que la gravité est un peu plus faible au sommet des très hautes montagnes que dans les vallées. L’effet est minuscule à l’échelle d’un escalier ou d’une colline, et il ne devient important que sur des distances comparables à la taille de la Terre.\n\nDans le langage courant, on confond les deux notions, sans grandes conséquences, parce que nous vivons tous à peu près à la même distance du centre de la Terre. En science, on distingue les deux mots. La masse est la quantité de matière, et le poids est la force qui l’attire. Une balance de cuisine mesure le second et est graduée pour nous indiquer la première.",
+   "bridgePrompt": "Qu’est-ce qui changerait chez moi si je me tenais sur une autre planète ?",
+   "question": "Qu’advient-il du poids d’un corps loin de la Terre ?",
+   "options": [
+    "Il augmente parce que le corps tombe plus vite",
+    "Il reste le même parce que la quantité de matière ne change pas",
+    "Il diminue bien que le corps soit le même"
+   ]
+  },
+  "principia-newton-011": {
+   "headline": "Deux directions peuvent donner une seule résultante",
+   "insight": "Deux poussées dans des directions différentes produisent un seul mouvement dans une direction intermédiaire. Newton représente ces directions par les côtés d’un quadrilatère oblique, un parallélogramme, et montre que le corps se déplace suivant la diagonale. Il arrive au bout en autant de temps que s’il avait parcouru l’un ou l’autre côté séparément.",
+   "takeaway": "Traverse une pièce en diagonale, d’un coin à l’autre, et compte les pas que tu économises par rapport au trajet le long des murs.",
+   "sourceQuote": "Un corps, mû par deux forces conjointes, décrira la diagonale d’un parallélogramme dans le même temps qu’il décrirait les côtés par ces forces séparées.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, corollaire I (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "C’est le premier corollaire, ou conséquence directe, des lois du mouvement. Newton imagine un corps qu’une force porterait de A à B et une autre de A à C, dans le même temps. La première force n’entrave en rien le mouvement produit par la seconde. Au bout de ce temps, le corps doit donc se trouver au coin opposé, D, après avoir suivi la diagonale en ligne droite.\n\nLe corollaire suivant inverse le raisonnement : toute force peut se décomposer en deux forces. Newton s’en sert pour expliquer les leviers, les poulies et les coins. Les ingénieurs font de même aujourd’hui pour calculer les charges sur un toit ou une grue, et appellent cette opération l’addition de vecteurs.\n\nLa diagonale est toujours plus courte que les deux côtés mis bout à bout. C’est pourquoi des poussées qui forment un angle se contrarient en partie, et pourquoi additionner simplement les intensités des forces donne un résultat faux, sauf si elles sont dirigées dans le même sens.",
+   "bridgePrompt": "Que se passe-t-il quand deux personnes me tirent dans des directions différentes ?",
+   "question": "Quelle trajectoire suit un corps soumis à deux forces conjointes ?",
+   "options": [
+    "Le côté le plus long du parallélogramme qu’elles forment",
+    "La diagonale du parallélogramme qu’elles forment",
+    "Le contour extérieur du parallélogramme qu’elles forment"
+   ]
+  },
+  "principia-newton-012": {
+   "headline": "La quantité de mouvement peut se transmettre",
+   "insight": "Lorsque des corps exercent des forces les uns sur les autres, la quantité de mouvement totale reste la même. Toute quantité de mouvement (masse multipliée par la vitesse) gagnée par un corps est perdue par d’autres, une fois la direction prise en compte. La règle de Newton vaut pour toutes sortes de collisions, à condition que rien n’intervienne de l’extérieur. Elle permet de prévoir la quantité de mouvement totale sans suivre chaque détail.",
+   "takeaway": "Observe une bille en heurter une autre dans une partie de billes ou de billard et vois laquelle ralentit tandis que l’autre accélère.",
+   "sourceQuote": "La quantité de mouvement, que l’on obtient en prenant la somme des mouvements dirigés dans le même sens et la différence de ceux qui sont dirigés dans des sens contraires, ne subit aucun changement du fait de l’action des corps entre eux.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, corollaire III (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Ce troisième corollaire découle à la fois de la deuxième et de la troisième loi. Si deux corps agissent l’un sur l’autre avec des forces égales et opposées, toute quantité de mouvement que l’un acquiert vers la droite doit être acquise par l’autre vers la gauche. Additionne les quantités de mouvement de même sens, retranche celles de sens contraire, et le total ne change pas.\n\nNewton développe des exemples chiffrés. Un corps contenant davantage de matière rattrape un corps plus lent ; ils entrent en collision, et Newton énumère plusieurs façons dont la quantité de mouvement peut ensuite se répartir entre eux. Dans tous les cas, le total est le même. Aujourd’hui, on appelle cela la conservation de la quantité de mouvement, et ce principe sert aussi bien pour les fusées que pour les expériences sur les particules.\n\nDeux précautions s’imposent. La règle exige un ensemble de corps laissés à eux-mêmes : une force exercée de l’extérieur, comme le frottement avec le sol, modifiera le total. Et l’énergie cinétique est une autre affaire : dans un accident, une grande partie se transforme en chaleur et en déformation du métal, même si la somme des quantités de mouvement reste la même.",
+   "bridgePrompt": "Quand je donne une poussée à quelqu’un, que m’arrive-t-il à moi ?",
+   "question": "Quand la quantité de mouvement totale d’un ensemble de corps est-elle conservée ?",
+   "options": [
+    "Quand les corps de l’ensemble n’agissent que les uns sur les autres",
+    "Quand chaque corps de l’ensemble conserve sa propre vitesse",
+    "Quand tous les corps se déplacent dans le même sens"
+   ]
+  },
+  "principia-newton-013": {
+   "headline": "Les forces internes préservent le mouvement du barycentre",
+   "insight": "Les éléments d’un ensemble peuvent se pousser et se tirer avec autant de force qu’on veut : rien de cela ne perturbe le mouvement de leur centre de gravité commun. Newton montre qu’il reste au repos ou se déplace en ligne droite à vitesse constante. Seule une action extérieure peut le faire dévier, accélérer ou s’arrêter.",
+   "takeaway": "Observe un plongeur ou un gymnaste et suis le milieu de son corps plutôt que ses bras et ses jambes.",
+   "sourceQuote": "Le centre de gravité commun de deux corps ou davantage ne change point son état de mouvement ou de repos du fait des actions des corps entre eux ; et par conséquent le centre de gravité commun de tous les corps qui agissent les uns sur les autres (à l’exclusion des actions et des obstacles extérieurs) est au repos ou se meut uniformément en ligne droite.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, corollaire IV (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Le quatrième corollaire s’appuie sur le précédent. Puisque les corps qui agissent les uns sur les autres ne peuvent pas modifier leur quantité de mouvement totale, ils ne peuvent pas non plus changer le mouvement de leur centre commun. Ce centre est le point d’équilibre de l’ensemble. Si l’un des corps est plus lourd, le point se trouve plus près de lui.\n\nNewton avait besoin de ce résultat pour étudier le ciel. Plus loin, au livre III, il soutient que le centre de gravité du Soleil et des planètes est le véritable point immobile du système et que le Soleil lui-même se déplace un peu autour de lui.\n\nUn obus qui éclate dans l’air illustre bien cette idée. Les fragments volent dans toutes les directions, mais leur centre commun poursuit, un instant, la trajectoire de l’obus entier. Il faut toutefois bien tenir compte des forces extérieures. La gravité et la résistance de l’air agissent sur tout objet lancé, si bien que sur Terre le centre suit généralement une courbe et non une ligne droite.",
+   "bridgePrompt": "Un groupe peut-il modifier sa course en se poussant et en se tirant de l’intérieur ?",
+   "question": "Qu’est-ce qui peut modifier le mouvement du centre commun d’un ensemble ?",
+   "options": [
+    "Une forte attraction entre deux de ses éléments",
+    "Une force qui vient de l’extérieur de l’ensemble",
+    "Une collision entre ses éléments les plus lourds"
+   ]
+  },
+  "principia-newton-014": {
+   "headline": "Un mouvement uniforme commun ne modifie aucune interaction",
+   "insight": "Verse-toi une boisson dans un train qui roule sans à-coups, et elle tombe dans le verre comme elle le ferait chez toi. Newton énonce la règle qui explique ce phénomène. Les corps contenus dans un espace se meuvent les uns par rapport aux autres de la même façon, que cet espace reste immobile ou se déplace en ligne droite à une vitesse constante.",
+   "takeaway": "Laisse tomber une pièce dans la paume de ta main dans un train qui roule sans à-coups et constate qu’elle tombe au même endroit que chez toi.",
+   "sourceQuote": "Les mouvements des corps compris dans un espace donné sont les mêmes entre eux, soit que cet espace soit au repos, soit qu’il se meuve uniformément en ligne droite, sans aucun mouvement circulaire.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, corollaire V (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "C’est le cinquième corollaire des lois du mouvement. La démonstration de Newton est courte. Une même vitesse constante pour tous les corps laisse inchangées les différences entre leurs mouvements, et les collisions ne dépendent que de ces différences. Il cite un navire comme preuve manifeste : tous les mouvements se déroulent de la même façon à bord, que le navire soit au repos ou qu’il avance uniformément.\n\nGalilée avait utilisé le même exemple dans son Dialogue sur les deux grands systèmes du monde, en invitant le lecteur à imaginer des papillons et des gouttes d’eau dans une cabine fermée. Cette idée permettait de répondre à ceux qui disaient que si la Terre bougeait, nous le sentirions.\n\nNewton indique précisément les limites de la règle. Le mouvement doit être uniforme, en ligne droite, et sans rotation. Lorsque le train freine ou prend un virage serré, la boisson se renverse bel et bien. Einstein a ensuite étendu le principe à la lumière, ce qui est devenu le point de départ de sa théorie de la relativité restreinte.",
+   "bridgePrompt": "Pourquoi est-ce que je ne sens pas la Terre filer autour du Soleil ?",
+   "question": "Quand les choses à bord d’un navire se déplacent-elles comme s’il était au repos ?",
+   "options": [
+    "Quand le navire décrit un grand cercle à vitesse constante",
+    "Quand le navire accélère lentement en ligne droite",
+    "Quand le navire avance en ligne droite à vitesse constante"
+   ]
+  },
+  "principia-newton-015": {
+   "headline": "Une collision n’a pas besoin d’être parfaitement élastique",
+   "insight": "Newton devance une objection : peut-être sa règle des collisions ne vaut-elle que pour des billes parfaitement dures ou élastiques, qui n’existent pas. Il répond qu’elle vaut tout aussi bien pour des billes molles. Leur souplesse modifie l’ampleur du rebond, mais elle ne change rien à l’égalité des échanges entre elles.",
+   "takeaway": "Lâche une balle en caoutchouc et une paire de chaussettes roulée depuis la hauteur de ta taille et observe comment elles atterrissent différemment.",
+   "sourceQuote": "Mais pour prévenir une objection que l’on pourrait peut-être faire à la règle pour la démonstration de laquelle cette expérience fut faite, comme si cette règle supposait les corps absolument durs, ou du moins parfaitement élastiques (alors qu’il ne se trouve dans la nature aucun corps de la sorte), je dois ajouter que les expériences que nous venons de décrire, ne dépendant nullement de cette propriété de dureté, réussissent aussi bien avec des corps mous qu’avec des corps durs.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Dans la note qui suit les lois du mouvement, Newton décrit des expériences avec des billes suspendues à des fils comme des pendules. Il les laisse osciller l’une vers l’autre, mesure à quelle hauteur chacune remonte après le choc et corrige même l’effet de ralentissement dû à l’air. Toute quantité de mouvement que perd une bille est gagnée par l’autre.\n\nPuis il essaie différents matériaux : laine serrée en boule, acier, liège et verre. Les billes d’acier repartent presque à la vitesse à laquelle elles se sont rencontrées. Le verre restitue environ quinze seizièmes de la vitesse et la laine seulement cinq neuvièmes environ. Chaque matériau présente un taux de rebond qui lui est propre et qui reste stable, et la troisième loi vaut pour tous.\n\nLes physiciens disent aujourd’hui que la quantité de mouvement se conserve lors de toute collision, tandis que l’énergie cinétique ne se conserve intégralement que dans les collisions parfaitement élastiques. Newton n’emploie pas ces termes. Il reconnaît que son cas idéal ne se rencontre jamais dans la nature, puis montre à l’aide de matériaux réels quelle différence cela fait.",
+   "bridgePrompt": "Comment savoir si une règle vaut encore hors des conditions idéales ?",
+   "question": "Que dit Newton de l’utilisation de corps mous dans ses expériences ?",
+   "options": [
+    "Ils confirment la règle aussi bien que les corps durs",
+    "Ils rebondissent aussi vite que les corps durs",
+    "Ils contredisent la règle parce qu’ils ne rebondissent pas"
+   ]
+  },
+  "principia-newton-016": {
+   "headline": "Les machines échangent distance contre force",
+   "insight": "Un levier ou une poulie ne te donne rien gratuitement. Newton dit que toutes les machines fonctionnent selon un même échange : réduis la vitesse du mouvement et la force s’accroît ; augmente la vitesse et la force diminue. C’est ainsi qu’un petit effort constant permet de soulever un poids lourd, à condition d’accepter que celui-ci monte lentement.",
+   "takeaway": "Pousse une porte près de ses gonds pour l’ouvrir, puis près de sa poignée, et remarque quel geste demande le plus d’effort.",
+   "sourceQuote": "La puissance et l’usage des machines consistent uniquement en ceci, qu’en diminuant la vitesse nous pouvons augmenter la force, et réciproquement : d’où, dans toutes sortes de machines convenables, nous tenons la solution de ce problème : mouvoir un poids donné avec une puissance donnée, ou vaincre toute autre résistance donnée avec une force donnée.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, axiomes ou lois du mouvement, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "La note qui suit les lois du mouvement se termine par les machines. Newton passe en revue la balance, la poulie, les rouages de l’horloge, la vis et le coin, et montre que chacun obéit à la même règle. La personne qui actionne la poignée la déplace loin ou vite ; la charge avance un peu et lentement. Quand les vitesses et les forces s’équilibrent de cette manière, la machine reste immobile, et un petit effort supplémentaire la met en mouvement.\n\nIl ne prétend pas enseigner la mécanique ici. Son but est de montrer toute l’étendue du domaine d’application de la troisième loi, car la poussée de la personne qui travaille et la résistance de la charge se répondent toujours.\n\nDans le langage moderne, on dit que le travail est le produit de la force par la distance, et qu’une machine simple ne peut pas restituer davantage de travail qu’on ne lui en fournit. En pratique, elle en restitue moins, car le frottement entre ses pièces en dissipe une partie. Newton le remarque également et dit qu’une force supplémentaire est nécessaire pour vaincre les frottements.",
+   "bridgePrompt": "Où, chez moi, est-ce que j’échange une plus grande distance contre un moindre effort ?",
+   "question": "Que nous permettent les machines selon Newton ?",
+   "options": [
+    "Gagner en force en perdant un peu de vitesse",
+    "Gagner en force et en vitesse pour un même effort",
+    "Gagner en force sans que la vitesse change"
+   ]
+  },
+  "principia-newton-017": {
+   "headline": "À la limite, aucun écart ne subsiste",
+   "insight": "Deux quantités peuvent continuer à se rapprocher jusqu’à ce que leur différence soit inférieure à n’importe quel écart que tu puisses indiquer. Choisis l’épaisseur d’un cheveu : leur écart devient inférieur à cette épaisseur ; choisis quelque chose d’encore plus petit : il devient également inférieur à ce nouvel écart. Newton dit que de telles quantités finissent par être égales, car toute différence restante serait un écart qu’elles ne pourraient jamais franchir.",
+   "takeaway": "Plie une bande de papier en deux encore et encore, et observe la partie visible se réduire jusqu’à presque disparaître.",
+   "sourceQuote": "Les quantités et les rapports de quantités qui, en un temps fini quelconque, convergent continuellement vers l’égalité, et qui, avant la fin de ce temps, se rapprochent les uns des autres à une distance moindre que toute différence donnée, deviennent finalement égaux.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, section I, lemme I (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Il s’agit du lemme I, la première étape du raisonnement mathématique du livre I. La démonstration de Newton tient en une phrase. Suppose que les quantités ne soient pas égales au terme du processus et appelle D leur différence. Elles ne pourraient donc jamais se rapprocher à moins de D, ce qui contredirait ce que l’on a dit à leur sujet.\n\nIl avait besoin de cette idée parce que le mouvement le long d’une courbe change à chaque instant. En étudiant ce qui se produit lorsque les intervalles de temps diminuent, il pouvait traiter les trajectoires courbes de manière exacte plutôt qu’approximative. Ce type de raisonnement relève du calcul infinitésimal, que Newton et Leibniz ont chacun élaboré au XVIIe siècle.\n\nLes expressions de Newton sur les grandeurs ultimes et évanouissantes ont troublé certains lecteurs, et le philosophe George Berkeley s’en est moqué au XVIIIe siècle. Au XIXe siècle, les mathématiciens ont donné une définition plus rigoureuse des limites. Le cœur du raisonnement reste reconnaissable dans ce lemme : se rapprocher ne suffit pas ; il faut que la différence devienne inférieure à tout écart que l’on puisse indiquer.",
+   "bridgePrompt": "Quand se rapprocher indéfiniment revient-il à arriver ?",
+   "question": "Pourquoi les deux quantités doivent-elles finir par être égales, selon le lemme de Newton ?",
+   "options": [
+    "Elles étaient égales au départ et ne se sont jamais beaucoup écartées",
+    "Elles se rapprochent à moins de tout écart que tu puisses indiquer",
+    "Elles se rapprochent à un faible écart, puis le conservent"
+   ]
+  },
+  "principia-newton-018": {
+   "headline": "De fines bandes mesurent les figures curvilignes",
+   "insight": "Les formes délimitées par des courbes sont difficiles à mesurer, contrairement aux bandes rectilignes. Newton remplit une figure curviligne avec de fines bandes verticales, puis les rend plus minces et plus nombreuses. Leur bord en dents de scie épouse la courbe de plus en plus près, jusqu’à ce qu’à la limite les bandes et la figure couvrent exactement la même aire.",
+   "takeaway": "Trace le contour d’une tasse sur du papier quadrillé, puis compte les carreaux à l’intérieur pour estimer l’aire du cercle.",
+   "sourceQuote": "Ainsi, la somme ultime de ces parallélogrammes évanouissants coïncidera dans toutes ses parties avec la figure curviligne.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre I, section I, lemme III, corollaire 1 (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Ce corollaire vient juste après deux lemmes consacrés au remplissage d’une figure courbe par des bandes. Newton trace un ensemble de bandes à l’intérieur de la courbe et un autre qui dépasse un peu à l’extérieur. Les différences entre les deux ensembles peuvent être empilées en un seul bloc mince, qui se réduit à rien à mesure que les bandes se font plus étroites. La figure courbe est prise entre les deux.\n\nL’idée a des racines anciennes. Près de deux mille ans plus tôt, Archimède avait mesuré le cercle en l’enserrant entre des figures aux côtés rectilignes. La version de Newton appartient à la naissance du calcul infinitésimal, et les élèves la rencontrent encore aujourd’hui lorsqu’ils apprennent à calculer l’aire sous une courbe.\n\nUn détail passe facilement inaperçu. Aucun nombre fini de bandes n’égale jamais exactement la figure curviligne. La coïncidence se produit à la limite, à la valeur dont les sommes se rapprochent. Newton l’indique avec le mot « évanouissants », qui désigne les bandes en train de disparaître. En pratique, un ordinateur utilise un grand nombre de bandes fines et s’arrête quand l’erreur est suffisamment faible.",
+   "bridgePrompt": "Comment mesure-t-on une forme qui n’a pas de côtés droits ?",
+   "question": "Que se passe-t-il lorsque les bandes deviennent plus minces et plus nombreuses ?",
+   "options": [
+    "Leur aire totale devient supérieure à celle de toute figure curviligne",
+    "Leur aire totale diminue jusqu’à disparaître complètement",
+    "Leur aire totale tend vers celle de la figure curviligne"
+   ]
+  },
+  "principia-newton-019": {
+   "headline": "La résistance dépend du fluide environnant",
+   "insight": "L’eau ralentit bien plus une balle en mouvement que l’air, principalement parce qu’elle est plus dense. Newton calcule cette résistance sur le papier, puis vérifie son résultat en faisant tomber des sphères. Pour des balles de même taille et de même vitesse, il constate que la résistance augmente en proportion de la masse volumique du fluide.",
+   "takeaway": "Déplace ta main ouverte dans l’air, puis dans l’eau du bain à la même vitesse, et ressens la résistance.",
+   "sourceQuote": "Notre théorie représente donc avec fort peu d’erreur toute la résistance qu’éprouvent les globes qui se meuvent soit dans l’air, soit dans l’eau ; laquelle paraît être proportionnelle aux masses volumiques des fluides, pour des globes de vitesses et de grandeurs égales.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre II, section VII, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Cette phrase résume une longue série d’expériences du livre II. Newton a fait tomber de petites sphères dans un haut récipient de bois rempli d’eau et a chronométré leur chute. Il rapporte aussi des essais à la cathédrale Saint-Paul de Londres, où l’on a lâché ensemble, du sommet de l’église, des globes de verre dont les uns étaient remplis de mercure et les autres d’air. Il compare les durées mesurées à celles que donne sa théorie.\n\nQuelques lignes plus loin, il rapproche ces expériences de ses précédents essais avec des pendules dans l’air, l’eau et le mercure. Ils aboutissent au même constat, bien qu’il fasse davantage confiance aux chutes de corps, puisqu’un pendule remue sans cesse le fluide dans lequel il oscille.\n\nLa règle est valable dans certaines limites. À des vitesses ordinaires, la résistance du fluide au mouvement d’une balle augmente effectivement avec sa masse volumique. Pour les objets très petits ou lents, comme un grain de poussière ou une perle qui s’enfonce dans du miel, la viscosité compte davantage. La texture de la surface a aussi son importance : c’est pourquoi les balles de golf présentent des alvéoles.",
+   "bridgePrompt": "Pourquoi est-il tellement plus difficile de courir dans l’eau que sur la terre ferme ?",
+   "question": "De quoi dépend la résistance rencontrée par des globes de même taille et de même vitesse ?",
+   "options": [
+    "Du poids de la matière contenue dans les globes",
+    "De la masse volumique du fluide qui entoure les globes",
+    "De la profondeur du fluide sous les globes"
+   ]
+  },
+  "principia-newton-020": {
+   "headline": "La théorie des tourbillons doit correspondre aux orbites",
+   "insight": "Une explication séduisante du fonctionnement d’une chose doit tout de même correspondre aux chiffres. Beaucoup croyaient que les planètes étaient entraînées par de grands tourbillons de matière invisible. Newton dit que, si c’est le cas, les tourbillons doivent tourner exactement aux vitesses qu’ont les planètes, et il retourne ce test contre la théorie.",
+   "takeaway": "Prends ton hypothèse sur la raison pour laquelle le lait s’épuise trop tôt et compare-la à ce qui se passe chaque jour.",
+   "sourceQuote": "Si donc ces planètes sont entraînées par des tourbillons qui tournent autour de Jupiter et du Soleil, ces tourbillons doivent tourner selon cette loi.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre II, section IX, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "La théorie des tourbillons vient du philosophe français René Descartes et était largement admise en Europe. Elle était facile à se représenter, puisque les feuilles emportées par un cours d’eau tournent effectivement dans un remous. Vers la fin du livre II, Newton la prend assez au sérieux pour calculer comment un tel tourbillon tournerait.\n\nLes astronomes connaissaient déjà une règle, découverte par Kepler, qui relie la distance d’une planète au Soleil au temps nécessaire pour en faire le tour. La même règle vaut pour les lunes de Jupiter. Le tourbillon de Newton donne une autre relation entre la distance et le temps, qui ne convient donc pas. Il laisse à d’autres le soin de trouver un moyen de sauver la théorie.\n\nSon calcul reposait sur des hypothèses concernant le comportement des fluides, et des mathématiciens ultérieurs y ont trouvé des failles. La théorie des tourbillons a tout de même été abandonnée, surtout parce que la gravité expliquait bien davantage de phénomènes. Ce qui a perduré, c’est l’exigence elle-même : toute explication du mouvement des planètes doit donner les bonnes durées, et une image séduisante ne suffit pas.",
+   "bridgePrompt": "Lesquelles de mes explications n’ai-je jamais confrontées aux faits ?",
+   "question": "Que doivent faire les tourbillons s’ils entraînent vraiment les planètes ?",
+   "options": [
+    "Tourner à des vitesses qui correspondent aux périodes orbitales connues",
+    "Tourner à une seule et même vitesse à toutes les distances",
+    "Tourner de plus en plus vite à mesure que les planètes vieillissent"
+   ]
+  },
+  "principia-newton-021": {
+   "headline": "La gravité terrestre s’étend aux orbites célestes",
+   "insight": "La force qui fait tomber une pomme maintient aussi la Lune sur sa trajectoire. Newton utilisait jusque-là un terme neutre, force centripète, pour désigner ce qui retient les planètes sur leur orbite. Ici, il l’abandonne. Les preuves montrent maintenant que cette force est la gravité : il l’appellera donc ainsi.",
+   "takeaway": "Lève les yeux vers la Lune ce soir et imagine-la tomber autour de la Terre comme une balle qui ne touche jamais le sol.",
+   "sourceQuote": "La force qui retient les corps célestes dans leurs orbites a été appelée jusqu’ici force centripète ; mais puisqu’il est à présent manifeste que ce ne peut être autre chose qu’une force de gravitation, nous l’appellerons désormais gravité.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, proposition V, scolie (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Cette courte note se trouve au début du livre III, où Newton passe des mathématiques pures au système solaire réel. Juste avant, il a fait sa célèbre comparaison. Il a calculé à quelle vitesse la Lune tombe vers la Terre, en tenant compte de sa distance, et découvert que l’attraction correspond au poids des objets ordinaires à la surface de la Terre.\n\nIl applique ensuite le même raisonnement aux lunes de Jupiter et de Saturne et aux planètes autour du Soleil. Ses règles de raisonnement, énoncées au début du livre III, disent qu’il faut attribuer des causes semblables à des effets semblables. Une seule force suffit donc dans tous ces cas.\n\nAvant Newton, beaucoup pensaient que les cieux obéissaient à des lois qui leur étaient propres, différentes de celles de la Terre. Cette étape a contribué à mettre fin à cette conception. La relativité générale d’Einstein décrit aujourd’hui la gravité avec plus d’exactitude, comme une courbure de l’espace et du temps, mais elle donne presque les mêmes résultats dans la plus grande partie du système solaire.",
+   "bridgePrompt": "Quelles autres choses qui semblent distinctes pourraient en réalité n’en former qu’une ?",
+   "question": "Que dit maintenant Newton de la force qui retient les planètes sur leur orbite ?",
+   "options": [
+    "C’est une force que l’on ne rencontre que parmi les corps célestes",
+    "C’est une force dont la nature est encore totalement inconnue",
+    "C’est la même gravité que nous connaissons sur Terre"
+   ]
+  },
+  "principia-newton-022": {
+   "headline": "Gravité et magnétisme se comportent différemment",
+   "insight": "La gravité attire toutes choses, en proportion de la quantité de matière. Un aimant est plus sélectif. Il attire fortement le fer, faiblement certaines autres choses et pas du tout la plupart. Newton y voit la preuve qu’il s’agit de deux forces de nature différente, bien que l’une et l’autre attirent les corps à distance.",
+   "takeaway": "Approche un aimant de réfrigérateur de cinq objets de ta cuisine et vois combien d’entre eux n’y réagissent pas.",
+   "sourceQuote": "La puissance de la gravité est d’une nature différente de celle du magnétisme ; car l’attraction magnétique n’est pas proportionnelle à la matière attirée.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, proposition VI, corollaire 5 (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "La comparaison figure dans le livre III, après que Newton a montré que le poids est proportionnel à la quantité de matière. Il vérifie ce point avec des pendules faits d’or, d’argent, de plomb, de verre, de sable, de sel, de bois, d’eau et de blé, qui se comportent tous de la même façon. Aucune substance n’échappe à la gravité ni n’en reçoit plus que sa part.\n\nLe magnétisme ne satisfait pas à ce critère. Newton ajoute deux autres différences. Le magnétisme d’un corps peut être renforcé ou affaibli, et il décroît avec la distance à un rythme différent. Il estime ce rythme d’après ce qu’il appelle quelques observations approximatives, sans prétendre à une grande précision.\n\nLe contraste était nécessaire parce que les aimants constituaient le cas le mieux connu d’attraction à distance et que des auteurs antérieurs, dont Kepler, avaient émis l’hypothèse qu’un phénomène magnétique déplaçait les planètes. Les physiciens considèrent aujourd’hui le magnétisme comme une composante de l’électromagnétisme et la gravité comme un phénomène distinct : la distinction faite par Newton a donc résisté à l’épreuve du temps.",
+   "bridgePrompt": "Pourquoi un aimant soulève-t-il un clou mais pas une pièce de monnaie ?",
+   "question": "En quoi l’attraction d’un aimant diffère-t-elle de la gravité, selon Newton ?",
+   "options": [
+    "Elle ne s’exerce pas à travers l’espace qui sépare deux corps",
+    "Elle ne diminue pas lorsqu’on éloigne les corps l’un de l’autre",
+    "Elle ne dépend pas seulement de la quantité de matière"
+   ]
+  },
+  "principia-newton-023": {
+   "headline": "Même le Soleil se déplace autour d’un centre",
+   "insight": "Même le Soleil n’est pas parfaitement immobile. Les planètes l’attirent comme il les attire, de sorte qu’il oscille autour du point d’équilibre de tout le système. Comme le Soleil est bien plus lourd que toutes les planètes réunies, ce point ne se trouve jamais loin de lui et son mouvement reste de faible amplitude.",
+   "takeaway": "Fais tenir une cuillère en équilibre sur un doigt et remarque à quel point le point d’équilibre est proche de l’extrémité lourde.",
+   "sourceQuote": "Que le Soleil est agité d’un mouvement perpétuel, mais ne s’éloigne jamais beaucoup du centre de gravité commun de toutes les planètes.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XII, théorème XII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Dans les pages précédentes, Newton soutient que le centre de gravité commun du Soleil et des planètes est le point fixe du système. Il calcule maintenant où se trouve le Soleil. En comparant le Soleil à Jupiter, il situe leur point d’équilibre juste au-delà de la surface du Soleil. Si toutes les planètes se trouvaient du même côté, dit-il, ce point se situerait à un diamètre solaire à peine du centre de l’astre.\n\nSa proposition apporte une réponse nouvelle à une ancienne querelle. Les uns disaient que la Terre se tenait au centre, les autres que c’était le Soleil. Pour Newton, ni l’un ni l’autre n’est immobile exactement au centre, bien que le Soleil en soit très proche.\n\nLes astronomes utilisent aujourd’hui le même effet pour trouver des planètes autour d’autres étoiles. La planète est généralement trop peu lumineuse pour être visible, mais l’étoile oscille légèrement lorsque toutes deux tournent autour de leur point d’équilibre commun. Newton considérait ce centre lui-même comme véritablement immobile, tandis que nous savons que l’ensemble du système solaire se déplace dans la galaxie.",
+   "bridgePrompt": "Quelle personne ou quelle chose est-ce que je crois immobile alors qu’elle bouge aussi ?",
+   "question": "Comment le Soleil se déplace-t-il, selon Newton ?",
+   "options": [
+    "Il se déplace toujours mais reste près du centre commun",
+    "Il tourne loin du centre commun aux planètes",
+    "Il reste exactement au centre tandis que les planètes tournent"
+   ]
+  },
+  "principia-newton-024": {
+   "headline": "La rotation modifie la forme des planètes",
+   "insight": "La gravité attire uniformément de tous côtés la matière d’une planète, ce qui devrait en faire une sphère parfaite. Mais les planètes tournent sur elles-mêmes, et la rotation pousse leur partie médiane vers l’extérieur. Newton en conclut qu’elles doivent être renflées à l’équateur et un peu aplaties aux pôles : la forme d’une planète nous apprend donc quelque chose sur sa rotation.",
+   "takeaway": "Tourne sur toi-même avec un manteau ou une jupe ample et observe comment le bas du vêtement s’écarte vers l’extérieur.",
+   "sourceQuote": "L’égale gravitation des parties de tous côtés donnerait aux planètes une figure sphérique, si ce n’était leur révolution diurne en cercle.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XVIII, théorème XVI (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Un nouveau sujet s’ouvre ici dans le livre III : la forme des planètes. Newton imagine que la matière proche de l’équateur tend à s’élever à cause de la rotation quotidienne. Si cette matière est fluide, elle formera un renflement à cet endroit et s’abaissera aux pôles, jusqu’à atteindre un équilibre. Il cite Jupiter : les astronomes avaient déjà constaté qu’elle était plus large à l’équateur que d’un pôle à l’autre.\n\nPour la Terre, il calcule ensuite que le diamètre équatorial est au diamètre polaire à peu près comme 230 est à 229. Tous ne sont pas d’accord. Dans les années 1730, des expéditions françaises se rendent en Laponie et au Pérou pour effectuer des mesures sur le terrain, et leurs résultats montrent que la Terre est effectivement aplatie.\n\nLa valeur moderne est un peu plus faible, soit environ 1/298, car la Terre est plus dense en son centre que Newton ne le supposait. Le renflement est trop faible pour être visible sur une photographie prise depuis l’espace, où la Terre paraît toujours parfaitement ronde.",
+   "bridgePrompt": "Qu’est-ce qui a donné une forme de globe à la terre sur laquelle je vis ?",
+   "question": "Pourquoi les planètes ne sont-elles pas des sphères parfaites, selon Newton ?",
+   "options": [
+    "Leur éloignement du Soleil les étire vers l’extérieur",
+    "Leur rotation quotidienne modifie leur forme ronde",
+    "Leur propre gravité les attire plus fortement d’un côté"
+   ]
+  },
+  "principia-newton-025": {
+   "headline": "Une orbite circulaire est une approximation",
+   "insight": "Newton indique à ses lecteurs où s’arrête son propre calcul. Il avait étudié une irrégularité du mouvement de la Lune comme si celle-ci restait toujours à la même distance moyenne de nous. Sa distance réelle varie, si bien que l’irrégularité sera un peu plus ou moins marquée, et il laisse aux astronomes qui observent le ciel le soin de la déterminer.",
+   "takeaway": "Ajoute une phrase sur ce qui pourrait changer le résultat la prochaine fois que tu transmets ta recette préférée à un ami.",
+   "sourceQuote": "Nous avons jusqu’ici recherché la variation dans une orbite non excentrique, c’est-à-dire dans laquelle la Lune est toujours, à ses octants, à sa distance moyenne de la Terre. Si la Lune, en raison de son excentricité, est plus ou moins éloignée de la Terre que si elle se trouvait sur cette orbite, la variation pourra être quelque peu plus grande ou quelque peu plus petite que suivant cette règle. Mais je laisse aux astronomes le soin de déterminer cet excès ou ce défaut d’après les phénomènes.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XXIX, problème X (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Le mouvement de la Lune est difficile à prévoir parce que la Terre et le Soleil l’attirent tous deux. Newton consacre de nombreuses pages du livre III à ses irrégularités. La variation en est une : la Lune prend un peu d’avance ou de retard à certains moments du mois. Il résout d’abord le problème pour une orbite presque circulaire, avec la Terre en son centre.\n\nVient ensuite ce paragraphe d’une grande franchise. L’orbite de la Lune est en réalité allongée, si bien que celle-ci est parfois plus proche, parfois plus éloignée que ne le suppose ce modèle simplifié. Newton indique dans quel sens l’erreur peut aller et désigne les personnes à qui il revient de la mesurer.\n\nLe mouvement complet de la Lune a donné du fil à retordre aux mathématiciens pendant des générations après lui. Il avait aussi une importance pratique, car les marins espéraient utiliser la Lune pour connaître leur position en mer. La version simplifiée restait utile. Elle donne l’essentiel de la réponse, et une remarque honnête sur ce qui a été laissé de côté rend son utilisation plus sûre.",
+   "bridgePrompt": "Comment indiquer aux autres ce dont mon estimation ne tient pas compte ?",
+   "question": "De quoi Newton n’a-t-il pas tenu compte dans ce calcul ?",
+   "options": [
+    "Des changements de vitesse de la Lune au cours du mois",
+    "De l’attraction du Soleil sur la Lune et sur la Terre",
+    "Des variations de la distance qui nous sépare de la Lune"
+   ]
+  },
+  "principia-newton-026": {
+   "headline": "Les marées révèlent deux influences gravitationnelles",
+   "insight": "La mer garde la trace des corps qui l’attirent. La Lune et le Soleil provoquent tous deux des marées, en conjuguant parfois leurs effets et parfois en les contrariant. Newton compare les marées les plus fortes aux plus faibles et calcule à partir de cette différence l’importance de l’attraction de la Lune sur l’eau par rapport à celle du Soleil.",
+   "takeaway": "Consulte un tableau des marées pour la ville côtière de ton choix et repère les jours de ce mois où l’eau monte le plus haut.",
+   "sourceQuote": "La force de la Lune pour mouvoir la mer doit se déduire de son rapport à la force du Soleil, et ce rapport doit se tirer du rapport des mouvements de la mer, qui sont les effets de ces forces.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XXXVII, problème XVIII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Newton a déjà expliqué au livre III pourquoi les marées se produisent. Il veut maintenant obtenir un chiffre. À la nouvelle lune et à la pleine lune, le Soleil et la Lune sont alignés et leurs effets s’ajoutent. Aux quartiers de Lune, leurs effets se contrarient. Les marées les plus fortes indiquent donc la somme des deux forces, et les plus faibles leur différence.\n\nPour les données, il se tourne vers Samuel Sturmy, qui avait observé la marée en aval de Bristol. Elle montait d’environ quarante-cinq pieds lors des plus grandes marées de printemps et d’automne, et de vingt-cinq pieds seulement aux quartiers de Lune. Après quelques corrections, Newton estime que l’effet de la Lune est environ quatre fois et demie celui du Soleil.\n\nC’était trop élevé. Aujourd’hui, on estime que l’effet de la Lune est un peu plus du double de celui du Soleil. La méthode était valable, mais les marées dans un chenal étroit comme celui de Bristol sont amplifiées par la forme des côtes, ce qui en fait un mauvais indicateur des forces célestes. Le raisonnement tient, mais la règle graduée qu’il a utilisée était faussée.",
+   "bridgePrompt": "Comment distinguer deux causes quand elles agissent toujours ensemble ?",
+   "question": "Comment Newton calcule-t-il l’attraction de la Lune sur la mer ?",
+   "options": [
+    "En comparant les marées les plus fortes aux plus faibles",
+    "En chronométrant le temps que met la mer à monter chaque jour",
+    "En mesurant la profondeur de la mer dans plusieurs ports"
+   ]
+  },
+  "principia-newton-027": {
+   "headline": "La Lune tourne au rythme de son orbite",
+   "insight": "Nous voyons toujours la même face de la Lune, et Newton dit qu’elle ne pourrait pas rester dans une autre position. Si elle était orientée de côté, de faibles forces la ramèneraient lentement, comme un pendule d’une grande lenteur. Garder une face dirigée vers nous implique aussi que la Lune tourne une fois sur elle-même à chaque révolution autour de la Terre.",
+   "takeaway": "Fais le tour d’une chaise en la regardant tout le temps et remarque que tu fais successivement face à chacun des murs.",
+   "sourceQuote": "De là vient que la même face de la Lune regarde toujours la Terre ; et le corps de la Lune ne saurait demeurer en aucune autre position, mais reviendrait toujours par un mouvement de libration à cette situation ; toutefois ces librations doivent être extrêmement lentes, à cause de la faiblesse des forces qui les excitent ; de sorte que la face de la Lune, qui devrait toujours être tournée vers la Terre, peut, pour la raison assignée dans la prop. XVII, se tourner vers l’autre foyer de l’orbite de la Lune sans être aussitôt ramenée et tournée de nouveau vers la Terre.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, proposition XXXVIII, corollaire (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Juste avant ce passage, Newton calcule la forme de la Lune. Selon son raisonnement, l’attraction de la Terre devrait l’étirer légèrement suivant la ligne qui la relie à nous, comme l’attraction de la Lune soulève les marées chez nous. Un corps de cette forme a une position de repos naturelle, où son grand axe est dirigé vers la Terre.\n\nIl savait aussi que la face visible n’était pas parfaitement stable. Parce que les forces qui font tourner la Lune sont si faibles, elle peut regarder un peu de côté sans être aussitôt ramenée en place. Ce lent balancement s’appelle la libration, et grâce à lui les habitants de la Terre peuvent voir au fil du temps un peu plus de la moitié de la surface lunaire.\n\nLes astronomes s’accordent sur le fait que la gravité maintient la Lune dans cette position et expliquent aussi comment cela s’est produit : sur une période très longue, les marées à l’intérieur de la Lune ont ralenti sa rotation jusqu’à ce qu’elle corresponde à son mouvement orbital. La face cachée est un véritable endroit, avec ses propres jours et nuits. Personne ne l’avait vue avant qu’une sonde spatiale soviétique la photographie en 1959.",
+   "bridgePrompt": "Pourquoi n’ai-je jamais vu l’autre face de la Lune ?",
+   "question": "Que se passerait-il si la face de la Lune était orientée de côté ?",
+   "options": [
+    "Elle resterait orientée de côté pour toujours",
+    "Elle oscillerait lentement pour refaire face à la Terre",
+    "Elle reviendrait à sa position initiale presque aussitôt"
+   ]
+  },
+  "principia-newton-028": {
+   "headline": "Les comètes obéissent à la même mécanique",
+   "insight": "Les comètes semblaient autrefois des visiteuses qui n’obéissaient à aucune loi. Newton les soumet aux mêmes règles que les planètes. Elles suivent des courbes telles que des ellipses allongées qui ont le Soleil pour foyer, et balayent des aires égales en des temps égaux. C’est pourquoi une comète file près du Soleil et avance très lentement quand elle en est loin.",
+   "takeaway": "Dirige une lampe de poche droit vers un mur, puis incline-la lentement et regarde le cercle s’allonger pour former un ovale.",
+   "sourceQuote": "Que les comètes se meuvent suivant l’une ou l’autre des sections coniques, ayant leurs foyers au centre du Soleil ; et décrivent, par des rayons menés au Soleil, des aires proportionnelles aux temps.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XL, théorème XX (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Les courbes dont parle Newton s’appellent les sections coniques, parce qu’on les obtient en coupant un cône. Une coupe horizontale donne un cercle, une coupe oblique une ellipse, et des coupes plus inclinées donnent des courbes ouvertes qui ne se referment jamais. Dans le livre I, il a démontré qu’un corps attiré vers le Soleil par la gravité doit suivre l’une de ces courbes.\n\nLes comètes permettent de mettre la loi à l’épreuve. Les planètes ont des orbites presque circulaires qui se trouvent toutes à peu près dans un même plan, tandis que les comètes arrivent de toutes les directions et suivent des trajectoires très longues. Si une même loi convient aux unes et aux autres, c’est une loi solide. Newton a étudié en détail la grande comète de 1680 à partir d’observations faites dans plusieurs pays.\n\nSon ami Edmond Halley utilise cette méthode pour soutenir que les comètes observées en 1531, 1607 et 1682 n’en formaient qu’une seule. Il prédit son retour, et on l’observe de nouveau à la fin de 1758, après la mort des deux hommes. Les comètes réelles s’écartent légèrement des courbes parfaites, parce que les planètes les attirent et parce que le gaz qui s’en échappe leur imprime une légère poussée.",
+   "bridgePrompt": "Qu’est-ce qui me paraissait aléatoire avant que je découvre la régularité qui s’y cachait ?",
+   "question": "Comment les comètes se déplacent-elles, selon Newton ?",
+   "options": [
+    "Sur des courbes qui ont le Soleil pour foyer",
+    "Sur des lignes droites qui passent près du Soleil",
+    "Sur des cercles qui ont le Soleil pour centre"
+   ]
+  },
+  "principia-newton-029": {
+   "headline": "Le retour des comètes n’est pas toujours exact",
+   "insight": "Une comète qui revient en retard n’a pas enfreint la loi de la gravitation. Newton s’attend à ce que les comètes s’attirent mutuellement dans les parties lointaines et lentes de leurs trajectoires, où une force faible dispose de beaucoup de temps pour agir. Chaque voyage peut donc prendre un peu plus ou un peu moins de temps que le précédent.",
+   "takeaway": "Indique à un ami une fourchette d’heures pour ta prochaine visite et précise ce qui pourrait te retarder.",
+   "sourceQuote": "Mais, à cause du grand nombre des comètes, de la grande distance de leurs aphélies au Soleil et de la lenteur de leurs mouvements à l’aphélie, elles se perturberont par leurs gravitations réciproques ; de sorte que leurs excentricités et les temps de leurs révolutions seront tantôt un peu augmentés, tantôt diminués.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, propositions, proposition XLII, problème XXII (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Cette remarque figure près de la fin du livre III, après que Newton a montré comment calculer la trajectoire d’une comète à partir de quelques observations. Il tire lui-même la conclusion dans la phrase suivante. Il ne faut pas s’attendre à ce qu’une même comète revienne exactement suivant la même orbite ou au bout de la même durée. Il suffit que les écarts ne soient pas plus grands que ceux que de telles attractions peuvent causer.\n\nL’exemple le plus connu est venu plus tard. Avant le retour de la comète de Halley en 1759, des astronomes français dirigés par Alexis Clairaut ont calculé que Jupiter et Saturne la retarderaient. Elle est revenue à un mois environ de la date qu’ils avaient indiquée.\n\nDeux précisions s’imposent aujourd’hui. Newton parlait surtout de comètes qui perturbaient d’autres comètes, mais l’attraction des grandes planètes compte beaucoup plus, car les comètes sont très légères. Et cette idée n’excuse pas toutes les erreurs de prévision. Il faut calculer la perturbation et montrer qu’elle concorde avec les observations ; sinon la théorie est bel et bien en difficulté.",
+   "bridgePrompt": "Quel écart dois-je prévoir avant de conclure que quelque chose ne va pas ?",
+   "question": "Pourquoi la durée qui sépare deux passages d’une comète peut-elle varier un peu ?",
+   "options": [
+    "L’attraction du Soleil sur la comète s’affaiblit à chaque tour",
+    "D’autres comètes l’attirent et perturbent sa longue trajectoire",
+    "La comète n’obéit à aucune loi fixe une fois très éloignée"
+   ]
+  },
+  "principia-newton-030": {
+   "headline": "Une fois la gravité décrite, reste une question plus profonde",
+   "insight": "Tu peux savoir exactement comment une chose se comporte sans savoir pourquoi. À la fin de son grand ouvrage, Newton dit que la gravité explique les mouvements des planètes et les marées, puis reconnaît qu’il n’a pas trouvé la cause de la gravité elle-même. Il sépare ce qu’il a démontré de ce qu’il n’a pas démontré.",
+   "takeaway": "Réponds aux prochains « pourquoi » d’un enfant et dis-lui clairement quand tu arrives à une question dont tu ignores la réponse.",
+   "sourceQuote": "Nous avons jusqu’ici expliqué les phénomènes des cieux et de notre mer par la puissance de la gravité, mais nous n’avons pas encore assigné la cause de cette puissance.",
+   "sourceCitation": "Principes mathématiques de la philosophie naturelle, livre III, scolie général (traduction anglaise d’Andrew Motte, réimpression de 1846 ; Project Gutenberg #76404)",
+   "deepDive": "Ce passage vient du Scolie général, un essai final que Newton ajoute à la deuxième édition des Principes en 1713. Quelques lignes plus loin, il écrit la célèbre phrase : « Je ne feins point d’hypothèses. » Il entend par là qu’il ne présentera pas une conjecture sur la cause comme s’il s’agissait d’une découverte. Il suffit, dit-il, que la gravité existe réellement et agisse suivant les lois qu’il a expliquées.\n\nDes critiques sur le continent européen s’en étaient plaints. Leibniz et d’autres pensaient qu’une attraction à travers l’espace vide, sans rien pour la transmettre, ressemblait à de la magie. Newton ne pouvait pas leur répondre en décrivant un mécanisme ; il leur a donc répondu avec des résultats.\n\nEn 1915, Einstein donne une explication plus profonde, dans laquelle la matière courbe l’espace et le temps et les corps suivent cette courbure. Cela explique davantage de phénomènes que la loi de Newton. Pourtant, de nouvelles questions restent ouvertes, notamment celle de savoir comment concilier gravité et physique quantique. Savoir comment les choses se produisent, tout en continuant à se demander pourquoi, reste une situation normale en science.",
+   "bridgePrompt": "Puis-je faire confiance à une explication qui admet ne pas être complète ?",
+   "question": "Qu’est-ce que Newton reconnaît ne pas avoir encore trouvé ?",
+   "options": [
+    "Quels mouvements célestes la gravité permet d’expliquer",
+    "Quel effet la gravité a sur les marées de notre mer",
+    "Ce qui cause la gravité elle-même"
+   ]
   }
+ }
 }
