@@ -410,3 +410,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | sea-shore-furneaux | Die Meeresküste | William Samuel Furneaux | settled |
 
 | common-objects-country | Die gewöhnlichen Dinge auf dem Land | John George Wood | settled |
+
+| evolutionist-at-large | The Evolutionist at Large | Grant Allen | settled |
