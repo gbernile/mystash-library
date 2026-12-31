@@ -418,3 +418,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | history-jews-deutsch | Die Geschichte der Juden | Gotthard Deutsch | settled |
 
 | moors-in-spain | Die Mauren in Spanien | Stanley Lane-Poole und Arthur Gilman | settled |
+
+| ancient-egypt-rawlinson | Das alte Ägypten | George Rawlinson und Arthur Gilman | settled |
