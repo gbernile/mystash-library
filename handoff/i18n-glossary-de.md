@@ -378,3 +378,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | parents-children-mason | Eltern und Kinder | Charlotte M. Mason | settled |
 
 | education-daughters | Gedanken über die Erziehung von Töchtern | Mary Wollstonecraft | settled |
+
+| conquest-fear | Die Überwindung der Angst | Basil King | settled |
