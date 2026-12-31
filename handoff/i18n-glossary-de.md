@@ -240,7 +240,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | reflections-moral-maxims | Maximen und Reflexionen | François de La Rochefoucauld | settled |
 | letters-to-his-son | Briefe an seinen Sohn | Lord Chesterfield | settled |
 | conduct-of-life | Lebensführung | Ralph Waldo Emerson | settled |
-| secrets-self | Die Geheimnisse des Selbst | Muhammad Iqbal | check |
+| secrets-self | Die Geheimnisse des Selbst | Muhammad Iqbal | settled |
 | jnana-yoga-vivekananda | Jnana-Yoga | Swami Vivekananda | check |
 | jewish-theology | Grundriss einer systematischen Theologie des Judentums auf geschichtlicher Grundlage | Kaufmann Kohler | settled |
 | practical-mysticism | Praktische Mystik | Evelyn Underhill | check |
