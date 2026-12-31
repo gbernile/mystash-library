@@ -376,3 +376,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | story-of-the-mind | Die Geschichte des Geistes | James Mark Baldwin | settled |
 
 | parents-children-mason | Eltern und Kinder | Charlotte M. Mason | settled |
+
+| education-daughters | Gedanken über die Erziehung von Töchtern | Mary Wollstonecraft | settled |
