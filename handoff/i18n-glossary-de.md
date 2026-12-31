@@ -394,3 +394,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | religions-ancient-china | Die Religionen des alten China | Herbert Allen Giles | settled |
 
 | religion-ancient-egypt | Die Religion des alten Ägypten | William Matthew Flinders Petrie | settled |
+
+| story-living-machine | Die Geschichte der lebenden Maschine | Herbert William Conn | settled |
