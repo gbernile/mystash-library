@@ -398,3 +398,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | story-living-machine | Die Geschichte der lebenden Maschine | Herbert William Conn | settled |
 
 | story-germ-life | Die Geschichte des Keimlebens | Herbert William Conn | settled |
+
+| winners-life-race | Die Sieger im Wettlauf des Lebens | Arabella B. Buckley | settled |
