@@ -1,459 +1,459 @@
 {
-  "language": "fr",
-  "book": "opticks-newton",
-  "title": "Optique",
-  "author": "Isaac Newton",
-  "reviewed": false,
-  "cards": {
-    "opticks-newton-001": {
-      "headline": "Qu’est-ce qu’un rayon lumineux ?",
-      "insight": "Newton ouvre son livre en précisant ce qu’il entend par rayon : la plus petite partie de lumière que l’on peut arrêter ou laisser passer indépendamment du reste. Il la définit par ce qu’on peut lui faire subir. Il peut ainsi commencer ses expériences avant même que l’on ait établi de quoi la lumière est faite.",
-      "takeaway": "Laisse passer la lumière du soleil par une fente entre les rideaux et masque de ta main la moitié de la tache lumineuse.",
-      "sourceQuote": "La moindre lumière ou partie de lumière que l’on peut arrêter seule, sans le reste de la lumière, ou propager seule, ou qui peut faire ou subir seule quelque chose que le reste de la lumière ne fait ou ne subit pas, je l’appelle un rayon de lumière.",
-      "sourceCitation": "Optique, livre I, partie I, définition I, p. 2 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "C’est la première définition de l’Optique. Newton l’explique aussitôt. En un même endroit, tu peux arrêter la lumière qui arrive à présent et laisser passer celle qui vient un instant plus tard. Au même instant, tu peux arrêter la lumière à un endroit et la laisser passer à un autre. La lumière a donc des parties, et chacune peut être traitée séparément.\n\nLa première édition paraît en 1704, écrite en anglais pour un large public. Newton annonce au début qu’il ne veut pas expliquer la lumière par des conjectures. Il veut énoncer ses propriétés et les démontrer par le raisonnement et l’expérience. Une définition fondée sur ce que l’on peut observer répond bien à ce projet.\n\nEn optique moderne, un rayon est une ligne qui indique où va la lumière. C’est une simplification commode qui fonctionne bien tant que les ouvertures ne sont pas trop petites. Il ne faut pas confondre la « moindre partie de lumière » de Newton avec le photon moderne, qui relève d’une théorie qu’il ne pouvait pas connaître.",
-      "bridgePrompt": "Comment décrire clairement une chose avant de la comprendre entièrement ?",
-      "question": "Comment Newton définit-il un rayon de lumière ?",
-      "options": [
-        "La ligne droite que suit la lumière du soleil jusqu’à l’œil",
-        "La moindre partie de lumière que l’on peut arrêter ou propager seule",
-        "La plus petite particule solide qu’un corps lumineux peut émettre"
-      ]
-    },
-    "opticks-newton-002": {
-      "headline": "Une même déviation définit la lumière simple",
-      "insight": "Newton qualifie la lumière de simple lorsque tous ses rayons sont déviés du même angle. Il apporte une précision : il ne les suppose pas identiques en tout, mais seulement dans les propriétés qu’il va étudier. Une catégorie peut être utile sans tout dire de ce qu’elle désigne.",
-      "takeaway": "Range tes livres selon un seul critère, la taille ou la couleur par exemple, et vois lesquels se retrouvent côte à côte.",
-      "sourceQuote": "J’appelle la première lumière homogène, non que je veuille affirmer qu’elle l’est à tous égards, mais parce que les rayons qui ont la même réfrangibilité s’accordent du moins dans toutes les autres propriétés que je considère dans le discours qui suit.",
-      "sourceCitation": "Optique, livre I, partie I, définition VII, p. 4 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Il emploie le mot « homogène ». Celui-ci figure parmi les premières définitions, avec la « réfrangibilité », terme qui désigne chez lui le degré de déviation d’un rayon lorsqu’il passe d’une matière transparente à une autre. Il appelle composée la lumière dont les rayons sont déviés différemment. Son principal exemple est la lumière du soleil.\n\nCette distinction est au cœur de tout le premier livre. Un prisme lui permettait d’étaler la lumière du soleil en une bande de couleurs et d’en isoler une bande étroite. Cette fraction se comportait de la même façon chaque fois qu’elle subissait une réfraction. Il pouvait alors parler de lumière simple en désignant quelque chose de précis.\n\nSa prudence s’est révélée judicieuse. Nous décrivons aujourd’hui la lumière simple par sa longueur d’onde, et deux faisceaux de même longueur d’onde peuvent encore différer par d’autres aspects, comme leur intensité ou leur polarisation. Newton lui-même a rencontré ce dernier phénomène dans ses expériences sur les cristaux, vers la fin du livre. Une lumière parfaitement simple est aussi un idéal, car tout faisceau réel couvre au moins un intervalle minuscule de longueurs d’onde.",
-      "bridgePrompt": "Quand est-ce que je dis que deux choses sont identiques alors qu’elles ne se ressemblent que sur un point ?",
-      "question": "Qu’affirme Newton quand il qualifie la lumière d’« homogène » ?",
-      "options": [
-        "Que ses rayons ont en commun toutes les propriétés de la lumière",
-        "Que ses rayons ont le même aspect, même s’ils sont déviés différemment",
-        "Que ses rayons ont en commun les propriétés qu’il va examiner"
-      ]
-    },
-    "opticks-newton-003": {
-      "headline": "La lumière se réfléchit à angles égaux",
-      "insight": "La lumière rebondit sur un miroir comme une boule qui rebondit sur la bande d’un billard : elle repart sous le même angle que celui sous lequel elle est arrivée. Si tu connais un angle, tu connais l’autre. Cette seule règle te permet de déterminer où apparaîtra un reflet.",
-      "takeaway": "Fais rouler une balle obliquement contre un mur en essayant de prévoir où elle ira.",
-      "sourceQuote": "L’angle de réflexion est égal à l’angle d’incidence.",
-      "sourceCitation": "Optique, livre I, partie I, axiome II, p. 5 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton n’a pas découvert cette loi et ne prétend pas l’avoir fait. Les Grecs la connaissaient déjà. Il la compte parmi les huit axiomes placés au début du livre, où il résume ce qui était généralement admis au sujet de la lumière avant d’aborder ses propres expériences.\n\nOn mesure les angles par rapport à une ligne perpendiculaire au miroir au point où la lumière le frappe. Un rayon qui arrive suivant cette ligne repart en sens inverse. La règle s’applique encore en chaque point d’un miroir courbe et, puisque la perpendiculaire s’incline différemment d’un endroit à l’autre, le miroir peut concentrer la lumière en un foyer.\n\nSur une surface lisse, les rayons voisins repartent en bon ordre et tu vois une image. Le papier suit la même règle en chaque point minuscule, mais sa surface est si irrégulière que la lumière repart dans toutes les directions. Voilà pourquoi le papier paraît blanc et ne reflète pas ton visage.",
-      "bridgePrompt": "Où est-ce que je vois une règle simple à l’œuvre chaque jour sans m’en apercevoir ?",
-      "question": "Que dit la règle de Newton d’un rayon réfléchi ?",
-      "options": [
-        "Il repart sous le même angle que celui sous lequel il a atteint la surface",
-        "Il repart de la surface en suivant la ligne par laquelle il est arrivé",
-        "Il repart sous un angle plus petit puisqu’une partie de la lumière est perdue"
-      ]
-    },
-    "opticks-newton-004": {
-      "headline": "Un rayon réfracté peut repartir en sens inverse",
-      "insight": "Renvoie un rayon lumineux dévié exactement en sens inverse, et il retracera tout son parcours. Il est dévié au même point et repart le long de la droite par laquelle il est arrivé. Le chemin que suit la lumière dans l’eau ou le verre fonctionne aussi bien dans les deux sens.",
-      "takeaway": "Croise le regard d’un ami dans un miroir et vérifie qu’il peut lui aussi voir tes yeux.",
-      "sourceQuote": "Si l’on renvoie le rayon réfracté directement au point d’incidence, il sera réfracté suivant la ligne précédemment décrite par le rayon incident.",
-      "sourceCitation": "Optique, livre I, partie I, axiome III, p. 5 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "C’est le troisième axiome de Newton, l’un des faits admis qu’il énumère avant d’aborder ses propres travaux. Suppose que la lumière passe de l’air à l’eau et dévie à la surface. Fais-la maintenant repartir en sens inverse. Lorsqu’elle remonte de l’eau, elle dévie dans l’autre sens et suit exactement son trajet initial.\n\nLa règle épargne beaucoup de travail. Si tu sais ce qu’une lentille fait à la lumière qui arrive de la gauche, tu sais aussi ce qu’elle fait à celle qui arrive de la droite. Les concepteurs de lentilles suivent encore le trajet de la lumière à rebours, car il est souvent plus facile de commencer par l’image.\n\nNewton parle d’un rayon renvoyé directement en sens inverse. Il ne dit pas que la lumière fait demi-tour d’elle-même lorsqu’elle rencontre l’eau. La règle vaut pour le verre ordinaire, l’eau et les miroirs. Les physiciens ont depuis construit des dispositifs spéciaux munis d’aimants, qui ne laissent passer la lumière que dans un sens : ce sont des exceptions.",
-      "bridgePrompt": "Quand est-il utile de retracer mes propres pas à rebours ?",
-      "question": "Qu’arrive-t-il à un rayon dévié que l’on renvoie exactement en sens inverse ?",
-      "options": [
-        "Il revient sur son trajet et repart par la ligne qu’il avait suivie",
-        "Il dévie de nouveau dans le même sens et suit un autre trajet",
-        "Il traverse tout droit la surface sans subir de déviation"
-      ]
-    },
-    "opticks-newton-005": {
-      "headline": "La lumière dévie vers le milieu plus réfringent",
-      "insight": "Lorsque la lumière passe obliquement de l’air à l’eau ou au verre, elle dévie légèrement vers la droite perpendiculaire à la surface. Quand elle en ressort, elle s’en écarte. Voilà pourquoi une paille dans un verre d’eau semble brisée, alors qu’elle n’a pas changé du tout.",
-      "takeaway": "Place une cuillère dans un verre d’eau transparent et regarde-la d’en haut, de côté et d’en bas.",
-      "sourceQuote": "La réfraction du milieu le plus rare vers le plus dense s’opère vers la perpendiculaire ; c’est-à-dire que l’angle de réfraction est moindre que l’angle d’incidence.",
-      "sourceCitation": "Optique, livre I, partie I, axiome IV, p. 5 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton compte cette règle parmi les axiomes qui ouvrent son livre. Il emploie les mots « rare » et « dense » pour désigner les deux matières. L’air est la moins dense et l’eau ou le verre la plus dense. L’angle à l’intérieur de la matière la plus dense est toujours le plus petit des deux.\n\nOn savait aussi dans quelle mesure il était plus petit. La règle exacte qui relie les deux angles, aujourd’hui appelée loi de Snell-Descartes, avait été publiée par Descartes quelque soixante-dix ans plus tôt, et Newton la donne dans l’axiome suivant. Les lentilles fonctionnent grâce à elle. Une surface courbe dévie chaque rayon d’un angle légèrement différent, de sorte qu’ils se rejoignent tous.\n\nLe terme « dense » demande aujourd’hui des précautions. Ce qui compte est de savoir à quel point la matière ralentit la lumière, ce que donne son indice de réfraction. Il y a souvent un lien avec le poids, mais pas toujours. Bien des huiles sont plus légères que l’eau et pourtant dévient davantage la lumière. Newton soupçonnait un phénomène de ce genre et avait noté que les substances huileuses se comportent différemment.",
-      "bridgePrompt": "Qu’est-ce qui, à cause de l’endroit où je me trouve, paraît différent de ce qu’il est ?",
-      "question": "Que fait la lumière lorsqu’elle pénètre obliquement dans un milieu plus dense ?",
-      "options": [
-        "Elle s’écarte de la ligne perpendiculaire à la surface",
-        "Elle conserve sa direction mais s’affaiblit à l’intérieur",
-        "Elle se rapproche de la ligne perpendiculaire à la surface"
-      ]
-    },
-    "opticks-newton-006": {
-      "headline": "L’image se forme où les rayons convergent",
-      "insight": "Une image apparaît lorsque la lumière issue d’un point d’un objet est rassemblée de nouveau en un point. Cela doit se produire pour tous les points à la fois. L’image se projette alors sur toute surface blanche placée au bon endroit, tandis que rassembler la lumière sans cet ordre ne donne qu’une tache lumineuse floue.",
-      "takeaway": "Tiens une loupe entre une lampe et un mur blanc, puis déplace-la jusqu’à ce que l’image de la lampe apparaisse.",
-      "sourceQuote": "Partout où les rayons qui viennent de tous les points d’un objet se rejoignent en autant de points, après avoir été rendus convergents par réflexion ou réfraction, ils formeront une image de cet objet sur tout corps blanc sur lequel ils tombent.",
-      "sourceCitation": "Optique, livre I, partie I, axiome VII, p. 14 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton explique ici comment les lentilles forment des images. Dans les pages qui entourent cet axiome, il décrit une pièce obscure munie d’une lentille placée dans un trou du volet. La scène extérieure apparaît alors sur une feuille de papier, renversée et en couleurs. On appelait une telle pièce camera obscura, « chambre obscure » en latin, d’où vient notre mot « caméra ».\n\nIl passe à l’œil, qui fonctionne de la même façon. Ses parties transparentes à l’avant dévient la lumière, et une petite image renversée se forme au fond de l’œil. Newton mentionne que des anatomistes avaient vu ces images en enlevant l’enveloppe extérieure à l’arrière d’un œil.\n\nL’axiome décrit un idéal. Aucune lentille réelle ne ramène la lumière issue d’un point en un point parfait. Sa forme n’est jamais tout à fait exacte, les couleurs convergent à des distances différentes et, la lumière s’étale aussi un peu par nature. Une grande partie de la suite de l’Optique traite du deuxième de ces problèmes.",
-      "bridgePrompt": "Comment des éléments dispersés s’assemblent-ils en une image nette ?",
-      "question": "Que faut-il pour qu’une image se forme sur une surface blanche ?",
-      "options": [
-        "La lumière de tous les points de l’objet doit se rejoindre en un seul point",
-        "La lumière de chaque point doit se rassembler de nouveau en un point",
-        "La lumière venue de l’objet doit couvrir toute la surface uniformément"
-      ]
-    },
-    "opticks-newton-007": {
-      "headline": "Les choses semblent parfois ailleurs qu’elles ne le sont",
-      "insight": "Tu vois une chose dans la direction d’où sa lumière finit par atteindre ton œil. Si un miroir ou l’eau a dévié la lumière en chemin, la chose apparaît là où elle n’est pas. Ton œil ne sait rien du détour et suit simplement à rebours le dernier tronçon du trajet.",
-      "takeaway": "Place une pièce de monnaie dans un bol vide, recule jusqu’à ne plus la voir et demande à quelqu’un de verser lentement de l’eau.",
-      "sourceQuote": "Un objet vu par réflexion ou par réfraction paraît en cet endroit d’où les rayons, après leur dernière réflexion ou réfraction, divergent en atteignant l’œil du spectateur.",
-      "sourceCitation": "Optique, livre I, partie I, axiome VIII, p. 18 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Dans l’expérience de la pièce de monnaie, celle-ci semble monter et apparaître, bien qu’elle ne bouge jamais. La lumière qui en provient dévie à la surface de l’eau et passe par-dessus le rebord pour atteindre ton œil. Tu vois la pièce dans le prolongement de la dernière partie du trajet dévié, en un endroit plus haut que celui où elle se trouve réellement.\n\nLe miroir en est un exemple quotidien. La lumière semble provenir d’un endroit derrière la glace, exactement aussi éloigné de celle-ci que tu l’es devant elle. Il n’y a bien sûr rien à cet endroit. On appelle aujourd’hui ces images des images virtuelles, parce qu’aucune lumière ne converge à l’endroit où elles apparaissent.\n\nL’axiome de Newton porte sur la lumière et sa dernière direction. Il ne rend pas entièrement compte de la façon dont nous évaluons les distances, qui dépend aussi du fait d’avoir deux yeux, des dimensions qui nous sont familières et des jeux d’ombre. Une seule ligne tracée à rebours en partant de l’œil t’indique bien mieux la direction d’une chose que sa distance.",
-      "bridgePrompt": "Quand ai-je cherché quelque chose au mauvais endroit à cause de son apparence ?",
-      "question": "Où semble se trouver un objet vu dans un miroir ou à travers l’eau ?",
-      "options": [
-        "Là où ses rayons ont d’abord rencontré le verre ou l’eau",
-        "Là où il se trouve réellement, quel que soit le trajet des rayons",
-        "Là d’où semblent venir ses rayons après leur dernière déviation"
-      ]
-    },
-    "opticks-newton-008": {
-      "headline": "Chaque couleur subit une déviation différente",
-      "insight": "La lumière bleue dévie davantage que la lumière rouge lorsqu’elle traverse le verre. C’est cette petite différence qui permet à un prisme d’étaler la lumière blanche en une bande de couleurs. Chaque sorte de lumière est déviée d’un angle qui lui est propre, si bien que celles qui sont arrivées ensemble repartent dans des directions différentes.",
-      "takeaway": "Tourne un verre d’eau au soleil sur le rebord blanc d’une fenêtre jusqu’à ce qu’une bande de couleurs apparaisse.",
-      "sourceQuote": "Les lumières qui diffèrent par la couleur diffèrent aussi par leurs degrés de réfrangibilité.",
-      "sourceCitation": "Optique, livre I, partie I, proposition I, théorème I, p. 20 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "C’est la première proposition du livre, et Newton la démontre par une expérience très simple. Il a peint en bleu une moitié d’une bande de papier rigide et l’autre en rouge. Il l’a ensuite regardée à travers un prisme. La moitié bleue semblait déplacée davantage que la rouge, comme si le papier avait été déchiré.\n\nIl pouvait ainsi expliquer les couleurs produites par un prisme. Beaucoup avaient pensé que le verre teintait la lumière d’une façon ou d’une autre. Newton soutenait que la lumière du soleil est dès le départ un mélange. Le verre ne fait que la trier, parce que chaque partie est déviée à un degré différent.\n\nNous disons aujourd’hui que l’indice de réfraction varie avec la longueur d’onde. Dans les matières transparentes ordinaires, ce sont les ondes courtes, violettes, qui dévient le plus. Une précision s’impose au sujet des couleurs perçues par l’œil. Par exemple, un jaune sur un écran est généralement un mélange de lumière rouge et verte, et le nom d’une couleur ne dit donc pas toujours comment la lumière sera déviée.",
-      "bridgePrompt": "Qu’est-ce qui me paraît être une seule chose, mais qui est en réalité un mélange ?",
-      "question": "Que dit Newton des lumières de couleurs différentes ?",
-      "options": [
-        "Le verre ou l’eau les dévie à des degrés différents",
-        "Elles diffèrent par leur couleur car elles ont des sources différentes",
-        "Elles diffèrent par leur intensité mais dévient toutes de la même façon"
-      ]
-    },
-    "opticks-newton-009": {
-      "headline": "La lumière simple garde sa couleur après réfraction",
-      "insight": "Une fois qu’une seule couleur a été isolée, la dévier de nouveau ne la change pas. Le rouge reste rouge et le bleu reste bleu. Le verre ne peut donc pas être à l’origine des couleurs. S’il l’était, il continuerait à en produire de nouvelles chaque fois que la lumière le traversait.",
-      "takeaway": "Regarde une lumière rouge puis une blanche à travers un verre d’eau transparent et compare leurs contours.",
-      "sourceQuote": "Et dans ces trois expériences, il est encore très remarquable que la couleur de la lumière homogène n’ait jamais été changée par la réfraction.",
-      "sourceCitation": "Optique, livre I, partie I, proposition V, théorème IV, p. 75 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton venait de décrire trois expériences avec une lumière d’une seule sorte. Dans l’une, il regardait de minuscules caractères imprimés à travers un prisme. À la lumière ordinaire du jour, ils étaient flous et présentaient des bords colorés. À la lumière d’une seule couleur, ils étaient aussi nets qu’à l’œil nu, bien que le prisme soit le même.\n\nLa phrase citée ici est une remarque ajoutée à la fin : dans les trois expériences, la couleur n’a jamais changé. C’est un argument de poids contre une vieille idée, selon laquelle les couleurs proviennent d’une altération ou d’un assombrissement de la lumière blanche lorsqu’elle traverse le verre. Selon l’explication de Newton, les couleurs appartiennent à la lumière dès le départ.\n\nNous dirions aujourd’hui que la fréquence de la lumière reste la même lorsqu’elle pénètre dans le verre, alors que sa vitesse diminue. D’autres phénomènes peuvent changer la couleur de la lumière. Un feutre fluorescent absorbe de la lumière bleue et émet de la lumière jaune ou verte. L’affirmation de Newton porte uniquement sur la réfraction, et sur ce point elle tient toujours.",
-      "bridgePrompt": "Qu’est-ce qui reste identique en moi quand tout change autour de moi ?",
-      "question": "Qu’a remarqué Newton en faisant subir une nouvelle réfraction à la lumière simple ?",
-      "options": [
-        "Elle se divisait en d’autres couleurs à chaque passage par un prisme",
-        "Elle gardait sa couleur, quelle que soit sa déviation par le verre",
-        "Elle devenait légèrement plus pâle à chaque prisme traversé"
-      ]
-    },
-    "opticks-newton-010": {
-      "headline": "Le foyer d’une lentille varie selon la couleur",
-      "insight": "Une lentille simple ne peut pas faire converger toutes les couleurs en un point situé à la même distance. Le violet, qui dévie le plus, converge le plus près du verre, et le rouge converge plus loin. Quelle que soit la distance choisie, certaines couleurs seront légèrement floues et l’image aura des bords colorés.",
-      "takeaway": "Zoome sur les branches sans feuilles dans l’une de tes photos prises avec ton téléphone pour repérer les fins liserés colorés.",
-      "sourceQuote": "Or, par ce qui a été dit, il est certain que les rayons qui diffèrent par leur réfrangibilité ne convergent pas au même foyer ; mais s’ils partent d’un point lumineux, situé d’un côté de la lentille à la même distance que leurs foyers de l’autre côté, le foyer des rayons les plus réfrangibles sera plus rapproché de la lentille que celui des moins réfrangibles, de plus de la quatorzième partie de toute la distance ; et s’ils partent d’un point lumineux si éloigné de la lentille qu’avant leur incidence on puisse les tenir pour parallèles, le foyer des rayons les plus réfrangibles sera plus rapproché de la lentille que celui des moins réfrangibles, d’environ la 27e ou 28e partie de toute leur distance à la lentille.",
-      "sourceCitation": "Optique, livre I, partie I, proposition VII, théorème VI, p. 94 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton chiffre le problème. Pour une lumière venue de très loin, le foyer du violet est plus proche de la lentille d’environ un 27e ou un 28e de la distance totale. Cela peut sembler peu, mais dans une longue lunette astronomique, étoiles et planètes paraissent floues. Il a vérifié le chiffre par l’expérience.\n\nLes astronomes de son temps luttaient contre ce flou en construisant des lunettes astronomiques extrêmement longues et fines. Newton pensait qu’aucune combinaison de verres ne pourrait y remédier. Il a donc construit un télescope muni d’un miroir courbe à la place de la lentille principale, parce qu’un miroir réfléchit chaque couleur sous le même angle.\n\nIl se trompait au sujet du remède. Entre 1730 et 1760 environ, des fabricants anglais ont découvert que deux lentilles faites de verres différents pouvaient compenser l’essentiel du défaut chromatique, principe qu’utilisent encore les bons objectifs d’appareil photo. Ses chiffres valent pour le verre qu’il utilisait. Dans les grands télescopes, cependant, les miroirs ont fini par s’imposer.",
-      "bridgePrompt": "Quel petit défaut est-ce que je supporte parce qu’il me semble impossible de le corriger ?",
-      "question": "Pourquoi une lentille simple ne peut-elle pas donner une image parfaitement nette ?",
-      "options": [
-        "Les rayons déviés différemment convergent à des distances différentes",
-        "Les rayons venus de loin sont trop faibles pour converger en un point",
-        "Les rayons de toutes les couleurs convergent trop près du verre pour être vus"
-      ]
-    },
-    "opticks-newton-011": {
-      "headline": "Certaines couleurs paraissent plus lumineuses que d’autres",
-      "insight": "Toutes les couleurs ne frappent pas l’œil avec la même force. Dans la bande formée par un prisme, Newton a trouvé le jaune et l’orange de loin les plus lumineux, suivis du rouge et du vert. Le bleu et le violet paraissaient peu lumineux. Un petit défaut dans le violet altère donc moins l’image qu’on ne le penserait.",
-      "takeaway": "Observe au crépuscule quelles couleurs de ta rue s’effacent les premières et lesquelles restent visibles le plus longtemps.",
-      "sourceQuote": "Mais il faut encore remarquer que les couleurs prismatiques les plus lumineuses sont le jaune et l’orange. Celles-ci affectent les sens plus fortement que toutes les autres ensemble, et elles sont suivies en intensité par le rouge et le vert.",
-      "sourceCitation": "Optique, livre I, partie I, proposition VII, théorème VI, p. 97 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton aborde ce sujet en traitant des lunettes astronomiques. Les lentilles font converger chaque couleur à une distance différente : laquelle faut-il donc choisir ? Sa réponse est pratique. Place l’image là où se trouve le foyer du jaune le plus lumineux, tirant sur l’orange. Le violet peu lumineux sera flou, mais cela ne se verra guère.\n\nC’était une nouvelle façon d’envisager le problème. La qualité d’une image dépend du verre, mais aussi de la personne qui la regarde. Évalué de cette façon, le flou d’une lunette astronomique est moindre que ne le laissent penser les chiffres seuls, ce qui aide à comprendre comment ces instruments pouvaient tout de même être utiles.\n\nLes mesures ultérieures le confirment en partie. En pleine lumière, nos yeux sont le plus sensibles au jaune-vert, légèrement éloigné de l’orange de Newton. Dans la pénombre, ce maximum se déplace vers le bleu-vert, et c’est pourquoi les fleurs rouges s’assombrissent les premières le soir. La source lumineuse joue aussi un rôle, et Newton travaillait à la lumière du soleil.",
-      "bridgePrompt": "Qu’est-ce que je remarque en premier lorsque j’entre dans une pièce, et qu’est-ce qui m’échappe ?",
-      "question": "Quelles couleurs du prisme Newton a-t-il trouvées les plus lumineuses ?",
-      "options": [
-        "Le bleu et le violet, suivis du vert en intensité",
-        "Le jaune et l’orange, suivis du rouge et du vert",
-        "Le rouge et le vert, suivis du jaune et du bleu"
-      ]
-    },
-    "opticks-newton-012": {
-      "headline": "De petits défauts du miroir brouillent l’image",
-      "insight": "Un bon projet peut échouer lors de sa réalisation. Newton a fait tailler un verre pour un nouveau télescope, et il paraissait aussi bien fait que n’importe quelle autre lentille. Une fois le verre étamé et employé comme miroir, d’innombrables petites bosses sont apparues, et tout ce qu’on y voyait était flou.",
-      "takeaway": "Passe les doigts sur quelque chose que tu as fabriqué ou réparé, les yeux fermés, et cherche les aspérités.",
-      "sourceQuote": "Et à cause de ces inégalités, les objets paraissaient indistincts dans cet instrument.",
-      "sourceCitation": "Optique, livre I, partie I, proposition VII, théorème VI, p. 106 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Il cherchait à construire un télescope à miroir de quatre pieds de long, qui grossirait environ 150 fois. Au lieu de prendre du métal, il a employé du verre dont le dos était recouvert de mercure. Un artisan de Londres l’a taillé comme il taillait les lentilles et, selon ce critère, le travail était bon.\n\nLe problème est qu’un miroir tolère moins les défauts qu’une lentille. Newton a calculé que la même bosse produit une erreur environ six fois plus grande dans la lumière réfléchie que dans celle qui traverse le verre. Il n’a pas abandonné son projet. Il ne manquait, écrit-il, qu’un artisan capable de tailler et de polir le verre pour le rendre « véritablement sphérique ».\n\nLe temps lui a donné raison sur la conception de l’instrument. Les grands télescopes emploient aujourd’hui des miroirs dont la forme est obtenue à une petite fraction de longueur d’onde près. Lorsque le télescope Hubble a été lancé en 1990, son miroir avait été taillé selon une forme légèrement incorrecte, et ses premières images sont restées floues jusqu’à ce que des astronautes installent un correcteur.",
-      "bridgePrompt": "Comment repérer les petits défauts avant qu’ils ne deviennent importants ?",
-      "question": "Pourquoi les objets paraissaient-ils flous dans le télescope de Newton ?",
-      "options": [
-        "Le miroir était en métal, qui a rapidement perdu son éclat",
-        "Le télescope était trop court pour un grossissement aussi fort",
-        "Le verre avait de petites bosses qui gâtaient la réflexion"
-      ]
-    },
-    "opticks-newton-013": {
-      "headline": "Un même orange peut cacher différents spectres",
-      "insight": "Deux lumières orange peuvent paraître exactement semblables tout en étant différentes. L’une est d’une seule couleur pure. L’autre est un mélange de rouge et de jaune. Ton œil ne sait pas les distinguer, mais un prisme le peut : il laisse la première intacte et sépare la seconde en ses composantes.",
-      "takeaway": "Goûte les yeux fermés deux versions de la même boisson et essaie de les distinguer.",
-      "sourceQuote": "Car un mélange de rouge et de jaune homogènes compose un orange semblable par son apparence à cet orange qui, dans la série des couleurs prismatiques sans mélange, se situe entre eux ; mais la lumière de l’un des oranges est homogène quant à la réfrangibilité, et celle de l’autre est hétérogène ; la couleur de l’un, vue à travers un prisme, demeure inchangée, celle de l’autre change et se décompose en ses couleurs composantes, le rouge et le jaune.",
-      "sourceCitation": "Optique, livre I, partie II, proposition IV, théorème III, pp. 132–133 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Ce passage vient de la partie du livre consacrée aux mélanges de couleurs. Newton avait déjà montré que la lumière blanche peut être décomposée. Il montre maintenant que l’on peut composer des couleurs qui paraissent nouvelles. La lumière rouge et la lumière jaune, qui tombent au même endroit, produisent un orange qui ressemble à l’orange pur situé entre elles dans l’arc-en-ciel.\n\nIl donne aussi d’autres paires, comme la lumière jaune et la lumière bleue pour obtenir du vert. Le mélange ne paraît jamais tout à fait aussi intense lorsque les deux couleurs sont très éloignées l’une de l’autre. Cette observation l’a mené à son cercle chromatique, dessin où les mélanges se situent à l’intérieur de l’anneau des couleurs pures.\n\nChaque écran que tu utilises repose sur ce fait. Il ne dispose que de lumières rouges, vertes et bleues, qu’il mélange pour imiter des milliers d’autres couleurs. Les scientifiques appellent deux couleurs ainsi semblables une paire de métamères. La correspondance vaut pour les yeux humains en général, bien qu’il y ait de petites différences entre les personnes et que certains animaux voient facilement la différence.",
-      "bridgePrompt": "Comment deux choses peuvent-elles avoir la même apparence et être composées différemment ?",
-      "question": "Comment peut-on distinguer les deux lumières orange ?",
-      "options": [
-        "Par un prisme, qui décompose le mélange et non la lumière pure",
-        "À l’œil, qui voit que la lumière composée est un peu plus sombre",
-        "Par un prisme, qui décompose la lumière pure et non la composée"
-      ]
-    },
-    "opticks-newton-014": {
-      "headline": "Des couleurs se mêlent en défilant vite",
-      "insight": "Présente à l’œil une couleur après l’autre, assez rapidement, et il cesse de les voir une par une. Il perçoit alors un seul mélange. Lorsque Newton a fait défiler à grande vitesse devant l’œil toutes les couleurs du prisme, le résultat a été du blanc. L’œil retient chaque impression un instant.",
-      "takeaway": "Feuillette rapidement le coin d’un carnet comportant de petits dessins sur chaque page et regarde-les s’animer.",
-      "sourceQuote": "Mais si les impressions se suivent si promptement qu’elles ne puissent être perçues séparément, il naît d’elles toutes une seule sensation commune, qui n’est ni celle de cette couleur seule ni de celle-là seule, mais qui se rapporte indifféremment à toutes, et c’est une sensation de blancheur.",
-      "sourceCitation": "Optique, livre I, partie II, proposition V, théorème IV, p. 141 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton compare cela à un fait que tout le monde connaît. Si l’on fait tourner rapidement un charbon ardent en cercle, on voit un anneau de feu entier. Le charbon n’est jamais qu’en un endroit, mais l’impression de chaque position persiste jusqu’à ce qu’il revienne au même endroit. Il applique la même idée aux couleurs.\n\nDans son expérience, il déplaçait une sorte de peigne devant la lumière colorée, de façon que ses dents arrêtent une couleur après l’autre. En le déplaçant lentement, on faisait apparaître et disparaître les couleurs. En le déplaçant rapidement, on ne voyait plus que du blanc. Cela faisait partie de sa démonstration que le blanc est un mélange de toutes les couleurs.\n\nLe cinéma fonctionne de façon semblable : il montre des images fixes distinctes si rapidement qu’elles s’enchaînent. Le mélange n’est blanc que si les couleurs sont présentes dans les bonnes proportions, et un disque peint qui tourne paraît généralement gris, puisque les peintures ne réfléchissent qu’une partie de la lumière. La manière dont le cerveau réunit ces impressions fait encore l’objet d’études.",
-      "bridgePrompt": "Qu’est-ce qui m’échappe quand les choses passent trop vite ?",
-      "question": "Quand des couleurs changeantes donnent-elles une sensation de blancheur ?",
-      "options": [
-        "Quand on les rend toutes aussi lumineuses avant de les présenter",
-        "Quand on les montre côte à côte et qu’on les regarde de loin",
-        "Quand elles se succèdent trop vite pour être vues séparément"
-      ]
-    },
-    "opticks-newton-015": {
-      "headline": "La lumière décidait de la blancheur apparente",
-      "insight": "La blancheur apparente d’une chose dépend de la lumière qu’elle reçoit. Newton a placé une poudre grisâtre en plein soleil et du papier blanc sous un éclairage plus faible. Puis il a demandé à un visiteur lequel des deux présentait le meilleur blanc. L’ami les a examinés attentivement et n’a pas su répondre.",
-      "takeaway": "Tiens une chaussette grise sous une lampe vive et une chaussette blanche à l’ombre, puis demande à quelqu’un de les comparer.",
-      "sourceQuote": "Et après les avoir bien examinés de cette distance, il répondit que c’étaient là deux bons blancs, et qu’il ne pouvait dire lequel était le meilleur, ni en quoi leurs couleurs différaient.",
-      "sourceCitation": "Optique, livre I, partie II, proposition V, théorème IV, expérience 15, p. 153 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "La poudre était un mélange de plusieurs peintures : jaune, pourpre, verte et bleue. Mélangées dans les bonnes proportions, elles donnaient un gris terne. Newton soutenait que ce gris n’était qu’un blanc peu lumineux. Les peintures absorbent une grande partie de la lumière, si bien que le mélange en renvoie moins que le papier.\n\nPour le prouver, il a fait tomber davantage de lumière sur la poudre que sur le papier jusqu’à ce que leurs couleurs coïncident. Un ami est alors venu lui rendre visite. Newton l’a arrêté à la porte et lui a demandé son avis avant de rien lui dire de l’essai. L’ami les a qualifiés tous deux de « bons blancs ». On appellerait aujourd’hui cela un test à l’aveugle.\n\nIl s’agissait d’un seul ami et d’une seule observation : c’est donc plutôt une belle démonstration qu’une preuve solide. La correspondance ne valait également que sous cet éclairage. Sous la même lumière, le papier aurait paru d’emblée plus lumineux. Nos yeux corrigent normalement les effets de la lumière et de l’ombre sans que nous nous en apercevions, ce qui explique que le résultat paraisse surprenant.",
-      "bridgePrompt": "Comment ce qui m’entoure change-t-il ma façon de juger les choses ?",
-      "question": "Qu’a dit le visiteur au sujet de la poudre et du papier ?",
-      "options": [
-        "Que le papier présentait manifestement le meilleur blanc des deux",
-        "Que tous deux offraient un beau blanc et qu’il ne voyait aucune différence",
-        "Que la poudre était blanche mais comportait une légère teinte"
-      ]
-    },
-    "opticks-newton-016": {
-      "headline": "Une règle approximative des couleurs peut être utile",
-      "insight": "Une règle n’a pas besoin d’être parfaite pour être utile. Newton a trouvé une façon de calculer la couleur que donnera un mélange de lumières, et il dit ouvertement qu’elle n’est pas mathématiquement exacte. Pour la pratique, elle donne une approximation suffisante, que chacun peut vérifier en regardant.",
-      "takeaway": "Estime le total de tes achats avant de passer en caisse en arrondissant chaque prix, puis vois à quel point tu étais proche du total réel.",
-      "sourceQuote": "J’estime cette règle assez exacte pour la pratique, quoique non mathématiquement exacte ; et l’on peut en démontrer suffisamment la vérité par les sens, en arrêtant l’une quelconque des couleurs à la lentille, dans la dixième expérience de ce livre.",
-      "sourceCitation": "Optique, livre I, partie II, proposition VI, problème II, p. 158 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "La règle s’appuie sur un cercle. Newton a placé les couleurs du prisme sur la circonférence et le blanc au centre. Pour prévoir le résultat d’un mélange, tu indiques quelle quantité de chaque couleur entre dans sa composition et tu trouves le point d’équilibre, comme si les couleurs avaient des poids. Sa direction donne la couleur et sa distance au centre indique son degré de saturation.\n\nDans l’exemple de Newton, le mélange donne un orange qui tire un peu sur le rouge et qui est assez pâle. Il propose ensuite un essai. Arrête certaines couleurs à hauteur d’une lentille et vois si les autres donnent le résultat prévu par la règle.\n\nLe cercle chromatique est une idée qui a perduré. Les diagrammes chromatiques employés aujourd’hui pour les écrans et les lampes fonctionnent encore en déterminant un point d’équilibre, bien que leur contour ne soit plus un cercle. Newton avait divisé la circonférence en suivant les notes d’une gamme musicale, choix que la science ultérieure n’a pas retenu.",
-      "bridgePrompt": "Quand une approximation est-elle vraiment suffisante ?",
-      "question": "Quel jugement Newton porte-t-il sur sa règle du mélange des couleurs ?",
-      "options": [
-        "Elle est mathématiquement exacte, mais trop difficile à utiliser au quotidien",
-        "Elle suffit pour la pratique, sans être mathématiquement exacte",
-        "Elle n’est qu’une représentation approximative et il ne faut pas s’y fier"
-      ]
-    },
-    "opticks-newton-017": {
-      "headline": "Le deuxième arc-en-ciel inverse ses couleurs",
-      "insight": "Un deuxième arc-en-ciel, plus pâle, apparaît parfois à l’extérieur du premier avec ses couleurs dans l’ordre inverse. Newton explique les deux. Dans l’arc lumineux, la lumière se réfléchit une fois à l’intérieur de chaque goutte de pluie. Dans l’arc extérieur, elle se réfléchit deux fois, ce qui inverse les couleurs et atténue la lumière.",
-      "takeaway": "Cherche un deuxième arc au-dessus du prochain arc-en-ciel que tu apercevras et vérifie de quel côté se trouve le rouge.",
-      "sourceQuote": "Ainsi se formeront deux arcs de couleurs, l’un intérieur et plus fort, par une réflexion dans les gouttes, et l’autre extérieur et plus faible, par deux ; car la lumière devient plus faible à chaque réflexion. Et leurs couleurs seront disposées dans un ordre contraire l’une à l’autre, le rouge des deux arcs bordant l’espace GF, qui se trouve entre les arcs.",
-      "sourceCitation": "Optique, livre I, partie II, proposition IX, problème IV, pp. 174–175 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Dans les deux arcs, la lumière du soleil pénètre dans une goutte, dévie, se réfléchit à l’intérieur et dévie de nouveau en sortant. Le rouge et le violet partent dans des directions légèrement différentes, si bien que chaque couleur t’atteint depuis des gouttes situées à une hauteur différente. Dans l’arc intérieur, le rouge est à l’extérieur. Dans l’arc extérieur, il est à l’intérieur. Les deux rouges se font face.\n\nNewton rend hommage à des auteurs qui l’avaient précédé, notamment Descartes, qui avaient découvert les trajets des rayons. Ils ne pouvaient pas expliquer correctement les couleurs. Avec sa découverte que chaque couleur dévie d’un angle qui lui est propre, Newton pouvait calculer la largeur de chacun des arcs, et il a comparé ses résultats avec de vrais arcs-en-ciel.\n\nLe ciel paraît souvent plus sombre entre les deux arcs, car peu de gouttes y renvoient la lumière vers toi. Certains arcs-en-ciel présentent aussi de fines bandes supplémentaires juste à l’intérieur de l’arc principal. L’explication de Newton ne couvre pas ce phénomène. Ces bandes viennent de la nature ondulatoire de la lumière et ont été expliquées environ un siècle plus tard.",
-      "bridgePrompt": "Qu’ai-je regardé de nombreuses fois sans en voir les détails ?",
-      "question": "Pourquoi l’arc-en-ciel extérieur est-il plus pâle que l’arc intérieur ?",
-      "options": [
-        "Sa lumière traverse des gouttes plus éloignées du soleil",
-        "Sa lumière se répartit entre plus de couleurs que celle de l’arc intérieur",
-        "Sa lumière se réfléchit deux fois dans les gouttes et perd en intensité"
-      ]
-    },
-    "opticks-newton-018": {
-      "headline": "La couleur d’un objet dépend de la lumière réfléchie",
-      "insight": "Une pomme rouge paraît rouge parce qu’elle renvoie plus de lumière rouge que de toute autre couleur. La couleur est produite par la lumière qui repart de la surface, dans les proportions que celle-ci permet. Éclaire la même pomme uniquement en bleu, et elle ne pourra pas te montrer le rouge.",
-      "takeaway": "Examine une chemise sous les lampes du magasin, puis à la porte à la lumière du jour, avant de l’acheter.",
-      "sourceQuote": "Tout corps réfléchit les rayons de sa propre couleur plus abondamment que les autres, et c’est par leur excès et leur prédominance dans la lumière réfléchie qu’il a sa couleur.",
-      "sourceCitation": "Optique, livre I, partie II, proposition X, problème V, p. 179 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton a vérifié cela dans une pièce obscure. Il a tenu des objets colorés dans la lumière d’une seule couleur à la fois, isolée par un prisme. Tout prenait la couleur de la lumière reçue. Sous la lumière rouge, toutes les choses paraissaient rouges, et sous la lumière bleue, toutes paraissaient bleues. Mais chaque objet brillait davantage sous la lumière de la couleur qu’il avait en plein jour.\n\nParmi ses exemples figurent un minéral rouge et un bleu. Le rouge était lumineux sous la lumière rouge et très sombre sous la bleue. L’objet n’a donc pas en lui une couleur cachée qui attend d’être révélée. Il a tendance à renvoyer certaines sortes de lumière plus fortement que d’autres.\n\nCela vaut pour la plupart des objets peints et teints. La couleur a aussi d’autres origines. Une lampe émet sa propre lumière. Le bleu du ciel vient de la diffusion, et les reflets irisés d’une bulle de savon, de l’épaisseur de sa pellicule. Notre cerveau s’adapte aussi à l’éclairage, de sorte qu’une chemise blanche paraît blanche même sous une lampe jaune.",
-      "bridgePrompt": "Pourquoi mes vêtements paraissent-ils d’une couleur différente à l’extérieur et dans le magasin ?",
-      "question": "Qu’est-ce qui donne sa couleur à un objet ordinaire, selon Newton ?",
-      "options": [
-        "Il renvoie davantage de lumière de sa propre couleur que des autres couleurs",
-        "Il transforme la lumière qu’il reçoit en une couleur qui lui est propre",
-        "Il contient une couleur que la lumière ne fait que rendre visible"
-      ]
-    },
-    "opticks-newton-019": {
-      "headline": "Les taches révèlent l’épaisseur irrégulière d’une bulle",
-      "insight": "Les couleurs d’une bulle de savon te renseignent sur sa pellicule. Newton a vu de petites taches colorées monter et descendre le long de ses parois, et a attribué ce phénomène à l’écoulement irrégulier de l’eau. La pellicule est plus épaisse à certains endroits et plus mince à d’autres, et chaque épaisseur présente une couleur qui lui est propre.",
-      "takeaway": "Souffle une bulle de savon, laisse-la reposer sur une soucoupe humide et observe le mouvement des couleurs jusqu’à ce qu’elle éclate.",
-      "sourceQuote": "Outre les anneaux colorés susdits, il paraissait souvent de petites taches de couleurs qui montaient et descendaient le long des côtés de la bulle, à raison de quelques irrégularités dans l’écoulement de l’eau vers le bas.",
-      "sourceCitation": "Optique, livre II, partie I, observation 17, p. 215 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton faisait ses bulles avec de l’eau savonneuse et les couvrait d’un verre transparent pour qu’aucun courant d’air ne les dérange. À mesure que l’eau descendait, des anneaux colorés se formaient autour du sommet et descendaient lentement. À la fin, une tache noire et ronde apparaissait au sommet, là où la pellicule était la plus mince. Peu après, la bulle éclatait.\n\nLes taches mobiles indiquaient les endroits où l’eau ne s’écoulait pas uniformément. L’eau elle-même n’avait pas de couleur et rien n’y avait été ajouté : le changement devait donc venir de l’épaisseur. Dans d’autres observations, il a mesuré à quelles épaisseurs d’air ou d’eau correspondaient les différentes couleurs, et ses chiffres étaient remarquablement bons.\n\nIl n’avait pas l’explication que nous utilisons aujourd’hui. La lumière se réfléchit sur l’avant et l’arrière de la pellicule, et les deux lumières réfléchies se combinent en renforçant certaines couleurs et en annulant d’autres. C’est ce qu’on appelle les interférences, un phénomène expliqué par Thomas Young vers 1800. L’huile sur une chaussée humide présente des couleurs pour la même raison.",
-      "bridgePrompt": "Quels petits signes m’indiquent que quelque chose est sur le point de changer ?",
-      "question": "Comment Newton explique-t-il le mouvement des taches colorées ?",
-      "options": [
-        "Le savon dans l’eau prenait d’autres couleurs",
-        "L’air à l’intérieur de la bulle se réchauffait lentement",
-        "L’eau dans la bulle descendait de façon irrégulière"
-      ]
-    },
-    "opticks-newton-020": {
-      "headline": "Un prisme a révélé des anneaux cachés",
-      "insight": "Une surface peut paraître uniformément blanche et pourtant receler un motif. Newton a placé deux lentilles l’une sur l’autre et ne distinguait rien sur elles à l’œil nu. À travers un prisme sont apparus de très nombreux anneaux. Ils étaient là depuis le début, trop serrés et mêlés pour être vus.",
-      "takeaway": "Zoome avec l’appareil photo de ton téléphone sur une zone blanche de ton téléviseur et cherche de minuscules points colorés.",
-      "sourceQuote": "J’ai quelquefois posé un verre d’objectif sur l’autre de telle sorte qu’à l’œil nu ils paraissaient d’un blanc uniforme sur toute leur surface, sans la moindre apparence des anneaux colorés ; et cependant, en les regardant à travers un prisme, une très grande quantité de ces anneaux s’est révélée.",
-      "sourceCitation": "Optique, livre II, partie I, observation 24, p. 224 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Lorsqu’une lentille légèrement courbe repose sur une autre, une mince lame d’air en forme de coin les sépare. Des anneaux colorés se forment autour de leur point de contact. On les appelle aujourd’hui les anneaux de Newton. Plus loin du centre, les anneaux de différentes couleurs se recouvrent de plus en plus, jusqu’à se fondre tous dans le blanc.\n\nUn prisme décale chaque couleur différemment. À certains endroits, cela ramène les anneaux des différentes couleurs dans le même alignement et ils ressortent de nouveau. À d’autres, cela aggrave le phénomène. Newton décrit les deux cas, et il a découvert de la même façon des motifs invisibles dans du mica et des bulles de verre minces.\n\nLe prisme ne crée pas les anneaux. Il réorganise la lumière qui les portait déjà. Cela ne veut pas dire que toute surface blanche recèle quelque chose de semblable, puisque c’est la mince couche entre les lentilles qui les produit. Les fabricants de lentilles utilisent encore de tels anneaux pour vérifier dans quelle mesure deux surfaces s’ajustent.",
-      "bridgePrompt": "Qu’est-ce qui pourrait m’échapper simplement parce que je n’ai regardé que d’une seule façon ?",
-      "question": "Que s’est-il passé lorsque Newton a regardé les lentilles blanches à travers un prisme ?",
-      "options": [
-        "De nombreux anneaux qu’il ne voyait pas à l’œil nu sont apparus",
-        "Les anneaux vus à l’œil nu se sont fondus dans le blanc",
-        "Les lentilles sont restées blanches, mais leurs bords se sont légèrement colorés"
-      ]
-    },
-    "opticks-newton-021": {
-      "headline": "Les interstices peuvent rendre les matières opaques",
-      "insight": "Le papier est constitué de fibres transparentes, et pourtant on ne voit pas à travers. Newton l’explique par les nombreux interstices minuscules à l’intérieur. La lumière rebondit à chaque interface entre une fibre et l’air et ne traverse jamais le papier en suivant des trajets ordonnés. Remplis les interstices d’huile ou d’eau, et le papier devient presque transparent.",
-      "takeaway": "Dépose une goutte d’huile de cuisine sur un morceau de papier blanc et tiens-le devant une lampe.",
-      "sourceQuote": "Mais de plus, que cette discontinuité des parties soit la principale cause de l’opacité des corps, c’est ce qui paraîtra si l’on considère que les substances opaques deviennent transparentes quand on remplit leurs pores de quelque substance d’une densité égale ou presque égale à celle de leurs parties.",
-      "sourceCitation": "Optique, livre II, partie III, proposition III, p. 249 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton donne des exemples tirés de la vie quotidienne. Le papier trempé dans l’eau ou l’huile devient plus transparent, de même que la toile de lin huilée. Cela fonctionne aussi dans l’autre sens. Le verre transparent blanchit lorsqu’il est réduit en poudre, et l’eau transparente lorsqu’elle est agitée pour former de la mousse. La matière est la même, et seuls les interstices sont nouveaux.\n\nLa proposition fait partie d’une idée plus générale dans cette partie du livre. Il croyait que tous les corps sont constitués de petites parties transparentes séparées par des espaces, et que la lumière ne se réfléchit qu’aux frontières entre des matières différentes. Lorsque les parties sont suffisamment semblables, la lumière ne distingue pas la frontière.\n\nL’expression « principale cause » va trop loin. Beaucoup de choses sont opaques parce qu’elles absorbent la lumière, et remplir les interstices ne change rien au charbon de bois ni à une feuille de fer. Ce qui doit correspondre, c’est la manière dont les deux matières dévient la lumière, ce qui se rapproche de ce qu’il entendait ici par densité. Pour le papier, les nuages, le lait et la neige, son explication est juste.",
-      "bridgePrompt": "Qu’est-ce qui devient clair une fois les lacunes comblées ?",
-      "question": "Pourquoi le papier devient-il plus transparent lorsqu’il est imbibé d’huile ?",
-      "options": [
-        "L’huile élimine la coloration blanche du papier",
-        "L’huile remplit les interstices qui réfléchissaient la lumière",
-        "L’huile amincit le papier, de sorte que davantage de lumière passe"
-      ]
-    },
-    "opticks-newton-022": {
-      "headline": "Les plumes de paon changent de couleur selon l’angle",
-      "insight": "Une plume de paon change de couleur lorsque tu bouges la tête, bien que tu regardes le même endroit. Une teinture ne produirait pas cet effet. Newton en a conclu que la couleur vient de la constitution de la plume, de parties si minces qu’elles agissent comme la pellicule d’une bulle de savon.",
-      "takeaway": "Incline à la lumière une plume de pigeon, un coléoptère brillant ou un vieux CD et observe les changements de couleur.",
-      "sourceQuote": "Les plumes aux belles couleurs de certains oiseaux, et particulièrement celles des queues de paons, paraissent, dans une seule et même partie de la plume, de diverses couleurs suivant les diverses positions de l’œil, tout de même que les lames minces dans les 7e et 19e observations, et par conséquent leurs couleurs proviennent de la minceur des parties transparentes des plumes ; c’est-à-dire de la finesse des poils très fins, ou Capillamenta, qui poussent sur les côtés des ramifications latérales plus grosses, ou fibres, de ces plumes.",
-      "sourceCitation": "Optique, livre II, partie III, proposition V, p. 252 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton étudiait alors depuis longtemps les couleurs des couches minces. Les pellicules de savon, les fines lamelles de mica et l’air entre deux lentilles changeaient tous de couleur selon l’angle sous lequel on les regardait. Lorsqu’il a vu les plumes de paon faire de même, il les a rangées dans le même groupe. Il attire l’attention sur les poils très fins des branches latérales.\n\nIl mentionne ensuite les toiles d’araignées et certaines soies finement filées, qui peuvent elles aussi chatoyer. Expliquer la couleur d’un être vivant par sa forme seule était une démarche audacieuse.\n\nLes microscopes électroniques ont montré par la suite combien il avait été proche de la vérité. Les poils fins contiennent des rangées ordonnées de minuscules bâtonnets, espacés de quelques centaines de millionièmes de millimètre, et leur espacement détermine quelle couleur est renvoyée. Les scientifiques appellent cela la coloration structurale. Le pigment brun de la plume joue aussi un rôle en absorbant la lumière parasite, si bien que l’effet n’est pas dû à la seule minceur.",
-      "bridgePrompt": "Qu’est-ce qui change quand je regarde la même chose d’un autre côté ?",
-      "question": "Qu’est-ce qui a amené Newton à rapprocher les plumes de paon des pellicules minces ?",
-      "options": [
-        "Les plumes perdent leur couleur lorsqu’elles se mouillent",
-        "Le même endroit présente d’autres couleurs quand l’œil se déplace",
-        "Les plumes gardent la même couleur quel que soit l’angle de vue"
-      ]
-    },
-    "opticks-newton-023": {
-      "headline": "De meilleurs microscopes pourraient révéler l’origine des couleurs",
-      "insight": "Newton pensait que les couleurs des choses viennent de parties trop petites pour être vues. Il espérait que de meilleurs microscopes les montreraient un jour. En attendant, il a rédigé sa description en détail, afin que quelqu’un disposant d’un instrument plus précis puisse vérifier s’il avait raison.",
-      "takeaway": "Zoome au maximum avec l’appareil photo de ton téléphone sur un pétale de fleur ou un fil coloré.",
-      "sourceQuote": "Dans ces descriptions je suis entré dans d’autant plus de détails qu’il n’est pas impossible que les microscopes soient enfin perfectionnés jusqu’à permettre de découvrir les particules des corps dont dépendent leurs couleurs, s’ils ne sont pas déjà parvenus dans quelque mesure à ce degré de perfection.",
-      "sourceCitation": "Optique, livre II, partie III, proposition VII, p. 261 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Dans cette partie du livre, Newton essaie d’estimer quelle doit être la taille de ces particules. Il reprend ses mesures sur les pellicules minces et demande quelle épaisseur donne la même couleur que l’or, par exemple, ou qu’une feuille verte. Il avait ainsi des dimensions précises à proposer, et un microscope aurait pu lui donner tort.\n\nIl dit même quel grossissement serait nécessaire. Avec un grossissement de cinq ou six cents, espérait-il, on pourrait voir les plus grandes particules. Avec trois ou quatre mille, peut-être toutes, sauf celles qui rendent les choses noires. Il les croyait encore plus petites.\n\nLes choses se sont révélées différentes. Pour la plupart des teintures et des peintures, la couleur dépend de la manière dont les électrons des molécules absorbent la lumière, et cela a peu de rapport avec l’épaisseur d’une particule. Un microscope optique ordinaire ne montre pas du tout les molécules. Dans le cas des ailes de papillons et des plumes de paon, son espoir s’est réalisé grâce aux microscopes électroniques du XXe siècle.",
-      "bridgePrompt": "Qu’aimerais-je comprendre que personne ne peut encore voir ?",
-      "question": "Qu’espérait Newton pouvoir faire avec de meilleurs microscopes ?",
-      "options": [
-        "Prouver que les couleurs n’existent que dans l’œil de l’observateur",
-        "Remplacer le prisme comme meilleur instrument d’étude de la lumière",
-        "Montrer les minuscules parties des choses qui leur donnent leur couleur"
-      ]
-    },
-    "opticks-newton-024": {
-      "headline": "Le verre réfléchit autrement au contact de l’eau",
-      "insight": "L’intensité du reflet d’une surface de verre dépend de ce qui la touche. Newton a remarqué que la lumière à l’intérieur du verre est fortement réfléchie à l’interface entre le verre et l’air, et bien moins à l’interface avec l’eau. Le verre est identique dans les deux cas : il ne peut donc pas être la seule cause.",
-      "takeaway": "Plonge la moitié d’une bille de verre transparent dans l’eau et remarque que la partie mouillée brille moins.",
-      "sourceQuote": "Premièrement, que dans le passage de la lumière du verre à l’air il se fait une réflexion aussi forte que dans son passage de l’air au verre, ou plutôt un peu plus forte, et de beaucoup plus forte que dans son passage du verre à l’eau.",
-      "sourceCitation": "Optique, livre II, partie III, proposition VIII, p. 262 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Newton s’oppose à une croyance répandue. On pensait que la lumière se réfléchit en heurtant les parties solides du verre, comme une balle heurte un mur. S’il en était ainsi, la lumière qui quitte le verre pour l’air ne devrait guère être réfléchie, puisque l’air lui offre peu de choses à heurter. Pourtant, la réflexion y est forte.\n\nIl ajoute d’autres arguments du même genre. Il en conclut que la lumière est renvoyée par une certaine force uniformément répartie sur la surface et agissant à une distance très petite, non par le choc contre des particules. C’est l’un des passages où il imagine des forces entre la lumière et la matière.\n\nNous l’expliquons aujourd’hui par la différence entre les façons dont deux matières ralentissent la lumière. Le verre et l’air diffèrent beaucoup : beaucoup de lumière est donc réfléchie. Le verre et l’eau sont plus proches sur ce plan : peu de lumière est réfléchie. Les revêtements spéciaux des lunettes et des objectifs font appel à des principes apparentés pour réduire les reflets. La découverte de Newton, selon laquelle les deux côtés comptent, reste valable, mais son hypothèse d’une force ne tient plus.",
-      "bridgePrompt": "À quel point les gens que je fréquente changent-ils l’impression que je donne ?",
-      "question": "Que découvre Newton sur la réflexion à l’intérieur du verre ?",
-      "options": [
-        "Elle est beaucoup plus forte au contact de l’air qu’au contact de l’eau",
-        "Elle est moins forte au contact de l’air qu’au contact de l’eau",
-        "Elle est aussi forte au contact de l’air qu’au contact de l’eau"
-      ]
-    },
-    "opticks-newton-025": {
-      "headline": "Newton proposait des états périodiques de la lumière",
-      "insight": "Newton a vu que des couches minces laissent passer la lumière à certaines épaisseurs et la réfléchissent à d’autres, à intervalles réguliers. Pour l’expliquer, il a supposé que chaque rayon passe par un état qui revient périodiquement, comme une pulsation. S’il rencontre une surface au bon moment, il passe. Entre ces moments, il rebondit.",
-      "takeaway": "Pousse un enfant sur une balançoire et remarque que le bon moment revient toujours à intervalles réguliers.",
-      "sourceQuote": "Tout rayon de lumière, dans son passage par une surface réfringente quelconque, est mis dans une certaine disposition ou un certain état passager, qui revient à intervalles égaux au cours de la propagation du rayon, et dispose le rayon, à chacun de ses retours, à être aisément transmis à travers la surface réfringente suivante, et, entre ces retours, à être aisément réfléchi par elle.",
-      "sourceCitation": "Optique, livre II, partie III, proposition XII, p. 278 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Il appelle ces états des « accès de facile transmission » et des « accès de facile réflexion ». Le mot « accès » désignait alors une crise qui survient et disparaît, comme un accès de fièvre. L’idée est née de mesures minutieuses. Dans ses anneaux, les zones claires et sombres se succédaient à des épaisseurs qui augmentaient dans l’ordre 1, 3, 5 et 2, 4, 6.\n\nNewton dit ne pas savoir ce qui provoque ces accès. Il propose une explication possible : le rayon suscite dans le verre des vibrations qui le devancent. Puis il laisse les lecteurs libres de l’accepter ou de la rejeter. Quant aux intervalles réguliers eux-mêmes, il les considère comme démontrés par l’expérience.\n\nLes accès ne font plus partie de la physique. Les ondes expliquent le même motif : les ondes réfléchies par l’avant et l’arrière d’une couche s’ajoutent ou s’annulent. Les longueurs qu’il avait mesurées étaient néanmoins fiables. Elles concordent assez bien avec les longueurs d’onde de la lumière pour que Thomas Young ait pu les exploiter un siècle plus tard.",
-      "bridgePrompt": "Quand le choix du bon moment compte-t-il davantage que l’effort ?",
-      "question": "Que suppose Newton à propos de ce qui arrive à un rayon dans le verre ?",
-      "options": [
-        "Un état qui revient à intervalles égaux facilite son passage",
-        "Une faiblesse qui grandit à chaque étape qu’il doit franchir",
-        "Un état fixé au départ dure tout au long du parcours"
-      ]
-    },
-    "opticks-newton-026": {
-      "headline": "Même les surfaces polies diffusent de la lumière",
-      "insight": "Même le miroir le mieux poli renvoie un peu de lumière dans toutes les directions. C’est ainsi que tu peux voir le miroir lui-même, et pas seulement ce qu’il reflète. Dans une pièce obscure traversée par un seul faisceau de lumière du soleil, Newton distinguait la tache lumineuse sur le verre quel que soit l’endroit où il se trouvait.",
-      "takeaway": "Éclaire un miroir avec une lampe de poche dans une pièce obscure et regarde de côté la tache lumineuse sur le verre.",
-      "sourceQuote": "Il n’est point de verre ni de miroir, si bien poli qu’il soit, qui, outre la lumière qu’il réfracte ou réfléchit régulièrement, ne répande irrégulièrement en tous sens une faible lumière, au moyen de laquelle la surface polie, lorsqu’elle est éclairée dans une chambre obscure par un faisceau de lumière du soleil, peut être aisément vue dans toutes les positions de l’œil.",
-      "sourceCitation": "Optique, livre II, partie IV, observations sur les lames épaisses, p. 289 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Cette remarque ouvre une nouvelle série d’expériences sur les lames de verre épaisses. Newton a fait tomber la lumière du soleil, passée par un petit trou, sur un miroir de verre courbe, étamé au dos. Sur un carton blanc tenu devant lui, il a vu de faibles anneaux colorés qui lui ont paru d’abord « très étranges et surprenants ».\n\nIl les a attribués à la faible lumière diffusée. Une partie de cette lumière est dispersée à l’avant du verre, traverse celui-ci jusqu’à l’arrière et revient, et les différents trajets produisent des couleurs, à peu près comme dans une pellicule mince. Un défaut que la plupart des gens auraient ignoré l’a mené à un nouvel effet.\n\nAucune surface réelle n’est parfaitement lisse, et la poussière ou les minuscules rayures accentuent la diffusion. Les fabricants de télescopes et d’appareils photo font de grands efforts pour limiter la lumière parasite, car elle étend un voile gris sur les parties sombres d’une image. L’affirmation de Newton qu’il n’est « point de verre » exempt de cet effet porte sur le verre qu’il avait testé, et rien de ce qui a été fabriqué depuis ne l’a démentie.",
-      "bridgePrompt": "Que puis-je apprendre de quelque chose qui ne s’est pas déroulé comme prévu ?",
-      "question": "Que dit Newton même du verre le mieux poli ?",
-      "options": [
-        "Il n’envoie la lumière que là où les règles de réflexion le demandent",
-        "Il ne diffuse plus de lumière une fois qu’il a été étamé",
-        "Il diffuse une faible lumière dans toutes les directions"
-      ]
-    },
-    "opticks-newton-027": {
-      "headline": "Les ombres peuvent avoir des bords colorés",
-      "insight": "Le bord d’une ombre n’est pas aussi simple qu’il paraît. Dans un étroit faisceau de lumière du soleil, Newton a découvert trois fines bandes colorées longeant l’ombre de tous les objets qu’il a testés, du métal à la glace. Il se passe quelque chose au bord de l’ombre que des lignes droites seules ne peuvent expliquer.",
-      "takeaway": "Rapproche deux doigts presque jusqu’au contact devant une lampe éloignée, la nuit, et cherche de fines bandes.",
-      "sourceQuote": "Les ombres de tous les corps (métaux, pierres, verre, bois, corne, glace, etc.) dans cette lumière étaient bordées de trois franges ou bandes parallèles de lumière colorée, dont celle qui touchait l’ombre était la plus large et la plus lumineuse, et celle qui en était la plus éloignée était la plus étroite et si faible qu’on ne l’apercevait pas aisément.",
-      "sourceCitation": "Optique, livre III, partie I, observation 2, p. 320 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Le troisième livre de l’Optique traite de ces effets. Newton a laissé pénétrer la lumière du soleil dans une pièce obscure par un trou minuscule et a placé de petits objets dans le faisceau : un cheveu, une épingle, un morceau de paille, le fil d’un couteau. L’ombre d’un cheveu était bien plus large qu’elle n’aurait dû l’être, et des bandes colorées la longeaient.\n\nLes bandes lumineuses présentaient du bleu du côté de l’ombre et du rouge du côté le plus éloigné. La matière ne changeait rien. Un prêtre italien, Francesco Grimaldi, avait décrit l’effet avant lui, comme le précise Newton. Newton pensait que les corps agissent sur la lumière à une petite distance et la dévient lorsqu’elle passe à proximité.\n\nIl n’a jamais achevé ces travaux. Il écrit qu’il avait été interrompu et ne pouvait songer à reprendre le sujet. On appelle aujourd’hui cet effet la diffraction, qui est l’un des signes les plus nets du comportement ondulatoire de la lumière. Le nombre de bandes visibles dépend du dispositif, et le chiffre de trois n’est donc pas une règle fixe.",
-      "bridgePrompt": "Qu’ai-je toujours pris pour une ligne nette, alors qu’elle est en réalité floue ?",
-      "question": "Qu’a vu Newton le long des bords des ombres ?",
-      "options": [
-        "Une large bande de couleur uniforme pénétrant profondément dans l’ombre",
-        "Trois bandes colorées dont la plus large touchait l’ombre",
-        "Une ligne franche et nette, identique pour toutes les matières"
-      ]
-    },
-    "opticks-newton-028": {
-      "headline": "Deux cristaux successifs peuvent donner quatre faisceaux",
-      "insight": "Certains cristaux divisent un faisceau de lumière en deux. Fais passer ces deux faisceaux dans un second cristal orienté de biais, et chacun se divise de nouveau, en donnant quatre. Tourne le second cristal jusqu’à certaines autres positions et il ne se produit plus de division. Les deux faisceaux ont donc dû acquérir une propriété qui distingue un côté de l’autre.",
-      "takeaway": "Incline des lunettes de soleil polarisantes devant l’écran d’un téléphone et observe-le s’assombrir puis s’éclaircir.",
-      "sourceQuote": "Si les plans de la réfraction perpendiculaire des deux cristaux ne sont ni parallèles ni perpendiculaires l’un à l’autre, mais forment un angle aigu, les deux faisceaux de lumière qui sortent du premier cristal seront chacun divisés en deux autres à leur incidence sur le second cristal.",
-      "sourceCitation": "Optique, livre III, partie I, question 26, p. 361 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Le cristal est du spath d’Islande, une forme transparente de calcite. Une ligne de caractères imprimés paraît double lorsqu’on la regarde à travers lui. Des savants danois et hollandais l’avaient étudié avant Newton, et Christiaan Huygens avait déjà essayé de disposer deux cristaux l’un après l’autre. Il avait reconnu ne pouvoir expliquer le résultat.\n\nLorsque les deux cristaux sont orientés de la même façon ou exactement en croix, les deux faisceaux passent sans se diviser davantage. Dans les positions intermédiaires, il y en a quatre. Dans cette question, Newton en déduit qu’un rayon doit avoir des côtés, un peu comme une règle, de sorte que son orientation compte lorsqu’il rencontre le cristal.\n\nCes « côtés » étaient une bonne intuition. Les ondes lumineuses oscillent transversalement à leur direction de propagation, et une lumière qui oscille dans un seul plan est dite polarisée. Le premier cristal trie la lumière selon deux de ces plans, et le second la trie de nouveau. Newton lui-même ne pensait pas ici en termes d’ondes. En fait, il se servait de cette expérience comme argument contre elles.",
-      "bridgePrompt": "Comment une légère rotation peut-elle changer complètement le résultat ?",
-      "question": "Que se passe-t-il lorsque les deux cristaux sont orientés obliquement l’un par rapport à l’autre ?",
-      "options": [
-        "Chacun des deux faisceaux est arrêté lorsqu’il atteint le second cristal",
-        "Chacun des deux faisceaux traverse le second cristal sans aucun changement",
-        "Chacun des deux faisceaux se divise en deux autres dans le second"
-      ]
-    },
-    "opticks-newton-029": {
-      "headline": "Newton croyait-il la lumière faite de particules ?",
-      "insight": "Newton soupçonnait que la lumière est constituée de minuscules corps émis par les choses lumineuses, et il a formulé cette idée comme une question. De tels corps voleraient en ligne droite, ce qui explique pourquoi les ombres ont des bords. Il ne pouvait pas le prouver et, en posant la question, il le faisait savoir à ses lecteurs.",
-      "takeaway": "Dis « Je me demande si » au lieu de « Je sais » une fois cette semaine quand tu ne fais que supposer.",
-      "sourceQuote": "Les rayons de lumière ne sont-ils pas de très petits corps émis par les substances lumineuses ?",
-      "sourceCitation": "Optique, livre III, partie I, question 29, p. 370 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "Les dernières pages de l’Optique sont constituées de 31 questions. Newton voulait que d’autres poursuivent le travail, et il employait la forme interrogative pour des idées qu’il n’avait pas établies. Après avoir posé celle-ci, il énumère les raisons de penser que la lumière est faite de minuscules corps. Ceux-ci conserveraient leurs propriétés en chemin, et le verre pourrait agir sur eux à distance.\n\nLes partisans de l’autre théorie soutenaient que la lumière est un mouvement qui se propage dans un fluide subtil, comme le son le fait dans l’air. Newton objectait qu’un tel mouvement devrait contourner les obstacles. La lumière le fait en réalité un peu, comme il l’avait vu lui-même, mais il l’expliquait autrement. Sa renommée a aidé la théorie corpusculaire à dominer pendant environ un siècle.\n\nEntre 1800 et 1820 environ, de nouvelles expériences ont rallié la plupart des savants à la théorie ondulatoire. En 1905, Einstein a soutenu que la lumière se présente aussi par paquets d’énergie, aujourd’hui appelés photons. Cela ne donne pas pour autant raison à Newton. Un photon n’est pas une petite balle qui suit une trajectoire, et il relève d’une théorie très différente.",
-      "bridgePrompt": "Comment partager une intuition sans donner l’impression qu’il s’agit d’un fait ?",
-      "question": "Que fait Newton en demandant si les rayons sont de petits corps ?",
-      "options": [
-        "Il propose une explication possible qu’il n’a pas encore prouvée",
-        "Il rapporte une expérience dans laquelle ces corps ont été vus",
-        "Il reprend une ancienne croyance afin de montrer qu’elle est fausse"
-      ]
-    },
-    "opticks-newton-030": {
-      "headline": "Newton comparait les couleurs aux sons",
-      "insight": "Nous entendons une note aiguë ou grave parce que l’air vibre de différentes façons. Newton s’est demandé si la couleur pouvait fonctionner ainsi. Peut-être des rayons différents déclenchent-ils des vibrations plus grandes ou plus petites, que nous ressentons comme des couleurs différentes. La ressemblance lui a inspiré une idée qui méritait d’être posée sous forme de question.",
-      "takeaway": "Fredonne les notes les plus graves et les plus aiguës que tu peux, une main sur la poitrine, et sens la différence.",
-      "sourceQuote": "Les diverses sortes de rayons ne produisent-elles pas des vibrations de diverses grandeurs, qui, selon leurs grandeurs, excitent des sensations de diverses couleurs, à peu près de la même manière que les vibrations de l’air, selon leurs diverses grandeurs, excitent des sensations de divers sons ?",
-      "sourceCitation": "Optique, livre III, partie I, question 13, p. 345 (4e édition, 1730 ; Project Gutenberg #33504)",
-      "deepDive": "C’est l’une des questions placées à la fin du livre, où Newton énumère des idées que d’autres pourront mettre à l’épreuve. Dans les lignes suivantes, il suppose que le violet produit les vibrations les plus courtes et le rouge les plus grandes. Il imagine qu’elles se propagent le long des nerfs, de l’œil jusqu’au cerveau, un peu comme un son traverse l’air.\n\nC’est une idée surprenante de la part de quelqu’un qui croyait que la lumière est constituée de petits corps. Dans sa représentation, les rayons eux-mêmes ne sont pas des ondes. Ils provoquent des vibrations lorsqu’ils frappent le fond de l’œil, comme une pierre lorsqu’elle tombe dans l’eau.\n\nUne partie de l’hypothèse s’est révélée heureuse. La lumière violette a bien la longueur d’onde visible la plus courte, et la rouge la plus longue. Le reste ne tient pas. La lumière n’a pas besoin d’air, les nerfs transmettent des signaux électriques, et l’œil distingue les couleurs grâce à trois types de cellules. Nous entendons deux notes ensemble comme un accord, mais nous voyons deux lumières mélangées comme une seule couleur.",
-      "bridgePrompt": "Qu’est-ce que mes différents sens ont en commun ?",
-      "question": "Que suggère Newton à propos de la couleur en la comparant au son ?",
-      "options": [
-        "Que chaque couleur se forme lorsque l’air autour d’une chose se met à vibrer",
-        "Que des vibrations de diverses grandeurs peuvent donner diverses couleurs",
-        "Que chaque couleur peut être entendue par les personnes aux sens assez fins"
-      ]
-    }
+ "language": "fr",
+ "book": "opticks-newton",
+ "title": "Optique",
+ "author": "Isaac Newton",
+ "reviewed": true,
+ "cards": {
+  "opticks-newton-001": {
+   "headline": "Qu’est-ce qu’un rayon lumineux ?",
+   "insight": "Newton ouvre son livre en précisant ce qu’il entend par rayon : la plus petite partie de lumière que l’on peut arrêter ou laisser passer indépendamment du reste. Il la définit par ce qu’on peut lui faire subir. Il peut ainsi commencer ses expériences avant même que l’on ait établi de quoi la lumière est faite.",
+   "takeaway": "Laisse passer la lumière du soleil par une fente entre les rideaux et masque de ta main la moitié de la tache lumineuse.",
+   "sourceQuote": "La moindre lumière ou partie de lumière que l’on peut arrêter seule, sans le reste de la lumière, ou propager seule, ou qui peut faire ou subir seule quelque chose que le reste de la lumière ne fait ou ne subit pas, je l’appelle un rayon de lumière.",
+   "sourceCitation": "Optique, livre I, partie I, définition I, p. 2 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "C’est la première définition de l’Optique. Newton l’explique aussitôt. En un même endroit, tu peux arrêter la lumière qui arrive à présent et laisser passer celle qui vient un instant plus tard. Au même instant, tu peux arrêter la lumière à un endroit et la laisser passer à un autre. La lumière a donc des parties, et chacune peut être traitée séparément.\n\nLa première édition paraît en 1704, écrite en anglais pour un large public. Newton annonce au début qu’il ne veut pas expliquer la lumière par des conjectures. Il veut énoncer ses propriétés et les démontrer par le raisonnement et l’expérience. Une définition fondée sur ce que l’on peut observer répond bien à ce projet.\n\nEn optique moderne, un rayon est une ligne qui indique où va la lumière. C’est une simplification commode qui fonctionne bien tant que les ouvertures ne sont pas trop petites. Il ne faut pas confondre la « moindre partie de lumière » de Newton avec le photon moderne, qui relève d’une théorie qu’il ne pouvait pas connaître.",
+   "bridgePrompt": "Comment décrire clairement une chose avant de la comprendre entièrement ?",
+   "question": "Comment Newton définit-il un rayon de lumière ?",
+   "options": [
+    "La ligne droite que suit la lumière du soleil jusqu’à l’œil",
+    "La moindre partie de lumière que l’on peut arrêter ou propager seule",
+    "La plus petite particule solide qu’un corps lumineux peut émettre"
+   ]
+  },
+  "opticks-newton-002": {
+   "headline": "Une même déviation définit la lumière simple",
+   "insight": "Newton qualifie la lumière de simple lorsque tous ses rayons sont déviés du même angle. Il apporte une précision : il ne les suppose pas identiques en tout, mais seulement dans les propriétés qu’il va étudier. Une catégorie peut être utile sans tout dire de ce qu’elle désigne.",
+   "takeaway": "Range tes livres selon un seul critère, la taille ou la couleur par exemple, et vois lesquels se retrouvent côte à côte.",
+   "sourceQuote": "J’appelle la première lumière homogène, non que je veuille affirmer qu’elle l’est à tous égards, mais parce que les rayons qui ont la même réfrangibilité s’accordent du moins dans toutes les autres propriétés que je considère dans le discours qui suit.",
+   "sourceCitation": "Optique, livre I, partie I, définition VII, p. 4 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Il emploie le mot « homogène ». Celui-ci figure parmi les premières définitions, avec la « réfrangibilité », terme qui désigne chez lui le degré de déviation d’un rayon lorsqu’il passe d’une matière transparente à une autre. Il appelle composée la lumière dont les rayons sont déviés différemment. Son principal exemple est la lumière du soleil.\n\nCette distinction est au cœur de tout le premier livre. Un prisme lui permettait d’étaler la lumière du soleil en une bande de couleurs et d’en isoler une étroite portion. Cette fraction se comportait de la même façon chaque fois qu’elle subissait une réfraction. Il pouvait alors parler de lumière simple en désignant quelque chose de précis.\n\nSa prudence s’est révélée judicieuse. Nous décrivons aujourd’hui la lumière simple par sa longueur d’onde, et deux faisceaux de même longueur d’onde peuvent encore différer par d’autres aspects, comme leur intensité ou leur polarisation. Newton lui-même a rencontré ce dernier phénomène dans ses expériences sur les cristaux, vers la fin du livre. Une lumière parfaitement simple est aussi un idéal, car tout faisceau réel couvre au moins un intervalle minuscule de longueurs d’onde.",
+   "bridgePrompt": "Quand est-ce que je dis que deux choses sont identiques alors qu’elles ne se ressemblent que sur un point ?",
+   "question": "Qu’affirme Newton quand il qualifie la lumière d’« homogène » ?",
+   "options": [
+    "Que ses rayons ont en commun toutes les propriétés de la lumière",
+    "Que ses rayons ont le même aspect, même s’ils sont déviés différemment",
+    "Que ses rayons ont en commun les propriétés qu’il va examiner"
+   ]
+  },
+  "opticks-newton-003": {
+   "headline": "La lumière se réfléchit à angles égaux",
+   "insight": "La lumière rebondit sur un miroir comme une boule sur la bande d’un billard : elle repart sous le même angle que celui sous lequel elle est arrivée. Si tu connais un angle, tu connais l’autre. Cette seule règle te permet de déterminer où apparaîtra un reflet.",
+   "takeaway": "Fais rouler une balle obliquement contre un mur en essayant de prévoir où elle ira.",
+   "sourceQuote": "L’angle de réflexion est égal à l’angle d’incidence.",
+   "sourceCitation": "Optique, livre I, partie I, axiome II, p. 5 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton n’a pas découvert cette loi et ne prétend pas l’avoir fait. Les Grecs la connaissaient déjà. Il la compte parmi les huit axiomes placés au début du livre, où il résume ce qui était généralement admis au sujet de la lumière avant d’aborder ses propres expériences.\n\nOn mesure les angles par rapport à une ligne perpendiculaire au miroir au point où la lumière le frappe. Un rayon qui arrive suivant cette ligne repart en sens inverse. La règle s’applique encore en chaque point d’un miroir courbe et, puisque la perpendiculaire s’incline différemment d’un endroit à l’autre, le miroir peut concentrer la lumière en un foyer.\n\nSur une surface lisse, les rayons voisins repartent en bon ordre et tu vois une image. Le papier suit la même règle en chaque point minuscule, mais sa surface est si irrégulière que la lumière repart dans toutes les directions. Voilà pourquoi le papier paraît blanc et ne reflète pas ton visage.",
+   "bridgePrompt": "Où est-ce que je vois une règle simple à l’œuvre chaque jour sans m’en apercevoir ?",
+   "question": "Que dit la règle de Newton d’un rayon réfléchi ?",
+   "options": [
+    "Il repart sous le même angle que celui sous lequel il a atteint la surface",
+    "Il repart de la surface en suivant la ligne par laquelle il est arrivé",
+    "Il repart sous un angle plus petit puisqu’une partie de la lumière est perdue"
+   ]
+  },
+  "opticks-newton-004": {
+   "headline": "Un rayon réfracté peut repartir en sens inverse",
+   "insight": "Renvoie un rayon lumineux dévié exactement en sens inverse, et il retracera tout son parcours. Il est dévié au même point et repart le long de la droite par laquelle il est arrivé. Le chemin que suit la lumière dans l’eau ou le verre se parcourt aussi bien dans un sens que dans l’autre.",
+   "takeaway": "Croise le regard d’un ami dans un miroir et vérifie qu’il peut lui aussi voir tes yeux.",
+   "sourceQuote": "Si l’on renvoie le rayon réfracté directement au point d’incidence, il sera réfracté suivant la ligne précédemment décrite par le rayon incident.",
+   "sourceCitation": "Optique, livre I, partie I, axiome III, p. 5 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "C’est le troisième axiome de Newton, l’un des faits admis qu’il énumère avant d’aborder ses propres travaux. Suppose que la lumière passe de l’air à l’eau et dévie à la surface. Fais-la maintenant repartir en sens inverse. Lorsqu’elle remonte de l’eau, elle dévie dans l’autre sens et suit exactement son trajet initial.\n\nLa règle épargne beaucoup de travail. Si tu sais ce qu’une lentille fait à la lumière qui arrive de la gauche, tu sais aussi ce qu’elle fait à celle qui arrive de la droite. Les concepteurs de lentilles suivent encore le trajet de la lumière à rebours, car il est souvent plus facile de commencer par l’image.\n\nNewton parle d’un rayon renvoyé directement en sens inverse. Il ne dit pas que la lumière fait demi-tour d’elle-même lorsqu’elle rencontre l’eau. La règle vaut pour le verre ordinaire, l’eau et les miroirs. Les physiciens ont depuis construit des dispositifs spéciaux munis d’aimants, qui ne laissent passer la lumière que dans un sens : ce sont des exceptions.",
+   "bridgePrompt": "Quand est-il utile de retracer mes propres pas à rebours ?",
+   "question": "Qu’arrive-t-il à un rayon dévié que l’on renvoie exactement en sens inverse ?",
+   "options": [
+    "Il revient sur son trajet et repart par la ligne qu’il avait suivie",
+    "Il dévie de nouveau dans le même sens et suit un autre trajet",
+    "Il traverse tout droit la surface sans subir de déviation"
+   ]
+  },
+  "opticks-newton-005": {
+   "headline": "La lumière dévie vers le milieu plus réfringent",
+   "insight": "Lorsque la lumière passe obliquement de l’air à l’eau ou au verre, elle dévie légèrement vers la droite perpendiculaire à la surface. Quand elle en ressort, elle s’en écarte. Voilà pourquoi une paille dans un verre d’eau semble brisée, alors qu’elle n’a pas changé du tout.",
+   "takeaway": "Place une cuillère dans un verre d’eau transparent et regarde-la d’en haut, de côté et d’en bas.",
+   "sourceQuote": "La réfraction du milieu le plus rare vers le plus dense s’opère vers la perpendiculaire ; c’est-à-dire que l’angle de réfraction est moindre que l’angle d’incidence.",
+   "sourceCitation": "Optique, livre I, partie I, axiome IV, p. 5 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton compte cette règle parmi les axiomes qui ouvrent son livre. Il emploie les mots « rare » et « dense » pour désigner les deux matières. L’air est la moins dense et l’eau ou le verre la plus dense. L’angle à l’intérieur de la matière la plus dense est toujours le plus petit des deux.\n\nOn savait aussi dans quelle mesure il était plus petit. La règle exacte qui relie les deux angles, aujourd’hui appelée loi de Snell-Descartes, avait été publiée par Descartes quelque soixante-dix ans plus tôt, et Newton la donne dans l’axiome suivant. Les lentilles fonctionnent grâce à elle. Une surface courbe dévie chaque rayon d’un angle légèrement différent, de sorte qu’ils se rejoignent tous.\n\nLe terme « dense » demande aujourd’hui des précautions. Ce qui compte est de savoir à quel point la matière ralentit la lumière, ce que donne son indice de réfraction. Il y a souvent un lien avec le poids, mais pas toujours. Bien des huiles sont plus légères que l’eau et pourtant dévient davantage la lumière. Newton soupçonnait un phénomène de ce genre et avait noté que les substances huileuses se comportent différemment.",
+   "bridgePrompt": "Qu’est-ce qui, à cause de l’endroit où je me trouve, paraît différent de ce qu’il est ?",
+   "question": "Que fait la lumière lorsqu’elle pénètre obliquement dans un milieu plus dense ?",
+   "options": [
+    "Elle s’écarte de la ligne perpendiculaire à la surface",
+    "Elle conserve sa direction mais s’affaiblit à l’intérieur",
+    "Elle se rapproche de la ligne perpendiculaire à la surface"
+   ]
+  },
+  "opticks-newton-006": {
+   "headline": "L’image se forme où les rayons convergent",
+   "insight": "Une image apparaît lorsque la lumière issue d’un point d’un objet est rassemblée de nouveau en un point. Cela doit se produire pour tous les points à la fois. L’image se projette alors sur toute surface blanche placée au bon endroit, alors qu’en rassemblant la lumière sans cet ordre, on n’obtient qu’une tache lumineuse floue.",
+   "takeaway": "Tiens une loupe entre une lampe et un mur blanc, puis déplace-la jusqu’à ce que l’image de la lampe apparaisse.",
+   "sourceQuote": "Partout où les rayons qui viennent de tous les points d’un objet se rejoignent en autant de points, après avoir été rendus convergents par réflexion ou réfraction, ils formeront une image de cet objet sur tout corps blanc sur lequel ils tombent.",
+   "sourceCitation": "Optique, livre I, partie I, axiome VII, p. 14 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton explique ici comment les lentilles forment des images. Dans les pages qui entourent cet axiome, il décrit une pièce obscure munie d’une lentille placée dans un trou du volet. La scène extérieure apparaît alors sur une feuille de papier, renversée et en couleurs. On appelait une telle pièce camera obscura, « chambre obscure » en latin, d’où vient notre mot « caméra ».\n\nIl passe à l’œil, qui fonctionne de la même façon. Ses parties transparentes à l’avant dévient la lumière, et une petite image renversée se forme au fond de l’œil. Newton mentionne que des anatomistes avaient vu ces images en enlevant l’enveloppe extérieure à l’arrière d’un œil.\n\nL’axiome décrit un idéal. Aucune lentille réelle ne ramène la lumière issue d’un point en un point parfait. Sa forme n’est jamais tout à fait exacte, les couleurs convergent à des distances différentes, et la lumière elle-même s’étale un peu par nature. Une grande partie de la suite de l’Optique traite du deuxième de ces problèmes.",
+   "bridgePrompt": "Comment des éléments dispersés s’assemblent-ils en une image nette ?",
+   "question": "Que faut-il pour qu’une image se forme sur une surface blanche ?",
+   "options": [
+    "La lumière de tous les points de l’objet doit se rejoindre en un seul point",
+    "La lumière de chaque point doit se rassembler de nouveau en un point",
+    "La lumière venue de l’objet doit couvrir toute la surface uniformément"
+   ]
+  },
+  "opticks-newton-007": {
+   "headline": "Les choses ne sont pas toujours là où on les voit",
+   "insight": "Tu vois une chose dans la direction d’où sa lumière finit par atteindre ton œil. Si un miroir ou l’eau a dévié la lumière en chemin, la chose apparaît là où elle n’est pas. Ton œil ne sait rien du détour et suit simplement à rebours le dernier tronçon du trajet.",
+   "takeaway": "Place une pièce de monnaie dans un bol vide, recule jusqu’à ne plus la voir et demande à quelqu’un de verser lentement de l’eau.",
+   "sourceQuote": "Un objet vu par réflexion ou par réfraction paraît en cet endroit d’où les rayons, après leur dernière réflexion ou réfraction, divergent en atteignant l’œil du spectateur.",
+   "sourceCitation": "Optique, livre I, partie I, axiome VIII, p. 18 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Dans l’expérience de la pièce de monnaie, celle-ci semble monter et apparaître, bien qu’elle ne bouge jamais. La lumière qui en provient dévie à la surface de l’eau et passe par-dessus le rebord pour atteindre ton œil. Tu vois la pièce dans le prolongement de la dernière partie du trajet dévié, en un endroit plus haut que celui où elle se trouve réellement.\n\nLe miroir en est un exemple quotidien. La lumière semble provenir d’un endroit derrière la glace, situé exactement aussi loin derrière elle que tu es loin devant. Il n’y a bien sûr rien à cet endroit. On appelle aujourd’hui ces images des images virtuelles, parce qu’aucune lumière ne converge à l’endroit où elles apparaissent.\n\nL’axiome de Newton porte sur la lumière et sa dernière direction. Il ne rend pas entièrement compte de la façon dont nous évaluons les distances, qui dépend aussi du fait d’avoir deux yeux, des dimensions qui nous sont familières et des jeux d’ombre. Une seule ligne tracée à rebours en partant de l’œil t’indique bien mieux la direction d’une chose que sa distance.",
+   "bridgePrompt": "Quand ai-je cherché quelque chose au mauvais endroit à cause de son apparence ?",
+   "question": "Où semble se trouver un objet vu dans un miroir ou à travers l’eau ?",
+   "options": [
+    "Là où ses rayons ont d’abord rencontré le verre ou l’eau",
+    "Là où il se trouve réellement, quel que soit le trajet des rayons",
+    "Là d’où semblent venir ses rayons après leur dernière déviation"
+   ]
+  },
+  "opticks-newton-008": {
+   "headline": "Chaque couleur subit une déviation différente",
+   "insight": "La lumière bleue dévie davantage que la lumière rouge lorsqu’elle traverse le verre. C’est cette petite différence qui permet à un prisme d’étaler la lumière blanche en une bande de couleurs. Chaque sorte de lumière est déviée d’un angle qui lui est propre, si bien que celles qui sont arrivées ensemble repartent dans des directions différentes.",
+   "takeaway": "Tourne un verre d’eau au soleil sur le rebord blanc d’une fenêtre jusqu’à ce qu’une bande de couleurs apparaisse.",
+   "sourceQuote": "Les lumières qui diffèrent par la couleur diffèrent aussi par leurs degrés de réfrangibilité.",
+   "sourceCitation": "Optique, livre I, partie I, proposition I, théorème I, p. 20 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "C’est la première proposition du livre, et Newton la démontre par une expérience très simple. Il a peint en bleu une moitié d’une bande de papier rigide et l’autre en rouge. Il l’a ensuite regardée à travers un prisme. La moitié bleue semblait déplacée davantage que la rouge, comme si le papier avait été déchiré.\n\nIl pouvait ainsi expliquer les couleurs produites par un prisme. Beaucoup avaient pensé que le verre teintait la lumière d’une façon ou d’une autre. Newton soutenait que la lumière du soleil est dès le départ un mélange. Le verre ne fait que la trier, parce que chaque partie est déviée à un degré différent.\n\nNous disons aujourd’hui que l’indice de réfraction varie avec la longueur d’onde. Dans les matières transparentes ordinaires, ce sont les ondes courtes, violettes, qui dévient le plus. Une précision s’impose au sujet des couleurs perçues par l’œil. Par exemple, un jaune sur un écran est généralement un mélange de lumière rouge et verte, et le nom d’une couleur ne dit donc pas toujours comment la lumière sera déviée.",
+   "bridgePrompt": "Qu’est-ce qui me paraît être une seule chose, mais qui est en réalité un mélange ?",
+   "question": "Que dit Newton des lumières de couleurs différentes ?",
+   "options": [
+    "Le verre ou l’eau les dévie à des degrés différents",
+    "Elles diffèrent par leur couleur car elles ont des sources différentes",
+    "Elles diffèrent par leur intensité mais dévient toutes de la même façon"
+   ]
+  },
+  "opticks-newton-009": {
+   "headline": "La lumière simple garde sa couleur après réfraction",
+   "insight": "Une fois qu’une seule couleur a été isolée, la dévier de nouveau ne la change pas. Le rouge reste rouge et le bleu reste bleu. Le verre ne peut donc pas être à l’origine des couleurs. S’il l’était, il continuerait à en produire de nouvelles chaque fois que la lumière le traversait.",
+   "takeaway": "Regarde une lumière rouge puis une blanche à travers un verre d’eau transparent et compare leurs contours.",
+   "sourceQuote": "Et dans ces trois expériences, il est encore très remarquable que la couleur de la lumière homogène n’ait jamais été changée par la réfraction.",
+   "sourceCitation": "Optique, livre I, partie I, proposition V, théorème IV, p. 75 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton venait de décrire trois expériences avec une lumière d’une seule sorte. Dans l’une, il regardait de minuscules caractères imprimés à travers un prisme. À la lumière ordinaire du jour, ils étaient flous et présentaient des bords colorés. À la lumière d’une seule couleur, ils étaient aussi nets qu’à l’œil nu, bien que le prisme soit le même.\n\nLa phrase citée ici est une remarque ajoutée à la fin : dans les trois expériences, la couleur n’a jamais changé. C’est un argument de poids contre une vieille idée, selon laquelle les couleurs proviennent d’une altération ou d’un assombrissement de la lumière blanche lorsqu’elle traverse le verre. Selon l’explication de Newton, les couleurs appartiennent à la lumière dès le départ.\n\nNous dirions aujourd’hui que la fréquence de la lumière reste la même lorsqu’elle pénètre dans le verre, alors que sa vitesse diminue. D’autres phénomènes peuvent changer la couleur de la lumière. Un feutre fluorescent absorbe de la lumière bleue et émet de la lumière jaune ou verte. L’affirmation de Newton porte uniquement sur la réfraction, et sur ce point elle tient toujours.",
+   "bridgePrompt": "Qu’est-ce qui reste identique en moi quand tout change autour de moi ?",
+   "question": "Qu’a remarqué Newton en faisant subir une nouvelle réfraction à la lumière simple ?",
+   "options": [
+    "Elle se divisait en d’autres couleurs à chaque passage par un prisme",
+    "Elle gardait sa couleur, quelle que soit sa déviation par le verre",
+    "Elle devenait légèrement plus pâle à chaque prisme traversé"
+   ]
+  },
+  "opticks-newton-010": {
+   "headline": "Le foyer d’une lentille varie selon la couleur",
+   "insight": "Une lentille simple ne peut pas faire converger toutes les couleurs en un point situé à la même distance. Le violet, qui dévie le plus, converge le plus près du verre, et le rouge converge plus loin. Quelle que soit la distance choisie, certaines couleurs seront légèrement floues et l’image aura des bords colorés.",
+   "takeaway": "Zoome sur les branches sans feuilles dans l’une de tes photos prises avec ton téléphone pour repérer les fins liserés colorés.",
+   "sourceQuote": "Or, par ce qui a été dit, il est certain que les rayons qui diffèrent par leur réfrangibilité ne convergent pas au même foyer ; mais s’ils partent d’un point lumineux, situé d’un côté de la lentille à la même distance que leurs foyers de l’autre côté, le foyer des rayons les plus réfrangibles sera plus rapproché de la lentille que celui des moins réfrangibles, de plus de la quatorzième partie de toute la distance ; et s’ils partent d’un point lumineux si éloigné de la lentille qu’avant leur incidence on puisse les tenir pour parallèles, le foyer des rayons les plus réfrangibles sera plus rapproché de la lentille que celui des moins réfrangibles, d’environ la 27e ou 28e partie de toute leur distance à la lentille.",
+   "sourceCitation": "Optique, livre I, partie I, proposition VII, théorème VI, p. 94 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton chiffre le problème. Pour une lumière venue de très loin, le foyer du violet est plus proche de la lentille d’environ un 27e ou un 28e de la distance totale. Cela peut sembler peu, mais dans une longue lunette astronomique, étoiles et planètes paraissent floues. Il a vérifié le chiffre par l’expérience.\n\nLes astronomes de son temps luttaient contre ce flou en construisant des lunettes astronomiques extrêmement longues et fines. Newton pensait qu’aucune combinaison de verres ne pourrait y remédier. Il a donc construit un télescope muni d’un miroir courbe à la place de la lentille principale, parce qu’un miroir réfléchit chaque couleur sous le même angle.\n\nIl se trompait au sujet du remède. Entre 1730 et 1760 environ, des fabricants anglais ont découvert que deux lentilles faites de verres différents pouvaient compenser l’essentiel du défaut chromatique, principe qu’utilisent encore les bons objectifs d’appareil photo. Ses chiffres valent pour le verre qu’il utilisait. Dans les grands télescopes, cependant, les miroirs ont fini par s’imposer.",
+   "bridgePrompt": "Quel petit défaut est-ce que je supporte parce qu’il me semble impossible de le corriger ?",
+   "question": "Pourquoi une lentille simple ne peut-elle pas donner une image parfaitement nette ?",
+   "options": [
+    "Les rayons déviés différemment convergent à des distances différentes",
+    "Les rayons venus de loin sont trop faibles pour converger en un point",
+    "Les rayons de toutes les couleurs convergent trop près du verre pour être vus"
+   ]
+  },
+  "opticks-newton-011": {
+   "headline": "Certaines couleurs paraissent plus lumineuses que d’autres",
+   "insight": "Toutes les couleurs ne frappent pas l’œil avec la même force. Dans la bande formée par un prisme, Newton a trouvé le jaune et l’orange de loin les plus lumineux, suivis du rouge et du vert. Le bleu et le violet paraissaient peu lumineux. Un petit défaut dans le violet altère donc moins l’image qu’on ne le penserait.",
+   "takeaway": "Observe au crépuscule quelles couleurs de ta rue s’effacent les premières et lesquelles restent visibles le plus longtemps.",
+   "sourceQuote": "Mais il faut encore remarquer que les couleurs prismatiques les plus lumineuses sont le jaune et l’orange. Celles-ci affectent les sens plus fortement que toutes les autres ensemble, et elles sont suivies en intensité par le rouge et le vert.",
+   "sourceCitation": "Optique, livre I, partie I, proposition VII, théorème VI, p. 97 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton aborde ce sujet en traitant des lunettes astronomiques. Les lentilles font converger chaque couleur à une distance différente : laquelle faut-il donc choisir ? Sa réponse est pratique. Place l’image là où se trouve le foyer du jaune le plus lumineux, tirant sur l’orange. Le violet peu lumineux sera flou, mais cela ne se verra guère.\n\nC’était une nouvelle façon d’envisager le problème. La qualité d’une image dépend du verre, mais aussi de la personne qui la regarde. Évalué de cette façon, le flou d’une lunette astronomique est moindre que ne le laissent penser les chiffres seuls, ce qui aide à comprendre comment ces instruments pouvaient tout de même être utiles.\n\nLes mesures ultérieures le confirment en partie. En pleine lumière, nos yeux sont le plus sensibles au jaune-vert, légèrement éloigné de l’orange de Newton. Dans la pénombre, ce maximum se déplace vers le bleu-vert, et c’est pourquoi les fleurs rouges s’assombrissent les premières le soir. La source lumineuse joue aussi un rôle, et Newton travaillait à la lumière du soleil.",
+   "bridgePrompt": "Qu’est-ce que je remarque en premier lorsque j’entre dans une pièce, et qu’est-ce qui m’échappe ?",
+   "question": "Quelles couleurs du prisme Newton a-t-il trouvées les plus lumineuses ?",
+   "options": [
+    "Le bleu et le violet, suivis du vert en intensité",
+    "Le jaune et l’orange, suivis du rouge et du vert",
+    "Le rouge et le vert, suivis du jaune et du bleu"
+   ]
+  },
+  "opticks-newton-012": {
+   "headline": "De petits défauts du miroir brouillent l’image",
+   "insight": "Un bon projet peut échouer lors de sa réalisation. Newton a fait tailler un verre pour un nouveau télescope, et il paraissait aussi bien fait que n’importe quelle autre lentille. Une fois le verre étamé et employé comme miroir, d’innombrables petites bosses sont apparues, et tout ce qu’on y voyait était flou.",
+   "takeaway": "Les yeux fermés, passe les doigts sur un objet que tu as fabriqué ou réparé, et cherche les aspérités.",
+   "sourceQuote": "Et à cause de ces inégalités, les objets paraissaient indistincts dans cet instrument.",
+   "sourceCitation": "Optique, livre I, partie I, proposition VII, théorème VI, p. 106 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Il cherchait à construire un télescope à miroir de quatre pieds de long, qui grossirait environ 150 fois. Au lieu de prendre du métal, il a employé du verre dont le dos était recouvert de mercure. Un artisan de Londres l’a taillé comme il taillait les lentilles et, selon ce critère, le travail était bon.\n\nLe problème est qu’un miroir tolère moins les défauts qu’une lentille. Newton a calculé que la même bosse produit une erreur environ six fois plus grande dans la lumière réfléchie que dans celle qui traverse le verre. Il n’a pas abandonné son projet. Il ne manquait, écrit-il, qu’un artisan capable de tailler et de polir le verre pour le rendre « véritablement sphérique ».\n\nLe temps lui a donné raison sur la conception de l’instrument. Les grands télescopes emploient aujourd’hui des miroirs dont la forme est obtenue à une petite fraction de longueur d’onde près. Lorsque le télescope Hubble a été lancé en 1990, son miroir avait été taillé selon une forme légèrement incorrecte, et ses premières images sont restées floues jusqu’à ce que des astronautes installent un correcteur.",
+   "bridgePrompt": "Comment repérer les petits défauts avant qu’ils ne deviennent importants ?",
+   "question": "Pourquoi les objets paraissaient-ils flous dans le télescope de Newton ?",
+   "options": [
+    "Le miroir était en métal, qui a rapidement perdu son éclat",
+    "Le télescope était trop court pour un grossissement aussi fort",
+    "Le verre avait de petites bosses qui gâtaient la réflexion"
+   ]
+  },
+  "opticks-newton-013": {
+   "headline": "Un même orange peut cacher différents spectres",
+   "insight": "Deux lumières orange peuvent paraître exactement semblables tout en étant différentes. L’une est d’une seule couleur pure. L’autre est un mélange de rouge et de jaune. Ton œil ne sait pas les distinguer, mais un prisme le peut : il laisse la première intacte et sépare la seconde en ses composantes.",
+   "takeaway": "Goûte les yeux fermés deux versions de la même boisson et essaie de les distinguer.",
+   "sourceQuote": "Car un mélange de rouge et de jaune homogènes compose un orange semblable par son apparence à cet orange qui, dans la série des couleurs prismatiques sans mélange, se situe entre eux ; mais la lumière de l’un des oranges est homogène quant à la réfrangibilité, et celle de l’autre est hétérogène ; la couleur de l’un, vue à travers un prisme, demeure inchangée, celle de l’autre change et se décompose en ses couleurs composantes, le rouge et le jaune.",
+   "sourceCitation": "Optique, livre I, partie II, proposition IV, théorème III, pp. 132–133 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Ce passage vient de la partie du livre consacrée aux mélanges de couleurs. Newton avait déjà montré que la lumière blanche peut être décomposée. Il montre maintenant que l’on peut composer des couleurs qui paraissent nouvelles. La lumière rouge et la lumière jaune, qui tombent au même endroit, produisent un orange qui ressemble à l’orange pur situé entre elles dans l’arc-en-ciel.\n\nIl donne aussi d’autres paires, comme la lumière jaune et la lumière bleue pour obtenir du vert. Le mélange ne paraît jamais tout à fait aussi intense lorsque les deux couleurs sont très éloignées l’une de l’autre. Cette observation l’a mené à son cercle chromatique, dessin où les mélanges se situent à l’intérieur de l’anneau des couleurs pures.\n\nChaque écran que tu utilises repose sur ce fait. Il ne dispose que de lumières rouges, vertes et bleues, qu’il mélange pour imiter des milliers d’autres couleurs. Les scientifiques appellent deux couleurs ainsi semblables une paire de métamères. La correspondance vaut pour les yeux humains en général, bien qu’il y ait de petites différences entre les personnes et que certains animaux voient facilement la différence.",
+   "bridgePrompt": "Comment deux choses peuvent-elles avoir la même apparence et être composées différemment ?",
+   "question": "Comment peut-on distinguer les deux lumières orange ?",
+   "options": [
+    "Par un prisme, qui décompose le mélange et non la lumière pure",
+    "À l’œil, qui voit que la lumière composée est un peu plus sombre",
+    "Par un prisme, qui décompose la lumière pure et non la composée"
+   ]
+  },
+  "opticks-newton-014": {
+   "headline": "Des couleurs se mêlent en défilant vite",
+   "insight": "Présente à l’œil une couleur après l’autre, assez rapidement, et il cesse de les voir une par une. Il perçoit alors un seul mélange. Lorsque Newton a fait défiler à grande vitesse devant l’œil toutes les couleurs du prisme, le résultat a été du blanc. L’œil retient chaque impression un instant.",
+   "takeaway": "Feuillette rapidement le coin d’un carnet comportant de petits dessins sur chaque page et regarde-les s’animer.",
+   "sourceQuote": "Mais si les impressions se suivent si promptement qu’elles ne puissent être perçues séparément, il naît d’elles toutes une seule sensation commune, qui n’est ni celle de cette couleur seule ni de celle-là seule, mais qui se rapporte indifféremment à toutes, et c’est une sensation de blancheur.",
+   "sourceCitation": "Optique, livre I, partie II, proposition V, théorème IV, p. 141 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton compare cela à un fait que tout le monde connaît. Si l’on fait tourner rapidement un charbon ardent en cercle, on voit un anneau de feu entier. Le charbon n’est jamais qu’en un endroit, mais l’impression de chaque position persiste jusqu’à ce qu’il revienne au même endroit. Il applique la même idée aux couleurs.\n\nDans son expérience, il déplaçait une sorte de peigne devant la lumière colorée, de façon que ses dents arrêtent une couleur après l’autre. En le déplaçant lentement, on faisait apparaître et disparaître les couleurs. En le déplaçant rapidement, on ne voyait plus que du blanc. Cela faisait partie de sa démonstration que le blanc est un mélange de toutes les couleurs.\n\nLe cinéma fonctionne de façon semblable : il montre des images fixes distinctes si rapidement qu’elles s’enchaînent. Le mélange n’est blanc que si les couleurs sont présentes dans les bonnes proportions, et un disque peint qui tourne paraît généralement gris, puisque les peintures ne réfléchissent qu’une partie de la lumière. La manière dont le cerveau réunit ces impressions fait encore l’objet d’études.",
+   "bridgePrompt": "Qu’est-ce qui m’échappe quand les choses passent trop vite ?",
+   "question": "Quand des couleurs changeantes donnent-elles une sensation de blancheur ?",
+   "options": [
+    "Quand on les rend toutes aussi lumineuses avant de les présenter",
+    "Quand on les montre côte à côte et qu’on les regarde de loin",
+    "Quand elles se succèdent trop vite pour être vues séparément"
+   ]
+  },
+  "opticks-newton-015": {
+   "headline": "La lumière décidait de la blancheur apparente",
+   "insight": "La blancheur apparente d’une chose dépend de la lumière qu’elle reçoit. Newton a placé une poudre grisâtre en plein soleil et du papier blanc sous un éclairage plus faible. Puis il a demandé à un visiteur lequel des deux présentait le meilleur blanc. L’ami les a examinés attentivement et n’a pas su répondre.",
+   "takeaway": "Tiens une chaussette grise sous une lampe vive et une chaussette blanche à l’ombre, puis demande à quelqu’un de les comparer.",
+   "sourceQuote": "Et après les avoir bien examinés de cette distance, il répondit que c’étaient là deux bons blancs, et qu’il ne pouvait dire lequel était le meilleur, ni en quoi leurs couleurs différaient.",
+   "sourceCitation": "Optique, livre I, partie II, proposition V, théorème IV, expérience 15, p. 153 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "La poudre était un mélange de plusieurs peintures : jaune, pourpre, verte et bleue. Mélangées dans les bonnes proportions, elles donnaient un gris terne. Newton soutenait que ce gris n’était qu’un blanc peu lumineux. Les peintures absorbent une grande partie de la lumière, si bien que le mélange en renvoie moins que le papier.\n\nPour le prouver, il a fait tomber davantage de lumière sur la poudre que sur le papier jusqu’à ce que leurs couleurs coïncident. Un ami est alors venu lui rendre visite. Newton l’a arrêté à la porte et lui a demandé son avis avant de rien lui dire de l’essai. L’ami les a qualifiés tous deux de « bons blancs ». On appellerait aujourd’hui cela un test à l’aveugle.\n\nIl s’agissait d’un seul ami et d’une seule observation : c’est donc plutôt une belle démonstration qu’une preuve solide. La correspondance ne valait également que sous cet éclairage. Sous la même lumière, le papier aurait paru d’emblée plus lumineux. Nos yeux corrigent normalement les effets de la lumière et de l’ombre sans que nous nous en apercevions, ce qui explique que le résultat paraisse surprenant.",
+   "bridgePrompt": "Comment ce qui m’entoure change-t-il ma façon de juger les choses ?",
+   "question": "Qu’a dit le visiteur au sujet de la poudre et du papier ?",
+   "options": [
+    "Que le papier présentait manifestement le meilleur blanc des deux",
+    "Que tous deux offraient un beau blanc et qu’il ne voyait aucune différence",
+    "Que la poudre était blanche mais comportait une légère teinte"
+   ]
+  },
+  "opticks-newton-016": {
+   "headline": "Une règle approximative des couleurs peut être utile",
+   "insight": "Une règle n’a pas besoin d’être parfaite pour être utile. Newton a trouvé une façon de calculer la couleur que donnera un mélange de lumières, et il dit ouvertement qu’elle n’est pas mathématiquement exacte. Pour la pratique, elle donne une approximation suffisante, que chacun peut vérifier en regardant.",
+   "takeaway": "Avant de passer en caisse, estime le total de tes achats en arrondissant chaque prix, puis vois à quel point tu étais proche du total réel.",
+   "sourceQuote": "J’estime cette règle assez exacte pour la pratique, quoique non mathématiquement exacte ; et l’on peut en démontrer suffisamment la vérité par les sens, en arrêtant l’une quelconque des couleurs à la lentille, dans la dixième expérience de ce livre.",
+   "sourceCitation": "Optique, livre I, partie II, proposition VI, problème II, p. 158 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "La règle s’appuie sur un cercle. Newton a placé les couleurs du prisme sur la circonférence et le blanc au centre. Pour prévoir le résultat d’un mélange, tu indiques quelle quantité de chaque couleur entre dans sa composition et tu trouves le point d’équilibre, comme si les couleurs avaient des poids. La direction de ce point donne la couleur et sa distance au centre indique son degré de saturation.\n\nDans l’exemple de Newton, le mélange donne un orange qui tire un peu sur le rouge et qui est assez pâle. Il propose ensuite un essai. Arrête certaines couleurs à hauteur d’une lentille et vois si les autres donnent le résultat prévu par la règle.\n\nLe cercle chromatique est une idée qui a perduré. Les diagrammes chromatiques employés aujourd’hui pour les écrans et les lampes reposent encore sur la recherche d’un point d’équilibre, bien que leur contour ne soit plus un cercle. Newton avait divisé la circonférence en suivant les notes d’une gamme musicale, choix que la science ultérieure n’a pas retenu.",
+   "bridgePrompt": "Quand une approximation est-elle vraiment suffisante ?",
+   "question": "Quel jugement Newton porte-t-il sur sa règle du mélange des couleurs ?",
+   "options": [
+    "Elle est mathématiquement exacte, mais trop difficile à utiliser au quotidien",
+    "Elle suffit pour la pratique, sans être mathématiquement exacte",
+    "Elle n’est qu’une représentation approximative et il ne faut pas s’y fier"
+   ]
+  },
+  "opticks-newton-017": {
+   "headline": "Le deuxième arc-en-ciel inverse ses couleurs",
+   "insight": "Un deuxième arc-en-ciel, plus pâle, apparaît parfois à l’extérieur du premier avec ses couleurs dans l’ordre inverse. Newton explique les deux. Dans l’arc principal, le plus vif, la lumière se réfléchit une fois à l’intérieur de chaque goutte de pluie. Dans l’arc extérieur, elle se réfléchit deux fois, ce qui inverse les couleurs et atténue la lumière.",
+   "takeaway": "Cherche un deuxième arc au-dessus du prochain arc-en-ciel que tu apercevras et vérifie de quel côté se trouve le rouge.",
+   "sourceQuote": "Ainsi se formeront deux arcs de couleurs, l’un intérieur et plus fort, par une réflexion dans les gouttes, et l’autre extérieur et plus faible, par deux ; car la lumière devient plus faible à chaque réflexion. Et leurs couleurs seront disposées dans un ordre contraire l’une à l’autre, le rouge des deux arcs bordant l’espace GF, qui se trouve entre les arcs.",
+   "sourceCitation": "Optique, livre I, partie II, proposition IX, problème IV, pp. 174–175 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Dans les deux arcs, la lumière du soleil pénètre dans une goutte, dévie, se réfléchit à l’intérieur et dévie de nouveau en sortant. Le rouge et le violet partent dans des directions légèrement différentes, si bien que chaque couleur t’atteint depuis des gouttes situées à une hauteur différente. Dans l’arc intérieur, le rouge est à l’extérieur. Dans l’arc extérieur, il est à l’intérieur. Les deux rouges se font face.\n\nNewton rend hommage à des auteurs qui l’avaient précédé, notamment Descartes, qui avaient découvert les trajets des rayons. Ils ne pouvaient pas expliquer correctement les couleurs. Grâce à sa découverte que chaque couleur dévie d’un angle qui lui est propre, Newton pouvait calculer la largeur de chacun des arcs, et il a comparé ses résultats avec de vrais arcs-en-ciel.\n\nLe ciel paraît souvent plus sombre entre les deux arcs, car peu de gouttes y renvoient la lumière vers toi. Certains arcs-en-ciel présentent aussi de fines bandes supplémentaires juste à l’intérieur de l’arc principal. L’explication de Newton ne couvre pas ce phénomène. Ces bandes viennent de la nature ondulatoire de la lumière et ont été expliquées environ un siècle plus tard.",
+   "bridgePrompt": "Qu’ai-je regardé de nombreuses fois sans en voir les détails ?",
+   "question": "Pourquoi l’arc-en-ciel extérieur est-il plus pâle que l’arc intérieur ?",
+   "options": [
+    "Sa lumière traverse des gouttes plus éloignées du soleil",
+    "Sa lumière se répartit entre plus de couleurs que celle de l’arc intérieur",
+    "Sa lumière se réfléchit deux fois dans les gouttes et perd en intensité"
+   ]
+  },
+  "opticks-newton-018": {
+   "headline": "La couleur d’un objet dépend de la lumière réfléchie",
+   "insight": "Une pomme rouge paraît rouge parce qu’elle renvoie plus de lumière rouge que de toute autre couleur. La couleur est produite par la lumière qui repart de la surface, dans les proportions que celle-ci permet. Éclaire la même pomme uniquement en bleu, et elle ne pourra pas te montrer le rouge.",
+   "takeaway": "Examine une chemise sous les lampes du magasin, puis à la porte à la lumière du jour, avant de l’acheter.",
+   "sourceQuote": "Tout corps réfléchit les rayons de sa propre couleur plus abondamment que les autres, et c’est par leur excès et leur prédominance dans la lumière réfléchie qu’il a sa couleur.",
+   "sourceCitation": "Optique, livre I, partie II, proposition X, problème V, p. 179 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton a vérifié cela dans une pièce obscure. Il a tenu des objets colorés dans la lumière d’une seule couleur à la fois, isolée par un prisme. Tout prenait la couleur de la lumière reçue. Sous la lumière rouge, toutes les choses paraissaient rouges, et sous la lumière bleue, toutes paraissaient bleues. Mais chaque objet brillait davantage sous la lumière de la couleur qu’il avait en plein jour.\n\nParmi ses exemples figurent un minéral rouge et un bleu. Le rouge était lumineux sous la lumière rouge et très sombre sous la bleue. L’objet n’a donc pas en lui une couleur cachée qui attend d’être révélée. Il a tendance à renvoyer certaines sortes de lumière plus fortement que d’autres.\n\nCela vaut pour la plupart des objets peints et teints. La couleur a aussi d’autres origines. Une lampe émet sa propre lumière. Le bleu du ciel vient de la diffusion, et les reflets irisés d’une bulle de savon, de l’épaisseur de sa pellicule. Notre cerveau s’adapte aussi à l’éclairage, de sorte qu’une chemise blanche paraît blanche même sous une lampe jaune.",
+   "bridgePrompt": "Pourquoi mes vêtements paraissent-ils d’une couleur différente à l’extérieur et dans le magasin ?",
+   "question": "Qu’est-ce qui donne sa couleur à un objet ordinaire, selon Newton ?",
+   "options": [
+    "Il renvoie davantage de lumière de sa propre couleur que des autres couleurs",
+    "Il transforme la lumière qu’il reçoit en une couleur qui lui est propre",
+    "Il contient une couleur que la lumière ne fait que rendre visible"
+   ]
+  },
+  "opticks-newton-019": {
+   "headline": "Les taches révèlent l’épaisseur irrégulière d’une bulle",
+   "insight": "Les couleurs d’une bulle de savon te renseignent sur sa pellicule. Newton a vu de petites taches colorées monter et descendre le long de ses parois, et a attribué ce phénomène à l’écoulement irrégulier de l’eau. La pellicule est plus épaisse à certains endroits et plus mince à d’autres, et chaque épaisseur présente une couleur qui lui est propre.",
+   "takeaway": "Souffle une bulle de savon, laisse-la reposer sur une soucoupe humide et observe le mouvement des couleurs jusqu’à ce qu’elle éclate.",
+   "sourceQuote": "Outre les anneaux colorés susdits, il paraissait souvent de petites taches de couleurs qui montaient et descendaient le long des côtés de la bulle, en raison de quelques irrégularités dans l’écoulement de l’eau vers le bas.",
+   "sourceCitation": "Optique, livre II, partie I, observation 17, p. 215 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton faisait ses bulles avec de l’eau savonneuse et les couvrait d’un verre transparent pour qu’aucun courant d’air ne les dérange. À mesure que l’eau descendait, des anneaux colorés se formaient autour du sommet et descendaient lentement. À la fin, une tache noire et ronde apparaissait au sommet, là où la pellicule était la plus mince. Peu après, la bulle éclatait.\n\nLes taches mobiles indiquaient les endroits où l’eau ne s’écoulait pas uniformément. L’eau elle-même n’avait pas de couleur et rien n’y avait été ajouté : le changement devait donc venir de l’épaisseur. Dans d’autres observations, il a mesuré à quelles épaisseurs d’air ou d’eau correspondaient les différentes couleurs, et ses chiffres étaient remarquablement bons.\n\nIl n’avait pas l’explication que nous utilisons aujourd’hui. La lumière se réfléchit sur l’avant et l’arrière de la pellicule, et les deux lumières réfléchies se combinent en renforçant certaines couleurs et en annulant d’autres. C’est ce qu’on appelle les interférences, un phénomène expliqué par Thomas Young vers 1800. L’huile sur une chaussée humide présente des couleurs pour la même raison.",
+   "bridgePrompt": "Quels petits signes m’indiquent que quelque chose est sur le point de changer ?",
+   "question": "Comment Newton explique-t-il le mouvement des taches colorées ?",
+   "options": [
+    "Le savon dans l’eau prenait d’autres couleurs",
+    "L’air à l’intérieur de la bulle se réchauffait lentement",
+    "L’eau dans la bulle descendait de façon irrégulière"
+   ]
+  },
+  "opticks-newton-020": {
+   "headline": "Un prisme a révélé des anneaux cachés",
+   "insight": "Une surface peut paraître uniformément blanche et pourtant receler un motif. Newton a placé deux lentilles l’une sur l’autre et n’y distinguait rien à l’œil nu. À travers un prisme sont apparus de très nombreux anneaux. Ils étaient là depuis le début, trop serrés et mêlés pour être vus.",
+   "takeaway": "Zoome avec l’appareil photo de ton téléphone sur une zone blanche de ton téléviseur et cherche de minuscules points colorés.",
+   "sourceQuote": "J’ai quelquefois posé un verre d’objectif sur l’autre de telle sorte qu’à l’œil nu ils paraissaient d’un blanc uniforme sur toute leur surface, sans la moindre apparence des anneaux colorés ; et cependant, en les regardant à travers un prisme, une très grande quantité de ces anneaux s’est révélée.",
+   "sourceCitation": "Optique, livre II, partie I, observation 24, p. 224 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Lorsqu’une lentille légèrement courbe repose sur une autre, une mince lame d’air en forme de coin les sépare. Des anneaux colorés se forment autour de leur point de contact. On les appelle aujourd’hui les anneaux de Newton. Plus loin du centre, les anneaux de différentes couleurs se recouvrent de plus en plus, jusqu’à se fondre tous dans le blanc.\n\nUn prisme décale chaque couleur différemment. À certains endroits, cela ramène les anneaux des différentes couleurs dans le même alignement et ils ressortent de nouveau. À d’autres, c’est au contraire pire. Newton décrit les deux cas, et il a découvert de la même façon des motifs invisibles dans du mica et des bulles de verre minces.\n\nLe prisme ne crée pas les anneaux. Il réorganise la lumière qui les portait déjà. Cela ne veut pas dire que toute surface blanche recèle quelque chose de semblable, puisque c’est la mince couche entre les lentilles qui les produit. Les fabricants de lentilles utilisent encore de tels anneaux pour vérifier dans quelle mesure deux surfaces s’ajustent.",
+   "bridgePrompt": "Qu’est-ce qui pourrait m’échapper simplement parce que je n’ai regardé que d’une seule façon ?",
+   "question": "Que s’est-il passé lorsque Newton a regardé les lentilles blanches à travers un prisme ?",
+   "options": [
+    "De nombreux anneaux qu’il ne voyait pas à l’œil nu sont apparus",
+    "Les anneaux vus à l’œil nu se sont fondus dans le blanc",
+    "Les lentilles sont restées blanches, mais leurs bords se sont légèrement colorés"
+   ]
+  },
+  "opticks-newton-021": {
+   "headline": "Les interstices peuvent rendre les matières opaques",
+   "insight": "Le papier est constitué de fibres transparentes, et pourtant on ne voit pas à travers. Newton l’explique par les nombreux interstices minuscules à l’intérieur. La lumière rebondit à chaque interface entre une fibre et l’air et ne traverse jamais le papier en suivant des trajets ordonnés. Remplis les interstices d’huile ou d’eau, et le papier devient presque transparent.",
+   "takeaway": "Dépose une goutte d’huile de cuisine sur un morceau de papier blanc et tiens-le devant une lampe.",
+   "sourceQuote": "Mais de plus, que cette discontinuité des parties soit la principale cause de l’opacité des corps, c’est ce qui paraîtra si l’on considère que les substances opaques deviennent transparentes quand on remplit leurs pores de quelque substance d’une densité égale ou presque égale à celle de leurs parties.",
+   "sourceCitation": "Optique, livre II, partie III, proposition III, p. 249 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton donne des exemples tirés de la vie quotidienne. Le papier trempé dans l’eau ou l’huile devient plus transparent, de même que la toile de lin huilée. Cela fonctionne aussi dans l’autre sens. Le verre transparent blanchit lorsqu’il est réduit en poudre, et l’eau transparente lorsqu’elle est agitée pour former de la mousse. La matière est la même, et seuls les interstices sont nouveaux.\n\nLa proposition fait partie d’une idée plus générale dans cette partie du livre. Newton croyait que tous les corps sont constitués de petites parties transparentes séparées par des espaces, et que la lumière ne se réfléchit qu’aux frontières entre des matières différentes. Lorsque les parties sont suffisamment semblables, la lumière ne distingue pas la frontière.\n\nL’expression « principale cause » va trop loin. Beaucoup de choses sont opaques parce qu’elles absorbent la lumière, et remplir les interstices ne change rien au charbon de bois ni à une feuille de fer. Ce qui doit correspondre, c’est la manière dont les deux matières dévient la lumière, ce qui se rapproche de ce qu’il entendait ici par densité. Pour le papier, les nuages, le lait et la neige, son explication est juste.",
+   "bridgePrompt": "Qu’est-ce qui devient clair une fois les lacunes comblées ?",
+   "question": "Pourquoi le papier devient-il plus transparent lorsqu’il est imbibé d’huile ?",
+   "options": [
+    "L’huile élimine la coloration blanche du papier",
+    "L’huile remplit les interstices qui réfléchissaient la lumière",
+    "L’huile amincit le papier, de sorte que davantage de lumière passe"
+   ]
+  },
+  "opticks-newton-022": {
+   "headline": "Les plumes de paon changent de couleur selon l’angle",
+   "insight": "Une plume de paon change de couleur lorsque tu bouges la tête, bien que tu regardes le même endroit. Une teinture ne produirait pas cet effet. Newton en a conclu que la couleur vient de la constitution de la plume, de parties si minces qu’elles agissent comme la pellicule d’une bulle de savon.",
+   "takeaway": "Incline à la lumière une plume de pigeon, un coléoptère brillant ou un vieux CD et observe les changements de couleur.",
+   "sourceQuote": "Les plumes aux belles couleurs de certains oiseaux, et particulièrement celles des queues de paons, paraissent, dans une seule et même partie de la plume, de diverses couleurs suivant les diverses positions de l’œil, tout de même que les lames minces dans les 7e et 19e observations, et par conséquent leurs couleurs proviennent de la minceur des parties transparentes des plumes ; c’est-à-dire de la finesse des poils très fins, ou Capillamenta, qui poussent sur les côtés des ramifications latérales plus grosses, ou fibres, de ces plumes.",
+   "sourceCitation": "Optique, livre II, partie III, proposition V, p. 252 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton étudiait alors depuis longtemps les couleurs des couches minces. Les pellicules de savon, les fines lamelles de mica et l’air entre deux lentilles changeaient tous de couleur selon l’angle sous lequel on les regardait. Lorsqu’il a vu les plumes de paon faire de même, il les a rangées dans le même groupe. Il attire l’attention sur les poils très fins des branches latérales.\n\nIl mentionne ensuite les toiles d’araignées et certaines soies finement filées, qui peuvent elles aussi chatoyer. Expliquer la couleur d’un être vivant par sa forme seule était une démarche audacieuse.\n\nLes microscopes électroniques ont montré par la suite combien il avait été proche de la vérité. Les poils fins contiennent des rangées ordonnées de minuscules bâtonnets, espacés de quelques centaines de millionièmes de millimètre, et leur espacement détermine quelle couleur est renvoyée. Les scientifiques appellent cela la coloration structurale. Le pigment brun de la plume joue aussi un rôle en absorbant la lumière parasite, si bien que l’effet n’est pas dû à la seule minceur.",
+   "bridgePrompt": "Qu’est-ce qui change quand je regarde la même chose d’un autre côté ?",
+   "question": "Qu’est-ce qui a amené Newton à rapprocher les plumes de paon des pellicules minces ?",
+   "options": [
+    "Les plumes perdent leur couleur lorsqu’elles se mouillent",
+    "Le même endroit présente d’autres couleurs quand l’œil se déplace",
+    "Les plumes gardent la même couleur quel que soit l’angle de vue"
+   ]
+  },
+  "opticks-newton-023": {
+   "headline": "De meilleurs microscopes pourraient révéler l’origine des couleurs",
+   "insight": "Newton pensait que les couleurs des choses viennent de parties trop petites pour être vues. Il espérait que de meilleurs microscopes les montreraient un jour. En attendant, il a rédigé sa description en détail, afin que quelqu’un disposant d’un instrument plus précis puisse vérifier s’il avait raison.",
+   "takeaway": "Zoome au maximum avec l’appareil photo de ton téléphone sur un pétale de fleur ou un fil coloré.",
+   "sourceQuote": "Dans ces descriptions je suis entré dans d’autant plus de détails qu’il n’est pas impossible que les microscopes soient enfin perfectionnés jusqu’à permettre de découvrir les particules des corps dont dépendent leurs couleurs, s’ils ne sont pas déjà parvenus dans quelque mesure à ce degré de perfection.",
+   "sourceCitation": "Optique, livre II, partie III, proposition VII, p. 261 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Dans cette partie du livre, Newton essaie d’estimer quelle doit être la taille de ces particules. Il reprend ses mesures sur les pellicules minces et cherche quelle épaisseur donne la même couleur que l’or, par exemple, ou qu’une feuille verte. Il avait ainsi des dimensions précises à proposer, et un microscope aurait pu lui donner tort.\n\nIl dit même quel grossissement serait nécessaire. Avec un grossissement de cinq ou six cents, espérait-il, on pourrait voir les plus grandes particules. Avec trois ou quatre mille, peut-être toutes, sauf celles qui rendent les choses noires. Il les croyait encore plus petites.\n\nIl en est allé autrement. Pour la plupart des teintures et des peintures, la couleur dépend de la manière dont les électrons des molécules absorbent la lumière, et cela a peu de rapport avec l’épaisseur d’une particule. Un microscope optique ordinaire ne montre pas du tout les molécules. Dans le cas des ailes de papillons et des plumes de paon, son espoir s’est réalisé grâce aux microscopes électroniques du XXe siècle.",
+   "bridgePrompt": "Qu’aimerais-je comprendre que personne ne peut encore voir ?",
+   "question": "Qu’espérait Newton pouvoir faire avec de meilleurs microscopes ?",
+   "options": [
+    "Prouver que les couleurs n’existent que dans l’œil de l’observateur",
+    "Remplacer le prisme comme meilleur instrument d’étude de la lumière",
+    "Montrer les minuscules parties des choses qui leur donnent leur couleur"
+   ]
+  },
+  "opticks-newton-024": {
+   "headline": "Le verre réfléchit autrement au contact de l’eau",
+   "insight": "L’intensité du reflet d’une surface de verre dépend de ce qui la touche. Newton a remarqué que la lumière à l’intérieur du verre est fortement réfléchie à l’interface entre le verre et l’air, et bien moins à l’interface avec l’eau. Le verre est identique dans les deux cas : il ne peut donc pas être la seule cause.",
+   "takeaway": "Plonge la moitié d’une bille de verre transparent dans l’eau et remarque que la partie mouillée brille moins.",
+   "sourceQuote": "Premièrement, que dans le passage de la lumière du verre à l’air il se fait une réflexion aussi forte que dans son passage de l’air au verre, ou plutôt un peu plus forte, et de beaucoup plus forte que dans son passage du verre à l’eau.",
+   "sourceCitation": "Optique, livre II, partie III, proposition VIII, p. 262 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Newton s’oppose à une croyance répandue. On pensait que la lumière se réfléchit en heurtant les parties solides du verre, comme une balle heurte un mur. S’il en était ainsi, la lumière qui quitte le verre pour l’air ne devrait guère être réfléchie, puisque l’air lui offre peu de choses à heurter. Pourtant, la réflexion y est forte.\n\nIl ajoute d’autres arguments du même genre. Il en conclut que la lumière est renvoyée par une certaine force uniformément répartie sur la surface et agissant à une distance très petite, non par le choc contre des particules. C’est l’un des passages où il imagine des forces entre la lumière et la matière.\n\nNous l’expliquons aujourd’hui par la différence entre les façons dont deux matières ralentissent la lumière. Le verre et l’air diffèrent beaucoup : beaucoup de lumière est donc réfléchie. Le verre et l’eau sont plus proches sur ce plan : peu de lumière est réfléchie. Les revêtements spéciaux des lunettes et des objectifs font appel à des principes apparentés pour réduire les reflets. La découverte de Newton, selon laquelle les deux côtés comptent, reste valable, mais son hypothèse d’une force ne tient plus.",
+   "bridgePrompt": "À quel point les gens que je fréquente changent-ils l’impression que je donne ?",
+   "question": "Que découvre Newton sur la réflexion à l’intérieur du verre ?",
+   "options": [
+    "Elle est beaucoup plus forte au contact de l’air qu’au contact de l’eau",
+    "Elle est moins forte au contact de l’air qu’au contact de l’eau",
+    "Elle est aussi forte au contact de l’air qu’au contact de l’eau"
+   ]
+  },
+  "opticks-newton-025": {
+   "headline": "Newton proposait des états périodiques de la lumière",
+   "insight": "Newton a vu que des couches minces laissent passer la lumière à certaines épaisseurs et la réfléchissent à d’autres, à intervalles réguliers. Pour l’expliquer, il a supposé que chaque rayon passe par un état qui revient périodiquement, comme une pulsation. S’il rencontre une surface au bon moment, il passe. Entre ces moments, il rebondit.",
+   "takeaway": "Pousse un enfant sur une balançoire et remarque que le bon moment revient toujours à intervalles réguliers.",
+   "sourceQuote": "Tout rayon de lumière, dans son passage par une surface réfringente quelconque, est mis dans une certaine disposition ou un certain état passager, qui revient à intervalles égaux au cours de la propagation du rayon, et dispose le rayon, à chacun de ses retours, à être aisément transmis à travers la surface réfringente suivante, et, entre ces retours, à être aisément réfléchi par elle.",
+   "sourceCitation": "Optique, livre II, partie III, proposition XII, p. 278 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Il appelle ces états des « accès de facile transmission » et des « accès de facile réflexion ». Le mot « accès » désignait alors une crise qui survient et disparaît, comme un accès de fièvre. L’idée est née de mesures minutieuses. Dans ses anneaux, les zones claires et sombres se succédaient à des épaisseurs qui augmentaient dans l’ordre 1, 3, 5 et 2, 4, 6.\n\nNewton dit ne pas savoir ce qui provoque ces accès. Il propose une explication possible : le rayon suscite dans le verre des vibrations qui le devancent. Puis il laisse les lecteurs libres de l’accepter ou de la rejeter. Quant aux intervalles réguliers eux-mêmes, il les considère comme démontrés par l’expérience.\n\nLes accès ne font plus partie de la physique. Les ondes expliquent le même motif : les ondes réfléchies par l’avant et l’arrière d’une couche s’ajoutent ou s’annulent. Les longueurs qu’il avait mesurées étaient néanmoins fiables. Elles concordent assez bien avec les longueurs d’onde de la lumière pour que Thomas Young ait pu les exploiter un siècle plus tard.",
+   "bridgePrompt": "Quand le choix du bon moment compte-t-il davantage que l’effort ?",
+   "question": "Selon l’hypothèse de Newton, qu’arrive-t-il à un rayon dans le verre ?",
+   "options": [
+    "Un état qui revient à intervalles égaux facilite son passage",
+    "Une faiblesse grandit à chaque étape qu’il doit franchir",
+    "Un état fixé au départ dure tout au long du parcours"
+   ]
+  },
+  "opticks-newton-026": {
+   "headline": "Même les surfaces polies diffusent de la lumière",
+   "insight": "Même le miroir le mieux poli renvoie un peu de lumière dans toutes les directions. C’est ainsi que tu peux voir le miroir lui-même, et pas seulement ce qu’il reflète. Dans une pièce obscure traversée par un seul faisceau de lumière du soleil, Newton distinguait la tache lumineuse sur le verre quel que soit l’endroit où il se trouvait.",
+   "takeaway": "Éclaire un miroir avec une lampe de poche dans une pièce obscure et regarde de côté la tache lumineuse sur le verre.",
+   "sourceQuote": "Il n’est point de verre ni de miroir, si bien poli qu’il soit, qui, outre la lumière qu’il réfracte ou réfléchit régulièrement, ne répande irrégulièrement en tous sens une faible lumière, au moyen de laquelle la surface polie, lorsqu’elle est éclairée dans une chambre obscure par un faisceau de lumière du soleil, peut être aisément vue dans toutes les positions de l’œil.",
+   "sourceCitation": "Optique, livre II, partie IV, observations sur les lames épaisses, p. 289 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Cette remarque ouvre une nouvelle série d’expériences sur les lames de verre épaisses. Newton a fait tomber la lumière du soleil, passée par un petit trou, sur un miroir de verre courbe, étamé au dos. Sur un carton blanc tenu devant lui, il a vu de faibles anneaux colorés qui lui ont paru d’abord « très étranges et surprenants ».\n\nIl les a attribués à la faible lumière diffusée. Une partie de cette lumière est dispersée à l’avant du verre, traverse celui-ci jusqu’à l’arrière et revient, et les différents trajets produisent des couleurs, à peu près comme dans une pellicule mince. Un défaut que la plupart des gens auraient ignoré l’a mené à un nouvel effet.\n\nAucune surface réelle n’est parfaitement lisse, et la poussière ou les minuscules rayures accentuent la diffusion. Les fabricants de télescopes et d’appareils photo font de grands efforts pour limiter la lumière parasite, car elle étend un voile gris sur les parties sombres d’une image. L’affirmation de Newton qu’il n’est « point de verre » exempt de cet effet porte sur le verre qu’il avait testé, et rien de ce qui a été fabriqué depuis ne l’a démentie.",
+   "bridgePrompt": "Que puis-je apprendre de quelque chose qui ne s’est pas déroulé comme prévu ?",
+   "question": "Que dit Newton même du verre le mieux poli ?",
+   "options": [
+    "Il n’envoie la lumière que là où les règles de réflexion le demandent",
+    "Il ne diffuse plus de lumière une fois qu’il a été étamé",
+    "Il diffuse une faible lumière dans toutes les directions"
+   ]
+  },
+  "opticks-newton-027": {
+   "headline": "Les ombres peuvent avoir des bords colorés",
+   "insight": "Le bord d’une ombre n’est pas aussi simple qu’il paraît. Dans un étroit faisceau de lumière du soleil, Newton a découvert trois fines bandes colorées longeant l’ombre de tous les objets qu’il a testés, du métal à la glace. Il se passe quelque chose au bord de l’ombre que des lignes droites seules ne peuvent expliquer.",
+   "takeaway": "Rapproche deux doigts presque jusqu’au contact devant une lampe éloignée, la nuit, et cherche de fines bandes.",
+   "sourceQuote": "Les ombres de tous les corps (métaux, pierres, verre, bois, corne, glace, etc.) dans cette lumière étaient bordées de trois franges ou bandes parallèles de lumière colorée, dont celle qui touchait l’ombre était la plus large et la plus lumineuse, et celle qui en était la plus éloignée était la plus étroite et si faible qu’on ne l’apercevait pas aisément.",
+   "sourceCitation": "Optique, livre III, partie I, observation 2, p. 320 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Le troisième livre de l’Optique traite de ces effets. Newton a laissé pénétrer la lumière du soleil dans une pièce obscure par un trou minuscule et a placé de petits objets dans le faisceau : un cheveu, une épingle, un morceau de paille, le fil d’un couteau. L’ombre d’un cheveu était bien plus large qu’elle n’aurait dû l’être, et des bandes colorées la longeaient.\n\nLes bandes lumineuses présentaient du bleu du côté de l’ombre et du rouge du côté le plus éloigné. La matière ne changeait rien. Un prêtre italien, Francesco Grimaldi, avait décrit l’effet avant lui, comme le précise Newton. Newton pensait que les corps agissent sur la lumière à une petite distance et la dévient lorsqu’elle passe à proximité.\n\nIl n’a jamais achevé ces travaux. Il écrit qu’il avait été interrompu et ne pouvait songer à reprendre le sujet. On appelle aujourd’hui cet effet la diffraction, qui est l’un des signes les plus nets du comportement ondulatoire de la lumière. Le nombre de bandes visibles dépend du dispositif, et le chiffre de trois n’est donc pas une règle fixe.",
+   "bridgePrompt": "Qu’ai-je toujours pris pour une ligne nette, alors qu’elle est en réalité floue ?",
+   "question": "Qu’a vu Newton le long des bords des ombres ?",
+   "options": [
+    "Une large bande de couleur uniforme pénétrant profondément dans l’ombre",
+    "Trois bandes colorées dont la plus large touchait l’ombre",
+    "Une ligne franche et nette, identique pour toutes les matières"
+   ]
+  },
+  "opticks-newton-028": {
+   "headline": "Deux cristaux successifs peuvent donner quatre faisceaux",
+   "insight": "Certains cristaux divisent un faisceau de lumière en deux. Fais passer ces deux faisceaux dans un second cristal orienté de biais, et chacun se divise de nouveau, en donnant quatre. Tourne le second cristal jusqu’à certaines autres positions et il ne se produit plus de division. Les deux faisceaux ont donc dû acquérir une propriété qui distingue un côté de l’autre.",
+   "takeaway": "Incline des lunettes de soleil polarisantes devant l’écran d’un téléphone et observe-le s’assombrir puis s’éclaircir.",
+   "sourceQuote": "Si les plans de la réfraction perpendiculaire des deux cristaux ne sont ni parallèles ni perpendiculaires l’un à l’autre, mais forment un angle aigu, les deux faisceaux de lumière qui sortent du premier cristal seront chacun divisés en deux autres à leur incidence sur le second cristal.",
+   "sourceCitation": "Optique, livre III, partie I, question 26, p. 361 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Le cristal est du spath d’Islande, une forme transparente de calcite. Une ligne de caractères imprimés paraît double lorsqu’on la regarde à travers lui. Des savants danois et hollandais l’avaient étudié avant Newton, et Christiaan Huygens avait déjà essayé de disposer deux cristaux l’un après l’autre. Il avait reconnu ne pouvoir expliquer le résultat.\n\nLorsque les deux cristaux sont orientés de la même façon ou exactement en croix, les deux faisceaux passent sans se diviser davantage. Dans les positions intermédiaires, il y en a quatre. Dans cette question, Newton en déduit qu’un rayon doit avoir des côtés, un peu comme une règle, de sorte que son orientation compte lorsqu’il rencontre le cristal.\n\nCes « côtés » étaient une bonne intuition. Les ondes lumineuses oscillent transversalement à leur direction de propagation, et une lumière qui oscille dans un seul plan est dite polarisée. Le premier cristal trie la lumière selon deux de ces plans, et le second la trie de nouveau. Newton lui-même ne pensait pas ici en termes d’ondes. En fait, il se servait de cette expérience comme argument contre elles.",
+   "bridgePrompt": "Comment une légère rotation peut-elle changer complètement le résultat ?",
+   "question": "Que se passe-t-il lorsque les deux cristaux sont orientés obliquement l’un par rapport à l’autre ?",
+   "options": [
+    "Chacun des deux faisceaux est arrêté lorsqu’il atteint le second cristal",
+    "Chacun des deux faisceaux traverse le second cristal sans aucun changement",
+    "Chacun des deux faisceaux se divise en deux autres dans le second"
+   ]
+  },
+  "opticks-newton-029": {
+   "headline": "Newton croyait-il la lumière faite de particules ?",
+   "insight": "Newton soupçonnait que la lumière est constituée de minuscules corps émis par les choses lumineuses, et il a formulé cette idée comme une question. De tels corps voleraient en ligne droite, ce qui explique pourquoi les ombres ont des bords. Il ne pouvait pas le prouver et, en posant la question, il le faisait savoir à ses lecteurs.",
+   "takeaway": "Dis « Je me demande si » au lieu de « Je sais » une fois cette semaine quand tu ne fais que supposer.",
+   "sourceQuote": "Les rayons de lumière ne sont-ils pas de très petits corps émis par les substances lumineuses ?",
+   "sourceCitation": "Optique, livre III, partie I, question 29, p. 370 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "Les dernières pages de l’Optique sont constituées de 31 questions. Newton voulait que d’autres poursuivent le travail, et il employait la forme interrogative pour des idées qu’il n’avait pas établies. Après avoir posé celle-ci, il énumère les raisons de penser que la lumière est faite de minuscules corps. Ceux-ci conserveraient leurs propriétés en chemin, et le verre pourrait agir sur eux à distance.\n\nLes partisans de l’autre théorie soutenaient que la lumière est un mouvement qui se propage dans un fluide subtil, comme le son le fait dans l’air. Newton objectait qu’un tel mouvement devrait contourner les obstacles. La lumière le fait en réalité un peu, comme il l’avait vu lui-même, mais il l’expliquait autrement. Sa renommée a aidé la théorie corpusculaire à dominer pendant environ un siècle.\n\nEntre 1800 et 1820 environ, de nouvelles expériences ont rallié la plupart des savants à la théorie ondulatoire. En 1905, Einstein a soutenu que la lumière se présente aussi par paquets d’énergie, aujourd’hui appelés photons. Cela ne donne pas pour autant raison à Newton. Un photon n’est pas une petite balle qui suit une trajectoire, et il relève d’une théorie très différente.",
+   "bridgePrompt": "Comment partager une intuition sans donner l’impression qu’il s’agit d’un fait ?",
+   "question": "Que fait Newton en demandant si les rayons sont de petits corps ?",
+   "options": [
+    "Il propose une explication possible qu’il n’a pas encore prouvée",
+    "Il rapporte une expérience dans laquelle ces corps ont été vus",
+    "Il reprend une ancienne croyance afin de montrer qu’elle est fausse"
+   ]
+  },
+  "opticks-newton-030": {
+   "headline": "Newton comparait les couleurs aux sons",
+   "insight": "Nous entendons une note aiguë ou grave parce que l’air vibre de différentes façons. Newton s’est demandé si la couleur pouvait fonctionner ainsi. Peut-être des rayons différents déclenchent-ils des vibrations plus grandes ou plus petites, que nous ressentons comme des couleurs différentes. La ressemblance lui a inspiré une idée qui méritait d’être posée sous forme de question.",
+   "takeaway": "Fredonne les notes les plus graves et les plus aiguës que tu peux, une main sur la poitrine, et sens la différence.",
+   "sourceQuote": "Les diverses sortes de rayons ne produisent-elles pas des vibrations de diverses grandeurs, qui, selon leurs grandeurs, excitent des sensations de diverses couleurs, à peu près de la même manière que les vibrations de l’air, selon leurs diverses grandeurs, excitent des sensations de divers sons ?",
+   "sourceCitation": "Optique, livre III, partie I, question 13, p. 345 (4e édition, 1730 ; Project Gutenberg #33504)",
+   "deepDive": "C’est l’une des questions placées à la fin du livre, où Newton énumère des idées que d’autres pourront mettre à l’épreuve. Dans les lignes suivantes, il suppose que le violet produit les vibrations les plus courtes et le rouge les plus grandes. Il imagine qu’elles se propagent le long des nerfs, de l’œil jusqu’au cerveau, un peu comme un son traverse l’air.\n\nC’est une idée surprenante de la part de quelqu’un qui croyait que la lumière est constituée de petits corps. Dans sa représentation, les rayons eux-mêmes ne sont pas des ondes. Ils provoquent des vibrations lorsqu’ils frappent le fond de l’œil, comme une pierre lorsqu’elle tombe dans l’eau.\n\nUne partie de l’hypothèse s’est révélée heureuse. La lumière violette a bien la longueur d’onde visible la plus courte, et la rouge la plus longue. Le reste ne tient pas. La lumière n’a pas besoin d’air, les nerfs transmettent des signaux électriques, et l’œil distingue les couleurs grâce à trois types de cellules. Nous entendons deux notes ensemble comme un accord, mais nous voyons deux lumières mélangées comme une seule couleur.",
+   "bridgePrompt": "Qu’est-ce que mes différents sens ont en commun ?",
+   "question": "Que suggère Newton à propos de la couleur en la comparant au son ?",
+   "options": [
+    "Que chaque couleur se forme lorsque l’air autour d’une chose se met à vibrer",
+    "Que des vibrations de diverses grandeurs peuvent donner diverses couleurs",
+    "Que chaque couleur peut être entendue par les personnes aux sens assez fins"
+   ]
   }
+ }
 }
