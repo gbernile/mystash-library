@@ -13,7 +13,7 @@ English. Your job is that none is left.
    field must not overlap.
 3. Run `python3 tools/i18n/copyedit.py apply <lang> <book>` and mend `fixes.json` until it prints `OK`. Change nothing else, use no git,
    start no other agents, look nothing up online.
-4. Answer with one line: `OK <book>: N corrections`, then, only if there are any, one line for each mistake you noticed in the English itself.
+4. Answer with one line: `OK <book>: N corrections`, then, unless told otherwise, only if there are any, one line for each mistake you noticed in the English itself.
 
 ## What to correct
 - **Meaning.** A sentence that says more, less or something else; a wrong sense of a word; the wrong person doing the thing; women turned
