@@ -385,3 +385,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | creative-unity | Schöpferische Einheit | Rabindranath Tagore | settled |
 
 | judaism-abrahams | Das Judentum | Israel Abrahams | settled |
+| religion-samurai | Die Religion der Samurai | Kaiten Nukariya | settled |
