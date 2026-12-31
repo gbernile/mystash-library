@@ -412,3 +412,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | common-objects-country | Die gewöhnlichen Dinge auf dem Land | John George Wood | settled |
 
 | evolutionist-at-large | The Evolutionist at Large | Grant Allen | settled |
+
+| diversions-naturalist | Zerstreuungen eines Naturforschers | E. Ray Lankester | settled |
