@@ -370,3 +370,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | unsolved-riddle-social-justice | Das ungelöste Rätsel der sozialen Gerechtigkeit | Stephen Leacock | settled |
 
 | political-obligation | Vorlesungen über die Grundsätze politischer Verpflichtung | Thomas Hill Green | settled |
+
+| origin-political-parties | Untersuchung über Ursprung und Entwicklung der politischen Parteien in den Vereinigten Staaten | Martin Van Buren | settled |
