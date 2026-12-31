@@ -422,3 +422,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | ancient-egypt-rawlinson | Das alte Ägypten | George Rawlinson und Arthur Gilman | settled |
 
 | india-through-ages | Indien im Lauf der Jahrhunderte: Eine allgemeinverständliche und anschauliche Geschichte Hindustans | Flora Annie Webster Steel | settled |
+
+| history-japanese-people | Die Geschichte des japanischen Volkes | Frank Brinkley und Dairoku Kikuchi | settled |
