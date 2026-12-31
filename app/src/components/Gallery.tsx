@@ -9,6 +9,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 
 import type { Book } from '../content/types';
 import { tick } from '../haptics';
+import { useTopLeft } from '../music/MusicButton';
 import { t } from '../i18n';
 import { colors, fonts, sheet, useStage } from '../theme';
 import { Artwork } from './Artwork';
@@ -60,6 +61,10 @@ export function Gallery({
 }) {
   const size = useRoomSize();
   const insets = useSafeAreaInsets();
+  const left = useTopLeft();
+  const { width: wide } = useStage();
+  // The title shrinks to stay whole beside the buttons: longer names, and narrower phones, get smaller letters.
+  const fit = Math.max(22, Math.min(36, Math.floor((wide - left - 24) / (Math.max(heading.length, 1) * 0.5))));
   const still = useReducedMotion();
   const last = Math.max(0, works.length - 1);
   const [at, setAt] = useState(() => Math.min(lastWall.get(id) ?? 0, last));
@@ -157,9 +162,9 @@ export function Gallery({
         pointerEvents="box-none"
         colors={['rgba(8,5,4,0.78)', 'rgba(8,5,4,0.45)', 'rgba(8,5,4,0)']}
         locations={[0, 0.6, 1]}
-        style={[styles.header, { paddingTop: insets.top + 9 }]}
+        style={[styles.header, { paddingTop: insets.top + 9, paddingLeft: left }]}
       >
-        <Title numberOfLines={1} style={styles.heading}>
+        <Title numberOfLines={1} style={[styles.heading, { fontSize: fit, lineHeight: 46 }]}>
           {heading}
         </Title>
         {note ? <Small style={styles.note}>{note}</Small> : null}
@@ -295,7 +300,7 @@ const styles = sheet(() => ({
   room: { flex: 1, overflow: 'hidden', backgroundColor: '#0b0705', userSelect: 'none' },
   // a hair wider than its wall, so neighbours meet without a gap
   wall: { position: 'absolute', left: -0.4, right: -0.4, top: 0, bottom: 0 },
-  header: { position: 'absolute', top: 0, left: 0, right: 0, paddingLeft: 60, paddingRight: 24, paddingBottom: 46 },
+  header: { position: 'absolute', top: 0, left: 0, right: 0, paddingRight: 24, paddingBottom: 46 },
   heading: { fontSize: 36, lineHeight: 46 },
   note: { color: '#E6D6C6', marginTop: 2 },
   // from edge to edge, so a name cut off at the side shows there is more

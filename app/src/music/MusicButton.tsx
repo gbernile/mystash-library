@@ -7,6 +7,11 @@ import { t } from '../i18n';
 import { colors } from '../theme';
 import { setMusic, useMusic } from './state';
 
+/** Room a title beside the top buttons must leave on its left: the back button, and the music button when there is one. */
+export function useTopLeft() {
+  return useLibrary().features.music ? 118 : 60;
+}
+
 /** Beside the back button on every screen: one tap switches the music off, or on again. The museum remembers. */
 export function MusicButton({ top }: { top: number }) {
   const { features } = useLibrary();

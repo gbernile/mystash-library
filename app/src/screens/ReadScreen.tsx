@@ -160,7 +160,7 @@ function PageView({ book, text, at, passage, cards, turn }: { book: Book; text: 
         </View>
       </ScrollView>
       {arrows}
-      <LinearGradient pointerEvents="none" colors={[colors.night, 'rgba(8,5,4,0.85)', 'rgba(8,5,4,0)']} style={[styles.veil, { height: top }]} />
+      <LinearGradient pointerEvents="none" colors={[colors.night, colors.night, 'rgba(8,5,4,0)']} locations={[0, 0.8, 1]} style={[styles.veil, { height: top }]} />
       <TopBar>
         <BackButton dark />
         <View style={styles.tools}>
