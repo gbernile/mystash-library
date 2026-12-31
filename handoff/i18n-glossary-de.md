@@ -392,3 +392,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | development-metaphysics-persia | Die Entwicklung der Metaphysik in Persien | Muhammad Iqbal | settled |
 
 | religions-ancient-china | Die Religionen des alten China | Herbert Allen Giles | settled |
+
+| religion-ancient-egypt | Die Religion des alten Ägypten | William Matthew Flinders Petrie | settled |
