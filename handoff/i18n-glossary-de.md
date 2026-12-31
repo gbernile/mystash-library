@@ -420,3 +420,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | moors-in-spain | Die Mauren in Spanien | Stanley Lane-Poole und Arthur Gilman | settled |
 
 | ancient-egypt-rawlinson | Das alte Ägypten | George Rawlinson und Arthur Gilman | settled |
+
+| india-through-ages | Indien im Lauf der Jahrhunderte: Eine allgemeinverständliche und anschauliche Geschichte Hindustans | Flora Annie Webster Steel | settled |
