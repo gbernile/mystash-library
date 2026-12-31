@@ -22,6 +22,7 @@ npm run dev          # http://localhost:8787/mcp
 
 - `scripts/build.mjs` turns `catalog.json` and `decks/` into a search index and one file per book. Only books in `catalog.json` are included. Both results are rebuilt for each deployment and aren't committed.
 - Search matches words, not meanings. The reader's AI supplies synonyms and judges what fits.
+- A question may be in English or in any language `catalog.json` offers (Italian, Spanish, French). The translations' headlines, explanations and things to try go into small files in `public/words/`, one per first two letters of a word, read only when a question has words English doesn't. When most of its words are like that, the whole question is read in the other language ("tempo" is time, not a musical speed). They are kept out of the plugin itself, which must stay under the free plan's 3 MB. Answers stay in English; the reader's AI translates.
 - `src/links.ts` makes links that open an idea or a room. They follow `app/src/navigation/hash.ts`, and a test in each folder checks it. They appear once `catalog.json` has `webUrl`, the museum's public web address.
 - `public/index.html` is the plugin's own page, with its instructions, privacy notice and terms.
 
