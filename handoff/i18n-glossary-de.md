@@ -386,3 +386,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 
 | judaism-abrahams | Das Judentum | Israel Abrahams | settled |
 | religion-samurai | Die Religion der Samurai | Kaiten Nukariya | settled |
+
+| lectures-ingersoll | Die Werke von Robert G. Ingersoll: Vorträge, Band I | Robert Green Ingersoll | settled |
