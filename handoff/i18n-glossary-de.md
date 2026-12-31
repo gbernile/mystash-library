@@ -390,3 +390,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | lectures-ingersoll | Die Werke von Robert G. Ingersoll: Vorträge, Band I | Robert Green Ingersoll | settled |
 
 | development-metaphysics-persia | Die Entwicklung der Metaphysik in Persien | Muhammad Iqbal | settled |
+
+| religions-ancient-china | Die Religionen des alten China | Herbert Allen Giles | settled |
