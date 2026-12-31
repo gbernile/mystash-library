@@ -29,3 +29,12 @@ sizes; the reader's index and text files, and that every idea has a place in the
 and debates point at ideas that exist. Then every TED page, YouTube video (oEmbed) and source page, two at a time per
 site. A site that answers 429 (Wikimedia does to automated checks) is a warning, not a failure. It also prints how
 often the right quiz answer is the single longest option: about a third is fair.
+
+**Run 4, forms and private storage** (`forms-run.mjs`, about 4 minutes). Needs `MUSEUM_KEY`, the key for `/notes` and
+`/contribute`, so it can delete what it sends; never put the key in the repo or in a workflow. It is not part of the
+nightly run, because it writes to the live storage. It sends a note, a story and a classic idea marked
+"TEST, freeze run", checks each arrives, takes the two contributions back from "What you bring" as a visitor would,
+and deletes all three with the key. Then: Analyze my content with seven very different texts (four ideas each, never a
+refusal), Private collection across a reload, the visitors' book count, Today's Special on three days with a fixed clock,
+and the audio guide with a stand-in voice (each language gets its own voice; a faster speed reaches it).
+Report: `report-forms.md`, plus a screenshot for each failed step.
