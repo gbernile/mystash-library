@@ -414,3 +414,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | evolutionist-at-large | The Evolutionist at Large | Grant Allen | settled |
 
 | diversions-naturalist | Zerstreuungen eines Naturforschers | E. Ray Lankester | settled |
+
+| history-jews-deutsch | Die Geschichte der Juden | Gotthard Deutsch | settled |
