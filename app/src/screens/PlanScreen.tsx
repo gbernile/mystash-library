@@ -26,7 +26,10 @@ const ANNEX_DOOR: typeof DOORS = [[211, 519, 15, 28]];
 const HALL_DOORS: typeof DOORS = [[86, 0, 36, 7], [226, 0, 36, 7]];
 
 /** A size at which the longest word of a name fits its room: some languages have longer ones. */
-const sizeFor = (name: string, size: number, width: number) => Math.min(size, (width - 10) / (0.36 * Math.max(...name.split(/\s+/).map((word) => word.length))));
+const sizeFor = (name: string, size: number, width: number) => {
+  const longest = Math.max(...name.split(/\s+/).map((word) => word.length));
+  return Math.min(size, (width - 10) / ((longest > 8 ? 0.42 : 0.36) * longest));
+};
 
 export function PlanScreen() {
   const nav = useNav();

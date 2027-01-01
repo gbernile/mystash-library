@@ -1,0 +1,384 @@
+{
+ "language": "de",
+ "book": "preliminary-dissertation-mechanisms-heavens",
+ "title": "Einleitende Abhandlung über die Himmelsmechanik",
+ "author": "Mary Somerville",
+ "reviewed": true,
+ "cards": {
+  "preliminary-dissertation-mechanisms-heavens-001": {
+   "headline": "Verstehen verlangt weniger als Entdecken",
+   "insight": "Eine Entdeckung nachzuvollziehen erfordert viel weniger Mathematik, als selbst eine zu machen. Viele Menschen wenden sich von der Astronomie ab, weil sie sich an den Entdeckern messen. Somerville versichert ihnen, dass die Grundzüge des Systems und die Überlegungen hinter seinen überraschendsten Ergebnissen für sie verständlich sind – und nicht schwerer als die ersten Schritte in anderen Fächern.",
+   "takeaway": "Sieh dir ein zehnminütiges Video über ein wissenschaftliches Thema an, vor dem du früher Angst hattest, und erzähle einem Freund eine Sache, die du verstanden hast.",
+   "sourceQuote": "Dennoch liegt ein Geschick in der Analysis, das ausreicht, um die Grundzüge zu verfolgen, die wechselseitige Abhängigkeit der einzelnen Teile des Systems einzusehen und zu begreifen, mit welchen Mitteln einige der außerordentlichsten Schlüsse gewonnen worden sind, im Bereich der Fähigkeiten vieler, die vor dieser Aufgabe zurückschrecken, entmutigt durch Schwierigkeiten, die vielleicht nicht größer sind als jene beim Studium der Grundlagen jedes Wissensgebiets und die sie womöglich überschätzen, weil sie nicht hinreichend zwischen dem Maß mathematischer Kenntnisse unterscheiden, das für Entdeckungen erforderlich ist, und jenem, das zum Verständnis der Leistungen anderer nötig ist.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der mathematischen Vorbereitung (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville sagt dies zu Beginn ihres Essays. Sie hat gerade eingeräumt, dass nur Menschen, die in höherer Mathematik ausgebildet sind, die physikalische Astronomie vollständig verstehen können. Dann wendet sie sich an alle anderen. Mit etwas mathematischem Geschick, so sagt sie, können sie dennoch erkennen, wie die Teile des Systems voneinander abhängen und wie man zu den großen Erkenntnissen gelangt ist.\n\nDer Essay entstand als Einleitung zu ihrem größeren Buch über die Himmelsmechanik, das englischen Lesern die Arbeit des französischen Astronomen Laplace erklärte. Dieses Buch war voller Gleichungen. Die Einleitung kommt fast ganz ohne sie aus und stellt damit Somervilles eigene Behauptung auf die Probe.\n\nSie verspricht nicht, dass das Thema einfach ist. Etwas mathematisches Geschick verlangt sie durchaus, und die volle Schönheit der Ergebnisse erschließt sich laut ihr nur denen, die selbst rechnen können. Es geht ihr um die Angst: Menschen überschätzen oft eine Schwierigkeit, weil sie zwei verschiedene Ziele verwechseln.",
+   "bridgePrompt": "Welches Thema habe ich gemieden, weil ich dachte, ich müsse ein Experte sein?",
+   "question": "Warum schrecken Somerville zufolge viele Leser vor der Astronomie zurück?",
+   "options": [
+    "Die Ergebnisse sind für sie weniger spannend als erhofft",
+    "Sie verwechseln das Verstehen und Entdecken von Ergebnissen",
+    "Sie meinen, die Entdecker hätten ihre Methoden verheimlicht"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-002": {
+   "headline": "Ein Planet lässt sich als Punkt behandeln",
+   "insight": "Ein Planet ist ein riesiger, unebener Körper. Trotzdem können Astronomen oft so rechnen, als läge seine gesamte Masse in einem einzigen Punkt in der Mitte. Das funktioniert, weil Planeten fast rund und sehr weit voneinander entfernt sind. Die Abkürzung lässt Einzelheiten weg, die bei solchen Entfernungen kaum eine Rolle spielen, und erleichtert die Berechnung ihrer Bewegungen erheblich.",
+   "takeaway": "Zeichne den Weg zum Laden nur mit Punkten und Linien auf und geh ihn dann nach dieser Skizze.",
+   "sourceQuote": "Dies trifft jedoch auf ein Sphäroid nicht zu; die Himmelskörper sind aber einander so fern und von so annähernd kugelförmiger Gestalt, dass sie einander anziehen und angezogen werden, als wäre jeder ein dichter Punkt in seinem Schwerpunkt, was die Untersuchung ihrer Bewegungen wesentlich erleichtert.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Gravitation kugelförmiger Körper (1832; Project Gutenberg #67386)",
+   "deepDive": "Newton hatte gezeigt, dass eine vollkommene Kugel Körper außerhalb von ihr so anzieht, als wäre ihre gesamte Materie in ihrem Mittelpunkt vereint. Somerville weist darauf hin, dass dies für ein Sphäroid, eine leicht abgeplattete Kugel, nicht ganz zutrifft. Die Planeten sind etwas abgeplattet, also dürfte die Regel streng genommen nicht gelten. In der Praxis sind sie rund genug und weit genug voneinander entfernt, damit die Regel sehr gut funktioniert.\n\nAll das steht am Anfang des Essays, wo sie die Grundregeln der Gravitation erklärt, bevor sie sich den Planeten und Monden zuwendet. Ohne die Abkürzung müsste man bei jeder Berechnung die Anziehung aller Teile aller Körper zusammenzählen.\n\nDie Abkürzung hat Grenzen, auf die Somerville später zurückkommt. Der Mond ist nahe genug, um die Ausbuchtung am Erdäquator zu spüren, und seine Bahn zeigt diese Wirkung. Ob du einen Planeten als Punkt behandeln kannst, hängt davon ab, wie nahe du ihm bist und wie genau das Ergebnis sein muss.",
+   "bridgePrompt": "Wann reicht mir ein ungefähres Bild von etwas aus?",
+   "question": "Warum können Astronomen Planeten bei der Berechnung ihrer Bewegung als Punkte behandeln?",
+   "options": [
+    "Sie sind fast rund und sehr weit voneinander entfernt",
+    "Sie sind alle fest und überall gleich schwer",
+    "Sie sind zu klein, als dass ihr Gewicht viel ausmachen würde"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-003": {
+   "headline": "Ein seitlicher Stoß kann Drehung auslösen",
+   "insight": "Stößt du eine ruhende Kugel genau durch ihren Schwerpunkt an, gleitet sie geradlinig davon. Trifft der Stoß sie abseits des Schwerpunkts, bewegt sie sich fort und dreht sich zugleich. Derselbe Stoß kann zwei verschiedene Ergebnisse haben. Es kommt ebenso darauf an, wo er ansetzt, wie darauf, wie stark er ist.",
+   "takeaway": "Schiebe ein Buch über einen Tisch, setz dabei erst in der Mitte einer Kante an und dann an einer Ecke, und beobachte, wann es sich dreht.",
+   "sourceQuote": "Erhält eine im Raum ruhende Kugel einen durch ihren Schwerpunkt gehenden Stoß, so bewegen sich alle ihre Teile mit gleicher Geschwindigkeit auf gerader Linie; geht aber der Stoß nicht durch den Schwerpunkt, so versetzen ihre Teilchen mit ihren ungleichen Geschwindigkeiten sie zugleich in eine Drehbewegung, während sie im Raum fortbewegt wird.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Drehung und der geradlinigen Bewegung (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville lädt uns ein, uns eine Kugel vorzustellen, die im leeren Raum ruht. Ein Stoß durch ihren Schwerpunkt bewegt jeden Teil mit gleicher Geschwindigkeit in dieselbe Richtung. Ein Stoß auf einer Seite verleiht einigen Teilen eine höhere Geschwindigkeit als anderen. Dieser Unterschied versetzt die Kugel in Drehung, während sie sich fortbewegt.\n\nSie fügt hinzu, dass die beiden Bewegungen unabhängig voneinander sind. Ein späterer Stoß in entgegengesetzter Richtung durch den Schwerpunkt könnte die Fortbewegung der Kugel bremsen, ohne ihre Drehung zu beeinflussen. Daraus leitet sie eine Vermutung über die Sonne ab. Da die Sonne sich dreht, bewegt sie sich wahrscheinlich auch durch den Raum und nimmt die Planeten dabei mit.\n\nDiese Mechanik wird heute noch gelehrt, gewöhnlich unter dem Begriff Drehmoment. Somervilles Vorstellung eines einzelnen Stoßes, der einen Himmelskörper auf seinen Weg bringt, ist eine andere Sache. Astronomen erklären die Drehung der Sonne und der Planeten heute durch die rotierende Gas- und Staubwolke, aus der sie entstanden sind. Die Sonne bewegt sich tatsächlich durch den Raum, wie sie vermutete.",
+   "bridgePrompt": "Wann kam es ganz darauf an, dass ich an einer etwas anderen Stelle angesetzt habe?",
+   "question": "Was geschieht mit einer ruhenden Kugel, die außerhalb ihres Schwerpunkts angestoßen wird?",
+   "options": [
+    "Sie dreht sich auf der Stelle, ohne sich fortzubewegen",
+    "Sie bewegt sich geradlinig fort, ohne sich zu drehen",
+    "Sie bewegt sich durch den Raum und dreht sich zugleich"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-004": {
+   "headline": "Kleine Körper können starke Störungen erfahren",
+   "insight": "Die kleinsten damals bekannten Planeten stören die anderen kaum, doch ihre eigenen Bahnen werden von Jupiter und Saturn durcheinandergebracht. Die Schwerkraft zieht immer in beide Richtungen, doch die Wirkungen können sehr ungleich sein. Ein leichter Körper lässt sich von einem Riesen mühelos bewegen, während man dem Riesen nicht anmerkt, dass auch an ihm gezogen wurde.",
+   "takeaway": "Lass zuerst einen Kieselstein und dann einen großen Löffel in ein volles Spülbecken fallen und beobachte, wie ein darauf schwimmender Korken reagiert.",
+   "sourceQuote": "Diese kleinen Planeten stören die übrigen nicht merklich, obgleich ihre eigenen Bewegungen durch die Nähe von Jupiter und Saturn sehr unregelmäßig werden.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der kleinen Planeten (1832; Project Gutenberg #67386)",
+   "deepDive": "Mit den kleinen Planeten sind hier Körper wie Ceres, Pallas, Juno und Vesta gemeint, die zwischen Mars und Jupiter ihre Bahnen ziehen. Sie waren in den ersten Jahren des 19. Jahrhunderts entdeckt worden und waren also, als Somerville schrieb, noch ein recht neues Rätsel. Heute nennen wir die meisten von ihnen Asteroiden und Ceres einen Zwergplaneten.\n\nSomerville erwähnt sie, wo sie erklärt, wie die Planeten ihre Bahnen gegenseitig stören. Jeder Planet würde einem einfachen Oval folgen, wenn er mit der Sonne allein wäre. Weil sie sich alle gegenseitig anziehen, ist jede Bahn etwas unregelmäßig. Die Bahnen der kleinsten Körper sind am unregelmäßigsten.\n\n„Keine merkliche Wirkung“ bedeutet, dass die Wirkung zu gering ist, um bemerkt zu werden, und nicht, dass keine Wirkung vorhanden ist. In Newtons Mechanik ist die Anziehung zwischen zwei Körpern auf beiden Seiten gleich stark. Der leichtere reagiert einfach viel stärker darauf. Heute können Astronomen mit wesentlich besseren Instrumenten sogar die schwache Anziehung der größten Asteroiden auf die Planeten feststellen.",
+   "bridgePrompt": "Wer in meinem Umfeld ist stärker von meinem Handeln betroffen, als ich bemerke?",
+   "question": "Wie beeinflussen die kleinen und die riesigen Planeten einander?",
+   "options": [
+    "Die Riesen werden gestört, wenn die kleinen Planeten nahe vorbeiziehen",
+    "Die beiden Arten stören sich gegenseitig in gleichem Maße",
+    "Die Kleinen werden viel stärker gestört als die Riesen"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-005": {
+   "headline": "Auch ganze Umlaufbahnen verändern sich langsam",
+   "insight": "Ein Planet umkreist die Sonne jedes Mal auf fast derselben Bahn, doch die Bahn selbst verändert sich langsam. Ihre Form und Lage im Raum verschieben sich über gewaltige Zeiträume um winzige Beträge. Solche Veränderungen übersieht man leicht, weil jeder Umlauf genauso aussieht wie der vorherige.",
+   "takeaway": "Suche ein altes Foto deiner Straße und stelle dich an dieselbe Stelle, um zu sehen, was sich verändert hat.",
+   "sourceQuote": "Die Ungleichheiten der anderen Art, obgleich gleichfalls durch die störende Kraft der Planeten verursacht, sind von deren jeweiligen Stellungen gänzlich unabhängig; sie hängen allein von der gegenseitigen Lage der Bahnen ab, deren Formen und Lagen im Raum sich innerhalb ungeheurer Zeiträume um sehr geringe Beträge ändern, und werden deshalb säkulare Ungleichheiten genannt.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der säkularen Ungleichheiten (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville unterteilt die Unregelmäßigkeiten der Planeten in zwei Arten. Manche hängen davon ab, wo sich die Planeten gerade befinden, wenn sie aneinander vorbeiziehen. Diese Unregelmäßigkeiten kommen und gehen im Laufe von Monaten, Jahren oder Jahrhunderten. Die anderen hängen nur davon ab, wie die Bahnen zueinander liegen. Sie entwickeln sich so langsam, dass sie einen eigenen Namen tragen: säkulare Ungleichheiten.\n\nDas Wort säkular hat hier nichts mit Religion zu tun. Es stammt von einem lateinischen Wort für ein Zeitalter oder Jahrhundert. Um zu zeigen, wie langsam solche Veränderungen ablaufen, sagt sie, dass die Längsachse der Erdbahn über 109.000 Jahre braucht, um sich einmal ganz im Verhältnis zu den Sternen zu drehen.\n\nWie Laplace glaubte Somerville, dass das Sonnensystem stabil sei und diese langsamen Veränderungen stets innerhalb enger Grenzen hin und her schwanken würden. Spätere Astronomen sind sich dessen weniger sicher. Über Milliarden von Jahren lassen sich die Planetenbewegungen nicht genau vorhersagen, auch wenn in menschlichen Zeitmaßstäben nichts Dramatisches zu erwarten ist.",
+   "bridgePrompt": "Was verändert sich in meinem Leben so langsam, dass ich es nicht merke?",
+   "question": "Wovon hängen die Veränderungen ab, die man säkulare Ungleichheiten nennt?",
+   "options": [
+    "Davon, wo die Planeten beim Vorbeiziehen gerade stehen",
+    "Davon, wie die Umlaufbahnen der Planeten zueinander liegen",
+    "Davon, wie schnell sich jeder Planet um seine eigene Achse dreht"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-006": {
+   "headline": "Veränderliche Bahnen brauchen einen festen Bezugspunkt",
+   "insight": "Wenn alles in Bewegung ist, brauchst du etwas Festes zum Vergleich. Die Planetenbahnen neigen und verschieben sich alle, doch Laplace fand eine Ebene, die zum System als Ganzem gehört und ihre Ausrichtung beibehält. Astronomen können Beobachtungen vergleichen, die Jahrhunderte auseinanderliegen, indem sie alle auf diese Ebene beziehen.",
+   "takeaway": "Markiere die Höhe eines Kindes oder einer Zimmerpflanze an einem Türrahmen und miss in einem Monat vom selben Fußboden aus erneut.",
+   "sourceQuote": "Diese Ebene der größten Trägheit, die keineswegs dem Sonnensystem eigentümlich ist, sondern in jedem System von Körpern besteht, die allein ihrer gegenseitigen Anziehung unterworfen sind, bleibt stets sich selbst parallel und behält eine feste Lage, sodass die Schwankungen des Systems über unbegrenzte Zeiträume bestimmt werden können.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der unveränderlichen Ebene (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville hat beschrieben, wie sich die Planetenbahnen langsam verändern. Das warf ein praktisches Problem auf. Wenn sich die Bahnen und selbst die Ebene der Erdbahn verschieben, wie lassen sich dann Beobachtungen vergleichen, die lange Zeit auseinanderliegen? Die Antwort von Laplace: Er suchte am System als Ganzem nach etwas, das die Anziehungskräfte zwischen seinen Körpern nicht verändern können.\n\nEr zeigte, dass es eine solche Ebene in jeder Gruppe von Körpern gibt, die nur ihrer gegenseitigen Anziehung unterliegen. In unserem Sonnensystem liegt sie laut Somerville ungefähr zwischen den Bahnen von Jupiter und Saturn, den beiden schwersten Planeten. Gegen die Ebene der Erdbahn ist sie, so schreibt sie, nur leicht geneigt.\n\nDie Idee wird weiterhin genutzt und Astronomen nennen sie immer noch die unveränderliche Ebene. Die Worte „unbegrenzte Zeiträume“ beschreiben einen Idealfall, in dem das System niemals von außen gestört wird. Das wirkliche Sonnensystem ist nicht völlig isoliert, doch die Sterne sind so fern, dass die Ebene fast unverändert bleibt.",
+   "bridgePrompt": "Was dient mir als fester Punkt, wenn sich alles andere verändert?",
+   "question": "Warum ist die von Laplace gefundene Ebene für Astronomen so nützlich?",
+   "options": [
+    "Sie behält ihre Lage, während sich die Planetenbahnen verschieben",
+    "Sie verhindert, dass die Planetenbahnen mit der Zeit ihre Neigung ändern",
+    "Sie zeigt genau, auf welcher Bahn die Erde immer laufen wird"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-007": {
+   "headline": "Drei Monde laufen im selben Takt",
+   "insight": "Die drei inneren großen Jupitermonde bewegen sich in einem festen Rhythmus zueinander. Die Theorie zeigt, dass sie dazu keinen perfekten Start brauchten. Hätte der Takt anfangs nur ungefähr gestimmt, hätte ihre gegenseitige Anziehung sie in Einklang gebracht und darin gehalten. Aus vielen kleinen gegenseitigen Anziehungskräften kann Ordnung entstehen.",
+   "takeaway": "Geh mit einem Freund um den Häuserblock, ohne über das Tempo zu sprechen, und achte darauf, wann eure Schritte in denselben Rhythmus finden.",
+   "sourceQuote": "Die Theorie beweist, dass, wenn diese Verhältnisse zu der Zeit, als die Trabanten erstmals in den Raum hinausgeschleudert wurden, nur annähernd bestanden hätten, ihre gegenseitigen Anziehungen sie hergestellt und aufrechterhalten hätten.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Jupitermonde (1832; Project Gutenberg #67386)",
+   "deepDive": "Diese Monde heißen heute Io, Europa und Ganymed. Somerville formuliert das Muster als Regel für ihre mittleren Geschwindigkeiten: Die Bewegung des ersten Mondes plus das Doppelte derjenigen des dritten ergibt das Dreifache derjenigen des zweiten. In runden Zahlen heißt das: Io umkreist Jupiter viermal, während Europa ihn zweimal und Ganymed einmal umkreist.\n\nDie Entdeckung stammt von Laplace, dessen Arbeit Somervilles Buch erklären sollte. Sie hatte auch praktische Bedeutung. Das Muster beeinflusst den Zeitpunkt, zu dem die Monde in Jupiters Schatten geraten. Reisende konnten diese Verfinsterungen als Uhr am Himmel nutzen, um zu ermitteln, wie weit östlich oder westlich sie sich befanden.\n\nAstronomen nennen das Muster immer noch Laplace-Resonanz. Ihre Wendung, die Monde seien „in den Raum hinausgeschleudert“ worden, ist ein Bild ihrer Zeit und beschreibt nicht, wie sie entstanden sind. Heute vermuten Forscher, dass auch die in Jupiter und den Monden erzeugten Gezeiten dazu beitrugen, die drei in Einklang zu bringen – eine Ursache, die hier nicht erwähnt wird.",
+   "bridgePrompt": "Mit welchen Menschen komme ich ganz von selbst in Gleichschritt?",
+   "question": "Was wäre geschehen, wenn der Takt der Monde anfangs nur ungefähr gestimmt hätte?",
+   "options": [
+    "Ihre gegenseitige Anziehung hätte den Rhythmus gefestigt",
+    "Ihre gegenseitige Anziehung hätte den Rhythmus zerstört",
+    "Jupiters Anziehung hätte alle ihre Bahnen gleich gemacht"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-008": {
+   "headline": "Bewegte Beobachter sehen Sterne leicht versetzt",
+   "insight": "Alles am Himmel erscheint leicht versetzt. Die Erde bewegt sich, während das Licht eintrifft. Deshalb scheint das Sternenlicht aus einer Richtung zu kommen, die etwas vor der tatsächlichen liegt. Der Stern hat sich gar nicht bewegt. Was wir sehen, hängt zum Teil von unserer eigenen Bewegung ab.",
+   "takeaway": "Geh rasch durch Regen oder fallendes Laub und achte darauf, wie dir die Tropfen oder Blätter scheinbar von vorn entgegenkommen.",
+   "sourceQuote": "Infolge der Aberration befindet sich keiner der Himmelskörper an dem Ort, an dem er zu stehen scheint.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Aberration (1832; Project Gutenberg #67386)",
+   "deepDive": "Die Erscheinung heißt Aberration. Somerville erklärt sie anhand eines Fernrohrs. Das Licht braucht einen Augenblick, um das Rohr zu durchqueren, und in diesem Augenblick trägt die Erde das Rohr mit sich fort. Der Beobachter muss das Fernrohr deshalb leicht in Bewegungsrichtung neigen, um das Sternenlicht aufzufangen. Die Neigung ist winzig: höchstens etwa zwanzig Bogensekunden. Das ist viel zu wenig, um es mit bloßem Auge wahrzunehmen.\n\nDer englische Astronom James Bradley hatte die Erscheinung etwa ein Jahrhundert zuvor entdeckt, während er nach etwas anderem suchte. Er hatte gehofft, die Entfernung eines Sterns zu messen. Das seltsame jährliche Schwanken, das er feststellte, erwies sich als Folge der Erdbewegung und der Lichtgeschwindigkeit.\n\nWenn Astronomen genaue Positionen benötigen, rechnen sie die Aberration immer noch heraus. Einsteins Relativitätstheorie lieferte später eine vollständigere Erklärung. Das alltägliche Bild stimmt jedoch weiterhin: Wer durch senkrecht fallenden Regen geht, spürt, wie ihm der Regen von vorn entgegenkommt. Wenn Somerville „keiner“ schreibt, meint sie das wörtlich, so winzig die Abweichung auch ist.",
+   "bridgePrompt": "Wann sah etwas nur wegen meines eigenen Blickwinkels verschoben aus?",
+   "question": "Warum erscheinen Sterne leicht versetzt zu ihren tatsächlichen Positionen?",
+   "options": [
+    "Die Sterne bewegen sich etwas, während ihr Licht unterwegs ist",
+    "Das Fernrohr lenkt das Licht auf seinem Weg durchs Rohr ab",
+    "Die Erde bewegt sich, während das Licht der Sterne eintrifft"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-009": {
+   "headline": "Zwei Himmelserscheinungen verrieten die Lichtgeschwindigkeit",
+   "insight": "Zwei ganz verschiedene Erscheinungen am Himmel ergaben dieselbe Geschwindigkeit des Lichts. Die eine war die leichte Verschiebung der Sternpositionen, die andere der Zeitpunkt der Verfinsterungen des innersten großen Jupitermonds. Wenn getrennte Wege zu derselben Antwort führen, verdient diese Antwort weit mehr Vertrauen, als ihr ein Weg allein verschaffen könnte.",
+   "takeaway": "Vergleiche vor dem Backen die im Rezept angegebene Backzeit mit der in einem zweiten Kochbuch und sieh nach, ob beide übereinstimmen.",
+   "sourceQuote": "Die aus der beobachteten Aberration der Fixsterne abgeleitete Lichtgeschwindigkeit stimmt vollkommen mit jener überein, die sich aus den Verfinsterungen des ersten Trabanten ergibt. Dasselbe aus so verschiedenen Quellen gewonnene Ergebnis lässt keinen Zweifel an seiner Wahrheit.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Lichtgeschwindigkeit (1832; Project Gutenberg #67386)",
+   "deepDive": "Wenn Jupiter weit von der Erde entfernt ist, scheinen die Verfinsterungen seines Mondes Io später einzutreten, weil das Licht eine längere Strecke zurücklegen muss. Das hatte der dänische Astronom Ole Rømer im 17. Jahrhundert bemerkt. Später kam die Aberration hinzu, die geringe Verschiebung der Richtung des Sternenlichts durch die Erdbewegung. Jede Erscheinung bietet einen eigenen Weg, die Geschwindigkeit des Lichts zu berechnen.\n\nSomerville freut sich, wenn Ergebnisse so zusammentreffen. Sie schreibt, dass in der physikalischen Astronomie viele derartige Übereinstimmungen auftauchen, oft dort, wo man es am wenigsten erwartet, und Zusammenhänge aufdecken, die sonst vielleicht verborgen blieben. In den folgenden Zeilen deutet sie die Übereinstimmung als Zeichen dafür, dass Licht sich mit einer konstanten Geschwindigkeit fortbewegt.\n\n„Vollkommen“ ist großzügig, denn die Messungen ihrer Zeit waren nach unseren Maßstäben ungenau. In diesem Zusammenhang vermutet sie auch, Licht könne eine Schwingung in einem dünnen Fluid namens Äther sein. Diese Vorstellung gaben die Physiker später auf. Am Wert unabhängiger Belege ändert das nichts.",
+   "bridgePrompt": "Wo könnte ich nach einer zweiten, unabhängigen Quelle suchen, bevor ich etwas glaube?",
+   "question": "Was überzeugte Somerville davon, dass die ermittelte Lichtgeschwindigkeit stimmte?",
+   "options": [
+    "Eine sehr genaue Messung war oft wiederholt worden",
+    "Zwei voneinander unabhängige Beobachtungen ergaben denselben Wert",
+    "Das Ergebnis entsprach den langjährigen Erwartungen der Astronomen"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-010": {
+   "headline": "Der Mond verrät, wie die Erde innen aussieht",
+   "insight": "Wir können etwas über das Innere der Erde lernen, indem wir den Mond beobachten. Bei einer Mondfinsternis fällt der runde Erdschatten auf ihn. Kleine Unregelmäßigkeiten in seiner Bahn verraten die Ausbuchtung der Erde und die Verteilung der Materie in ihrem Inneren. Was wir nicht öffnen können, können wir dennoch an seiner Wirkung auf anderes erkennen.",
+   "takeaway": "Klopfe zu Hause an einer Wand entlang und höre, wo es nicht mehr hohl, sondern dumpf klingt, weil sich dort ein Balken verbirgt.",
+   "sourceQuote": "So zeigen die Mondfinsternisse, dass die Erde rund ist, und die Ungleichheiten der Mondbewegung bestimmen nicht nur die Gestalt, sondern auch den inneren Aufbau unseres Planeten; Ergebnisse der Analysis, die man nicht hätte voraussehen können.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Gestalt und Dichte der Erde (1832; Project Gutenberg #67386)",
+   "deepDive": "Der Mond folgt keiner völlig gleichmäßigen Bahn. Ein Teil der Unregelmäßigkeit liegt an der Erdgestalt: Am Äquator wölbt sie sich leicht nach außen und zieht ungleichmäßig an. Aus dem Ausmaß dieser Wirkung konnten Astronomen berechnen, wie stark die Erde abgeplattet ist. Das Ergebnis passte nicht zu einem Planeten, der durch und durch aus demselben Material besteht. Also musste das Innere dichter sein als das Äußere.\n\nSomerville nennt diese Erkenntnisse etwas, das man „nicht hätte voraussehen können“. Niemand hatte zum Himmel geschaut, um die Tiefen der Erde zu erforschen. Wie Somerville hinzufügt, zeigen Jupiters Monde auf dieselbe Weise, dass auch Jupiter nicht durch und durch gleich ist.\n\nDie Schlussfolgerung hat sich gut bewährt. Die Erde hat einen dichten Kern, und die Dichte der Materie nimmt zum Mittelpunkt hin zu. Allerdings liefert der Mond nur einen groben Hinweis und kann keine Karte der Erdschichten zeichnen. Das meiste, was wir heute über sie wissen, stammt aus der Art, wie Erdbebenwellen den Planeten durchqueren.",
+   "bridgePrompt": "Was kann ich über etwas Verborgenes lernen, wenn ich seine Wirkungen beobachte?",
+   "question": "Was halfen die Unregelmäßigkeiten der Mondbewegung aufzudecken?",
+   "options": [
+    "Die Gestalt und den inneren Aufbau des Mondes",
+    "Die Gestalt und den inneren Aufbau der Erde",
+    "Die Entfernung des Mondes bei seiner Entstehung"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-011": {
+   "headline": "Der Mond half einst Schiffen bei der Ortsbestimmung",
+   "insight": "Der Mond konnte Seeleuten sagen, wo sie sich befanden. Seine Bewegungen waren so gut berechnet, dass die Zeitpunkte seiner Erscheinungen für Greenwich im Voraus in Tabellen gedruckt wurden. Ein Seemann konnte eine davon beobachten und sich die Ortszeit notieren. Der Vergleich der beiden Zeiten ergab den Längengrad des Schiffes bis auf wenige Meilen genau.",
+   "takeaway": "Ruf jemanden in einer anderen Zeitzone an, frag, wo die Sonne dort gerade am Himmel steht, und vergleiche das damit, wo sie bei dir steht.",
+   "sourceQuote": "Die Mondtheorie ist zu solcher Vollkommenheit gebracht worden, dass die Zeitpunkte dieser unter einem beliebigen Meridian beobachteten Erscheinungen, verglichen mit den im Nautical Almanack für Greenwich berechneten, die geografische Länge des Beobachters bis auf wenige Meilen genau ergeben.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Mondtheorie und der geografischen Länge (1832; Project Gutenberg #67386)",
+   "deepDive": "Die geografische Breite auf dem Meer zu ermitteln ist recht einfach: Die Höhe der Mittagssonne oder des Polarsterns verrät sie. Die geografische Länge ist schwieriger. Die Erde dreht sich einmal am Tag, ein Unterschied in der Länge entspricht also einem Zeitunterschied. Ein Navigator muss zur selben Zeit die Ortszeit und die Zeit an einem festgelegten anderen Ort kennen.\n\nDer Mond diente als Uhr. Er zieht rasch an den Sternen vorbei und schiebt sich manchmal vor einen von ihnen. Der in Großbritannien erschienene Nautical Almanac listete die Zeitpunkte solcher Ereignisse nach Greenwich-Zeit auf. Laut Somerville ist die Genauigkeit dieses Buches für eine Seefahrernation von größter Bedeutung. Sie hofft, dass bald eine bessere Ausgabe erscheint.\n\nDie Methode erforderte einen klaren Himmel, sorgfältige Messungen und viel Rechnerei. Zuverlässige Schiffsuhren boten bereits einen leichteren Weg; später kamen Funk und Satelliten hinzu. Die Satellitennavigation beruht noch immer auf derselben Grundidee: dem Vergleich genauer Zeiten.",
+   "bridgePrompt": "Wie orientiere ich mich, wenn ich das Gefühl habe, mich verirrt zu haben?",
+   "question": "Wie half der Mond einem Navigator, den Längengrad zu bestimmen?",
+   "options": [
+    "Über seine Erscheinungen ließen sich Ortszeit und Greenwich-Zeit vergleichen",
+    "Seine Höhe um Mitternacht gab die Entfernung zu Greenwich an",
+    "Seine Phase zeigte, wie viele Tage das Schiff unterwegs war"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-012": {
+   "headline": "Der Meeresspiegel bestimmt eine gedachte Oberfläche",
+   "insight": "Die Gestalt der Erde wird anhand einer Oberfläche vermessen, die niemand sehen kann. Stell dir vor, das Meer setze sich unter den Kontinenten fort, überall eben und im rechten Winkel zu einem herabhängenden Lot. Berge sind winzig im Vergleich zum ganzen Planeten. Daher beschreibt diese glatte Fläche die Erde besser als all ihre Unebenheiten.",
+   "takeaway": "Hänge einen Schlüssel an einer Schnur neben einen Bilderrahmen und prüfe damit, ob der Rahmen gerade hängt.",
+   "sourceQuote": "Die Läufe der großen Flüsse, die im Allgemeinen über beträchtliche Strecken schiffbar sind, beweisen, dass sich die Krümmung des Landes nur wenig von der des Ozeans unterscheidet; und da die Höhen der Berge und Kontinente im Vergleich zur Größe der Erde jedenfalls ganz unbeträchtlich sind, wird ihre Gestalt als durch eine Oberfläche bestimmt aufgefasst, die an jedem Punkt senkrecht zur Richtung der Schwerkraft oder des Lots steht und die gleiche ist, die das Meer hätte, wenn es unter den Kontinenten rund um die ganze Erde fortgesetzt würde.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Erdgestalt (1832; Project Gutenberg #67386)",
+   "deepDive": "Bevor man die Erdgestalt vermessen kann, muss man sich darauf einigen, was als Erdoberfläche gelten soll. Somerville beginnt mit Flüssen. Auf großen Flüssen kann man weite Strecken fahren, also muss sich das Land an ihnen entlang fast genauso krümmen wie der Ozean. Berge ragen höher auf, doch im Vergleich zur Größe des Planeten fallen sie kaum ins Gewicht.\n\nSie nimmt daher den Meeresspiegel und setzt ihn in Gedanken unter dem Land fort. An jedem Punkt steht diese Oberfläche im rechten Winkel zu einem Lot, einem Gewicht an einer Schnur, das die Richtung der Schwerkraft anzeigt. In den folgenden Zeilen erklärt sie, wie diese Gestalt tatsächlich vermessen wurde.\n\nHeutige Landvermesser nutzen fast dieselbe Idee und nennen diese Oberfläche Geoid. Wenn auf einer Karte steht, ein Berg sei so und so hoch über dem Meeresspiegel, braucht man auch fernab vom Meer einen Meeresspiegel. Wie sich zeigt, ist das Geoid etwas uneben, weil die Schwerkraft nicht überall gleich ist. Es ist also weniger glatt, als Somervilles Beschreibung vermuten lässt.",
+   "bridgePrompt": "Woran messe ich mich, und taugt das überhaupt als Nulllinie?",
+   "question": "Welche Oberfläche verwendet Somerville zur Beschreibung der Erdgestalt?",
+   "options": [
+    "Das Land, wie es ist, mit seinen Bergen und Tälern",
+    "Den Meeresboden, in Gedanken unter dem Land fortgesetzt",
+    "Den Meeresspiegel, als verliefe er unter dem Land"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-013": {
+   "headline": "Ein Grad geografischer Breite ist unterschiedlich lang",
+   "insight": "Wäre die Erde eine vollkommene Kugel, würde ein Grad geografischer Breite überall dieselbe Strecke am Boden umfassen. So ist es aber nicht. Ein Grad ist dort am längsten, wo sich die Oberfläche am wenigsten krümmt. Durch die Vermessung von Graden in verschiedenen Ländern konnten Menschen also die tatsächliche Gestalt und Größe des ganzen Planeten bestimmen, ohne ihn je zu verlassen.",
+   "takeaway": "Drücke einen Papierstreifen erst an die Seite und dann an die Spitze eines Eis und spüre, wo das Ei weniger gekrümmt ist.",
+   "sourceQuote": "Wären die Längen und Krümmungen verschiedener Meridiane bekannt, so ließe sich die Gestalt der Erde bestimmen; doch genügt die Länge eines Grades, um die Erdgestalt zu ermitteln, wenn sie auf verschiedenen Meridianen und in einer Vielzahl von Breiten gemessen wird; denn wäre die Erde eine Kugel, so wären alle Grade gleich lang, wenn aber nicht, so sind die Grade dort am längsten, wo die Krümmung am geringsten ist; ein Vergleich der Länge der Grade an verschiedenen Teilen der Erdoberfläche wird daher ihre Größe und Gestalt bestimmen.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Meridianbogenmessungen (1832; Project Gutenberg #67386)",
+   "deepDive": "Ein Meridian ist eine Linie, die von Pol zu Pol verläuft. Ein Grad ist ein kleiner Schritt entlang dieser Linie. Man ermittelt ihn, indem man beim Reisen beobachtet, wie weit die Sterne am Himmel scheinbar auf- oder absteigen. Somerville erklärt, dass die Länge dieses Schrittes am Boden von der Krümmung abhängt. Wo der Boden flacher ist, musst du weitergehen, bevor sich der Himmel um einen Grad verschoben hat.\n\nIm 18. Jahrhundert reisten französische Expeditionen nach Lappland im hohen Norden und in die Anden nahe dem Äquator, um solche Schritte zu vermessen. Der nördliche Grad erwies sich als länger. Die Erde ist an den Polen also etwas abgeplattet, wie man es nach Newtons Theorie erwartet hatte.\n\nHeute erledigen Satelliten diese Arbeit wesentlich genauer und zeigen auch kleine Unregelmäßigkeiten. Der Gedankengang stimmt noch immer. Was wie eine lästige Abweichung zwischen zwei sorgfältigen Messungen aussah, war genau das, was die Antwort verriet.",
+   "bridgePrompt": "Wann hat mich eine Abweichung mehr gelehrt als eine genaue Übereinstimmung?",
+   "question": "Was würde es bedeuten, wenn ein Breitengrad nicht an jedem Ort gleich lang wäre?",
+   "options": [
+    "Die Erde ist eine vollkommene Kugel mit rauer Oberfläche",
+    "Die Erde ist an manchen Stellen stärker gekrümmt als an anderen",
+    "Die Erde dreht sich an manchen Stellen schneller als an anderen"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-014": {
+   "headline": "Der Venustransit half das Sonnensystem zu vermessen",
+   "insight": "Manchmal wandert Venus vor der Sonnenscheibe entlang, und von manchen Orten der Erde aus dauert der Durchgang länger als von anderen. Dieser kleine Zeitunterschied lässt sich in eine Entfernung umrechnen. Astronomen verglichen Uhren an weit auseinanderliegenden Beobachtungsorten und ermittelten so, wie weit die Sonne entfernt ist – etwas, das niemand direkt messen konnte.",
+   "takeaway": "Halte einen Daumen am ausgestreckten Arm hoch, schließe erst das eine Auge und dann das andere und beobachte, wie der Daumen vor der Wand hin und her springt.",
+   "sourceQuote": "Dieser Zeitunterschied, der gänzlich eine Wirkung der Parallaxe ist, bietet das Mittel, sie aus den bekannten Bewegungen der Erde und der Venus nach derselben Methode wie bei den Sonnenfinsternissen zu berechnen.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Sonnenparallaxe und des Venustransits (1832; Project Gutenberg #67386)",
+   "deepDive": "Beobachter an verschiedenen Orten sehen Venus auf leicht unterschiedlichen Linien über die Sonnenscheibe wandern. Deshalb dauert der Durchgang für die einen länger als für die anderen. Die Größenverhältnisse der Planetenbahnen waren bereits bekannt. Was fehlte, war eine tatsächliche Entfernung, und der Zeitunterschied lieferte sie.\n\nSomerville nennt das Beispiel von 1769. Beobachter verfolgten den Transit von Lappland und von Tahiti aus. Die Beobachtung auf Tahiti war das Ziel von Kapitän Cooks erster Reise. Auf Tahiti dauerte der Transit etwa sechs Stunden, und zwischen den beiden Beobachtungsorten lagen nur acht Minuten Unterschied. Aus diesen acht Minuten ergab sich der Maßstab des Sonnensystems.\n\nDie Ergebnisse waren weniger eindeutig als die Theorie. Den Beobachtern fiel es schwer, den genauen Augenblick zu bestimmen, in dem Venus den Sonnenrand berührte. Heute liefert Radar die Entfernung viel genauer. Venustransite sind selten; das letzte Paar fand 2004 und 2012 statt. Der direkte Blick in die Sonne schädigt die Augen, weshalb niemand es ohne geeigneten Schutz versuchen sollte.",
+   "bridgePrompt": "Was könnte ich herausfinden, wenn ich Beobachtungen mit jemandem vergleiche, der weit entfernt ist?",
+   "question": "Was verglichen Astronomen, um die Entfernung der Sonne zu ermitteln?",
+   "options": [
+    "Wie lange der Durchgang an verschiedenen Orten dauerte",
+    "Wie groß Venus von zwei verschiedenen Orten aus erschien",
+    "Wie hell die Sonne vor und nach dem Durchgang erschien"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-015": {
+   "headline": "Sternenlicht ist Nachricht aus der Vergangenheit",
+   "insight": "Licht ist schnell, doch die Sterne sind so weit entfernt, dass ihr Licht Jahre braucht, bis es bei uns ankommt. Ein naher Stern könnte aufleuchten oder erlöschen, und wir würden erst nach mehr als drei Jahren davon erfahren. Wenn wir zum Nachthimmel blicken, sehen wir die Dinge so, wie sie waren, als das Licht sich auf den Weg machte.",
+   "takeaway": "Geh in einer klaren Nacht nach draußen, wähle einen hellen Stern und stell dir vor, was du getan hast, als sein Licht aufbrach.",
+   "sourceQuote": "Das Licht, das mit einer Geschwindigkeit von 200000 Meilen in der Sekunde dahineilt, würde drei Jahre und sieben Tage brauchen, um diesen Raum zu durchmessen; einer der nächsten Sterne könnte demnach mehr als drei Jahre zuvor entzündet worden oder erloschen sein, ehe wir von einem so gewaltigen Ereignis erfahren könnten.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Entfernungen der Fixsterne (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville versucht, eine enorme Entfernung verständlich zu machen. Meilen helfen dabei nicht, denn die Zahlen werden so groß, dass sie uns nichts mehr sagen. Also setzt sie Entfernung in Zeit um. Selbst Licht würde mehr als drei Jahre benötigen, um einen Stern zu erreichen, selbst wenn er nur so nah wäre, wie es ihr gerade noch plausibel erscheint.\n\nSomerville tappte dabei zum Teil im Dunkeln. 1832 hatte noch niemand die Entfernung eines Sterns mit Sicherheit gemessen, und sie sagt dies unmittelbar vor dieser Stelle. Die ersten anerkannten Messungen folgten erst einige Jahre später. Das Licht ferner Sterne in der Milchstraße, sagt sie weiter, müsse Tausende von Jahren benötigen, um anzukommen.\n\nIhr Wert für die Lichtgeschwindigkeit ist etwas zu hoch. Der heutige Wert liegt bei etwa 186.000 Meilen pro Sekunde. Auch der nächste Stern außer der Sonne ist mit etwas mehr als vier Lichtjahren ein wenig weiter entfernt als in ihrem Beispiel. Ihre Schlussfolgerung gilt weiterhin. Mit großen Teleskopen sehen Astronomen heute Licht, das seine Quelle vor Milliarden von Jahren verlassen hat.",
+   "bridgePrompt": "Welche alte Nachricht behandle ich immer noch, als wäre sie aktuell?",
+   "question": "Was folgt aus der Zeit, die das Sternenlicht braucht, um uns zu erreichen?",
+   "options": [
+    "Wir sehen jeden Stern genau so, wie er jetzt gerade ist",
+    "Wir sehen nahe Sterne später als die weiter entfernten",
+    "Wir sehen jeden Stern, wie er vor einiger Zeit war"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-016": {
+   "headline": "Saturns Ringe können wie Linien aussehen",
+   "insight": "Saturns Ringe scheinen von Jahr zu Jahr ihre Form zu verändern: mal ein breites Oval, mal eine dünne Linie. Die Ringe selbst bleiben gleich. Sie sind geneigt und wir sehen sie aus einem wechselnden Blickwinkel. Dass etwas anders aussieht, kann allein daran liegen, wo wir stehen.",
+   "takeaway": "Halte einen Essteller auf Augenhöhe und neige ihn langsam, bis die runde Form zu einer Linie zusammenschrumpft.",
+   "sourceQuote": "Ihre Ebene ist gegen die Ekliptik um einen Winkel von 31° geneigt; infolge dieser schrägen Lage erscheinen sie uns stets elliptisch, doch mit einer so veränderlichen Exzentrizität, dass sie zuweilen einer quer über den Planeten gezogenen geraden Linie gleichen.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Saturnringe (1832; Project Gutenberg #67386)",
+   "deepDive": "Die Ringe liegen in einer flachen Ebene, die gegenüber der Bahn der Erde um die Sonne geneigt ist. Daher sehen wir sie nie als volle Kreise. Wir sehen Ovale, und das Oval öffnet und schließt sich, während Saturn seine Bahn zieht. Wenn wir genau von der Seite auf die Ringe blicken, sehen sie aus wie eine quer über den Planeten gezogene gerade Linie.\n\nSomerville konnte ein aktuelles Beispiel anführen. Sie merkt an, dass im September 1832, dem Erscheinungsjahr ihres Essays, die Ringebene durch die Erde verlaufen werde und dann nur sehr gute Instrumente die Ringe überhaupt noch zeigen könnten. Dieses Verschwinden verblüffte frühe Beobachter. Galilei sah, wie die seltsamen Gebilde neben Saturn scheinbar verschwanden.\n\nHeute wissen wir, dass die Ringe im Vergleich zu ihrer Breite äußerst dünn sind. Deshalb verschwinden sie von der Seite gesehen fast. Das geschieht ungefähr alle fünfzehn Jahre, also rund zweimal, während Saturn einmal auf seiner langen Bahn die Sonne umrundet. Ihre Erklärung stimmt weiterhin, auch wenn man den Neigungswinkel heute mit etwa 28° statt mit ihren 31° angibt.",
+   "bridgePrompt": "Wann dachte ich, etwas habe sich verändert, obwohl sich nur mein Blick darauf geändert hatte?",
+   "question": "Warum sehen Saturns Ringe manchmal wie eine gerade Linie aus?",
+   "options": [
+    "Sie schrumpfen, wenn Saturn am weitesten von der Sonne entfernt ist",
+    "Sie sind geneigt und wir sehen sie dann genau von der Seite",
+    "Sie falten sich zusammen und breiten sich später wieder aus"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-017": {
+   "headline": "Ein fester Ring hätte keinen Halt",
+   "insight": "Ein glatter, gleichmäßiger Ring um Saturn klingt perfekt, könnte aber nicht lange bestehen. Nach der Überlegung, die Somerville wiedergibt, würde der kleinste Stoß einen solchen Ring aus dem Gleichgewicht bringen. Er würde immer weiter abdriften, bis er auf den Planeten fiele. Eine Form kann richtig aussehen und dennoch keinen Bestand haben.",
+   "takeaway": "Balanciere einen Bleistift auf seiner Spitze, lege ihn dann auf die Seite und gib ihm beide Male einen winzigen Stoß.",
+   "sourceQuote": "Es ist ein merkwürdiges Ergebnis der Theorie, dass die Ringe die Stabilität ihrer Drehung nicht bewahren könnten, wenn sie überall von gleichmäßiger Dicke wären; denn die geringste Störung würde das Gleichgewicht zerstören, das immer mehr gestört würde, bis sie schließlich auf die Oberfläche des Planeten stürzten.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Stabilität der Saturnringe (1832; Project Gutenberg #67386)",
+   "deepDive": "Laplace hatte untersucht, was mit einem festen, rundum gleich dicken Ring geschehen würde. Solange er genau um Saturn zentriert war, war alles in Ordnung. Wurde er aber gestört, dann würde die Seite, die dem Planeten näher kam, stärker angezogen, und die Abweichung würde immer größer. Somerville nennt dies ein merkwürdiges Ergebnis, womit sie ein bemerkenswertes meint.\n\nSie zieht daraus einen Schluss, der sich als falsch erwies. Sie schreibt, dass die Ringe unregelmäßige feste Körper sein müssten, an manchen Stellen breiter als an anderen, um das Gleichgewicht zu halten. Das war für ihre Zeit eine sinnvolle Vermutung, als ein fester Ring noch die naheliegende Erklärung für das war, was das Fernrohr zeigte.\n\nEinige Jahrzehnte später zeigte der Physiker James Clerk Maxwell, dass feste Ringe nicht funktionieren würden und diese vielmehr aus sehr vielen einzelnen Teilen bestehen müssten. Raumsonden haben das inzwischen bestätigt. Die Ringe bestehen hauptsächlich aus Eisbrocken und Eiskörnern, die jeweils ihre eigene Bahn ziehen. Die erste Hälfte von Somervilles Überlegung war ein Schritt auf dem Weg zu dieser Erkenntnis.",
+   "bridgePrompt": "Welcher meiner Pläne sieht gut aus, würde aber schon am ersten kleinen Problem scheitern?",
+   "question": "Was würde mit einem vollkommen gleichmäßigen Ring geschehen, wenn er gestört würde?",
+   "options": [
+    "Er würde immer weiter abdriften, bis er auf Saturn fiele",
+    "Er würde etwas schwanken und sich dann wieder einpendeln",
+    "Er würde in einen Schwarm kleiner Monde auseinanderbrechen"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-018": {
+   "headline": "Der Mond bringt seinen Nullmeridian mit",
+   "insight": "Um eine Karte zu zeichnen, brauchst du eine vereinbarte Ausgangslinie. Der Mond liefert sie selbst, denn eine Seite ist uns stets zugewandt, und die Linie durch die Mitte dieser Seite bleibt an Ort und Stelle. Beobachter können von ihr aus jeden Punkt vermessen und so Orte auf dem Mond fast ebenso genau beschreiben wie Orte auf der Erde.",
+   "takeaway": "Erkläre einem Besucher ausgehend von einem allen bekannten Orientierungspunkt, wie er deinen Lieblingsort in der Stadt findet.",
+   "sourceQuote": "In der Kurve, die durch die Pole und jenen Durchmesser des Mondes verläuft, der stets zur Erde weist, hat die Natur einen beständigen Meridian geliefert, auf den die verschiedenen Flecken seiner Oberfläche bezogen und deren Positionen mit ebenso großer Genauigkeit bestimmt worden sind wie jene vieler der bemerkenswertesten Orte auf der Oberfläche unserer Erdkugel.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Mondkartierung (1832; Project Gutenberg #67386)",
+   "deepDive": "Auf der Erde ist die Ausgangslinie für die geografische Länge frei gewählt. Somervilles britische Leser verwendeten Greenwich, andere Länder hatten eigene Linien. Beim Mond ist es anders. Er dreht sich in derselben Zeit einmal um sich selbst, in der er einmal die Erde umkreist, sodass er uns immer dasselbe Gesicht zeigt. Das ergibt eine natürliche Mittellinie von Pol zu Pol.\n\nSomerville hat sich gerade ausgemalt, was ein Reisender auf dem Mond sehen würde: Die Erde wäre ein prächtiger Anblick, der groß am Himmel stünde. Dann wendet sie sich der praktischen Seite zu. Die dunklen Flecken auf dem Mond waren so sorgfältig vermessen worden, dass man ihre Lage ebenso gut kannte wie die Lage vieler berühmter Orte auf unserer eigenen Erdkugel.\n\nVon der Erde aus gesehen schwankt der Mond tatsächlich etwas, sodass die Linie für das Auge nicht vollkommen stillsteht. Kartografen müssen das berücksichtigen. Die geografische Länge auf dem Mond wird noch immer von der Mitte seiner uns zugewandten Seite aus gemessen, heute mithilfe von Raumsonden.",
+   "bridgePrompt": "Welche Orientierungspunkte nutze ich, um zu erklären, wo ich im Leben stehe?",
+   "question": "Warum hat der Mond eine natürliche Ausgangslinie für seine Karten?",
+   "options": [
+    "Seine Pole sind von der Erde aus immer gut sichtbar",
+    "Seine Flecken sind entlang einer geraden Linie angeordnet",
+    "Immer dieselbe Seite ist der Erde zugewandt"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-019": {
+   "headline": "Ein Tag könnte zehn Stunden haben",
+   "insight": "Ein Tag ist nicht von Natur aus in Stunden unterteilt; Menschen entscheiden, wie sie ihn einteilen. In England zählte man vierundzwanzig Stunden, französische Astronomen hingegen zehn Stunden zu je hundert Minuten, weil sich mit Zehnern leichter rechnen lässt. Der Tag bleibt gleich lang, egal wie man ihn einteilt. Die Zahlen auf der Uhr beruhen auf einer Vereinbarung.",
+   "takeaway": "Plane einen freien Nachmittag ohne feste Uhrzeiten, nur nach Mahlzeiten, Tageslicht und deinem Befinden, und schau, wie es läuft.",
+   "sourceQuote": "In England wird er in vierundzwanzig Stunden geteilt, die zwölf und zwölf gezählt werden; in Frankreich aber teilen die Astronomen, der Dezimaleinteilung folgend, den Tag in zehn Stunden, die Stunde in hundert Minuten und die Minute in hundert Sekunden, weil dies die Berechnung erleichtert und mit ihrem System der Maße und Gewichte übereinstimmt.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Tageseinteilung (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville hat erklärt, wie der Tag gemessen wird. Die Astronomen ihrer Zeit ließen ihn mittags beginnen, sagt sie, alle anderen um Mitternacht. Dann kommt sie darauf zu sprechen, wie man den Tag unterteilt. Die Franzosen hatten etwa zur Zeit ihrer Revolution das Metermaß und andere Dezimalmaße eingeführt. Die Dezimalzeit gehörte zum selben Vorhaben.\n\nEine Dezimalstunde war erheblich länger als eine gewöhnliche Stunde, nämlich fast zweieinhalb unserer Stunden. Mit Zehnern und Hundertern ließ sich leicht rechnen, denn man musste nicht immer sechzig Minuten zu einer Stunde zusammenfassen. Sie fügt gleich hinzu, dass das System im Alltag nicht verwendet wurde und dass kein anderes Land es übernommen hatte.\n\nDas Metermaß verbreitete sich in der ganzen Welt, der Zehnstundentag hingegen nicht. Die Menschen waren sehr an ihre Uhren gewöhnt und die alte Einteilung funktionierte gut genug. Die Idee, dezimal zu rechnen, lebt in der Wissenschaft weiter, wo Astronomen eine Tageszeit oft als Dezimalbruch angeben.",
+   "bridgePrompt": "Welche meiner täglichen Gewohnheiten beruhen nur auf einer Vereinbarung, die sich ändern ließe?",
+   "question": "Warum teilten französische Astronomen den Tag in zehn Stunden?",
+   "options": [
+    "Dadurch wurde jeder Arbeitstag ein wenig kürzer",
+    "Dadurch ließen sich ihre Berechnungen leichter ausführen",
+    "Dadurch folgte man dem Lauf der Sonne am Himmel"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-020": {
+   "headline": "Schalttage fangen den Rest im Jahr auf",
+   "insight": "Ein Jahr besteht nicht aus einer ganzen Zahl von Tagen. Es bleibt etwa ein Viertel eines Tages übrig, also bringt ein zusätzlicher Tag alle vier Jahre den Kalender fast wieder in Ordnung. Da der Rest etwas kleiner als ein Viertel eines Tages ist, bleibt ein kleiner Fehler bestehen. Auch er muss im Laufe der Jahrhunderte korrigiert werden.",
+   "takeaway": "Suche deinen Geburtstag im Kalender für das nächste Jahr und sieh, um wie viele Wochentage er weitergerückt ist.",
+   "sourceQuote": "Da der Bruchteil nahezu ein Viertel eines Tages beträgt, entsprechen vier Jahre beinahe vier Umläufen der Sonne, sodass die Hinzufügung eines überzähligen Tages in jedem vierten Jahr den Unterschied nahezu ausgleicht; doch wird im Laufe der Zeit eine weitere Korrektur nötig, weil der Bruchteil kleiner als ein Viertel eines Tages ist.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung des Kalenders (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville erklärt, dass jedes Jahr am selben Punkt der Erdbahn beginnen würde und es nichts zu korrigieren gäbe, wenn der Erdumlauf genau 365 Tage dauerte. Doch Tag und Jahr beruhen auf zwei verschiedenen Bewegungen, und die eine Dauer geht in der anderen nicht glatt auf. Jeder Kalender, der aus ganzen Tagen besteht, muss daher früher oder später abweichen.\n\nDer Schalttag alle vier Jahre geht auf Julius Caesar zurück. Bis zum 16. Jahrhundert war der kleine Fehler auf etwa zehn Tage angewachsen, und zur Korrektur wurde der gregorianische Kalender eingeführt. Er lässt den Schalttag in den meisten Jahren aus, deren Zahl auf zwei Nullen endet, behält ihn aber bei, wenn die Jahreszahl durch 400 teilbar ist. Deshalb war 2000 ein Schaltjahr und 1900 nicht.\n\nSelbst diese Regel stimmt nur annähernd, und ein winziger Unterschied bleibt übrig. Es wird Tausende von Jahren dauern, bis er sich zu einem Tag summiert. Was Somerville sagt, gilt für jede Fassung: Der Kalender ist ein praktischer Kompromiss mit dem Himmel.",
+   "bridgePrompt": "Welche kleinen, wiederholten Fehler summieren sich in meinem Leben, wenn ich sie nie korrigiere?",
+   "question": "Warum gleicht ein zusätzlicher Tag alle vier Jahre den Unterschied nicht vollkommen aus?",
+   "options": [
+    "Der Rest ist ein wenig kleiner als ein Viertel eines Tages",
+    "Der Rest des Jahres ändert sich zufällig",
+    "Der Rest ist ein wenig größer als ein Viertel eines Tages"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-021": {
+   "headline": "Die Jahreszeiten sind unterschiedlich lang",
+   "insight": "Die vier Jahreszeiten dauern nicht gleich lang. Die Erdbahn ist ein leicht gestreckter Kreis, und der Planet bewegt sich auf manchen Teilen schneller als auf anderen. Deshalb vergehen manche Jahreszeiten schneller. Auch ihr Längenverhältnis verändert sich, allerdings so langsam, dass es niemand in einem Menschenleben bemerken könnte.",
+   "takeaway": "Zähle im Kalender die Tage vom ersten Frühlingstag bis zum ersten Sommertag und dann die Tage im Herbst.",
+   "sourceQuote": "Wäre die Erdbahn kreisförmig, so wären die Jahreszeiten gleich lang; ihre Unterschiede ergeben sich aus der Exzentrizität der Erdbahn, so gering diese auch ist; doch erfolgen die Veränderungen so allmählich, dass sie in der kurzen Spanne eines Menschenlebens nicht wahrnehmbar sind.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Dauer der Jahreszeiten (1832; Project Gutenberg #67386)",
+   "deepDive": "Astronomen grenzen die Jahreszeiten anhand der Tagundnachtgleichen und Sonnenwenden voneinander ab, den Wendepunkten auf der Jahresbahn der Sonne. Auf einer vollkommen kreisförmigen Bahn wären diese vier Zeitabschnitte gleich lang. Anfang Januar ist die Erde der Sonne etwas näher und bewegt sich dann schneller, weshalb der Winter im Norden kurz ist.\n\nSomerville nennt Zahlen. In ihrem Jahrhundert waren Frühling und Sommer zusammen etwa sieben Tage länger als Herbst und Winter. Sie berechnet auch, dass die beiden Hälften um das Jahr 6485 gleich lang sein würden, weil sich das Oval der Erdbahn im Verhältnis zu den Jahreszeiten langsam dreht. Dann folgt die nüchterne Bemerkung, dass ein Menschenleben viel zu kurz sei, um etwas davon zu sehen.\n\nZwei Dinge lassen sich hier leicht verwechseln. In dieser Passage geht es um die Dauer der Jahreszeiten. Es geht nicht darum, warum sie warm oder kalt sind; dafür ist die Neigung der Erdachse verantwortlich. Sie beschreibt außerdem die Nordhalbkugel, auf der sie lebte. Im Süden sind die Namen der Jahreszeiten vertauscht.",
+   "bridgePrompt": "Was halte ich für gleich lang oder gleich viel, nur weil ich nie nachgezählt habe?",
+   "question": "Warum sind die Jahreszeiten unterschiedlich lang?",
+   "options": [
+    "Das Wetter, durch das sich manche von ihnen jedes Jahr verspäten",
+    "Die Tageslänge, die zum Sommer hin immer mehr zunimmt",
+    "Die Form der Erdbahn, die nicht ganz kreisförmig ist"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-022": {
+   "headline": "Der frühere Himmel hilft, Aufzeichnungen zu datieren",
+   "insight": "Der Himmel hat seinen eigenen Kalender, und man kann ihn rückwärts laufen lassen. Astronomen können berechnen, wo Sonne, Mond und Planeten in alter Zeit standen, und dies mit alten Aufzeichnungen vergleichen. Passt beides zusammen, spricht das für die Datierung der Aufzeichnung. Passt es nicht, kommt ein Fehler ans Licht.",
+   "takeaway": "Bestimme das Alter eines alten Familienfotos anhand von Hinweisen im Bild, etwa einem Auto, einem Mantel oder einem Kalender.",
+   "sourceQuote": "Der frühere Zustand des Himmels lässt sich jetzt mit großer Genauigkeit berechnen; und indem man die Ergebnisse der Berechnung mit alten Beobachtungen vergleicht, kann man den genauen Zeitpunkt, zu dem sie gemacht wurden, bestätigen, sofern sie richtig sind, oder, wenn sie falsch sind, ihren Fehler aufdecken.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der astronomischen Chronologie (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville stellt dies als den Teil der Astronomie vor, der die Menschen am meisten interessiert. Sie zitiert, was Laplace über ganze Völker schreibt: Sie sind verschwunden und haben nur Ruinen und einige zweifelhafte Erzählungen hinterlassen, doch ihre Himmelsbeobachtungen sagen uns immer noch, wann sie lebten. Bewegungen, die festen Gesetzen folgen, lassen sich rückwärts wie vorwärts nachvollziehen.\n\nSomerville hatte das selbst miterlebt. Ein ägyptischer Papyrus, der in einem Mumiensarg gefunden und vom Gelehrten Thomas Young untersucht worden war, erwies sich als Horoskop. Sein Alter wurde anhand der darin angegebenen Positionen der Himmelskörper ermittelt. Die Methode funktioniert, egal ob jemand an Horoskope glaubt. Sie benötigt lediglich eine zutreffende Beschreibung des Himmels.\n\nDie Probe funktioniert in beide Richtungen, fügt sie hinzu, denn eine gute alte Aufzeichnung stellt zugleich heutige Tabellen auf die Probe. Etwas Vorsicht ist angebracht. Eine vage Beschreibung kann auf mehrere Daten passen, und einige Beispiele in ihrem Essay, wie das hohe Alter, das sie einem ägyptischen Tierkreis zuschreibt, sind inzwischen korrigiert worden.",
+   "bridgePrompt": "Welcher Hinweis könnte mir verraten, wann ein alter Brief oder ein altes Foto entstanden ist?",
+   "question": "Wie kann die Berechnung des früheren Himmels bei alten Aufzeichnungen helfen?",
+   "options": [
+    "Sie kann sie ersetzen, wenn die Aufzeichnungen verloren sind",
+    "Sie kann ihre Datierung bestätigen oder Fehler darin aufzeigen",
+    "Sie kann beweisen, dass die Menschen früher an die Sterne glaubten"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-023": {
+   "headline": "Ohne ungleichen Zug keine Gezeiten",
+   "insight": "Würde der Mond jeden Teil der Erde gleich stark anziehen, würden Meer und Land sich gemeinsam bewegen und es gäbe keine Gezeiten. Gezeiten entstehen durch Unterschiede. Der Mond zieht die ihm zugewandte Seite stärker an als den Mittelpunkt und den Mittelpunkt stärker als die abgewandte Seite. Dadurch verlagert sich das Wasser. Ein gleichmäßiger Zug lässt alles an seinem Platz.",
+   "takeaway": "Schiebe ein volles Glas sanft über den Tisch, halte es dann ruckartig an und beobachte, was das Wasser macht.",
+   "sourceQuote": "Wenn der Mond den Schwerpunkt der Erde und alle ihre Teilchen mit gleichen und parallelen Kräften anzöge, so würde das gesamte System der Erde und der sie bedeckenden Gewässer diesen Kräften mit einer gemeinsamen Bewegung nachgeben und das Gleichgewicht der Meere bliebe ungestört.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Gezeitenkräfte (1832; Project Gutenberg #67386)",
+   "deepDive": "Viele Menschen würden sagen, dass der Mond Gezeiten verursacht, indem er das Wasser anzieht. Somerville zeigt, warum diese Antwort unvollständig ist. Sie stellt sich eine Anziehung vor, die überall dieselbe Stärke und Richtung hat. Die gesamte Erde mit ihren Ozeanen würde ihr als Einheit nachgeben und die Meeresoberfläche bliebe eben. Erst dass die Kräfte unterschiedlich stark sind und in unterschiedliche Richtungen wirken, sagt sie anschließend, stört das Gleichgewicht.\n\nDamit beginnt ihre Erörterung der Gezeiten, die sie als das weitaus schwierigste und am wenigsten zufriedenstellend gelöste Problem der Astronomie bezeichnet. Auch die Sonne verursacht Gezeiten. Sie ist viel schwerer als der Mond, aber so weit entfernt, dass ihre Anziehung von einer Erdseite zur anderen weniger variiert und ihre Gezeitenwirkung kleiner ist.\n\nDiese Erklärung gilt weiterhin als richtig. Sie nennt die Ursache der Gezeiten, verrät aber nicht, wann an einem bestimmten Strand Flut ist. Dafür braucht man auch die Form der Küste und die Tiefe des Meeres, worauf sie später eingeht.",
+   "bridgePrompt": "Wann bleibt alles ruhig, wenn alle gleich behandelt werden, und wann nicht?",
+   "question": "Was würde geschehen, wenn der Mond alle Teile der Erde gleich stark anzöge?",
+   "options": [
+    "Die Meere würden überall auf dieselbe Höhe steigen",
+    "Die Meere würden von der festen Erde weggezogen",
+    "Die Meere würden sich mit der Erde bewegen und ruhig bleiben"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-024": {
+   "headline": "Jede Küste formt ihre Gezeiten um",
+   "insight": "Berechnet man die Gezeiten für eine glatte, vollständig von Wasser bedeckte Kugel, erhält man falsche Ergebnisse. Das wirkliche Meer hat Küsten, Untiefen, tiefe Becken und Strömungen, und all das verändert die Bewegung des Wassers. Ein allgemeines Gesetz nennt die Ursache, doch der Ort entscheidet darüber, was dort tatsächlich passiert.",
+   "takeaway": "Frag jemanden in der Nachbarschaft, der gärtnert, was in deiner Straße besonders gut wächst. Das verrät dir keine Samentüte.",
+   "sourceQuote": "Die periodischen Bewegungen der Gewässer des Ozeans unter der Annahme eines gänzlich vom Meer bedeckten Rotationsellipsoids stimmen bei Weitem nicht mit der Beobachtung überein; dies rührt von den sehr großen Unregelmäßigkeiten der nur teilweise vom Meer bedeckten Erdoberfläche, von den verschiedenen Tiefen des Ozeans, der Art seiner Ausbreitung über die Erde, der Lage und Neigung der Küsten, den Strömungen und dem Widerstand her, auf den die Gewässer stoßen; alles Ursachen, die sich unmöglich abschätzen lassen, die aber die Schwingungen der großen Wassermasse des Ozeans verändern.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung der Meeresgezeiten (1832; Project Gutenberg #67386)",
+   "deepDive": "Somerville hat erklärt, wie Mond und Sonne das Meer aus dem Gleichgewicht bringen. Die einfache Theorie stellt sich vor, dass ein Ozean von gleichmäßiger Tiefe die ganze Erde bedeckt. Sie räumt offen ein, dass die Ergebnisse „bei Weitem nicht mit der Beobachtung übereinstimmen“. Dann zählt sie auf, was die Theorie außer Acht lässt: Land im Weg, unterschiedliche Tiefen, geneigte Küsten, Strömungen und Reibung.\n\nSie nennt es unmöglich, diese Ursachen abzuschätzen. Das war eine ehrliche Aussage über den damaligen Stand der Wissenschaft. Seeleute und Hafenmeister stützten sich auf langjährige Aufzeichnungen von Hoch- und Niedrigwasser in ihrem eigenen Hafen, weil keine Theorie ihnen sagen konnte, was sie wissen mussten.\n\nIn diesem Punkt hat sich viel geändert. Heute lassen sich Gezeiten sehr gut vorhersagen, indem man die Anziehung von Mond und Sonne mit Messungen aus den einzelnen Häfen und Computermodellen des Meeresbodens verbindet. Die örtlichen Unterschiede, die sie beschreibt, sind so groß wie eh und je. In manchen engen Buchten steigt das Wasser um mehr als vierzig Fuß, während es sich in Teilen des Mittelmeers kaum bewegt.",
+   "bridgePrompt": "Was lassen allgemeine Ratschläge über den Ort aus, an dem ich lebe?",
+   "question": "Warum passte die einfache Gezeitentheorie nicht zum wirklichen Meer?",
+   "options": [
+    "Sie ignorierte Küsten, ungleiche Tiefen, Strömungen und Reibung",
+    "Sie schrieb dem Mond zu viel und der Sonne zu wenig Anziehung zu",
+    "Sie stützte sich auf schlecht geführte alte Aufzeichnungen von Seeleuten"
+   ]
+  },
+  "preliminary-dissertation-mechanisms-heavens-025": {
+   "headline": "Auch andere Sonnen könnten Planeten haben",
+   "insight": "Sterne sind so weit entfernt, dass wir sie nicht sehen könnten, wenn sie nicht selbst Licht aussendeten. Daher liegt es nahe, sie Sonnen zu nennen. Und sind sie Sonnen, so werden sie, überlegt Somerville, vermutlich auch von Planeten umkreist wie unsere Sonne. Sie gelangt vom Sichtbaren zum Wahrscheinlichen, einen Schritt nach dem anderen.",
+   "takeaway": "Suche heute Abend einen hellen Stern und erzähle jemandem zu Hause, was für einen Planeten du dir für ihn wünschen würdest.",
+   "sourceQuote": "So zahlreich sind die Gegenstände, die sich unserem Blick am Himmel darbieten, dass wir uns keinen Teil des Raumes vorstellen können, aus dem nicht etwas Licht auf das Auge träfe; da aber die Fixsterne auf so große Entfernungen nicht sichtbar wären, wenn sie nicht durch ihr eigenes Licht leuchteten, so ist es vernünftig zu schließen, dass sie Sonnen sind; und wenn dem so ist, werden sie aller Wahrscheinlichkeit nach von Systemen undurchsichtiger Körper begleitet, die um sie kreisen, wie die Planeten um unsere Sonne.",
+   "sourceCitation": "Einleitende Abhandlung über die Himmelsmechanik, Erörterung möglicher Planetensysteme um Sterne (1832; Project Gutenberg #67386)",
+   "deepDive": "Die Argumentation hat zwei Schritte. Der erste ist gesichert: Ein Körper, der Licht nur reflektiert, wäre in solcher Entfernung unsichtbar, also müssen die Sterne selbst leuchten. Der zweite beruht auf einer Ähnlichkeit. Unsere Sonne wird von dunklen Körpern umkreist, also vermutlich auch andere Sonnen. Sie nennt sie undurchsichtige Körper, weil sie wie die Erde kein eigenes Licht aussenden.\n\nDie Passage steht gegen Ende des Essays, nach der Erörterung von Sternhaufen und leuchtenden Wolken am Himmel. Schon im folgenden Satz räumt sie ein, dass es „keinen Beweis“ für die Existenz solcher Planeten gibt. Sie spricht von etwas Wahrscheinlichem und sagt das auch dazu.\n\nMehr als anderthalb Jahrhunderte lang konnte das niemand überprüfen. In den 1990er-Jahren wurden die ersten Planeten um andere Sterne bestätigt. Heute sind Tausende bekannt. Planeten erweisen sich also als verbreitet. Somerville kam durch einen guten Vergleich darauf, obwohl Vergleiche dieser Art auch in die Irre führen können. Viele der bisher gefundenen Systeme sehen ganz anders aus als unseres.",
+   "bridgePrompt": "Wie unterscheide ich eine gute Vermutung von einer bewiesenen Tatsache?",
+   "question": "Wie sicher ist Somerville, dass andere Sterne Planeten haben?",
+   "options": [
+    "Sie hält es für sicher, weil man solche Planeten schon gesehen hatte",
+    "Sie hält es für zweifelhaft, weil Sterne zu weit entfernt sind",
+    "Sie hält es für sehr wahrscheinlich, weil Sterne Sonnen sind"
+   ]
+  }
+ }
+}

@@ -222,6 +222,7 @@ const words: Dictionary = {
   'Original words': 'Palabras originales',
   'Hide the original words': 'Oculta las palabras originales',
   'In the words of the English edition': 'Con las palabras de la edición en inglés',
+  'In the original words': 'Con las palabras originales',
   'Test yourself': 'Ponte a prueba',
   'About the picture': 'Sobre el cuadro',
   'Back to what you took': 'Vuelve a lo que te llevaste',

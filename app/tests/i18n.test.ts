@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import ts from 'typescript';
 
-import { bestVoice, hasVoice, languagesOf, partsOf, scriptFor, sentences } from '../src/audio/script.ts';
+import { bestVoice, hasVoice, languagesOf, partsOf, quoteLanguage, scriptFor, sentences } from '../src/audio/script.ts';
 import { byline, debatesIn, talksIn, type Talk } from '../src/content/talks.ts';
 import { named, namesIn, translate, translateHall, translationIn, type Translation } from '../src/content/translated.ts';
 import type { Book, Card } from '../src/content/types.ts';
@@ -90,9 +90,9 @@ test('no words reach the screen without going through t()', () => {
   assert.deepEqual(loose, []);
 });
 
-test('Italian, Spanish and French have every phrase of the museum', () => {
+test('Italian, Spanish, French and German have every phrase of the museum', () => {
   assert.ok(used.phrases.size > 400 && used.counted.size > 20);
-  for (const dictionary of [it, es, fr]) assert.deepEqual([...used.phrases, ...used.counted].filter((key) => !(key in dictionary)), []);
+  for (const dictionary of [it, es, fr, de]) assert.deepEqual([...used.phrases, ...used.counted].filter((key) => !(key in dictionary)), []);
 });
 
 test('no dictionary has a phrase the museum doesn’t use, or loses a part of one', () => {
@@ -162,6 +162,10 @@ test('a translation lies over the English idea, and the English quotation stays 
   const { sourceQuote: _, ...own } = words;
   const [bare] = translate([english], file(own));
   assert.deepEqual([bare!.sourceQuote, bare!.original, bare!.language], ['The words.', undefined, 'it']);
+  // The author's own words, with their own place in the book, need no translation
+  const [written] = translate([english], file({ ...own, ownQuote: 'Parole mie.', ownCitation: 'Capitolo I' }));
+  assert.deepEqual([written!.sourceQuote, written!.sourceCitation, written!.original, written!.ownWords, quoteLanguage(written!)], ['Parole mie.', 'Capitolo I', undefined, true, 'it']);
+  assert.equal(quoteLanguage(bare!), 'en');
   // Fewer options than in English could point at a wrong answer
   assert.deepEqual(translate([english], file({ ...words, options: ['x', 'y'] }))[0]!.quiz, english.quiz);
   // Half an idea is no idea, and an idea that isn't there yet stays as it is

@@ -1,0 +1,459 @@
+{
+ "language": "de",
+ "book": "principia-newton",
+ "title": "Mathematische Prinzipien der Naturlehre",
+ "author": "Isaac Newton",
+ "reviewed": true,
+ "cards": {
+  "principia-newton-001": {
+   "headline": "Die Schallgeschwindigkeit hängt vom Medium ab",
+   "insight": "Wie schnell sich Schall ausbreitet, hängt von dem Medium ab, durch das er sich bewegt. Newton verknüpft diese Geschwindigkeit mit zwei Dingen: wie kräftig das Medium zurückfedert, wenn es zusammengedrückt wird, und wie dicht es ist. Ein Medium, das sich einer Verdichtung stärker widersetzt, leitet einen Impuls schneller weiter. Ein dichteres Medium leitet ihn langsamer weiter.",
+   "takeaway": "Rühre Kakaopulver in heiße Milch oder heißes Wasser, klopfe dann immer wieder mit dem Löffel an die Tasse und hör, wie der Ton höher wird.",
+   "sourceQuote": "Die Geschwindigkeiten der in einem elastischen Fluid fortgepflanzten Impulse stehen in einem Verhältnis, das sich aus dem direkten Quadratwurzelverhältnis der elastischen Kraft und dem umgekehrten Quadratwurzelverhältnis der Dichte zusammensetzt; vorausgesetzt, die elastische Kraft des Fluids ist seiner Verdichtung proportional.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch II, Abschnitt VIII, Proposition XLVIII, Theorem XXXVIII (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Im zweiten Buch der Principia beschreibt Newton Schall als Druckimpulse, die sich durch ein elastisches Medium wie Luft bewegen. Jeder kleine Teil der Luft wird zusammengedrückt, federt zurück und drückt den nächsten Teil zusammen. Die Luft selbst bewegt sich dabei kaum fort; es ist die Verdichtung, die sich ausbreitet. In Newtons altertümlicher Sprache heißt das: Die Geschwindigkeit verhält sich direkt wie die Quadratwurzel der Elastizität und umgekehrt wie die Quadratwurzel der Dichte.\n\nMit dieser Regel berechnete er dann die Schallgeschwindigkeit in Luft. Sein erster Wert betrug etwa 979 Fuß pro Sekunde, deutlich weniger, als man gemessen hatte. Er schlug mehrere Gründe für die Abweichung vor.\n\nDer wahre Grund wurde später gefunden. Wenn Luft zusammengedrückt wird, erwärmt sie sich und wird dadurch elastischer, als Newton angenommen hatte. Der französische Wissenschaftler Pierre-Simon Laplace ergänzte diese Korrektur. Den grundlegenden Zusammenhang zwischen Elastizität, Dichte und Geschwindigkeit lernt man noch heute. Er erklärt, warum sich Schall in Luft, Wasser und Stahl unterschiedlich schnell ausbreitet.",
+   "bridgePrompt": "Warum klingt meine Stimme unter Wasser so anders als in einem Zimmer?",
+   "question": "Was bestimmt nach Newton die Geschwindigkeit eines Impulses in einem Fluid?",
+   "options": [
+    "Wie laut die Quelle ist und wie weit sie entfernt ist",
+    "Wie elastisch das Medium ist und wie dicht es ist",
+    "Wie schnell sich die Quelle bewegt und wie groß sie ist"
+   ]
+  },
+  "principia-newton-002": {
+   "headline": "Impuls verbindet Masse und Geschwindigkeit",
+   "insight": "Ein langsamer Lastwagen kann schwerer anzuhalten sein als ein schnelles Fahrrad. Newton misst die Bewegung anhand zweier Dinge: wie schnell sich ein Körper bewegt und wie viel Materie er enthält. Die Geschwindigkeit allein erzählt nur die halbe Geschichte. Bei gleichem Tempo besitzt ein schwerer Körper viel mehr Bewegungsmenge als ein leichter.",
+   "takeaway": "Schiebe einen leeren Einkaufswagen und dann einen vollen mit demselben Tempo und spüre, welcher schwerer anzuhalten ist.",
+   "sourceQuote": "Die Bewegungsmenge ist das Maß derselben, das sich aus der Geschwindigkeit und der Menge der Materie zusammengenommen ergibt.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Definitionen, Definition II (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dies ist die zweite Definition in den Principia. Newton hat gerade die Menge der Materie definiert, die wir Masse nennen. Nun verknüpft er sie mit der Geschwindigkeit und erhält die Bewegungsmenge, die wir Impuls nennen. Er ergänzt, dass die Bewegung eines Ganzen die Summe der Bewegungen seiner Teile ist.\n\nDie Definitionen stehen ganz am Anfang des Buches, weil die Bewegungsgesetze auf ihnen beruhen. Wenn das zweite Gesetz von einer Änderung der Bewegung spricht, meint es eine Änderung dieser Größe. Ein bestimmter Stoß ändert die Geschwindigkeit eines leichten Körpers stark, die eines schweren Körpers nur wenig.\n\nZwei Hinweise aus heutiger Sicht: Der Impuls hat nicht nur einen Betrag, sondern auch eine Richtung. Gleiche Impulse in entgegengesetzten Richtungen heben sich also auf. Er unterscheidet sich zudem von der Bewegungsenergie, die mit dem Quadrat der Geschwindigkeit wächst. Newtons Definition erfasst den Impuls und lässt die Energie außer Betracht.",
+   "bridgePrompt": "Warum ist ein beladenes Auto viel schwerer anzuhalten als ein leeres?",
+   "question": "Welche zwei Größen ergeben nach Newton die Bewegungsmenge?",
+   "options": [
+    "Wie weit sich ein Körper bewegt und wie lange der Weg dauert",
+    "Wie stark der Stoß auf einen Körper ist und wie eben sein Weg ist",
+    "Wie schnell sich ein Körper bewegt und wie viel Materie er enthält"
+   ]
+  },
+  "principia-newton-003": {
+   "headline": "Bewegung ohne Luftwiderstand berechnen",
+   "insight": "Die Luft bremst jedes wirkliche Pendel, weshalb niemand einfach beobachten kann, wie es im Vakuum schwingt. Newton fand einen Ausweg. Miss, wie lange weite und enge Pendelausschläge dauern, und vergleiche die Zeiten. Aus dem Unterschied lässt sich berechnen, wie lange eine Schwingung ganz ohne Widerstand dauern würde.",
+   "takeaway": "Hänge einen Schlüssel an einen Faden und stoppe die Zeit für zehn kleine und dann zehn größere Ausschläge. Merkst du einen Unterschied?.",
+   "sourceQuote": "Aus den Zeiten der Schwingungen in ungleichen Bögen in einem Widerstand leistenden Medium lassen sich daher die Zeiten der Schwingungen in einem Medium ohne Widerstand desselben spezifischen Gewichts erkennen.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch II, Abschnitt VI, Proposition XXVII, Korollar 1 (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Buch II handelt von Bewegungen durch Medien, die Widerstand leisten, wie Luft und Wasser. In diesem Abschnitt untersucht Newton Pendel. Er geht von einer bestimmten Art des Widerstands aus, berechnet, um wie viel er die Schwingungsdauer verlängert, und kehrt das Ergebnis dann um: Aus den gemessenen Zeiten ergibt sich die Schwingungsdauer in einem Medium ohne Widerstand.\n\nDas folgende Korollar ergänzt einen praktischen Hinweis. Bei kleinen Ausschlägen dauert eine Schwingung fast genauso lang wie ohne Widerstand, während große Ausschläge etwas länger dauern. Das war in einer Zeit wichtig, in der die Pendeluhr der beste verfügbare Zeitmesser war.\n\nDie Methode hat Grenzen. Sie gilt nur, wenn sich der Widerstand so verhält, wie Newton annahm. Bei wirklichen Pendeln kommen andere Schwierigkeiten hinzu, etwa Reibung an der Aufhängung. Der Gedanke dahinter ist in der Wissenschaft immer noch verbreitet. Wenn sich ideale Bedingungen nicht herstellen lassen, messen Forscher unter verschiedenen nicht idealen Bedingungen und berechnen, welchem Wert sich die Zahlen annähern.",
+   "bridgePrompt": "Wie kann ich etwas fair beurteilen, wenn ich es nie unter idealen Bedingungen sehe?",
+   "question": "Was lässt sich aus den Zeiten von unterschiedlich weiten Pendelausschlägen ablesen?",
+   "options": [
+    "Wie lange eine Schwingung ganz ohne Widerstand dauern würde",
+    "Wie schwer das Pendel ganz ohne umgebende Luft wäre",
+    "Wie dicht die Luft ganz ohne ein schwingendes Pendel wäre"
+   ]
+  },
+  "principia-newton-004": {
+   "headline": "Eine Umlaufbahn ändert ständig die Richtung",
+   "insight": "Was sich im Kreis bewegt, wird ständig zur Mitte hin gezogen oder gedrückt. Newton gab dieser nach innen gerichteten Kraft den Namen Zentripetalkraft, ganz gleich, wodurch sie entsteht. Ohne sie würde ein kreisender Körper geradlinig davonfliegen. Jede gekrümmte Bahn weist also auf etwas hin, das nach innen zieht.",
+   "takeaway": "Lass eine Murmel an der Innenwand einer Schüssel entlangrollen und beobachte, wie die Wand sie immer wieder nach innen lenkt.",
+   "sourceQuote": "Eine Zentripetalkraft ist jene Kraft, durch welche Körper nach einem Punkt als Mittelpunkt gezogen oder getrieben werden oder sich ihm auf irgendeine Weise zuwenden.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Definitionen, Definition V (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Newton stellt diese Definition an den Anfang, noch vor die Bewegungsgesetze. Er gibt drei Beispiele: die Schwerkraft, die Körper zur Erde zieht, den Magnetismus, der Eisen zu einem Magnetstein zieht, und die unbekannte Kraft, die die Planeten auf ihren gekrümmten Bahnen hält. Er beschreibt auch einen Stein, den man in einer Schleuder kreisen lässt. Die Hand zieht ihn ständig zurück, und sobald sie ihn loslässt, fliegt er fort.\n\nDie Definition ist sorgfältig formuliert. Sie sagt, wohin die Kraft gerichtet ist, und schweigt über ihre Ursache. So kann Newton zuerst die Mathematik der Umlaufbahnen ausarbeiten und danach nach der Ursache fragen. Erst in Buch III erklärt er, dass die auf die Planeten wirkende Kraft die Gravitation ist.\n\nAuch ein Körper, der sich mit gleichbleibendem Tempo im Kreis bewegt, ändert ständig seine Bewegung, denn seine Richtung ändert sich unablässig. Dafür sorgt die nach innen gerichtete Kraft. Wirkliche Umlaufbahnen sind meist Ellipsen und keine perfekten Kreise; die Stärke der Anziehung ändert sich im Laufe des Umlaufs.",
+   "bridgePrompt": "Was hält den Mond davon ab, geradlinig davonzufliegen?",
+   "question": "Was zeichnet nach Newtons Definition eine Zentripetalkraft aus?",
+   "options": [
+    "Sie zieht einen Körper zu einem Mittelpunkt hin",
+    "Sie schiebt einen Körper auf seiner Bahn vorwärts",
+    "Sie treibt einen Körper von der Mitte weg nach außen"
+   ]
+  },
+  "principia-newton-005": {
+   "headline": "Ruhe hängt vom Bezugspunkt ab",
+   "insight": "Wenn du in der Kabine eines fahrenden Schiffes still sitzt, ruhst du und bist zugleich unterwegs. Diese Art zu ruhen nennt Newton relative Ruhe: Du bleibst an derselben Stelle im Schiff, während das Schiff weiterfährt. Ob etwas als ruhend gilt, hängt davon ab, worauf du es beziehst.",
+   "takeaway": "Benenne bei deiner nächsten Fahrt im Bus oder Zug eine Sache, die ruht, und eine, die sich bewegt.",
+   "sourceQuote": "So ist in einem Schiff unter Segeln der relative Ort eines Körpers derjenige Teil des Schiffes, den der Körper einnimmt, oder derjenige Teil seines Hohlraums, den der Körper ausfüllt und der sich daher mit dem Schiff bewegt; relative Ruhe aber ist das Verbleiben des Körpers in demselben Teil des Schiffes oder seines Hohlraums.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Definitionen, Scholium (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dieses Beispiel stammt aus der langen Anmerkung nach den Definitionen, in der Newton die relative Bewegung von dem trennt, was er absolute Bewegung nennt. Der relative Ort eines Körpers ist der Teil des Schiffes, den er ausfüllt, und dieser Ort segelt mit dem Schiff weiter. Dann nimmt Newton einen Matrosen hinzu, der über das Deck geht, und berechnet dessen Bewegung in Bezug auf das Schiff, die Erde und den Raum selbst.\n\nNewton glaubte, hinter all diesen relativen Bewegungen stehe ein wahrer, fester Raum, der sich niemals bewegt. Wirkliche Ruhe hieß für ihn, im selben Teil dieses Raumes zu bleiben.\n\nPhysiker gehen heute nicht mehr davon aus. Seit Einsteins Arbeiten zu Beginn des zwanzigsten Jahrhunderts brauchen sie keinen festen Raum mehr, auf den alle Messungen bezogen werden. Das Schiffsbeispiel hat diesen Wandel gut überstanden. Es zeigt, warum zwei Menschen dieselbe Tasse Tee als ruhend oder als bewegt beschreiben können und beide recht haben.",
+   "bridgePrompt": "Wie können zwei Menschen dieselbe Sache unterschiedlich sehen und beide recht haben?",
+   "question": "Was bedeutet relative Ruhe im Beispiel mit dem Schiff?",
+   "options": [
+    "Stets denselben Abstand zum Ufer beibehalten",
+    "Stets an derselben Stelle im Schiff bleiben",
+    "Sich nicht bewegen, während das Schiff vor Anker liegt"
+   ]
+  },
+  "principia-newton-006": {
+   "headline": "Sonnentage sind nicht genau gleich lang",
+   "insight": "Tage, die wir nach der Sonne messen, sind nicht alle gleich lang, obwohl wir sie so behandeln. Newton weist darauf hin, dass Astronomen dies korrigieren müssen, bevor sie die Bewegungen am Himmel genau erfassen können. Etwas kann vollkommen regelmäßig erscheinen und als Uhr doch leicht ungleichmäßig gehen.",
+   "takeaway": "Markiere, wohin heute Mittag der Schatten eines Fensterrahmens fällt, und sieh nächste Woche zur Mittagszeit noch einmal nach.",
+   "sourceQuote": "Denn die natürlichen Tage sind in Wahrheit ungleich, obgleich sie gewöhnlich als gleich betrachtet und zum Maße der Zeit gebraucht werden; die Astronomen berichtigen diese Ungleichheit, um die Bewegungen der Himmelskörper genauer zu bestimmen.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Definitionen, Scholium (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "In der Anmerkung nach seinen Definitionen unterscheidet Newton die wahre Zeit, die seiner Ansicht nach von sich aus gleichmäßig verfließt, von den Maßen, die wir für sie verwenden, etwa Stunden, Tagen und Jahren. Sein Beispiel ist die Sonne. Die Zeit von einem Sonnenmittag zum nächsten schwankt im Laufe des Jahres ein wenig. Die Korrektur dafür heißt Zeitgleichung.\n\nDas hat zwei Ursachen. Die Erde bewegt sich auf manchen Teilen ihrer Umlaufbahn schneller als auf anderen, und ihre Achse ist geneigt. Die täglichen Unterschiede betragen nur Sekunden, aber sie summieren sich. Darum kann eine Sonnenuhr einer Uhr um etwa eine Viertelstunde voraus- oder nachgehen.\n\nNewton meint weiter, dass es vielleicht nirgends eine vollkommen gleichmäßige Bewegung gibt, anhand derer man die Zeit messen könnte. Seine Vorstellung einer universellen Zeit wurde später in der Relativitätstheorie aufgegeben, nach der die Zeit von Bewegung und Gravitation abhängt. Sein praktischer Rat bleibt gültig: Prüfe die Uhr, bevor du ihr vertraust.",
+   "bridgePrompt": "Wie oft verlasse ich mich darauf, dass ein gewohnter Ablauf regelmäßig ist, ohne es zu überprüfen?",
+   "question": "Warum korrigieren Astronomen den natürlichen Tag?",
+   "options": [
+    "Er hat eine feste Länge, ist aber für Planetenmessungen zu lang",
+    "Seine Dauer lässt sich nur an Orten mit klarem Himmel feststellen",
+    "Seine Dauer schwankt leicht, obwohl man sie für gleichbleibend hält"
+   ]
+  },
+  "principia-newton-007": {
+   "headline": "Gleichförmige Bewegung braucht keinen ständigen Antrieb",
+   "insight": "Was sich bewegt, bewegt sich von allein weiter. Nach Newtons erstem Gesetz bleibt ein Körper in Ruhe oder bewegt sich geradlinig mit derselben Geschwindigkeit weiter, bis eine Kraft das ändert. Wenn ein rollender Ball anhält, braucht das also eine Erklärung: Die Reibung bremst ihn, ihm geht nicht etwa die Puste aus.",
+   "takeaway": "Lass eine Münze über einen blanken Tisch und dann über eine Tischdecke gleiten und beobachte, welche Oberfläche sie eher zum Stillstand bringt.",
+   "sourceQuote": "Jeder Körper verharrt in seinem Zustand der Ruhe oder der gleichförmigen geradlinigen Bewegung, sofern er nicht durch auf ihn wirkende Kräfte zur Änderung dieses Zustandes gezwungen wird.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Gesetz I (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dies ist das erste der drei Gesetze, mit denen die Beweisführung der Principia beginnt. Newton lässt Beispiele aus dem Alltag folgen. Geworfene Gegenstände würden immer weiterfliegen, wenn die Luft sie nicht bremste und die Schwerkraft sie nicht nach unten zöge. Ein Kreisel würde sich weiterdrehen, wäre da nicht die Luft. Planeten und Kometen erfahren viel weniger Widerstand und behalten ihre Bewegung deutlich länger bei.\n\nViele Jahrhunderte lang hatten die meisten Gelehrten in der Tradition des Aristoteles geglaubt, dass ein bewegter Körper etwas braucht, das ihn in Bewegung hält. Galilei und Descartes hatten sich bereits von dieser Ansicht abgewandt. Newton machte die neue Sichtweise zum Ausgangspunkt seines gesamten Systems.\n\nDas Gesetz kann einem falsch vorkommen, weil es fast überall Reibung und Luft gibt und die Dinge auf der Erde deshalb wirklich langsamer werden. Beachte auch, dass es von einer geraden Linie spricht. Ein Körper, der sich mit gleichbleibendem Tempo im Kreis bewegt, ändert seine Richtung. Das erfordert ständig eine Kraft.",
+   "bridgePrompt": "Warum werden Dinge um mich herum langsamer, wenn Bewegung keinen Antrieb braucht?",
+   "question": "Was tut ein bewegter Körper, wenn keine Kraft auf ihn wirkt?",
+   "options": [
+    "Er bewegt sich mit demselben Tempo geradlinig weiter",
+    "Er wird allmählich langsamer, bis er zur Ruhe kommt",
+    "Er behält sein Tempo bei, geht aber in eine Kurve über"
+   ]
+  },
+  "principia-newton-008": {
+   "headline": "Die Bewegung ändert sich in Richtung der Kraft",
+   "insight": "Ein Stoß ändert die Bewegung in der Richtung des Stoßes, egal, wohin sich ein Körper vorher bewegt hat. Newtons zweites Gesetz besagt auch, dass ein stärkerer Stoß eine entsprechend größere Änderung bewirkt, und zwar genau proportional. Ein seitlich getretener Ball behält also einen Teil seiner alten Bewegung und gewinnt einen neuen seitlichen Anteil hinzu.",
+   "takeaway": "Lass einen Ball über den Boden rollen, stoße ihn einmal von der Seite an und beobachte, wohin seine Bahn abbiegt.",
+   "sourceQuote": "Die Änderung der Bewegung ist stets der ausgeübten bewegenden Kraft proportional und erfolgt in der Richtung der geraden Linie, in welcher diese Kraft ausgeübt wird.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Gesetz II (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dies ist das zweite Bewegungsgesetz. Im anschließenden Text erklärt Newton: Wenn eine Kraft eine bestimmte Bewegung hervorruft, bewirkt die doppelte Kraft das Doppelte und die dreifache das Dreifache. Bewegte sich der Körper schon vorher, wird die neue Bewegung zur alten addiert, wenn beide in dieselbe Richtung weisen, und abgezogen, wenn sie entgegengesetzt sind. Sind sie gegeneinander geneigt, setzen sie sich im Winkel zusammen.\n\nBewegung bedeutet hier Masse mal Geschwindigkeit, wie wenige Seiten zuvor definiert. In Schulbüchern lautet das Gesetz meist: Kraft ist gleich Masse mal Beschleunigung. Diese Formulierung stammt aus der Zeit nach Newton, ergibt sich aber aus seinem Gesetz.\n\nDas Gesetz funktioniert hervorragend bei Bällen, Brücken und Planeten. Bei Geschwindigkeiten nahe der Lichtgeschwindigkeit oder auf der Ebene der Atome benötigen Physiker stattdessen die Relativitätstheorie und die Quantenmechanik. Bei alltäglichen Bewegungen ist der Unterschied viel zu klein, um ihn zu bemerken.",
+   "bridgePrompt": "Wie kann ein kleiner seitlicher Stoß verändern, wo ich lande?",
+   "question": "In welche Richtung ändert eine Kraft die Bewegung eines Körpers?",
+   "options": [
+    "In die Richtung, in der der Körper sich bereits bewegt",
+    "Entlang einer Linie, die das Gewicht des Körpers bestimmt",
+    "Entlang der Linie, in deren Richtung die Kraft wirkt"
+   ]
+  },
+  "principia-newton-009": {
+   "headline": "Kräfte wirken in beide Richtungen",
+   "insight": "Du kannst nichts berühren, ohne selbst berührt zu werden. Wirken zwei Körper aufeinander ein, so sind die beiden Kräfte nach Newtons drittem Gesetz gleich groß und entgegengesetzt gerichtet. Die Kräfte greifen an verschiedenen Körpern an und heben sich deshalb nicht auf. Ein leichter Körper kann davonfliegen, während ein schwerer sich kaum bewegt.",
+   "takeaway": "Drücke deine Handfläche einige Sekunden lang gegen eine Wand und spüre, wie fest die Wand zurückdrückt.",
+   "sourceQuote": "Jeder Wirkung ist stets eine gleiche Gegenwirkung entgegengesetzt; oder die gegenseitigen Wirkungen zweier Körper aufeinander sind stets gleich und nach entgegengesetzten Seiten gerichtet.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Gesetz III (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Newton erläutert sein drittes Gesetz anhand einfacher Beispiele. Drückst du mit dem Finger auf einen Stein, so drückt der Stein auf deinen Finger. Zieht ein Pferd einen Stein an einem Seil, so zieht das gespannte Seil das Pferd ebenso stark zum Stein zurück, wie es den Stein vorwärts zieht.\n\nEr ergänzt, dass die hervorgerufenen Änderungen der Bewegung gleich sind, wobei Bewegung Masse mal Geschwindigkeit bedeutet. Die Geschwindigkeitsänderungen dagegen sind nicht gleich. Daher stößt ein Gewehr viel langsamer zurück, als die Kugel herausfliegt. Newton wendet das Gesetz auch auf die Anziehung aus der Ferne an: Die Erde zieht den Mond ebenso stark an wie der Mond die Erde.\n\nDie bekannte Formulierung von Wirkung und Gegenwirkung kann irreführen. Sie legt nahe, dass das eine zuerst kommt und das andere darauf antwortet. In Newtons Gesetz geschieht beides gleichzeitig, als zwei Seiten desselben Ereignisses. Die Redewendung wird auch in der Politik und bei persönlichen Streitigkeiten verwendet, doch das Gesetz selbst handelt nur von Kräften zwischen Körpern.",
+   "bridgePrompt": "Wenn ich gegen etwas Schweres drücke: Warum bewege dann ich mich und nicht das Ding?",
+   "question": "Was gilt für die Kräfte, die zwei Körper aufeinander ausüben?",
+   "options": [
+    "Sie sind gleich stark und wirken auf denselben Körper",
+    "Sie sind gleich stark und weisen in entgegengesetzte Richtungen",
+    "Sie sind unterschiedlich stark und weisen in entgegengesetzte Richtungen"
+   ]
+  },
+  "principia-newton-010": {
+   "headline": "Das Gewicht hängt vom Ort ab",
+   "insight": "Dein Gewicht hängt auch davon ab, wo du bist. Newton bemerkt, dass derselbe Körper nahe der Erde mehr wiegt und weiter entfernt weniger, obwohl ihm nichts genommen wurde. Die Menge an Materie bleibt gleich, doch die Anziehungskraft ändert sich mit der Entfernung. Gewicht und Materiemenge sind zwei verschiedene Dinge.",
+   "takeaway": "Erkläre einem Kind, warum ein Astronaut auf dem Mond weniger wiegt, obwohl ihm kein einziges Haar fehlt.",
+   "sourceQuote": "So ist das Gewicht in einem größeren Körper größer, in einem kleineren kleiner; und bei demselben Körper ist es nahe der Erde größer und bei größerer Entfernung kleiner.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Definitionen, Definition VIII (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Die Bemerkung gehört zu Newtons achter Definition, in der er beschreibt, wie die gesamte Anziehungskraft auf einen Körper gemessen wird. Sein Beispiel ist das Gewicht. Ein größerer Körper wiegt an demselben Ort mehr als ein kleinerer, weil jeder seiner Teile angezogen wird. Bringt man einen Körper weiter von der Erde weg, nimmt sein Gewicht ab.\n\nWenige Zeilen zuvor erklärt er, dass die Schwerkraft auf sehr hohen Bergen etwas schwächer ist als in Tälern. Auf jeder Treppe oder Anhöhe ist der Effekt winzig und wird erst bei Entfernungen groß, die mit der Größe der Erde vergleichbar sind.\n\nIm alltäglichen Sprachgebrauch vermischen sich Gewicht und Materiemenge, ohne dass das viel ausmacht, denn wir leben alle fast gleich weit vom Erdmittelpunkt entfernt. In der Wissenschaft hält man beides auseinander. Die Masse gibt an, wie viel Materie vorhanden ist, und das Gewicht ist die Kraft, mit der sie angezogen wird. Eine Küchenwaage misst das Gewicht, doch ihre Skala zeigt uns die Masse an.",
+   "bridgePrompt": "Was würde sich an mir ändern, wenn ich auf einem anderen Planeten stünde?",
+   "question": "Was geschieht mit dem Gewicht eines Körpers weit entfernt von der Erde?",
+   "options": [
+    "Es nimmt zu, weil der Körper schneller fällt",
+    "Es bleibt gleich, weil die Materiemenge gleich ist",
+    "Es nimmt ab, obwohl der Körper derselbe bleibt"
+   ]
+  },
+  "principia-newton-011": {
+   "headline": "Zwei Richtungen ergeben eine gemeinsame Bewegung",
+   "insight": "Zwei Stöße in verschiedene Richtungen ergeben eine Bewegung zwischen ihnen. Newton zeichnet die beiden als Seiten eines schrägen Vierecks, eines Parallelogramms, und zeigt, dass sich der Körper auf dessen Diagonale bewegt. Er braucht dafür genauso lange, wie er für jede einzelne der beiden Seiten gebraucht hätte.",
+   "takeaway": "Überquere einen Raum von Ecke zu Ecke und zähle, wie viele Schritte du gegenüber dem Weg an den Wänden sparst.",
+   "sourceQuote": "Ein Körper beschreibt durch zwei vereinigte Kräfte die Diagonale eines Parallelogramms in derselben Zeit, in welcher er durch diese Kräfte einzeln dessen Seiten beschreiben würde.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Korollar I (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dies ist das erste Korollar, also eine unmittelbare Folgerung aus den Bewegungsgesetzen. Newton stellt sich einen Körper vor, den die eine Kraft in einer bestimmten Zeit von A nach B, die andere in derselben Zeit von A nach C befördern würde. Die erste Kraft behindert nicht die Bewegung, die die zweite bewirkt. Nach dieser Zeit muss der Körper also an der gegenüberliegenden Ecke D angekommen sein, und zwar geradewegs entlang der Diagonale.\n\nDas nächste Korollar kehrt den Gedanken um: Jede einzelne Kraft kann man in zwei Kräfte zerlegen. Newton erklärt damit Hebel, Seilrollen und Keile. Ingenieure machen heute das Gleiche, wenn sie die Belastungen auf einem Dach oder einem Kran berechnen, und nennen es Vektoraddition.\n\nDie Diagonale ist immer kürzer als die beiden Seiten zusammen. Deshalb schwächen sich Stöße, die im Winkel zueinander erfolgen, teilweise gegenseitig ab. Wenn man nur die Beträge der Kräfte addiert, kommt also das falsche Ergebnis heraus, sofern die Kräfte nicht in dieselbe Richtung wirken.",
+   "bridgePrompt": "Was passiert, wenn zwei Menschen mich in verschiedene Richtungen ziehen?",
+   "question": "Welche Bahn nimmt ein Körper, wenn zwei Kräfte gleichzeitig auf ihn wirken?",
+   "options": [
+    "Die längere Seite des entstehenden Parallelogramms",
+    "Die Diagonale des entstehenden Parallelogramms",
+    "Die äußere Begrenzung des entstehenden Parallelogramms"
+   ]
+  },
+  "principia-newton-012": {
+   "headline": "Impuls kann zwischen Körpern übertragen werden",
+   "insight": "Wenn Körper aufeinander Kräfte ausüben, bleibt die gesamte Bewegungsmenge gleich. Was ein Körper an Impuls (Masse mal Geschwindigkeit) hinzugewinnt, verlieren die anderen, wenn man die Richtung berücksichtigt. Newtons Regel gilt für Zusammenstöße jeder Art, solange nichts von außen eingreift. So kannst du den gesamten Impuls vorhersagen, ohne jedes Detail des Vorgangs zu verfolgen.",
+   "takeaway": "Beobachte beim Murmelspiel oder Billard, wie eine Kugel auf eine andere trifft, und sieh, welche langsamer und welche schneller wird.",
+   "sourceQuote": "Die Bewegungsmenge, die sich aus der Summe der nach denselben Seiten gerichteten Bewegungen und der Differenz der nach entgegengesetzten Seiten gerichteten ergibt, erleidet durch die gegenseitige Wirkung der Körper untereinander keine Veränderung.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Korollar III (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dieses dritte Korollar folgt aus dem zweiten und dritten Gesetz zusammen. Wenn zwei Körper gleich stark und in entgegengesetzte Richtungen aufeinander einwirken, muss der andere Körper an Bewegung nach links genau so viel gewinnen, wie der eine nach rechts gewinnt. Addiert man die Bewegungsmengen in die eine Richtung und zieht diejenigen in die Gegenrichtung ab, ändert sich die Summe nicht.\n\nNewton rechnet Beispiele mit Zahlen durch. So holt etwa ein Körper mit mehr Materie einen langsameren ein. Sie stoßen zusammen, und Newton zählt mehrere Arten auf, wie sich die Bewegung anschließend verteilen kann. In jedem Fall bleibt ihr Gesamtbetrag gleich. Heute nennt man das Impulserhaltung und wendet sie bei allem an, von Raketen bis zu Experimenten mit Teilchen.\n\nZweierlei ist zu beachten. Die Regel setzt eine Gruppe von Körpern voraus, die sich selbst überlassen sind; eine äußere Kraft wie die Reibung am Boden verändert die Summe. Und die Bewegungsenergie ist eine andere Sache: Bei einem Unfall geht ein großer Teil davon in Wärme und in die Verformung von Metall über, auch wenn die Summe der Impulse weiterhin stimmt.",
+   "bridgePrompt": "Was passiert mit mir, wenn ich jemandem einen Stoß gebe?",
+   "question": "Wann bleibt die gesamte Bewegungsmenge einer Gruppe von Körpern gleich?",
+   "options": [
+    "Wenn die Körper ausschließlich aufeinander einwirken",
+    "Wenn jeder Körper der Gruppe sein eigenes Tempo beibehält",
+    "Wenn sich alle Körper in dieselbe Richtung bewegen"
+   ]
+  },
+  "principia-newton-013": {
+   "headline": "Innere Kräfte ändern die Schwerpunktbewegung nicht",
+   "insight": "Wie wild die Teile einer Gruppe auch aneinander zerren und aufeinander drücken, ihr gemeinsamer Schwerpunkt bewegt sich ungestört weiter. Newton zeigt, dass er in Ruhe bleibt oder sich mit gleichbleibendem Tempo geradlinig bewegt. Nur etwas von außen kann ihn umlenken, beschleunigen oder anhalten.",
+   "takeaway": "Beobachte einen Wasserspringer oder eine Turnerin und verfolge die Bewegung der Körpermitte statt der Arme und Beine.",
+   "sourceQuote": "Der gemeinsame Schwerpunkt zweier oder mehrerer Körper ändert seinen Zustand der Bewegung oder Ruhe durch die gegenseitigen Wirkungen der Körper untereinander nicht; daher befindet sich der gemeinsame Schwerpunkt aller aufeinander wirkenden Körper (unter Ausschluss äußerer Wirkungen und Hindernisse) entweder in Ruhe oder er bewegt sich gleichförmig in einer geraden Linie.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Korollar IV (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Das vierte Korollar baut auf dem vorangegangenen auf. Wenn Körper bei gegenseitiger Einwirkung ihre gesamte Bewegungsmenge nicht ändern können, können sie auch die Bewegung ihres gemeinsamen Schwerpunktes nicht ändern. Der Schwerpunkt ist der Gleichgewichtspunkt der ganzen Gruppe. Ist ein Körper schwerer, liegt der Punkt näher bei ihm.\n\nNewton brauchte dieses Ergebnis für die Himmelsmechanik. Später, in Buch III, argumentiert er, dass der Schwerpunkt von Sonne und Planeten der wahre Ruhepunkt des Systems ist und dass sich die Sonne selbst ein wenig um ihn bewegt.\n\nEine in der Luft zerplatzende Granate veranschaulicht den Gedanken gut. Ihre Stücke fliegen in alle Richtungen, ihr gemeinsamer Schwerpunkt folgt aber für einen Augenblick weiter der Bahn, auf der sich die ganze Granate bewegt hat. Allerdings darf man die äußeren Kräfte nicht unterschlagen. Schwerkraft und Luftwiderstand wirken auf jeden geworfenen Gegenstand; daher folgt der Schwerpunkt auf der Erde gewöhnlich einer Kurve statt einer geraden Linie.",
+   "bridgePrompt": "Kann eine Gruppe durch ihre eigenen inneren Kräfte den Kurs ändern?",
+   "question": "Was kann die Bewegung des gemeinsamen Schwerpunktes einer Gruppe ändern?",
+   "options": [
+    "Eine starke Anziehung zwischen zwei Mitgliedern der Gruppe",
+    "Eine Kraft, die von außerhalb der Gruppe auf sie einwirkt",
+    "Ein Zusammenstoß zwischen den schwersten Mitgliedern der Gruppe"
+   ]
+  },
+  "principia-newton-014": {
+   "headline": "Bei gleichförmiger Fahrt läuft alles wie im Stillstand",
+   "insight": "Gießt du in einem ruhig fahrenden Zug ein Getränk ein, fließt es genauso in den Becher wie zu Hause. Newton formuliert die Regel dahinter. Dinge in einem Raum bewegen sich in gleicher Weise zueinander, ob der Raum stillsteht oder mit gleichbleibendem Tempo geradlinig dahingleitet.",
+   "takeaway": "Lass in einem ruhig fahrenden Zug eine Münze in deine Handfläche fallen und sieh: Sie landet da, wo sie auch zu Hause landen würde.",
+   "sourceQuote": "Die Bewegungen der in einem gegebenen Raum eingeschlossenen Körper sind untereinander dieselben, ob jener Raum in Ruhe ist oder sich gleichförmig in gerader Linie ohne jegliche Kreisbewegung vorwärts bewegt.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Korollar V (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dies ist das fünfte Korollar zu den Bewegungsgesetzen. Newtons Beweis ist kurz. Eine gleichbleibende Geschwindigkeit, die alle Körper gemeinsam haben, ändert die Unterschiede zwischen ihren Bewegungen nicht, und Zusammenstöße hängen nur von diesen Unterschieden ab. Als anschaulichen Beweis führt er ein Schiff an: Alle Bewegungen an Bord verlaufen gleich, ob das Schiff ruht oder gleichförmig segelt.\n\nGalilei hatte dasselbe Beispiel in seinem Buch über die beiden Weltsysteme verwendet. Er bat seine Leser, sich Schmetterlinge und tropfendes Wasser in einer geschlossenen Schiffskabine vorzustellen. Der Gedanke half, all denen zu antworten, die meinten, wir würden es spüren, wenn sich die Erde bewegte.\n\nNewton benennt die Grenzen genau. Die Bewegung muss gleichförmig und geradlinig sein, ohne Drehung. Wenn ein Zug bremst oder eine enge Kurve fährt, schwappt das Getränk tatsächlich über. Einstein dehnte das Prinzip später auch auf Licht aus, und es wurde zum Ausgangspunkt seiner speziellen Relativitätstheorie.",
+   "bridgePrompt": "Warum spüre ich nicht, wie die Erde um die Sonne rast?",
+   "question": "Wann bewegen sich Dinge an Bord eines Schiffes, als würde es stillstehen?",
+   "options": [
+    "Wenn das Schiff mit gleichbleibendem Tempo einen weiten Kreis fährt",
+    "Wenn das Schiff auf gerader Bahn langsam an Geschwindigkeit gewinnt",
+    "Wenn das Schiff mit gleichbleibendem Tempo geradeaus fährt"
+   ]
+  },
+  "principia-newton-015": {
+   "headline": "Zusammenstöße müssen nicht vollkommen elastisch sein",
+   "insight": "Newton ahnt einen Einwand: Vielleicht gilt seine Regel für Zusammenstöße nur bei vollkommen harten oder elastischen Kugeln, die es gar nicht gibt. Er erwidert, dass sie genauso gut mit weichen Kugeln funktioniert. Die Weichheit ändert, wie weit die Dinge zurückprallen, doch was die eine Kugel abgibt, nimmt die andere nach wie vor in gleichem Maß auf.",
+   "takeaway": "Lass einen Gummiball und ein zusammengerolltes Paar Socken aus Hüfthöhe fallen und beobachte, wie unterschiedlich sie aufkommen.",
+   "sourceQuote": "Um aber einem Einwand vorzubeugen, den man vielleicht gegen die Regel erheben könnte, zu deren Beweis dieses Experiment angestellt wurde, als ob diese Regel voraussetze, dass die Körper entweder vollkommen hart oder wenigstens vollkommen elastisch seien (während in der Natur keine solchen Körper zu finden sind), muss ich hinzufügen, dass die von uns beschriebenen Experimente, die keineswegs von jener Eigenschaft der Härte abhängen, bei weichen Körpern ebenso gut gelingen wie bei harten.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Scholium (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "In der Anmerkung nach den Bewegungsgesetzen beschreibt Newton Versuche mit Kugeln, die wie Pendel an Fäden hingen. Er ließ sie aufeinander zuschwingen, maß anschließend, wie weit jede wieder aufstieg, und korrigierte sogar den bremsenden Einfluss der Luft. Was die eine Kugel an Bewegungsmenge verlor, gewann die andere hinzu.\n\nDann erprobte er verschiedene Materialien: fest gewickelte Wolle, Stahl, Kork und Glas. Stahlkugeln prallten fast mit demselben Tempo auseinander, mit dem sie aufeinandergetroffen waren. Bei Glas waren es etwa fünfzehn Sechzehntel und bei Wolle nur etwa fünf Neuntel. Jedes Material hatte beim Rückprall seinen eigenen, gleichbleibenden Anteil. Das dritte Gesetz galt für alle.\n\nPhysiker sagen heute, dass der Impuls bei jedem Zusammenstoß erhalten bleibt, während die Bewegungsenergie nur bei vollkommen elastischen Stößen vollständig erhalten bleibt. Newton verwendete diese Begriffe nicht. Er räumte vielmehr ein, dass sein Idealfall in der Natur nie vorkommt, und zeigte dann mit wirklichen Materialien, wie viel das ausmacht.",
+   "bridgePrompt": "Woher weiß ich, ob eine Regel auch unter nicht idealen Bedingungen gilt?",
+   "question": "Was sagt Newton über die Verwendung weicher Körper in seinen Versuchen?",
+   "options": [
+    "Sie bestätigen die Regel ebenso gut wie harte Körper",
+    "Sie prallen genauso schnell zurück wie die harten Körper",
+    "Sie widerlegen die Regel, weil sie gar nicht zurückprallen"
+   ]
+  },
+  "principia-newton-016": {
+   "headline": "Maschinen tauschen Weg gegen Kraft",
+   "insight": "Ein Hebel oder ein Flaschenzug schenkt dir nichts. Newton sagt, jede Maschine funktioniert nach demselben Prinzip: Wird die Bewegung langsamer, steigt die Kraft; wird sie schneller, sinkt die Kraft. So kannst du mit geringer, gleichmäßiger Anstrengung eine schwere Last anheben, solange du hinnimmst, dass sie langsam steigt.",
+   "takeaway": "Drücke eine Tür zunächst nahe am Scharnier und dann nahe am Griff auf und spüre, wo du mehr Kraft brauchst.",
+   "sourceQuote": "Die Wirksamkeit und der Nutzen der Maschinen bestehen allein darin, dass wir durch Verminderung der Geschwindigkeit die Kraft vermehren können und umgekehrt; daraus ergibt sich für alle Arten geeigneter Maschinen die Lösung der Aufgabe, mit gegebener Kraft eine gegebene Last zu bewegen oder mit gegebener Kraft einen beliebigen anderen gegebenen Widerstand zu überwinden.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Axiome oder Bewegungsgesetze, Scholium (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Die Anmerkung nach den Bewegungsgesetzen endet mit Maschinen. Newton geht die Waage, den Flaschenzug, die Räder einer Uhr, die Schraube und den Keil durch und zeigt, dass alle derselben Regel gehorchen. Wer den Griff bedient, bewegt ihn weit oder schnell; die Last bewegt sich wenig und langsam. Stehen Geschwindigkeiten und Kräfte auf diese Weise im Gleichgewicht, bleibt die Maschine in Ruhe. Ein wenig zusätzliche Kraft genügt, um sie in Bewegung zu setzen.\n\nNewton erhebt hier nicht den Anspruch, Mechanik zu lehren. Er will zeigen, wie umfassend das dritte Gesetz gilt, weil die Kraft desjenigen, der die Maschine bedient, und der Widerstand der Last einander stets als Wirkung und Gegenwirkung entsprechen.\n\nHeute sagt man: Arbeit ist Kraft mal Weg. Eine einfache Maschine kann nicht mehr Arbeit abgeben, als man hineinsteckt. In der Praxis gibt sie weniger ab, weil durch die Reibung ihrer Teile etwas davon verloren geht. Auch Newton erwähnt das und erklärt, dass zusätzliche Kraft nötig ist, um die Reibung zu überwinden.",
+   "bridgePrompt": "Wo in meinem Zuhause tausche ich einen längeren Weg gegen weniger Anstrengung?",
+   "question": "Was ermöglichen uns Maschinen nach Newton?",
+   "options": [
+    "Kraft gewinnen, indem wir etwas Geschwindigkeit aufgeben",
+    "Kraft und Geschwindigkeit bei gleicher Anstrengung gewinnen",
+    "Kraft gewinnen, ohne dass sich die Geschwindigkeit ändert"
+   ]
+  },
+  "principia-newton-017": {
+   "headline": "Näher als jeder denkbare Abstand heißt gleich",
+   "insight": "Zwei Größen können sich immer weiter annähern, bis ihr Unterschied kleiner ist als jeder beliebige Abstand, den du nennen kannst. Wähle eine Haaresbreite, und sie kommen sich näher als das; wähle etwas Kleineres, und auch diesen Abstand unterschreiten sie. Newton sagt, solche Größen werden schließlich gleich, denn jeder verbleibende Unterschied wäre eine Schranke, die sie nie unterschreiten könnten.",
+   "takeaway": "Falte einen Papierstreifen immer wieder in der Mitte und beobachte, wie der sichtbare Teil immer kleiner wird und gegen null schrumpft.",
+   "sourceQuote": "Größen und Verhältnisse von Größen, die in endlicher Zeit beständig der Gleichheit zustreben und vor Ablauf dieser Zeit einander so nahe kommen, dass ihr Unterschied kleiner ist als jeder vorgegebene Unterschied, werden zuletzt gleich.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Abschnitt I, Lemma I (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dies ist Lemma I, der erste Schritt in der Mathematik des ersten Buches. Newtons Beweis besteht aus einem Satz. Angenommen, die Größen wären am Ende nicht gleich, und ihr Unterschied hieße D. Dann könnten sie einander niemals auf weniger als D nahekommen, was der Voraussetzung widerspricht.\n\nEr brauchte den Gedanken, weil sich die Bewegung entlang einer Kurve in jedem Augenblick verändert. Indem er untersuchte, was geschieht, wenn die Zeitschritte kleiner werden, konnte er gekrümmte Bahnen exakt statt nur näherungsweise behandeln. Diese Art zu argumentieren gehört zur Infinitesimalrechnung, die Newton und Leibniz jeweils im siebzehnten Jahrhundert entwickelten.\n\nNewtons Rede von „letzten“ und „verschwindenden“ Größen irritierte manche Leser, und der Philosoph George Berkeley machte sich im achtzehnten Jahrhundert darüber lustig. Mathematiker des neunzehnten Jahrhunderts formulierten eine strengere Definition des Grenzwertes. Ihr Kern ist in diesem Lemma noch erkennbar: Bloße Nähe reicht nicht; entscheidend ist, jeden beliebig kleinen Abstand unterschreiten zu können.",
+   "bridgePrompt": "Wann ist ständiges Näherkommen so gut wie Ankommen?",
+   "question": "Warum müssen die beiden Größen in Newtons Lemma schließlich gleich werden?",
+   "options": [
+    "Sie waren anfangs gleich und nie weit voneinander entfernt",
+    "Sie kommen sich näher als jeder beliebig gewählte Abstand",
+    "Sie bleiben bei einem kleinen Abstand zueinander stehen"
+   ]
+  },
+  "principia-newton-018": {
+   "headline": "Schmale Streifen messen gekrümmte Flächen",
+   "insight": "Formen mit gekrümmten Rändern sind schwer zu vermessen, gerade Streifen dagegen leicht. Newton füllt eine gekrümmte Figur mit schmalen senkrechten Streifen, die dann immer dünner und zahlreicher werden. Die gestufte Kante schmiegt sich immer enger an die Kurve, bis im Grenzfall die Streifen und die gekrümmte Figur genau denselben Flächeninhalt haben.",
+   "takeaway": "Zeichne den Umriss einer Tasse auf kariertes Papier und zähle dann die Kästchen darin, um die Fläche des Kreises zu schätzen.",
+   "sourceQuote": "Daher wird die letzte Summe dieser verschwindenden Parallelogramme in allen Teilen mit der krummlinigen Figur übereinstimmen.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch I, Abschnitt I, Lemma III, Korollar 1 (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dieses Korollar folgt unmittelbar auf zwei Lemmata, in denen eine gekrümmte Fläche mit Streifen gefüllt wird. Newton zeichnet eine Reihe von Streifen innerhalb der Kurve und eine weitere Reihe, die ein wenig über die Kurve hinausragt. Der Unterschied zwischen beiden Reihen lässt sich zu einem einzigen schmalen rechteckigen Block zusammensetzen, der gegen null schrumpft, wenn die Streifen immer schmaler werden. Die gekrümmte Figur liegt zwischen beiden Streifenreihen.\n\nDer Gedanke hat alte Wurzeln. Bereits fast zweitausend Jahre zuvor hatte Archimedes den Kreis vermessen, indem er ihn zwischen Figuren mit geraden Seiten einschloss. Newtons Variante gehört zur Entstehung der Infinitesimalrechnung. Studierende begegnen ihr heute noch, wenn sie lernen, den Flächeninhalt unter einer Kurve zu berechnen.\n\nEin Detail übersieht man leicht. Keine endliche Anzahl von Streifen entspricht genau der gekrümmten Figur. Die Übereinstimmung gilt für den Grenzwert, also den Wert, dem sich die Summen nähern. Genau das meint Newton mit seinem Wort „verschwindend“. In der Praxis nutzt ein Computer viele schmale Streifen und hört auf, sobald der Fehler klein genug ist.",
+   "bridgePrompt": "Wie misst man etwas, das keine geraden Ränder hat?",
+   "question": "Was geschieht, wenn die Streifen immer schmaler und zahlreicher werden?",
+   "options": [
+    "Ihr gesamter Flächeninhalt wird größer als der jeder gekrümmten Figur",
+    "Ihr gesamter Flächeninhalt nimmt ab, bis nichts mehr übrig ist",
+    "Ihr gesamter Flächeninhalt stimmt schließlich mit dem der gekrümmten Figur überein"
+   ]
+  },
+  "principia-newton-019": {
+   "headline": "Der Widerstand hängt vom umgebenden Medium ab",
+   "insight": "Wasser bremst einen bewegten Ball viel stärker als Luft, vor allem, weil Wasser dichter ist. Newton berechnete diesen Widerstand auf dem Papier und überprüfte ihn dann anhand fallender Kugeln. Bei Kugeln gleicher Größe und Geschwindigkeit stieg der Strömungswiderstand proportional zur Dichte des umgebenden Mediums.",
+   "takeaway": "Führe deine offene Hand erst durch die Luft und dann mit derselben Geschwindigkeit durch Badewasser und spüre den Widerstand.",
+   "sourceQuote": "Unsere Theorie stellt also bis auf eine sehr geringe Abweichung den ganzen Widerstand richtig dar, den Kugeln bei ihrer Bewegung in Luft oder Wasser erfahren; dieser erweist sich bei Kugeln gleicher Geschwindigkeiten und Größen als proportional zu den Dichten der Fluide.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch II, Abschnitt VII, Scholium (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Der Satz fasst eine lange Reihe von Experimenten in Buch II zusammen. Newton ließ kleine Kugeln durch ein hohes, mit Wasser gefülltes Holzgefäß sinken und maß die Zeiten. Er berichtet auch von Versuchen an der St.-Pauls-Kathedrale in London. Dort ließ man Glaskugeln, von denen einige mit Quecksilber und andere mit Luft gefüllt waren, zusammen von der Spitze der Kirche fallen. Newton verglich die gemessenen Zeiten mit den Zeiten, die sich aus seiner Theorie ergaben.\n\nWenige Zeilen später vergleicht er diese Ergebnisse mit seinen früheren Pendelversuchen in Luft, Wasser und Quecksilber. Sie deuteten auf dasselbe Ergebnis hin, doch Newton vertraute den fallenden Körpern mehr, weil ein Pendel das Medium, durch das es schwingt, ständig in Bewegung versetzt.\n\nDie Regel gilt unter bestimmten Bedingungen recht gut. Bei gewöhnlichen Geschwindigkeiten steigt der Strömungswiderstand einer Kugel tatsächlich mit der Dichte. Bei sehr kleinen oder langsamen Objekten, wie einem Staubkorn oder einer Perle, die in Honig sinkt, kommt es mehr auf die Zähflüssigkeit an. Die Oberflächenstruktur zählt ebenfalls, weshalb Golfbälle kleine Vertiefungen haben.",
+   "bridgePrompt": "Warum ist es so viel anstrengender, im Wasser zu laufen als an Land?",
+   "question": "Wovon hängt der Strömungswiderstand bei gleichen Kugeln mit gleichem Tempo ab?",
+   "options": [
+    "Vom Gewicht des Materials im Inneren der Kugeln",
+    "Von der Dichte des Mediums, das die Kugeln umgibt",
+    "Von der Tiefe des Mediums unterhalb der Kugeln"
+   ]
+  },
+  "principia-newton-020": {
+   "headline": "Die Wirbeltheorie muss zu den Umlaufbahnen passen",
+   "insight": "Eine schöne Geschichte darüber, wie etwas funktioniert, muss trotzdem zu den Zahlen passen. Viele Menschen glaubten, die Planeten würden von gewaltigen Wirbeln aus unsichtbarer Materie mitgerissen. Newton sagt, dann müssten sich die Wirbel genau mit dem Tempo drehen, das die Planeten wirklich haben. Mit dieser Prüfung wendet er sich gegen die Theorie.",
+   "takeaway": "Du ahnst, warum die Milch so früh ausgeht? Prüfe deine Vermutung daran, was jeden Tag wirklich passiert.",
+   "sourceQuote": "Werden darum jene Planeten in Wirbeln herumgeführt, die sich um Jupiter und die Sonne drehen, so müssen sich die Wirbel nach jenem Gesetze drehen.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch II, Abschnitt IX, Scholium (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Die Wirbeltheorie stammte vom französischen Philosophen René Descartes und war in Europa weit verbreitet. Man konnte sie sich leicht vorstellen, denn Blätter in einem Bach kreisen tatsächlich in einem Strudel. Gegen Ende von Buch II nimmt Newton die Theorie ernst genug, um zu berechnen, wie sich ein solcher Wirbel drehen würde.\n\nAstronomen kannten bereits eine von Kepler entdeckte Regel, die den Abstand eines Planeten von der Sonne mit der Zeit verknüpft, die er für einen Umlauf braucht. Dieselbe Regel gilt für die Monde des Jupiter. Newtons Wirbelmodell ergab einen anderen Zusammenhang zwischen Abstand und Zeit und passte daher nicht. Newton überlässt es anderen, einen Weg zur Rettung der Theorie zu finden.\n\nSeine Rechnung beruhte auf Annahmen über das Verhalten von Fluiden, in denen spätere Mathematiker Fehler fanden. Die Wirbeltheorie setzte sich dennoch nicht durch, vor allem, weil die Gravitation so viel mehr erklärte. Was blieb, war die Forderung selbst: Eine Erklärung der Planetenbewegungen muss die richtigen Umlaufzeiten ergeben; eine einleuchtende Vorstellung reicht nicht aus.",
+   "bridgePrompt": "Welche meiner Erklärungen habe ich nie an den Tatsachen überprüft?",
+   "question": "Was müssen Wirbel tun, wenn sie die Planeten wirklich mit sich führen?",
+   "options": [
+    "Sich so schnell drehen, wie es den bekannten Umlaufzeiten entspricht",
+    "Sich in jeder Entfernung mit genau derselben Geschwindigkeit drehen",
+    "Sich immer schneller drehen, je älter die Planeten werden"
+   ]
+  },
+  "principia-newton-021": {
+   "headline": "Die Schwerkraft reicht bis zu den Himmelskörpern",
+   "insight": "Die Kraft, die einen Apfel zu Boden zieht, hält auch den Mond auf seiner Bahn. Für alles, was die Planeten auf ihren Umlaufbahnen hält, hatte Newton bisher einen neutralen Namen benutzt: Zentripetalkraft. Jetzt gibt er diesen Namen auf. Die Belege zeigen, dass diese Kraft die Schwerkraft ist, und so wird er sie nennen.",
+   "takeaway": "Schau heute Abend zum Mond hinauf und stell dir vor, wie er um die Erde fällt, wie ein Ball, der niemals landet.",
+   "sourceQuote": "Die Kraft, welche die Himmelskörper in ihren Bahnen hält, wurde bisher Zentripetalkraft genannt; da sich nun aber gezeigt hat, dass sie keine andere als eine Gravitationskraft sein kann, wollen wir sie fortan Schwerkraft nennen.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Proposition V, Scholium (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Diese kurze Anmerkung steht am Anfang von Buch III, wo Newton von reiner Mathematik zum wirklichen Sonnensystem übergeht. Unmittelbar zuvor hat er seinen berühmten Vergleich angestellt. Er berechnete, wie schnell der Mond zur Erde hin fällt, berücksichtigte seine Entfernung und stellte fest, dass die Anziehung mit der Gewichtskraft gewöhnlicher Dinge auf der Erdoberfläche übereinstimmt.\n\nDann wendet er dieselbe Überlegung auf die Monde des Jupiter und des Saturn sowie auf die Planeten an, die die Sonne umkreisen. In seinen Regeln für das Schlussfolgern am Anfang von Buch III steht, dass gleichen Wirkungen gleiche Ursachen zugeschrieben werden sollen. Also genügt für sie alle eine einzige Kraft.\n\nViele Menschen vor Newton hatten geglaubt, dass der Himmel eigenen, anderen Gesetzen folge als die Erde. Dieser Schritt trug dazu bei, diese Auffassung zu überwinden. Einsteins allgemeine Relativitätstheorie beschreibt die Gravitation heute genauer als Krümmung von Raum und Zeit, liefert aber für den größten Teil des Sonnensystems nahezu dieselben Ergebnisse.",
+   "bridgePrompt": "Was sieht noch nach zwei verschiedenen Dingen aus, könnte sich aber als ein und dasselbe herausstellen?",
+   "question": "Was sagt Newton nun über die Kraft, die die Planeten auf ihren Bahnen hält?",
+   "options": [
+    "Es ist eine Kraft, die nur unter Himmelskörpern vorkommt",
+    "Es ist eine Kraft, deren Natur noch völlig unbekannt ist",
+    "Es ist dieselbe Schwerkraft, die wir von der Erde kennen"
+   ]
+  },
+  "principia-newton-022": {
+   "headline": "Schwerkraft und Magnetismus verhalten sich unterschiedlich",
+   "insight": "Die Schwerkraft zieht alles an, und zwar entsprechend der vorhandenen Materiemenge. Ein Magnet ist wählerischer. Er zieht Eisen stark an, einige andere Dinge schwach und die meisten gar nicht. Newton sieht darin einen Beweis, dass es zwei verschiedene Kräfte sind, obwohl beide etwas über einen Abstand hinweg anziehen.",
+   "takeaway": "Halte einen Kühlschrankmagneten an fünf Gegenstände in deiner Küche und sieh, wie viele davon er ignoriert.",
+   "sourceQuote": "Die Kraft der Schwere ist von anderer Natur als die Kraft des Magnetismus; denn die magnetische Anziehung ist der Menge der angezogenen Materie nicht proportional.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Proposition VI, Korollar 5 (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Der Vergleich steht in Buch III, nachdem Newton gezeigt hat, dass das Gewicht proportional zur Menge der Materie ist. Er prüfte dies mit Pendeln aus Gold, Silber, Blei, Glas, Sand, Salz, Holz, Wasser und Weizen, die sich alle gleich verhielten. Kein Stoff entzog sich der Schwerkraft oder erfuhr mehr als den ihm entsprechenden Anteil.\n\nDer Magnetismus besteht diese Prüfung nicht. Newton fügt zwei weitere Unterschiede hinzu. Der Magnetismus eines Körpers lässt sich verstärken oder abschwächen, und mit zunehmender Entfernung nimmt er in einem anderen Verhältnis ab. Newton schätzte dieses Verhältnis anhand einiger Beobachtungen ab, die er selbst als grob bezeichnet, und beanspruchte dafür keine große Genauigkeit.\n\nDiesen Vergleich brauchte es, weil Magnete das bekannteste Beispiel für Anziehung aus der Ferne waren und frühere Autoren, darunter Kepler, eine magnetische Ursache für die Bewegung der Planeten vermutet hatten. Heute betrachten Physiker den Magnetismus als Teil des Elektromagnetismus und die Gravitation als etwas Eigenständiges. Newtons Unterscheidung hat sich also bewährt.",
+   "bridgePrompt": "Warum hebt ein Magnet einen Nagel an, aber keine Münze?",
+   "question": "Worin unterscheidet sich die Anziehung eines Magneten nach Newton von der Schwerkraft?",
+   "options": [
+    "Sie wirkt nicht über einen Abstand zwischen Körpern hinweg",
+    "Sie wird nicht schwächer, wenn man die Körper voneinander entfernt",
+    "Sie hängt nicht allein von der Menge der Materie ab"
+   ]
+  },
+  "principia-newton-023": {
+   "headline": "Auch die Sonne bewegt sich um einen Mittelpunkt",
+   "insight": "Selbst die Sonne steht nicht vollkommen still. So wie die Sonne die Planeten anzieht, ziehen auch die Planeten an ihr. Daher bewegt sie sich um den Schwerpunkt des ganzen Systems. Weil die Sonne so viel schwerer ist als alle Planeten zusammen, liegt dieser Punkt nie weit von ihr entfernt, und ihre Bewegung bleibt gering.",
+   "takeaway": "Balanciere einen Löffel auf einem Finger und achte darauf, wie nah der Gleichgewichtspunkt am schweren Ende liegt.",
+   "sourceQuote": "Dass die Sonne in unaufhörlicher Bewegung begriffen ist, sich aber niemals weit vom gemeinsamen Schwerpunkt aller Planeten entfernt.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Propositionen, Proposition XII, Theorem XII (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Auf den Seiten zuvor argumentiert Newton, dass der gemeinsame Schwerpunkt von Sonne und Planeten der feste Punkt des Systems ist. Nun berechnet er, wo die Sonne liegt. Er vergleicht die Sonne mit Jupiter und setzt ihren gemeinsamen Schwerpunkt knapp außerhalb der Sonnenoberfläche an. Stünden alle Planeten auf derselben Seite, läge der Punkt kaum einen Sonnendurchmesser vom Sonnenmittelpunkt entfernt, erklärt er.\n\nSeine Proposition bot eine neue Antwort auf einen alten Streit. Manche behaupteten, die Erde stehe im Mittelpunkt, andere die Sonne. Für Newton ruht keiner der beiden Himmelskörper genau in der Mitte, obwohl die Sonne ihr sehr nahe kommt.\n\nAstronomen nutzen heute denselben Effekt, um Planeten um andere Sterne aufzuspüren. Der Planet ist meist zu lichtschwach, um ihn zu sehen. Doch der Stern wackelt ein wenig, während beide ihren gemeinsamen Schwerpunkt umkreisen. Newton hielt den Schwerpunkt selbst für wirklich ruhend, während wir wissen, dass sich das ganze Sonnensystem durch die Galaxis bewegt.",
+   "bridgePrompt": "Wen oder was halte ich für unbeweglich, obwohl sich in Wahrheit auch da etwas bewegt?",
+   "question": "Wie bewegt sich die Sonne nach Newton?",
+   "options": [
+    "Sie bewegt sich ständig, bleibt aber dem gemeinsamen Schwerpunkt nahe",
+    "Sie kreist weit entfernt vom gemeinsamen Schwerpunkt der Planeten",
+    "Sie ruht genau im Mittelpunkt, während die Planeten um sie kreisen"
+   ]
+  },
+  "principia-newton-024": {
+   "headline": "Die Drehung verändert die Form eines Planeten",
+   "insight": "Die Schwerkraft zieht die Materie eines Planeten von allen Seiten gleichmäßig an. Dadurch müsste eine vollkommene Kugel entstehen. Doch Planeten drehen sich, und dabei wird ihr mittlerer Teil nach außen gedrückt. Newton schließt daraus, dass sie sich am Äquator wölben und an den Polen ein wenig abgeflacht sein müssen. Die Form eines Planeten verrät dir also etwas über seine Drehung.",
+   "takeaway": "Dreh dich in einem weiten Mantel oder Rock und beobachte, wie der Saum nach außen schwingt.",
+   "sourceQuote": "Die gleiche Gravitation der Teile nach allen Seiten würde den Planeten eine kugelförmige Gestalt verleihen, wäre da nicht ihre tägliche Drehung im Kreise.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Propositionen, Proposition XVIII, Theorem XVI (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Hier beginnt in Buch III ein neues Thema: die Gestalt der Planeten. Newton stellt sich vor, dass sich die Materie nahe dem Äquator infolge der täglichen Drehung heben will. Ist die Materie flüssig, wölbt sie sich dort nach außen und sinkt an den Polen ab, bis sich ein Gleichgewicht einstellt. Er verweist auf Jupiter: Astronomen hatten bereits beobachtet, dass dessen Durchmesser am Äquator größer ist als von Pol zu Pol.\n\nFür die Erde berechnet er dann, dass sich der Durchmesser am Äquator zum Durchmesser durch die Pole ungefähr wie 230 zu 229 verhält. Nicht alle stimmten ihm zu. In den 1730er-Jahren reisten französische Expeditionen nach Lappland und Peru, um das Gelände zu vermessen. Ihre Ergebnisse zeigten, dass die Erde tatsächlich abgeflacht ist.\n\nDer heutige Wert für die Abplattung ist etwas kleiner, etwa 1 zu 298, weil die Erde im Zentrum dichter ist, als Newton angenommen hatte. Die Wölbung ist zu gering, um sie auf einem Foto aus dem Weltraum zu erkennen. Auf solchen Bildern sieht die Erde immer noch vollkommen rund aus.",
+   "bridgePrompt": "Was hat den Boden, auf dem ich lebe, zu einer Kugel geformt?",
+   "question": "Warum sind Planeten nach Newton keine vollkommenen Kugeln?",
+   "options": [
+    "Ihre Entfernung von der Sonne dehnt sie aus",
+    "Ihre tägliche Drehung verändert die runde Gestalt",
+    "Ihre eigene Schwerkraft zieht von einer Seite stärker"
+   ]
+  },
+  "principia-newton-025": {
+   "headline": "Eine Kreisbahn ist nur eine Näherung",
+   "insight": "Newton zeigt seinen Lesern, wo die Grenzen seiner eigenen Rechnung liegen. Er hatte eine Unregelmäßigkeit in der Bewegung des Mondes so berechnet, als hielte der Mond stets den gleichen mittleren Abstand zu uns ein. Der wirkliche Abstand ändert sich, also wird die tatsächliche Abweichung etwas größer oder kleiner sein. Newton überlässt das den Astronomen, die den Himmel beobachten.",
+   "takeaway": "Wenn du das nächste Mal ein Lieblingsrezept an einen Freund weitergibst, schreib eine Zeile dazu, was das Ergebnis verändern könnte.",
+   "sourceQuote": "Bisher haben wir die Variation in einer nicht exzentrischen Bahn untersucht, in welcher nämlich der Mond in seinen Oktanten immer in seiner mittleren Entfernung von der Erde steht. Ist der Mond infolge der Exzentrizität seiner Bahn weiter oder weniger weit von der Erde entfernt, als wenn er sich auf jener Bahn befände, so kann die Variation etwas größer oder etwas kleiner sein als nach dieser Regel. Die Bestimmung des Überschusses oder Mangels anhand der Erscheinungen überlasse ich aber den Astronomen.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Propositionen, Proposition XXIX, Problem X (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Die Bewegung des Mondes ist schwer vorherzusagen, weil ihn sowohl die Erde als auch die Sonne anziehen. Newton widmet in Buch III viele Seiten seinen Unregelmäßigkeiten. Die Variation ist eine davon: Der Mond eilt an bestimmten Punkten jeden Monat ein wenig voraus oder bleibt zurück. Newton löst das Problem zunächst für eine annähernd kreisförmige Bahn mit der Erde in ihrer Mitte.\n\nDann folgt dieser offene Absatz. Die Bahn des Mondes ist in Wirklichkeit länglich, daher ist er zeitweise näher und zeitweise weiter von uns entfernt, als die vereinfachte Vorstellung es zulässt. Newton sagt, in welche Richtungen der Fehler gehen kann und wer ihn messen sollte.\n\nDie genaue Bewegung des Mondes beschäftigte Mathematiker noch über Generationen nach Newton. Sie war auch praktisch bedeutsam, da Seeleute hofften, mit Hilfe des Mondes ihre Position auf See bestimmen zu können. Die einfache Fassung war trotzdem wertvoll. Sie liefert den Großteil der Antwort, und ein ehrlicher Hinweis auf das, was weggelassen wurde, macht ihre Verwendung sicherer.",
+   "bridgePrompt": "Wie erkläre ich anderen, was meine Schätzung nicht berücksichtigt?",
+   "question": "Was hat Newton in dieser Rechnung weggelassen?",
+   "options": [
+    "Die Veränderungen im Tempo des Mondes während eines Monats",
+    "Die Anziehung des Mondes und der Erde durch die Sonne",
+    "Die Veränderungen der Entfernung des Mondes von uns"
+   ]
+  },
+  "principia-newton-026": {
+   "headline": "Gezeiten zeigen zwei Einflüsse der Gravitation",
+   "insight": "Am Meer lässt sich ablesen, wer es anzieht. Mond und Sonne erzeugen beide Gezeiten, manchmal gemeinsam, manchmal wirken sie einander entgegen. Newton vergleicht den größten mit dem kleinsten Tidenhub. Aus diesem Unterschied berechnet er, wie stark der Mond im Vergleich zur Sonne am Wasser zieht.",
+   "takeaway": "Such einen Gezeitenkalender für einen beliebigen Küstenort heraus und finde die Tage mit dem höchsten Wasserstand in diesem Monat.",
+   "sourceQuote": "Die Kraft des Mondes, das Meer zu bewegen, ist aus ihrem Verhältnis zur Kraft der Sonne abzuleiten, und dieses Verhältnis ist aus dem Verhältnis der Bewegungen des Meeres zu entnehmen, welche die Wirkungen jener Kräfte sind.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Propositionen, Proposition XXXVII, Problem XVIII (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Newton hatte in Buch III bereits erklärt, warum es Gezeiten gibt. Hier sucht er nach einem Zahlenwert. Bei Neumond und Vollmond stehen Sonne und Mond auf einer Linie, und ihre Wirkungen addieren sich. Bei Halbmond wirken sie einander entgegen. Der größte Tidenhub zeigt also die Summe der beiden Kräfte, der kleinste ihren Unterschied.\n\nSeine Daten entnimmt er Samuel Sturmy, der die Gezeiten flussabwärts von Bristol beobachtet hatte. Das Wasser stieg bei den Höchstständen im Frühjahr und Herbst um etwa fünfundvierzig Fuß, bei Halbmond nur um etwa fünfundzwanzig. Nach einigen Korrekturen kam Newton auf eine Wirkung des Mondes, die etwa viereinhalbmal so groß war wie die der Sonne.\n\nDas war zu hoch. Der heute anerkannte Wert liegt etwas über zwei. Die Methode war schlüssig, aber in einem engen Meeresarm wie dem bei Bristol fällt der Tidenhub wegen der Form der Küste größer aus. Daher ist er ein schlechtes Maß für die Kräfte am Himmel. Die Überlegung bleibt richtig, nur der Maßstab, den Newton benutzte, war verbogen.",
+   "bridgePrompt": "Wie kann ich zwei Ursachen unterscheiden, wenn sie immer gemeinsam wirken?",
+   "question": "Wie berechnet Newton die Gezeitenwirkung des Mondes auf das Meer?",
+   "options": [
+    "Er vergleicht den größten und den kleinsten Tidenhub",
+    "Er misst, wie lange das Meer jeden Tag zum Ansteigen braucht",
+    "Er misst die Tiefe des Meeres in mehreren Häfen"
+   ]
+  },
+  "principia-newton-027": {
+   "headline": "Der Mond dreht sich mit seinem Umlauf",
+   "insight": "Wir sehen immer dieselbe Seite des Mondes, und nach Newton kann der Mond in keiner anderen Stellung zur Ruhe kommen. Wäre der Mond zur Seite gedreht, würden schwache Kräfte ihn wie ein sehr träges Pendel langsam zurückschwingen lassen. Dass uns stets dieselbe Seite zugewandt ist, bedeutet auch, dass sich der Mond auf jedem Umlauf um die Erde einmal um seine Achse dreht.",
+   "takeaway": "Geh einmal um einen Stuhl herum, während du ihm stets zugewandt bleibst, und achte darauf, dass du dabei nacheinander jede Wand anschaust.",
+   "sourceQuote": "Daher kommt es, dass stets dieselbe Seite des Mondes der Erde zugewandt ist; auch kann der Körper des Mondes unmöglich in irgendeiner anderen Stellung zur Ruhe kommen, sondern würde stets durch eine schwankende Bewegung in diese Lage zurückkehren; jene Schwankungen müssen jedoch außerordentlich langsam sein wegen der Schwäche der Kräfte, die sie erregen, sodass die Seite des Mondes, die stets der Erde zugewandt sein sollte, aus dem in Prop. XVII angegebenen Grunde dem anderen Brennpunkt der Mondbahn zugewandt werden kann, ohne sogleich zurückgezogen und wieder der Erde zugekehrt zu werden.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Proposition XXXVIII, Korollar (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Unmittelbar davor untersucht Newton die Gestalt des Mondes. Er folgert, dass die Anziehung der Erde ihn ein wenig entlang der Linie zu uns hin strecken müsste, so wie die Anziehung des Mondes hier Gezeiten verursacht. Ein Körper dieser Gestalt hat eine natürliche Gleichgewichtslage, bei der seine lange Achse zur Erde hin ausgerichtet ist.\n\nEr wusste auch, dass die uns zugewandte Seite nicht vollkommen gleich ausgerichtet bleibt. Weil die Kräfte, die den Mond drehen, so schwach sind, kann sie ein wenig an uns vorbeizeigen, ohne sofort zurückgezogen zu werden. Diese langsame Schwankung nennt man Libration, und dank ihr können Menschen auf der Erde im Laufe der Zeit etwas mehr als die Hälfte der Mondoberfläche sehen.\n\nAstronomen stimmen zu, dass die Schwerkraft den Mond in seiner Lage hält, und ergänzen, wie es dazu kam: Über eine sehr lange Zeit bremsten Gezeiten im Inneren des Mondes seine Drehung, bis sie genau mit seinem Umlauf übereinstimmte. Die Rückseite ist ein wirklicher Ort mit eigenen Tagen und Nächten. Niemand hatte sie gesehen, bis eine sowjetische Raumsonde sie 1959 fotografierte.",
+   "bridgePrompt": "Warum habe ich noch nie die andere Seite des Mondes gesehen?",
+   "question": "Was würde geschehen, wenn die uns zugewandte Seite des Mondes zur Seite gedreht würde?",
+   "options": [
+    "Sie bliebe für alle Zukunft zur Seite gedreht",
+    "Sie würde langsam zurückschwingen, bis sie der Erde zugewandt wäre",
+    "Sie würde fast augenblicklich in ihre frühere Stellung zurückschnellen"
+   ]
+  },
+  "principia-newton-028": {
+   "headline": "Für Kometen gelten dieselben Bewegungsgesetze",
+   "insight": "Kometen erschienen einst wie Besucher, die sich an keine Gesetze halten. Bei Newton gelten für sie dieselben Regeln wie für die Planeten. Sie bewegen sich auf Kurven wie lang gezogenen Ovalen, in deren Brennpunkt die Sonne liegt, und überstreichen in gleichen Zeiten gleich große Flächen. Deshalb rasen Kometen in Sonnennähe und bewegen sich in großer Entfernung ganz langsam.",
+   "takeaway": "Leuchte mit einer Taschenlampe gerade auf eine Wand, neige sie dann langsam und sieh, wie sich der Lichtkreis zu einem Oval streckt.",
+   "sourceQuote": "Dass sich die Kometen auf gewissen Kegelschnitten bewegen, deren Brennpunkte im Mittelpunkt der Sonne liegen, und mit den nach der Sonne gezogenen Radien Flächen beschreiben, die den Zeiten proportional sind.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Propositionen, Proposition XL, Theorem XX (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Die Kurven, die Newton meint, heißen Kegelschnitte, weil sie beim Durchschneiden eines Kegels entstehen. Ein waagerechter Schnitt ergibt einen Kreis, ein schräger eine Ellipse und steilere Schnitte ergeben offene Kurven, die sich nie schließen. In Buch I hatte Newton bewiesen, dass ein Körper, der durch Gravitation zur Sonne gezogen wird, einer dieser Kurven folgen muss.\n\nKometen waren ein Prüffall. Die Planeten haben fast kreisförmige Umlaufbahnen, die alle ungefähr in derselben Ebene liegen. Kometen hingegen kommen aus allen Richtungen auf sehr langen Bahnen. Wenn ein Gesetz zu beiden passt, ist es ein starkes Gesetz. Newton untersuchte den Großen Kometen von 1680 eingehend und verwendete Beobachtungen aus mehreren Ländern.\n\nSein Freund Edmond Halley argumentierte mithilfe dieser Methode, dass man 1531, 1607 und 1682 ein und denselben Kometen gesehen hatte. Halley sagte dessen Wiederkehr voraus, und Ende 1758, nach dem Tod beider Männer, wurde der Komet erneut gesichtet. Wirkliche Kometen weichen etwas von idealen Kurven ab, weil die Planeten sie anziehen und ausströmendes Gas ihnen einen kleinen Stoß versetzt.",
+   "bridgePrompt": "Was kam mir zufällig vor, bis ich das Muster dahinter entdeckte?",
+   "question": "Wie bewegen sich Kometen nach Newton?",
+   "options": [
+    "Auf Kurven, in deren Brennpunkt die Sonne liegt",
+    "Auf geraden Linien, die nahe an der Sonne vorbeiführen",
+    "Auf Kreisen, in deren Mittelpunkt die Sonne liegt"
+   ]
+  },
+  "principia-newton-029": {
+   "headline": "Kometen kehren nicht immer ganz pünktlich zurück",
+   "insight": "Ein verspätet wiederkehrender Komet hat das Gravitationsgesetz nicht gebrochen. Newton erwartet, dass sich Kometen gegenseitig anziehen, und zwar in den fernen, langsamen Abschnitten ihrer Bahnen, wo eine geringe Kraft lange wirken kann. Jeder Umlauf kann also etwas länger oder kürzer dauern als der vorherige.",
+   "takeaway": "Nenne einem Freund für deinen nächsten Besuch eine Zeitspanne und erkläre, was dich verspäten könnte.",
+   "sourceQuote": "Wegen der großen Anzahl der Kometen, der großen Entfernung ihrer Aphelien von der Sonne und der Langsamkeit ihrer Bewegungen in den Aphelien werden sie einander aber durch ihre gegenseitigen Anziehungen stören, sodass ihre Exzentrizitäten und Umlaufzeiten bald ein wenig vergrößert, bald vermindert werden.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Propositionen, Proposition XLII, Problem XXII (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Diese Bemerkung steht gegen Ende von Buch III, nachdem Newton gezeigt hat, wie sich die Bahn eines Kometen aus wenigen Sichtungen berechnen lässt. Im nächsten Satz zieht er selbst die Schlussfolgerung. Wir sollten nicht erwarten, dass derselbe Komet auf genau derselben Bahn oder nach genau derselben Zeit zurückkehrt. Es genügt, wenn die Änderungen nicht größer sind, als solche Anziehungskräfte bewirken können.\n\nDas bekannteste Beispiel kam später. Vor der Rückkehr des Halleyschen Kometen im Jahr 1759 berechneten französische Astronomen unter der Leitung von Alexis Clairaut, dass Jupiter und Saturn ihn verspäten würden. Seine Rückkehr wich ungefähr einen Monat von dem Datum ab, das sie genannt hatten.\n\nZwei Ergänzungen sind nötig. Newton sprach hauptsächlich davon, dass sich Kometen gegenseitig stören, doch die Anziehung durch die großen Planeten ist viel bedeutender, denn Kometen sind sehr leicht. Außerdem entschuldigt der Gedanke nicht jede Abweichung. Eine Störung muss berechnet werden können und zur Abweichung passen, sonst gerät die Theorie tatsächlich in Schwierigkeiten.",
+   "bridgePrompt": "Wie viel Schwankung sollte ich erwarten, bevor ich entscheide, dass etwas nicht stimmt?",
+   "question": "Warum könnte die Wiederkehr eines Kometen etwas von der erwarteten Zeit abweichen?",
+   "options": [
+    "Die Anziehung des Kometen durch die Sonne lässt mit jedem Umlauf nach",
+    "Andere Kometen ziehen ihn an und stören seine lange Bahn",
+    "Der Komet folgt keinem festen Gesetz mehr, sobald er weit entfernt ist"
+   ]
+  },
+  "principia-newton-030": {
+   "headline": "Wer die Gravitation beschreibt, hat sie nicht erklärt",
+   "insight": "Du kannst genau wissen, wie sich etwas verhält, ohne zu wissen, warum. Am Ende seines großen Buches sagt Newton, dass die Gravitation die Bewegungen der Planeten und die Gezeiten erklärt. Dann räumt er ein, dass er die Ursache der Gravitation selbst nicht gefunden hat. Er trennt, was er gezeigt hat, von dem, was er nicht gezeigt hat.",
+   "takeaway": "Beantworte die nächsten Warum-Fragen eines Kindes und sag offen, wenn du an den Punkt kommst, an dem du die Antwort nicht weißt.",
+   "sourceQuote": "Bisher haben wir die Erscheinungen des Himmels und unseres Meeres durch die Kraft der Schwere erklärt, aber die Ursache dieser Kraft noch nicht angegeben.",
+   "sourceCitation": "Mathematische Prinzipien der Naturlehre, Buch III, Allgemeines Scholium (englische Übersetzung von Andrew Motte, Nachdruck 1846; Project Gutenberg #76404)",
+   "deepDive": "Dies stammt aus dem Allgemeinen Scholium, einem abschließenden Essay, den Newton 1713 der zweiten Auflage der Principia hinzufügte. Wenige Zeilen später schreibt er den berühmten Satz: „Ich stelle keine Hypothesen auf.“ Er meint damit, dass er nicht eine Vermutung über die Ursache als gesicherte Erkenntnis ausgeben will. Es genügt, sagt er, dass die Gravitation wirklich existiert und nach den von ihm erläuterten Gesetzen wirkt.\n\nKritiker auf dem europäischen Festland hatten genau diese Lücke bemängelt. Für Leibniz und andere klang eine Anziehung durch den leeren Raum, ohne etwas, das sie übertrug, wie Magie. Newton konnte ihnen keinen Mechanismus nennen, also antwortete er mit Ergebnissen.\n\n1915 gab Einstein eine tiefer gehende Erklärung, nach der Materie Raum und Zeit krümmt und Körper der Krümmung folgen. Das erklärt mehr als Newtons Gesetz. Doch neue Fragen bleiben offen, beispielsweise wie die Gravitation mit der Quantenphysik vereinbar ist. Das Wie zu kennen und weiterhin nach dem Warum zu fragen, bleibt in der Wissenschaft ganz normal.",
+   "bridgePrompt": "Kann ich einer Erklärung vertrauen, die zugibt, dass sie unvollständig ist?",
+   "question": "Was hat Newton nach eigenem Eingeständnis noch nicht gefunden?",
+   "options": [
+    "Welche Bewegungen am Himmel die Gravitation erklären kann",
+    "Welche Wirkung die Gravitation auf die Gezeiten unseres Meeres hat",
+    "Was die Ursache der Gravitation selbst ist"
+   ]
+  }
+ }
+}

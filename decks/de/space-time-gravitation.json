@@ -1,0 +1,384 @@
+{
+ "language": "de",
+ "book": "space-time-gravitation",
+ "title": "Raum, Zeit und Schwere",
+ "author": "Arthur Stanley Eddington",
+ "reviewed": true,
+ "cards": {
+  "space-time-gravitation-001": {
+   "headline": "Der Wettlauf des Lichts endet unentschieden",
+   "insight": "Michelson und Morley prüften, ob Licht für seine Wege in verschiedenen Richtungen unterschiedlich viel Zeit braucht. Als sie die Apparatur drehten, tauschten die beiden Wege ihre Plätze. Doch der erwartete Unterschied blieb aus.",
+   "takeaway": "Dreh beim Ausmessen einer einfachen Zeichnung das Lineal um und achte darauf, ob du je nach seiner Lage etwas anderes abliest.",
+   "sourceQuote": "Um dies zu prüfen, wurde die ganze Apparatur um einen rechten Winkel gedreht, sodass der bisherige Längsweg zum Querweg wurde und umgekehrt. Unsere beiden Wettkämpfer tauschten die Bahnen, doch das Ergebnis war wieder ein Unentschieden.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel I: Die FitzGerald-Kontraktion, S. 16 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 28)",
+   "deepDive": "Die Physiker Albert Michelson und Edward Morley untersuchten eine erwartete Folge der Hypothese, dass sich Licht durch ein ruhendes Medium namens Äther ausbreitet. Die Bewegung des Labors gegenüber diesem angenommenen Medium könnte sich auf zwei senkrecht zueinander verlaufende Lichtwege unterschiedlich auswirken. Wenn dem so wäre, müsste die Apparatur den Unterschied sichtbar machen.\n\nEddington veranschaulicht das Nullergebnis anhand zweier Wettkämpfer, die gleichzeitig ans Ziel gelangen. Die Drehung war ein wichtiger Teil der Untersuchung, denn dabei tauschten die beiden wirklichen Wege ihre Richtungen. Das Ergebnis ließ sich nicht einfach mit der Annahme abtun, dass eine der ursprünglichen Richtungen zufällig günstig gewesen sei.\n\nDas Nullergebnis allein bewies noch nicht alle Aspekte von Einsteins späterer Theorie. Es leistete aber einen wichtigen Beitrag zur Erforschung von Bewegung und Lichtausbreitung. In diesem Beispiel ließ sich eine mathematische Vorhersage leichter im Experiment prüfen, weil man die Apparatur gezielt drehte.",
+   "bridgePrompt": "Warum lässt sich ein vorhergesagter Unterschied gut prüfen, indem man zwei Richtungen vertauscht?",
+   "question": "Was geschah, als die Versuchsapparatur um einen rechten Winkel gedreht wurde?",
+   "options": [
+    "Der erwartete Unterschied zwischen den beiden Wegen blieb aus",
+    "Beim Vertauschen der Wege kehrte sich der erwartete Unterschied um",
+    "Beim Vertauschen der Richtungen verdoppelte sich der erwartete Unterschied"
+   ]
+  },
+  "space-time-gravitation-002": {
+   "headline": "Könnten verschiedene Stoffe sich gleich stark verkürzen?",
+   "insight": "FitzGeralds historische Kontraktionshypothese musste erklären, warum der Versuch mit Holz, Stein und Metall zum gleichen Ergebnis führte. Eddington weist darauf hin, dass die angenommene Verkürzung nicht vom Material der Apparatur abhängen konnte.",
+   "takeaway": "Miss denselben Gegenstand mit einem Holzlineal und mit einem Metalllineal und vergleiche, was du abliest.",
+   "sourceQuote": "Die Bahn ist in der starren materiellen Apparatur vorgegeben, und wir müssen annehmen, dass sich die Länge jedes ihrer Teile ändert, wenn man ihn in verschiedene Richtungen gegenüber dem Ätherstrom dreht. Es zeigt sich, dass die Art des Materials – Metall, Stein oder Holz – für den Versuch keinen Unterschied macht. Die Kontraktion muss für alle Arten von Materie gleich sein; die erwartete Verzögerung hängt allein vom Verhältnis der Geschwindigkeit des Ätherstroms zur Lichtgeschwindigkeit ab, und die Kontraktion, die sie ausgleicht, muss ebenso eindeutig bestimmt sein.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel I: Die FitzGerald-Kontraktion, S. 17 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 29)",
+   "deepDive": "Eddington geht von der Frage aus, warum der erwartete Unterschied bei Messungen mit dem Interferometer ausblieb. Eine historische Antwort war die Vorstellung, dass sich die Abmessungen der Apparatur mit ihrer Ausrichtung gegenüber dem angenommenen Äther veränderten. Es genügte nicht, sich vorzustellen, dass sich die Messskala verbiegt oder dehnt.\n\nHätte der Effekt von der besonderen Elastizität oder Zusammensetzung der Apparatur abgehangen, hätte ein Austausch des Materials ein anderes Ergebnis offenbaren können. Eddington betont, dass das Ausmaß der nötigen Verkürzung genau durch den Unterschied der Lichtlaufzeiten bestimmt war, den sie erklären sollte. In der modernen speziellen Relativitätstheorie bezeichnet die Längenkontraktion einen Zusammenhang zwischen Messungen in verschiedenen Inertialsystemen. Sie ist keine Verformung durch die Bewegung durch einen bevorzugten Äther.\n\nEin Stab hat seine Eigenlänge im eigenen inertialen Ruhesystem. Die historische Hypothese ist in ihrem damaligen Zusammenhang aufschlussreich: Ihre Anforderungen zeigen, warum man das Problem nicht einfach lösen konnte, indem man jedem Stoff eine andere, gerade passende Reaktion zuschrieb. Die Erklärung musste für verschiedene Materialien gelten.",
+   "bridgePrompt": "Warum ist es beim Prüfen einer Erklärung wichtig, dass man mit verschiedenen Materialien dieselbe Beobachtung macht?",
+   "question": "Was verlangte die historische Erklärung durch die Kontraktion?",
+   "options": [
+    "Eine andere Verkürzung für jedes Material der Apparatur",
+    "Dieselbe ausgleichende Verkürzung für jedes Material der Apparatur",
+    "Eine Verkürzung je nach gewöhnlicher Elastizität des Materials"
+   ]
+  },
+  "space-time-gravitation-003": {
+   "headline": "Warum bewegte Beobachter den Uhrenlauf unterschiedlich beurteilen",
+   "insight": "In der speziellen Relativitätstheorie messen zwei Beobachter, die sich gleichförmig zueinander bewegen, mit ihrer eigenen Uhr jeweils die normale Dauer. Dem entsprechenden Vorgang des anderen schreiben sie jeweils eine längere Dauer zu. Eddington veranschaulicht diese Symmetrie der beiden Messungen.",
+   "takeaway": "Notiere in einem Reisetagebuch bei Abfahrts- und Ankunftszeiten, welche Uhr du jeweils benutzt hast.",
+   "sourceQuote": "Er kommt daher zu dem Schluss, dass unsere Zigarre 60 Minuten brannte, also doppelt so lange wie seine eigene. Seine Zigarre brannte nach seiner Uhr 30 Minuten (da sich dieselbe Verzögerung auf Uhr und Zigarre auswirkt); und das war nach unserer Auffassung doppelt so lange wie unsere, denn seine Uhr lief mit halber Geschwindigkeit.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel I: Die FitzGerald-Kontraktion, S. 22 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 34)",
+   "deepDive": "Das Überraschende an der Zeitdilatation ist nicht einfach, dass man Uhren, die sich zueinander bewegen, unterschiedliche Ganggeschwindigkeiten zuschreiben kann. Bei zwei idealen Beobachtern in gleichförmiger Relativbewegung gilt der Vergleich in beide Richtungen. Jeder kann feststellen, dass die Uhr des anderen langsamer geht, wenn er mit seinem eigenen System synchronisierter Uhren misst.\n\nEddington veranschaulicht das Ergebnis anhand alltäglicher Vorgänge, die im jeweiligen Ruhesystem gleich lange dauern. Die historische Passage nimmt Zigarren als Zeitmesser, während moderne Darstellungen ideale Uhren verwenden. Es gibt keinen Grund, das alte Beispiel mit Zigarren selbst auszuprobieren. Es liegt kein Widerspruch vor, denn die Beobachter ordnen entfernten Ereignissen nicht dieselben Zeiten zu.\n\nUm Uhren bei einem späteren tatsächlichen Wiedersehen zu vergleichen, muss man ihre vollständigen Wege durch die Raumzeit betrachten. Das ist ein anderes Experiment als der Vergleich zweier Beobachter in dauerhaft gleichförmiger, geradliniger Bewegung. Sobald wir unterscheiden, was jede Uhr anzeigt und welche Zeiten in einem bestimmten Bezugssystem zugeordnet werden, passen beide Beschreibungen zusammen. Die Vorhersagen vertragen sich also und sind keine widersprüchlichen Angaben zu einer einzigen absoluten Weltzeit.",
+   "bridgePrompt": "Warum müssen wir beim Vergleich von Zeitspannen an weit entfernten Orten wissen, wessen Uhren benutzt werden?",
+   "question": "Was geschieht in Eddingtons Beispiel zweier Beobachter in Relativbewegung?",
+   "options": [
+    "Jeder stellt fest, dass der Vorgang beim anderen ganz zum Stillstand kommt",
+    "Beide stimmen darin überein, dass nur eine der Uhren langsamer geht",
+    "Jeder schreibt dem Vorgang beim anderen eine längere Dauer zu"
+   ]
+  },
+  "space-time-gravitation-004": {
+   "headline": "Rotierende Bezugssysteme verändern die Bewegungsgleichungen",
+   "insight": "Wer mit rotierenden Koordinaten rechnet, muss Newtons Gleichungen für einen unbeschleunigten Beobachter um zusätzliche Terme ergänzen. Eddington nennt die Zentrifugalkraft als Beispiel eines Terms, den man einführt, um der Drehung des Bezugssystems Rechnung zu tragen.",
+   "takeaway": "Drehe einen gedruckten Stadtplan und beobachte, wie dieselbe Route auf dem Blatt ihre Richtung ändert.",
+   "sourceQuote": "Die Bewegungsgesetze sind in Bezug auf einen unbeschleunigten Beobachter formuliert und gelten nicht für ein mit der Erde rotierendes Bezugssystem. Dennoch verwenden Mathematiker häufig ein rotierendes System. Dann ist eine gewisse Änderung der Gesetze nötig; vorgenommen wird sie, indem man eine Zentrifugalkraft einführt – die nicht als wirkliche Kraft wie die Schwerkraft angesehen wird, sondern als mathematische Fiktion, mit der man die unpassende Wahl eines Bezugssystems ausgleicht.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel II: Relativität, S. 37 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 49)",
+   "deepDive": "Man kann bewegte Gegenstände aus dem Blickwinkel einer Person zeichnen, die sich auf einer rotierenden Plattform mitdreht, oder aus dem Blickwinkel einer Person, die die Plattform von einem Labor aus beobachtet, das annähernd inertial, also unbeschleunigt ist. Ihre Beschreibungen der Bahnen werden sich unterscheiden. Ein frei bewegter Gegenstand kann relativ zum Labor einer einfachen Bahn folgen, während seine Bahn relativ zur Plattform gekrümmt erscheint.\n\nNewtons Gleichungen für das rotierende System können Trägheitskräfte enthalten, die die Beschleunigung seiner Achsen berücksichtigen. Dass man die Gleichungen ändern muss, ist für Eddington ein Hinweis darauf, wie die klassische Mechanik verschiedene Arten von Beobachtern unterscheidet.\n\nDie allgemeine Relativitätstheorie drückt die physikalischen Gesetze so aus, dass sie sich mit beliebigen glatten Koordinatensystemen beschreiben lassen. Dadurch wird Rotation aber physikalisch nicht mit gleichförmiger, geradliniger Bewegung gleichgesetzt. Die Geometrie und die physikalischen Bedingungen spielen weiterhin eine Rolle. Für praktische Berechnungen eignet sich das rotierende Bezugssystem oft gerade deshalb, weil es relativ zu den Gegenständen, deren Positionen uns interessieren, fest bleibt – auch wenn seine Bewegungsgleichungen zusätzliche Terme enthalten.",
+   "bridgePrompt": "Warum brauchen wir für manchen nützlichen Blickwinkel andere Gleichungen?",
+   "question": "Was führt man Eddington zufolge in einem rotierenden Bezugssystem ein?",
+   "options": [
+    "Zusätzliche Terme wie eine Zentrifugalkraft",
+    "Eine eigene Schwerkraft an jedem Punkt",
+    "Neue Terme, die alle Gegenstände festhalten"
+   ]
+  },
+  "space-time-gravitation-005": {
+   "headline": "Ein Ereignis bezeichnet Ort und Zeitpunkt",
+   "insight": "Ein Ereignis in der Raumzeit umfasst einen bestimmten Ort und einen bestimmten Zeitpunkt. Eddington benutzt das Wort Ereignis auch für den physikalischen Vorgang, der diesen Ort und Zeitpunkt kennzeichnet, etwa das Einschalten eines Lichts.",
+   "takeaway": "Schreibe neben einen Eintrag in deinem Tagebuch sowohl den Ort als auch die Uhrzeit.",
+   "sourceQuote": "Ein Punkt in dieser Raumzeit, das heißt ein bestimmter Augenblick an einem bestimmten Ort, heißt „Ereignis“. Ein Ereignis in seiner gewöhnlichen Bedeutung wäre der physikalische Vorgang, der an einem bestimmten Ort zu einer bestimmten Zeit stattfindet und beide kennzeichnet. Wir werden das Wort jedoch in beiden Bedeutungen verwenden, denn es ist kaum möglich, sich einen Punkt in der Raumzeit vorzustellen, ohne sich irgendeinen Vorgang zu denken, der ihn kennzeichnet.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel III: Die vierdimensionale Welt, S. 41 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 53)",
+   "deepDive": "Wenn zwei Lichter im selben Raum zu verschiedenen Zeiten angehen, können sie räumlich dicht beieinanderliegen und dennoch verschiedene Ereignisse darstellen. Auch Lichter, die nach einem bestimmten System von Uhren gleichzeitig, aber an verschiedenen Orten angehen, sind verschiedene Ereignisse, nur auf andere Art. In der relativistischen Physik kennzeichnen die Orts- und die Zeitkoordinaten gemeinsam ein Ereignis innerhalb eines Koordinatensystems.\n\nDie Geschichte eines physikalischen Gegenstands lässt sich dann durch eine Reihe von Ereignissen darstellen, statt durch eine räumliche Form, die ohne Bezug zur Zeit betrachtet wird. Eddington merkt an, dass Menschen sich diese Punkte oft durch physikalische Vorgänge vorstellen, die sie kennzeichnen, etwa das Aussenden eines Lichtimpulses oder den Zeitpunkt, zu dem eine Uhr einen bestimmten Wert anzeigt.\n\nWelche Zahlenwerte einem Ereignis als Koordinaten zugeordnet werden, hängt vom gewählten Koordinatensystem ab. Das Ereignis darf man jedoch nicht mit diesen Zahlen verwechseln: Ein anderer Beobachter kann demselben Vorgang andere Koordinaten zuordnen. Diese begriffliche Unterscheidung ist zentral dafür, wie die Relativitätstheorie die Welt geometrisch beschreibt.",
+   "bridgePrompt": "Warum brauchen wir sowohl den Ort als auch die Zeit, um ein Ereignis zu bestimmen?",
+   "question": "Was versteht Eddington unter einem Ereignis in der Raumzeit?",
+   "options": [
+    "Einen bestimmten Ort ohne Zeitangabe",
+    "Einen bestimmten Ort und Zeitpunkt in der Raumzeit",
+    "Die gesamte Reise eines Gegenstands durch den Raum"
+   ]
+  },
+  "space-time-gravitation-006": {
+   "headline": "Beobachter sind sich über das Raumzeitintervall einig",
+   "insight": "Beobachter, die sich zueinander bewegen, können Ereignissen unterschiedliche zeitliche und räumliche Abstände zuordnen. Eddington erklärt, dass das aus diesen Abständen errechnete Raumzeitintervall unabhängig vom jeweiligen Beobachter ist.",
+   "takeaway": "Beschreibe einen Gegenstand im Regal erst so, wie du ihn von links siehst, und dann aus dem Blickwinkel eines anderen Menschen.",
+   "sourceQuote": "Wir können uns das Intervall als etwas der äußeren Natur Eigenes denken – als eine absolute Beziehung zwischen den beiden Ereignissen, die keinen bestimmten Beobachter voraussetzt. Wie man es praktisch misst, legt die Analogie zum Abstand zweier Punkte im Raum nahe.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel III: Die vierdimensionale Welt, S. 42 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 54)",
+   "deepDive": "Ein Raumzeitdiagramm wird üblicherweise mit den Koordinaten eines bestimmten Beobachters in einem Inertialsystem gezeichnet, wobei eine Achse die Zeit und eine andere eine Raumkoordinate darstellt. Ein Beobachter in einem anderen Inertialsystem kann dasselbe Paar von Ereignissen mit anderen Koordinaten beschreiben. Die Theorie gibt an, wie beide Beschreibungen zusammenhängen. Das Quadrat des Intervalls, das aus den zeitlichen und räumlichen Abständen berechnet wird, bleibt bei dieser Umrechnung unverändert.\n\nDas heißt nicht, dass die räumlichen und zeitlichen Abstände selbst unveränderlich sind. Der gewöhnliche Abstand in der euklidischen Geometrie ergibt sich aus einer Summe von Quadraten. In die Berechnung für die Raumzeit geht dagegen bei geeigneten Einheiten eine Differenz von Quadraten ein. Je nach Konvention kann das gesamte Vorzeichen umgekehrt werden, ohne dass sich die physikalische Unterscheidung ändert.\n\nEddington stellt das Intervall als Teil der Suche nach Eigenschaften der physikalischen Welt vor, die nicht an die Bewegung eines einzelnen Beobachters gebunden sind. Es ist ein mathematisch genaues Beispiel dafür, was gleich bleibt, selbst wenn Beobachter über die räumlichen und die zeitlichen Abstände für sich genommen nicht einig sind.",
+   "bridgePrompt": "Was bleibt gleich, wenn verschiedene Beobachter unterschiedliche Raum- und Zeitkoordinaten zuordnen?",
+   "question": "Welche Beziehung bezeichnet Eddington als unabhängig vom jeweiligen Beobachter?",
+   "options": [
+    "Den räumlichen Abstand, der den Ereignissen zugeordnet wird",
+    "Die zeitliche Koordinate, die den Ereignissen zugeordnet wird",
+    "Das Raumzeitintervall zwischen zwei bestimmten Ereignissen"
+   ]
+  },
+  "space-time-gravitation-007": {
+   "headline": "Ursache und Wirkung behalten ihre Reihenfolge",
+   "insight": "Wenn ein Ereignis Informationen aussendet, die einen Beobachter erreichen, bevor er ein zweites Ereignis erlebt, ist die Reihenfolge der beiden Ereignisse objektiv bestimmt. Eddington betont, dass verschiedene inertiale Beobachter sich über die Reihenfolge von Ereignissen einig sind, zwischen denen ein ursächlicher Zusammenhang möglich ist.",
+   "takeaway": "Wenn du festhältst, wie eine Nachricht zugestellt wurde, halte Sende- und Empfangszeit auseinander.",
+   "sourceQuote": "Wenn man einen tatsächlichen Nachweis für das Eintreten des einen Ereignisses hat, bevor man das zweite erlebt, ist dies ein deutlicher Beweis für ihre absolute Reihenfolge in der Natur, der nicht nur den betreffenden Beobachter, sondern auch jeden anderen Beobachter überzeugen sollte, mit dem er sich verständigen kann.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel III: Die vierdimensionale Welt, S. 45 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 57)",
+   "deepDive": "Auf den ersten Blick könnte man meinen, aus den unterschiedlichen Zeitangaben bewegter Beobachter folge auch, dass sie sich darüber uneinig sein könnten, ob ein bestimmtes Signal zuerst gesendet oder zuerst empfangen wurde. Die Relativitätstheorie lässt eine solche Umkehrung nicht zu. Gelangt ein Signal mit höchstens Lichtgeschwindigkeit von einem Ereignis zu einem anderen, so stehen beide Ereignisse in einer ursächlichen Reihenfolge, die bei den zulässigen Umrechnungen zwischen inertialen Beobachtern erhalten bleibt.\n\nEddington veranschaulicht dies am Beispiel einer Information, die einem Beobachter übermittelt wird, bevor dieser ein weiteres Ereignis erlebt. Das Beispiel zeigt: Es ist zwar eine Frage der Konvention, welche räumlich entfernten Ereignisse gleichzeitig geschehen. Doch manche Tatsachen über die Reihenfolge von Ereignissen bleiben für alle gleich.\n\nWenn zwei Ereignisse räumlich so weit auseinanderliegen, dass ein Lichtsignal in der verfügbaren Zeit nicht von einem zum anderen gelangen kann, ist ihre Reihenfolge nicht auf dieselbe Weise unveränderlich. Diese Unterscheidung hilft zu verstehen, was die Theorie besagt: Die Relativität der Zeit ist mit einer widerspruchsfreien Beschreibung von Ursache und Wirkung vereinbar. Sie bedeutet nicht, dass man eine Wirkung vor ihrer Ursache beobachten könnte.",
+   "bridgePrompt": "Wodurch bleibt die Reihenfolge von Ereignissen erhalten, die einander beeinflussen können?",
+   "question": "Was gilt Eddington als Beweis für die absolute Reihenfolge zweier Ereignisse?",
+   "options": [
+    "Vom ersten Ereignis zu erfahren, bevor man das zweite erlebt",
+    "Die Zuordnung von Koordinaten zu beiden Ereignissen aus der Ferne",
+    "Die gleichzeitige Sicht auf beide Ereignisse aus einem ruhenden Bezugssystem"
+   ]
+  },
+  "space-time-gravitation-008": {
+   "headline": "Bewegte Beobachter können Gleichzeitigkeit verschieden beurteilen",
+   "insight": "In der speziellen Relativitätstheorie gibt es für Ereignisse an verschiedenen Orten keinen einzigen, vom Beobachter unabhängigen gegenwärtigen Augenblick. Eddington zeigt, wie verschiedene Systeme synchronisierter Uhren demselben lokalen Ereignis unterschiedliche entfernte Ereignisse zuordnen.",
+   "takeaway": "Notiere die verwendete Zeitzone, wenn du die Uhrzeiten zweier Termine an weit voneinander entfernten Orten vergleichst.",
+   "sourceQuote": "Obwohl es eine absolute Vergangenheit und Zukunft gibt, liegt zwischen ihnen eine ausgedehnte neutrale Zone; und die Gleichzeitigkeit von Ereignissen an verschiedenen Orten hat keine absolute Bedeutung. Für unseren ausgewählten Beobachter sind alle Ereignisse entlang OX gleichzeitig; für einen anderen Beobachter würde die Linie der mit O gleichzeitigen Ereignisse in einer anderen Richtung verlaufen. Die Verneinung der absoluten Gleichzeitigkeit ist eine natürliche Ergänzung zur Verneinung der absoluten Bewegung.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel III: Die vierdimensionale Welt, S. 46 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 58)",
+   "deepDive": "Eine Uhr liefert eine lokale Zeitangabe. Um aber festzustellen, dass eine andere, weit entfernte Uhr gleichzeitig denselben Wert anzeigt, müssen Uhren an verschiedenen Orten aufeinander abgestimmt werden. Beobachter in unterschiedlichen Inertialsystemen haben in der speziellen Relativitätstheorie verschiedene Systeme synchronisierter Uhren. Eddington stellt ihre Zuordnungen geometrisch als Linien von Ereignissen dar, die mit einem ausgewählten Ereignis gleichzeitig sind.\n\nBei Beobachtern, die sich zueinander bewegen, verlaufen diese Linien in unterschiedlichen Richtungen. Das liegt nicht einfach an einer Verzögerung beim Blick auf eine entfernte Uhr, die man anhand der Laufzeit des Signals korrigieren kann. Auch nach den entsprechenden Korrekturen innerhalb jedes Bezugssystems wird Gleichzeitigkeit unterschiedlich zugeordnet.\n\nDennoch bleibt in dieser Theorie die Reihenfolge der Ereignisse, die einander beeinflussen können, unveränderlich. Diese Unterscheidung hilft zu verstehen, in welch begrenztem Sinne es einen gegenwärtigen Augenblick gibt, der auch entfernte Orte umfasst. Einen lokalen Vorgang kann man unmittelbar erleben und seinen Zeitpunkt bestimmen. Welche weit entfernten Ereignisse ohne ursächliche Verbindung als gleichzeitig gelten, hängt vom gewählten Inertialsystem ab.",
+   "bridgePrompt": "Warum ordnen bewegte Beobachter demselben Augenblick unterschiedliche entfernte Ereignisse zu?",
+   "question": "Was sagt Eddington über Gleichzeitigkeit an verschiedenen Orten?",
+   "options": [
+    "Sie bedeutet für jeden bewegten Beobachter dasselbe",
+    "Sie hängt von der Zeitzuordnung des Beobachters ab",
+    "Sie bedeutet, mehrere Lichtsignale zugleich zu sehen"
+   ]
+  },
+  "space-time-gravitation-009": {
+   "headline": "Schwerelosigkeit ist auch bei wirkender Schwerkraft möglich",
+   "insight": "Dein Gewicht spürst du, weil dich etwas stützt, etwa ein Stuhl oder der Boden, und dich so am freien Fallen hindert. So sieht es Eddington, und so erklärt sich auch, warum ein Astronaut sich schwerelos fühlen kann, obwohl er sich noch im Schwerefeld der Erde befindet.",
+   "takeaway": "Achte darauf, wie dein Stuhl dich stützt, wenn du ruhig dasitzt.",
+   "sourceQuote": "Man erkennt, dass wir unser Gewicht nicht spüren, wenn wir frei der Schwerkraft folgen können; wir spüren es nur, wenn etwas dazwischentritt und uns am Fallen hindert. In erster Linie sind es der Boden oder der Stuhl, die uns unser Gewicht spüren lassen, indem sie den Fall aufhalten.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel IV: Kraftfelder, S. 59 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 71)",
+   "deepDive": "Wer als Astronaut die Erde umkreist, spürt gewöhnlich nicht den Druck, den man beim Stehen auf einem Boden erlebt, obwohl die Schwerkraft der Erde seine Umlaufbahn maßgeblich bestimmt. Stattdessen folgen der Astronaut und das ihn umgebende Raumfahrzeug im freien Fall nahezu denselben Bahnen. Eine Federwaage, bei der die Last aufliegen muss, würde im idealen freien Fall wenig oder gar kein scheinbares Gewicht messen.\n\nVergleiche das mit dem vertrauten Gefühl beim Stehen oder Sitzen, das Eddington beschreibt: Der Kontakt mit einer stützenden Fläche hindert einen Körper daran, seiner natürlichen Bewegung im freien Fall zu folgen. Das bedeutet nicht, dass es um den Astronauten herum keine Schwerkraftwirkungen gibt. Verschiedene Teile eines ausgedehnten Gegenstands können Gezeitenwirkungen erfahren, weil die Schwerkraft von Ort zu Ort variiert.\n\nEntscheidend ist die Kraft, die vor Ort von der stützenden Fläche ausgeht. Im Alltag denkt man leicht, dass eine Waage einfach die Schwerkraft selbst anzeigt. Das Beispiel des freien Falls zeigt, warum es beim Deuten einer solchen Messung auch darauf ankommt, wie etwas gestützt wird und wie es sich bewegt.",
+   "bridgePrompt": "Wie kann sich ein Astronaut schwerelos fühlen, wenn die Erdanziehung noch wirkt?",
+   "question": "Was erzeugt in diesem Beispiel das vertraute Gefühl des Gewichts?",
+   "options": [
+    "Das Fehlen jeglicher Stütze für den Körper",
+    "Der Abstand des Körpers zu den Quellen der Schwerkraft",
+    "Die Stütze, die einen Körper am freien Fallen hindert"
+   ]
+  },
+  "space-time-gravitation-010": {
+   "headline": "Warum du dich beim Anfahren nach oben schwerer fühlst",
+   "insight": "Ein Aufzug, der nach oben beschleunigt, übt auf einen Menschen eine stärkere Kraft aus als ein Aufzug, der mit gleichbleibender Geschwindigkeit steigt. Eddington weist darauf hin, dass die Beschleunigung sowohl das gefühlte Gewicht als auch die messbare Stützkraft verändert.",
+   "takeaway": "Achte bei einer gewöhnlichen Aufzugfahrt darauf, wann das Gefühl, dein Gewicht verändere sich, beginnt und endet.",
+   "sourceQuote": "Das Gefühl verschwindet, sobald die Bewegung gleichförmig wird; es hängt lediglich mit der Änderung der Bewegung des Aufzugs zusammen, das heißt mit der Beschleunigung. Erhöhtes Gewicht ist nicht bloß eine Sache des Empfindens; es zeigt sich bei allen physikalischen Versuchen, die man ausführen kann.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel IV: Kraftfelder, S. 58 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 70)",
+   "deepDive": "Eine Waage misst die Kraft, die auf ihren Messmechanismus einwirkt. Diese Kraft kann sich ändern, wenn die stützende Fläche beschleunigt. Beschleunigt ein Aufzug nach oben, muss sein Boden eine zusätzliche Stützkraft auf die Person darin ausüben. Eine auf diesem Boden stehende Waage zeigt ein höheres scheinbares Gewicht an. Sobald der Aufzug mit gleichbleibender Geschwindigkeit nach oben fährt, ist die zusätzliche Stützkraft nicht mehr nötig.\n\nEddington untersucht anhand dieses Gegensatzes die physikalischen Auswirkungen der Beschleunigung. Er betont, dass sich das Erlebnis nicht auf ein subjektives Gefühl beschränkt. Auch mechanische Messgeräte verhalten sich anders. In einem ausreichend kleinen Labor ähnelt ein gleichmäßig beschleunigtes Bezugssystem einem Labor, auf das ein zusätzliches gleichförmiges Schwerefeld wirkt.\n\nIn einem größeren Bereich ändert sich die Schwerkraftwirkung von Ort zu Ort, und daran lassen sich die beiden Situationen womöglich auseinanderhalten. Der Aufzug eignet sich als relativ vertrautes Gedankenexperiment, um zu zeigen, welche Aspekte der Bewegung bei örtlichen mechanischen Messungen eine Rolle spielen: Beschleunigung verändert die betreffenden Kräfte, gleichförmige Bewegung hingegen nicht.",
+   "bridgePrompt": "Warum fühlt sich Beschleunigung anders an als eine Bewegung mit gleichbleibender Geschwindigkeit?",
+   "question": "Wann verschwindet das zusätzliche Schweregefühl im Aufzug?",
+   "options": [
+    "Wenn die Aufwärtsbewegung wieder gleichförmig wird",
+    "Wenn der Aufzug seine höchste absolute Geschwindigkeit erreicht",
+    "Wenn der Aufzug in sein Ausgangsgeschoss zurückkehrt"
+   ]
+  },
+  "space-time-gravitation-011": {
+   "headline": "Eine Uhr misst Zeit entlang ihrer eigenen Bahn",
+   "insight": "Eine Uhr misst die Zeit, die entlang ihrer eigenen Bahn durch die Raumzeit vergeht. Diese Zeit nennt Eddington Eigenzeit. Er unterscheidet sie von der Zeit, die ein unabhängiger Beobachter den Ereignissen auf dieser Bahn zuordnet.",
+   "takeaway": "Notiere den Beginn und das Ende deines nächsten Spaziergangs mit derselben Uhr.",
+   "sourceQuote": "Es ist die Zeit, wie sie ein mit dem Teilchen reisender Beobachter wahrnimmt oder eine dort mitgeführte Uhr misst. Man nennt sie die Eigenzeit; und natürlich wird sie im Allgemeinen nicht mit der Zeitrechnung des unabhängigen Zuschauers übereinstimmen, von dem angenommen wird, dass er den ganzen Vorgang beobachtet.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel IV: Kraftfelder, S. 64 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 76)",
+   "deepDive": "Eine Uhr, die sich mit einem Gegenstand bewegt, liefert entlang der ganz eigenen Geschichte dieses Gegenstands eine Reihe von Zeitangaben. Die Differenz zweier solcher Angaben ergibt die Eigenzeit, die für den Gegenstand zwischen den entsprechenden Ereignissen vergeht. In der speziellen Relativitätstheorie hängt die Eigenzeit von der Bahn durch die Raumzeit ab, die die Ereignisse verbindet. In der allgemeinen Relativitätstheorie geht außerdem die Geometrie der Raumzeit in die Berechnung ein.\n\nEddington führt den Begriff anhand des Gegensatzes zwischen einer Uhr ein, die sich mit einem Teilchen bewegt, und einem unabhängigen Beobachter, der ein anderes Koordinatensystem benutzt. Beide Beobachter können die Geschichte derselben bewegten Uhr beschreiben, aber die verwendete Zeitkoordinate muss nicht ihrer Eigenzeit entsprechen.\n\nBesonders nützlich ist an der Eigenzeit, dass sie sich auf einen bestimmten physikalischen Vorgang bezieht: Eine Uhr bewegt sich auf einer gewählten Bahn und zeichnet dabei ihr Ticken auf. Man braucht keine absolute Zeitkoordinate für entfernte Orte zu bestimmen, bevor man sich mit den Anzeigen dieser Uhr befasst. So lässt sich die mathematische Behandlung der Raumzeit mit dem alltäglichen Messen einer Reisedauer per Uhr verbinden.",
+   "bridgePrompt": "Wie misst eine Uhr die Dauer entlang ihrer eigenen Bahn durch die Raumzeit?",
+   "question": "Was nennt Eddington Eigenzeit?",
+   "options": [
+    "Die von einem unabhängigen Zuschauer stets zugeordnete Zeitdauer",
+    "Die mit einer beim Teilchen mitgeführten Uhr gemessene Zeitdauer",
+    "Dieselbe absolute Zeitangabe an allen Orten im Raum"
+   ]
+  },
+  "space-time-gravitation-012": {
+   "headline": "Bahnen im freien Fall verraten die Form der Raumzeit",
+   "insight": "Ideale frei fallende Gegenstände folgen Geodäten, und ihre Bahnen können helfen, die Geometrie der Raumzeit aufzudecken. Eddington betrachtet diese natürlichen Bahnen als Hinweise auf die geometrischen Eigenschaften, die der Welt zugrunde liegen.",
+   "takeaway": "Schau dir die Umlaufbahn eines Satelliten auf einer verlässlichen Zeichnung an und achte darauf, wie seine Bahn sich nach der Umgebung richtet.",
+   "sourceQuote": "Solche Bahnen heißen Geodäten. Geodäten lassen sich in der Praxis verfolgen, da sie die Bahnen von Teilchen sind, die nicht durch materielle Stöße gestört werden. In der praktischen Verfolgung dieser Geodäten besitzen wir das beste Mittel, um die Beschaffenheit der natürlichen Geometrie der Welt zu erforschen.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel IV: Kraftfelder, S. 68 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 80)",
+   "deepDive": "Die geometrische Beschreibung der Gravitation verändert die Rolle, die der Bahn eines frei fallenden Testkörpers zukommt. In einer klassischen Beschreibung kann man die Bewegung eines Körpers, der sich nicht geradlinig und mit konstanter Geschwindigkeit bewegt, durch Einführung einer anziehenden Schwerkraft erklären. Die allgemeine Relativitätstheorie beschreibt die entsprechende ideale freie Bewegung mithilfe der Geodäten der Raumzeitgeometrie.\n\nLokale Messungen entlang einer frei fallenden Bahn können mit denen eines inertialen Beobachters übereinstimmen, während die Beziehung zwischen benachbarten Bahnen die Krümmung der Raumzeit widerspiegeln kann. Eddington stellt die Bahnen von Teilchen als praktisches Mittel dar, um mehr über diese Geometrie zu erfahren. Die Näherung setzt voraus, dass andere Wechselwirkungen als die Gravitation ausgeschlossen werden, etwa Stöße von materiellen Gegenständen.\n\nZudem muss man ein Testteilchen von einem Körper mit großer Masse, dessen eigene Schwerkraftwirkungen bei der Beschreibung berücksichtigt werden müssen. Die Beobachtung geeigneter Bahnen kann demnach helfen, geometrische Eigenschaften zu bestimmen, statt bloß Beispiele einer bereits bekannten Geometrie zu liefern. Die Bewegung und die Geometrie hängen über eine überprüfbare Theorie zusammen.",
+   "bridgePrompt": "Wie können uns die Bahnen frei fallender Gegenstände helfen, die Raumzeit zu verstehen?",
+   "question": "Welche Bahnen hält Eddington bei der Erforschung der Geometrie der Welt für nützlich?",
+   "options": [
+    "Bahnen, die nur durch Kontakt und Reibung bestimmt werden",
+    "Kurven, die an den Wänden eines starren Behälters markiert sind",
+    "Geodäten, denen Teilchen ohne materielle Stöße folgen"
+   ]
+  },
+  "space-time-gravitation-013": {
+   "headline": "Eine gekrümmt wirkende Fläche kann täuschen",
+   "insight": "Verschiedene zweidimensionale Geometrien lassen sich anhand von Messungen unterscheiden, die innerhalb dieser Geometrien vorgenommen werden. Eddington warnt: Sich solche Räume als Flächen im gewöhnlichen dreidimensionalen Raum vorzustellen, hilft in mancher Hinsicht, kann aber in anderer irreführen.",
+   "takeaway": "Rolle kariertes Papier locker zu einer Röhre und achte darauf, ob sich die Größe der eingezeichneten Quadrate auf dem Papier ändert.",
+   "sourceQuote": "Wir sehen also, dass es verschiedene Arten von zweidimensionalem Raum gibt, die an ihren unterschiedlichen metrischen Eigenschaften zu erkennen sind. Man stellt sie sich naturgemäß als verschiedene Flächen im euklidischen Raum von drei Dimensionen vor. Dieses Bild ist in mancher Hinsicht hilfreich, in anderer aber vielleicht irreführend.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel V: Arten des Raumes, S. 73 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 85)",
+   "deepDive": "Ein flacher Bogen kariertes Papier lässt sich zu einem Zylinder rollen, ohne die Länge der Gitterlinien oder die Winkel, in denen sich benachbarte Linien treffen, wesentlich zu verändern. Das Aussehen des Papiers im umgebenden Raum ändert sich grundlegend. Doch örtliche Messungen, die sich auf das Papier beschränken, können dieselben bleiben.\n\nEin Papierbogen lässt sich im Allgemeinen nicht glatt über eine Kugel legen, ohne ihn zu dehnen, zu stauchen oder einzuschneiden. Eddington nutzt solche Beispiele, um Geometrien anhand ihrer eigenen messbaren Eigenschaften zu unterscheiden, statt anhand ihrer von außen sichtbaren Form. Das hilft, die Relativitätstheorie zu verstehen: Dort ist die Krümmung der Raumzeit nicht darüber definiert, dass sich die Raumzeit in eine weitere Dimension biegt.\n\nDie Mathematik kann diese inneren Beziehungen beschreiben, ohne zuerst einen größeren Raum um die Raumzeit herum anzunehmen. Auch bei der Veranschaulichung durch eine gekrümmte Fläche schützt diese Unterscheidung vor falschen Vorstellungen: Biegt man einen dünnen Bogen, ändern sich einige Merkmale seiner Lage im größeren Raum, während alle lokalen Abstände auf ihm selbst erhalten bleiben können.",
+   "bridgePrompt": "Wie können wir die eigene Geometrie einer Fläche von ihrem Aussehen von außen unterscheiden?",
+   "question": "Wie unterscheidet Eddington verschiedene Arten des zweidimensionalen Raums?",
+   "options": [
+    "Anhand ihrer unterschiedlichen messbaren geometrischen Eigenschaften",
+    "Anhand der unterschiedlichen Materialien, aus denen sie bestehen",
+    "Anhand ihres Aussehens vom dreidimensionalen Raum aus"
+   ]
+  },
+  "space-time-gravitation-014": {
+   "headline": "Beschleunigung kann nicht alle Schwerkraftwirkungen aufheben",
+   "insight": "Im freien Fall lässt sich das lokal empfundene Schwerefeld beseitigen. Aber Beschleunigung kann nicht jede Schwerkraftwirkung über den Raum hinweg aufheben. Eddington unterscheidet diese örtliche Kraft von den objektiven Veränderungen der Raumzeit durch Materie.",
+   "takeaway": "Suche eine Abbildung der Gezeiten und achte darauf, wie die Anziehungskraft des Mondes an verschiedenen Stellen der Erde unterschiedlich stark wirkt.",
+   "sourceQuote": "Obwohl also ein Schwerefeld nichts Absolutes ist und an jedem Punkt durch eine Beschleunigung des Beobachters oder eine Änderung seines Koordinatennetzes nachgeahmt oder aufgehoben werden kann, verändert die Gegenwart eines massereichen Teilchens dennoch die Welt um dieses herum in einer absoluten Weise, die sich nicht künstlich nachahmen lässt. Die Schwerkraft ist relativ; doch es gibt diese kompliziertere Eigenschaft der Gravitationswirkung, die absolut ist.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel V: Arten des Raumes, S. 77 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 89)",
+   "deepDive": "An einem bestimmten Ort kann ein frei fallender Beobachter Bewegungen in seiner Nähe mithilfe eines annähernd inertialen Bezugssystems beschreiben. Doch Schwerkraftwirkungen, die sich über ein Gebiet der Raumzeit erstrecken, umfassen mehr als die scheinbare Beschleunigung an einem einzelnen Punkt. Zwei benachbarte frei fallende Gegenstände können ihren Abstand zueinander ändern, weil ihre Geodäten unterschiedlich verlaufen.\n\nSolche Gezeitenwirkungen hängen von der Krümmung der Raumzeit ab und spielen auch dann eine Rolle, wenn die Beobachter selbst keine Stützkraft spüren. Eddington betont diese Unterscheidung, wenn er erklärt, warum die Gleichwertigkeit eines örtlichen Schwerefeldes mit den Auswirkungen einer Beschleunigung nicht jeden physikalischen Unterschied aufheben kann, der mit einer Masse einhergeht. Entscheidend ist, dass das Argument nur lokal gilt.\n\nDie Bedingungen im gesamten Labor müssen nicht mit denen übereinstimmen, die an einem einzelnen Ereignis gemessen werden. Indem Forschende die Bewegungen benachbarter Testkörper vergleichen, können sie Eigenschaften untersuchen, die der Beschleunigungsmesser eines einzelnen frei fallenden Beobachters nicht erfasst. Auf diese Weise verbindet die Theorie die Geometrie der Raumzeit konkret mit Beobachtungen.",
+   "bridgePrompt": "Warum kann freier Fall eine örtliche Stützkraft aufheben, ohne die Krümmung der Raumzeit zu beseitigen?",
+   "question": "Welche Wirkung der Gravitation kann Eddington zufolge nicht durch Beschleunigung aufgehoben werden?",
+   "options": [
+    "Die lokale scheinbare Kraft, die ein einzelner stehender Beobachter misst",
+    "Die Veränderung der umgebenden Welt durch ein massereiches Teilchen",
+    "Die einem Körper in einem bestimmten Koordinatennetz zugeordnete Fallbeschleunigung"
+   ]
+  },
+  "space-time-gravitation-015": {
+   "headline": "Leerer Raum muss geometrisch nicht flach sein",
+   "insight": "Ein leeres Gebiet muss geometrisch nicht flach sein. Eddington sagt, dass das Gravitationsgesetz auch dort, wo es keine Materie gibt, die möglichen Formen der Raumzeit einschränkt.",
+   "takeaway": "Betrachte eine Karte einer unbebauten Landschaft und mach dir klar, dass ein Gelände ohne Gebäude nicht unbedingt flach ist.",
+   "sourceQuote": "Die Antwort ist, dass in der Natur nur bestimmte Arten von Raumzeit in einem leeren Gebiet vorkommen können. Das Gesetz, das bestimmt, welche Arten vorkommen können, ist das Gravitationsgesetz.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel V: Arten des Raumes, S. 77 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 89)",
+   "deepDive": "Der Raum außerhalb eines Sterns ist ein nützliches idealisiertes Beispiel, um über diese Frage nachzudenken. Selbst in einem Modell, in dem es unmittelbar außerhalb des Sterns keine Materie gibt, kann ein frei fallender Testkörper in diesem Gebiet einer anderen Bahn folgen als in flacher Raumzeit.\n\nIn der allgemeinen Relativitätstheorie beschreibt man das Schwerefeld mithilfe einer Metrik und der damit verbundenen Krümmung der Raumzeit. In den einfachsten Vakuumgleichungen verschwinden bestimmte Kombinationen von Krümmungsgrößen, ohne dass die gesamte Krümmung verschwinden muss. So lässt sich die Geometrie rund um einen massereichen Körper theoretisch beschreiben, ohne an jedem Ort, den der Testkörper durchquert, Materie vorauszusetzen.\n\nEddington stellt das Gravitationsgesetz als Einschränkung der zulässigen Geometrien leerer Gebiete dar. Seine Erläuterung macht deutlich, dass Vakuum nicht einfach ein anderes Wort für geometrische Flachheit ist. Für die Bestimmung der Geometrie eines Gebiets kann es darauf ankommen, wie es in eine größere Raumzeit eingebettet ist, einschließlich der Randbedingungen und der Verteilung der Materie in der Umgebung.",
+   "bridgePrompt": "Warum kann auch ein ansonsten leerer Raum eine gekrümmte Geometrie haben?",
+   "question": "Was bestimmt, welche Arten von Raumzeit in einem leeren Gebiet vorkommen können?",
+   "options": [
+    "Die Anwesenheit materieller Teilchen an jedem einzelnen Ort",
+    "Die Entscheidung, jede mögliche Geometrie gleichermaßen zu erlauben",
+    "Das Gravitationsgesetz, das die zulässigen Geometrien einschränkt"
+   ]
+  },
+  "space-time-gravitation-016": {
+   "headline": "Lokal gemessen bleibt die Lichtgeschwindigkeit konstant",
+   "insight": "Eine Geschwindigkeit, die man mit Koordinaten für das ganze Sonnensystem berechnet, ist nicht dasselbe wie eine vor Ort gemessene Geschwindigkeit. Eddington erklärt, dass Licht in der Nähe der Sonne lokal gemessen genauso schnell ist wie bei einem Versuch auf der Erde.",
+   "takeaway": "Vergleiche eine auf einem Stadtplan gemessene Entfernung mit der Strecke, die du auf einer eingezeichneten Route tatsächlich zu Fuß zurücklegst.",
+   "sourceQuote": "Das bedeutet nicht, dass ein Beobachter, der die Lichtgeschwindigkeit an einem Ort nahe der Sonne experimentell bestimmt, die Abnahme feststellen würde; wenn er Fizeaus Versuch ausführte, wäre sein Ergebnis in Kilometern pro Sekunde genau dasselbe wie das eines irdischen Beobachters. Gemeint ist hier die Koordinatengeschwindigkeit, ausgedrückt durch die Größen r, θ, t, die ein Beobachter einführt, der das ganze Sonnensystem gleichzeitig betrachtet.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VI: Das neue und das alte Gravitationsgesetz, S. 98 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 110)",
+   "deepDive": "Ein Koordinatensystem, das sich über ein großes Gebiet gekrümmter Raumzeit erstreckt, ordnet Orten und Zeiten Zahlen zu. Diese Zahlen geben nicht unbedingt jeden örtlichen Abstand und jede Anzeige einer örtlichen Uhr wieder. Eine berechnete Koordinatengeschwindigkeit des Lichts kann daher von der Position oder dem gewählten Koordinatensystem abhängen.\n\nEddington behandelt ein Beispiel nahe der Sonne und unterscheidet ausdrücklich die Koordinatengeschwindigkeit vom Ergebnis eines vor Ort durchgeführten Experiments. Lokal misst ein inertialer Beobachter die gewöhnliche Lichtgeschwindigkeit im Vakuum. Die Unterscheidung verhindert, dass man ein mathematisches Ergebnis über Koordinatengeschwindigkeiten als Behauptung missversteht, die lokale Naturkonstante sei eine andere.\n\nWenn ein Beobachter die Bahn eines Lichtsignals über ein großes Gebiet hinweg beschreibt, hängt die in seinen Koordinaten angegebene Laufzeit auch von der Geometrie ab. Sowohl die Beschreibung der tatsächlichen örtlichen Messung als auch die Berechnung mithilfe der übergreifenden Koordinaten können berechtigt sein, sofern wir die jeweiligen Größen nicht verwechseln.",
+   "bridgePrompt": "Wie kann eine Koordinatengeschwindigkeit variieren, während eine lokal gemessene Geschwindigkeit konstant bleibt?",
+   "question": "Was würde ein Beobachter Eddington zufolge bei einer Messung der Lichtgeschwindigkeit vor Ort nahe der Sonne feststellen?",
+   "options": [
+    "Dieselbe gemessene Lichtgeschwindigkeit wie ein Beobachter auf der Erde",
+    "Eine niedrigere gemessene Vakuumlichtgeschwindigkeit als auf der Erde",
+    "Eine je nach Richtung wechselnde lokale Lichtgeschwindigkeit"
+   ]
+  },
+  "space-time-gravitation-017": {
+   "headline": "Eingeschlossenes Licht erhöht die Masse eines Systems",
+   "insight": "Eddington erklärt, dass Strahlung innerhalb eines geschlossenen Systems dessen gesamte Trägheit vergrößert. Die enthaltene Energie trägt zur Masse des Systems bei, obwohl ein einzelnes Photon keine Ruhemasse hat.",
+   "takeaway": "Schlage nach, wie ein Akku Energie speichert, obwohl sein Gehäuse unverändert aussieht.",
+   "sourceQuote": "Man stelle sich einen hohlen Körper vor, dessen Hohlraum von Wärmestrahlen oder Lichtwellen durchzogen wird; die Masse des Körpers ist die Summe der Massen des Materials und der Strahlungsenergie im Hohlraum; wegen der darin enthaltenen Lichtwellen ist zu seiner Verschiebung eine größere Kraft erforderlich. Nun wollen wir ihn mit einer Balkenwaage oder einer Federwaage wiegen. Wird er wegen der darin enthaltenen Strahlung auch schwerer wiegen, oder wird sein Gewicht allein das des festen Materials sein?",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VII: Das Wiegen des Lichts, S. 102 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 114)",
+   "deepDive": "Ein verschlossener, idealisierter Behälter ist ein nützliches Modell, weil er neben ruhenden materiellen Teilchen auch anderes enthalten kann. Elektromagnetische Strahlung, die wiederholt von seinen Wänden reflektiert wird, besitzt Energie und Impuls. Nimmt die Gesamtenergie des geschlossenen Behälters in seinem Ruhesystem zu, steigt seine Masse entsprechend dem Zusammenhang zwischen Masse und Energie.\n\nEddington beschreibt diesen Aspekt der Strahlung anhand der Vorstellung, dass eine Kraft den ganzen Körper einschließlich des Beitrags der Strahlung in seinem Inneren bewegen muss. Dieses System ist von einem einzelnen Photon zu unterscheiden. Photonen haben keine invariante Masse. Die gesamte invariante Masse eines Systems hängt von dessen Gesamtenergie und Gesamtimpuls ab.\n\nDiese Unterscheidung hilft zu erklären, wie Strahlung zu mechanischen Wirkungen und Schwerkraftwirkungen beiträgt. Einzelnen Photonen wird damit nicht dieselbe Ruhemasse zugeschrieben wie materiellen Gegenständen. Das Beispiel ist besonders hilfreich, wenn man bisher dachte, nur Materie trage zur Masse eines Körpers bei, denn es zeigt, warum auch andere Energieformen bei der Berechnung wichtig sind.",
+   "bridgePrompt": "Warum trägt die Energie in einem geschlossenen System zur Masse dieses Systems bei?",
+   "question": "Was trägt zur Trägheit des von Eddington erdachten Körpers bei?",
+   "options": [
+    "Das Material des Behälters ohne seine Strahlungsenergie",
+    "Das Material des Behälters sowie die Strahlung in seinem Inneren",
+    "Die Strahlungsenergie allein, unabhängig von ihrem Behälter"
+   ]
+  },
+  "space-time-gravitation-018": {
+   "headline": "Zwei Beobachtungsorte minderten das Wetterrisiko bei der Sonnenfinsternis",
+   "insight": "Das Wetter kann eine seltene astronomische Beobachtung an einem Ort unmöglich machen. Eddington erklärt, dass während der Sonnenfinsternis von 1919 zwei Expeditionen an getrennte Orte entsandt wurden, damit ein lokaler Rückschlag nicht die ganze Gelegenheit zunichtemachte.",
+   "takeaway": "Wenn dir bei einem Ausflug schlechtes Wetter dazwischenkommen könnte, plane eine Alternative unter Dach in der Nähe ein.",
+   "sourceQuote": "Zwei Expeditionen wurden an verschiedene Orte entlang der Totalitätslinie entsandt, um die Gefahr eines Fehlschlags durch schlechtes Wetter möglichst gering zu halten.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VII: Das Wiegen des Lichts, S. 104 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 116)",
+   "deepDive": "Die totale Sonnenfinsternis von 1919 bot die Gelegenheit, die scheinbaren Positionen von Sternen zu untersuchen, deren Licht nahe an der Sonne vorbeilief. Die Sonnenfinsternis ermöglichte solche Messungen, weil die helle Sonne sonst die Sterne überstrahlt, die scheinbar nahe bei ihr stehen. Nur Orte, an denen die Sonnenfinsternis total war, ermöglichten diese Beobachtungen.\n\nDas lokale Wetter konnte darüber entscheiden, ob ein Foto brauchbar war. Eddington berichtet, dass Expeditionen an getrennte Orte entsandt wurden, nach Sobral in Brasilien und auf Príncipe im Golf von Guinea, damit ungünstiges Wetter an einem der beiden Orte nicht unbedingt alle Beobachtungen verhinderte.\n\nDer Versuchsplan ermöglichte auch den Vergleich von Beobachtungen, die mit unterschiedlichen Versuchsanordnungen gemacht wurden. Die Expeditionen verwendeten spezielle astronomische Geräte. Dieser historische Bericht ist keine Aufforderung, direkt in die Sonne zu schauen. Mehrere Orte allein garantierten keine genauen Ergebnisse; jedes Gerät und jeder Messwert mussten weiterhin bewertet werden. Bei einem wissenschaftlichen Test kommt es nicht nur auf die Vorhersage an, sondern auch darauf, wie man sie praktisch überprüfen kann.",
+   "bridgePrompt": "Wie kann die Nutzung mehrerer Orte eine Beobachtung vor den Folgen des örtlichen Wetters schützen?",
+   "question": "Warum wurden die beiden Expeditionen zur Sonnenfinsternis an verschiedene Orte entsandt?",
+   "options": [
+    "Um die Sonnenfinsternis an verschiedenen Tagen zu erleben",
+    "Um ihre Messungen mit ein und demselben Gerät vorzunehmen",
+    "Um das Risiko wetterbedingter Beobachtungsausfälle zu verringern"
+   ]
+  },
+  "space-time-gravitation-019": {
+   "headline": "Kometen halfen zu prüfen, warum Sternenlicht abgelenkt wird",
+   "insight": "Eddington erwägt, ob eine dichte Atmosphäre um die Sonne Sternenlicht durch Brechung ablenken könnte. Am Verhalten von Kometen, die diese Region durchqueren, prüft er, welche andere Wirkung ein so dichtes Medium haben müsste.",
+   "takeaway": "Wenn sich zu Hause etwas unerwartet verhält und du eine Erklärung dafür hast, such nach einem weiteren Anzeichen, zu dem sie passen müsste.",
+   "sourceQuote": "Von mehreren Kometen ist bekannt, dass sie sich der Sonne bis in den hier betrachteten Entfernungsbereich genähert haben. Hätten sie eine Atmosphäre von der zur Erklärung der Verschiebung erforderlichen Dichte durchqueren müssen, so hätten sie einen ungeheuren Widerstand erfahren. Dr. Crommelin hat gezeigt, dass eine Untersuchung dieser Kometen eine obere Grenze für die Dichte der Korona ergibt, bei der die Brechungswirkung ganz vernachlässigbar ist.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VII: Das Wiegen des Lichts, S. 111 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 123)",
+   "deepDive": "Die Lichtablenkung allein kann offenlassen, welcher Mechanismus die beobachtete Richtungsänderung bewirkt hat. Lichtbrechung in einem materiellen Medium kennt man beispielsweise von Licht, das durch Linsen oder Schichten unterschiedlicher Dichte fällt. Eddington erörtert die Vermutung, ein Medium um die Sonne könnte die während der Sonnenfinsternis erfassten scheinbaren Verschiebungen der Sterne erklären.\n\nWäre dieses Medium so dicht, wie es für die Ablenkung nötig wäre, dann hätten Kometen bei der Durchquerung ebenfalls beträchtlichen Widerstand erfahren müssen. Eddington berichtet, dass sich aus dem Verhalten solcher Kometen Grenzen für die Dichte ableiten ließen, die mit der vermuteten Erklärung durch Brechung unvereinbar waren. Dies ist ein historisches Beispiel dafür, wie man vorgeschlagene Mechanismen unterscheiden kann, indem man ihre Folgen in einem anderen Bereich untersucht.\n\nWie stark dieses Argument ist, hängt von den angenommenen Eigenschaften des vermuteten Mediums und von der Genauigkeit der Vergleiche ab. Eine plausible Erklärung für einen gemessenen Effekt wird weniger überzeugend, wenn sie einen weiteren Effekt nach sich ziehen müsste, dem andere Beobachtungen enge Grenzen setzen. Mehrere Arten von Hinweisen können einen Test über die ursprüngliche Messung hinaus aussagekräftiger machen.",
+   "bridgePrompt": "Wie lässt sich eine vorgeschlagene Erklärung prüfen, indem wir nach einem weiteren von ihr vorhergesagten Effekt suchen?",
+   "question": "Welche unabhängige Beobachtung zog Eddington heran, um die Erklärung durch Lichtbrechung zu prüfen?",
+   "options": [
+    "Die Bewegung von Kometen, die nahe an der Sonne vorbeikamen",
+    "Die Umlaufbahnen von Planeten weit entfernt von der Sonne",
+    "Die Helligkeit von Sternen, die bei Tageslicht fotografiert wurden"
+   ]
+  },
+  "space-time-gravitation-020": {
+   "headline": "Warum Merkurs Umlaufbahn sich langsam dreht",
+   "insight": "Newtons ideale Planetenbahn im Zweikörperproblem ist eine unveränderliche Ellipse. Eddington merkt an, dass Einsteins Theorie eine annähernd elliptische Bahn vorhersagt, die sich mit jeder Umrundung etwas weiterdreht. Dieser Unterschied half, die Theorie anhand des Merkur zu prüfen.",
+   "takeaway": "Vergleiche auf einem Blatt Papier zwei Bewegungen: eine, die einem Oval folgt, und die Drehung des Ovals selbst.",
+   "sourceQuote": "Nach dem newtonschen Gesetz bewegt sich ein Planet auf einer Ellipse um die Sonne, und wenn keine anderen Planeten ihn stören, bleibt die Ellipse für immer dieselbe. Nach dem einsteinschen Gesetz ist die Bahn fast genau eine Ellipse, aber sie schließt sich nicht ganz; und beim nächsten Umlauf ist die Bahn in derselben Richtung, in der sich der Planet bewegte, ein wenig weitergedreht.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VIII: Weitere Prüfungen der Theorie, S. 113 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 125)",
+   "deepDive": "Wer eine ideale Planetenbahn nach der newtonschen Mechanik zeichnet, stellt meist eine einzige Ellipse dar und denkt sich, dass der Planet Umlauf um Umlauf dieser unveränderlichen Kurve folgt. Diese Beschreibung geht von einem isolierten Paar von Körpern aus, ohne die Störungen durch andere Planeten. Die allgemeine Relativitätstheorie sagt eine weitere kleine Änderung der Umlaufbahn voraus: Der sonnennächste Punkt, das Perihel, rückt bei aufeinanderfolgenden Umläufen vor.\n\nEddington erklärt dies mit dem Hinweis, dass die Bahn fast eine Ellipse bildet, sich aber nicht vollkommen schließt. Der Unterschied zwischen einer Bewegung entlang der Umlaufbahn und einer Richtungsänderung der längsten Achse der Umlaufbahn macht es leichter, sich den Effekt vorzustellen.\n\nZur beobachteten Drehung der Merkurbahn tragen sowohl die Schwerkraftwirkungen anderer Planeten als auch ein verbleibender Effekt bei, den die allgemeine Relativitätstheorie erklärt. Für den Test kommt es darauf an, diese unterschiedlichen Beiträge sorgfältig zu berücksichtigen, nicht bloß die Drehung der Bahn wahrzunehmen. Das Beispiel zeigt, wie Unterschiede zwischen Vorhersagen bedeutsam werden können, wenn sich kleine Effekte eines Modells über viele Umläufe hinweg summieren.",
+   "bridgePrompt": "Warum hilft die langsame Drehung der Merkurbahn dabei, konkurrierende Theorien zu prüfen?",
+   "question": "Wie unterscheidet sich die ideale relativistische Planetenbahn von der newtonschen Ellipse?",
+   "options": [
+    "Die elliptische Bahn behält bei jedem Umlauf ihre ursprüngliche Ausrichtung",
+    "Die annähernd elliptische Bahn rückt bei jedem Umlauf etwas vor",
+    "Die elliptische Bahn schließt sich früher in der Bewegungsrichtung"
+   ]
+  },
+  "space-time-gravitation-021": {
+   "headline": "Einsteins Gesetze erklären auch Newtons Erfolge",
+   "insight": "Eine neue Theorie kann die erfolgreichen Vorhersagen einer älteren als Näherung erklären. Eddington stellt relativistischen Tests die Bedingungen gegenüber, unter denen Newtons Gesetz weiterhin genaue Ergebnisse liefert.",
+   "takeaway": "Vergleiche beim Einkaufen eine überschlagene Gesamtsumme mit dem genauen Kassenbon, um zu erkennen, wo zusätzliche Genauigkeit wichtig ist.",
+   "sourceQuote": "Wir haben Einsteins Gravitationsgesetz an schneller Bewegung (Licht) und an mäßig langsamer Bewegung (Merkur) geprüft. Für sehr langsame Bewegung stimmt es mit Newtons Gesetz überein, und die allgemeine Übereinstimmung des Letzteren mit der Beobachtung lässt sich auf Einsteins Gesetz übertragen. Diese Prüfungen scheinen auszureichen, um das Gesetz fest zu begründen.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VIII: Weitere Prüfungen der Theorie, S. 115 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 127)",
+   "deepDive": "Für viele astronomische Berechnungen bei mäßigen Abständen von Körpern mit großer Masse und bei Geschwindigkeiten, die im Vergleich zur Lichtgeschwindigkeit gering sind, liefert das newtonsche Gravitationsgesetz sehr genaue Vorhersagen. Die allgemeine Relativitätstheorie kann unter diesen näherungsweise geltenden Bedingungen dieselben Beobachtungen erklären und zugleich zusätzliche Effekte vorhersagen, wenn die Unterschiede messbar werden. Eddington beschreibt das Verhältnis der Theorien anhand einer Reihe von Beobachtungstests.\n\nLicht, das nahe der Sonne vorbeiläuft, und die Umlaufbahn des Merkur sind Beispiele, bei denen relativistische Korrekturen bedeutsam werden. Damit die newtonsche Näherung gilt, müssen sowohl das Schwerefeld ausreichend schwach als auch die Geschwindigkeiten ausreichend niedrig sein. Langsame Bewegung allein garantiert nicht in jedem Fall die Genauigkeit der newtonschen Berechnungen.\n\nNach heutigem Verständnis hat das ältere Gesetz weiterhin erheblichen praktischen Wert. Welche Näherung man für eine bestimmte Berechnung wählt, hängt von der nötigen Genauigkeit und den physikalischen Bedingungen des Systems ab, nicht allein davon, wann die Theorien entwickelt wurden. Wenn eine neue Theorie uns tatsächlich etwas über die Natur sagen soll, muss sie auch das richtig vorhersagen, was die alte bereits gut vorhersagte.",
+   "bridgePrompt": "Warum muss eine neue Theorie das erklären, was eine ältere Theorie bereits gut vorhersagte?",
+   "question": "Was betont Eddington über den Zusammenhang zwischen Einsteins und Newtons Gesetz?",
+   "options": [
+    "Einsteins Gesetz widerspricht Newtons Beobachtungen bei allen Geschwindigkeiten und Abständen",
+    "Einsteins Gesetz gilt nur für Licht und kann langsamere Körper nicht beschreiben",
+    "Einsteins Gesetz stimmt für die beschriebene sehr langsame Bewegung mit Newtons überein"
+   ]
+  },
+  "space-time-gravitation-022": {
+   "headline": "Atome können als Uhren dienen",
+   "insight": "Die Schwingungen gleichartiger Atome bieten eine Möglichkeit, sich reproduzierbare örtliche Uhren vorzustellen. Eddington verbindet die Intervalle zwischen Ereignissen mit den physikalischen Vorgängen, die den Gang einer Uhr bestimmen.",
+   "takeaway": "Nimm eine Uhr, die du täglich benutzt, und lies in der Anleitung oder auf dem Etikett nach, welcher regelmäßige Vorgang ihren Gang bestimmt.",
+   "sourceQuote": "Es scheint vernünftig anzunehmen, dass ein schwingendes Atom einen idealen Uhrentypus darstellt. Anfang und Ende einer einzelnen Schwingung bilden zwei Ereignisse, und das Intervall ds zwischen zwei Ereignissen ist eine absolute, von jedem Koordinatennetz unabhängige Größe. Dieses Intervall muss durch die Natur des Atoms bestimmt sein; daher werden vollkommen gleichartige Atome durch ihre Schwingungen gleiche Werte des absoluten Intervalls ds messen.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VIII: Weitere Prüfungen der Theorie, S. 117 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 129)",
+   "deepDive": "In Eddingtons Erklärung verbindet die Vorstellung einer idealen Atomuhr die zahlenmäßige Beschreibung der Raumzeit mit dem, was sich durch Spektroskopie beobachten lässt. Anfang und Ende einer atomaren Schwingung betrachtet er als zwei Ereignisse, zwischen denen ein von der Natur des Atoms abhängiges Intervall liegt.\n\nHeutige Atomuhren nutzen genau festgelegte Übergänge, und bestimmte Frequenzen liefern präzise Maßstäbe für die Zeitmessung. Der historische Bericht ist nicht als vollständige Beschreibung des Aufbaus moderner Atomuhren zu verstehen. Er vermittelt eine allgemeinere Erkenntnis: Vergleichbare lokale atomare Vorgänge können an sehr verschiedenen Orten genaue physikalische Zeitmessungen ermöglichen. Vergleicht man die Signale, die sie aussenden, nach einem bestimmten Verfahren, können Unterschiede die Auswirkungen von Bewegung und Gravitationspotenzial widerspiegeln.\n\nDie Forschenden müssen auch gewöhnliche Einflüsse auf atomare Übergänge und Signalmessungen berücksichtigen. Wertvoll sind diese Uhren für die Relativitätstheorie, weil sie auf lokalen physikalischen Vorgängen beruhen, die sich wiederholen lassen, und nicht, weil man annehmen dürfte, Uhren an verschiedenen Orten gingen nach einer einzigen universellen Zeit stets gleich schnell.",
+   "bridgePrompt": "Warum bildet ein reproduzierbarer physikalischer Vorgang eine nützliche Grundlage für eine Uhr?",
+   "question": "Was schlägt Eddington als eine Art idealer Uhr vor?",
+   "options": [
+    "Die regelmäßigen Schwingungen eines Atoms",
+    "Die wechselnden Beschriftungen eines Koordinatennetzes",
+    "Den geschätzten Zeitverlauf, wie ihn ein Beobachter empfindet"
+   ]
+  },
+  "space-time-gravitation-023": {
+   "headline": "Ein uneindeutiger Test widerlegt keine Vorhersage",
+   "insight": "Eine Messung, die zu ungenau ist, um einen Effekt sichtbar zu machen, ist nicht dasselbe wie ein Nachweis, dass dieser Effekt nicht existiert. Eddington macht diese Unterscheidung bei der Erörterung der vorhergesagten Verschiebung der Spektrallinien der Sonne.",
+   "takeaway": "Probiere ein genaueres Lineal aus, wenn du mit einem gewöhnlichen einen kleinen Unterschied zwischen zwei Längen nicht feststellen kannst.",
+   "sourceQuote": "Bei der Beurteilung der Bedeutung dieses Beobachtungsergebnisses für die Relativitätstheorie müssen wir zwischen einem Scheitern der Prüfung und dem eindeutigen Schluss unterscheiden, dass die Linien nicht verschoben sind.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VIII: Weitere Prüfungen der Theorie, S. 119 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 131)",
+   "deepDive": "Eine Vorhersage der allgemeinen Relativitätstheorie lautet, dass ein ruhender Beobachter weit entfernt von einem idealisierten Stern das von dessen Oberfläche ausgesandte Licht mit einer anderen Frequenz wahrnimmt, weil die beiden lokalen Zeitmaßstäbe in einem unterschiedlichen Verhältnis zur gewählten Zeitkoordinate stehen. Bei der Sonne erwies es sich in den historischen Versuchen als schwierig, die vorhergesagte Rotverschiebung durch den Vergleich von Spektrallinien zu überprüfen.\n\nAuch Einflüsse der Sonnenatmosphäre konnten die Linien verschieben, und die Messwerte waren unsicher. Eddington unterscheidet zwischen einem Versuchsergebnis, das keinen verlässlichen Beleg für einen vorhergesagten Effekt liefert, und einem, das verlässlich ein anderes Ergebnis nachweist. 1920 erörtert er die vorliegenden Aussagen und erkennt an, dass er widersprüchliche Messwerte nur begrenzt beurteilen kann.\n\nDie gravitative Rotverschiebung wurde seither durch andere, besser kontrollierte Experimente nachgewiesen. Dennoch zeigt diese historische Episode, wie wichtig es ist, genau anzugeben, was eine Messung tatsächlich klären kann. Wenn ein Test den angenommenen Effekt nicht von anderen Störeinflüssen unterscheiden kann, braucht man womöglich eine bessere Messung, statt sofort mit Bestimmtheit zu behaupten, dass es den Effekt nicht gibt.",
+   "bridgePrompt": "Was unterscheidet einen nicht schlüssigen Test von einem verlässlichen Nachweis, dass ein Effekt nicht auftritt?",
+   "question": "Welche Unterscheidung betont Eddington in dieser Passage?",
+   "options": [
+    "Ein gescheiterter Test gegenüber der Auswahl einer anderen zu messenden Linie",
+    "Ein gescheiterter Test gegenüber dem sicheren Nachweis unverschobener Spektrallinien",
+    "Zwei unterschiedliche Bezeichnungen für eine einzige beobachtete Spektrallinie"
+   ]
+  },
+  "space-time-gravitation-024": {
+   "headline": "Lichtablenkung muss einen Stern nicht sichtbar verschieben",
+   "insight": "Der Ablenkungswinkel eines Lichtstrahls und die beobachtete Verschiebung der Position eines Sterns müssen nicht gleich sein. Eddington erklärt, wie die Anordnung der Quelle, der dazwischenliegenden Masse und des Beobachters zueinander den scheinbaren Effekt verändert.",
+   "takeaway": "Betrachte einen teilweise in Wasser getauchten Bleistift aus zwei gewöhnlichen Blickwinkeln und vergleiche seine scheinbare Position.",
+   "sourceQuote": "Nur unter diesen Bedingungen ist die scheinbare Verschiebung des Gegenstands gleich der Ablenkung, die sein Licht erfährt. Man sieht leicht, dass dort, wo dieses Verhältnis umgekehrt ist, wie im Falle des Doppelsterns, die scheinbare Verschiebung ein außerordentlich kleiner Bruchteil der Ablenkung des Lichts ist. Sie wäre bei der Beobachtung ganz unmerklich.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel VIII: Weitere Prüfungen der Theorie, S. 122 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 134)",
+   "deepDive": "Ein Lichtstrahl, der sich einem massereichen Gegenstand nähert, kann aufgrund der Geometrie der umgebenden Raumzeit seine Richtung ändern. Ein Beobachter möchte aber verstehen, wie sich diese Änderung auf die scheinbare Position der entfernten Lichtquelle auswirkt. Die Antwort hängt von der geometrischen Anordnung der Quelle, der Masse und des Beobachters ab.\n\nDarauf weist Eddington bei den Doppelsternen hin: Die beiden Sterne eines solchen Paars sind einander gewöhnlich sehr viel näher, als sie einem Beobachter auf der Erde sind. Eine Ablenkung um einen der Sterne erzeugt daher nicht dieselbe scheinbare Verschiebung wie eine vergleichbare Ablenkung bei einer Quelle, die sehr weit hinter der dazwischenliegenden Masse liegt. Moderne Beobachtungen des Gravitationslinseneffekts umfassen viele weitere Situationen, darunter Verzerrungen, Helligkeitsänderungen und Mehrfachbilder.\n\nDie historische Erörterung befasst sich mit einem bestimmten vorgeschlagenen Test und schließt nicht aus, dass Sterne als Gravitationslinsen wirken. Der Vergleich erinnert uns daran, dass wir allein aus dem Wissen, wie stark ein Strahl abgelenkt wird, nicht ableiten können, wo ein Beobachter an einem anderen Ort das Bild sieht. Wir müssen auch die Geometrie berücksichtigen, die Strahl, Quelle und Beobachter miteinander verbindet.",
+   "bridgePrompt": "Warum können ähnliche Ablenkungswinkel zu unterschiedlichen beobachteten Verschiebungen der Position einer Lichtquelle führen?",
+   "question": "Was sagt Eddington über die scheinbare Verschiebung bei der Anordnung in einem Doppelsternsystem?",
+   "options": [
+    "Sie muss in allen Fällen der vollen Lichtablenkung entsprechen",
+    "Sie hängt nur von der Größe des Teleskops ab, das das Licht empfängt",
+    "Sie ist nur ein sehr kleiner Bruchteil der Ablenkung des Lichts"
+   ]
+  },
+  "space-time-gravitation-025": {
+   "headline": "Energie und Impuls hängen in der Relativitätstheorie zusammen",
+   "insight": "Die Erhaltung der Energie und die Erhaltung des Impulses in drei Raumrichtungen bilden in Eddingtons Darstellung vier zusammenhängende Gleichungen. Die Relativitätstheorie vereint Energie und Impuls in einer mathematischen Struktur.",
+   "takeaway": "Beschreibe sowohl die Richtung als auch die Geschwindigkeit, wenn du festhältst, wie sich ein Spielzeugauto über eine ebene Tischplatte bewegt.",
+   "sourceQuote": "Die Erhaltung der Energie und die Erhaltung des Impulses in drei voneinander unabhängigen Richtungen bilden zusammen vier Gesetze oder Gleichungen, die in allen Zweigen der Mechanik grundlegend sind. Obwohl sie gelten, wenn keine Gravitation im gewöhnlichen Sinne wirkt, müssen sie sich wie alles andere in der Mechanik aus dem Gravitationsgesetz ableiten lassen.",
+   "sourceCitation": "Raum, Zeit und Schwere, Kapitel IX: Impuls und Energie, S. 128 (Cambridge University Press, 1920; Project Gutenberg #29782, PDF-Seite 140)",
+   "deepDive": "In der klassischen Mechanik kann man die Impulserhaltung in einzelnen Raumrichtungen untersuchen und die Energieerhaltung in einer weiteren Berechnung behandeln. Die Relativitätstheorie deckt einen engeren Zusammenhang zwischen diesen Größen auf, denn die Umrechnungen zwischen inertialen Beobachtern vermischen Zeit- und Raumkoordinaten. In der speziellen Relativitätstheorie werden Energie und Impuls in einem Vierervektor zusammengefasst, dessen Komponenten je nach der inertialen Bewegung des Beobachters anders ausfallen.\n\nEddington macht auf diesen Zusammenhang aufmerksam, als er sein Verständnis der Erhaltungsgesetze innerhalb von Einsteins Theorie erklärt. In der allgemeinen Relativitätstheorie betrifft das lokale Erhaltungsgesetz die Energie und den Impuls der Materie und nichtgravitativer Felder. Um für eine beliebige gekrümmte Raumzeit eine Gesamtenergie zu definieren, braucht man weitere Bedingungen.\n\nDer historische Text spricht nur ganz allgemein darüber, wie die Gesetze der Mechanik zusammenhängen. Behalte diese Einschränkung im Kopf. Entscheidend an dieser Zusammenfassung ist, dass die Erhaltungsgesetze nicht mehr einfach als unabhängige Aussagen über Beobachtungen erscheinen: Ihre mathematischen und physikalischen Beziehungen werden bedeutsam für die Struktur der relativistischen Theorie.",
+   "bridgePrompt": "Wie versteht man den Zusammenhang von Energie und Impuls besser, wenn man beide gemeinsam betrachtet?",
+   "question": "Wie viele Erhaltungsgleichungen benennt Eddington insgesamt?",
+   "options": [
+    "Vier: eine für Energie und drei für die Impulskomponenten",
+    "Drei: je eine für den Impuls in den Raumrichtungen",
+    "Zwei: eine für Energie und eine für die gesamte räumliche Bewegung"
+   ]
+  }
+ }
+}

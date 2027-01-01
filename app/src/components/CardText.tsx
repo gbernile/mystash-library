@@ -48,11 +48,11 @@ function Paragraph({ name, onLayout, after, children }: Pick<Props, 'onLayout'> 
 /** Where the quotation stands. Under a translated one, that the museum translated it, with the checked words one tap away. */
 function Source({ card }: { card: Card }) {
   const [shown, setShown] = useState(false);
-  const { language, original, sourceCitation } = card;
+  const { language, original, ownWords, sourceCitation } = card;
   return (
     <View>
       <Small>{sourceCitation}</Small>
-      {language && !original && <Small style={{ color: colors.amber }}>{t('In the words of the English edition')}</Small>}
+      {language && !original && <Small style={{ color: colors.amber }}>{ownWords ? t('In the original words') : t('In the words of the English edition')}</Small>}
       {original && (
         <>
           <View style={styles.translated}>
