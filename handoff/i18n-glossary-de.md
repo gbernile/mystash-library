@@ -433,3 +433,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | canadian-dominion | Das kanadische Dominion | Oscar Douglas Skelton | settled |
 | long-white-cloud | Die lange weiße Wolke (Ao Tea Roa) | William Pember Reeves | settled |
 | story-ireland | Die Geschichte Irlands | Emily Lawless | settled |
+| eighty-years-and-more | Achtzig Jahre und mehr: Erinnerungen 1815–1897 | Elizabeth Cady Stanton | settled |
