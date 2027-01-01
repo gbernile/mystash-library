@@ -151,7 +151,7 @@ export function readAnswer(text: string): Partial<Classic> {
   }
   for (const key of Object.keys(found) as (keyof Classic)[]) {
     let words = found[key]!.trim().replace(/\n{3,}/g, '\n\n').replace(/\*\*/g, '');
-    if (key === 'quote') words = words.replace(/^["“”]+|["“”]+$/g, '');
+    if (key === 'quote') words = words.replace(/^["“”„]+|["“”]+$/g, '');
     // An app may write a link as [name](address)
     if (key === 'link') words = /https:\/\/[^\s)\]>]+/.exec(words)?.[0] ?? words;
     if (key === 'room') words = ROOM_NAMES.find((room) => [room, t(room)].some((name) => words.toLowerCase().includes(name.toLowerCase()))) ?? '';

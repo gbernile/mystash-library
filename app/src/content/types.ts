@@ -25,6 +25,8 @@ export type Card = {
   language?: Language;
   /** The checked English quotation, when `sourceQuote` is the museum's translation of it. */
   original?: string;
+  /** Set when `sourceQuote` is the author's own text, in the language of this card. */
+  ownWords?: true;
 };
 
 export type CatalogBook = {

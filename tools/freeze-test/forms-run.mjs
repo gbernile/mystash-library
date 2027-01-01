@@ -199,7 +199,7 @@ await step('Audio guide', async () => {
   const listener = await browser.newContext({ viewport: { width: 412, height: 915 } });
   await listener.addInitScript(() => {
     window.__spoken = [];
-    const voices = [['en-US', 'English'], ['it-IT', 'Italiano'], ['es-US', 'Español'], ['fr-FR', 'Français']].map(([lang, name]) => ({ lang, name, voiceURI: name, localService: true, default: lang === 'en-US' }));
+    const voices = [['en-US', 'English'], ['it-IT', 'Italiano'], ['es-US', 'Español'], ['fr-FR', 'Français'], ['de-DE', 'Deutsch']].map(([lang, name]) => ({ lang, name, voiceURI: name, localService: true, default: lang === 'en-US' }));
     const fake = {
       speaking: false, pending: false, paused: false,
       getVoices: () => voices,
@@ -213,12 +213,12 @@ await step('Audio guide', async () => {
   });
   const ear = await listener.newPage();
   const problems = [];
-  for (const [language, expected] of [['en', 'en'], ['it', 'it'], ['es', 'es'], ['fr', 'fr']]) {
+  for (const [language, expected] of [['en', 'en'], ['it', 'it'], ['es', 'es'], ['fr', 'fr'], ['de', 'de']]) {
     await ear.goto(`${SITE}/${language === 'en' ? '' : `?lang=${language}`}#idea-walden-003`);
     await ear.waitForTimeout(4000);
     await ear.evaluate(() => (window.__spoken = []));
     await ear.getByRole('button').filter({ visible: true }).nth(0).waitFor();
-    const play = ear.getByRole('button', { name: /^(Short card|Scheda breve|Ficha breve|Fiche courte|Carte courte)/ }).filter({ visible: true }).first();
+    const play = ear.getByRole('button', { name: /^(Short card|Scheda breve|Ficha breve|Fiche courte|Carte courte|Kurzfassung)/ }).filter({ visible: true }).first();
     if (!(await play.count())) { problems.push(`${language}: no short-card button found`); continue; }
     await play.click();
     await ear.waitForTimeout(2500);

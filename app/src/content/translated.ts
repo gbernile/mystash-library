@@ -10,6 +10,9 @@ type Words = {
   /** The museum's translation of the passage. Missing when the book was written in this language and the author's own words are still to come. */
   sourceQuote: string;
   sourceCitation: string;
+  /** The author's own words and where they stand, when the book was written in this language. */
+  ownQuote: string;
+  ownCitation: string;
   deepDive: string;
   bridgePrompt: string;
   question: string;
@@ -45,7 +48,7 @@ export function namesIn(file: unknown): Names {
 export function translate(cards: Card[], { language, title, author, cards: translated }: Translation): Card[] {
   return cards.map((card) => {
     const words = Object.hasOwn(translated, card.id) ? translated[card.id]! : {};
-    const { headline, insight, takeaway, sourceCitation, deepDive, bridgePrompt, sourceQuote, question, options } = words;
+    const { headline, insight, takeaway, sourceCitation, deepDive, bridgePrompt, sourceQuote, ownQuote, ownCitation, question, options } = words;
     if (!isText(headline) || !isText(insight) || !isText(takeaway) || !isText(deepDive)) return card;
     const { quiz } = card;
     // The right answer is known by its place, so the options only count when all of them are there
@@ -61,7 +64,7 @@ export function translate(cards: Card[], { language, title, author, cards: trans
       deepDive,
       sourceCitation: isText(sourceCitation) ? sourceCitation : card.sourceCitation,
       bridgePrompt: isText(bridgePrompt) ? bridgePrompt : card.bridgePrompt,
-      ...(isText(sourceQuote) ? { sourceQuote, original: card.sourceQuote } : {}),
+      ...(isText(ownQuote) && isText(ownCitation) ? { sourceQuote: ownQuote, sourceCitation: ownCitation, ownWords: true as const } : isText(sourceQuote) ? { sourceQuote, original: card.sourceQuote } : {}),
       quiz: sameQuiz ? { question, options, answerIndex: quiz.answerIndex } : quiz,
     };
   });
