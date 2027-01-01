@@ -132,7 +132,7 @@ export function BookScreen() {
           const seen = books.filter((b) => readPerBook.get(b.id)).length;
           return (
             <Pressable key={room} accessibilityRole="button" onPress={() => nav.navigate('Room', { room }, { pop: true })} style={styles.cover}>
-              <Text style={styles.coverName}>{t(room)}</Text>
+              <Text style={[styles.coverName, { width: Math.max(98, 8.6 * Math.max(...ROOM_NAMES.map((name) => t(name).length))) }]}>{t(room)}</Text>
               <View style={styles.track}>
                 <View style={[styles.done, { width: `${books.length ? (seen / books.length) * 100 : 0}%` }]} />
               </View>
@@ -249,7 +249,7 @@ const styles = sheet(() => ({
   invite: { marginTop: 26, padding: 16, gap: 4, borderWidth: 1, borderColor: 'rgba(43,29,20,0.35)' },
   inviteName: { fontFamily: fonts.display, fontSize: 25, lineHeight: 28, color: colors.stamp },
   cover: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 40 },
-  coverName: { fontFamily: fonts.text, fontSize: 16, color: colors.ink, width: 98 },
+  coverName: { fontFamily: fonts.text, fontSize: 16, color: colors.ink },
   track: { flex: 1, height: 3, backgroundColor: 'rgba(70,45,25,0.22)' },
   done: { height: 3, backgroundColor: colors.stamp },
   inkBack: { marginLeft: 4 },
