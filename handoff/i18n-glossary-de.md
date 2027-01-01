@@ -431,3 +431,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 
 | emancipation-south-america | Die Befreiung Südamerikas | Bartolomé Mitre | settled |
 | canadian-dominion | Das kanadische Dominion | Oscar Douglas Skelton | settled |
+| long-white-cloud | Die lange weiße Wolke (Ao Tea Roa) | William Pember Reeves | settled |
