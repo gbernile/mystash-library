@@ -442,3 +442,19 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | short-history-world-wells | Die Geschichte unserer Welt | H. G. Wells | settled |
 | time-machine | Die Zeitmaschine | H. G. Wells | settled |
 | crime-and-punishment | Schuld und Sühne | Fjodor Dostojewski | settled |
+
+## The museum's own names (no article on signs and labels)
+
+| English | Deutsch |
+|---|---|
+| Museum of Human Ideas | Museum der menschlichen Ideen |
+| Today’s Special | Tagesmenü |
+| Topic Rooms | Themenräume |
+| Lecture Hall | Vortragssaal |
+| Reception | Empfang |
+| My content (Analyze / Contribute) | Meine Inhalte (Analysieren / Beitragen) |
+| Private collection (What you bring… / What you take…) | Privatsammlung (Was du mitbringst… / Was du mitnimmst…) |
+| Visitors’ Book / Visitors’ Wall | Gästebuch / Besucherwand |
+| Go deeper / Something to try | Mehr dazu / Zum Ausprobieren |
+| AI guide / Audio guide | KI-Guide (never “Führer”) / Audioguide |
+| Settings / Floor plan | Einstellungen / Museumsplan |
