@@ -430,3 +430,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | south-american-republics | Die südamerikanischen Republiken | Thomas Cleland Dawson | settled |
 
 | emancipation-south-america | Die Befreiung Südamerikas | Bartolomé Mitre | settled |
+| canadian-dominion | Das kanadische Dominion | Oscar Douglas Skelton | settled |
