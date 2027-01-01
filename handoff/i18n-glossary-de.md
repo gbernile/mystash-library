@@ -435,3 +435,4 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | story-ireland | Die Geschichte Irlands | Emily Lawless | settled |
 | eighty-years-and-more | Achtzig Jahre und mehr: Erinnerungen 1815–1897 | Elizabeth Cady Stanton | settled |
 | life-florence-nightingale | Das Leben von Florence Nightingale | Edward Tyas Cook | settled |
+| letters-from-egypt | Briefe aus Ägypten | Lucie Duff Gordon | settled |
