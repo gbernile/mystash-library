@@ -4,6 +4,10 @@
   python3 tools/i18n/plain.py sheets            write the sheets, one per helper (once only: a second run shuffles them)
   python3 tools/i18n/plain.py apply <number>    check the answers on a sheet and save them
 
+  python3 tools/i18n/plain.py proof             write the sheets for the second reading (once only), /tmp/plain/proof-<n>.txt
+  python3 tools/i18n/plain.py mend <file>...    put in small corrections: [lang, idea id, field, words now, better words, reason]
+                                                (with --check first: only look whether they fit)
+
 Takes the corrections in /tmp/english/<book>/fixes.json that only made the English easier (follow.py did the others).
 """
 import json, os, re, sys, glob
@@ -124,10 +128,80 @@ def apply(n):
     print('OK', done, 'changes')
 
 
+def proof():
+    """The rewritten passages once more, as they are now, for a reader who has not seen the old ones."""
+    if glob.glob(os.path.join(OUT, 'proof-*.txt')):
+        sys.exit('the sheets are there already')
+    done = {}
+    for path in glob.glob(os.path.join(OUT, '*.json')):
+        if re.fullmatch(r'\d+\.json', os.path.basename(path)):
+            for lang, id_, place, _ in load(path):
+                done.setdefault(id_.rsplit('-', 1)[0], {}).setdefault((id_, place), set()).add(lang)
+    ideas = []
+    for book in sorted(done):
+        cards, tr = {c['id']: c for c in load(deck(book))}, {l: load(over(l, book))['cards'] for l in LANGS}
+        last = ''
+        for (id_, place), langs in sorted(done[book].items()):
+            field, _, number = place.partition(' §')
+            text = f'\n######## {id_}\n' if id_ != last else ''
+            last = id_
+            text += f'== {field}' + (f' §{number}' if number else '') + '\n'
+            for l in ('en', *LANGS):
+                if l == 'en' or l in langs:
+                    t = english(cards[id_], field) if l == 'en' else tr[l][id_][field]
+                    text += f'{l}: {parts(t)[int(number) - 1] if number else t}\n'
+            ideas.append(text)
+    sheets_ = ['']
+    for text in ideas:
+        if len(sheets_[-1]) > 190_000 and text.startswith('\n'):
+            sheets_.append('')
+        sheets_[-1] += text
+    for n, text in enumerate(sheets_, 1):
+        with open(os.path.join(OUT, f'proof-{n}.txt'), 'w', encoding='utf-8') as f:
+            f.write(text.lstrip())
+    print(len(ideas), 'passages,', len(sheets_), 'sheets')
+
+
+def mend(paths, save):
+    bad, decks, done = [], {}, 0
+    for path in paths:
+        for i, a in enumerate(load(path)):
+            lang, id_, place, now, better = a[:5]
+            field, _, number = place.partition(' §')
+            book = over(lang, id_.rsplit('-', 1)[0])
+            if book not in decks:
+                decks[book] = load(book)
+            card = decks[book]['cards'][id_]
+            ps = parts(card[field])
+            where = [int(number) - 1] if number else [k for k, p in enumerate(ps) if now in p]
+            if len(where) != 1 or ps[where[0]].count(now) != 1:
+                bad.append(f'{path} {i}: {lang} {id_} {place}: these words must be there exactly once: {now}')
+                continue
+            new = ps[where[0]].replace(now, better)
+            if '"' in new or '  ' in new or '\n' in new or new != new.strip() or lang == 'es' and re.search('[«»]', new):
+                bad.append(f'{path} {i}: {lang} {id_} {place}: wrong quotation marks or stray spaces')
+            elif field == 'takeaway' and len(new.split()) > 25:
+                bad.append(f'{path} {i}: {lang} {id_} {place}: over 25 words')
+            else:
+                ps[where[0]] = new
+                card[field] = '\n\n'.join(ps)
+                done += 1
+    print('\n'.join(bad))
+    if save:
+        for book, d in decks.items():
+            with open(book, 'w', encoding='utf-8') as f:
+                f.write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+    print('saved' if save else 'OK' if not bad else 'NOT OK', done, 'fit,', len(bad), 'do not')
+
+
 if __name__ == '__main__':
     if sys.argv[1:] == ['sheets']:
         sheets()
     elif len(sys.argv) == 3 and sys.argv[1] == 'apply':
         apply(sys.argv[2])
+    elif sys.argv[1:] == ['proof']:
+        proof()
+    elif len(sys.argv) > 2 and sys.argv[1] == 'mend':
+        mend([a for a in sys.argv[2:] if a != '--check'], '--check' not in sys.argv)
     else:
         sys.exit(__doc__)
