@@ -108,6 +108,8 @@ def apply(n):
         d = decks.setdefault(path, load(path) if path not in decks else decks[path])
         card = d['cards'].get(id_)
         text = get(card, field) if card else ''
+        if now in wanted and wanted in text:
+            continue  # an addition made on an earlier run: a second time would double it
         if text.count(now) != 1:
             # already done on an earlier run
             if wanted and wanted in text:
@@ -115,7 +117,7 @@ def apply(n):
             bad.append(f'{i}: {lang} {id_} {field}: "now" found {text.count(now)} times')
             continue
         new = text.replace(now, wanted)
-        if '"' in new.replace(text, '') or '  ' in new:
+        if '"' in wanted or '  ' in new:
             bad.append(f'{i}: {lang} {id_} {field}: straight quotation mark or double space')
             continue
         put(card, field, new)
