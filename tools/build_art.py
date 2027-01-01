@@ -376,6 +376,11 @@ PROVISIONAL = {
     'little-women': (11775, F, (.5, .5), 'The Daughters of Daniel T. MacFarlan', 'Theodore E. Pine', '1857'),
     'jane-eyre': (10247, F, (.5, .5), 'Portrait of a Young Woman', 'Mather Brown', '1801'),
     'picture-dorian-gray': (13211, F, (.5, .25), 'Arrangement in Flesh Colour and Black: Portrait of Theodore Duret', 'James McNeill Whistler', '1883'),
+    # The four January books (#251, 312, 323, 332), added 1 January 2027: placeholders until the painting pass
+    'economic-consequences-peace': (436535, F, (.5, .5), 'Wheat Field with Cypresses', 'Vincent van Gogh', '1889'),
+    'short-history-world-wells': (45434, F, (.35, .5), 'Under the Wave off Kanagawa (The Great Wave)', 'Katsushika Hokusai', 'about 1830–32'),
+    'time-machine': (437127, F, (.5, .35), 'Bridge over a Pond of Water Lilies', 'Claude Monet', '1899'),
+    'crime-and-punishment': (437984, F, (.5, .35), 'La Berceuse (Woman Rocking a Cradle)', 'Vincent van Gogh', '1889'),
 }
 
 
