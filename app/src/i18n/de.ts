@@ -219,6 +219,7 @@ const words: Dictionary = {
   'Original words': 'Originalworte',
   'Hide the original words': 'Original ausblenden',
   'In the words of the English edition': 'Im Wortlaut der englischen Ausgabe',
+  'In the original words': 'Im Originalwortlaut',
   'Test yourself': 'Teste dich',
   'About the picture': 'Über das Bild',
   'Back to what you took': 'Zurück zu deiner Sammlung',

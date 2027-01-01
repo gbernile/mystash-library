@@ -45,7 +45,7 @@ The museum is written in English. `t('English words')` finds the words of the vi
 
 - **Which language.** What the visitor chose at the desk or the entrance; before that, the language of their device. Only languages in `languages` of `catalog.json` are offered. `?lang=it` in the web address shows any language at once, also one not yet on offer, so it can be tried before it goes public.
 - **Ideas.** `decks/<language>/<book>.json` lies over the English deck, and `decks/<language>/index.json` has the titles and authors. A book without a translation shows in English and says so. Phones carry only the index; they fetch each book's translation when it is opened, and keep it.
-- **Quotations.** A translated quotation says that the museum translated it, with the English one a tap away. One without a translation says that it is the English edition's.
+- **Quotations.** A translated quotation says that the museum translated it, with the English one a tap away. In a book first written in that language, `ownQuote` and `ownCitation` hold the author's own words and where they stand; they show in place of the English ones, marked as the original words. One without a translation says that it is the English edition's.
 - **Talks.** `talks/<language>.json` can translate the museum's own words on talks and debates: `{ "talks": { "<book>": { "title", "why" } }, "debates": { "<id>": { "question", "why" } } }`. The videos stay in English and are marked so.
 - **Fonts.** Russian has its own, because the museum's fonts have no Cyrillic letters (`src/theme.ts`).
 - **Still in English:** the news, the books themselves, titles of paintings, the privacy page, visitors' ideas, and the reader behind “Analyze my content”.

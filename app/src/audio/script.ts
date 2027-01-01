@@ -2,10 +2,10 @@ import type { Book, Card } from '../content/types';
 import { t } from '../i18n/index.ts';
 import type { Language } from '../i18n/languages.ts';
 
-type Words = Pick<Card, 'insight' | 'takeaway' | 'sourceQuote' | 'deepDive' | 'language' | 'original'>;
+type Words = Pick<Card, 'insight' | 'takeaway' | 'sourceQuote' | 'deepDive' | 'language' | 'original' | 'ownWords'>;
 
-/** The language the quotation is in: a translated card can still have the English one (translated.ts). */
-export const quoteLanguage = ({ language = 'en', original }: Pick<Words, 'language' | 'original'>): Language => (original === undefined ? 'en' : language);
+/** The language the quotation is in: a translated card can have the museum's translation, the author's own words or the English ones (translated.ts). */
+export const quoteLanguage = ({ language = 'en', original, ownWords }: Pick<Words, 'language' | 'original' | 'ownWords'>): Language => (original === undefined && !ownWords ? 'en' : language);
 /** The quotation in the quotation marks of its language. */
 const quoted = (card: Words) => (quoteLanguage(card) === 'en' ? `“${card.sourceQuote}”` : t('“{quote}”', { quote: card.sourceQuote }));
 

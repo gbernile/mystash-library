@@ -90,6 +90,8 @@ def finish(lang, book, reviewed=''):
                 done[c['id']] = c
         except Exception as e:
             errors.append(f'{f.name}: not valid JSON ({e})')
+    finished = ROOT / 'decks' / lang / f'{book}.json'
+    kept = json.loads(finished.read_text())['cards'] if finished.exists() else {}  # the quotations added by hand to books first written in this language
     result, longest = {}, 0
     for c in cards:
         t, where = done.get(c['id']), c['id']
@@ -142,6 +144,7 @@ def finish(lang, book, reviewed=''):
             if right > 1.3 * others or right < 0.6 * others:
                 errors.append(f'{where}.options: the right answer (option {c["quiz"]["answerIndex"] + 1}) stands out by its length; reword so all three are of similar length')
             new['options'] = options
+        new.update({f: v for f, v in kept.get(c['id'], {}).items() if f not in new and f in ('sourceQuote', 'ownQuote', 'ownCitation')})
         result[c['id']] = new
     for extra in set(done) - {c['id'] for c in cards}:
         errors.append(f'{extra}: no such idea')
