@@ -329,7 +329,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | record-buddhistic-kingdoms | Bericht über buddhistische Königreiche | Faxian | settled |
 
 | higher-education-women | Die höhere Bildung der Frauen | Emily Davies | settled |
-| behind-the-scenes-keckley | Hinter den Kulissen. Oder: Dreißig Jahre Sklave und vier Jahre im Weißen Haus | Elizabeth Keckley | settled |
+| behind-the-scenes-keckley | Hinter den Kulissen. Oder: Dreißig Jahre Sklavin und vier Jahre im Weißen Haus | Elizabeth Keckley | settled |
 | history-mary-prince | Very sweet to be free: Die Geschichte der Mary Prince – Zeugnis einer Versklavten | Mary Prince | settled |
 
 | mind-its-education | Der Geist und seine Erziehung | George Herbert Betts | settled |
