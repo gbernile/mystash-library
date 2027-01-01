@@ -3,7 +3,7 @@
  "book": "opticks-newton",
  "title": "Optik",
  "author": "Isaac Newton",
- "reviewed": false,
+ "reviewed": true,
  "cards": {
   "opticks-newton-001": {
    "headline": "Was gilt als Lichtstrahl?",
@@ -52,7 +52,7 @@
   },
   "opticks-newton-004": {
    "headline": "Der Weg gebrochener Strahlen ist umkehrbar",
-   "insight": "Schickst du einen gebrochenen Lichtstrahl geradewegs zurück, nimmt er erneut genau denselben Weg. Er wird an derselben Stelle gebrochen und verlässt sie entlang jener Linie, auf der er ursprünglich einfiel. Der Weg des Lichts durch Wasser oder Glas funktioniert in beiden Richtungen gleich gut.",
+   "insight": "Schickst du einen gebrochenen Lichtstrahl geradewegs zurück, nimmt er erneut genau denselben Weg. Er wird an derselben Stelle gebrochen und verlässt sie entlang jener Linie, auf der er ursprünglich einfiel. Den Weg durch Wasser oder Glas kann das Licht in beide Richtungen gleich gut nehmen.",
    "takeaway": "Sieh einer Freundin oder einem Freund im Spiegel in die Augen und prüfe, ob die andere Person deine Augen ebenfalls sehen kann.",
    "sourceQuote": "Wird der gebrochene Strahl geradewegs zum Einfallspunkt zurückgeleitet, so wird er in die vom einfallenden Strahl zuvor beschriebene Linie gebrochen.",
    "sourceCitation": "Optik, Buch I, Teil I, Axiom III, S. 5 (4. Auflage, 1730; Project Gutenberg #33504)",
@@ -66,7 +66,7 @@
    ]
   },
   "opticks-newton-005": {
-   "headline": "Licht wird zur höheren Brechzahl abgelenkt",
+   "headline": "Licht wird zur höheren Brechzahl hin gebrochen",
    "insight": "Wenn Licht schräg aus der Luft in Wasser oder Glas eintritt, wendet es sich ein Stück weit zu der Linie hin, die senkrecht auf der Oberfläche steht. Beim Austritt wendet es sich von ihr ab. Deshalb sieht ein Strohhalm im Wasserglas geknickt aus, obwohl er sich überhaupt nicht verändert hat.",
    "takeaway": "Stell einen Löffel in ein durchsichtiges Glas mit Wasser und betrachte ihn von oben, von der Seite und von unten.",
    "sourceQuote": "Die Brechung aus dem dünneren Medium in das dichtere erfolgt zum Lot hin, das heißt so, dass der Brechungswinkel kleiner als der Einfallswinkel ist.",
@@ -144,7 +144,7 @@
    "headline": "Eine Linse bündelt Farben unterschiedlich",
    "insight": "Eine einfache Linse kann nicht alle Farben im gleichen Abstand in einem Punkt zusammenführen. Violett, das am stärksten gebrochen wird, sammelt sich am nächsten am Glas, Rot weiter entfernt. Welchen Abstand du auch wählst, manche Farben bleiben etwas unscharf, und das Bild bekommt farbige Ränder.",
    "takeaway": "Vergrößere eines deiner Handyfotos mit kahlen Ästen stark und suche nach feinen farbigen Säumen an ihnen.",
-   "sourceQuote": "Nach dem Gesagten steht nun fest, dass die Strahlen, die sich in ihrer Brechbarkeit unterscheiden, nicht in demselben Brennpunkt zusammentreffen. Gehen sie jedoch von einem leuchtenden Punkt aus, der auf der einen Seite ebenso weit von der Linse entfernt ist wie ihre Brennpunkte auf der anderen, so liegt der Brennpunkt der am stärksten brechbaren Strahlen näher an der Linse als derjenige der am wenigsten brechbaren, und zwar um mehr als den vierzehnten Teil der ganzen Entfernung. Gehen sie dagegen von einem leuchtenden Punkt aus, der so weit von der Linse entfernt ist, dass man sie vor ihrem Einfall als parallel ansehen kann, so liegt der Brennpunkt der am stärksten brechbaren Strahlen näher an der Linse als der Brennpunkt der am wenigsten brechbaren, und zwar etwa um den 27. oder 28. Teil ihrer ganzen Entfernung von ihr.",
+   "sourceQuote": "Nach dem Gesagten steht nun fest, dass die Strahlen, die sich in ihrer Brechbarkeit unterscheiden, nicht in demselben Brennpunkt zusammentreffen. Gehen sie jedoch von einem leuchtenden Punkt aus, der auf der einen Seite ebenso weit von der Linse entfernt ist wie ihre Brennpunkte auf der anderen, so liegt der Brennpunkt der am stärksten brechbaren Strahlen näher an der Linse als derjenige der am wenigsten brechbaren, und zwar um mehr als den vierzehnten Teil der ganzen Entfernung. Gehen sie dagegen von einem leuchtenden Punkt aus, der so weit von der Linse entfernt ist, dass man die Strahlen vor ihrem Einfall als parallel ansehen kann, so liegt der Brennpunkt der am stärksten brechbaren Strahlen näher an der Linse als der Brennpunkt der am wenigsten brechbaren, und zwar etwa um den 27. oder 28. Teil ihrer ganzen Entfernung von ihr.",
    "sourceCitation": "Optik, Buch I, Teil I, Lehrsatz VII, Theorem VI, S. 94 (4. Auflage, 1730; Project Gutenberg #33504)",
    "deepDive": "Newton beziffert das Problem. Bei Licht, das von sehr weit her kommt, liegt der Brennpunkt der violetten Strahlen um etwa ein Siebenundzwanzigstel oder Achtundzwanzigstel der gesamten Entfernung näher an der Linse. Das mag wenig erscheinen, lässt aber in einem langen Fernrohr die Sterne und Planeten verschwommen aussehen. Newton überprüfte den Wert im Versuch.\n\nDie Astronomen seiner Zeit bekämpften die Unschärfe, indem sie ungeheuer lange, dünne Fernrohre bauten. Newton glaubte, keine Kombination von Linsen könne sie beseitigen. Deshalb baute er ein Teleskop mit einem gekrümmten Spiegel anstelle der Hauptlinse, denn ein Spiegel reflektiert alle Farben im gleichen Winkel.\n\nWas die Lösung angeht, irrte er sich. Ungefähr zwischen 1730 und 1760 entdeckten englische Linsenhersteller, dass zwei Linsen aus verschiedenen Glassorten den größten Teil des Farbfehlers ausgleichen können. Gute Kameraobjektive beruhen noch heute darauf. Newtons Zahlen gelten für sein eigenes Glas. Bei großen Teleskopen setzten sich allerdings am Ende die Spiegel durch.",
    "bridgePrompt": "Welchen kleinen Mangel nehme ich hin, weil es unmöglich erscheint, ihn zu beheben?",
@@ -187,7 +187,7 @@
   },
   "opticks-newton-013": {
    "headline": "Dasselbe Orange kann unterschiedliche Spektren verbergen",
-   "insight": "Zwei orangefarbene Lichter können genau gleich aussehen und dennoch verschieden sein. Das eine hat eine einzige, reine Farbe. Das andere ist eine Mischung aus Rot und Gelb. Dein Auge kann sie nicht unterscheiden, ein Prisma aber schon: Es lässt das erste unverändert und zerlegt das zweite in seine Bestandteile.",
+   "insight": "Zwei orangefarbene Lichter können genau gleich aussehen und dennoch verschieden sein. Das eine ist eine einzige, reine Farbe. Das andere ist eine Mischung aus Rot und Gelb. Dein Auge kann sie nicht unterscheiden, ein Prisma aber schon: Es lässt das erste unverändert und zerlegt das zweite in seine Bestandteile.",
    "takeaway": "Koste mit geschlossenen Augen zwei Varianten desselben Getränks und versuche, sie zu unterscheiden.",
    "sourceQuote": "Denn eine Mischung aus homogenem Rot und Gelb ergibt ein Orange, das in seiner Farbe jenem Orange gleicht, das in der Reihe der ungemischten prismatischen Farben zwischen ihnen liegt. Doch das Licht des einen Orange ist in seiner Brechbarkeit homogen und das des anderen heterogen. Betrachtet man sie durch ein Prisma, so bleibt die Farbe des einen unverändert, die des anderen aber verändert sich und wird in ihre Bestandteile Rot und Gelb zerlegt.",
    "sourceCitation": "Optik, Buch I, Teil II, Lehrsatz IV, Theorem III, S. 132–133 (4. Auflage, 1730; Project Gutenberg #33504)",
@@ -233,7 +233,7 @@
   "opticks-newton-016": {
    "headline": "Auch eine ungefähre Farbregel kann nützlich sein",
    "insight": "Eine Regel muss nicht vollkommen sein, um sich zu lohnen. Newton fand eine Möglichkeit, vorauszuberechnen, welche Farbe eine Mischung verschiedenfarbigen Lichts ergibt, und sagt offen, dass sie mathematisch nicht exakt ist. Für die Praxis reicht die Genauigkeit aus, und jeder kann das Ergebnis mit eigenen Augen überprüfen.",
-   "takeaway": "Schätze die Gesamtsumme vor der Kasse, indem du jeden Preis rundest, und sieh, wie nahe du dem tatsächlichen Betrag kommst.",
+   "takeaway": "Schätze die Gesamtsumme, bevor du an der Kasse bist, indem du jeden Preis rundest, und sieh, wie nahe du dem tatsächlichen Betrag kommst.",
    "sourceQuote": "Diese Regel halte ich für die Praxis für hinreichend genau, obgleich sie mathematisch nicht genau ist; und ihre Wahrheit kann den Sinnen hinreichend erwiesen werden, indem man beim zehnten Versuch dieses Buches beliebige Farben an der Linse aufhält.",
    "sourceCitation": "Optik, Buch I, Teil II, Lehrsatz VI, Aufgabe II, S. 158 (4. Auflage, 1730; Project Gutenberg #33504)",
    "deepDive": "Die Regel verwendet einen Kreis. Newton ordnete die Farben des Prismas auf dem Kreisrand und Weiß im Mittelpunkt an. Um eine Mischung vorherzusagen, trägt man ein, wie viel von jeder Farbe hineinkommt, und bestimmt den Schwerpunkt, als wären die Farben Gewichte. Seine Richtung gibt die Farbe an, sein Abstand von der Mitte zeigt, wie kräftig sie ist.\n\nIn seinem eigenen Beispiel ergibt die Mischung ein Orange, das leicht ins Rötliche geht und ziemlich blass ist. Er schlägt anschließend einen Versuch vor. Blende einige Farben an einer Linse aus und sieh, ob der Rest das ergibt, was die Regel vorhersagt.\n\nDer Farbkreis war eine bleibende Idee. Die Farbtafeln, die man heute für Bildschirme und Lampen verwendet, funktionieren ebenfalls über die Ermittlung eines Schwerpunkts, auch wenn ihre Umrisse keinen Kreis mehr bilden. Newton teilte den Kreisrand nach den Tönen einer Tonleiter ein – eine Entscheidung, die die spätere Wissenschaft nicht übernahm.",
@@ -276,12 +276,12 @@
    ]
   },
   "opticks-newton-019": {
-   "headline": "Farbflecken zeigen Unebenheiten einer Seifenblase",
+   "headline": "Farbflecken verraten eine ungleich dicke Blase",
    "insight": "Die Farben einer Seifenblase verraten dir etwas über ihre Haut. Newton sah kleine farbige Flecken an ihren Seiten auf- und abwandern und führte sie darauf zurück, dass das Wasser ungleichmäßig abfloss. Die Haut ist an manchen Stellen dicker als an anderen, und jede Dicke zeigt ihre eigene Farbe.",
    "takeaway": "Puste eine Seifenblase, lass sie auf einer nassen Untertasse ruhen und beobachte, wie die Farben wandern, bis sie zerplatzt.",
    "sourceQuote": "Neben den erwähnten farbigen Ringen erschienen oft kleine Farbflecken, die an den Seiten der Blase auf- und abstiegen, infolge gewisser Ungleichmäßigkeiten beim Herabsinken des Wassers.",
    "sourceCitation": "Optik, Buch II, Teil I, Beobachtung 17, S. 215 (4. Auflage, 1730; Project Gutenberg #33504)",
-   "deepDive": "Newton erzeugte seine Blasen mit Seifenwasser und stülpte ein durchsichtiges Glas darüber, damit kein Luftzug sie störte. Während das Wasser herabsank, bildeten sich um die obere Stelle farbige Ringe und wanderten langsam nach unten. Schließlich erschien oben ein runder schwarzer Fleck, wo die Haut am dünnsten war. Kurz darauf zerplatzte die Blase.\n\nDie wandernden Flecken zeigten, wo das Wasser ungleichmäßig abfloss. Das Wasser selbst war farblos, und ihm wurde nichts hinzugefügt. Die Veränderung musste also von der Dicke herrühren. Bei anderen Beobachtungen maß Newton, welcher Dicke von Luft oder Wasser welche Farbe entspricht. Die Zahlen waren bemerkenswert gut.\n\nUnsere heutige Erklärung kannte er nicht. Licht wird an der Vorder- und Rückseite der dünnen Haut zurückgeworfen. Beide Anteile verstärken manche Farben und löschen andere aus. Man nennt das Interferenz, und Thomas Young fand diese Erklärung um 1800. Öl auf einer nassen Straße zeigt aus demselben Grund Farben.",
+   "deepDive": "Newton erzeugte seine Blasen mit Seifenwasser und stülpte ein durchsichtiges Glas darüber, damit kein Luftzug sie störte. Während das Wasser herabsank, bildeten sich rund um den Scheitel farbige Ringe und wanderten langsam nach unten. Schließlich erschien oben ein runder schwarzer Fleck, wo die Haut am dünnsten war. Kurz darauf zerplatzte die Blase.\n\nDie wandernden Flecken zeigten, wo das Wasser ungleichmäßig abfloss. Das Wasser selbst war farblos, und ihm wurde nichts hinzugefügt. Die Veränderung musste also von der Dicke herrühren. Bei anderen Beobachtungen maß Newton, welcher Dicke von Luft oder Wasser welche Farbe entspricht. Die Zahlen waren bemerkenswert gut.\n\nUnsere heutige Erklärung kannte er nicht. Licht wird an der Vorder- und Rückseite der dünnen Haut zurückgeworfen. Beide Anteile verstärken manche Farben und löschen andere aus. Man nennt das Interferenz, und Thomas Young fand diese Erklärung um 1800. Öl auf einer nassen Straße zeigt aus demselben Grund Farben.",
    "bridgePrompt": "Welche kleinen Anzeichen verraten mir, dass sich bald etwas ändert?",
    "question": "Wie erklärt Newton die wandernden Farbflecken?",
    "options": [
@@ -292,8 +292,8 @@
   },
   "opticks-newton-020": {
    "headline": "Ein Prisma machte verborgene Ringe sichtbar",
-   "insight": "Eine Oberfläche kann ganz weiß aussehen und dennoch ein Muster enthalten. Newton legte zwei Linsen aufeinander und sah mit bloßem Auge nichts auf ihnen. Durch ein Prisma erschienen zahlreiche Ringe. Sie waren die ganze Zeit da gewesen, lagen jedoch zu eng beieinander und gingen zu stark ineinander über, um sie sehen zu können.",
-   "takeaway": "Vergrößere mit deiner Handykamera eine weiße Fernsehbildfläche und suche nach winzigen farbigen Punkten.",
+   "insight": "Eine Oberfläche kann ganz weiß aussehen und dennoch ein Muster enthalten. Newton legte zwei Linsen aufeinander und sah mit bloßem Auge nichts auf ihnen. Durch ein Prisma erschienen zahlreiche Ringe. Sie waren die ganze Zeit da gewesen, lagen jedoch so eng beieinander und gingen so stark ineinander über, dass man sie nicht sehen konnte.",
+   "takeaway": "Vergrößere mit deiner Handykamera eine weiße Stelle auf deinem Fernsehbildschirm und suche nach winzigen farbigen Punkten.",
    "sourceQuote": "Bisweilen habe ich ein Objektivglas so auf das andere gelegt, dass sie dem bloßen Auge überall gleichmäßig weiß erschienen, ohne die geringste Spur irgendeines der farbigen Ringe; und doch zeigte sich eine große Menge dieser Ringe, wenn ich sie durch ein Prisma betrachtete.",
    "sourceCitation": "Optik, Buch II, Teil I, Beobachtung 24, S. 224 (4. Auflage, 1730; Project Gutenberg #33504)",
    "deepDive": "Wenn eine leicht gekrümmte Linse auf einer anderen ruht, liegt eine dünne, keilförmige Luftschicht zwischen ihnen. Um die Stelle, an der sie sich berühren, bilden sich Farbringe. Sie heißen heute newtonsche Ringe. Weiter außen überlagern die Ringe der verschiedenen Farben einander immer mehr, bis sie alle zu Weiß verschmelzen.\n\nEin Prisma verschiebt jede Farbe um ein anderes Maß. An manchen Stellen bringt das die Ringe der verschiedenen Farben wieder zur Deckung, und sie treten deutlich hervor. An anderen verschlimmert es die Sache. Newton beschreibt beides und fand auf diese Weise auch verborgene Muster in dünnen Glimmerplättchen und Glasblasen.\n\nDas Prisma erzeugt die Ringe nicht. Es ordnet das Licht neu, in dem sie schon enthalten waren. Das heißt nicht, dass jede weiße Oberfläche etwas Derartiges verbirgt, denn es ist die dünne Schicht zwischen den Linsen, die sie erzeugt. Linsenhersteller nutzen solche Ringe noch heute, um zu prüfen, wie genau zwei Flächen zueinanderpassen.",
@@ -360,7 +360,7 @@
    "bridgePrompt": "Wie sehr beeinflusst mein Umfeld, wie ich auf andere wirke?",
    "question": "Was stellt Newton über die Reflexion im Innern von Glas fest?",
    "options": [
-    "Sie ist an der Grenze zur Luft viel stärker als zum Wasser",
+    "Sie ist an der Grenze zur Luft viel stärker als an der zum Wasser",
     "Sie ist an der Grenze zu Luft schwächer als an der Grenze zu Wasser",
     "Sie ist gleich stark, ob Glas nun an Luft oder an Wasser grenzt"
    ]
@@ -397,7 +397,7 @@
   },
   "opticks-newton-027": {
    "headline": "Schatten können farbige Ränder haben",
-   "insight": "Der Rand eines Schattens ist nicht so einfach, wie er aussieht. In einem schmalen Sonnenlichtbündel fand Newton drei feine Farbbänder längs der Schatten aller Stoffe, die er erprobte, von Metall bis Eis. An einer Kante geschieht etwas mit dem Licht, das sich nicht allein mit geraden Linien erklären lässt.",
+   "insight": "Der Rand eines Schattens ist nicht so einfach, wie er aussieht. In einem schmalen Sonnenlichtbündel fand Newton drei feine Farbbänder entlang der Schatten aller Dinge, die er ausprobierte, von Metall bis Eis. An einer Kante geschieht etwas mit dem Licht, das sich nicht allein mit geraden Linien erklären lässt.",
    "takeaway": "Halte nachts zwei Finger dicht beieinander vor eine entfernte Lampe und halte nach feinen Streifen Ausschau.",
    "sourceQuote": "Die Schatten aller Körper (Metalle, Steine, Glas, Holz, Horn, Eis usw.) waren in diesem Lichte von drei parallelen Säumen oder Bändern farbigen Lichts begrenzt, von denen der dem Schatten unmittelbar benachbarte am breitesten und leuchtendsten war, der am weitesten von ihm entfernte hingegen am schmalsten und so schwach, dass er nicht leicht gesehen werden konnte.",
    "sourceCitation": "Optik, Buch III, Teil I, Beobachtung 2, S. 320 (4. Auflage, 1730; Project Gutenberg #33504)",
@@ -412,11 +412,11 @@
   },
   "opticks-newton-028": {
    "headline": "Zwei Kristalle nacheinander können vier Strahlenbündel erzeugen",
-   "insight": "Manche Kristalle teilen ein Lichtbündel in zwei auf. Schickst du diese beiden Bündel durch einen zweiten Kristall, der in einem Winkel zum ersten steht, teilt sich jedes erneut, sodass vier Bündel entstehen. Drehst du den zweiten Kristall in bestimmte andere Stellungen, findet keine weitere Teilung statt. Die beiden Bündel müssen also in irgendeiner Weise verschiedene Seiten bekommen haben.",
+   "insight": "Manche Kristalle teilen ein Lichtbündel in zwei auf. Schickst du diese beiden Bündel durch einen zweiten Kristall, der in einem Winkel zum ersten steht, teilt sich jedes erneut, sodass vier Bündel entstehen. Drehst du den zweiten Kristall in bestimmte andere Stellungen, findet keine weitere Teilung statt. Die beiden Bündel müssen also so etwas wie Seiten bekommen haben.",
    "takeaway": "Drehe eine polarisierende Sonnenbrille vor einem Handydisplay und beobachte, wie der Bildschirm dunkel und hell wird.",
    "sourceQuote": "Wenn die Ebenen der senkrechten Brechung beider Kristalle weder parallel noch senkrecht zueinander sind, sondern einen spitzen Winkel einschließen, so wird jedes der beiden aus dem ersten Kristall austretenden Lichtbündel bei seinem Einfall auf den zweiten Kristall in zwei weitere geteilt.",
    "sourceCitation": "Optik, Buch III, Teil I, Frage 26, S. 361 (4. Auflage, 1730; Project Gutenberg #33504)",
-   "deepDive": "Der Kristall ist Islandspat, eine durchsichtige Form von Kalzit. Eine gedruckte Zeile erscheint doppelt, wenn man sie durch ihn betrachtet. Dänische und niederländische Wissenschaftler hatten ihn schon vor Newton untersucht, und Christiaan Huygens hatte bereits versucht, zwei Kristalle hintereinander aufzustellen. Er gestand ein, das Ergebnis nicht erklären zu können.\n\nWenn die Kristalle gleich oder genau über Kreuz ausgerichtet sind, passieren die beiden Bündel sie, ohne sich weiter zu teilen. Dazwischen sind es vier. Newton schließt in dieser Frage, ein Strahl müsse ähnlich wie ein Lineal Seiten haben. Daher komme es darauf an, wie er ausgerichtet ist, wenn er auf den Kristall trifft.\n\n„Seiten“ waren eine gute Vermutung. Lichtwellen schwingen quer zu ihrer Ausbreitungsrichtung, und Licht, das nur in einer Ebene schwingt, heißt polarisiert. Der erste Kristall sortiert das Licht in zwei solche Ebenen, der zweite sortiert es erneut. Newton selbst dachte hier nicht an Wellen. Tatsächlich nutzte er diesen Versuch als Argument gegen sie.",
+   "deepDive": "Der Kristall ist Islandspat, eine durchsichtige Form von Kalzit. Eine gedruckte Zeile erscheint doppelt, wenn man sie durch ihn betrachtet. Dänische und niederländische Wissenschaftler hatten ihn schon vor Newton untersucht, und Christiaan Huygens hatte bereits mit zwei Kristallen hintereinander experimentiert. Er gestand ein, das Ergebnis nicht erklären zu können.\n\nWenn die Kristalle gleich oder genau über Kreuz ausgerichtet sind, passieren die beiden Bündel sie, ohne sich weiter zu teilen. Dazwischen sind es vier. Newton schließt in dieser Frage, ein Strahl müsse ähnlich wie ein Lineal Seiten haben. Daher komme es darauf an, wie er ausgerichtet ist, wenn er auf den Kristall trifft.\n\n„Seiten“ waren eine gute Vermutung. Lichtwellen schwingen quer zu ihrer Ausbreitungsrichtung, und Licht, das nur in einer Ebene schwingt, heißt polarisiert. Der erste Kristall sortiert das Licht in zwei solche Ebenen, der zweite sortiert es erneut. Newton selbst dachte hier nicht an Wellen. Tatsächlich nutzte er diesen Versuch als Argument gegen sie.",
    "bridgePrompt": "Wie kann eine kleine Drehung das ganze Ergebnis verändern?",
    "question": "Was geschieht, wenn beide Kristalle schräg zueinander stehen?",
    "options": [
