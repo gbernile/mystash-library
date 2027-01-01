@@ -136,7 +136,7 @@
    "question": "¿Qué ilustra el ejemplo del jardinero?",
    "options": [
     "El ingreso de una persona debe contarse como un solo tipo de rendimiento",
-    "El ingreso que una persona saca de la tierra puede separarse de su trabajo",
+    "El ingreso de una persona suele venir de un solo tipo de trabajo",
     "El ingreso de una persona puede combinar salario, beneficio y renta"
    ]
   },
@@ -166,7 +166,7 @@
    "question": "¿Por qué dice Smith que trabajadores y empleadores tienen intereses distintos?",
    "options": [
     "Trabajadores y empleadores buscan formas distintas de medir la producción",
-    "Trabajadores y empleadores pueden buscar condiciones de pago distintas",
+    "Los trabajadores quieren salarios más altos y los empleadores, más bajos",
     "Trabajadores y empleadores dependen de fuentes de trabajo distintas"
    ]
   },
@@ -195,9 +195,9 @@
    "bridgePrompt": "¿Por qué dos empleos que piden habilidades parecidas pueden pagar distinto?",
    "question": "¿Qué factor considera Smith relevante para las diferencias de salario entre oficios?",
    "options": [
-    "Las condiciones del trabajo y lo atractivo que parece",
-    "La cantidad de experiencia que se pide para encontrar el trabajo",
-    "El número de personas que reciben paga por el trabajo"
+    "Lo agradable o desagradable que es el trabajo",
+    "El tiempo que se tarda en encontrar el trabajo",
+    "El número de personas que cobran por el trabajo"
    ]
   },
   "wealth-of-nations-014": {
@@ -216,14 +216,14 @@
    ]
   },
   "wealth-of-nations-015": {
-   "headline": "Cosechas más caras pueden beneficiar a los terratenientes",
-   "insight": "Smith sostiene que, cuando suben los precios de las cosechas sin que se requiera más trabajo, los terratenientes pueden quedarse con una parte mayor. En su explicación, reponer el capital y pagar el beneficio ordinario absorben una proporción menor, lo que deja una parte más grande al terrateniente. Aquí se trata del reparto, no solo de la producción.",
+   "headline": "Productos agrícolas más caros pueden beneficiar a los terratenientes",
+   "insight": "Smith sostiene que, cuando suben los precios de los productos agrícolas sin que se requiera más trabajo, los terratenientes pueden quedarse con una parte mayor. En su explicación, reponer el capital y pagar el beneficio ordinario absorben una proporción menor, lo que deja una parte más grande al terrateniente. Aquí se trata del reparto, no solo de la producción.",
    "takeaway": "Pregunta quién recibe el dinero extra cuando un proyecto compartido vende algo por más de lo esperado.",
    "sourceQuote": "Ese producto, tras el alza de su precio real, no requiere más trabajo para recogerlo que antes. Una proporción menor de él bastará, por lo tanto, para reponer, con el beneficio ordinario, el capital que emplea ese trabajo. Una proporción mayor de él debe, en consecuencia, pertenecer al terrateniente.",
    "sourceCitation": "La riqueza de las naciones, Libro I, Capítulo XI, Conclusión (1776; Standard Ebooks)",
    "deepDive": "La conclusión de la larga discusión de Smith sobre la renta de la tierra relaciona las mejoras y los cambios en los precios agrícolas con la forma en que las personas se reparten los ingresos. En el ejemplo citado, obtener la misma cantidad de producto no exige trabajo adicional, aunque su precio real suba. En las condiciones supuestas, lo necesario para cubrir el rendimiento ordinario del capital representa una proporción menor de lo recaudado. Smith concluye que una parte mayor del valor puede ir al terrateniente. Los detalles reflejan su explicación clásica de la renta y no pueden tratarse sin más como un resultado automático en cualquier mercado de tierras.\n\nLas rentas actuales dependen de contratos, formas de tenencia, límites de la oferta, productividad, regulación y poder de negociación, entre otros factores. Un alza de precios también puede venir acompañada de mayores costos o de cambios en la producción, circunstancias que el ejemplo deja aparte. La distinción separa el valor que se crea de la forma en que se lo reparten quienes tienen distintos derechos sobre él. Comparar las partes del ingreso, y no solo la recaudación total, puede aclarar por qué distintos grupos viven de manera diferente el mismo cambio económico.",
    "bridgePrompt": "¿Quién puede ganar cuando sube el precio de un producto que ya existe?",
-   "question": "En el ejemplo de Smith, ¿qué pasa si sube el precio real del producto sin requerir más trabajo?",
+   "question": "En el ejemplo de Smith, ¿qué pasa si sube el precio del producto, pero obtenerlo no exige más trabajo que antes?",
    "options": [
     "La parte de los trabajadores puede ser la que más crezca",
     "Reponer el capital puede llegar a costar más",
@@ -240,9 +240,9 @@
    "bridgePrompt": "¿Qué recursos siguen creando valor mientras se mantienen en uso?",
    "question": "¿Qué caracteriza al capital fijo de Smith?",
    "options": [
-    "Puede dar un rendimiento sin cambiar de dueño mientras se usa",
-    "Da un rendimiento solo cuando se vende lo que ayudó a producir",
-    "Da un rendimiento al cambiarlo por otros bienes productivos"
+    "Da un rendimiento mientras su dueño lo conserva",
+    "Da un rendimiento solo cuando se vende",
+    "Da un rendimiento cuando se presta a otros"
    ]
   },
   "wealth-of-nations-017": {
@@ -285,9 +285,9 @@
    "bridgePrompt": "¿En qué se diferencia lo que guardamos de lo que producimos hoy?",
    "question": "¿Qué distinción es central en este pasaje?",
    "options": [
-    "La laboriosidad aporta recursos y el ahorro aumenta el capital acumulado",
-    "La laboriosidad usa capital y el ahorro determina cuánto produce",
-    "La laboriosidad aumenta el capital y el ahorro cambia los precios"
+    "El trabajo produce bienes y el ahorro hace crecer el capital",
+    "El trabajo consume capital y el ahorro mantiene bajos los precios",
+    "El trabajo hace crecer el capital y el ahorro lo frena"
    ]
   },
   "wealth-of-nations-020": {
@@ -360,9 +360,9 @@
    "bridgePrompt": "¿Qué más podría producir la gente si no tuviera que fabricar ella misma cierto bien?",
    "question": "¿Cuál es la idea principal de Smith sobre una mercancía importada más barata?",
    "options": [
-    "Los recursos podrían reservarse para producir el artículo importado",
-    "Los recursos podrían usarse para abaratar los productos ya existentes",
-    "Los recursos podrían producir otros bienes que se puedan intercambiar"
+    "Conviene aprender a hacerla en el país por menos",
+    "Conviene gravarla hasta que los precios se igualen",
+    "Conviene comprarla y producir otra cosa"
    ]
   },
   "wealth-of-nations-025": {
@@ -448,11 +448,11 @@
    "sourceCitation": "La riqueza de las naciones, Libro V, Capítulo II, Parte II (1776; Standard Ebooks)",
    "deepDive": "La primera de las cuatro máximas fiscales de Smith se refiere a la capacidad relativa de las personas para contribuir al sostenimiento del gobierno. Traza una analogía con los copropietarios que pagan la administración de una hacienda compartida en proporción a su parte en ella. Su énfasis en los ingresos disfrutados bajo la protección pública basa la discusión sobre impuestos en la relación entre los recursos privados y las instituciones compartidas. No ofrece un conjunto completo de tasas, exenciones ni categorías como las de hoy. También deja abierto cómo medir la capacidad de pago.\n\nLos enfoques actuales pueden evaluar el ingreso, el patrimonio, el consumo, los beneficios recibidos u otras consideraciones pertinentes, y cada sistema usa esas medidas de forma distinta. Los analistas también distinguen entre quien está legalmente obligado a pagar un impuesto y quienes al final cargan con sus efectos económicos. El propio Smith considera cómo los impuestos pueden trasladarse entre las fuentes de ingreso. Leer la máxima junto con sus otros criterios de certeza, comodidad y recaudación poco costosa muestra que evalúa los impuestos en varias dimensiones. El pasaje ofrece un marco histórico para preguntarse cómo se reparten los costos públicos.",
    "bridgePrompt": "¿Qué ideas de justicia pueden guiar el reparto de los costos compartidos?",
-   "question": "¿Cómo describe Smith la primera máxima sobre los impuestos?",
+   "question": "¿Qué dice la primera máxima de Smith sobre los impuestos?",
    "options": [
-    "Los aportes deben relacionarse con el costo de los servicios que usa cada quien",
-    "Los aportes deben ser iguales entre personas con la misma ocupación",
-    "Los aportes deben relacionarse con el ingreso disfrutado bajo la protección del Estado"
+    "Cada quien debe pagar por los servicios que usa",
+    "Quienes tienen el mismo oficio deben pagar lo mismo",
+    "Cada quien debe pagar en proporción a sus ingresos"
    ]
   }
  }

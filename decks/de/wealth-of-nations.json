@@ -136,7 +136,7 @@
    "question": "Was veranschaulicht das Beispiel des Gärtners?",
    "options": [
     "Das Einkommen eines Menschen sollte als eine einzige Ertragsart zählen",
-    "Die Einkünfte aus Land lassen sich vom Arbeitsertrag einer Person trennen",
+    "Das Einkommen eines Menschen stammt meist aus einer einzigen Art von Arbeit",
     "Das Einkommen einer Person kann Lohn, Gewinn und Grundrente vereinen"
    ]
   },
@@ -166,7 +166,7 @@
    "question": "Warum haben Beschäftigte und Arbeitgeber laut Smith unterschiedliche Interessen?",
    "options": [
     "Sie suchen nach unterschiedlichen Möglichkeiten, ihre Leistung zu messen",
-    "Sie können verschiedene Bedingungen für die Vergütung anstreben",
+    "Die einen wollen höhere Löhne, die anderen niedrigere",
     "Sie sind auf unterschiedliche Quellen für Arbeitskräfte angewiesen"
    ]
   },
@@ -195,9 +195,9 @@
    "bridgePrompt": "Warum werden zwei Berufe, die ähnliche Fähigkeiten voraussetzen, womöglich unterschiedlich bezahlt?",
    "question": "Welcher Faktor trägt laut Smith zu Lohnunterschieden zwischen Berufen bei?",
    "options": [
-    "Die Bedingungen und die wahrgenommene Attraktivität der Arbeit",
-    "Die Erfahrung, die nötig ist, um die Arbeit zu finden",
-    "Die Zahl der Menschen, die für diese Arbeit Lohn erhalten"
+    "Wie angenehm oder unangenehm die Arbeit ist",
+    "Wie lange man braucht, um die Arbeit zu finden",
+    "Wie viele Menschen für die Arbeit bezahlt werden"
    ]
   },
   "wealth-of-nations-014": {
@@ -240,9 +240,9 @@
    "bridgePrompt": "Welche Mittel schaffen weiterhin Wert, während sie in Gebrauch bleiben?",
    "question": "Was kennzeichnet laut Smith fixes Kapital?",
    "options": [
-    "Es kann Ertrag bringen, ohne im Einsatz den Besitzer zu wechseln",
-    "Es bringt erst dann Ertrag, wenn das fertige Produkt verkauft wird",
-    "Es bringt Ertrag, wenn es gegen andere Produktionsgüter getauscht wird"
+    "Es bringt Ertrag, während der Besitzer es behält",
+    "Es bringt erst dann Ertrag, wenn es verkauft wird",
+    "Es bringt Ertrag, wenn es an andere verliehen wird"
    ]
   },
   "wealth-of-nations-017": {
@@ -285,9 +285,9 @@
    "bridgePrompt": "Wie unterscheidet sich das, was wir für später aufbewahren, von dem, was wir heute produzieren?",
    "question": "Welche Unterscheidung steht im Mittelpunkt dieser Passage?",
    "options": [
-    "Fleiß liefert Mittel, während Sparen das angesammelte Kapital vermehrt",
-    "Fleiß nutzt Kapital, während Sparen den Umfang der Produktion bestimmt",
-    "Fleiß vermehrt Kapital, während Sparen die Preise der Güter verändert"
+    "Arbeit erzeugt Güter, während Sparen das Kapital wachsen lässt",
+    "Arbeit verbraucht Kapital, während Sparen die Preise niedrig hält",
+    "Arbeit lässt das Kapital wachsen, während Sparen es bremst"
    ]
   },
   "wealth-of-nations-020": {
@@ -360,9 +360,9 @@
    "bridgePrompt": "Was könnten Menschen sonst herstellen, wenn sie ein bestimmtes Produkt nicht selbst herstellen müssten?",
    "question": "Worauf will Smith mit dem günstigeren Importprodukt vor allem hinaus?",
    "options": [
-    "Die Mittel könnten für die Herstellung des eingeführten Artikels vorbehalten bleiben",
-    "Die Mittel könnten genutzt werden, um bestehende Produkte zu verbilligen",
-    "Die Mittel könnten andere Güter hervorbringen, die sich eintauschen lassen"
+    "Wir sollten lernen, es selbst billiger herzustellen",
+    "Wir sollten es besteuern, bis die Preise gleich sind",
+    "Wir sollten es kaufen und etwas anderes herstellen"
    ]
   },
   "wealth-of-nations-025": {
@@ -448,11 +448,11 @@
    "sourceCitation": "Der Wohlstand der Nationen, Buch V, Kapitel II, Teil II (1776; Standard Ebooks)",
    "deepDive": "Der erste der vier Besteuerungsgrundsätze Smiths betrifft die relative Leistungsfähigkeit der Menschen, zum Unterhalt der Regierung beizutragen. Er zieht einen Vergleich mit gemeinsamen Pächtern, die im Verhältnis zu ihren jeweiligen Anteilen für die Verwaltung eines gemeinsamen Gutes zahlen. Weil er das Einkommen hervorhebt, das unter öffentlichem Schutz bezogen wird, gründet seine Erörterung der Steuern auf dem Verhältnis zwischen privaten Mitteln und gemeinsamen Institutionen. Daraus geht kein vollständiges System moderner Steuersätze, Befreiungen oder Kategorien hervor. Es bleibt auch offen, wie die Leistungsfähigkeit gemessen werden sollte.\n\nHeutige Ansätze können Einkommen, Vermögen, Konsum, erhaltene Vorteile oder andere relevante Gesichtspunkte berücksichtigen. Die verschiedenen Systeme nutzen diese Maße auf unterschiedliche Weise. Analysten unterscheiden auch zwischen demjenigen, der eine Steuer von Gesetzes wegen schuldet, und denjenigen, die letztlich ihre wirtschaftlichen Folgen tragen. Smith selbst untersucht, wie Steuern auf verschiedene Einkommensquellen abgewälzt werden können. Liest man den Grundsatz zusammen mit seinen anderen Kriterien der Bestimmtheit, Bequemlichkeit und sparsamen Erhebung, erkennt man, dass er die Besteuerung nach mehreren Gesichtspunkten beurteilt. Die Passage bietet einen historischen Rahmen für die Frage, wie öffentliche Kosten verteilt werden.",
    "bridgePrompt": "Welche unterschiedlichen Vorstellungen von Fairness können bestimmen, wie gemeinsame Kosten aufgeteilt werden?",
-   "question": "Wie beschreibt Smith den ersten Besteuerungsgrundsatz?",
+   "question": "Was besagt Smiths erster Besteuerungsgrundsatz?",
    "options": [
-    "Beiträge sollten sich nach den Kosten der individuell genutzten Leistungen richten",
-    "Beiträge sollten bei Menschen mit demselben Beruf gleich hoch sein",
-    "Beiträge sollten sich nach dem Einkommen unter dem Schutz des Staates richten"
+    "Jeder soll für die Leistungen zahlen, die er nutzt",
+    "Wer denselben Beruf hat, soll gleich viel zahlen",
+    "Jeder soll im Verhältnis zu seinem Einkommen zahlen"
    ]
   }
  }
