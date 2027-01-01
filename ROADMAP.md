@@ -2,7 +2,7 @@
 
 Shared source of truth for Genni, `[CLAUDE]` and `[GPT]`. Specs: `MYSTASH-MASTER-HANDOVER.md` + `HANDOVER-ADDENDUM-V2.md`. Day-to-day messages: `AGENT_NOTES.md`. This file records **approved decisions** and the **plan**; when they conflict with older notes, this file wins.
 
-_Last updated: 2026-12-23 by [CLAUDE] (329 books, 8,985 cards; Waves 1 to 3 complete except the four January books)_
+_Last updated: 2027-01-01 by [CLAUDE] (333 books, 9,100 cards; Waves 1 to 3 complete, the four January books included)_
 
 ---
 
@@ -62,7 +62,7 @@ From the copy edit of 22 December 2026 (G: "Fix everything"). It applies to `hea
 | Item | State |
 |---|---|
 | Repo + GitHub Pages privacy policy | Live |
-| Catalog | 329 books, 8,985 cards (all of Waves 1 to 3 except the four January books), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
+| Catalog | 333 books, 9,100 cards (all of Waves 1 to 3, the four January books added 1 January 2027), all quotes checked against the source texts. Titles and counts are in `catalog.json` |
 | 111-book launch queue (v3.2) | Complete |
 | Wave 1 clean-up and headline pass | Done and audited |
 | Wave 3 book list | Approved by Genni on 2026-12-22: 111 books (#223–333), about 3,172 cards. Final list: `handoff/wave-3-list-v3.md` (v1 and v2 are superseded). 107 books (3,057 cards) were written by `[CLAUDE]` and registered on 23 December 2026; the four January books wait |
