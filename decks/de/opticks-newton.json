@@ -1,0 +1,459 @@
+{
+ "language": "de",
+ "book": "opticks-newton",
+ "title": "Optik",
+ "author": "Isaac Newton",
+ "reviewed": false,
+ "cards": {
+  "opticks-newton-001": {
+   "headline": "Was gilt als Lichtstrahl?",
+   "insight": "Newton erklärt zu Beginn seines Buches, was er unter einem Strahl versteht: den kleinsten Teil des Lichts, den man unabhängig vom übrigen Licht aufhalten oder durchlassen kann. Er definiert ihn danach, was man mit ihm tun kann. So kann er mit Experimenten beginnen, noch bevor geklärt ist, woraus Licht besteht.",
+   "takeaway": "Lass Sonnenlicht durch einen Spalt im Vorhang fallen und verdecke die Hälfte der hellen Stelle mit deiner Hand.",
+   "sourceQuote": "Das geringste Licht oder den geringsten Teil des Lichts, der für sich allein ohne das übrige Licht aufgehalten oder für sich allein fortgepflanzt werden kann oder für sich allein etwas tun oder erleiden kann, was das übrige Licht nicht tut oder erleidet, nenne ich einen Lichtstrahl.",
+   "sourceCitation": "Optik, Buch I, Teil I, Definition I, S. 2 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Dies ist die erste Definition in Optik. Newton erklärt sie gleich darauf. An einer Stelle kannst du das Licht aufhalten, das gerade ankommt, und durchlassen, was einen Augenblick später kommt. Zu einem bestimmten Zeitpunkt kannst du das Licht an einer Stelle aufhalten und an einer anderen passieren lassen. Das Licht hat also Teile, auf die man jeweils für sich einwirken kann.\n\nDie erste Auflage erschien 1704 auf Englisch und richtete sich an eine breite Leserschaft. Newton sagt zu Beginn, dass er Licht nicht durch Vermutungen erklären möchte. Er will seine Eigenschaften darlegen und sie mit Vernunft und Experimenten beweisen. Eine Definition, die auf dem Beobachtbaren beruht, passt zu diesem Vorhaben.\n\nIn der heutigen Optik ist ein Strahl eine Linie, die zeigt, wohin das Licht läuft. Das ist eine praktische Vereinfachung und funktioniert gut, solange die Öffnungen nicht zu klein sind. Newtons „geringster Teil des Lichts“ ist nicht mit dem modernen Photon zu verwechseln, das zu einer Theorie gehört, die er noch nicht kennen konnte.",
+   "bridgePrompt": "Wie kann ich etwas klar beschreiben, bevor ich es ganz verstanden habe?",
+   "question": "Wie definiert Newton einen Lichtstrahl?",
+   "options": [
+    "Die gerade Linie, auf der Licht von der Sonne zum Auge gelangt",
+    "Der kleinste Teil des Lichts, den man einzeln aufhalten oder weiterleiten kann",
+    "Das kleinste feste Teilchen, das ein leuchtender Körper abgeben kann"
+   ]
+  },
+  "opticks-newton-002": {
+   "headline": "Gleiche Brechung kennzeichnet Newtons einfaches Licht",
+   "insight": "Newton nennt Licht einfach, wenn alle seine Strahlen gleich stark gebrochen werden. Er fügt vorsichtig hinzu, dass er nicht behauptet, sie seien sich in jeder Hinsicht gleich, sondern nur in den Eigenschaften, die er untersuchen wird. Eine Bezeichnung kann nützlich sein, ohne alles über eine Sache auszusagen.",
+   "takeaway": "Ordne dein Bücherregal nach nur einem Merkmal, etwa Höhe oder Farbe, und sieh, welche Bücher nebeneinanderstehen.",
+   "sourceQuote": "Das erstere Licht nenne ich homogen, nicht weil ich dies in jeder Hinsicht behaupten wollte, sondern weil die Strahlen, die in ihrer Brechbarkeit übereinstimmen, wenigstens in all den übrigen Eigenschaften übereinstimmen, die ich in der folgenden Abhandlung betrachte.",
+   "sourceCitation": "Optik, Buch I, Teil I, Definition VII, S. 4 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Das Wort, das er verwendet, ist „homogen“. Es steht unter den einleitenden Definitionen neben der „Brechbarkeit“, seiner Bezeichnung dafür, wie stark ein Strahl beim Übergang von einem durchsichtigen Stoff in einen anderen abgelenkt wird. Licht, dessen Strahlen unterschiedlich stark gebrochen werden, nennt er zusammengesetzt. Sonnenlicht ist dafür sein wichtigstes Beispiel.\n\nDie Unterscheidung trägt das ganze erste Buch. Mit einem Prisma konnte er Sonnenlicht zu einem Farbband auffächern und einen schmalen Bereich daraus auswählen. Das Licht dieses Bereichs verhielt sich bei jeder Brechung gleich. Damit konnte er von einfachem Licht sprechen und etwas Bestimmtes damit meinen.\n\nSeine Vorsicht war, wie sich herausstellte, berechtigt. Heute beschreiben wir einfaches Licht durch seine Wellenlänge, doch selbst zwei Lichtbündel gleicher Wellenlänge können sich in anderen Eigenschaften unterscheiden, etwa in Helligkeit oder Polarisation. Auf Letztere stieß Newton selbst bei seinen Kristallversuchen gegen Ende des Buches. Völlig einfaches Licht ist außerdem ein Ideal, denn jedes wirkliche Lichtbündel umfasst zumindest einen winzigen Bereich von Wellenlängen.",
+   "bridgePrompt": "Wann bezeichne ich zwei Dinge als gleich, obwohl sie nur in einer Hinsicht übereinstimmen?",
+   "question": "Was behauptet Newton, wenn er Licht als „homogen“ bezeichnet?",
+   "options": [
+    "Dass seine Strahlen in allen Eigenschaften des Lichts übereinstimmen",
+    "Dass seine Strahlen gleich aussehen, wie verschieden ihre Brechung auch sein mag",
+    "Dass seine Strahlen in den untersuchten Eigenschaften übereinstimmen"
+   ]
+  },
+  "opticks-newton-003": {
+   "headline": "Einfallswinkel und Reflexionswinkel sind gleich",
+   "insight": "Licht wird von einem Spiegel zurückgeworfen wie eine Billardkugel von der Bande: Es wird im gleichen Winkel zurückgeworfen, in dem es einfiel. Kennst du den einen Winkel, kennst du den anderen. Aus dieser einfachen Regel kannst du berechnen, wo du eine Spiegelung sehen wirst.",
+   "takeaway": "Rolle einen Ball schräg gegen eine Wand und versuche vorher zu erraten, wo er landen wird.",
+   "sourceQuote": "Der Reflexionswinkel ist dem Einfallswinkel gleich.",
+   "sourceCitation": "Optik, Buch I, Teil I, Axiom II, S. 5 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton hat dieses Gesetz nicht entdeckt und behauptet das auch nicht. Schon die Griechen kannten es. Er führt es als eines von acht Axiomen zu Beginn des Buches auf. Dort fasst er das allgemein anerkannte Wissen über Licht zusammen, bevor er sich seinen eigenen Experimenten zuwendet.\n\nDie Winkel werden von einer Linie aus gemessen, die dort, wo das Licht auftrifft, senkrecht auf dem Spiegel steht. Ein Strahl, der entlang dieser Linie einfällt, läuft geradewegs zurück. Bei einem gekrümmten Spiegel gilt die Regel weiterhin an jeder Stelle. Weil die senkrechte Linie von Stelle zu Stelle anders geneigt ist, kann der Spiegel Licht in einem Brennpunkt sammeln.\n\nAn einer glatten Oberfläche werden alle benachbarten Strahlen geordnet zurückgeworfen, und du siehst ein Bild. Papier folgt an jeder winzigen Stelle derselben Regel, doch seine Oberfläche ist so rau, dass das Licht in alle Richtungen gestreut wird. Deshalb erscheint Papier weiß und zeigt nicht dein Gesicht.",
+   "bridgePrompt": "Wo sehe ich täglich eine einfache Regel am Werk, ohne es zu bemerken?",
+   "question": "Was besagt Newtons Regel für einen reflektierten Strahl?",
+   "options": [
+    "Er wird im selben Winkel zurückgeworfen, in dem er einfiel",
+    "Er verlässt die Oberfläche entlang derselben Linie, auf der er einfiel",
+    "Er verlässt sie in einem kleineren Winkel, da etwas Licht verloren geht"
+   ]
+  },
+  "opticks-newton-004": {
+   "headline": "Der Weg gebrochener Strahlen ist umkehrbar",
+   "insight": "Schickst du einen gebrochenen Lichtstrahl geradewegs zurück, nimmt er erneut genau denselben Weg. Er wird an derselben Stelle gebrochen und verlässt sie entlang jener Linie, auf der er ursprünglich einfiel. Der Weg des Lichts durch Wasser oder Glas funktioniert in beiden Richtungen gleich gut.",
+   "takeaway": "Sieh einer Freundin oder einem Freund im Spiegel in die Augen und prüfe, ob die andere Person deine Augen ebenfalls sehen kann.",
+   "sourceQuote": "Wird der gebrochene Strahl geradewegs zum Einfallspunkt zurückgeleitet, so wird er in die vom einfallenden Strahl zuvor beschriebene Linie gebrochen.",
+   "sourceCitation": "Optik, Buch I, Teil I, Axiom III, S. 5 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Dies ist Newtons drittes Axiom – eine jener anerkannten Tatsachen, die er vor Beginn seiner eigenen Arbeit aufzählt. Angenommen, Licht tritt aus der Luft ins Wasser und wird an der Oberfläche gebrochen. Kehre nun seine Richtung um. Beim Austritt aus dem Wasser wird es in die andere Richtung gebrochen und folgt genau der ursprünglichen Linie.\n\nDie Regel spart viel Arbeit. Wenn du weißt, wie eine Linse von links einfallendes Licht bricht, weißt du auch, wie sie Licht aus der Gegenrichtung bricht. Wer Linsen entwickelt, verfolgt Lichtstrahlen auch heute rückwärts durch sie hindurch, weil es oft einfacher ist, beim Bild anzufangen.\n\nNewton spricht von einem Strahl, der genau auf seinem Weg zurückgeleitet wird. Er sagt nicht, dass Licht von allein umkehrt, wenn es auf Wasser trifft. Die Regel gilt für gewöhnliches Glas, Wasser und Spiegel. Inzwischen haben Physiker mithilfe von Magneten spezielle Geräte gebaut, die nur in einer Richtung Licht durchlassen. Sie bilden die Ausnahme.",
+   "bridgePrompt": "Wann hilft es mir, meine eigenen Schritte rückwärts zu verfolgen?",
+   "question": "Was geschieht mit einem gebrochenen Strahl, der genau zurückgeleitet wird?",
+   "options": [
+    "Er folgt seinem alten Weg und tritt auf seiner ursprünglichen Einfallslinie aus",
+    "Er wird erneut in dieselbe Richtung gebrochen und nimmt einen neuen Weg",
+    "Er geht geradewegs durch die Oberfläche hindurch, ohne gebrochen zu werden"
+   ]
+  },
+  "opticks-newton-005": {
+   "headline": "Licht wird zur höheren Brechzahl abgelenkt",
+   "insight": "Wenn Licht schräg aus der Luft in Wasser oder Glas eintritt, wendet es sich ein Stück weit zu der Linie hin, die senkrecht auf der Oberfläche steht. Beim Austritt wendet es sich von ihr ab. Deshalb sieht ein Strohhalm im Wasserglas geknickt aus, obwohl er sich überhaupt nicht verändert hat.",
+   "takeaway": "Stell einen Löffel in ein durchsichtiges Glas mit Wasser und betrachte ihn von oben, von der Seite und von unten.",
+   "sourceQuote": "Die Brechung aus dem dünneren Medium in das dichtere erfolgt zum Lot hin, das heißt so, dass der Brechungswinkel kleiner als der Einfallswinkel ist.",
+   "sourceCitation": "Optik, Buch I, Teil I, Axiom IV, S. 5 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton führt dies unter den Axiomen zu Beginn des Buches auf. „Dünner“ und „dichter“ sind seine Bezeichnungen für die beiden Stoffe. Luft ist der dünnere, Wasser oder Glas der dichtere Stoff. Von den beiden Winkeln ist der im dichteren Stoff stets der kleinere.\n\nAuch um wie viel kleiner er ist, wusste man bereits. Das genaue Gesetz für die beiden Winkel, heute als snelliussches Brechungsgesetz bekannt, hatte Descartes rund siebzig Jahre früher veröffentlicht. Newton gibt es im nächsten Axiom an. Linsen funktionieren dank dieses Gesetzes. Eine gekrümmte Oberfläche lenkt jeden Strahl etwas anders ab, sodass sie alle zusammenlaufen.\n\nHeute müssen wir mit dem Wort „dichter“ vorsichtig sein. Entscheidend ist, wie stark ein Stoff das Licht verlangsamt, und das gibt seine Brechzahl an. Das hängt oft mit dem Gewicht zusammen, aber nicht immer. Viele Öle sind leichter als Wasser und brechen Licht dennoch stärker. Newton vermutete etwas in dieser Art und merkte an, dass sich ölige Stoffe anders verhalten.",
+   "bridgePrompt": "Was sieht aufgrund meines Blickwinkels anders aus, als es wirklich ist?",
+   "question": "Wie verhält sich Licht, das schräg in einen dichteren Stoff eintritt?",
+   "options": [
+    "Es wendet sich von der Senkrechten auf der Oberfläche ab",
+    "Es behält seine Richtung bei, wird im dichteren Stoff aber schwächer",
+    "Es wendet sich zur Senkrechten auf der Oberfläche hin"
+   ]
+  },
+  "opticks-newton-006": {
+   "headline": "Wo Strahlen zusammentreffen, entsteht ein Bild",
+   "insight": "Ein Bild entsteht, wenn das Licht, das von einem Punkt eines Gegenstands ausgegangen ist, wieder in einem Punkt zusammengeführt wird. Das muss für jeden Punkt zugleich geschehen. Das Bild fällt dann auf jede weiße Fläche, die man an die richtige Stelle hält. Sammelst du Licht ohne diese Ordnung, entsteht nur ein heller, verschwommener Fleck.",
+   "takeaway": "Halte eine Lupe zwischen eine Lampe und eine weiße Wand und bewege sie, bis dort das Bild der Lampe erscheint.",
+   "sourceQuote": "Wo immer die Strahlen, die von allen Punkten irgendeines Gegenstands ausgehen, in ebenso vielen Punkten wieder zusammentreffen, nachdem sie durch Reflexion oder Brechung zum Zusammenlaufen gebracht worden sind, erzeugen sie auf jedem weißen Körper, auf den sie fallen, ein Bild des Gegenstands.",
+   "sourceCitation": "Optik, Buch I, Teil I, Axiom VII, S. 14 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton erklärt hier, wie Linsen Bilder erzeugen. Auf den Seiten rund um dieses Axiom beschreibt er einen dunklen Raum, bei dem eine Linse in eine Öffnung im Fensterladen eingesetzt ist. Die Szene draußen erscheint dann kopfüber und in Farbe auf einem Blatt Papier. Einen solchen dunklen Raum nannte man Camera obscura, lateinisch für „dunkle Kammer“. Daher stammt unser Wort „Kamera“.\n\nDann geht er auf das Auge ein, das genauso funktioniert. Die durchsichtigen Teile im vorderen Bereich brechen das Licht, und ein kleines, auf dem Kopf stehendes Bild entsteht im hinteren Teil des Auges. Newton erwähnt, dass Anatomen diese Bilder gesehen hatten, als sie die äußere Hülle am hinteren Teil eines Auges entfernten.\n\nDas Axiom beschreibt ein Ideal. Keine wirkliche Linse bringt Licht aus einem Punkt wieder exakt in einem Punkt zusammen. Ihre Form stimmt nie ganz, Farben haben unterschiedliche Brennweiten und Licht fächert sich auch von Natur aus ein wenig auf. Ein großer Teil der anschließenden Ausführungen in Optik beschäftigt sich mit dem zweiten dieser Probleme.",
+   "bridgePrompt": "Wie fügen sich verstreute Einzelteile zu einem klaren Bild zusammen?",
+   "question": "Was muss geschehen, damit auf einer weißen Fläche ein Bild entsteht?",
+   "options": [
+    "Licht aus allen Punkten des Gegenstands muss sich an einer Stelle treffen",
+    "Licht aus jedem Punkt muss wieder in einem Punkt zusammentreffen",
+    "Licht vom Gegenstand muss die gesamte Fläche gleichmäßig ausleuchten"
+   ]
+  },
+  "opticks-newton-007": {
+   "headline": "Dinge sind nicht immer dort, wo sie erscheinen",
+   "insight": "Du siehst einen Gegenstand in der Richtung, aus der sein Licht schließlich dein Auge erreicht. Hat ein Spiegel oder Wasser das Licht unterwegs abgelenkt, erscheint der Gegenstand an einer Stelle, an der er gar nicht ist. Dein Auge weiß nichts von dem Umweg und verfolgt einfach das letzte Stück des Weges zurück.",
+   "takeaway": "Lege eine Münze in eine leere Schüssel, tritt zurück, bis sie nicht mehr zu sehen ist, und lass jemanden langsam Wasser hineingießen.",
+   "sourceQuote": "Ein durch Reflexion oder Brechung gesehener Gegenstand erscheint an dem Ort, von dem aus die Strahlen nach ihrer letzten Reflexion oder Brechung auseinanderlaufen, wenn sie auf das Auge des Betrachters fallen.",
+   "sourceCitation": "Optik, Buch I, Teil I, Axiom VIII, S. 18 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Beim Versuch mit der Münze scheint diese sich zu heben, bis sie sichtbar wird, obwohl sie sich gar nicht bewegt. Ihr Licht wird an der Wasseroberfläche gebrochen und gelangt über den Rand hinweg zu deinem Auge. Du siehst die Münze in Richtung des letzten Abschnitts dieses geknickten Weges, also höher, als sie tatsächlich liegt.\n\nDer Spiegel ist ein Beispiel aus dem Alltag. Das Licht scheint von einer Stelle hinter dem Glas zu kommen, genau so weit dahinter, wie du davor stehst. Natürlich ist dort nichts. Solche Bilder nennt man heute virtuell, weil an dem Ort, an dem sie erscheinen, nie Lichtstrahlen zusammentreffen.\n\nNewtons Axiom betrifft das Licht und die Richtung, in der es zuletzt läuft. Es erklärt nicht vollständig, wie Menschen Entfernungen einschätzen. Das hängt auch davon ab, dass wir zwei Augen haben, bekannte Größen erkennen und Schatten wahrnehmen. Eine einzige gerade Linie, die vom Auge aus zurückläuft, verrät dir viel eher die Richtung eines Gegenstands als seine Entfernung.",
+   "bridgePrompt": "Wann habe ich schon einmal etwas an der falschen Stelle gesucht, weil der Anschein täuschte?",
+   "question": "Wo scheint sich ein Gegenstand zu befinden, den man im Spiegel oder durch Wasser sieht?",
+   "options": [
+    "Dort, wo seine Strahlen zuerst auf das Glas oder Wasser trafen",
+    "An seinem wirklichen Ort, ganz gleich, wie die Strahlen abgelenkt wurden",
+    "Dort, woher seine Strahlen nach der letzten Ablenkung zu kommen scheinen"
+   ]
+  },
+  "opticks-newton-008": {
+   "headline": "Farben werden unterschiedlich stark gebrochen",
+   "insight": "Blaues Licht wird beim Durchgang durch Glas stärker gebrochen als rotes. Dieser kleine Unterschied ermöglicht es einem Prisma, weißes Licht zu einem Farbband aufzufächern. Jede Art von Licht wird um ein eigenes Maß abgelenkt, sodass Lichtarten, die gemeinsam ankamen, in verschiedene Richtungen weiterlaufen.",
+   "takeaway": "Drehe ein Wasserglas im Sonnenlicht auf einer weißen Fensterbank, bis ein Farbband erscheint.",
+   "sourceQuote": "Lichtarten, die sich in der Farbe unterscheiden, unterscheiden sich auch im Grade ihrer Brechbarkeit.",
+   "sourceCitation": "Optik, Buch I, Teil I, Lehrsatz I, Theorem I, S. 20 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Dies ist der erste Lehrsatz des Buches, und Newton beweist ihn mit einem ganz einfachen Versuch. Er färbte die eine Hälfte eines steifen Papierstreifens blau und die andere rot. Dann betrachtete er ihn durch ein Prisma. Die blaue Hälfte schien stärker verschoben als die rote, als wäre das Papier auseinandergerissen worden.\n\nDamit konnte er erklären, wie die Farben eines Prismas entstehen. Viele Menschen hatten gedacht, dass das Glas das Licht irgendwie einfärbe. Newton vertrat die Auffassung, dass Sonnenlicht von Anfang an eine Mischung ist. Das Glas sortiert es lediglich, weil jeder Teil unterschiedlich stark gebrochen wird.\n\nHeute sagen wir, dass sich die Brechzahl mit der Wellenlänge ändert. Bei gewöhnlichen durchsichtigen Stoffen werden die kurzen, violetten Wellen am stärksten gebrochen. Bei Farben, die das Auge wahrnimmt, ist jedoch Vorsicht geboten. Gelb auf einem Bildschirm ist etwa gewöhnlich eine Mischung aus rotem und grünem Licht. Der Name einer Farbe verrät dir also nicht immer, wie das Licht gebrochen wird.",
+   "bridgePrompt": "Was erscheint mir als eine einzige Sache, obwohl es in Wirklichkeit eine Mischung ist?",
+   "question": "Was sagt Newton über Licht unterschiedlicher Farben?",
+   "options": [
+    "Es unterscheidet sich darin, wie stark es im Glas oder Wasser gebrochen wird",
+    "Es unterscheidet sich in der Farbe, weil es aus verschiedenen Quellen stammt",
+    "Es unterscheidet sich in der Helligkeit, wird aber immer auf dieselbe Weise gebrochen"
+   ]
+  },
+  "opticks-newton-009": {
+   "headline": "Einfaches Licht behält bei Brechung seine Farbe",
+   "insight": "Ist eine einzelne Farbe erst einmal abgesondert, verändert eine weitere Brechung sie nicht. Rot bleibt rot und Blau bleibt blau. Glas kann also nicht der Erzeuger der Farben sein. Sonst würde es immer neue hervorbringen, sooft das Licht es durchquert.",
+   "takeaway": "Betrachte ein rotes und danach ein weißes Licht durch ein durchsichtiges Wasserglas und vergleiche die Ränder.",
+   "sourceQuote": "Und bei diesen drei Versuchen ist ferner sehr bemerkenswert, dass die Farbe des homogenen Lichts durch die Brechung niemals verändert wurde.",
+   "sourceCitation": "Optik, Buch I, Teil I, Lehrsatz V, Theorem IV, S. 75 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton hatte gerade drei Versuche mit einer einzigen Art von Licht beschrieben. Bei einem davon betrachtete er winzige gedruckte Buchstaben durch ein Prisma. Bei gewöhnlichem Tageslicht waren sie verschwommen und hatten farbige Ränder. Bei einfarbigem Licht waren sie so scharf wie mit bloßem Auge, obwohl es dasselbe Prisma war.\n\nDer hier zitierte Satz ist eine abschließende Bemerkung: Bei allen drei Versuchen hat sich die Farbe nie verändert. Das spricht entschieden gegen die alte Vorstellung, Farben entstünden dadurch, dass weißes Licht beim Durchgang durch Glas verändert oder verdunkelt werde. Nach Newtons Erklärung gehören Farben von Anfang an zum Licht.\n\nHeute würden wir sagen, dass die Frequenz des Lichts beim Eintritt ins Glas unverändert bleibt, während seine Geschwindigkeit abnimmt. Andere Vorgänge können die Farbe von Licht verändern. Ein fluoreszierender Textmarker nimmt blaues Licht auf und gibt gelbes oder grünes ab. Newtons Behauptung bezieht sich allein auf die Brechung, und für diese hat sie sich bis heute bewährt.",
+   "bridgePrompt": "Was bleibt in mir gleich, wenn sich alles um mich herum verändert?",
+   "question": "Was bemerkte Newton, wenn einfaches Licht erneut gebrochen wurde?",
+   "options": [
+    "Es zerlegte sich bei jedem weiteren Prisma in zusätzliche Farben",
+    "Es behielt seine Farbe bei, wie stark das Glas es auch brach",
+    "Es wurde mit jedem Prisma, das es durchquerte, ein wenig blasser"
+   ]
+  },
+  "opticks-newton-010": {
+   "headline": "Eine Linse bündelt Farben unterschiedlich",
+   "insight": "Eine einfache Linse kann nicht alle Farben im gleichen Abstand in einem Punkt zusammenführen. Violett, das am stärksten gebrochen wird, sammelt sich am nächsten am Glas, Rot weiter entfernt. Welchen Abstand du auch wählst, manche Farben bleiben etwas unscharf, und das Bild bekommt farbige Ränder.",
+   "takeaway": "Vergrößere eines deiner Handyfotos mit kahlen Ästen stark und suche nach feinen farbigen Säumen an ihnen.",
+   "sourceQuote": "Nach dem Gesagten steht nun fest, dass die Strahlen, die sich in ihrer Brechbarkeit unterscheiden, nicht in demselben Brennpunkt zusammentreffen. Gehen sie jedoch von einem leuchtenden Punkt aus, der auf der einen Seite ebenso weit von der Linse entfernt ist wie ihre Brennpunkte auf der anderen, so liegt der Brennpunkt der am stärksten brechbaren Strahlen näher an der Linse als derjenige der am wenigsten brechbaren, und zwar um mehr als den vierzehnten Teil der ganzen Entfernung. Gehen sie dagegen von einem leuchtenden Punkt aus, der so weit von der Linse entfernt ist, dass man sie vor ihrem Einfall als parallel ansehen kann, so liegt der Brennpunkt der am stärksten brechbaren Strahlen näher an der Linse als der Brennpunkt der am wenigsten brechbaren, und zwar etwa um den 27. oder 28. Teil ihrer ganzen Entfernung von ihr.",
+   "sourceCitation": "Optik, Buch I, Teil I, Lehrsatz VII, Theorem VI, S. 94 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton beziffert das Problem. Bei Licht, das von sehr weit her kommt, liegt der Brennpunkt der violetten Strahlen um etwa ein Siebenundzwanzigstel oder Achtundzwanzigstel der gesamten Entfernung näher an der Linse. Das mag wenig erscheinen, lässt aber in einem langen Fernrohr die Sterne und Planeten verschwommen aussehen. Newton überprüfte den Wert im Versuch.\n\nDie Astronomen seiner Zeit bekämpften die Unschärfe, indem sie ungeheuer lange, dünne Fernrohre bauten. Newton glaubte, keine Kombination von Linsen könne sie beseitigen. Deshalb baute er ein Teleskop mit einem gekrümmten Spiegel anstelle der Hauptlinse, denn ein Spiegel reflektiert alle Farben im gleichen Winkel.\n\nWas die Lösung angeht, irrte er sich. Ungefähr zwischen 1730 und 1760 entdeckten englische Linsenhersteller, dass zwei Linsen aus verschiedenen Glassorten den größten Teil des Farbfehlers ausgleichen können. Gute Kameraobjektive beruhen noch heute darauf. Newtons Zahlen gelten für sein eigenes Glas. Bei großen Teleskopen setzten sich allerdings am Ende die Spiegel durch.",
+   "bridgePrompt": "Welchen kleinen Mangel nehme ich hin, weil es unmöglich erscheint, ihn zu beheben?",
+   "question": "Warum kann eine einfache Linse kein vollkommen scharfes Bild erzeugen?",
+   "options": [
+    "Strahlen unterschiedlicher Brechbarkeit treffen in verschiedenen Abständen zusammen",
+    "Strahlen von weit her sind zu schwach, um in einem Punkt zusammenzutreffen",
+    "Strahlen aller Farben treffen so nah am Glas zusammen, dass man sie nicht sieht"
+   ]
+  },
+  "opticks-newton-011": {
+   "headline": "Manche Farben wirken heller als andere",
+   "insight": "Nicht alle Farben wirken gleich stark auf das Auge. In dem vom Prisma erzeugten Farbband erschienen Newton Gelb und Orange mit Abstand am hellsten, danach Rot und Grün. Blau und Violett wirkten lichtschwach. Ein kleiner Fehler beim Violett beeinträchtigt ein Bild also weniger, als du erwarten würdest.",
+   "takeaway": "Achte bei Dämmerung darauf, welche Farben in deiner Straße zuerst verblassen und welche am längsten erkennbar bleiben.",
+   "sourceQuote": "Ferner ist anzumerken, dass Gelb und Orange die leuchtendsten unter den prismatischen Farben sind. Sie wirken stärker auf die Sinne als alle übrigen zusammengenommen, und ihnen folgen an Stärke Rot und Grün.",
+   "sourceCitation": "Optik, Buch I, Teil I, Lehrsatz VII, Theorem VI, S. 97 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton erwähnt dies bei seiner Behandlung der Teleskope. Linsen bündeln jede Farbe in einem anderen Abstand. Welchen davon sollte man wählen? Seine Antwort ist praktisch: Platziere das Bild dort, wo das hellste, ins Orange gehende Gelb seinen Brennpunkt hat. Das schwache Violett bleibt unscharf, fällt aber kaum auf.\n\nDies war eine neue Sicht auf das Problem. Die Qualität eines Bildes hängt sowohl vom Glas als auch von der Person ab, die es betrachtet. So betrachtet fällt die Unschärfe in einem Linsenfernrohr geringer aus, als es die bloßen Zahlen vermuten lassen. Das erklärt auch, warum solche Teleskope überhaupt brauchbar waren.\n\nSpätere Messungen stimmen damit teilweise überein. Bei gutem Licht ist unser Auge besonders empfindlich für Gelbgrün, etwas entfernt von Newtons Orange. Bei schwachem Licht verschiebt sich das Maximum in Richtung Blaugrün. Deshalb erscheinen rote Blumen abends als erste dunkel. Auch die Lichtquelle spielt eine Rolle, und Newton arbeitete mit Sonnenlicht.",
+   "bridgePrompt": "Was bemerke ich zuerst, wenn ich einen Raum betrete, und was entgeht mir?",
+   "question": "Welche Prismenfarben erschienen Newton am hellsten?",
+   "options": [
+    "Blau und Violett, darauf folgt Grün in seiner Leuchtkraft",
+    "Gelb und Orange, darauf folgen Rot und Grün",
+    "Rot und Grün, darauf folgen Gelb und Blau"
+   ]
+  },
+  "opticks-newton-012": {
+   "headline": "Kleine Spiegelfehler machen das Bild unscharf",
+   "insight": "Ein guter Plan kann bei der Umsetzung scheitern. Newton ließ ein Glas für ein neues Teleskop schleifen, und es sah so gut aus wie jede andere Linse. Sobald es verspiegelt war und als Spiegel verwendet wurde, zeigten sich zahllose kleine Unebenheiten, und alles, was man damit betrachtete, war verschwommen.",
+   "takeaway": "Taste bei geschlossenen Augen mit den Fingerspitzen etwas Selbstgebautes oder Repariertes nach rauen Stellen ab.",
+   "sourceQuote": "Und infolge dieser Unebenheiten erschienen die Gegenstände in diesem Instrument undeutlich.",
+   "sourceCitation": "Optik, Buch I, Teil I, Lehrsatz VII, Theorem VI, S. 106 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Er versuchte, ein vier Fuß langes Spiegelteleskop mit ungefähr 150-facher Vergrößerung zu bauen. Statt Metall verwendete er Glas, dessen Rückseite mit Quecksilber beschichtet war. Ein Londoner Handwerker schliff es auf dieselbe Weise wie seine Linsen. Nach diesem Maßstab war die Arbeit gut.\n\nDas Problem ist, dass ein Spiegel weniger Fehler verzeiht als eine Linse. Newton berechnete, dass dieselbe Unebenheit bei reflektiertem Licht einen etwa sechsmal so großen Fehler verursacht wie bei Licht, das hindurchgeht. Er gab seine Konstruktion nicht auf. Es fehle lediglich, schrieb er, ein Handwerker, der Glas „wahrhaft kugelförmig“ schleifen und polieren könne.\n\nWas die Bauart betrifft, gab ihm die Zeit recht. Große Teleskope verwenden heute Spiegel, deren Form auf einen kleinen Bruchteil einer Lichtwellenlänge genau ist. Als das Hubble-Teleskop 1990 gestartet wurde, war sein Spiegel in eine leicht falsche Form geschliffen worden. Die ersten Bilder waren unscharf, bis Astronauten eine Korrekturoptik einbauten.",
+   "bridgePrompt": "Wie entdecke ich kleine Fehler, bevor sie zu großen werden?",
+   "question": "Warum erschienen Gegenstände in Newtons Teleskop verschwommen?",
+   "options": [
+    "Der Spiegel war aus Metall, das schnell seinen Glanz verlor",
+    "Das Fernrohr war für eine so starke Vergrößerung zu kurz gebaut",
+    "Viele kleine Unebenheiten im Glas beeinträchtigten die Spiegelung"
+   ]
+  },
+  "opticks-newton-013": {
+   "headline": "Dasselbe Orange kann unterschiedliche Spektren verbergen",
+   "insight": "Zwei orangefarbene Lichter können genau gleich aussehen und dennoch verschieden sein. Das eine hat eine einzige, reine Farbe. Das andere ist eine Mischung aus Rot und Gelb. Dein Auge kann sie nicht unterscheiden, ein Prisma aber schon: Es lässt das erste unverändert und zerlegt das zweite in seine Bestandteile.",
+   "takeaway": "Koste mit geschlossenen Augen zwei Varianten desselben Getränks und versuche, sie zu unterscheiden.",
+   "sourceQuote": "Denn eine Mischung aus homogenem Rot und Gelb ergibt ein Orange, das in seiner Farbe jenem Orange gleicht, das in der Reihe der ungemischten prismatischen Farben zwischen ihnen liegt. Doch das Licht des einen Orange ist in seiner Brechbarkeit homogen und das des anderen heterogen. Betrachtet man sie durch ein Prisma, so bleibt die Farbe des einen unverändert, die des anderen aber verändert sich und wird in ihre Bestandteile Rot und Gelb zerlegt.",
+   "sourceCitation": "Optik, Buch I, Teil II, Lehrsatz IV, Theorem III, S. 132–133 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Dies stammt aus dem Teil des Buches über Mischfarben. Newton hatte bereits gezeigt, dass weißes Licht zerlegt werden kann. Nun zeigt er, dass sich scheinbar neue Farben zusammensetzen lassen. Rotes und gelbes Licht, das auf dieselbe Stelle fällt, ergibt ein Orange, das dem reinen Orange ähnelt, das im Regenbogen zwischen ihnen liegt.\n\nEr nennt auch weitere Farbpaare, etwa gelbes und blaues Licht, aus denen Grün entsteht. Liegen die beiden Farben weit auseinander, wirkt die Mischung nie ganz so kräftig. Diese Beobachtung führte ihn zu seinem Farbkreis, einer Zeichnung, in der Mischfarben innerhalb des Rings reiner Farben liegen.\n\nJeder Bildschirm, den du benutzt, beruht auf diesem Umstand. Er hat nur rote, grüne und blaue Lichtquellen und mischt ihr Licht, um Tausende andere Farben nachzuahmen. In der Wissenschaft spricht man bei zwei solchen gleich aussehenden Farben von einem metameren Paar. Für das menschliche Auge sehen sie in der Regel gleich aus, wenn auch mit kleinen Unterschieden von Mensch zu Mensch. Manche Tiere würden den Unterschied mühelos erkennen.",
+   "bridgePrompt": "Wie können zwei Dinge gleich aussehen und doch unterschiedlich zusammengesetzt sein?",
+   "question": "Wie lassen sich die beiden orangefarbenen Lichter unterscheiden?",
+   "options": [
+    "Mit einem Prisma, das nur die Mischfarbe zerlegt, nicht die reine Farbe",
+    "Mit dem Auge, das erkennt, dass die Mischfarbe etwas dunkler wirkt",
+    "Mit einem Prisma, das nur die reine Farbe zerlegt, nicht die Mischfarbe"
+   ]
+  },
+  "opticks-newton-014": {
+   "headline": "Rasch wechselnde Farben verschmelzen zu einer",
+   "insight": "Zeigst du dem Auge schnell genug eine Farbe nach der anderen, hört es auf, sie einzeln zu sehen. Stattdessen nimmt es eine einzige Mischfarbe wahr. Als Newton alle Farben des Prismas rasch am Auge vorbeiziehen ließ, ergab sich Weiß. Das Auge hält jeden Eindruck einen Moment lang fest.",
+   "takeaway": "Blättere ein Heft mit kleinen Zeichnungen in den Ecken rasch durch und beobachte, wie sie sich bewegen.",
+   "sourceQuote": "Folgen die Eindrücke aber so rasch aufeinander, dass sie nicht einzeln wahrgenommen werden können, so erwächst aus ihnen allen eine gemeinsame Empfindung, die weder die dieser Farbe allein noch die jener allein ist, sondern sich gleichermaßen zu ihnen allen verhält, und dies ist eine Empfindung des Weißen.",
+   "sourceCitation": "Optik, Buch I, Teil II, Lehrsatz V, Theorem IV, S. 141 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton zieht einen Vergleich mit etwas, das jeder kennt. Schwingt man ein glühendes Stück Kohle schnell im Kreis, sieht man einen ganzen Feuerring. Die Kohle befindet sich zu jedem Zeitpunkt nur an einer Stelle, aber der Eindruck jeder Stelle bleibt erhalten, bis die Kohle wieder vorbeikommt. Newton überträgt denselben Gedanken auf die Farben.\n\nBei seinem Versuch bewegte er eine Art Kamm quer durch das farbige Licht, sodass seine Zähne eine Farbe nach der anderen abhielten. Bewegte er ihn langsam, kamen und gingen die Farben. Bewegte er ihn schnell, blieb nur Weiß. Dies war Teil seines Beweises, dass Weiß eine Mischung aller Farben ist.\n\nEin Film funktioniert ähnlich: Er zeigt einzelne unbewegte Bilder so rasch, dass sie sich verbinden. Die Mischung ist jedoch nur weiß, wenn die Farben im richtigen Verhältnis auftreten. Eine bemalte rotierende Scheibe sieht meist grau aus, da Farbstoffe nur einen Teil des Lichts zurückwerfen. Wie das Gehirn solche Eindrücke miteinander verbindet, wird noch erforscht.",
+   "bridgePrompt": "Was entgeht mir, wenn Dinge zu schnell an mir vorbeiziehen?",
+   "question": "Wann wird aus wechselnden Farben die Empfindung von Weiß?",
+   "options": [
+    "Wenn man sie vor dem Zeigen alle auf dieselbe Helligkeit bringt",
+    "Wenn man sie nebeneinander zeigt und sie aus der Ferne betrachtet",
+    "Wenn sie so rasch aufeinanderfolgen, dass wir sie nicht mehr einzeln sehen"
+   ]
+  },
+  "opticks-newton-015": {
+   "headline": "Das Licht entscheidet, was weiß erscheint",
+   "insight": "Wie weiß etwas aussieht, hängt von dem Licht ab, das darauf fällt. Newton stellte ein gräuliches Pulver in helles Sonnenlicht und weißes Papier in schwächeres Licht. Dann fragte er einen Besucher, welches von beiden das bessere Weiß sei. Der Freund schaute genau hin und konnte es nicht sagen.",
+   "takeaway": "Halte eine graue Socke unter eine helle Lampe und eine weiße in den Schatten und bitte jemanden, sie zu vergleichen.",
+   "sourceQuote": "Und nachdem er sie aus jener Entfernung wohl betrachtet hatte, antwortete er, beide zeigten ein gutes Weiß, und er könne weder sagen, welches das bessere sei, noch worin sich ihre Farben unterschieden.",
+   "sourceCitation": "Optik, Buch I, Teil II, Lehrsatz V, Theorem IV, Versuch 15, S. 153 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Das Pulver war eine Mischung aus mehreren Malfarben: Gelb, Purpur, Grün und Blau. Im richtigen Verhältnis gemischt ergaben sie ein mattes Grau. Newton meinte, dieses Grau sei lediglich ein lichtschwaches Weiß. Die Farben verschlucken viel vom Licht, sodass die Mischung weniger davon zurückwirft als Papier.\n\nUm dies zu beweisen, ließ er mehr Licht auf das Pulver fallen als auf das Papier, bis beide gleich aussahen. Dann kam ein Freund zu Besuch. Newton hielt ihn an der Tür an und bat ihn um seine Meinung, bevor er ihm überhaupt etwas über den Versuch erzählte. Der Freund sagte, beide seien ein schönes Weiß. Heute würde man dies einen Blindversuch nennen.\n\nEs handelte sich nur um einen Freund und einen Blick. Das ist eher eine anschauliche Vorführung als ein starker Beleg. Die Übereinstimmung galt außerdem nur für jene Beleuchtung. Bei gleichem Licht wäre das Papier sofort heller erschienen. Unsere Augen gleichen normalerweise Licht und Schatten aus, ohne dass wir es merken. Daher wirkt das Ergebnis überraschend.",
+   "bridgePrompt": "Wie verändert meine Umgebung die Art, wie ich Dinge beurteile?",
+   "question": "Was sagte der Besucher über das Pulver und das Papier?",
+   "options": [
+    "Das Papier habe eindeutig das bessere Weiß von beiden",
+    "Beides sei schön weiß, einen Unterschied könne er nicht erkennen",
+    "Das Pulver sei weiß, habe aber einen leichten Farbstich"
+   ]
+  },
+  "opticks-newton-016": {
+   "headline": "Auch eine ungefähre Farbregel kann nützlich sein",
+   "insight": "Eine Regel muss nicht vollkommen sein, um sich zu lohnen. Newton fand eine Möglichkeit, vorauszuberechnen, welche Farbe eine Mischung verschiedenfarbigen Lichts ergibt, und sagt offen, dass sie mathematisch nicht exakt ist. Für die Praxis reicht die Genauigkeit aus, und jeder kann das Ergebnis mit eigenen Augen überprüfen.",
+   "takeaway": "Schätze die Gesamtsumme vor der Kasse, indem du jeden Preis rundest, und sieh, wie nahe du dem tatsächlichen Betrag kommst.",
+   "sourceQuote": "Diese Regel halte ich für die Praxis für hinreichend genau, obgleich sie mathematisch nicht genau ist; und ihre Wahrheit kann den Sinnen hinreichend erwiesen werden, indem man beim zehnten Versuch dieses Buches beliebige Farben an der Linse aufhält.",
+   "sourceCitation": "Optik, Buch I, Teil II, Lehrsatz VI, Aufgabe II, S. 158 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Die Regel verwendet einen Kreis. Newton ordnete die Farben des Prismas auf dem Kreisrand und Weiß im Mittelpunkt an. Um eine Mischung vorherzusagen, trägt man ein, wie viel von jeder Farbe hineinkommt, und bestimmt den Schwerpunkt, als wären die Farben Gewichte. Seine Richtung gibt die Farbe an, sein Abstand von der Mitte zeigt, wie kräftig sie ist.\n\nIn seinem eigenen Beispiel ergibt die Mischung ein Orange, das leicht ins Rötliche geht und ziemlich blass ist. Er schlägt anschließend einen Versuch vor. Blende einige Farben an einer Linse aus und sieh, ob der Rest das ergibt, was die Regel vorhersagt.\n\nDer Farbkreis war eine bleibende Idee. Die Farbtafeln, die man heute für Bildschirme und Lampen verwendet, funktionieren ebenfalls über die Ermittlung eines Schwerpunkts, auch wenn ihre Umrisse keinen Kreis mehr bilden. Newton teilte den Kreisrand nach den Tönen einer Tonleiter ein – eine Entscheidung, die die spätere Wissenschaft nicht übernahm.",
+   "bridgePrompt": "Wann ist eine Annäherung gut genug?",
+   "question": "Wie beurteilt Newton seine Regel für das Mischen von Farben?",
+   "options": [
+    "Sie ist mathematisch exakt, aber für den Alltag zu schwierig",
+    "Sie genügt der Praxis, obwohl sie mathematisch nicht exakt ist",
+    "Sie ist nur ein grober Entwurf, auf den man sich nicht verlassen sollte"
+   ]
+  },
+  "opticks-newton-017": {
+   "headline": "Der zweite Regenbogen kehrt die Farbreihenfolge um",
+   "insight": "Manchmal steht ein zweiter, blasserer Regenbogen außerhalb des ersten, mit den Farben in umgekehrter Reihenfolge. Newton erklärt beide. Beim hellen Bogen wird das Licht im Innern jedes Regentropfens einmal reflektiert. Beim äußeren Bogen wird es zweimal reflektiert. Das kehrt die Farbreihenfolge um und schwächt das Licht.",
+   "takeaway": "Halte oberhalb des nächsten Regenbogens nach einem zweiten Bogen Ausschau und prüfe, auf welcher Seite er rot ist.",
+   "sourceQuote": "So entstehen zwei farbige Bögen, ein innerer und stärkerer durch eine Reflexion in den Tropfen und ein äußerer und schwächerer durch zwei; denn das Licht wird bei jeder Reflexion schwächer. Und ihre Farben liegen in entgegengesetzter Reihenfolge, wobei das Rot beider Bögen an den zwischen ihnen liegenden Raum GF grenzt.",
+   "sourceCitation": "Optik, Buch I, Teil II, Lehrsatz IX, Aufgabe IV, S. 174–175 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Bei beiden Bögen tritt Sonnenlicht in einen Tropfen ein, wird gebrochen, von innen reflektiert und beim Austritt erneut gebrochen. Rot und Violett treten in etwas unterschiedlichen Richtungen aus, sodass jede Farbe von Tropfen in einer anderen Höhe zu dir gelangt. Beim inneren Bogen liegt Rot außen, beim äußeren innen. Die beiden roten Ränder liegen einander zugewandt.\n\nNewton würdigt frühere Autoren, darunter Descartes, die die Wege der Strahlen ermittelt hatten. Die Farben konnten sie nicht richtig erklären. Mit seiner Entdeckung, dass jede Farbe um ein eigenes Maß gebrochen wird, konnte Newton berechnen, wie breit jeder der Bögen sein sollte. Er verglich die Ergebnisse mit wirklichen Regenbögen.\n\nDer Himmel zwischen den beiden Bögen erscheint oft dunkler, weil dort nur wenige Tropfen Licht in deine Richtung schicken. Manche Regenbögen zeigen auch feine zusätzliche Streifen unmittelbar innerhalb des Hauptbogens. Newtons Erklärung erfasst sie nicht. Sie beruhen auf der Wellennatur des Lichts und wurden etwa ein Jahrhundert später erklärt.",
+   "bridgePrompt": "Was habe ich oft betrachtet, ohne die Einzelheiten wahrzunehmen?",
+   "question": "Warum ist der äußere Regenbogen schwächer als der innere?",
+   "options": [
+    "Sein Licht durchläuft Tropfen, die weiter von der Sonne entfernt sind",
+    "Sein Licht verteilt sich auf mehr Farben als das des inneren Bogens",
+    "Sein Licht wird in den Tropfen zweimal reflektiert und verliert an Stärke"
+   ]
+  },
+  "opticks-newton-018": {
+   "headline": "Die Farbe hängt vom reflektierten Licht ab",
+   "insight": "Ein roter Apfel sieht rot aus, weil er mehr rotes Licht zurückwirft als Licht jeder anderen Farbe. Die Farbe entsteht aus dem Licht, das die Oberfläche verlässt, und zwar in den Mengen, die die Oberfläche zurückgibt. Beleuchtest du denselben Apfel nur mit blauem Licht, kann er dir das Rot nicht zeigen.",
+   "takeaway": "Betrachte ein Hemd vor dem Kauf im Licht der Geschäftslampen und noch einmal an der Tür im Tageslicht.",
+   "sourceQuote": "Jeder Körper reflektiert die Strahlen seiner eigenen Farbe reichlicher als die übrigen, und aus ihrem Überschuss und Überwiegen im reflektierten Licht erhält er seine Farbe.",
+   "sourceCitation": "Optik, Buch I, Teil II, Lehrsatz X, Aufgabe V, S. 179 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton erprobte dies in einem dunklen Raum. Er hielt farbige Dinge jeweils in Licht einer einzigen, aus einem Prisma gewonnenen Farbe. Alles nahm die Farbe des Lichts an, das darauf fiel. Im roten Licht erschien alles rot, im blauen alles blau. Doch jedes Ding leuchtete am hellsten im Licht der Farbe, die es bei Tageslicht hatte.\n\nSeine Beispiele umfassen ein rotes und ein blaues Mineral. Das rote war im roten Licht hell und im blauen sehr dunkel. In einem Gegenstand steckt also keine verborgene Farbe, die nur darauf wartet, gesehen zu werden. Er neigt vielmehr dazu, manche Arten von Licht stärker zurückzuwerfen als andere.\n\nDas gilt für die meisten bemalten und gefärbten Dinge. Farbe hat auch andere Ursachen. Eine Lampe sendet eigenes Licht aus. Das Blau des Himmels entsteht durch Streuung, das Schillern einer Seifenblase durch die Dicke ihrer Haut. Auch unser Gehirn passt sich an die Beleuchtung an, sodass ein weißes Hemd selbst unter einer gelben Lampe weiß erscheint.",
+   "bridgePrompt": "Warum scheinen meine Kleider draußen eine andere Farbe zu haben als im Laden?",
+   "question": "Was verleiht nach Newton einem gewöhnlichen Gegenstand seine Farbe?",
+   "options": [
+    "Er wirft Licht seiner eigenen Farbe stärker zurück als das übrige Licht",
+    "Er wandelt das Licht, das auf ihn fällt, in eine eigene Farbe um",
+    "Er birgt in sich eine Farbe, die das Licht für uns lediglich sichtbar macht"
+   ]
+  },
+  "opticks-newton-019": {
+   "headline": "Farbflecken zeigen Unebenheiten einer Seifenblase",
+   "insight": "Die Farben einer Seifenblase verraten dir etwas über ihre Haut. Newton sah kleine farbige Flecken an ihren Seiten auf- und abwandern und führte sie darauf zurück, dass das Wasser ungleichmäßig abfloss. Die Haut ist an manchen Stellen dicker als an anderen, und jede Dicke zeigt ihre eigene Farbe.",
+   "takeaway": "Puste eine Seifenblase, lass sie auf einer nassen Untertasse ruhen und beobachte, wie die Farben wandern, bis sie zerplatzt.",
+   "sourceQuote": "Neben den erwähnten farbigen Ringen erschienen oft kleine Farbflecken, die an den Seiten der Blase auf- und abstiegen, infolge gewisser Ungleichmäßigkeiten beim Herabsinken des Wassers.",
+   "sourceCitation": "Optik, Buch II, Teil I, Beobachtung 17, S. 215 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton erzeugte seine Blasen mit Seifenwasser und stülpte ein durchsichtiges Glas darüber, damit kein Luftzug sie störte. Während das Wasser herabsank, bildeten sich um die obere Stelle farbige Ringe und wanderten langsam nach unten. Schließlich erschien oben ein runder schwarzer Fleck, wo die Haut am dünnsten war. Kurz darauf zerplatzte die Blase.\n\nDie wandernden Flecken zeigten, wo das Wasser ungleichmäßig abfloss. Das Wasser selbst war farblos, und ihm wurde nichts hinzugefügt. Die Veränderung musste also von der Dicke herrühren. Bei anderen Beobachtungen maß Newton, welcher Dicke von Luft oder Wasser welche Farbe entspricht. Die Zahlen waren bemerkenswert gut.\n\nUnsere heutige Erklärung kannte er nicht. Licht wird an der Vorder- und Rückseite der dünnen Haut zurückgeworfen. Beide Anteile verstärken manche Farben und löschen andere aus. Man nennt das Interferenz, und Thomas Young fand diese Erklärung um 1800. Öl auf einer nassen Straße zeigt aus demselben Grund Farben.",
+   "bridgePrompt": "Welche kleinen Anzeichen verraten mir, dass sich bald etwas ändert?",
+   "question": "Wie erklärt Newton die wandernden Farbflecken?",
+   "options": [
+    "Die Seife im Wasser verwandelte sich in andere Farben",
+    "Die Luft im Inneren der Blase wurde langsam wärmer",
+    "Das Wasser sank in der Blase ungleichmäßig herab"
+   ]
+  },
+  "opticks-newton-020": {
+   "headline": "Ein Prisma machte verborgene Ringe sichtbar",
+   "insight": "Eine Oberfläche kann ganz weiß aussehen und dennoch ein Muster enthalten. Newton legte zwei Linsen aufeinander und sah mit bloßem Auge nichts auf ihnen. Durch ein Prisma erschienen zahlreiche Ringe. Sie waren die ganze Zeit da gewesen, lagen jedoch zu eng beieinander und gingen zu stark ineinander über, um sie sehen zu können.",
+   "takeaway": "Vergrößere mit deiner Handykamera eine weiße Fernsehbildfläche und suche nach winzigen farbigen Punkten.",
+   "sourceQuote": "Bisweilen habe ich ein Objektivglas so auf das andere gelegt, dass sie dem bloßen Auge überall gleichmäßig weiß erschienen, ohne die geringste Spur irgendeines der farbigen Ringe; und doch zeigte sich eine große Menge dieser Ringe, wenn ich sie durch ein Prisma betrachtete.",
+   "sourceCitation": "Optik, Buch II, Teil I, Beobachtung 24, S. 224 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Wenn eine leicht gekrümmte Linse auf einer anderen ruht, liegt eine dünne, keilförmige Luftschicht zwischen ihnen. Um die Stelle, an der sie sich berühren, bilden sich Farbringe. Sie heißen heute newtonsche Ringe. Weiter außen überlagern die Ringe der verschiedenen Farben einander immer mehr, bis sie alle zu Weiß verschmelzen.\n\nEin Prisma verschiebt jede Farbe um ein anderes Maß. An manchen Stellen bringt das die Ringe der verschiedenen Farben wieder zur Deckung, und sie treten deutlich hervor. An anderen verschlimmert es die Sache. Newton beschreibt beides und fand auf diese Weise auch verborgene Muster in dünnen Glimmerplättchen und Glasblasen.\n\nDas Prisma erzeugt die Ringe nicht. Es ordnet das Licht neu, in dem sie schon enthalten waren. Das heißt nicht, dass jede weiße Oberfläche etwas Derartiges verbirgt, denn es ist die dünne Schicht zwischen den Linsen, die sie erzeugt. Linsenhersteller nutzen solche Ringe noch heute, um zu prüfen, wie genau zwei Flächen zueinanderpassen.",
+   "bridgePrompt": "Was könnte ich übersehen, nur weil ich bisher auf eine einzige Weise hingeschaut habe?",
+   "question": "Was geschah, als Newton die weißen Linsen durch ein Prisma betrachtete?",
+   "options": [
+    "Viele Ringe erschienen, die er mit bloßem Auge nicht sehen konnte",
+    "Die mit bloßem Auge sichtbaren Ringe gingen zu Weiß ineinander über",
+    "Die Linsen blieben weiß, aber ihre Ränder nahmen eine schwache Farbe an"
+   ]
+  },
+  "opticks-newton-021": {
+   "headline": "Winzige Zwischenräume können den Durchblick verhindern",
+   "insight": "Papier besteht aus durchsichtigen Fasern, doch du kannst nicht hindurchsehen. Newton erklärt das mit den vielen winzigen Zwischenräumen. Licht wird an jeder Grenze zwischen Fasern und Luft zurückgeworfen und gelangt nicht mehr auf geordnete Weise hindurch. Füllst du die Zwischenräume mit Öl oder Wasser, wird das Papier fast durchsichtig.",
+   "takeaway": "Gib einen Tropfen Speiseöl auf ein Stück weißes Papier und halte es vor eine Lampe.",
+   "sourceQuote": "Dass aber ferner diese Unterbrechung der Teile die Hauptursache der Undurchsichtigkeit der Körper ist, wird ersichtlich, wenn man bedenkt, dass undurchsichtige Stoffe durchsichtig werden, wenn man ihre Poren mit einem beliebigen Stoff füllt, dessen Dichte der ihrer Teile gleichkommt oder nahezu gleichkommt.",
+   "sourceCitation": "Optik, Buch II, Teil III, Lehrsatz III, S. 249 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton gibt Beispiele aus dem Alltag. In Wasser oder Öl getauchtes Papier wird durchsichtiger, ebenso geöltes Leinentuch. Es funktioniert auch umgekehrt. Durchsichtiges Glas wird weiß, wenn es zu Pulver zermahlen wird, und klares Wasser wird weiß, wenn es zu Schaum geschlagen wird. Der Stoff bleibt gleich, nur die Zwischenräume sind neu.\n\nDie Vermutung gehört zu einer umfassenderen Idee in diesem Teil des Buches. Newton glaubte, alle Körper bestünden aus kleinen durchsichtigen Teilen mit Zwischenräumen und dass Licht nur an den Grenzen zwischen unterschiedlichen Stoffen zurückgeworfen werde. Stimmen die Teile gut überein, bemerkt das Licht keine Grenze.\n\nMit „Hauptursache“ behauptet er zu viel. Viele Dinge sind undurchsichtig, weil sie Licht absorbieren, und das Füllen der Zwischenräume ändert bei Holzkohle oder einem Eisenblech nichts. Was übereinstimmen muss, ist die Art, wie beide Stoffe Licht brechen. Das kommt dem nahe, was er hier mit Dichte meinte. Für Papier, Wolken, Milch und Schnee trifft seine Erklärung zu.",
+   "bridgePrompt": "Was wird klar, sobald die Lücken geschlossen sind?",
+   "question": "Warum wird Papier durchsichtiger, wenn es mit Öl getränkt wird?",
+   "options": [
+    "Das Öl wäscht den weißen Farbstoff aus dem Papier heraus",
+    "Das Öl füllt die Zwischenräume, die Licht zurückgeworfen hatten",
+    "Das Öl macht das Papier dünner, sodass mehr Licht hindurchgeht"
+   ]
+  },
+  "opticks-newton-022": {
+   "headline": "Pfauenfedern wechseln je nach Blickwinkel die Farbe",
+   "insight": "Die Feder eines Pfaus ändert ihre Farbe, wenn du den Kopf bewegst, obwohl du dieselbe Stelle betrachtest. Ein Farbstoff würde das nicht tun. Newton schloss daraus, dass die Farbe vom Aufbau der Feder stammt, von Teilen, die so dünn sind, dass sie sich wie die Haut einer Seifenblase verhalten.",
+   "takeaway": "Kippe eine Taubenfeder, einen schillernden Käfer oder eine alte CD im Licht und beobachte, wie sich die Farben verändern.",
+   "sourceQuote": "Die schön gefärbten Federn mancher Vögel und insbesondere die des Pfauenschwanzes erscheinen an ein und derselben Stelle der Feder in mehreren Farben, je nach Stellung des Auges, auf eben dieselbe Weise, wie dies bei dünnen Plättchen in der 7. und 19. Beobachtung festgestellt wurde; und daher entstehen ihre Farben aus der Dünne der durchsichtigen Teile der Federn, das heißt aus der Feinheit der sehr zarten Härchen oder Capillamenta, die aus den Seiten der gröberen seitlichen Äste oder Fasern dieser Federn hervorwachsen.",
+   "sourceCitation": "Optik, Buch II, Teil III, Lehrsatz V, S. 252 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton hatte sich damals schon lange mit den Farben dünner Schichten beschäftigt. Seifenhäute, dünne Glimmerplättchen und die Luft zwischen zwei Linsen wechselten je nach Blickwinkel die Farbe. Als er dasselbe bei Pfauenfedern sah, ordnete er sie derselben Gruppe zu. Er weist auf die sehr feinen Härchen an den seitlichen Federästen hin.\n\nAnschließend erwähnt er Spinnweben und manche fein gesponnenen Seidenstoffe, die ebenfalls schillern können. Es war ein gewagter Schritt, die Farbe eines Lebewesens allein durch seine Form zu erklären.\n\nElektronenmikroskope zeigten später, wie nahe er der Wahrheit gekommen war. Die feinen Härchen enthalten geordnete Reihen winziger Stäbchen im Abstand von einigen hundert Millionstel Millimetern. Dieser Abstand bestimmt, welche Farbe zurückgeworfen wird. Man spricht in der Wissenschaft von Strukturfarben. Auch das braune Pigment in der Feder spielt eine Rolle, da es Streulicht absorbiert. Der Effekt beruht also nicht allein auf der geringen Dicke.",
+   "bridgePrompt": "Was ändert sich, wenn ich dieselbe Sache von einer anderen Seite betrachte?",
+   "question": "Was brachte Newton dazu, Pfauenfedern mit dünnen Schichten in Verbindung zu bringen?",
+   "options": [
+    "Die Federn verlieren beim Nasswerden ihre Farbe",
+    "Dieselbe Stelle zeigt andere Farben, wenn man den Blickwinkel ändert",
+    "Die Federn behalten von jedem Blickwinkel aus eine einzige Farbe"
+   ]
+  },
+  "opticks-newton-023": {
+   "headline": "Bessere Mikroskope könnten die Farbursachen sichtbar machen",
+   "insight": "Newton glaubte, dass die Farben der Dinge von Teilen herrühren, die zu klein sind, um sie zu sehen. Er hoffte, eines Tages würden bessere Mikroskope diese Teile sichtbar machen. Bis dahin schrieb er eine genaue Beschreibung auf, damit jemand mit einem feineren Instrument überprüfen konnte, ob er recht hatte.",
+   "takeaway": "Vergrößere mit deiner Handykamera ein Blütenblatt oder einen farbigen Faden so stark wie möglich.",
+   "sourceQuote": "In diesen Beschreibungen bin ich umso ausführlicher gewesen, als es nicht unmöglich ist, dass die Mikroskope dereinst so verbessert werden, dass sich mit ihnen jene Teilchen der Körper entdecken lassen, von denen deren Farben abhängen, sofern sie nicht bereits in gewissem Maße diesen Grad der Vollkommenheit erreicht haben.",
+   "sourceCitation": "Optik, Buch II, Teil III, Lehrsatz VII, S. 261 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "In diesem Teil des Buches versucht Newton abzuschätzen, wie groß solche Teilchen sein müssen. Er nimmt seine Messungen an dünnen Schichten zur Hand und fragt, welche Dicke etwa dieselbe Farbe ergibt wie Gold oder ein grünes Blatt. Damit konnte er konkrete Größen angeben, und ein Mikroskop hätte ihn widerlegen können.\n\nEr sagt sogar, wie stark die Vergrößerung sein müsste. Bei einer fünf- oder sechshundertfachen Vergrößerung, hoffte er, könnten die größten Teilchen sichtbar werden. Bei einer drei- oder viertausendfachen vielleicht alle außer jenen, die Dinge schwarz erscheinen lassen. Diese, dachte er, seien noch kleiner.\n\nDie Dinge entwickelten sich anders. Bei den meisten Farbstoffen und Malfarben hängt die Farbe davon ab, wie Elektronen in den Molekülen Licht aufnehmen, und dies hat wenig mit der Dicke eines Teilchens zu tun. Mit einem gewöhnlichen Lichtmikroskop kann man überhaupt keine Moleküle sehen. Bei Schmetterlingsflügeln und Pfauenfedern erfüllte sich seine Hoffnung mit den Elektronenmikroskopen des 20. Jahrhunderts.",
+   "bridgePrompt": "Was würde ich gerne verstehen, das bisher niemand sehen kann?",
+   "question": "Was erhoffte sich Newton von besseren Mikroskopen?",
+   "options": [
+    "Den Beweis, dass Farben nur im Auge des Betrachters existieren",
+    "Die Ablösung des Prismas als bestes Instrument zur Untersuchung des Lichts",
+    "Den Blick auf die winzigen Teile, die Dingen ihre Farbe verleihen"
+   ]
+  },
+  "opticks-newton-024": {
+   "headline": "Neben Wasser reflektiert Glas das Licht anders",
+   "insight": "Wie stark eine Glasfläche glänzt, hängt davon ab, was sie berührt. Newton bemerkte, dass Licht im Innern von Glas an der Grenze zur Luft stark und an der Grenze zum Wasser deutlich weniger zurückgeworfen wird. Das Glas ist in beiden Fällen dasselbe, kann also nicht allein die Ursache sein.",
+   "takeaway": "Tauche eine durchsichtige Glasmurmel zur Hälfte in Wasser und achte darauf, wie die nasse Hälfte weniger glänzt.",
+   "sourceQuote": "Erstens, dass beim Übergang des Lichts aus Glas in Luft eine ebenso starke, vielmehr noch etwas stärkere Reflexion stattfindet als bei seinem Übergang aus Luft in Glas, und eine um viele Grade stärkere als beim Übergang aus Glas in Wasser.",
+   "sourceCitation": "Optik, Buch II, Teil III, Lehrsatz VIII, S. 262 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton wendet sich gegen eine verbreitete Vorstellung. Man glaubte, Licht werde reflektiert, wenn es auf die festen Teile des Glases stoße, so wie ein Ball auf eine Wand stößt. Wäre das so, müsste Licht beim Austritt aus Glas in Luft kaum zurückgeworfen werden, weil es in der Luft wenig zum Anstoßen gibt. Doch die Reflexion ist dort stark.\n\nEr führt weitere Gründe derselben Art an. Daraus schließt er, dass Licht durch eine Kraft zurückgeworfen wird, die gleichmäßig über die Oberfläche verteilt ist und aus sehr geringer Entfernung wirkt, nicht durch den Aufprall auf Teilchen. An dieser Stelle stellt er sich Kräfte zwischen Licht und Materie vor.\n\nHeute erklären wir dies damit, wie unterschiedlich zwei Stoffe Licht verlangsamen. Glas und Luft unterscheiden sich stark, daher wird viel reflektiert. Glas und Wasser liegen näher beieinander, daher wenig. Spezielle Beschichtungen für Brillen und Kameraobjektive nutzen verwandte physikalische Effekte, um Blendung zu vermindern. Newtons Erkenntnis, dass es auf beide Seiten ankommt, hat weiterhin Bestand, seine angenommene Kraft jedoch nicht.",
+   "bridgePrompt": "Wie sehr beeinflusst mein Umfeld, wie ich auf andere wirke?",
+   "question": "Was stellt Newton über die Reflexion im Innern von Glas fest?",
+   "options": [
+    "Sie ist an der Grenze zur Luft viel stärker als zum Wasser",
+    "Sie ist an der Grenze zu Luft schwächer als an der Grenze zu Wasser",
+    "Sie ist gleich stark, ob Glas nun an Luft oder an Wasser grenzt"
+   ]
+  },
+  "opticks-newton-025": {
+   "headline": "Newton vermutete wiederkehrende Zustände des Lichts",
+   "insight": "Newton sah, dass dünne Schichten Licht bei bestimmten Dicken durchlassen und bei anderen zurückwerfen, in regelmäßigen Abständen. Zur Erklärung nahm er an, jeder Strahl durchlaufe einen Zustand, der wie ein Pulsschlag immer wiederkehrt. Trifft er im richtigen Augenblick auf eine Oberfläche, geht er hindurch. Dazwischen wird er zurückgeworfen.",
+   "takeaway": "Gib einem Kind auf einer Schaukel Schwung und achte darauf, wie der richtige Augenblick in gleichmäßigen Abständen wiederkehrt.",
+   "sourceQuote": "Jeder Lichtstrahl wird bei seinem Durchgang durch eine beliebige brechende Oberfläche in eine gewisse vorübergehende Beschaffenheit oder einen gewissen vorübergehenden Zustand versetzt, der im weiteren Verlauf des Strahls in gleichen Abständen wiederkehrt und bei jeder Wiederkehr den leichten Durchgang des Strahls durch die nächste brechende Oberfläche begünstigt, zwischen den Wiederkehren aber seine leichte Reflexion an ihr.",
+   "sourceCitation": "Optik, Buch II, Teil III, Lehrsatz XII, S. 278 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Newton nennt diese Zustände „Anwandlungen leichter Durchlässigkeit“ und „Anwandlungen leichter Reflexion“. Das englische Wort für Anwandlung konnte damals einen Anfall bezeichnen, der kommt und geht, wie bei Fieber. Die Idee ging aus sorgfältigen Messungen hervor. Die hellen und dunklen Bereiche seiner Ringe folgten bei Schichtdicken aufeinander, die in der Reihenfolge 1, 3, 5 und 2, 4, 6 zunahmen.\n\nNewton sagt, er wisse nicht, was diese Anwandlungen hervorrufe. Er bietet eine mögliche Vorstellung an, nach der der Strahl im Glas Schwingungen erregt, die ihm vorauseilen. Danach stellt er es seinen Lesern frei, diese Vorstellung anzunehmen oder nicht. Die regelmäßigen Abstände selbst betrachtet er als durch den Versuch erwiesen.\n\nDie Anwandlungen sind nicht mehr Bestandteil der Physik. Wellen erklären dasselbe Muster: Das von der Vorder- und Rückseite einer Schicht zurückgeworfene Licht verstärkt sich oder löscht sich aus. Die Längen aber, die er gemessen hatte, waren zuverlässig. Sie stimmen so gut mit den Wellenlängen des Lichts überein, dass Thomas Young sie ein Jahrhundert später nutzen konnte.",
+   "bridgePrompt": "Wann ist der passende Zeitpunkt wichtiger als die Anstrengung?",
+   "question": "Was geschieht Newtons Vermutung nach mit einem Strahl im Glas?",
+   "options": [
+    "Ein Zustand kehrt in gleichen Abständen wieder und lässt ihn passieren",
+    "Eine Schwäche nimmt mit jedem Schritt zu, den er zurücklegen muss",
+    "Ein zu Beginn festgelegter Zustand hält den ganzen Weg über an"
+   ]
+  },
+  "opticks-newton-026": {
+   "headline": "Auch polierte Oberflächen streuen etwas Licht",
+   "insight": "Selbst der bestpolierte Spiegel wirft ein wenig Licht in jede Richtung. Deshalb siehst du den Spiegel selbst und nicht nur das, was er reflektiert. In einem dunklen Raum mit einem einzigen Bündel Sonnenlicht konnte Newton den hellen Fleck auf dem Glas von jeder Position aus erkennen.",
+   "takeaway": "Richte in einem dunklen Raum eine Taschenlampe auf einen Spiegel und betrachte den Lichtfleck auf dem Glas von der Seite.",
+   "sourceQuote": "Es gibt kein Glas und keinen Spiegel, wie gut auch immer poliert, der nicht außer dem Lichte, das er regelmäßig bricht oder reflektiert, auch ein schwaches Licht unregelmäßig nach allen Seiten streut, wodurch die polierte Oberfläche, wenn sie in einem dunklen Raum von einem Sonnenlichtbündel erhellt wird, bei jeder Stellung des Auges leicht gesehen werden kann.",
+   "sourceCitation": "Optik, Buch II, Teil IV, Beobachtungen an dicken Platten, S. 289 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Die Bemerkung eröffnet eine neue Reihe von Versuchen mit dicken Glasplatten. Newton ließ Sonnenlicht durch ein kleines Loch auf einen gekrümmten Glasspiegel fallen, dessen Rückseite verspiegelt war. Auf einem weißen Karton, den er davor hielt, sah er schwach gefärbte Ringe. Zunächst kamen sie ihm „sehr seltsam und überraschend“ vor.\n\nEr führte sie auf das schwache Streulicht zurück. Ein Teil davon wird an der Vorderseite des Glases gestreut, gelangt zur Rückseite und kehrt zurück. Die unterschiedlichen Wege des Lichts erzeugen ähnlich wie bei einer dünnen Schicht Farben. Eine Unzulänglichkeit, die die meisten Menschen übergangen hätten, führte ihn auf einen neuen Effekt.\n\nKeine wirkliche Oberfläche ist vollkommen glatt. Staub oder winzige Kratzer erhöhen die Streuung. Beim Bau von Teleskopen und Kameras gibt man sich große Mühe, Streulicht gering zu halten, denn es legt einen grauen Schleier über die dunklen Teile eines Bildes. Newtons Aussage, es gebe „kein Glas“, bezieht sich auf das Glas, das er geprüft hatte. Nichts, was seitdem hergestellt wurde, hat sie widerlegt.",
+   "bridgePrompt": "Was kann ich aus etwas lernen, das anders verlief als geplant?",
+   "question": "Was sagt Newton über Glas, selbst wenn es noch so gut poliert ist?",
+   "options": [
+    "Es sendet Licht nur dorthin, wohin es die Reflexionsgesetze lenken",
+    "Es gibt kein Streulicht mehr ab, sobald es verspiegelt worden ist",
+    "Es streut ein wenig schwaches Licht in alle Richtungen"
+   ]
+  },
+  "opticks-newton-027": {
+   "headline": "Schatten können farbige Ränder haben",
+   "insight": "Der Rand eines Schattens ist nicht so einfach, wie er aussieht. In einem schmalen Sonnenlichtbündel fand Newton drei feine Farbbänder längs der Schatten aller Stoffe, die er erprobte, von Metall bis Eis. An einer Kante geschieht etwas mit dem Licht, das sich nicht allein mit geraden Linien erklären lässt.",
+   "takeaway": "Halte nachts zwei Finger dicht beieinander vor eine entfernte Lampe und halte nach feinen Streifen Ausschau.",
+   "sourceQuote": "Die Schatten aller Körper (Metalle, Steine, Glas, Holz, Horn, Eis usw.) waren in diesem Lichte von drei parallelen Säumen oder Bändern farbigen Lichts begrenzt, von denen der dem Schatten unmittelbar benachbarte am breitesten und leuchtendsten war, der am weitesten von ihm entfernte hingegen am schmalsten und so schwach, dass er nicht leicht gesehen werden konnte.",
+   "sourceCitation": "Optik, Buch III, Teil I, Beobachtung 2, S. 320 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Das dritte Buch der Optik behandelt diese Erscheinungen. Newton ließ Sonnenlicht durch ein winziges Loch in einen dunklen Raum einfallen und hielt kleine Dinge in das Lichtbündel: ein Haar, eine Nadel, ein Stück Stroh, eine Messerschneide. Der Schatten des Haares war viel breiter, als er hätte sein sollen, und Farbbänder verliefen an seiner Seite.\n\nDie hellen Bänder waren auf der dem Schatten zugewandten Seite blau und auf der abgewandten rot. Der Stoff machte dabei keinen Unterschied. Ein italienischer Priester, Francesco Grimaldi, hatte die Erscheinung schon vor Newton beschrieben, wie dieser selbst sagt. Newton glaubte, Körper wirkten aus geringer Entfernung auf Licht ein und lenkten es im Vorbeilaufen ab.\n\nEr konnte diese Arbeit nie abschließen. Er schreibt, er sei unterbrochen worden und habe nicht daran denken können, die Sache wieder aufzunehmen. Heute nennen wir das Phänomen Beugung, und es ist eines der deutlichsten Anzeichen dafür, dass sich Licht wie eine Welle verhält. Die Anzahl der sichtbaren Bänder hängt vom Versuchsaufbau ab, sodass drei keine feste Regel ist.",
+   "bridgePrompt": "Was habe ich immer für eine scharfe Grenze gehalten, obwohl es in Wirklichkeit verschwommen ist?",
+   "question": "Was sah Newton an den Rändern von Schatten?",
+   "options": [
+    "Ein breites, gleichmäßig gefärbtes Band bis tief in den Schatten hinein",
+    "Drei Farbbänder, das breiteste unmittelbar neben dem Schatten",
+    "Eine saubere, scharfe Linie, die bei jedem Stoff gleich aussah"
+   ]
+  },
+  "opticks-newton-028": {
+   "headline": "Zwei Kristalle nacheinander können vier Strahlenbündel erzeugen",
+   "insight": "Manche Kristalle teilen ein Lichtbündel in zwei auf. Schickst du diese beiden Bündel durch einen zweiten Kristall, der in einem Winkel zum ersten steht, teilt sich jedes erneut, sodass vier Bündel entstehen. Drehst du den zweiten Kristall in bestimmte andere Stellungen, findet keine weitere Teilung statt. Die beiden Bündel müssen also in irgendeiner Weise verschiedene Seiten bekommen haben.",
+   "takeaway": "Drehe eine polarisierende Sonnenbrille vor einem Handydisplay und beobachte, wie der Bildschirm dunkel und hell wird.",
+   "sourceQuote": "Wenn die Ebenen der senkrechten Brechung beider Kristalle weder parallel noch senkrecht zueinander sind, sondern einen spitzen Winkel einschließen, so wird jedes der beiden aus dem ersten Kristall austretenden Lichtbündel bei seinem Einfall auf den zweiten Kristall in zwei weitere geteilt.",
+   "sourceCitation": "Optik, Buch III, Teil I, Frage 26, S. 361 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Der Kristall ist Islandspat, eine durchsichtige Form von Kalzit. Eine gedruckte Zeile erscheint doppelt, wenn man sie durch ihn betrachtet. Dänische und niederländische Wissenschaftler hatten ihn schon vor Newton untersucht, und Christiaan Huygens hatte bereits versucht, zwei Kristalle hintereinander aufzustellen. Er gestand ein, das Ergebnis nicht erklären zu können.\n\nWenn die Kristalle gleich oder genau über Kreuz ausgerichtet sind, passieren die beiden Bündel sie, ohne sich weiter zu teilen. Dazwischen sind es vier. Newton schließt in dieser Frage, ein Strahl müsse ähnlich wie ein Lineal Seiten haben. Daher komme es darauf an, wie er ausgerichtet ist, wenn er auf den Kristall trifft.\n\n„Seiten“ waren eine gute Vermutung. Lichtwellen schwingen quer zu ihrer Ausbreitungsrichtung, und Licht, das nur in einer Ebene schwingt, heißt polarisiert. Der erste Kristall sortiert das Licht in zwei solche Ebenen, der zweite sortiert es erneut. Newton selbst dachte hier nicht an Wellen. Tatsächlich nutzte er diesen Versuch als Argument gegen sie.",
+   "bridgePrompt": "Wie kann eine kleine Drehung das ganze Ergebnis verändern?",
+   "question": "Was geschieht, wenn beide Kristalle schräg zueinander stehen?",
+   "options": [
+    "Jedes der beiden Bündel wird am zweiten Kristall aufgehalten",
+    "Jedes der beiden Bündel passiert den zweiten unverändert",
+    "Jedes der beiden Bündel teilt sich im zweiten in zwei weitere"
+   ]
+  },
+  "opticks-newton-029": {
+   "headline": "Hielt Newton Licht für Teilchen?",
+   "insight": "Newton vermutete, dass Licht aus winzigen Körpern besteht, die von leuchtenden Dingen ausgestoßen werden, und kleidete die Vermutung in eine Frage. Solche Körper würden auf geraden Linien fliegen, was erklärt, warum Schatten Ränder haben. Er konnte die Vermutung nicht beweisen und machte dies den Lesern deutlich, indem er sie als Frage formulierte.",
+   "takeaway": "Sage diese Woche einmal „Ich frage mich, ob …“ statt „Ich weiß“, wenn du nur eine Vermutung hast.",
+   "sourceQuote": "Sind die Lichtstrahlen nicht sehr kleine Körper, die von leuchtenden Stoffen ausgesandt werden?",
+   "sourceCitation": "Optik, Buch III, Teil I, Frage 29, S. 370 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Die letzten Seiten der Optik bestehen aus 31 Fragen. Newton wollte, dass andere die Arbeit fortführen, und verwendete für noch nicht erwiesene Ideen die Frageform. Im Anschluss an diese Frage zählt er die Gründe für die Annahme auf, dass Licht aus winzigen Körpern besteht. Sie würden auf ihrem Weg ihre Eigenschaften bewahren, und Glas könnte aus einer gewissen Entfernung auf sie einwirken.\n\nDie Gegenseite vertrat die Auffassung, dass Licht eine Bewegung sei, die sich in einer feinen Flüssigkeit ausbreitet, so wie Schall in Luft. Newton wandte ein, eine solche Bewegung müsste um Ecken herumgelangen. Tatsächlich tut Licht das ein wenig, wie er selbst beobachtet hatte, aber er erklärte dies auf andere Weise. Sein Ruhm trug dazu bei, dass die Teilchenvorstellung etwa ein Jahrhundert lang vorherrschte.\n\nUngefähr zwischen 1800 und 1820 wandten sich die meisten Wissenschaftler aufgrund neuer Versuche den Wellen zu. 1905 argumentierte Einstein, Licht trete auch in Energiepaketen auf, die heute Photonen heißen. Das bedeutet nicht, dass Newton doch recht hatte. Ein Photon ist keine kleine Kugel auf einer Bahn, und es gehört zu einer ganz anderen Theorie.",
+   "bridgePrompt": "Wie kann ich eine Vermutung äußern, ohne sie wie eine Tatsache klingen zu lassen?",
+   "question": "Was tut Newton, wenn er fragt, ob Strahlen kleine Körper sind?",
+   "options": [
+    "Er bietet eine mögliche, noch nicht bewiesene Erklärung an",
+    "Er berichtet von einem Versuch, bei dem man solche Körper sah",
+    "Er wiederholt eine alte Überzeugung, um zu zeigen, dass sie falsch ist"
+   ]
+  },
+  "opticks-newton-030": {
+   "headline": "Newton verglich Farben mit Tönen",
+   "insight": "Wir hören einen hohen oder tiefen Ton, weil die Luft auf unterschiedliche Weise schwingt. Newton fragte sich, ob Farben ähnlich funktionieren könnten. Vielleicht lösen verschiedene Strahlen größere oder kleinere Schwingungen aus, und wir empfinden diese als unterschiedliche Farben. Die Ähnlichkeit brachte ihn auf eine Idee, der es sich nachzugehen lohnte.",
+   "takeaway": "Summe die tiefsten und höchsten Töne, die du schaffst, halte dabei eine Hand auf die Brust und spüre den Unterschied.",
+   "sourceQuote": "Verursachen nicht verschiedene Arten von Strahlen Schwingungen verschiedener Größe, die ihrer Größe gemäß die Empfindungen verschiedener Farben erregen, beinahe auf dieselbe Weise, wie die Schwingungen der Luft ihrer verschiedenen Größe gemäß die Empfindungen verschiedener Töne erregen?",
+   "sourceCitation": "Optik, Buch III, Teil I, Frage 13, S. 345 (4. Auflage, 1730; Project Gutenberg #33504)",
+   "deepDive": "Dies ist eine der Fragen am Ende des Buches, in denen Newton Ideen aufführt, die andere prüfen können. In den folgenden Zeilen vermutet er, dass Violett die kürzesten und Rot die größten Schwingungen hervorruft. Er stellt sich vor, dass sich die Schwingungen entlang der Nerven vom Auge ins Gehirn fortpflanzen, ähnlich wie Schall durch die Luft.\n\nEs ist ein überraschender Gedanke für jemanden, der glaubte, Licht bestehe aus kleinen Körpern. In seiner Vorstellung sind es nicht die Strahlen selbst, die Wellen bilden. Sie verursachen Schwingungen, wenn sie auf den hinteren Teil des Auges treffen, wie ein Stein, der ins Wasser fällt.\n\nEin Teil der Vermutung war ein Glückstreffer. Violettes Licht hat tatsächlich die kürzeste sichtbare Wellenlänge und rotes die längste. Der Rest trifft nicht zu. Licht braucht keine Luft, Nerven leiten elektrische Signale weiter, und das Auge unterscheidet Farben mit drei Arten von Zellen. Wir hören zwei Töne zusammen als Akkord, aber zwei gemischte Lichtarten sehen wir als eine Farbe.",
+   "bridgePrompt": "Was haben meine verschiedenen Sinne gemeinsam?",
+   "question": "Was vermutet Newton über Farben, indem er sie mit Tönen vergleicht?",
+   "options": [
+    "Jede Farbe entsteht, wenn die Luft um einen Gegenstand zu schwingen beginnt",
+    "Schwingungen unterschiedlicher Größe könnten verschiedene Farben hervorrufen",
+    "Menschen mit ausreichend feinen Sinnen könnten jede Farbe auch hören"
+   ]
+  }
+ }
+}

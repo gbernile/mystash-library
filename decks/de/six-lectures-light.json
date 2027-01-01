@@ -1,0 +1,384 @@
+{
+ "language": "de",
+ "book": "six-lectures-light",
+ "title": "Das Licht",
+ "author": "John Tyndall",
+ "reviewed": false,
+ "cards": {
+  "six-lectures-light-001": {
+   "headline": "Ein Spiegel kann den Drehwinkel verdoppeln",
+   "insight": "Drehst du einen ebenen Spiegel, dreht sich der reflektierte Strahl um den doppelten Winkel. Das gilt, wenn der einfallende Strahl seine Richtung beibehält und der Spiegel sich in der Ebene des einfallenden und des reflektierten Strahls dreht.",
+   "takeaway": "Achte darauf, wie schnell sich das Spiegelbild eines unbewegten Gegenstands verschiebt, wenn du einen kleinen Spiegel bei normalem Raumlicht neigst.",
+   "sourceQuote": "Bewegt man den Zeiger des Spiegels auf 1, so schneidet der reflektierte Strahl den Bogen bei 2; bewegt man den Zeiger auf 2, so wird der Bogen bei 4 geschnitten; bei der Bewegung des Zeigers auf 3 wird der Bogen bei 6 geschnitten; bei der Bewegung auf 4 wird der Bogen bei 8 geschnitten; endlich wird bei der Bewegung des Zeigers auf 5 der Bogen bei 10 geschnitten (wie in der Abbildung). In jedem Falle bewegt sich der reflektierte Strahl um den doppelten Winkel, den der Spiegel durchlaufen hat.",
+   "sourceCitation": "Das Licht, Vorlesung I, Abschnitt 3 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Stell dir eine Linie vor, die senkrecht zur Fläche eines ebenen Spiegels steht. Licht trifft in einem bestimmten Winkel zu dieser Linie auf den Spiegel und wird auf der anderen Seite der Linie im gleichen Winkel zurückgeworfen. Drehst du den Spiegel, dreht sich die Linie mit. Bleibt die Richtung des einfallenden Strahls gleich und gilt weiterhin das Reflexionsgesetz, muss sich der reflektierte Strahl um den doppelten Winkel des Spiegels drehen.\n\nTyndall zeigt diesen Effekt, indem er die aufeinanderfolgenden Positionen des reflektierten Strahls auf einer nummerierten Skala angibt. Sein Versuchsaufbau macht den Zusammenhang leicht sichtbar. Er lässt auch erkennen, warum ein Spiegel nützlich sein kann, um sehr kleine Bewegungen zu erkennen, die man direkt kaum bemerken würde.\n\nDie Regel gilt für den ebenen Spiegel und die hier beschriebene geometrische Anordnung. Wo genau ein reflektierter Lichtfleck landet, hängt von der Entfernung und Ausrichtung der Fläche ab, auf die er fällt. Man muss also einen Winkel, der dieser Regel folgt, von einer Strecke unterscheiden, die auch von der Anordnung abhängt.",
+   "bridgePrompt": "Warum verändert schon eine winzige Bewegung des Spiegels das Spiegelbild so stark?",
+   "question": "Was passiert in Tyndalls Versuchsaufbau mit dem reflektierten Strahl, wenn sich der Spiegel dreht?",
+   "options": [
+    "Er dreht sich um den doppelten Winkel des Spiegels",
+    "Er dreht sich um genau den gleichen Winkel wie der Spiegel",
+    "Er dreht sich um den halben Winkel des Spiegels"
+   ]
+  },
+  "six-lectures-light-002": {
+   "headline": "Wenn eine durchsichtige Grenzfläche zum Spiegel wird",
+   "insight": "Licht, das von einem stärker lichtbrechenden Stoff in einen schwächer lichtbrechenden übergeht, kann in den ersten Stoff zurückgeworfen werden, statt hindurchzugehen, wenn es in einem hinreichend flachen Winkel auf die Grenzfläche trifft.",
+   "takeaway": "Suche bei normalem Raumlicht nach spiegelartigen Reflexionen in einem Glas Wasser, indem du es aus verschiedenen Blickwinkeln betrachtest.",
+   "sourceQuote": "Totalreflexion findet niemals statt, außer beim versuchten Übergang eines Strahls aus einem stärker brechenden in ein schwächer brechendes Medium; in diesem Falle aber tritt sie bei hinreichend schrägem Einfall stets ein. Die Luftspiegelung in der Wüste und andere trugbildhafte Erscheinungen in der Atmosphäre sind zum Teil darauf zurückzuführen. Wenn zum Beispiel die Sonne eine Sandfläche erwärmt, wird die mit dem Sand in Berührung stehende Luftschicht leichter und weniger stark brechend als die darüberliegende Luft; daher werden die Strahlen eines fernen Gegenstands, die sehr schräg auf die Oberfläche der erwärmten Schicht treffen, bisweilen vollständig nach oben zurückgeworfen und erzeugen so Bilder, die denen gleichen, welche das Wasser hervorbringt.",
+   "sourceCitation": "Das Licht, Vorlesung I, Abschnitt 4 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Wir denken bei durchsichtigen Stoffen meist daran, dass sie Licht hindurchlassen. Doch Licht ändert seine Richtung, wenn es von manchen Stoffen in andere übergeht. Auf dem Weg von einem stärker brechenden zu einem schwächer brechenden Stoff kann es die Grenzfläche nur bis zu einem bestimmten Einfallswinkel durchqueren. Bei größeren Einfallswinkeln wird das Licht vollständig zurückgeworfen.\n\nTyndall erklärt mit diesem Effekt einige merkwürdige Erscheinungen in der Atmosphäre, darunter Luftspiegelungen. Er beschreibt, wie Licht auf wärmere Luft in Bodennähe trifft, die es anders bricht als die kühlere Luft darüber. Eine tatsächliche Luftspiegelung kann auch dadurch entstehen, dass sich der Lichtstrahl mit der sich ändernden Lufttemperatur allmählich krümmt.\n\nDas Prinzip ist praktisch bedeutsam, weil es erklärt, wie eine Grenzfläche je nach Richtung der Strahlen unterschiedlich wirken kann. Eine Fläche, die Licht normalerweise durchlässt, kann unter anderen Bedingungen wie ein Spiegel wirken. Entscheidend sind der Unterschied in der Brechkraft und der Winkel, in dem das Licht auf die Grenzfläche trifft.",
+   "bridgePrompt": "Warum kann eine Grenzfläche zwischen durchsichtigen Stoffen Licht wie ein Spiegel zurückwerfen?",
+   "question": "Wann kann nach Tyndall eine Totalreflexion auftreten?",
+   "options": [
+    "Beim Übergang von schwächer zu stärker brechendem Material bei genügend großem Einfallswinkel",
+    "Zwischen Medien gleicher Brechkraft, wenn der Einfallswinkel groß genug ist",
+    "Beim Übergang von stärker zu schwächer brechendem Material bei genügend großem Einfallswinkel"
+   ]
+  },
+  "six-lectures-light-003": {
+   "headline": "Jupiters Mond zeigte die Laufzeit des Lichts",
+   "insight": "Rømer fiel auf, dass die Verfinsterungen eines Jupitermondes immer später zu sehen waren, je weiter sich die Erde entfernte. Er erklärte die Verzögerung mit der Zeit, die das Licht für die längere Strecke brauchte.",
+   "takeaway": "Warte kurz, bevor du bei einer langsamen Verbindung dieselbe Nachricht erneut sendest, und denk daran, dass ein verspätetes Signal nicht bedeutet, dass ein Ereignis ausgeblieben ist.",
+   "sourceQuote": "Ungefähr sechs Monate später, als sich die Erde auf der gegenüberliegenden Seite ihrer Umlaufbahn befand und der kleine Mond zum hundertsten Male hätte erscheinen müssen, erwies er sich als unpünktlich, denn er blieb volle 15 Minuten hinter der berechneten Zeit zurück. Zudem war sein Erscheinen allmählich immer später erfolgt, als sich die Erde dem von Jupiter am weitesten entfernten Teile ihrer Bahn näherte. Rømer schloss folgendermaßen: ‚Hätte ich auf der anderen Seite der Erdbahn bleiben können, so wäre der Mond vielleicht immer zum richtigen Zeitpunkt erschienen; ein dort befindlicher Beobachter hätte den Mond wahrscheinlich schon vor 15 Minuten gesehen, und die Verzögerung in meinem Falle ist darauf zurückzuführen, dass das Licht 15 Minuten braucht, um vom Orte meiner ersten Beobachtung bis zu meiner gegenwärtigen Position zu gelangen.‘",
+   "sourceCitation": "Das Licht, Vorlesung I, Abschnitt 5 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Wer erwartet, ein regelmäßig wiederkehrendes Ereignis zu einer bestimmten Zeit zu sehen, ist darauf angewiesen, dass das Signal bei ihm ankommt. Tyndall schildert, wie ein Jupitermond wiederholt später als erwartet zu sehen war, als sich die Erde immer weiter von Jupiter entfernte. Rømer schloss daraus, dass sich das Ereignis selbst überhaupt nicht geändert haben musste.\n\nEr nahm stattdessen an, dass das Licht auf seinem Weg zum Beobachter eine längere Strecke zurücklegen musste. Tyndall führt diese Geschichte in seiner ersten Vorlesung als Beleg dafür an, dass Licht den Raum nicht augenblicklich durchquert. Die Zahlen in diesem historischen Bericht entsprechen nicht den heutigen genauen Werten. Entscheidend für die Überlegung ist der Zusammenhang zwischen der Entfernung und der Zeit, die eine Information braucht, um anzukommen.\n\nBei dieser Art von Erklärung muss man zwei Zeitpunkte auseinanderhalten: den, zu dem sich ein Ereignis tatsächlich abspielt, und den, zu dem sein Signal für einen Beobachter verfügbar wird. Bei sehr kurzen Entfernungen spielt der Unterschied vielleicht keine Rolle. In den Größenordnungen des Sonnensystems kann er Aufschluss über die Ausbreitungsgeschwindigkeit des Lichts geben.",
+   "bridgePrompt": "Wie kann die Laufzeit eines Signals ein Ereignis verspätet erscheinen lassen?",
+   "question": "Wie erklärte Rømer, dass der Jupitermond immer später zu sehen war?",
+   "options": [
+    "Das Licht musste einen längeren Weg zurücklegen, als sich die Erde entfernte",
+    "Die Uhren liefen anders, als sich die Erde weiter entfernte",
+    "Der Mond kreiste langsamer, als sich die Erde entfernte"
+   ]
+  },
+  "six-lectures-light-004": {
+   "headline": "Keiner sieht genau denselben Regenbogen",
+   "insight": "Welchen Regenbogen du siehst, hängt von der Position deiner Augen ab. Ein Mensch neben dir sieht Licht aus anderen Wassertropfen, auch wenn beide Regenbögen beinahe gleich aussehen.",
+   "takeaway": "Betrachte einen Regenbogen zusammen mit jemand anderem und achte darauf, wie ihr beide den Ort beschreibt, an dem er erscheint.",
+   "sourceQuote": "Aus dem Gesagten geht hervor, dass zwei Beobachter, die nebeneinander oder übereinander stehen, ja sogar die beiden Augen desselben Beobachters nicht genau denselben Bogen sehen. Die Lage der Grundfläche des Kegels ändert sich mit der seiner Spitze. Und hier fällt es uns nicht schwer, eine oft gestellte Frage zu beantworten, nämlich die, ob man jemals einen Regenbogen im Wasser gespiegelt sieht.",
+   "sourceCitation": "Das Licht, Vorlesung I, Abschnitt 6 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Ein Regenbogen erscheint in einer Richtung, die vom Weg des Lichts von der Sonne zu einem Wassertropfen und dann zu einem Beobachter abhängt. Man kann sich den sichtbaren Bogen als Teil eines Kegels vorstellen, dessen Spitze sich am Auge des Beobachters befindet.\n\nTyndall erklärt, dass sich mit der Position des Auges auch der Kegel ändert. Selbst die beiden Augen desselben Beobachters sehen geringfügig unterschiedliche Regenbögen. Der Effekt ergibt sich aus der Beziehung zwischen dem Beobachter, dem Licht und den Wassertropfen. Es ist kein fester Gegenstand, der in einem festgelegten Abstand zu allen Betrachtern hängt.\n\nDas erklärt, warum ein Regenbogen jemandem zu folgen scheint, der über ein Feld geht. Bei wechselnder Position des Auges senden andere Tropfen passende Lichtstrahlen dorthin. Die Tropfen selbst müssen sich nicht auf dieselbe Weise bewegen wie der Beobachter. Dass der leuchtende Bogen für alle an derselben Stelle des Himmels zu liegen scheint, bedeutet nicht, dass alle genau dieselben Strahlen empfangen.",
+   "bridgePrompt": "Warum scheint sich ein Regenbogen zu bewegen, wenn du deinen Standort wechselst?",
+   "question": "Was bestimmt die Spitze des gedachten Regenbogenkegels, den Tyndall beschreibt?",
+   "options": [
+    "Die Position der nächstgelegenen Wolke darüber",
+    "Die Position eines bestimmten Regentropfens",
+    "Die Position des Auges des Beobachters"
+   ]
+  },
+  "six-lectures-light-005": {
+   "headline": "Zwei Prismen brechen Licht ohne Farbzerlegung",
+   "insight": "Die Brechung des Lichts und seine Zerlegung in Farben sind unterschiedliche Effekte. Dollond kombinierte verschiedene Glassorten, um die Farbzerlegung aufzuheben, während das Licht noch etwas gebrochen wurde.",
+   "takeaway": "Suche bei normalem Raumlicht nach farbigen Säumen an den Rändern gewöhnlicher Gegenstände, wenn du sie durch eine Lupe betrachtest.",
+   "sourceQuote": "Dollond bewies später, dass durch die Verbindung zweier verschiedener Glassorten die Farben ausgelöscht werden können, wobei ein Rest von Brechung verbleibt; diesen Rest benutzte er bei der Herstellung achromatischer Linsen – Linsen, die keine Farbe ergeben –, was Newton für unmöglich hielt. Durch Gegenüberstellung eines Wasserprismas – Wasser in einem keilförmigen Gefäß mit Glaswänden (B, Abb. 8) – und eines Glaskeils (rechts von B) lässt sich Ihnen dieser Punkt veranschaulichen. Zunächst ist auf dem Schirm die Lage des ungebrochenen Strahls (punktiert) eingezeichnet; dann erzeugen wir das schmale Wasserspektrum (W); endlich führen wir ein Flintglasprisma ein und brechen den Strahl zurück, bis die Farbe verschwindet (bei A).",
+   "sourceCitation": "Das Licht, Vorlesung I, Abschnitt 7 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Ein Prisma bricht Licht beim Ein- und Austritt. Verschiedene Farben werden unterschiedlich stark gebrochen, was zu farbigen Säumen führen kann, wenn Linsen ein scharfes Bild erzeugen sollen. Newton glaubte, dass man diesen Fehler nicht beheben und gleichzeitig die Brechung weiterhin nutzen könne.\n\nTyndall schildert, wie Dollond Stoffe nutzte, die das Licht unterschiedlich stark in Farben zerlegen. Indem er zwei verschiedene Glassorten entgegengesetzt anordnete, konnte er einen Großteil der Aufspaltung in Farben aufheben und trotzdem einen Teil der gesamten Richtungsänderung erhalten. Er nutzte diese Idee für Linsen, die unerwünschte Farbsäume verringern sollten.\n\nDas ist ein Beispiel dafür, wie sich zwei Effekte unterscheiden lassen, die untrennbar zu sein scheinen, wenn wir sie nur an einer einzigen Art von Stoff beobachten. Durch die Kombination von Stoffen mit unterschiedlichen optischen Eigenschaften lassen sich die beiden Effekte gegeneinander ausgleichen. Echte Linsen können immer noch Fehler aufweisen. Das Ergebnis garantiert keine vollkommene Farbkorrektur unter allen Bedingungen, doch es trug dazu bei, klarere Bilder zu ermöglichen.",
+   "bridgePrompt": "Wie kann eine Linse Licht brechen, ohne einen farbigen Saum zu hinterlassen?",
+   "question": "Was zeigte Dollond durch die Kombination verschiedener Glassorten?",
+   "options": [
+    "Die Farbzerlegung nahm immer zu, wenn Licht zurückgebrochen wurde",
+    "Die Farbzerlegung ließ sich aufheben, während etwas Brechung verblieb",
+    "Die Farbzerlegung ließ sich nur ohne verbleibende Brechung aufheben"
+   ]
+  },
+  "six-lectures-light-006": {
+   "headline": "Licht und Farbpigmente mischen sich unterschiedlich",
+   "insight": "Blaue und gelbe Pigmente können beim Mischen Grün ergeben, doch blaues und gelbes Licht können zusammen Weiß ergeben. Farbige Lichtstrahlen zu mischen ist etwas anderes, als farbige Stoffe zu mischen.",
+   "takeaway": "Suche die winzigen farbigen Punkte in einem gedruckten Bild und vergleiche sein Aussehen mit einem Farbbild auf deinem Bildschirm.",
+   "sourceQuote": "Sie werden in vielen Büchern die Angabe finden, dass blaues Licht und gelbes Licht miteinander gemischt Grün ergeben. Doch Blau und Gelb haben sich soeben als Komplementärfarben erwiesen, die durch ihre Mischung Weiß erzeugen. Die Mischung blauer und gelber Pigmente erzeugt zweifellos Grün, doch die Mischung von Pigmenten ist etwas völlig anderes als die Mischung von Lichtstrahlen.",
+   "sourceCitation": "Das Licht, Vorlesung I, Abschnitt 8 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall weist auf einen Fehler in einigen Büchern seiner Zeit hin. Blaues und gelbes Licht können zusammen weiß erscheinen, wenn ihre Farbtöne und Mengen passend aufeinander abgestimmt sind. Blaue und gelbe Pigmente dagegen ergeben häufig eine grüne Mischung. Das sind nicht dieselben Vorgänge.\n\nTreffen Lichtstrahlen gleichzeitig auf ein Auge, addiert sich das Licht. Ein Pigment spielt eine andere Rolle: Es absorbiert einen Teil des Lichts, das auf es fällt, sodass nur der Rest zurückgeworfen oder gestreut werden kann. Werden Pigmente gemischt, kann jedes einen Teil des Lichts absorbieren, das das andere sonst zurückwerfen würde.\n\nWelche Farben genau entstehen, hängt von den Eigenschaften des Lichts und der Pigmente ab. Nicht jedes blaue und gelbe Licht ergibt Weiß und nicht alle blauen und gelben Pigmente ergeben dasselbe Grün. Die Unterscheidung zwischen dem Addieren von Licht und dem Herausfiltern von Lichtanteilen ist nützlich, wenn man Farben von Bildschirmen, Lampen, Anstrichen und Druckerzeugnissen vergleicht. Sie können ähnlich aussehen, ohne auf dieselbe Weise entstanden zu sein.",
+   "bridgePrompt": "Warum ergeben sich beim Mischen von Malfarben andere Ergebnisse als beim Mischen von farbigem Licht?",
+   "question": "Welche Unterscheidung erklärt Tyndalls Beispiele für die Farbmischung?",
+   "options": [
+    "Farbiges Licht nimmt Licht weg, Pigmente fügen Licht hinzu",
+    "Farbiges Licht addiert sich, Pigmente nehmen Lichtanteile weg",
+    "Farbpigmente wirken genauso wie addierte Lichtstrahlen"
+   ]
+  },
+  "six-lectures-light-007": {
+   "headline": "Benachbarte Tonhöhen erzeugen einen pulsierenden Klang",
+   "insight": "Zwei leicht unterschiedliche Tonhöhen können einen regelmäßigen Puls erzeugen. Ihre Schwingungen verstärken und schwächen abwechselnd den gemeinsamen Klang, wenn die eine der anderen allmählich vorauseilt.",
+   "takeaway": "Achte bei angenehmer Lautstärke auf ein regelmäßiges Auf und Ab des Klangs in einer Aufnahme, in der Instrumente gestimmt werden.",
+   "sourceQuote": "Bei der 101. Schwingung der schneller schwingenden Stimmgabel werden sie wieder übereinstimmen, da diese Gabel an diesem Punkte der anderen um eine ganze Schwingung oder eine ganze Wellenlänge voraus ist. Doch ein wenig Überlegung wird zeigen, dass bei der 50. Schwingung die beiden Gabeln [einander entgegenwirken: Die eine bewirkt eine] Verdichtung, wo die andere eine Verdünnung hervorzubringen strebt; durch die vereinigte Wirkung der beiden Gabeln erlischt daher der Schall, und es tritt eine Pause der Stille ein. Dies geschieht, wenn eine Gabel der anderen um eine halbe Wellenlänge voraus ist.",
+   "sourceCitation": "Das Licht, Vorlesung II, Abschnitt 5 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall beginnt mit zwei Stimmgabeln von leicht unterschiedlicher Tonhöhe. Zunächst stimmen ihre Schwingungen überein und verstärken sich gegenseitig. Die schneller schwingende Gabel eilt immer weiter voraus. Ist die eine um eine halbe Schwingung voraus, wirkt ihre Bewegung der Bewegung der anderen entgegen, und der gemeinsame Klang wird schwächer.\n\nWährend die schnellere Gabel immer weiter vorauseilt, stimmen die Bewegungen schließlich wieder überein. Wer zuhört, nimmt eine wiederkehrende Veränderung der Lautstärke wahr, obwohl keine der beiden Gabeln aufhören muss zu schwingen. Tyndall verwendet in seinen Vorlesungen über Licht Schallwellen, weil sich der Begriff der Interferenz so anhand einer vertrauten Erscheinung einführen lässt.\n\nWenn zwei Quellen gleiche Amplituden haben und die betreffenden Wellen in entgegengesetzter Phase sind, können sich ihre Wirkungen an einem bestimmten Ort aufheben. Bei ungleichen Amplituden verschwindet der gemeinsame Klang möglicherweise nicht vollständig. Wie häufig die Lautstärke anschwillt, hängt vom Unterschied zwischen den beiden Tonhöhen ab. Musiker können an einer solchen Schwebung erkennen, dass zwei Töne, die gleich klingen sollen, noch nicht ganz übereinstimmen.",
+   "bridgePrompt": "Warum schwillt der Klang abwechselnd an und ab, wenn zwei fast gleiche Töne gleichzeitig erklingen?",
+   "question": "Wie entstehen Schwebungen bei zwei Tönen mit fast gleicher Höhe?",
+   "options": [
+    "Die Schwingungen setzen zu denselben festen Zeitpunkten kurz aus",
+    "Die Schwingungen gleichen sich allmählich auf dieselbe Tonhöhe an",
+    "Die Schwingungen verstärken und schwächen einander abwechselnd"
+   ]
+  },
+  "six-lectures-light-008": {
+   "headline": "Warum Seifenhäute in Farben schillern",
+   "insight": "Ein Teil des Lichts wird an der ersten Oberfläche einer Seifenhaut zurückgeworfen, ein anderer an der zweiten. Treffen die beiden reflektierten Wellen zusammen, können sie das Licht heller oder schwächer machen.",
+   "takeaway": "Beobachte bei gewöhnlichem Raumlicht, wie die Farben über die Oberfläche einer Seifenblase wandern, wenn diese sich verändert.",
+   "sourceQuote": "Doch ein großer Teil des Strahls tritt in die dünne Haut ein, erreicht deren zweite Oberfläche und wird abermals teilweise reflektiert. Die Wellen von der zweiten Oberfläche kehren also um und verfolgen in rascher Eile die Wellen von der ersten Oberfläche. Und wenn die Dicke der Haut die nötige Verzögerung bewirkt, so interferieren die beiden Wellensysteme miteinander und erzeugen je nach dem Falle verstärktes oder geschwächtes Licht.",
+   "sourceCitation": "Das Licht, Vorlesung II, Abschnitt 7 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Eine dünne Haut hat zwei Oberflächen. Licht, das auf die erste trifft, wird zum Teil reflektiert, ein anderer Teil durchquert die Haut. Ein Teil davon wird dann an der zweiten Oberfläche reflektiert und läuft durch die Haut zurück. Die beiden reflektierten Wellen legen unterschiedliche Strecken zurück, bevor sie wieder zusammentreffen.\n\nTyndall erklärt, dass sich die Wellen gegenseitig verstärken oder teilweise aufheben können, wenn die Dicke der Haut dafür sorgt, dass sie einen entsprechenden Wegunterschied haben. Welche Wirkung eintritt, hängt von der Dicke, dem Winkel und der Wellenlänge des Lichts ab. Die Veränderungen der dünnen Haut erklären daher zum Teil die wechselnden Farben einer Seifenblase.\n\nDabei müssen keine Farbstoffe vorhanden sein. Das Verhalten der Lichtwellen an der dünnen Haut sorgt dafür, dass bestimmte Farben im reflektierten Licht mehr oder weniger gut zu sehen sind. Der Effekt veranschaulicht auch, warum eine Veränderung, die zu gering ist, um als Unterschied in der Form oder Dicke eines Gegenstands sichtbar zu werden, sein Aussehen stark verändern kann.",
+   "bridgePrompt": "Warum zeigt eine durchsichtige Seifenhaut manchmal leuchtende Farben, die sich bewegen?",
+   "question": "Woher kommen die Wellen, die in Tyndalls Beispiel mit der dünnen Haut interferieren?",
+   "options": [
+    "Nur von zwei getrennten Lichtquellen außerhalb der dünnen Haut",
+    "Von der ersten und der zweiten Grenzfläche der dünnen Haut",
+    "Nur von dem farbigen Material innerhalb der dünnen Haut"
+   ]
+  },
+  "six-lectures-light-009": {
+   "headline": "Newton maß winzige Zwischenräume mithilfe von Ringen",
+   "insight": "Aus der bekannten Krümmung einer Glasfläche und der Lage farbiger Ringe berechnete Newton den außerordentlich kleinen Abstand zwischen einer ebenen und einer gekrümmten Fläche.",
+   "takeaway": "Lege ein Lineal als Größenvergleich neben einen winzigen Haushaltsgegenstand, wenn du ein Foto davon mit jemandem teilst.",
+   "sourceQuote": "Newtons Berechnung war genau derselben Art. Sein ebenes Glas bildete eine Tangente zu seinem gekrümmten. Aus dessen Brechungsindex und Brennweite bestimmte er den Durchmesser der Kugel, von der sein gekrümmtes Glas ein Segment bildete; er maß die Entfernungen seiner Ringe von der Berührungsstelle und berechnete die Tiefe zwischen der Tangentialebene und der gekrümmten Fläche, ganz so, wie der Ingenieur den Abstand zwischen seiner Tangentialebene und der Meeresoberfläche berechnen würde.",
+   "sourceCitation": "Das Licht, Vorlesung II, Abschnitt 8 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall erläutert eine Berechnung, die möglich wurde, indem man eine ebene Glasscheibe an ein gekrümmtes Glas legte. Der Raum zwischen den Oberflächen wird auf eine Weise größer, die sich aus der bekannten Krümmung berechnen lässt. Die Ringe, die in unterschiedlichen Entfernungen von der Berührungsstelle zu sehen sind, geben die Stellen an, an denen Newton die Tiefe des Zwischenraums berechnen konnte.\n\nTyndall vergleicht dies mit einem Ingenieur, der Abstände zwischen einer Tangentialebene und einer gekrümmten Fläche berechnet. Sein Vergleich soll die Überlegung anschaulicher machen. Eine Form mit bekannten Maßen kann das Bindeglied zwischen einer Strecke sein, die sich direkt messen lässt, und einer, die sonst nur schwer zu messen wäre.\n\nDie Methode ist wichtig, weil sich die Positionen in einem optischen Muster als Hinweise auf sehr kleine Abstände deuten lassen. Die Berechnung setzt voraus, dass die Geometrie stimmt und man weiß, wofür das Muster steht. Ein sichtbares Merkmal allein ist noch kein Maß für einen unsichtbaren Zwischenraum, solange der Zusammenhang zwischen ihnen nicht geklärt ist.",
+   "bridgePrompt": "Wie kann uns eine bekannte Form helfen, einen unsichtbar kleinen Zwischenraum zu messen?",
+   "question": "Mit welchen Informationen konnte Newton die engen Zwischenräume berechnen?",
+   "options": [
+    "Mit der Krümmung des Glases und der Lage der beobachteten Ringe",
+    "Mit der Farbe des Glases und der Helligkeit der Ringe",
+    "Mit dem Abstand zum Beobachter und der Breite der Ringe"
+   ]
+  },
+  "six-lectures-light-010": {
+   "headline": "Die Lichtgeschwindigkeit stellte zwei Theorien auf die Probe",
+   "insight": "Zwei ältere Theorien lieferten gegensätzliche Vorhersagen darüber, ob sich Licht in Wasser oder Luft schneller ausbreitet. Das Messergebnis stützte die Wellentheorie des Lichts gegenüber der historischen Emissionstheorie.",
+   "takeaway": "Schreib auf, welche unterschiedlichen Ergebnisse du bei zwei möglichen Ursachen für ein Problem im Haushalt erwartest, bevor du es untersuchst.",
+   "sourceQuote": "Es ist bereits gesagt worden, dass die Emissionstheorie dem Licht in Glas und Wasser eine größere Geschwindigkeit zuschrieb als in Luft oder im Weltraum, und dass sie in diesem Punkte in direktem Widerspruch zur Wellentheorie stand, nach welcher die Geschwindigkeit in Luft oder im Weltraum größer ist als in Glas oder Wasser. Durch ein von Arago vorgeschlagenes und mit vollendeter Geschicklichkeit von Foucault und Fizeau ausgeführtes Experiment wurde diese Frage einer entscheidenden Prüfung unterzogen und zugunsten der Wellentheorie entschieden.",
+   "sourceCitation": "Das Licht, Vorlesung II, Abschnitt 9 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Theorien lassen sich gut miteinander vergleichen, wenn sie zu gegensätzlichen Vorhersagen führen. Tyndall beschreibt zwei historische Theorien des Lichts, die sich in der Frage seiner Geschwindigkeit in Wasser oder Glas unterschieden. Eine sagte eine höhere Geschwindigkeit im stärker lichtbrechenden Stoff voraus, die andere eine niedrigere.\n\nDas von Arago vorgeschlagene und von Foucault und Fizeau durchgeführte Experiment prüfte diesen Unterschied direkt. Tyndall stellt das Resultat als starken Beleg für die Wellentheorie seiner Zeit dar. Die spätere Physik entwickelte ein umfassenderes Verständnis des Lichts, das sowohl Wellen- als auch Teilcheneigenschaften einschließt. Die hier behandelte historische Emissionstheorie ist nicht mit der modernen Beschreibung von Photonen gleichzusetzen.\n\nBedeutsam ist der Versuch, weil er eine Frage stellt, auf die die konkurrierenden Erklärungen verschiedene Antworten geben. Eine weitere Beobachtung, die beide Theorien erklären können, würde uns nicht verraten, welche das Phänomen besser beschreibt. Je genauer die Vorhersagen sind, bevor eine Beobachtung gemacht wird, desto leichter lässt sich erkennen, was das Ergebnis wirklich aussagt.",
+   "bridgePrompt": "Was macht eine Beobachtung zu einer brauchbaren Prüfung zweier konkurrierender Erklärungen?",
+   "question": "Welches Resultat stützte die historische Wellentheorie gegenüber der Emissionstheorie?",
+   "options": [
+    "Licht breitet sich in Wasser und Luft gleich schnell aus",
+    "Licht breitet sich in Wasser schneller aus als in Luft",
+    "Licht breitet sich in Wasser langsamer aus als in Luft"
+   ]
+  },
+  "six-lectures-light-011": {
+   "headline": "Ein schmalerer Spalt fächert Lichtbänder auf",
+   "insight": "Verengt man einen Spalt, können sich die durch Beugung entstehenden Lichtbänder weiter auffächern. Der Effekt hängt von der Breite der Öffnung ab, entgegen der einfachen Annahme, schmalere Öffnungen ergäben immer schmalere Strahlen.",
+   "takeaway": "Achte auf den Unterschied zwischen scharfen Rändern und flächig verteiltem Leuchten auf gewöhnlichen Fotos von Lichtern.",
+   "sourceQuote": "Man sieht, dass sich die Breite dieser Bänder mit der Weite des vor das Auge gehaltenen Spaltes verändert. Wird der Spalt erweitert, so werden die Bänder schmaler und rücken enger zusammen; wird der Spalt verengt, so werden die einzelnen Bänder breiter und rücken auch voneinander ab, sodass sie breitere dunkle Zwischenräume als zuvor zwischen sich lassen.",
+   "sourceCitation": "Das Licht, Vorlesung II, Abschnitt 10 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Es scheint nahezuliegen, dass eine schmalere Öffnung stets eine schmalere beleuchtete Fläche ergibt. Tyndall bittet sein Publikum, auf das Muster aus hellen und dunklen Bändern zu achten, das entsteht, wenn Licht durch einen schmalen Spalt fällt. Verengt man den Spalt, werden die Bänder breiter und entfernen sich voneinander.\n\nDieses Muster ergibt sich aus dem Verhalten der Wellen an einer Öffnung; man nennt es Beugung. Wellen, die sich von verschiedenen Stellen einer Öffnung ausbreiten, können sich in unterschiedlichen Richtungen gegenseitig verstärken oder abschwächen. Die Größe der Öffnung im Verhältnis zur Wellenlänge beeinflusst die Richtungen, in denen sich die Bänder bilden.\n\nDarum reichen geometrische Linien nicht aus, um alle Merkmale eines optischen Bildes zu beschreiben. In großem Maßstab kann der Rand eines Lichtstrahls recht scharf begrenzt wirken. Bei kleinen Öffnungen oder feinen Einzelheiten werden die Auffächerung und die Wellenüberlagerung bedeutsam. Tyndalls Vergleich zeigt, dass man auf das sich ändernde Muster achten muss, nicht bloß auf die Größe der Öffnung, durch die das Licht gegangen ist.",
+   "bridgePrompt": "Warum kann sich Licht stärker auffächern, wenn es durch eine kleinere Öffnung fällt?",
+   "question": "Was passiert in Tyndalls Versuch, wenn der Spalt schmaler wird?",
+   "options": [
+    "Die Bänder werden breiter und rücken auseinander",
+    "Die Bänder werden schmaler und rücken zusammen",
+    "Die Bänder werden breiter und behalten ihren Abstand"
+   ]
+  },
+  "six-lectures-light-012": {
+   "headline": "Ein Kristall kann einen Punkt doppelt zeigen",
+   "insight": "Islandspat kann zwei Bilder von einem einzigen Punkt erzeugen. Dreht man den Kristall, dreht sich ein Bild um das andere; das ordentliche Bild bleibt stehen.",
+   "takeaway": "Fotografiere einen Gegenstand bei normalem Raumlicht durch einen Ziergegenstand aus Glas und achte darauf, wie sich sein Bild verändert.",
+   "sourceQuote": "Legt man ein Stück Islandspat über einen Tintenpunkt, so sieht man zwei Punkte, von denen der eine dem Auge näher erscheint als der andere. Der nächste Punkt gehört zu dem am stärksten gebrochenen Strahl, ganz so, wie der nächste Becherboden zu der am stärksten brechenden Flüssigkeit gehört. Dreht man den Spat, so dreht sich das außerordentliche Bild des Punktes um das ordentliche, das unbeweglich bleibt.",
+   "sourceCitation": "Das Licht, Vorlesung III, Abschnitt 4 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall beschreibt, wie man einen Punkt durch ein Stück Islandspat betrachtet, eine Form von Calcit. Zwei Bilder erscheinen, obwohl auf dem Papier nur eine Markierung ist. Dreht man den Kristall, so bewegt sich eines der Bilder um das andere. Er nennt das ruhende Bild ordentlich und das bewegliche außerordentlich.\n\nIn einem solchen Kristall kann sich Licht abhängig von seiner Polarisation und Richtung auf zwei verschiedene Arten ausbreiten. Die beiden Wege erklären, warum man eine Markierung an zwei Stellen sieht. Indem Tyndall den Kristall dreht, lenkt er die Aufmerksamkeit darauf, dass eines der Bilder auf die Ausrichtung des Kristalls reagiert, während sich das andere nicht auf dieselbe Weise bewegt.\n\nDie beiden Bilder sind kein Beleg dafür, dass sich unter dem Kristall zwei Gegenstände befinden. Sie geben Aufschluss über die Wege, die das Licht durch ihn nimmt. Ein scheinbar durchsichtiger, einheitlicher Gegenstand kann je nach Richtung verschiedene optische Eigenschaften aufweisen. Allein an seinem Aussehen lässt sich nicht erkennen, wie ein bestimmter Lichtstrahl das Material durchqueren wird.",
+   "bridgePrompt": "Warum kann sich ein Bild um ein anderes bewegen, wenn man einen Kristall dreht?",
+   "question": "Was passiert, wenn man Islandspat über einem Punkt dreht?",
+   "options": [
+    "Beide Bilder drehen sich zusammen gleich schnell",
+    "Die beiden Bilder nähern sich an und verschmelzen schließlich",
+    "Ein Bild dreht sich um das andere, das feststeht"
+   ]
+  },
+  "six-lectures-light-013": {
+   "headline": "Gekreuzte Polarisationsfilter können Licht blockieren",
+   "insight": "Licht, das zwei Polarisationsplatten durchquert, wird schwächer, wenn man ihre Ausrichtung gegeneinander verdreht. Wenn ihre Durchlassrichtungen senkrecht aufeinander stehen, gelangt nur sehr wenig Licht durch beide.",
+   "takeaway": "Dreh eine polarisierende Sonnenbrille beim Blick auf einen gewöhnlichen Bildschirm im Raum und achte darauf, ob sich die Helligkeit verändert.",
+   "sourceQuote": "Ich stelle ihr eine andere Platte (t’ t’) parallel zur Seite: Das Grün des Kristalls wird ein wenig vertieft, weiter nichts; dies stimmt mit unserer Schlussfolgerung überein. Mittels einer Schneckenschraube drehe ich nun einen der Kristalle allmählich herum, und Sie beobachten, dass, solange die beiden Platten schräg zueinander stehen, ein gewisser Teil des Lichts hindurchdringt; wenn sie aber senkrecht aufeinander stehen, wird der beiden gemeinsame Bereich zu einem dunklen Bereich (Abb. 28). Unsere vor dem Experiment gezogene Schlussfolgerung wird damit bestätigt.",
+   "sourceCitation": "Das Licht, Vorlesung III, Abschnitt 5 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall stellt eine zweite Turmalinplatte in den Weg des Lichts, das die erste durchquert hat. Sind beide gleich ausgerichtet, lässt die zweite Platte einen großen Teil des verbleibenden Lichts hindurch. Dreht man eine Platte, dringt weniger hindurch. Richtet man die beiden Platten im rechten Winkel zueinander aus, wird der Teil des Versuchsaufbaus dunkel, in dem sie sich überlagern.\n\nEin Polarisationsfilter wählt Licht anhand der Richtung seines elektrischen Felds aus. Ein Filter, der wie ein anderer ausgerichtet ist, kann das ausgewählte Licht hindurchlassen. Ein zweiter Filter, der im rechten Winkel zum ersten steht, blockiert es hingegen weitgehend. Echte Materialien sind nicht vollkommen, und geringe Mengen Licht können immer noch hindurchdringen.\n\nTyndall sagt den Effekt voraus, bevor er die Platte dreht. Die Änderung der Helligkeit liefert dann einen sichtbaren Beleg dafür, wie die Ausrichtung der Platten das Licht beeinflusst. Das ist eine nützliche Unterscheidung, wenn man eine Veränderung der Helligkeit deutet. Sie muss nicht bedeuten, dass eine Lichtquelle schwächer geworden ist; vielleicht hat das Material zwischen Quelle und Beobachter verändert, was hindurchdringt.",
+   "bridgePrompt": "Warum kann das Drehen eines durchsichtigen Filters Licht verschwinden lassen?",
+   "question": "Was passiert, wenn Tyndall die Achsen seiner beiden Turmalinplatten kreuzt?",
+   "options": [
+    "Es gelangt am meisten Licht durch die beiden Platten",
+    "Es gelangt sehr wenig Licht durch die beiden Platten",
+    "Es gelangt bei jedem Winkel gleich viel Licht hindurch"
+   ]
+  },
+  "six-lectures-light-014": {
+   "headline": "Ein Reflexionswinkel kann Licht polarisieren",
+   "insight": "Brewster fand einen Winkel, bei dem der reflektierte und der gebrochene Strahl einen rechten Winkel bilden. Bei diesem Winkel ist das reflektierte Licht polarisiert. Er ist je nach Material verschieden.",
+   "takeaway": "Beobachte bei gewöhnlichem Tageslicht, wie sich das Spiegelbild auf einer Fensterscheibe verändert, wenn du deinen Standort wechselst.",
+   "sourceQuote": "Sir David Brewster zeigte, dass der Polarisationswinkel eines Mediums jener besondere Winkel ist, bei welchem der gebrochene und der reflektierte Strahl einen rechten Winkel einschließen. Der Polarisationswinkel nimmt mit dem Brechungsindex zu. Für Wasser beträgt er 52½°; für Glas, wie bereits gesagt, 58°; für Diamant dagegen 68°.",
+   "sourceCitation": "Das Licht, Vorlesung III, Abschnitt 5 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Licht, das auf die Grenze zwischen zwei durchsichtigen Stoffen trifft, wird normalerweise geteilt. Ein Teil wird reflektiert, ein anderer wird beim Übergang in den zweiten Stoff gebrochen. Brewster ermittelte einen besonderen Winkel, bei dem die beiden entstehenden Strahlen einen rechten Winkel bilden. Licht, das in diesem Winkel an der Grenzfläche reflektiert wird, ist besonders stark polarisiert.\n\nTyndall nennt verschiedene Polarisationswinkel für Wasser, Glas und Diamant. Die genauen Werte hängen von den Brechungseigenschaften der betreffenden Stoffe ab. Seine Beschreibung bezieht sich auf idealisierte optische Anordnungen, und auch die verwendete Glassorte beeinflusst das Ergebnis. Entscheidend ist das Verhältnis der Wege der beiden Strahlen zueinander, nicht ein einziger fester Winkel, der für jede Oberfläche gilt.\n\nDie Beobachtung zeigt, warum der Blickwinkel auf eine Oberfläche für die Eigenschaften des reflektierten Lichts von Bedeutung ist. Gewöhnliche Spiegelungen an einem Fenster oder auf Wasser können je nach Standort des Beobachters eine unterschiedliche Helligkeit und Polarisation aufweisen. Dazu muss sich das Material selbst nicht verändert haben.",
+   "bridgePrompt": "Warum unterscheiden sich Spiegelungen an Glas und auf Wasser bei bestimmten Blickwinkeln?",
+   "question": "An welchem geometrischen Zusammenhang erkennt man Brewsters Polarisationswinkel?",
+   "options": [
+    "Der gebrochene und der einfallende Strahl bilden einen rechten Winkel",
+    "Der reflektierte und der einfallende Strahl bilden einen rechten Winkel",
+    "Der reflektierte und der gebrochene Strahl bilden einen rechten Winkel"
+   ]
+  },
+  "six-lectures-light-015": {
+   "headline": "Polarisiertes Licht zeigt Spannungen im Glas",
+   "insight": "Das Lichtmuster in belastetem Glas kann aufzeigen, wo Kräfte wirken. In Tyndalls Beispiel kennzeichnet ein dunkles Band in der Mitte den Teil des Glasstabs, der frei von Zug oder Druck in Längsrichtung ist.",
+   "takeaway": "Achte auf wechselnde Muster an durchsichtigen Kunststoffverpackungen, wenn du sie bei normalem Raumlicht durch eine polarisierende Sonnenbrille betrachtest.",
+   "sourceQuote": "Die beiden Seiten des Stabes werden erhellt, die Ränder am meisten, denn hier sind der Zug und der Druck am größten. Beim Übergang vom Längszug zum Längsdruck überschreiten wir einen Teil des Glases, in dem weder der eine noch der andere ausgeübt wird. Dies ist die sogenannte neutrale Achse des Glasstabes, und längs derselben sehen Sie ein dunkles Band, welches anzeigt, dass das Glas längs dieser Achse keine Wirkung auf das Licht ausübt.",
+   "sourceCitation": "Das Licht, Vorlesung IV, Abschnitt 4 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Glas sieht mit bloßem Auge oft recht gleichmäßig aus. Bei geeigneter Beleuchtung mit polarisiertem Licht können mechanische Kräfte jedoch Muster in der Art erzeugen, wie das Material das Licht beeinflusst. Tyndall beschreibt einen Stab, bei dem Zug und Druck an seinen Rändern am größten sind. Ein dunkles Band markiert die neutrale Achse, an der in dieser Anordnung weder Zug noch Druck in Längsrichtung wirkt.\n\nDer Effekt entsteht, weil mechanische Spannungen das optische Verhalten eines Materials in verschiedenen Richtungen verändern. In einer geeigneten Anordnung können die Lichtmuster Aufschluss über innere Spannungen geben, die sonst nicht leicht zu erkennen sind. Tyndalls Beschreibung ist historisch und sollte nicht allein herangezogen werden, um die Sicherheit einer Glaskonstruktion zu beurteilen.\n\nMan sollte das Lichtmuster von den Kräften unterscheiden, die es darstellt. Ein Muster muss im Zusammenhang mit der Probe und dem Beleuchtungsaufbau gedeutet werden. Die Beobachtung ist ein Beispiel für eine allgemeinere wissenschaftliche Methode: aus der Reaktion des Lichts, das etwas durchquert, auf Eigenschaften zu schließen, die nicht direkt beobachtet werden können.",
+   "bridgePrompt": "Wie lassen sich Veränderungen im Glas, die durch Kräfte hervorgerufen werden, im Licht sichtbar machen?",
+   "question": "Warum erscheinen verschiedene Teile von Tyndalls belastetem Glasstab hell?",
+   "options": [
+    "Mechanische Spannung verändert die optischen Eigenschaften des Glases",
+    "Die Farbe des belasteten Glases verändert sich chemisch und dauerhaft",
+    "Allein die gewöhnliche Lichtbrechung an den äußeren Glasoberflächen"
+   ]
+  },
+  "six-lectures-light-016": {
+   "headline": "Manche Kristalle lassen Licht ohne Doppelbilder hindurch",
+   "insight": "Zweiachsige Kristalle haben zwei Richtungen, in denen sich Licht nicht in zwei Strahlen aufspaltet. Tyndall vergleicht sie mit Kristallen, die Licht nie aufspalten, und mit solchen, die es nur in einer Richtung nicht aufspalten.",
+   "takeaway": "Dreh einen durchsichtigen Zierkristall, während du durch ihn auf denselben Gegenstand blickst, und achte darauf, wie sich der Anblick verändert.",
+   "sourceQuote": "Neben den regulären Kristallen, die in keiner Richtung Doppelbrechung erzeugen, und den einachsigen Kristallen, die sie in allen Richtungen mit Ausnahme einer einzigen erzeugen, entdeckte Brewster, dass es bei einer großen Klasse von Kristallen zwei Richtungen gibt, in welchen keine Doppelbrechung stattfindet. Man nennt sie zweiachsige Kristalle. Bringt man passend geschnittene Platten dieser Kristalle zwischen den Polarisator und den Analysator, so sieht man die Achsen (A A’, Abb. 47) nicht von Kreisen umgeben, sondern von Kurven anderer Ordnung und von ganz bestimmtem mathematischem Charakter.",
+   "sourceCitation": "Das Licht, Vorlesung IV, Abschnitt 9 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall unterscheidet Kristalle nach der Zahl der Richtungen, in denen keine Doppelbrechung auftritt. Manche Kristalle zeigen überhaupt keine Doppelbrechung. Bei einachsigen Kristallen tritt sie außer entlang einer Achse überall auf. Die Gruppe, die er zweiachsig nennt, hat zwei solcher Richtungen, in denen die Doppelbrechung ausbleibt.\n\nEr beschreibt auch charakteristische Kurven, die sichtbar werden, wenn passend geschnittene Stücke der Kristalle durch polarisierende optische Bauteile betrachtet werden. Diese Kurven helfen, die optischen Eigenschaften der Kristalle sichtbar zu machen. Das genaue Muster ergibt sich daraus, wie das Material das Licht beeinflusst, das es in verschiedenen Richtungen durchquert.\n\nDie Einteilung zeigt, wie man ein Material beschreiben kann, indem man nicht nur fragt, was mit dem Licht passiert, sondern auch, wie die Antwort von der Richtung abhängt. Eine einzelne Beobachtung kann die Unterschiede völlig verbergen, wenn man zufällig in einer der besonderen Richtungen beobachtet. Die Einzelheiten sind wichtig, um optische Effekte in Kristallen zu deuten und zu verstehen, warum eine Messung bei einer Ausrichtung nicht für jede andere stehen muss.",
+   "bridgePrompt": "Warum kann das optische Verhalten eines Kristalls von der Richtung des Lichts abhängen?",
+   "question": "Welches Merkmal kennzeichnet zweiachsige Kristalle in Tyndalls Vorlesung?",
+   "options": [
+    "Sie haben zwei Richtungen, in denen keine Doppelbrechung auftritt",
+    "Sie zeigen in keiner einzigen Richtung eine Doppelbrechung",
+    "Sie haben nur eine Richtung, in der keine Doppelbrechung auftritt"
+   ]
+  },
+  "six-lectures-light-017": {
+   "headline": "Warum der klare Himmel blau aussieht",
+   "insight": "Tyndall erklärt den blauen Himmel durch die Art, wie sehr kleine Teilchen Licht streuen. Kürzere Wellenlängen des sichtbaren Lichts werden stärker gestreut als längere.",
+   "takeaway": "Achte an einem klaren Tag auf den Farbunterschied zwischen dem Himmel am Horizont und über dir, ohne in Richtung Sonne zu blicken.",
+   "sourceQuote": "Wir sind also durch unsere Überlegungen zu dem Schlusse gelangt, dass, wären in unserer Atmosphäre Teilchen ausgestreut, die im Vergleich zur Größe der Ätherwellen klein sind, das von diesen Teilchen gestreute Licht von genau der Beschaffenheit wäre, wie wir sie an unserem azurblauen Himmel beobachten. Und tatsächlich findet man bei der Untersuchung dieses Lichts alle Farben des Spektrums in den durch unsere Schlussfolgerung angegebenen Verhältnissen.",
+   "sourceCitation": "Das Licht, Vorlesung IV, Abschnitt 11 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall folgert, dass hinreichend kleine Teilchen in der Atmosphäre das beobachtete Blau des Himmels erklären könnten. Kleine streuende Teilchen lassen nicht alle sichtbaren Farben gleich stark hervortreten, sondern streuen die kürzeren Wellenlängen des sichtbaren Lichts stärker. Er vergleicht die erwartete Farbmischung mit einer Analyse des Himmelslichts.\n\nDass er Ätherwellen erwähnt, liegt an einer historischen Theorie, die Physiker heute nicht mehr verwenden. Die moderne Physik erklärt das Blau des klaren Himmels zu einem großen Teil durch die Streuung des Sonnenlichts an Luftmolekülen. Die kürzeren sichtbaren Wellenlängen, vor allem Blau und Violett, werden stärker gestreut als die längeren. Welche Farbe wir sehen, hängt auch davon ab, wie das Auge auf die entstehende Farbmischung reagiert.\n\nDie Erklärung besteht nicht darin, dass Luft einen blauen Farbstoff enthalten müsste. Licht, das aus einer Richtung abseits der Sonne kommt, wurde von der Atmosphäre umgelenkt. Seine Farbe verrät uns etwas darüber, wie Licht mit dem Material wechselwirkt, durch das es sich bewegt. Unterschiedliche Lichtverhältnisse und Bedingungen in der Atmosphäre führen zu unterschiedlichen Ergebnissen.",
+   "bridgePrompt": "Warum sieht der klare Himmel blau aus, obwohl Sonnenlicht viele Farben enthält?",
+   "question": "Welche Erklärung stützt Tyndalls Argument über den blauen Himmel?",
+   "options": [
+    "Kleine Teilchen streuen kürzere Wellenlängen stärker als längere",
+    "Kleine Teilchen streuen alle Wellenlängen in gleichem Maße zurück",
+    "Kleine Teilchen streuen längere Wellenlängen stärker als kürzere"
+   ]
+  },
+  "six-lectures-light-018": {
+   "headline": "Ein drehbarer Filter enthüllt Muster im Himmelslicht",
+   "insight": "Himmelslicht kann polarisiert sein, und die Stärke des Effekts hängt von der Richtung ab. Tyndall findet die stärkste Polarisation in Richtungen, die senkrecht zum einfallenden Sonnenlicht liegen.",
+   "takeaway": "Dreh eine polarisierende Sonnenbrille beim Blick auf einen blauen Himmelsausschnitt weit abseits der Sonne, während die Sonne durch ein Gebäude verdeckt ist.",
+   "sourceQuote": "Betrachten wir verschiedene Punkte des blauen Himmels durch ein Nicolsches Prisma und drehen dieses um seine Achse, so bemerken wir bald Unterschiede der Helligkeit. In gewissen Stellungen des Prismas und bei Licht von gewissen Punkten des Himmels scheint das Licht vollständig hindurchzugehen, während man das Prisma nur um seine Achse um einen Winkel von neunzig Grad zu drehen braucht, um die Intensität des Lichts beträchtlich zu vermindern. Versuche dieser Art beweisen, dass das uns vom Himmelsgewölbe zugesandte blaue Licht polarisiert ist; bei genauerer Untersuchung findet man ferner, dass die Richtung der vollkommensten Polarisation senkrecht zu den Sonnenstrahlen steht.",
+   "sourceCitation": "Das Licht, Vorlesung IV, Abschnitt 13 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall beschreibt, wie er das blaue Himmelslicht durch ein Nicolsches Prisma betrachtet, das eine bestimmte Polarisationsrichtung auswählt. Dreht er es, verändert sich die wahrgenommene Helligkeit. Er stellt fest, dass der Effekt in den Teilen des Himmels besonders ausgeprägt ist, die im rechten Winkel zur Richtung des einfallenden Sonnenlichts liegen.\n\nDie Anordnung liefert Hinweise auf das Licht, das einen Beobachter nach seiner Streuung in der Atmosphäre erreicht. Wenn das auf das Prisma treffende Licht eine bevorzugte Polarisationsrichtung hat, verändert das Drehen des Prismas die Menge des Lichts, das hindurchgelangt. Wie stark die Veränderung ausfällt, hängt von der Blickrichtung des Beobachters ab.\n\nDer wirkliche Himmel ist vielschichtiger als ein einzelner idealer Streuvorgang. Dunst, Wolken und Reflexionen können das Muster beeinflussen, und bei keiner Beobachtung sollte man in die Sonne oder in eine starke Lichtquelle blicken. Der wesentliche Gedanke ist, dass das gestreute Licht Informationen über die Richtung enthält, in die es umgelenkt wurde. Seine Helligkeit und Polarisation geben Aufschluss über verschiedene Aspekte des Zusammenwirkens von Sonnenlicht und Atmosphäre.",
+   "bridgePrompt": "Warum ist die Polarisation des Tageslichts in manchen Richtungen stärker als in anderen?",
+   "question": "Wo fand Tyndall die stärkste Polarisation des Lichts vom klaren Himmel?",
+   "options": [
+    "In Richtungen senkrecht zum einfallenden Sonnenlicht",
+    "Gleich stark in sämtlichen Richtungen des Himmels",
+    "In Richtungen parallel zum einfallenden Sonnenlicht"
+   ]
+  },
+  "six-lectures-light-019": {
+   "headline": "Fluoreszenz verwandelt unsichtbare Strahlung in sichtbares Licht",
+   "insight": "Manche Stoffe können unsichtbare Strahlung absorbieren und Licht mit einer niedrigeren Frequenz aussenden, das für das Auge sichtbar ist. Tyndall veranschaulicht anhand der Fluoreszenz, dass sich unsichtbare und sichtbare Strahlung unterschiedlich verhalten können.",
+   "takeaway": "Achte bei normalem Tageslicht auf die ungewöhnlich leuchtende Farbe einer Stelle, die du mit einem fluoreszierenden Textmarker markiert hast.",
+   "sourceQuote": "Wenn man aber solche unsichtbaren Wellen auf die Moleküle gewisser Stoffe – zum Beispiel auf die des Chininsulfats – auftreffen lässt, so zwingen sie diese Moleküle oder deren Atome zum Schwingen; das Eigentümliche ist, dass die so erregten Schwingungen langsamer sind als diejenigen der erregenden Wellen. Durch diese Herabsetzung der Schwingungszahl mittels des Chininsulfats werden die unsichtbaren Strahlen in den Bereich des Sichtbaren gebracht. Wir werden später reichlich Gelegenheit haben zu erfahren, dass Durchsichtigkeit für das Sichtbare keineswegs Durchsichtigkeit für die unsichtbaren Strahlen zur Folge hat.",
+   "sourceCitation": "Das Licht, Vorlesung V, Abschnitt 2 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall beschreibt, wie ein unsichtbarer Teil des Spektrums sichtbar wird, wenn er auf bestimmte Stoffe trifft. Seiner Erklärung nach versetzen die einfallenden Wellen die Stoffe in langsamere Schwingungen. Die entstehende Strahlung fällt in den für das Auge sichtbaren Bereich.\n\nSein Bericht handelt von der sogenannten Fluoreszenz. Modern ausgedrückt absorbiert ein Material Energie und sendet dann Licht aus, das häufig eine niedrigere Frequenz hat als die Strahlung, die es absorbiert hat. Das historische Bild der schwingenden Moleküle entspricht nicht vollständig der heutigen Erklärung, erfasst aber den wichtigen Unterschied zwischen der Strahlung, die auf das Material trifft, und derjenigen, die es verlässt.\n\nTyndall weist auch darauf hin, dass ein Material, das sichtbares Licht hindurchlässt, nicht unbedingt für unsichtbare Strahlung durchlässig ist. Das Auge kann nicht feststellen, was mit jedem Teil des Spektrums geschieht. Die leuchtende Farbe eines fluoreszierenden Materials kann Aufschluss über seine Wechselwirkung mit Licht geben, ohne sie vollständig zu erklären. Beispiele im normalen Tageslicht, etwa Markierungen mit Textmarkern, machen den Unterschied zwischen ausgesandtem und reflektiertem Licht leichter erkennbar.",
+   "bridgePrompt": "Wie kann Strahlung, die unsere Augen nicht wahrnehmen können, ein sichtbares Leuchten erzeugen?",
+   "question": "Mit welcher Veränderung bringt Tyndall die Fluoreszenz in Verbindung?",
+   "options": [
+    "Ein Stoff gibt Strahlung mit einer höheren Frequenz ab",
+    "Ein Stoff reflektiert Strahlung mit derselben Frequenz",
+    "Ein Stoff gibt Strahlung mit einer niedrigeren Frequenz ab"
+   ]
+  },
+  "six-lectures-light-020": {
+   "headline": "Ein Thermometer fand Strahlung jenseits von Rot",
+   "insight": "Herschel entdeckte eine Wärmewirkung in einem dunklen Bereich hinter dem roten Ende des sichtbaren Spektrums. Ein Thermometer machte Strahlung nachweisbar, die seine Augen nicht sehen konnten.",
+   "takeaway": "Achte auf die Wärme, die du in der Nähe eines geschlossenen, sonnenbeschienenen Fensters spürst, ohne direkt in die Sonne zu schauen.",
+   "sourceQuote": "Er stellte fest, dass die Wärmewirkung vom Violett bis zum Rot zunahm; er hielt jedoch nicht beim Rot inne, sondern schob sein Thermometer in den dahinterliegenden dunklen Raum. Hier fand er die Temperatur tatsächlich höher als in irgendeinem Teile des sichtbaren Spektrums. Durch diese wichtige Beobachtung bewies er, dass die Sonne Wärmestrahlen aussendet, welche für das Sehen gänzlich ungeeignet sind.",
+   "sourceCitation": "Das Licht, Vorlesung V, Abschnitt 5 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall schildert Herschels Untersuchung eines Spektrums, bei dem die gemessene Wärmewirkung vom Violett zum Rot hin zunahm. Anstatt beim sichtbaren Rot aufzuhören, bewegte Herschel das Thermometer über dessen Rand hinaus. Er beobachtete einen weiteren Temperaturanstieg, obwohl der Bereich dunkel erschien.\n\nDas Ergebnis zeigte, dass Sonnenlicht Strahlung außerhalb des für Menschen sichtbaren Bereichs enthält. Wir nennen die Strahlung unmittelbar jenseits des sichtbaren Rots heute Infrarot. Die Stärke des Effekts bei einer bestimmten Anordnung hängt von der Lichtquelle, der Optik und davon ab, wie das Instrument die Energie misst. Man sollte nicht annehmen, dass der Temperaturverlauf in Herschels Versuchsaufbau bei jedem Spektrum auftritt.\n\nDaraus folgt praktisch, dass sich allein aus der Sichtbarkeit nicht ablesen lässt, ob Strahlung vorhanden ist. Etwas für das Auge Unsichtbares kann immer noch mit einem Stoff wechselwirken, und Instrumente können auf Wirkungen reagieren, die das Auge nicht wahrnehmen kann. Weil Herschel auch jenseits des sichtbaren Randes weiter maß, bemerkte er eine Erscheinung, die einer rein visuellen Untersuchung entgangen wäre.",
+   "bridgePrompt": "Wie kann ein Thermometer Aufschluss über Strahlung geben, die das Auge nicht wahrnimmt?",
+   "question": "Was wies Herschels Thermometer hinter dem roten Ende des sichtbaren Spektrums nach?",
+   "options": [
+    "Die Strahlung erzeugte dort ausschließlich sichtbares rotes Licht",
+    "Die Strahlung erzeugte dort eine messbare Wärmewirkung",
+    "Die Strahlung erzeugte dort die geringste Wärmewirkung"
+   ]
+  },
+  "six-lectures-light-021": {
+   "headline": "Wärme kann ein messbares elektrisches Signal erzeugen",
+   "insight": "Die Erwärmung eines Detektors kann ein elektrisches Signal erzeugen, das sich auf einem Instrument anzeigen lässt. Tyndall beschreibt eine Möglichkeit, Strahlung zu messen, ohne sie direkt sehen zu müssen.",
+   "takeaway": "Betrachte den Messwert eines digitalen Haushaltsthermometers und überlege, welche physikalische Veränderung die Anzeige wiedergibt.",
+   "sourceQuote": "Die Wirkung der Anordnung ist folgende: Die auf die Thermosäule fallende Wärme erzeugt einen elektrischen Strom; der durch die Spule fließende Strom lenkt die Nadeln ab, und der Betrag der Ablenkung kann zum Maße der Wärme gemacht werden. Die obere Nadel bewegt sich über einer eingeteilten Skala, die viel zu klein ist, um direkt gesehen zu werden. Nun ist sie jedoch stark beleuchtet, und darüber befindet sich eine Linse, welche, wenn man es zuließe, ein Bild der Nadel und der Skala an der Decke erzeugen würde.",
+   "sourceCitation": "Das Licht, Vorlesung V, Abschnitt 6 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall möchte seinem Publikum die Reaktion eines Instruments auf einfallende Wärmestrahlung zeigen. Durch die Erwärmung der Thermosäule entsteht ein elektrischer Strom. Dieser fließt durch eine Spule und lenkt eine Nadel ab. Ein größerer oder kleinerer Ausschlag ist ein Anhaltspunkt für die Wärmewirkung.\n\nNadel und Skala sind zu klein, als dass ein Raum voller Menschen sie sehen könnte. Deshalb erwähnt er auch eine Anordnung zur Vergrößerung ihres Bildes. Es ergibt sich eine Abfolge von Umwandlungen. Strahlung erzeugt Wärme, Wärme führt zu einer elektrischen Veränderung, und die elektrische Veränderung bewirkt eine sichtbare Bewegung.\n\nDiese Abfolge verdeutlicht, warum ein Instrument eine Erscheinung nicht mit denselben Sinnen wahrnehmen muss, die ein Mensch normalerweise benutzt. Es kann eine Wirkung in ein Signal anderer Art umwandeln. Der Messwert muss dennoch kalibriert und zur tatsächlich gemessenen Erscheinung in Beziehung gesetzt werden. Ein größeres oder deutlicheres Bild des Messwerts ist für die Beobachter nützlich, beweist aber für sich allein noch nicht die Genauigkeit des Instruments.",
+   "bridgePrompt": "Wie lässt sich eine winzige physikalische Veränderung in ein ablesbares Signal umwandeln?",
+   "question": "Welche Funktion hat Tyndalls thermoelektrische Anordnung?",
+   "options": [
+    "Sie misst die Farbe von Strahlung anhand einer elektrischen Reaktion",
+    "Sie wandelt die Wärmewirkung von Strahlung in eine elektrische Reaktion um",
+    "Sie erzeugt sichtbare Strahlung ohne Temperaturveränderung"
+   ]
+  },
+  "six-lectures-light-022": {
+   "headline": "Infrarotstrahlung kann ein Bild erzeugen",
+   "insight": "Für das Auge unsichtbare Strahlung kann ein Muster erzeugen, das ihrer Quelle ähnelt. Tyndall zeigt, dass sichtbares Licht und Wärmestrahlung ein ähnliches optisches Verhalten aufweisen können.",
+   "takeaway": "Lies die Legende eines Wärmebilds und unterscheide, wofür die dargestellten Farben stehen, von den Farben, die das Auge sieht.",
+   "sourceQuote": "Wohl kein Experiment beweist die wesentliche Gleichartigkeit von Licht und Wärmestrahlung überzeugender als die Erzeugung unsichtbarer Wärmebilder. Unter Verwendung des Spiegels, den wir schon zur höchsten Konzentration des Strahls benutzt haben, erhalten wir bekanntlich im Brennpunkt ein umgekehrtes, von den Lichtstrahlen erzeugtes Bild der Kohlenspitzen. Schließen wir das Licht durch den Strahlenfilter aus und bringen eine dünne Tafel platinierten Platins in den Brennpunkt, so bekunden die unsichtbaren Strahlen ihre Anwesenheit und Verteilung, indem sie dem Platin ein weißglühendes Bild der Kohlen aufprägen.",
+   "sourceCitation": "Das Licht, Vorlesung V, Abschnitt 7 (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall beschreibt einen Spiegel, der Strahlung so umlenkt, dass ein Bild ihrer Quelle entsteht. Anschließend blockiert er das sichtbare Licht, während gewisse unsichtbare Strahlen weiterhin hindurchgelangen. Durch ihre Wärmewirkung lassen diese ein Muster erkennen, das der Quelle entspricht.\n\nEs handelt sich um ein historisches Experiment mit sehr hohen Temperaturen und intensiver Strahlung. Man sollte es nicht als gewöhnlichen Anschauungsversuch nachstellen. Entscheidend ist, dass sich selbst unsichtbare Strahlen zu einem Bild bündeln lassen. Anstatt die Strahlung selbst zu sehen, bemerkt der Beobachter eine Wirkung, die sie auf das Material ausübt, auf das sie trifft.\n\nDiese Unterscheidung ist weiterhin wichtig, wenn wir Bilder betrachten, die mit Infrarotstrahlung erzeugt wurden. Die Darstellung eines unsichtbaren Musters in für uns sichtbaren Farben bedeutet nicht, dass die Quelle ursprünglich Licht in diesen sichtbaren Farben ausgesandt hat. Die Erzeugung des Bildes und seine Darstellung sind zweierlei. Beide zu erklären ist wichtig, um zu verstehen, was ein solches Bild aussagt.",
+   "bridgePrompt": "Wie lässt sich mit Strahlung, die man nicht direkt sehen kann, ein Bild erzeugen?",
+   "question": "Was zeigt Tyndalls Experiment mit Wärmebildern?",
+   "options": [
+    "Unsichtbare Strahlung kann einen Detektor nur gleichmäßig erwärmen",
+    "Unsichtbare Strahlung lässt sich bündeln und bildet die Form der Quelle ab",
+    "Unsichtbare Strahlung lässt sich nachweisen, aber damit kann keine Form abgebildet werden"
+   ]
+  },
+  "six-lectures-light-023": {
+   "headline": "Licht verrät die beiden Metalle im Messing",
+   "insight": "Die charakteristischen Spektrallinien von Kupfer und Zink sind beide im Spektrum von Messing vorhanden. Licht kann die Bestandteile sichtbar machen, auch wenn sie in einer Legierung vereint sind.",
+   "takeaway": "Lies die Materialangabe auf einem Haushaltsgegenstand aus Metall, statt seine Zusammensetzung anhand des Aussehens zu vermuten.",
+   "sourceQuote": "Hieraus folgt also, dass diese Spektren zu einem sicheren Prüfmittel für die Anwesenheit oder Abwesenheit eines bestimmten Metalls gemacht werden können. Gehen wir von den Metallen zu ihren Legierungen über, so finden wir keine Unklarheit. Kupfer ergibt grüne Bänder; Zink ergibt blaue und rote Bänder; Messing – eine Legierung aus Kupfer und Zink – ergibt die Bänder beider Metalle, vollkommen unverändert in ihrer Lage oder Beschaffenheit.",
+   "sourceCitation": "Das Licht, Vorlesung VI (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall beschreibt, wie gewisse Metalle erkennbare Muster farbiger Bänder in einem Spektrum erzeugen. Kupfer liefert eine Reihe charakteristischer Merkmale, Zink eine andere. Er weist darauf hin, dass das Spektrum von Messing, das aus Kupfer und Zink besteht, Linien beider Metalle enthält.\n\nSein Beispiel ist Teil der letzten Vorlesung, die erklärt, wie Spektren mehr Aufschluss geben können als nur über die Gesamtfarbe einer Lichtquelle. Beobachter können die Lage einzelner Spektrallinien mit den für bekannte Elemente charakteristischen Mustern vergleichen. Das Material muss mit bloßem Auge nicht so aussehen wie jeder seiner Bestandteile, damit diese unter den richtigen Bedingungen nachweisbar sind.\n\nDarin liegt die Stärke der Methode: Charakteristische Merkmale können auch innerhalb eines komplizierten Gemischs unterscheidbar bleiben. Die Einzelheiten des Spektrums hängen davon ab, wie die Strahlung erzeugt wird, und zu seiner Deutung muss man die Bedingungen und die Instrumente kennen. Vom Aussehen eines Metallstücks allein kann man nicht erwarten, dass es seine Zusammensetzung so zuverlässig erkennen lässt wie ein entsprechend ausgewertetes Spektrum.",
+   "bridgePrompt": "Wie kann ein Spektrum helfen, Materialien zu bestimmen, die für das Auge ähnlich aussehen?",
+   "question": "Was verrät das Spektrum von Messing in Tyndalls Beispiel?",
+   "options": [
+    "Spektrallinien, die sowohl zu Kupfer als auch zu Zink gehören",
+    "Spektrallinien, die weder zu Kupfer noch zu Zink gehören",
+    "Spektrallinien, die nur zum enthaltenen Kupfer gehören"
+   ]
+  },
+  "six-lectures-light-024": {
+   "headline": "Natrium kann Licht gleicher Wellenlängen aussenden und absorbieren",
+   "insight": "Natrium kann Licht mit denselben Wellenlängen absorbieren, mit denen es Licht aussendet. Tyndall zeigt, wie das Verhältnis zwischen dem vom Material abgegebenen und dem von ihm absorbierten Licht bestimmt, ob Linien hell oder dunkel erscheinen.",
+   "takeaway": "Vergleiche eine helle Lampe vor einem hellen Hintergrund mit derselben Lampe vor einem dunklen Hintergrund, ohne direkt hineinzustarren.",
+   "sourceQuote": "Solange das Spektrum schwach blieb, erschienen an der Stelle der beiden dunklen Linien D des Spektrums stets zwei helle, von der Flamme herrührende Linien. In diesem Falle wurde die Absorption, welche die Flamme auf das Sonnenlicht ausübte, durch die Strahlung der Flamme mehr als aufgewogen. Wurde jedoch das Sonnenspektrum hinreichend intensiv gemacht, so verschwanden die hellen Bänder, und die beiden dunklen Fraunhoferschen Linien erschienen mit viel größerer Schärfe und Deutlichkeit als ohne Verwendung der Flamme.",
+   "sourceCitation": "Das Licht, Vorlesung VI (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall beschreibt die Betrachtung eines Spektrums, das sowohl Sonnenlicht als auch das Licht einer Flamme enthält. Wenn das Sonnenspektrum verhältnismäßig schwach ist, erscheinen zwei helle Merkmale, die von der Flamme stammen. Wird das Spektrum im Hintergrund viel stärker, erscheinen an den entsprechenden Stellen stattdessen dunkle Linien.\n\nDas Beispiel veranschaulicht Kirchhoffs Erkenntnis über den Zusammenhang zwischen Emission und Absorption. Natrium kann Licht mit charakteristischen Wellenlängen hinzufügen, es kann aber auch Licht von einer anderen Quelle bei eben diesen Wellenlängen absorbieren. Das beobachtete Spektrum hängt vom Verhältnis dieser Wirkungen in der jeweiligen Anordnung ab.\n\nDieses historische Experiment lieferte eine Möglichkeit zur Deutung dunkler Linienmuster in Licht, das Materie durchquert hat. Die Lage einer dunklen Linie gibt Aufschluss, den man mit den hellen Linien bekannter Materialien vergleichen kann. Dunkelheit bei einer bestimmten Wellenlänge ist somit nicht bloß ein Mangel an Information. Unter geeigneten Umständen verrät sie, wie Strahlung und Materie auf dem Weg des Lichts zusammengewirkt haben.",
+   "bridgePrompt": "Wie kann derselbe Stoff sowohl helle als auch dunkle Linien in einem Spektrum erzeugen?",
+   "question": "Welchen Zusammenhang half Kirchhoffs Vergleich zu belegen?",
+   "options": [
+    "Natrium absorbiert nur dort, wo kein Licht ausgesandt wurde",
+    "Natrium absorbiert Licht bei anderen Wellenlängen als seine Emissionslinien",
+    "Natrium absorbiert Licht bei den Wellenlängen seiner eigenen Emissionslinien"
+   ]
+  },
+  "six-lectures-light-025": {
+   "headline": "Wie Prismen schwache Spektrallinien sichtbar machen",
+   "insight": "Wird ein durchgehendes regenbogenartiges Spektrum über eine breitere Fläche verteilt, so wird es schwächer. Eine sehr schmale Spektrallinie bleibt ziemlich scharf und ist vor diesem Hintergrund leichter zu erkennen.",
+   "takeaway": "Versuch es bei einer Fotografie mit einem weniger unruhigen Hintergrund, um zu sehen, wie viel deutlicher sich das Hauptmotiv davon abhebt.",
+   "sourceQuote": "Sie haben in diesen Vorlesungen gesehen, wie zur Erzeugung eines Spektrums ein einziges Prisma und auch zwei Prismen verwendet wurden. Im letzteren Falle war das zerlegte weiße Licht, da es über ungefähr die doppelte Fläche verteilt war, in allen seinen Farben entsprechend abgeschwächt. Sie haben auch gesehen, wie zur Erzeugung der Bänder glühender Dämpfe ein Prisma und zwei Prismen verwendet wurden; hier aber war das Licht jedes Bandes, da es vollkommen einfarbig war, einer weiteren Zerlegung durch das zweite Prisma unfähig und konnte somit durch eine solche Zerlegung nicht geschwächt werden.",
+   "sourceCitation": "Das Licht, Vorlesung VI (1873, Longmans, Green and Co., sechster Druck 1906; Project Gutenberg #14000)",
+   "deepDive": "Tyndall vergleicht, wie sich das Hinzufügen eines zweiten Prismas auf zwei verschiedene Arten von Spektren auswirkt. Weißes Licht enthält viele Wellenlängen; durch eine weitere Zerlegung werden diese noch weiter auf dem Schirm auseinandergezogen. Somit nimmt die Lichtmenge ab, die auf eine kleine Fläche entfällt.\n\nBei einer sehr schmalen Linie eines glühenden Stoffs verhält es sich anders. Ihre Strahlung umfasst nur einen begrenzten Wellenlängenbereich. Daher verteilt das zusätzliche Prisma sie nicht auf dieselbe Weise wie den breiten Hintergrund. Die Linie bleibt verhältnismäßig konzentriert, wodurch der Unterschied zwischen ihr und dem abgeschwächten Hintergrund deutlicher wird.\n\nDas ist ein Grund, warum ein Instrument, das Licht nach Wellenlänge auftrennt, Merkmale sichtbar machen kann, die sonst schwer zu erkennen sind. Tatsächliche Spektrallinien haben eine endliche Breite, und wirkliche Geräte bringen ihre eigenen Grenzen mit sich. Tyndall behandelt in seinem Beispiel die Linien als einfarbig, um das Prinzip deutlich zu machen. Wie nützlich eine Messung ist, hängt nicht nur davon ab, ein Signal zu erfassen, sondern auch davon, es von anderen Beiträgen unterscheiden zu können.",
+   "bridgePrompt": "Warum kann sich eine schmale Spektrallinie besser abheben, wenn das Licht im Hintergrund breiter verteilt wird?",
+   "question": "Welchen Unterschied beschreibt Tyndall, wenn ein weiteres Prisma hinzugefügt wird?",
+   "options": [
+    "Die schmalen Linien fächern sich auf, der durchgehende Hintergrund bleibt konzentriert",
+    "Der durchgehende Hintergrund fächert sich auf, die schmalen Linien bleiben konzentriert",
+    "Der durchgehende Hintergrund und die schmalen Linien fächern sich gleich stark auf"
+   ]
+  }
+ }
+}

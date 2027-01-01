@@ -1,0 +1,384 @@
+{
+ "language": "de",
+ "book": "science-and-hypothesis",
+ "title": "Wissenschaft und Hypothese",
+ "author": "Henri Poincaré",
+ "reviewed": false,
+ "cards": {
+  "science-and-hypothesis-001": {
+   "headline": "Nicht alle Hypothesen erfüllen denselben Zweck",
+   "insight": "Nicht jede Annahme in einer Theorie ist eine Behauptung darüber, was tatsächlich geschieht. Poincaré unterscheidet prüfbare Hypothesen, Vorstellungen, die uns etwas veranschaulichen, und Entscheidungen für bestimmte Definitionen oder Konventionen. Jede erfüllt einen anderen Zweck und muss deshalb anders beurteilt werden.",
+   "takeaway": "Unterscheide auf einer Wetterkarte die gemessenen Werte von den Symbolen, mit denen sie dargestellt werden.",
+   "sourceQuote": "Statt die Hypothese kurzerhand zu verwerfen, sollten wir ihre Rolle mit größter Sorgfalt untersuchen; dann werden wir nicht nur erkennen, dass sie notwendig, sondern auch, dass sie in den meisten Fällen berechtigt ist. Wir werden ferner sehen, dass es verschiedene Arten von Hypothesen gibt; dass einige überprüfbar sind und, sobald der Versuch sie bestätigt hat, zu höchst fruchtbaren Wahrheiten werden; dass andere uns dabei helfen können, unsere Vorstellungen zu klären; und schließlich, dass wieder andere nur dem Anschein nach Hypothesen sind und sich auf Definitionen oder verkleidete Konventionen zurückführen lassen. Letztere begegnen uns vor allem in der Mathematik und in den Wissenschaften, auf die sie angewandt wird.",
+   "sourceCitation": "Wissenschaft und Hypothese, Vorwort des Autors, S. xvii (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Das Wort Hypothese kann ganz unterschiedliche Bestandteile einer Argumentation bezeichnen. Eine physikalische Hypothese könnte eine Veränderung vorhersagen, die unter bestimmten Bedingungen zu beobachten ist. Sie lässt sich also überprüfen. Eine andere Art der Annahme könnte helfen, sich die Bestandteile eines Modells vorzustellen, ohne zu behaupten, dass das System tatsächlich das enthält, was das Schaubild zeigt. Eine Konvention könnte den Bezugspunkt festlegen, von dem aus eine bestimmte Messung angegeben wird. Poincarés Einteilung hilft, diese verschiedenen Aufgaben zu unterscheiden, bevor man beurteilt, wie sehr man einer Erklärung trauen kann.\n\nStell dir eine Karte vor, die Orte durch Koordinaten bezeichnet, hilfreiche Symbole enthält und vorhersagt, wie sich ein Fluss nach starkem Regen verändern wird. Die Wahl der Koordinaten, die Gestaltung der Symbole und die Vorhersage müssen jeweils anders beurteilt werden. Die Koordinaten müssen eindeutig festgelegt sein und die Symbole müssen verständlich sein. Die Vorhersage sollte anhand von Beobachtungen des Flusses geprüft werden. Wer diese Aufgaben verwechselt, kann Vorhersagen ungerechtfertigt viel Vertrauen schenken oder nützliche Symbole zu Unrecht kritisieren. Benenne den Zweck jeder Annahme, bevor du entscheidest, wie sie sich überprüfen lässt.",
+   "bridgePrompt": "Warum ist es wichtig zu unterscheiden, ob eine Annahme eine prüfbare Behauptung oder eine Art der Beschreibung ist?",
+   "question": "Was hebt Poincaré bei Hypothesen hervor?",
+   "options": [
+    "Es gibt prüfbare Behauptungen, Denkhilfen und Konventionen",
+    "Es sind prüfbare Ideen, die alle die Natur beschreiben sollen",
+    "Es sind Konventionen, die alle unser Verständnis klären sollen"
+   ]
+  },
+  "science-and-hypothesis-002": {
+   "headline": "Ein kurzer Beweis kann unendlich viele Fälle abdecken",
+   "insight": "Die vollständige Induktion ist eine mathematische Methode, um mit einem endlichen Beweis zu beweisen, dass etwas für unendlich viele Fälle gilt. Poincaré erläutert, wie sie funktioniert: Beweise die Aussage für einen Ausgangsfall und zeige dann, dass sie, wenn sie für einen beliebigen Fall gilt, auch für den nächsten gelten muss.",
+   "takeaway": "Baue eine kurze Reihe aus Dominosteinen, um zu sehen, wie ein erster Anstoß und eine immer gleiche Verbindung eine längere Abfolge auslösen.",
+   "sourceQuote": "Wir sehen also, dass wir uns beim Schluss durch vollständige Induktion auf die Angabe des Untersatzes des ersten Syllogismus und die allgemeine Formel beschränken, welche alle Obersätze als besondere Fälle enthält. Diese endlose Reihe von Syllogismen wird so auf einen Satz von wenigen Zeilen verkürzt.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel I, Über die Natur des mathematischen Schließens, S. 13 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Angenommen, eine Mathematikerin hat gezeigt, dass eine Aussage für die erste positive ganze Zahl stimmt. Sie beweist, dass die Aussage immer dann, wenn sie für eine positive ganze Zahl stimmt, auch für die nächste stimmen muss. Damit gilt die Aussage nach dem Prinzip der vollständigen Induktion für jede positive ganze Zahl. Dieses Verfahren wird oft als einfacher mathematischer Beweis vorgestellt, doch Poincaré hält inne und betrachtet seine philosophische Bedeutung. Der schriftliche Beweis bürgt für unendlich viele Folgerungen, die niemals alle einzeln aufgezählt werden könnten.\n\nNicht jedes Muster eignet sich für diese Methode. Selbst viele passende Beispiele ersetzen nicht den Beweis, dass die Aussage vom jeweiligen Fall auf den nächsten übertragbar ist. Und der Beweis dieses Schrittes allein stellt nicht sicher, dass die Folge einen gültigen Ausgangsfall besitzt. Wer diese beiden Teile auseinanderhält, kann Aufgaben zu Gesetzmäßigkeiten besser lösen. Eine Reihe von Dominosteinen veranschaulicht die Regel, beweist aber keine mathematische Behauptung. Beispiele können Anhaltspunkte dafür geben, was es zu beweisen gilt und wo die Grenzen liegen könnten. Die Stärke des Verfahrens liegt im streng nachgewiesenen Zusammenhang zwischen aufeinanderfolgenden Fällen, nicht in der bloßen Anzahl der untersuchten Fälle.",
+   "bridgePrompt": "Wie kann ein kurzer mathematischer Beweis etwas über unendlich viele Fälle zeigen?",
+   "question": "Was fasst der Schluss durch vollständige Induktion nach Poincaré zusammen?",
+   "options": [
+    "Eine endliche Liste von einzeln bewiesenen Beispielen",
+    "Eine endlose Folge miteinander verknüpfter Schlüsse",
+    "Eine endlose Reihe unverbundener Vermutungen"
+   ]
+  },
+  "science-and-hypothesis-003": {
+   "headline": "Eine Vorhersage ist kein mathematischer Beweis",
+   "insight": "Eine Vorhersage aufgrund von Beobachtungen unterscheidet sich von einem mathematischen Beweis. Poincaré stellt die vollständige Induktion, bei der ein bewiesener Ausgangsfall und ein gültiger allgemeiner Schritt das Ergebnis sichern, den Vorhersagen in der Physik gegenüber. Dort können beobachtete Regelmäßigkeiten nicht für jede künftige Beobachtung bürgen.",
+   "takeaway": "Kennzeichne eine alltägliche Vorhersage, wenn du mit ihr planst, als Erwartung statt als Gewissheit.",
+   "sourceQuote": "Doch es besteht ein wesentlicher Unterschied. Die Induktion in den physikalischen Wissenschaften ist stets unsicher, weil sie sich auf den Glauben an eine allgemeine Ordnung des Universums stützt, eine Ordnung außerhalb von uns. Die mathematische Induktion, das heißt der Beweis durch vollständige Induktion, drängt sich uns dagegen mit Notwendigkeit auf, weil sie nur die Feststellung einer Eigenschaft des Geistes selbst ist.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel I, Über die Natur des mathematischen Schließens, S. 17 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Das Wort Induktion kommt in mathematischen und naturwissenschaftlichen Zusammenhängen vor, bezeichnet aber nicht immer dieselbe logische Operation. Ein gültiger Beweis durch vollständige Induktion zeigt die Aussage zunächst für einen Ausgangsfall. Dann beweist er, dass die Aussage, wenn sie für eine beliebige ganze Zahl gilt, auch für die nächste gilt. Im üblichen mathematischen Rahmen folgt daraus die Aussage für jede natürliche Zahl vom festgelegten Ausgangspunkt an. In den Naturwissenschaften hingegen kann Induktion etwa bedeuten, aus Messungen an einem System auf eine Regelmäßigkeit zu schließen.\n\nDie Messungen können hervorragende Anhaltspunkte dafür liefern, dass sich dieses Muster unter ähnlichen Umständen fortsetzt. Künftige Beobachtungen könnten aber maßgebliche Bedingungen aufdecken, die anfangs nicht gegeben waren. Poincaré hält diesen Unterschied für zentral, wenn man Mathematik und physikalische Forschung verstehen will. Seine Erklärung der vollständigen Induktion spiegelt seine eigene Philosophie der Mathematik wider. Die Unterscheidung ist wichtig, wenn numerische Modelle und Messergebnisse gemeinsam betrachtet werden. Ein mathematischer Satz über ein genau definiertes Modell lässt sich beweisen. Ob das Modell einen realen Vorgang genau beschreibt, muss aber noch durch Belege gestützt werden. Mach den Unterschied zwischen mathematischem Beweis und seiner Anwendung auf die Wirklichkeit deutlich, wenn du eine Schlussfolgerung vorstellst.",
+   "bridgePrompt": "Worin unterscheidet sich ein mathematischer Beweis von einer Vorhersage aufgrund früherer Erfahrungen?",
+   "question": "Wie unterscheidet Poincaré die beiden Arten der Induktion?",
+   "options": [
+    "Beide begründen physikalische Gesetze mit gleicher Sicherheit",
+    "Mathematische und physikalische Induktion erfordern beide Versuche",
+    "Beide Arten der Induktion haben verschiedene Grundlagen"
+   ]
+  },
+  "science-and-hypothesis-004": {
+   "headline": "Vergleiche Beispiele, um eine allgemeine Regel zu finden",
+   "insight": "Eine mathematische Konstruktion ist wertvoller, wenn du sie als Teil einer Gruppe verwandter Konstruktionen betrachtest. Poincaré rät uns, ähnliche Konstruktionen gemeinsam zu untersuchen, um eine gemeinsame Beziehung zu entdecken. Ein Ergebnis, das mehrere Beispiele erklärt, kann uns mehr verraten als die getrennte Untersuchung jedes Beispiels.",
+   "takeaway": "Betrachte mehrere unterschiedlich gefaltete Papierfiguren, um eine Faltmethode zu finden, die bei allen funktioniert.",
+   "sourceQuote": "Eine Konstruktion wird erst interessant, wenn man sie neben andere ähnliche Konstruktionen stellen kann, um Arten derselben Gattung zu bilden. Dazu müssen wir notwendig vom Besonderen zum Allgemeinen zurückkehren und eine oder mehrere Stufen hinaufsteigen. Das analytische Verfahren „durch Konstruktion“ zwingt uns nicht, hinabzusteigen, lässt uns aber auf derselben Stufe.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel I, Über die Natur des mathematischen Schließens, S. 20 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Eine mathematische Konstruktion kann ein bestimmtes Problem lösen, indem sie einfache Objekte neu anordnet, miteinander verbindet oder kombiniert. Sobald wir eine Konstruktion verstehen, können wir fragen, warum sie funktioniert hat und ob anderen Anordnungen derselbe Zusammenhang zugrunde liegt. Poincaré sieht in diesem Übergang zu einem allgemeinen Zusammenhang eine Quelle des mathematischen Fortschritts. Lernende könnten etwa die Größen oder Formen mehrerer Figuren ermitteln, indem sie diese in einfachere Teile zerlegen. Wer die gemeinsamen Beziehungen bei diesen Zerlegungen untersucht, könnte auf ein Ergebnis stoßen, das für eine ganze Klasse von Figuren gilt.\n\nDas heißt nicht, dass jede Sammlung von Beispielen mit oberflächlicher Ähnlichkeit eine Gruppe von mathematisch verwandten Beispielen bildet. Die gemeinsamen Eigenschaften müssen so genau beschrieben sein, dass sie als Grundlage für Schlussfolgerungen dienen können. Die konkreten Konstruktionen bleiben wichtig. An ihnen lässt sich prüfen, ob eine vorgeschlagene allgemeine Regel logisch widerspruchsfrei ist oder ob es ein Gegenbeispiel gibt. Der Wechsel zwischen der allgemeinen Aussage und ihren konkreten Beispielen hilft uns, beides besser zu verstehen. Das Ziel ist eine Erklärung, welche die Beispiele miteinander verbindet, nicht einfach eine längere Liste.",
+   "bridgePrompt": "Wie kann man durch den Vergleich mehrerer Beispiele eine Regel entdecken, die alle erklärt?",
+   "question": "Wie lässt sich nach Poincaré die Bedeutung einer Konstruktion erweitern?",
+   "options": [
+    "Sie mit ähnlichen Konstruktionen vergleichen und eine allgemeine Regel suchen",
+    "Sie mit ähnlichen Konstruktionen vergleichen und ihre Unterschiede festhalten",
+    "Ihre Einzelheiten nur am ursprünglichen Problem messen"
+   ]
+  },
+  "science-and-hypothesis-005": {
+   "headline": "Mathematik untersucht Beziehungen zwischen Dingen",
+   "insight": "Die Mathematik kann einen Zusammenhang untersuchen, ohne wissen zu müssen, woraus die beteiligten Dinge bestehen. Poincaré stellt fest, dass ein Objekt durch ein anderes ersetzt werden kann, ohne die Argumentation zu verändern, solange die entscheidenden Beziehungen dieselben bleiben. So lässt sich ein einziges Ergebnis auf ansonsten sehr verschiedene Situationen anwenden.",
+   "takeaway": "Zeichne mit einfachen Linien die Verbindungen zwischen Verwandten und achte darauf, wie dieselbe Art von Diagramm auch Buslinien darstellen könnte.",
+   "sourceQuote": "Die Mathematiker untersuchen nicht die Gegenstände, sondern die Beziehungen zwischen ihnen; es ist ihnen gleichgültig, ob diese Gegenstände durch andere ersetzt werden, sofern die Beziehungen sich nicht ändern. Der Stoff beschäftigt sie nicht; sie interessieren sich allein für die Form.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel II, Die mathematische Größe und das Experiment, S. 25 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Eine Sammlung von Gegenständen kann nach Beziehungen geordnet werden, die nichts mit Farbe, Material oder Vorgeschichte der Gegenstände zu tun haben. So lassen sich sowohl Städte, die durch Straßen verbunden sind, als auch voneinander abhängige Aufgaben durch Diagramme mit Punkten und Verbindungslinien darstellen. In jedem Fall stehen bestimmte Paare von Objekten in einer festgelegten Beziehung zueinander. Die Mathematik kann diese Verbindungen untersuchen. Sie muss nicht wissen, ob die Punkte im einen Fall Orte und im anderen Tätigkeiten darstellen.\n\nEine solche Abstraktion beschreibt Poincaré. Wer ein Ergebnis auf einen neuen Bereich überträgt, muss aber aufpassen, weil einige Merkmale unterschiedlich sein werden. Auf einer Straße kann man sich in beiden Richtungen bewegen, während eine Aufgabe vielleicht erst nach einer anderen erledigt werden kann, also in einer festgelegten Reihenfolge. Wer diesen Unterschied außer Acht lässt, kann zu anderen Schlussfolgerungen gelangen. Ein gutes Modell behält genau die Eigenschaften bei, die für die gestellte Frage nötig sind. So lassen sich schlüssige Überlegungen auch anderswo nutzen, ohne die untersuchten Beziehungen mit den Gegenständen zu verwechseln, zwischen denen sie bestehen.",
+   "bridgePrompt": "Was ermöglicht es, ein mathematisches Ergebnis auf scheinbar verschiedene Gegenstände anzuwenden?",
+   "question": "Was ist nach Poincaré beim Austausch von Gegenständen entscheidend?",
+   "options": [
+    "Die betreffenden Gegenstände müssen dieselben Namen behalten",
+    "Die betreffenden Beziehungen müssen unverändert bleiben",
+    "Die betreffenden Gegenstände müssen aus ähnlichem Material bestehen"
+   ]
+  },
+  "science-and-hypothesis-006": {
+   "headline": "Nicht unterscheidbar heißt nicht gleich",
+   "insight": "Zwei Dinge können unseren Sinnen gleich erscheinen, obwohl sich ihre tatsächlichen Messwerte unterscheiden. Poincaré beschreibt einen Vergleich, bei dem Versuchspersonen jeweils benachbarte Gewichte nicht unterscheiden konnten, wohl aber das erste vom letzten. Eine Messmethode, die einen kleinen Unterschied nicht erkennt, hat nicht nachgewiesen, dass der Unterschied null ist.",
+   "takeaway": "Prüfe, wie fein deine Küchenwaage anzeigt, bevor du zwei Gewichte als gleich bezeichnest.",
+   "sourceQuote": "Untersuchen wir aber die Versuche, mit denen man dieses Gesetz nachzuweisen suchte, so werden wir zu einer genau entgegengesetzten Schlussfolgerung gelangen. Man hat beispielsweise beobachtet, dass ein Gewicht A von 10 Gramm und ein Gewicht B von 11 Gramm gleiche Empfindungen hervorriefen, dass sich das Gewicht B ebenfalls nicht von einem Gewicht C von 12 Gramm unterscheiden ließ, das Gewicht A aber leicht vom Gewicht C zu unterscheiden war.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel II, Die mathematische Größe und das Experiment, S. 27 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Das Problem entsteht erst, wenn wir eine mit den Sinnen festgestellte Beziehung so behandeln, als wäre sie eine mathematische Gleichheit. Mathematische Gleichheit ist transitiv. Ist die erste Zahl gleich der zweiten und die zweite gleich der dritten, dann ist auch die erste gleich der dritten. Ein Mensch oder ein Messgerät kann den Unterschied zwischen benachbarten Werten übersehen, aber den größeren Unterschied zwischen weiter auseinanderliegenden Werten erkennen. Poincaré sieht darin einen Grund, warum das mathematische Kontinuum nicht einfach mit der unmittelbaren Erfahrung des Messens gleichgesetzt werden kann.\n\nSeine konkrete historische Beschreibung sollte nicht als allgemeingültiger Schwellenwert für die menschliche Wahrnehmung übernommen werden. Der allgemeinere Gedanke betrifft die Frage, was eine Messung nachweisen kann. Eine Waage oder ein Lineal, das bei zwei Proben denselben Wert anzeigt, ist womöglich nicht genau genug, um einen kleinen Unterschied zwischen ihnen sichtbar zu machen. Gib das Ergebnis so an, dass deutlich wird, welche Unterschiede die Messmethode tatsächlich erkennen konnte. So wird eine Aussage über das, was gleich erscheint, nicht mit der Behauptung verwechselt, dass zwei Größen exakt gleich sind.",
+   "bridgePrompt": "Warum können zwei kleine Unterschiede schwer zu erkennen sein, während sie zusammen deutlich auffallen?",
+   "question": "Was veranschaulicht Poincarés Beispiel mit den Gewichten?",
+   "options": [
+    "Sinnlich wahrgenommene Ähnlichkeit beweist bei kleinen Schritten Gleichheit",
+    "Sinnlich wahrgenommene Ähnlichkeit beruht auf dem Vergleich gleicher Gewichte",
+    "Sinnlich empfundene Ähnlichkeit muss nicht exakter Gleichheit folgen"
+   ]
+  },
+  "science-and-hypothesis-007": {
+   "headline": "Neue Symbole klären, was die Sinne verwechseln",
+   "insight": "Mathematische Symbole helfen den Menschen, Unterschiede auszudrücken, die sich mit gewöhnlichen Beschreibungen nicht genau erfassen lassen. Poincaré verbindet die Entwicklung des Begriffs eines mathematischen Kontinuums mit den Widersprüchen in den ungenauen Informationen unserer Sinne. Eine neue Darstellungsweise kann ein Problem lösen, das sich mit der ursprünglichen Beschreibung nicht bewältigen lässt.",
+   "takeaway": "Ergänze eine Liste im Haushalt um eine genauere Bezeichnung, wenn die vorhandenen Kategorien nützliche Unterschiede nicht deutlich machen.",
+   "sourceQuote": "In dem Falle, der uns hier beschäftigt, liegt der Grund in der Vorstellung des physikalischen Kontinuums, die aus den groben Angaben der Sinne gewonnen wird. Aber diese Vorstellung führt zu einer Reihe von Widersprüchen, von denen wir uns einen nach dem anderen befreien müssen. So sind wir gezwungen, uns ein immer komplizierteres System von Symbolen auszudenken.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel II, Die mathematische Größe und das Experiment, S. 33 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Alltägliche Beschreibungen können unter bestimmten Umständen nützlich sein. Schwierigkeiten entstehen, wenn wir von ihnen Unterscheidungen verlangen, welche die ursprünglichen Wörter oder Symbole nicht hinreichend ausdrücken. Poincaré untersucht ein solches Problem beim Verhältnis zwischen mathematischer Größe und physikalischen Beobachtungen. Sinneseindrücke sind nur begrenzt genau. Mathematisches Schließen erfordert Beziehungen, die sich widerspruchsfrei verhalten, wenn wir mit ihnen mathematische Operationen durchführen. Genauere Symbole erlauben es, Unterschiede auszudrücken, die sich mit den ursprünglichen Beschreibungen nicht erfassen ließen.\n\nBei diesem Vorgang geht es nicht einfach darum, beliebige Schreibweisen zu erfinden. Die Symbole werden nützlich, weil sie eine tatsächliche Schwierigkeit lösen. Und ihre Regeln müssen bei der Anwendung widerspruchsfrei zusammenspielen. Eine Aufgabenliste könnte jede Aufgabe als erledigt oder unerledigt einstufen. Später wird klar, dass manche Aufgaben wichtige Zwischenstadien durchlaufen, die sich mit diesen beiden Kategorien nicht darstellen lassen. Mehr Kategorien könnten eine genauere Planung ermöglichen. Solche zusätzlichen Unterscheidungen sind wertvoll, wenn sie ein echtes Problem lösen, statt ein bisher ausreichendes System unnötig zu verkomplizieren.",
+   "bridgePrompt": "Wann lohnt es sich, ein Beschreibungssystem um eine weitere Unterscheidung zu ergänzen?",
+   "question": "Warum schildert Poincaré die Entwicklung komplizierterer Symbole?",
+   "options": [
+    "Um Widersprüche aus den ursprünglichen Sinnesbeschreibungen zu lösen",
+    "Um Sinneseindrücke durch zusammenhanglose mathematische Begriffe zu ersetzen",
+    "Um die ursprünglichen Sinneseindrücke unverändert zu beschreiben"
+   ]
+  },
+  "science-and-hypothesis-008": {
+   "headline": "Wie wählte Poincaré eine Geometrie aus?",
+   "insight": "Erfahrung kann Forschenden helfen, die für eine bestimmte Beschreibung zweckmäßigste Geometrie zu wählen. Poincaré erklärt, dass die Erfahrung die Wahl leitet, uns aber für sich allein keine bestimmte Geometrie aufzwingt. Er betont das Zusammenspiel von Beobachtungen, mathematischen Beschreibungen und Annahmen über die Messgeräte.",
+   "takeaway": "Wähle zwischen zwei Kartenformaten, indem du prüfst, welches die benötigten Entfernungen oder Wege besser zeigt.",
+   "sourceQuote": "Das Experiment leitet uns bei dieser Wahl, ohne sie uns aufzuzwingen. Es sagt uns nicht, welche Geometrie die wahrste, sondern welche die bequemste ist. Man wird bemerken, dass ich zur Beschreibung dieser phantastischen Welten keiner anderen Sprache bedurfte als der gewöhnlichen Geometrie.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel IV, Raum und Geometrie, S. 82 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Eine physikalische Beschreibung kann eine mathematische Geometrie mit zusätzlichen Annahmen darüber verbinden, wie sich Messgeräte, Licht oder materielle Gegenstände verhalten. Poincaré meint, dass man mitunter verschiedene Geometrien beibehalten könnte, sofern man die Beschreibung der zugehörigen physikalischen Erscheinungen anpasst. Beobachtungen könnten daher eine Prüfung der gesamten Darstellung ermöglichen, statt eine Geometrie getrennt von allem anderen auszuwählen. Seine konventionalistische Auffassung entstand vor der allgemeinen Relativitätstheorie. Die moderne Physik entwickelt das Verhältnis zwischen Geometrie und Messung auf eine Weise weiter, die seine Darstellung nicht vollständig erfasst.\n\nDennoch ist seine Frage wertvoll: Was genau stützt die Erfahrung, wenn eine Darstellung von mehreren zusammenhängenden Annahmen abhängt? Stell dir eine Karte vor, die mithilfe eines rechteckigen Rasters Orte auf einer gekrümmten Fläche angibt. Für einen begrenzten Zweck kann sie praktisch sein, ohne alle Entfernungen und Richtungen genau abzubilden. Für einen anderen Zweck könnte eine andere Karte besser geeignet sein. Beurteile die Karte nach ihrer Aufgabe und danach, wie gut sie die dafür entscheidenden Merkmale darstellt. Verlass dich nicht allein darauf, ob ihr Aussehen vertraut ist.",
+   "bridgePrompt": "Wie können Beobachtungen uns bei der Wahl einer nützlichen mathematischen Darstellung helfen?",
+   "question": "Welche Rolle spielt nach Poincaré die Erfahrung bei der Wahl einer Geometrie?",
+   "options": [
+    "Sie zeigt, dass sich alle Geometrien zur Beschreibung eignen",
+    "Sie leitet uns zu einer zweckmäßigen Geometrie für die Beschreibung",
+    "Sie beweist eine Geometrie für sich genommen als einzig wahre"
+   ]
+  },
+  "science-and-hypothesis-009": {
+   "headline": "Die Kreisvermessung prüft mehr als Geometrie",
+   "insight": "Wer einen realen Kreis vermisst, prüft nicht nur die Geometrie. Poincaré weist darauf hin, dass auch die Form des Gegenstands und die Eigenschaften der Messgeräte eine Rolle spielen. Messungen verraten mehr, wenn wir verstehen, inwiefern der tatsächliche Aufbau der idealen mathematischen Form entspricht.",
+   "takeaway": "Miss einen runden Deckel mit einem flexiblen Maßband und notiere alle Unebenheiten, die das Ergebnis beeinflussen könnten.",
+   "sourceQuote": "Man denke sich einen materiellen Kreis, messe seinen Radius und seinen Umfang und sehe, ob das Verhältnis beider Längen gleich π ist. Was haben wir getan? Wir haben einen Versuch über die Eigenschaften des Materials angestellt, aus dem diese Rundung hergestellt wurde und aus dem das von uns verwendete Messgerät besteht.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel V, Erfahrung und Geometrie, S. 83 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Ein mathematischer Kreis ist durch exakte Beziehungen zwischen seinen Punkten bestimmt. Ein materieller Gegenstand ist etwas anderes. Seine Herstellung, Oberfläche und mögliche Veränderungen unter verschiedenen Bedingungen beeinflussen die Messungen, die wir an ihm vornehmen können. Selbst ein hervorragendes Messgerät hat Grenzen. Im zitierten Text findet sich anscheinend auch ein mathematisches Versehen: Der Umfang geteilt durch den Durchmesser beträgt π, während der Umfang geteilt durch den Radius in der gewöhnlichen euklidischen Geometrie 2π ergibt. Poincarés übergeordneter Gedanke bleibt davon unberührt. Die Messung eines materiellen Gegenstands prüft für sich genommen keine abstrakte geometrische Aussage. Wir müssen wissen, wie die Umstände sowohl das Messgerät als auch den untersuchten Gegenstand beeinflussen.\n\nDeshalb sind experimentelle Messungen nicht sinnlos. Verstehen wir die Faktoren, welche die Messungen beeinflussen, werden ihre Ergebnisse aussagekräftiger. Angenommen, wiederholte Messungen an einem Metallring weichen von einem Wert ab, der sich aus seinem vorgesehenen Entwurf ergibt. Die Abweichung kann an seiner Herstellung, der Genauigkeit des Messgeräts oder dem Modell des Gegenstands liegen. Halte die Umstände der Messung fest und untersuche die möglichen Gründe für den Unterschied. So erkennen wir, was das Experiment tatsächlich über den materiellen Gegenstand nachweist.",
+   "bridgePrompt": "Was muss ich beachten, wenn ich die Form eines realen Gegenstands vermesse?",
+   "question": "Was untersucht man nach Poincaré, wenn man einen materiellen Kreis vermisst?",
+   "options": [
+    "Die Eigenschaften idealer Kreise unabhängig von ihrem Material",
+    "Die geometrischen Beziehungen ohne Annahmen über die Materialien",
+    "Die physikalischen Eigenschaften von Objekt und Messgerät"
+   ]
+  },
+  "science-and-hypothesis-010": {
+   "headline": "Was können uns Messgeräte tatsächlich verraten?",
+   "insight": "Die Lage eines Gegenstands und seine Entfernungen zu anderen Gegenständen sind zweierlei. Poincaré betont, dass Messgeräte uns zeigen können, wie die Dinge zueinander liegen, aber nicht, wo sich das ganze System befindet oder in welche Richtung es weist. Zwei Beschreibungen können unterschiedliche Bezugspunkte verwenden und dennoch dieselben messbaren Entfernungen bewahren.",
+   "takeaway": "Beschreibe die Bewegung eines Gegenstands, der sich an einem Bus vorbeibewegt, aus der Sicht eines Fahrgasts und eines Menschen auf dem Gehweg.",
+   "sourceQuote": "Auch die vollkommensten unserer Instrumente werden uns nur Aufschluss über den Zustand der verschiedenen Teile des Universums und deren gegenseitige Abstände geben können. Unser Gesetz der Relativität lässt sich daher folgendermaßen formulieren: Die Ablesungen, die wir zu einem gegebenen Zeitpunkt an unseren Instrumenten vornehmen können, hängen allein von den Ablesungen ab, die wir an denselben Instrumenten zum Ausgangszeitpunkt vornehmen konnten.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel V, Erfahrung und Geometrie, S. 89 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Wenn zwei Menschen die Bewegung eines Gegenstands beschreiben, können sich ihre Zahlenangaben unterscheiden, weil beide ein anderes Bezugssystem verwenden. Ein Beobachter könnte den Gegenstand mit einem fahrenden Fahrzeug vergleichen, ein anderer dagegen mit festen Gegebenheiten am Boden. Beide Beschreibungen können miteinander vereinbar sein, wenn die jeweiligen Bezugssysteme angegeben werden. Poincaré untersucht diese Frage im Maßstab des Universums. Er fragt, was Messgeräte, die sich innerhalb eines Systems befinden, registrieren können.\n\nSeine Behandlung der Frage ist historisch und darf nicht mit der umfassenden Darstellung in der modernen relativistischen Physik verwechselt werden. Sie hebt einen Unterschied hervor: Die Koordinaten, mit denen man eine Beobachtung ausdrückt, sind etwas anderes als Beziehungen, die auch bei einem Koordinatenwechsel von Bedeutung bleiben können. Stell dir zwei Diagramme vor, die gleiche Anordnungen von Gegenständen an unterschiedlichen Stellen der Seite zeigen. Alle Entfernungen zwischen den Gegenständen sind weiterhin gleich. Um eine umstrittene Größe zu verstehen, frag, ob sie vom Bezugssystem eines Beobachters abhängt oder eine Eigenschaft der angegebenen Beziehungen ist.",
+   "bridgePrompt": "Wie können zwei Beobachter eine Bewegung unterschiedlich und trotzdem beide richtig beschreiben?",
+   "question": "Was hebt Poincaré an den Messwerten hervor?",
+   "options": [
+    "Sie zeigen messbare Zustände und gegenseitige Entfernungen",
+    "Sie zeigen eine absolute Position für das gesamte System",
+    "Sie zeigen einzelne Zustände ohne gegenseitige Entfernungen"
+   ]
+  },
+  "science-and-hypothesis-011": {
+   "headline": "Wann sind zwei Zeitspannen gleich lang?",
+   "insight": "Für den Vergleich der Länge zweier Zeitspannen ist ein Maßstab für die Zeitmessung erforderlich. Poincaré meint, die Aussage, zwei Zeitspannen seien gleich, ergebe erst dann Sinn, wenn wir uns darauf verständigen, wie sie zu vergleichen sind. Es geht darum, wie wir mithilfe einer Uhr oder eines anderen Messverfahrens einem solchen Vergleich eine genaue Bedeutung geben.",
+   "takeaway": "Benutze dieselbe Uhr, wenn du die Dauer zweier alltäglicher Wege misst, damit sich die erfassten Zeitspannen vergleichen lassen.",
+   "sourceQuote": "Es gibt keine absolute Zeit. Wenn wir sagen, zwei Zeitspannen seien gleich lang, so hat diese Aussage keinen Sinn und kann erst durch eine Übereinkunft einen Sinn erhalten.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel VI, Die klassische Mechanik, S. 102 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Die Aussage, dass zwei Zeitspannen gleich lang waren, scheint völlig klar. Doch um diesen Vergleich anzustellen, reicht es nicht, Anfang und Ende jeder Zeitspanne zu benennen. Ein Messverfahren muss sie auf einen gemeinsamen Maßstab beziehen, etwa auf den regelmäßigen Gang einer genauen Uhr. Poincaré macht auf die Übereinkünfte aufmerksam, durch die solche Vergleiche einen Sinn erhalten. Poincarés Darstellung entstand vor den späteren Entwicklungen der relativistischen Physik und sollte in diesem historischen Zusammenhang gelesen werden.\n\nDennoch ist seine Betonung der Art und Weise, wie Menschen Messungen durchführen, weiterhin nützlich. Angenommen, Menschen vergleichen an verschiedenen Orten die Zeit, die sie für dieselbe Aufgabe benötigen. Wenn sie ungenaue Uhren verwenden oder Anfang und Ende unterschiedlich definieren, sind die angegebenen Zeiten möglicherweise nicht vergleichbar. Trotzdem könnte jeder von der Richtigkeit seiner Zahlenangabe völlig überzeugt sein. Man braucht eine gemeinsame Methode, eine klare Darstellung aller Unsicherheiten und für die Frage geeignete Messgeräte. Eine genaue Übereinkunft ermöglicht Vergleiche, statt sie willkürlich zu machen.",
+   "bridgePrompt": "Warum brauchen wir eine gemeinsame Methode, um zwei Zeitspannen zu vergleichen?",
+   "question": "Was gibt der Gleichheit zweier Zeitspannen bei Poincaré einen Sinn?",
+   "options": [
+    "Das subjektive Gefühl, dass Zeit verstrichen ist",
+    "Eine Übereinkunft zum Vergleich beider Zeitspannen",
+    "Eine Regel, dass alle beobachteten Zeitspannen gleich sind"
+   ]
+  },
+  "science-and-hypothesis-012": {
+   "headline": "Eine wissenschaftliche Definition sollte das Messverfahren erklären",
+   "insight": "Eine nützliche wissenschaftliche Definition sollte erklären, wie man das messen kann, was sie beschreibt. Poincaré erläutert dies anhand des Begriffs der Kraft. Eine Erörterung darüber, was Kraft an sich ist, sagt Forschenden nicht unbedingt, wie sie entscheiden können, ob zwei Kräfte gleich groß sind.",
+   "takeaway": "Prüfe, was die Effizienzangabe eines Geräts tatsächlich misst, bevor du damit zwei Modelle vergleichst.",
+   "sourceQuote": "Damit eine Definition überhaupt von Nutzen ist, muss sie uns sagen, wie die Kraft zu messen ist; und das genügt vollkommen, denn es ist keineswegs nötig anzugeben, was die Kraft an sich ist oder ob sie Ursache oder Wirkung der Bewegung ist. Wir müssen daher zunächst definieren, was unter der Gleichheit zweier Kräfte zu verstehen ist.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel VI, Die klassische Mechanik, S. 111 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Ein wissenschaftlicher Begriff kann erklärend klingen, obwohl seine Bedeutung zu unbestimmt ist, um bei einer Untersuchung als Orientierung zu dienen. Etwas als Maß für Wirksamkeit zu bezeichnen, lässt beispielsweise offen, welche Beobachtungen diesen Wert bestimmen und wie sich verschiedene Fälle vergleichen lassen. In ähnlicher Weise behandelt Poincaré die Kraft. Er hält zweierlei auseinander: zu sagen, was Kraft wirklich ist, und zu sagen, wie sie sich messen lässt. Letzteres ermöglicht es verschiedenen Forschenden, den Begriff anhand ihrer Beobachtungen zu prüfen und ihre Ergebnisse zu vergleichen.\n\nDie Beschreibung einer Messung sollte die einschlägigen Bedingungen, Instrumente und Einheiten benennen. Sie sollte auch angeben, wann die Methode nützlich ist und wo sie nicht mehr gut funktioniert. Das klärt nicht jede philosophische Frage über den Begriff. Auch gewährleistet es nicht, dass eine einzige Messmethode alle Zwecke erfüllen kann. Verschiedene Methoden könnten verschiedene Seiten eines komplexen Phänomens sichtbar machen. Wenn ein Begriff an ein festgelegtes Verfahren geknüpft wird, wird seine Bedeutung im Experiment deutlicher. Sind Forschende sich uneinig, können sie herausfinden, welche weiteren Beobachtungen bei der Klärung ihrer Meinungsverschiedenheit helfen würden.",
+   "bridgePrompt": "Was macht die Bedeutung eines wissenschaftlichen Begriffs anhand von Beobachtungen überprüfbar?",
+   "question": "Was sollte Poincaré zufolge eine nützliche Definition von Kraft leisten?",
+   "options": [
+    "Beschreiben, wie ein Mensch eine Kraft empfindet",
+    "Das eigentliche Wesen der Kraft erklären",
+    "Ein Verfahren zur Messung von Kraft angeben"
+   ]
+  },
+  "science-and-hypothesis-013": {
+   "headline": "Empfundene Anstrengung ist kein Maß für Kraft",
+   "insight": "Verschiedene Menschen können bei derselben körperlichen Aufgabe unterschiedlich große Anstrengung empfinden. Poincaré erklärt anhand dieses Unterschieds, warum eine unmittelbare Empfindung kein objektives Maß für Kraft liefern kann. Die persönliche Erfahrung ist weiterhin bedeutsam, bestimmt aber nicht den physikalischen Wert, den die Beobachter vergleichen wollen.",
+   "takeaway": "Unterscheide zwischen deinem Eindruck vom Gewicht einer Einkaufstasche und dem angegebenen oder gemessenen Gewicht ihres Inhalts.",
+   "sourceQuote": "Nun ist uns diese unmittelbare Vorstellung der Anstrengung bei der Messung der Kraft von keinem Nutzen. Es ist beispielsweise klar, dass ich beim Heben einer Last von 100 englischen Pfund stärker ermüden werde als ein Mann, der es gewohnt ist, schwere Lasten zu heben.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel VI, Die klassische Mechanik, S. 120 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Eine körperliche Aufgabe kann einem Menschen leichtfallen und einem anderen große Mühe bereiten. Faktoren wie die Vertrautheit mit einer Bewegung beeinflussen, wie die Anstrengung empfunden wird. Berichte über persönliche Erfahrungen sind für bestimmte Zwecke wichtig, bilden aber kein allgemeingültiges Maß für eine mechanische Größe. Poincaré unterscheidet zwischen der Entstehung unserer Vorstellung von Kraft und der Bestimmung ihres Wertes. Das Gefühl eines Widerstands kann erklären helfen, woher die Vorstellung ursprünglich kommt. Es liefert keine verlässliche Maßeinheit.\n\nWelche Art von Beobachtung wichtig ist, hängt von der Frage ab, die wir beantworten wollen. Eine Untersuchung persönlicher Erfahrungen würde zu Recht berücksichtigen, wie die Menschen die Aufgabe empfinden. Eine Untersuchung in der Mechanik benötigt dagegen Instrumente, die physikalische Wechselwirkungen unter vergleichbaren Bedingungen messen. Beide Fragen können berechtigt sein, und keine der Antworten klärt automatisch auch die jeweils andere Frage. Wenn wir trennen, was jemand empfindet und was physikalisch gemessen wird, bewahren wir Informationen, die sonst verwechselt oder übersehen würden.",
+   "bridgePrompt": "Wann sollten wir getrennt von einer physikalischen Messung festhalten, wie sich etwas anfühlt?",
+   "question": "Warum eignet sich persönliche Anstrengung nach Poincaré nicht zur Kraftmessung?",
+   "options": [
+    "Menschen können bei gleicher Last verschiedene Anstrengung empfinden",
+    "Die Anstrengung ändert sich, weil jeder die Kraft der Last verändert",
+    "Menschen empfinden verschieden viel Anstrengung, weil sie verschiedene Einheiten verwenden"
+   ]
+  },
+  "science-and-hypothesis-014": {
+   "headline": "Eine nützliche Kurve muss nicht jeden Messpunkt treffen",
+   "insight": "Messwerte liegen nicht immer genau auf der einfachen Kurve, die ihren Gesamtverlauf am besten darstellt. Poincaré beschreibt, wie ein Physiker eine Kurve nahe bei den erfassten Punkten zeichnet, statt sie durch jeden einzelnen Punkt zu zwingen. Ziel ist es, einen systematischen Zusammenhang zu erfassen, nicht jede gemessene Schwankung.",
+   "takeaway": "Trage den Stromverbrauch deines Haushalts über mehrere Tage in ein Diagramm ein und suche nach einem Muster, ohne jede kleine Änderung als dauerhafte Veränderung zu betrachten.",
+   "sourceQuote": "Die so gezeichnete Kurve wird zwischen den beobachteten Punkten und nahe bei ihnen verlaufen; durch die Punkte selbst wird sie nicht gehen. So beschränken wir uns nicht darauf, unseren Versuch zu verallgemeinern; wir berichtigen ihn; und der Physiker, der auf solche Berichtigungen verzichten und sich wahrhaft mit dem bloßen Versuch begnügen wollte, wäre gezwungen, in der Tat recht sonderbare Gesetze aufzustellen. Einzelne Tatsachen können uns also nicht genügen, und darum muss unsere Wissenschaft geordnet oder, besser noch, verallgemeinert werden.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel IX, Hypothesen in der Physik, S. 159 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Ein Diagramm mit tatsächlichen Messwerten enthält oft Punkte, die nicht genau auf einer einfachen Kurve liegen. Geht man davon aus, dass der zugrunde liegende Vorgang jede erfasste Schwankung wiedergeben muss, kann ein Modell viel komplizierter werden als nötig. Poincaré macht darauf aufmerksam, dass Forschende nach einem allgemeinen Zusammenhang suchen, wenn sie eine Kurve in der Nähe der Messwerte zeichnen. Heute verfügen Wissenschaftler über viele Möglichkeiten, Zusammenhänge abzuschätzen, Annahmen über Messfehler zu prüfen und herauszufinden, wo ein Modell schlecht funktioniert. Die grundlegende Entscheidung bleibt erkennbar.\n\nEin Modell sollte wesentliche Muster berücksichtigen und Unsicherheit eingestehen, ohne zufällige Schwankungen mit einer verlässlichen Regelmäßigkeit zu verwechseln. Eine Abweichung sollte nicht einfach beseitigt werden, weil sie eine bevorzugte Kurve weniger überzeugend erscheinen lässt. Ein unerwartetes Muster kann einen unbeachteten Einfluss oder eine Grenze des Modells aufdecken. Vergleiche verschiedene Darstellungen und prüfe die Abweichungen zwischen Vorhersagen und Messwerten. Prüfe, wie gut jede Darstellung zu weiteren Beobachtungen passt, an die sie nicht angepasst wurde. Bewahre die ursprünglichen Messwerte auf, damit auch andere Erklärungen in Betracht gezogen werden können.",
+   "bridgePrompt": "Warum kann eine Kurve, die einzelne Messwerte verfehlt, das Gesamtmuster besser darstellen?",
+   "question": "Was sagt Poincaré über eine brauchbare an Messwerte angepasste Kurve?",
+   "options": [
+    "Sie sollte jeden einzelnen Messpunkt ohne jede Abweichung genau treffen",
+    "Sie kann nahe bei den Messpunkten statt durch alle verlaufen",
+    "Sie kann aus der allgemeinen Theorie statt aus Messwerten abgeleitet werden"
+   ]
+  },
+  "science-and-hypothesis-015": {
+   "headline": "Nützliche Vorhersagen müssen nicht gewiss sein",
+   "insight": "Eine gut begründete Vorhersage kann nützlich sein, auch wenn wir uns ihrer nicht sicher sind. Poincaré betont, dass sich selbst eine Vorhersage, die auf überzeugenden Belegen beruht, bei der Überprüfung als falsch erweisen könnte. Eine Vorhersage gibt uns etwas Konkretes, mit dem wir arbeiten und das wir überarbeiten können, wenn eine spätere Beobachtung nicht dazu passt.",
+   "takeaway": "Gib als Vorhersage für die Ankunft einer gewöhnlichen Lieferung ein Zeitfenster an und überprüfe deine Erwartung, wenn sie eintrifft.",
+   "sourceQuote": "Wie solide begründet uns eine Voraussage auch erscheinen mag, wir sind nie ganz sicher, dass der Versuch sie nicht als unbegründet erweisen wird, wenn wir sie prüfen. Doch ist die Wahrscheinlichkeit ihrer Richtigkeit oft so groß, dass wir uns in der Praxis damit begnügen können. Es ist weit besser, ohne Gewissheit vorauszusagen, als gar nichts vorausgesagt zu haben.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel IX, Hypothesen in der Physik, S. 160 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Eine Vorhersage lässt uns frühere Beobachtungen und theoretische Erkenntnisse nutzen, um Erwartungen an etwas zu bilden, das noch nicht beobachtet wurde. So kann etwa eine Erklärung, wie sich die Temperatur im Laufe eines Vorgangs verändert, einer Forscherin helfen, das Ergebnis eines späteren Experiments vorauszusehen. Eine Vorhersage ist nützlich, weil sie Aufmerksamkeit lenkt, bei der Planung von Messungen hilft und eine Prüfung der Theorie ermöglicht. Ihr Wert hängt nicht von der logischen Gewissheit ab, dass das Ergebnis genau so ausfallen wird wie erwartet.\n\nPoincaré unterscheidet die starken Belege, die für eine empirische Aussage sprechen, von der Tatsache, dass neue Beobachtungen sie weiterhin widerlegen können. Gib die Bedingungen an, unter denen die Vorhersage gilt, die Genauigkeit, mit der man realistischerweise rechnen kann, und die Arten von Ergebnissen, die nützliche neue Informationen liefern würden. Damit haben Forschende eine klare Möglichkeit zu beurteilen, was geschehen ist. So lässt sich verhindern, dass jemand nachträglich den Maßstab für den Erfolg ändert, sodass jedes Ergebnis scheinbar passt. Wohlbegründete Unsicherheit bedeutet nicht, dass man überhaupt nichts wissen kann.",
+   "bridgePrompt": "Wie kann eine Vorhersage auch dann nützlich sein, wenn ihre Richtigkeit ungewiss ist?",
+   "question": "Welche Haltung vertritt Poincaré zur Unsicherheit bei Vorhersagen?",
+   "options": [
+    "Eine gut begründete Vorhersage braucht keine Überprüfung mehr",
+    "Eine gut begründete Vorhersage muss gewiss sein, um zu nützen",
+    "Eine gut begründete Vorhersage kann trotz Unsicherheit nützen"
+   ]
+  },
+  "science-and-hypothesis-016": {
+   "headline": "Theorie hilft, Tatsachen zu ordnen",
+   "insight": "Experimente erweitern den Bestand an Tatsachen, über die Forschende verfügen, während die mathematische Physik hilft, sie zu ordnen. Poincaré vergleicht beide Aufgaben mit dem Erwerb von Büchern für eine Bibliothek und dem Katalogisieren der Sammlung. Ein guter Katalog erleichtert die Nutzung der Bücher und zeigt außerdem, was in der Bibliothek fehlt.",
+   "takeaway": "Ordne Haushaltsbelege nach ihrem Zweck und prüfe, ob eine fehlende Kategorie es erschwert, deine Ausgaben zu verstehen.",
+   "sourceQuote": "Die Experimentalphysik muss die Einkäufe tätigen, und nur die Experimentalphysik kann die Bibliothek bereichern. Was die mathematische Physik betrifft, so ist es ihre Aufgabe, den Katalog anzulegen. Ist der Katalog gut gemacht, so wird die Bibliothek dadurch um nichts reicher; doch der Leser wird in den Stand gesetzt, ihre Schätze zu nutzen; und indem der Katalog dem Bibliothekar die Lücken seiner Sammlung zeigt, hilft er ihm auch, seine Mittel mit Bedacht zu verwenden, was umso wichtiger ist, als diese Mittel völlig unzureichend sind.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel IX, Hypothesen in der Physik, S. 161 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Eine große Sammlung von Versuchsergebnissen gibt nicht automatisch eine klare Vorstellung davon, wie diese zusammenhängen. Forschende haben vielleicht Messwerte aus vielen verschiedenen Situationen. Sie müssen dennoch herausfinden, welche dieser Messwerte Beispiele derselben Regelmäßigkeit sind oder welche einen bisher vernachlässigten Teil des Problems aufzeigen. In Poincarés Vergleich mit einer Bibliothek dient die mathematische Physik dazu, dieses Material systematisch zu ordnen. Ein guter Katalog ermöglicht es den Lesern, einschlägige Bücher zu finden und miteinander in Beziehung zu bringen. Er zeigt auch den Verantwortlichen für den Ausbau der Sammlung, wo es Lücken gibt.\n\nÄhnlich kann eine klare theoretische Struktur Forschenden helfen, Ergebnisse zu vergleichen, eine fehlende Messung zu erkennen und aufschlussreichere Versuche zu planen. Bei der Entwicklung von Theorien können kreative Einsichten entstehen, die über das Bild des Katalogisierens hinausgehen. Der Wert des Vergleichs liegt darin, zu zeigen, wie beide Tätigkeiten einander ergänzen. Beobachtungen zu gewinnen und sie mithilfe einer Theorie zu ordnen sind verschiedene Aufgaben. Keine ersetzt einfach die andere. Frag dich, welche Untersuchungen dein bisheriges Wissen ermöglicht und welche neuen Informationen es nützlicher machen würden.",
+   "bridgePrompt": "Wie kann die Ordnung des vorhandenen Wissens zeigen, was wir noch lernen müssen?",
+   "question": "Welche Aufgabe hat die mathematische Physik in Poincarés Bibliotheksvergleich?",
+   "options": [
+    "Sie katalogisiert das durch Experimente gewonnene Wissen",
+    "Sie erweitert das Wissen ohne zusätzliche Experimente",
+    "Sie schafft einen Ersatz für die bestehende Sammlung"
+   ]
+  },
+  "science-and-hypothesis-017": {
+   "headline": "Einfache Mittelwerte können komplexe Einzelheiten verbergen",
+   "insight": "Das gemeinsame Verhalten vieler Dinge kann ein einfaches Muster zeigen, obwohl sich jedes einzelne auf komplizierte Weise verhält. Poincaré veranschaulicht anhand der kinetischen Gastheorie, wie die komplexe Bewegung der Moleküle mit einem verhältnismäßig einfachen Gesetz für das Gas als Ganzes vereinbar ist.",
+   "takeaway": "Prüfe die einzelnen Preise, die einem Durchschnittswert für Lebensmittelkosten zugrunde liegen, bevor du entscheidest, ob jeder Einkauf teurer geworden ist.",
+   "sourceQuote": "In der kinetischen Gastheorie betrachtet man Moleküle von ungeheurer Geschwindigkeit, deren durch unablässige Stöße veränderte Bahnen die bizarrsten Formen annehmen und die sich ihren Weg in allen Richtungen durch den Raum bahnen. Das beobachtbare Ergebnis ist das einfache Gesetz von Mariotte. Jeder einzelne Vorgang war kompliziert.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel IX, Hypothesen in der Physik, S. 164 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Ein Durchschnitt kann ein regelmäßiges Muster erkennen lassen, selbst wenn die einzelnen Werte, aus denen er sich ergibt, sehr unterschiedlich sind. Das ist besonders auffallend, wenn der Durchschnitt beständig genug für Vorhersagen ist, während einzelne Beobachtungen schwer vorherzusehen bleiben. Poincaré veranschaulicht den Unterschied anhand der kinetischen Beschreibung von Gasen. Die Bewegungen einzelner Moleküle sind komplex, ihr gemeinsames Verhalten kann dagegen einem einfacheren Gesetz folgen. Seine konkrete Beschreibung stammt aus dem frühen 20. Jahrhundert, doch die Unterscheidung zwischen individuellem Verhalten und Gesamtmustern bleibt nützlich.\n\nEin Haushalt könnte feststellen, dass seine monatlichen Ausgaben sich im Monatsdurchschnitt in einem vertrauten Rahmen bewegen, obwohl einzelne Kosten sehr unterschiedlich ausfallen. Der Durchschnitt hilft, das Gesamtbudget zu verstehen. Ein Blick auf die einzelnen Kosten hilft, ungewöhnliche Bedürfnisse zu erkennen oder zu verstehen, warum für einen bestimmten Zweck mehr oder weniger Geld zur Verfügung steht. Keine der beiden Beschreibungen muss verworfen werden, bloß weil sie auf einer anderen Ebene ansetzt. Ermittle, wie der Gesamtwert mit den einzelnen Beobachtungen zusammenhängt. Frag, welche Muster jede Beschreibung aufzeigt und wann die vereinfachte Darstellung nicht mehr ausreicht.",
+   "bridgePrompt": "Was kann ein Durchschnitt über die einzelnen Dinge verbergen, die er beschreibt?",
+   "question": "Was veranschaulicht Poincaré mithilfe der kinetischen Gastheorie?",
+   "options": [
+    "Jedes Molekül verhält sich nach demselben Gesetz wie das Gas im Ganzen",
+    "Komplexes Einzelverhalten ist mit einem einfachen Gesamtgesetz vereinbar",
+    "Komplexe Einzelbewegungen verhindern ein Gesetz für das Gas im Ganzen"
+   ]
+  },
+  "science-and-hypothesis-018": {
+   "headline": "Eine gescheiterte Hypothese kann die Wissenschaft weiterbringen",
+   "insight": "Ein Versuch, der eine Hypothese widerlegt, ist nicht unbedingt ein Misserfolg der Wissenschaft. Poincaré betont den Nutzen, den auch eine falsche Hypothese haben kann. Eine klare Vorhersage sagt den Forschenden, was sie zu erwarten haben. Beobachten sie etwas anderes, haben sie dadurch eine neue Frage: Warum ist das Ergebnis anders ausgefallen?",
+   "takeaway": "Schreib auf, was dich überrascht hat, als ein Rezept zu einem anderen Ergebnis führte als erwartet.",
+   "sourceQuote": "War die auf diese Weise verworfene Hypothese unfruchtbar? Keineswegs. Man kann sogar sagen, dass sie mehr Dienste geleistet hat als eine wahre Hypothese.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel IX, Hypothesen in der Physik, S. 168 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Eine Beobachtung ist nur gemessen an dem unerwartet, was wir zuvor erwartet haben. Poincaré erklärt, dass eine verworfene Hypothese einer Abweichung Bedeutung geben kann. Ohne die Hypothese hätten die Menschen das Ergebnis vielleicht kaum wahrgenommen. Angenommen, eine Forscherin sagt voraus, dass die von einem Gerät abgegebene Menge proportional zu der ihm zugeführten Menge wachsen werde. Verlässliche Beobachtungen können zeigen, dass sich dieses Verhältnis bei bestimmten Werten ändert. Dann stellt sich für Forschende konkret die Frage, welche Bedingungen für die Abweichung verantwortlich sind.\n\nEine bessere Erklärung könnte eine bisher nicht erkannte Wirkung berücksichtigen. Das bedeutet nicht, dass jede gescheiterte Hypothese besonders wertvoll ist oder dass eine schlechte Planung einem gut begründeten Vorschlag vorzuziehen sei. Die Hypothese muss so klar sein, dass sich daraus sinnvolle Erwartungen ableiten lassen. Die Beobachtungen müssen sorgfältig geprüft werden, bevor man Schlüsse zieht. Halte die ursprüngliche Vorhersage und die Messwerte fest. Prüfe mögliche Fehler und entwickle anschließend eine bessere Erklärung, wo sich die bisherige als unzureichend erweist.",
+   "bridgePrompt": "Wie kann eine gescheiterte Vorhersage uns eine neue Forschungsfrage eröffnen?",
+   "question": "Worin sieht Poincaré den Wert einer verworfenen Hypothese?",
+   "options": [
+    "Sie kann die ursprüngliche Vorhersage indirekt bestätigen",
+    "Sie kann zeigen helfen, dass das durchgeführte Experiment unnötig war",
+    "Sie kann eine Forschungsfrage aufwerfen, die zu Entdeckungen führt"
+   ]
+  },
+  "science-and-hypothesis-019": {
+   "headline": "Zu viele Annahmen erschweren die Fehlersuche",
+   "insight": "Wer mehrere Annahmen auf einmal prüft, kann schwerer erkennen, warum eine Vorhersage gescheitert ist. Poincaré fragt, wie ein Experiment, das einer auf vielen Hypothesen beruhenden Theorie widerspricht, uns zeigen kann, welche Annahme wir überarbeiten müssen. Die Schwierigkeit besteht darin, auseinanderzuhalten, was jede Annahme zum Gesamtergebnis beigetragen hat.",
+   "takeaway": "Wähle für den nächsten Versuch eine einzelne Änderung an einem Rezept aus, wenn mehrere veränderte Zutaten zusammen zu einem unerwarteten Ergebnis geführt haben.",
+   "sourceQuote": "Beachten wir ferner, dass es wichtig ist, die Hypothesen nicht ins Unendliche zu vermehren. Stellen wir eine auf mehreren Hypothesen beruhende Theorie auf und verwirft der Versuch sie, welche der Voraussetzungen muss dann abgeändert werden? Das lässt sich unmöglich sagen.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel IX, Hypothesen in der Physik, S. 169 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Stell dir ein Experiment vor, das erklären soll, warum sich der Messwert eines Instruments ändert. Eine Forscherin kann Annahmen über das Gerät, die Umgebung, den gemessenen Gegenstand und den theoretischen Zusammenhang zwischen ihnen treffen. Weicht das Ergebnis vom erwarteten Wert ab, bedeutet das nicht unbedingt, dass eine bestimmte Annahme unzutreffend war. Mehrere Möglichkeiten bleiben offen, darunter auch ein Problem mit mehreren Bestandteilen. Poincaré warnt vor einer Vermehrung der Hypothesen, durch die unklar wird, was sich mithilfe experimenteller Belege feststellen lässt.\n\nForschende können ergänzende Beobachtungen anstellen, die helfen, konkurrierende Erklärungen zu unterscheiden. Sie könnten einen bekannten Bezugsfall zum Vergleich heranziehen, das Instrument separat untersuchen oder eine einzelne bedeutsame Veränderung betrachten, während die übrigen relevanten Bedingungen gleich bleiben. Manche Systeme erfordern Methoden, die wechselwirkende Faktoren berücksichtigen, statt sie als völlig unabhängig zu behandeln. Wichtig ist, Informationen über die alternativen Erklärungen zu sammeln und alle verbleibenden Unsicherheiten anzugeben. Ein einziges günstiges Ergebnis kann nicht automatisch zeigen, dass jede Annahme, aus der es abgeleitet wurde, für sich genommen richtig ist.",
+   "bridgePrompt": "Wie kann eine Prüfung helfen, mehrere mögliche Erklärungen voneinander zu unterscheiden?",
+   "question": "Welche Schwierigkeit sieht Poincaré bei mehreren Hypothesen?",
+   "options": [
+    "Ein misslungener Test zeigt nicht unbedingt, welche Annahme zu ändern ist",
+    "Eine falsche Vorhersage zeigt, dass alle Annahmen geändert werden müssen",
+    "Eine falsche Vorhersage zeigt, welche Annahme den größten Beitrag geleistet hat"
+   ]
+  },
+  "science-and-hypothesis-020": {
+   "headline": "Kann die Gegenwart erklären, was als Nächstes passiert?",
+   "insight": "Der gegenwärtige Zustand einer Sache kann Informationen über ihre Vergangenheit enthalten. Poincaré beschreibt eine Methode, Veränderungen zu untersuchen, indem jeder Augenblick mit dem vorhergehenden verbunden wird. Die Methode ist besonders wirksam, wenn die Beschreibung des gegenwärtigen Zustands alles enthält, was für das weitere Geschehen wichtig ist.",
+   "takeaway": "Prüfe, ob zwei scheinbar ähnliche Pflanzen in letzter Zeit dieselbe Pflege erhalten haben, bevor du erwartest, dass sie gleich wachsen.",
+   "sourceQuote": "Zunächst hinsichtlich der Zeit. Statt die fortschreitende Entwicklung eines Phänomens in ihrer Gesamtheit zu erfassen, suchen wir einfach jeden Augenblick mit dem unmittelbar vorhergehenden zu verbinden. Wir nehmen an, dass der gegenwärtige Zustand der Welt allein von der unmittelbaren Vergangenheit abhängt, ohne sozusagen von der Erinnerung an eine weiter zurückliegende Vergangenheit unmittelbar beeinflusst zu werden.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel IX, Hypothesen in der Physik, S. 171 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Ein Modell für Veränderungen verzichtet oft auf die ganze Vorgeschichte eines Systems. Stattdessen fasst es das Wesentliche in einer Beschreibung des gegenwärtigen Zustands zusammen. Poincaré erklärt, wie diese Annahme Forschenden hilft, Gleichungen für den Zusammenhang aufeinanderfolgender Zeitpunkte aufzustellen, statt die ganze Entwicklung auf einmal zu beschreiben. Dieses Vorgehen verringert die Menge an Informationen über die Vergangenheit, die nötig ist, um das weitere Geschehen zu untersuchen. Es hängt aber davon ab, wie vollständig der gegenwärtige Zustand beschrieben ist.\n\nBleiben wichtige Auswirkungen früherer Bedingungen unerfasst, können sich gegenwärtig scheinbar gleiche Situationen unterschiedlich entwickeln. Das Modell eines Materials könnte beispielsweise unzureichend sein, wenn es Veränderungen im Inneren des Materials auslässt, die durch frühere Temperaturen hervorgerufen wurden. Ein Forscher kann darauf reagieren, indem er einschlägige neue Messergebnisse in die Beschreibung des gegenwärtigen Zustands einbezieht. Oder er kann ein Modell wählen, das die Wirkungen früherer Bedingungen direkt berücksichtigt. Die Lehre daraus ist nicht, dass die Vorgeschichte stets keine Rolle spielt. Was zum gegenwärtigen Zustand zählt, ist beim Erstellen eines Modells selbst eine wichtige Entscheidung.",
+   "bridgePrompt": "Wann verrät uns eine Beschreibung der Gegenwart genug über das, was als Nächstes geschieht?",
+   "question": "Welche vereinfachende Annahme beschreibt Poincaré?",
+   "options": [
+    "Jeder Augenblick hängt direkt von seiner gesamten Vorgeschichte ab",
+    "Jeder Augenblick hängt direkt vom Zustand unmittelbar davor ab",
+    "Jeder Augenblick kann sich unabhängig vom vorigen Zustand entwickeln"
+   ]
+  },
+  "science-and-hypothesis-021": {
+   "headline": "Verschiedene Theorien können dieselben Beziehungen beschreiben",
+   "insight": "Unterschiedliche Vorstellungen können manche derselben zutreffenden Beziehungen zum Ausdruck bringen. Poincaré meint, dass scheinbar widersprüchliche Bilder der Vorgänge durchaus mit denselben Beobachtungen übereinstimmen können. Ein Vergleich ihrer beobachtbaren Folgen hilft zu unterscheiden, ob wir uns über die Darstellung oder über deren Vorhersagen uneinig sind.",
+   "takeaway": "Vergleiche zwei verschiedene Diagramme desselben Systems und prüfe, ob sie sich tatsächlich darin widersprechen, was geschieht.",
+   "sourceQuote": "Im Falle eines Widerspruchs müsste wenigstens eine von ihnen als falsch gelten. Doch dies gilt nicht mehr, wenn wir in ihnen nur das suchen, was gesucht werden sollte. Es ist durchaus möglich, dass beide wahre Beziehungen ausdrücken und die Widersprüche nur in den Bildern liegen, die wir uns von der Wirklichkeit gemacht haben.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel X, Die Theorien der modernen Physik, S. 181 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Wissenschaftler nutzen oft Bilder und Analogien, um abstrakte Beziehungen zu deuten. Verschiedene Bilder können dasselbe mathematische Verhalten für unterschiedliche Zwecke leichter verständlich machen. Poincaré fordert uns auf, die beobachtbaren oder mathematischen Beziehungen, die eine Theorie beschreibt, von den Bildern zu unterscheiden, mit denen wir uns die Vorgänge vorstellen. Diese Unterscheidung kann es erleichtern, scheinbar widersprüchliche Erklärungen zu untersuchen. Stell dir zwei Bilder von Wasser vor, das sich durch miteinander verbundene Kanäle bewegt.\n\nDas eine betont, wie viel Wasser durch einzelne Durchgänge fließt, während sich das andere auf die in das System hinein- und aus ihm herausfließenden Mengen konzentriert. Die Bilder gliedern die Darstellung unterschiedlich und stimmen doch bei bestimmten Messergebnissen überein. Wo ihre Vorhersagen unter denselben Bedingungen wirklich voneinander abweichen, bleibt eine weitere Untersuchung nötig. Poincarés Vorschlag erlaubt es nicht, tatsächlich widersprüchliche Behauptungen über Beobachtungen hinzunehmen. Er gibt uns einen Grund, die Darstellungen überall dort zu vergleichen, wo wir Belege haben oder die mathematischen Zusammenhänge überprüfen können. Ein ungelöster Unterschied in der Deutung kann mit Übereinstimmung bei einigen wichtigen Beobachtungen einhergehen.",
+   "bridgePrompt": "Wie können verschiedene Erklärungen bei den Ergebnissen übereinstimmen und sie doch durch unterschiedliche Bilder darstellen?",
+   "question": "Wann können widersprüchliche theoretische Bilder Poincaré zufolge dennoch nützlich sein?",
+   "options": [
+    "Wenn sie dieselben Bilder mit verschiedenen Zahlen beschreiben",
+    "Wenn sie sich nicht mit den einschlägigen Beobachtungen vergleichen lassen",
+    "Wenn sie trotz verschiedener Bilder wahre Beziehungen ausdrücken"
+   ]
+  },
+  "science-and-hypothesis-022": {
+   "headline": "Prüfe die Annahmen hinter den Wahrscheinlichkeiten",
+   "insight": "Eine Wahrscheinlichkeitsrechnung kann richtig sein, selbst wenn sie auf ungeeigneten Annahmen beruht. Poincaré meint, richtig zu rechnen sei das eine und nachzuweisen, dass die Ausgangsregel zur wirklichen Situation passt, das andere. Wie die möglichen Ergebnisse gezählt werden, ist ebenso wichtig wie die anschließende Rechnung.",
+   "takeaway": "Prüfe bei einer Verlosung, bei der zuerst eine Gruppe und dann ein Name gezogen wird, ob jeder Name trotzdem die gleiche Gewinnchance hat.",
+   "sourceQuote": "Stellen wir an den Anfang jeder Aufgabe eine ausdrückliche Übereinkunft, schön und gut! Wir haben dann nur die Regeln der Arithmetik und Algebra anzuwenden und führen unsere Rechnung zu Ende, worauf unser Ergebnis nicht in Zweifel gezogen werden kann. Wollen wir aber dieses Ergebnis auch nur im geringsten Maße anwenden, so müssen wir beweisen, dass unsere Übereinkunft berechtigt ist, und wir werden uns gerade der Schwierigkeit gegenübersehen, die wir vermieden zu haben glaubten.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel XI, Die Wahrscheinlichkeitsrechnung, S. 206 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Viele Einführungsaufgaben zur Wahrscheinlichkeit geben eine Reihe von Möglichkeiten vor und legen fest, wie wahrscheinlich sie sind. Unter diesen Bedingungen kann die Rechnung eine völlig richtige Antwort ergeben. Probleme entstehen, wenn man ein mathematisches Modell auf eine reale Situation überträgt, ohne nachzuweisen, dass ihre Annahmen angemessen sind. Poincaré betrachtet verschiedene Übereinkünfte zur Beschreibung der möglichen Fälle, die zunächst alle vernünftig erscheinen.\n\nAngenommen, jeder Eintrag auf einer Liste hat die gleiche Chance, ausgewählt zu werden. Das kann andere Wahrscheinlichkeiten ergeben als bei einem Verfahren, das zuerst mit gleicher Wahrscheinlichkeit eine Kategorie auswählt und dann einen Eintrag aus dieser Kategorie. Sind die Kategorien verschieden groß, spielt der Unterschied eine Rolle. Keine der Rechnungen ist an sich falsch, sofern sie den Vorgang darstellt, den sie zu beschreiben behauptet. Der Grund, eine Rechnung der anderen vorzuziehen, liegt im tatsächlichen Auswahlverfahren, nicht darin, wie einfach die Rechnung ist. Eine klare Aussage über Wahrscheinlichkeiten benennt die möglichen Ergebnisse, ihr Zustandekommen und alle verbleibenden Unsicherheiten über das Modell.",
+   "bridgePrompt": "Was macht eine mathematisch korrekte Wahrscheinlichkeit auf eine Frage aus der Wirklichkeit anwendbar?",
+   "question": "Was sagt Poincaré zur Anwendung von Wahrscheinlichkeitsrechnungen?",
+   "options": [
+    "Richtiges Rechnen zeigt nicht, ob die gewählte Übereinkunft gilt",
+    "Richtiges Rechnen zeigt, welche Übereinkunft berechtigt ist",
+    "Richtiges Rechnen macht eine Prüfung der Annahmen überflüssig"
+   ]
+  },
+  "science-and-hypothesis-023": {
+   "headline": "Scheinbar benachbarte Sterne können weit auseinanderliegen",
+   "insight": "Zwei Sterne können am Himmel nahe beieinander erscheinen, weil man sie von der Erde aus in fast derselben Richtung sieht. Poincaré fragt, ob diese sichtbare Nähe auf wirklicher Nähe oder lediglich auf unserem Blickwinkel beruht. Ein auf einer Fläche erscheinendes Muster kann Unterschiede in der Entfernung verbergen.",
+   "takeaway": "Betrachte ein Foto, auf dem zwei Gegenstände nahe beieinander erscheinen, und suche einen Anhaltspunkt dafür, wie weit sie tatsächlich voneinander entfernt waren.",
+   "sourceQuote": "Zwei Sterne liegen zum Beispiel auf der Himmelskugel sehr nahe beieinander. Ist diese scheinbare Nähe bloß eine Folge des Zufalls? Liegen diese Sterne, obgleich fast auf derselben Sehlinie, in sehr unterschiedlicher Entfernung von der Erde und daher tatsächlich sehr weit voneinander entfernt? Oder entspricht die scheinbare einer wirklichen Nähe?",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel XI, Die Wahrscheinlichkeitsrechnung, S. 226 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Zwei Gegenstände, die in einer zweidimensionalen Ansicht nebeneinander erscheinen, müssen im dreidimensionalen Raum nicht nahe beieinander liegen. Poincaré verdeutlicht das mit Sternen, die am Himmel dicht beieinander zu stehen scheinen. Der Winkel zwischen den Richtungen zu beiden Sternen, von der Erde aus gesehen, liefert nützliche Informationen über ihre Richtungen vom Beobachter aus. Er verrät uns nicht, wie weit die Sterne selbst voneinander entfernt sind. Dazu brauchen wir zusätzliche Beobachtungen und Modelle, die Informationen über ihre Entfernungen liefern.\n\nSein Beispiel gehört zu einer größeren Klasse von Problemen, bei denen der Beobachter eine Wirkung kennt und zwischen ihren möglichen Ursachen unterscheiden will. Fotografien, Diagramme und andere Darstellungen können Dimensionen oder Einzelheiten verlieren, wenn sie komplexe Phänomene in leichter zugängliche Formen übertragen. Das bedeutet nicht, dass ihre Informationen zwangsläufig irreführend sind. Die Schwierigkeit entsteht, wenn ihr Inhalt zum Nachweis einer Beziehung verwendet wird, die sie aus sich heraus nicht zeigen können. Geh von dem aus, was die Beobachtung unmittelbar nachweist. Bestimme dann mögliche Erklärungen des Sichtbaren und suche nach weiteren Informationen, anhand derer sie sich unterscheiden lassen.",
+   "bridgePrompt": "Warum können Dinge, die dicht beieinander zu liegen scheinen, tatsächlich weit voneinander entfernt sein?",
+   "question": "Worüber ist sich Poincaré bei zwei scheinbar benachbarten Sternen unsicher?",
+   "options": [
+    "Ob die Sterne selbst fest an der Himmelskugel stehen",
+    "Ob sie wirklich nahe beieinander sind oder nur so erscheinen",
+    "Ob scheinbare Nähe bedeutet, dass die Sterne gleich hell sind"
+   ]
+  },
+  "science-and-hypothesis-024": {
+   "headline": "Wiederholte Messungen korrigieren kein fehlerhaftes Lineal",
+   "insight": "Mehr Messungen korrigieren kein Lineal, dessen Skaleneinteilung falsch ist. Poincaré unterscheidet Fehler, die Ergebnisse in stets gleicher Weise verschieben, von zufälligen Schwankungen zwischen Messwerten. Wiederholte Messungen können die Auswirkungen einiger zufälliger Fehler mindern, doch um die Genauigkeit eines Maßstabs zu prüfen, ist ein anderer Schritt nötig.",
+   "takeaway": "Prüfe, ob zwei Maßbänder bei einer Länge übereinstimmen, bevor du die Messung mit nur einem von ihnen wiederholst.",
+   "sourceQuote": "Doch ist es zunächst nötig, an die klassische Unterscheidung zwischen systematischen und zufälligen Fehlern zu erinnern. Ist der Meterstab, mit dem wir eine Länge messen, zu lang, so wird die erhaltene Zahl zu klein sein, und es nützt nichts, mehrmals zu messen – das ist ein systematischer Fehler. Messen wir mit einem genauen Meterstab, so können wir uns irren und die Länge bald zu groß, bald zu klein angeben, und nehmen wir den Mittelwert einer großen Zahl von Messungen, so wird der Fehler tendenziell kleiner werden.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel XI, Die Wahrscheinlichkeitsrechnung, S. 231 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Eine Sammlung eng übereinstimmender Zahlen kann überzeugend erscheinen, obwohl allen Messungen dasselbe Problem zugrunde liegt. Poincaré verdeutlicht dies mit einem zu langen Metermaß. Es liefert Zahlen, die die tatsächliche Länge stets unterschätzen, gleichgültig, wie oft die Messung wiederholt wird. Bei zufälligen Abweichungen wirkt sich die Wiederholung anders aus. Unter geeigneten Voraussetzungen können sich Abweichungen oberhalb und unterhalb des zugrunde liegenden Werts zum Teil aufheben, wenn man die Schätzwerte mittelt. Das Prinzip gilt nicht für jede Art von Fehler. Manche Fehler treten gemeinsam auf oder führen eher zu einer Abweichung in eine bestimmte Richtung.\n\nVerlässliche Messungen brauchen daher verschiedene Vorkehrungen. Prüfe die Kalibrierung des Instruments mit einem geeigneten Vergleichsmaß, beachte die Umstände der Messung und untersuche, wie die beobachteten Werte schwanken. Die Übereinstimmung der Beobachtungen sagt uns etwas über ihre Wiederholbarkeit. Eine Prüfung anhand eines Maßstabs oder eines unabhängigen Geräts klärt, ob die Ergebnisse durchweg zu hoch oder zu niedrig sind. Eine genaue Schätzung muss beiden Fragen Rechnung tragen. Die Angabe weiterer Ziffern gleicht die Unsicherheit nicht aus, die ein ungeprüfter Messmaßstab verursacht.",
+   "bridgePrompt": "Welche Messfehler lassen sich nicht dadurch verringern, dass man einfach öfter misst?",
+   "question": "Was lässt sich in Poincarés Beispiel nicht durch wiederholte Messungen beseitigen?",
+   "options": [
+    "Ein zufälliger Fehler durch ein kleines Versehen beim Ablesen",
+    "Eine durch Zufall verursachte Schwankung jeder einzelnen Messung",
+    "Ein systematischer Fehler durch einen fehlerhaften Messmaßstab"
+   ]
+  },
+  "science-and-hypothesis-025": {
+   "headline": "Auch Näherungsgesetze lassen sich miteinander verbinden",
+   "insight": "Eine Regel, die unter bestimmten Umständen eine gute Näherung liefert, kann weiterhin eine Untersuchung wert sein. Poincaré erklärt, dass die Gesetze der Optik als erste Näherungen nützlich bleiben. Eine Theorie, welche diese Gesetze miteinander verbindet, kann helfen, ihre Gemeinsamkeiten zu verstehen, ohne zu behaupten, dass sie in jeder Situation exakt gelten.",
+   "takeaway": "Prüfe die Grenzen einer ungefähren Messregel, die du beim Kochen oder Handwerken verwendest, bevor du dich auf sie verlässt.",
+   "sourceQuote": "Aber gegenwärtig behalten die Gesetze der Optik und die Gleichungen, die sie in die Sprache der Analysis übersetzen, ihre Gültigkeit – wenigstens als erste Näherung. Es wird daher stets von Nutzen sein, eine Theorie zu untersuchen, welche diese Gleichungen miteinander in Beziehung setzt.",
+   "sourceCitation": "Wissenschaft und Hypothese, Kapitel XII, Optik und Elektrizität, S. 236 (englische Übersetzung von W. J. Greenstreet, 1905; Project Gutenberg #37157)",
+   "deepDive": "Viele mathematische Beziehungen, mit denen physikalische Phänomene beschrieben werden, sind Vereinfachungen. Wie gut sie funktionieren, hängt von den Bedingungen ab, unter denen sie verwendet werden, und davon, wie genau das Ergebnis sein muss. Indem Poincaré die optischen Gleichungen als erste Näherungen verteidigt, unterscheidet er ihre bleibende Nützlichkeit von der Vollständigkeit einer ganzen physikalischen Theorie. Eine umfassendere Erklärung könnte Einzelheiten verändern oder Beobachtungen berücksichtigen, die früheren Forschern nicht zur Verfügung standen. Die ältere Näherung kann in einem engeren Anwendungsbereich noch immer gut funktionieren.\n\nEin vereinfachtes Modell eines gewöhnlichen Gegenstands könnte vollkommen ausreichen, um abzuschätzen, wie er sich im Allgemeinen verhalten wird. Größere Genauigkeit könnte zusätzliche Messungen oder Faktoren erfordern. Es kommt darauf an, festzustellen, wo die einfachere Beziehung gut funktioniert, statt sie für allgemein richtig oder völlig nutzlos zu erklären. Eine Theorie, die bewährte Näherungsbeziehungen miteinander verknüpft, kann ihre Gemeinsamkeiten aufdecken. Sie kann auch auf Bedingungen aufmerksam machen, unter denen Verbesserungen nötig sind. Die wissenschaftliche Verfeinerung baut auf dem auf, was weiterhin gut belegt ist, und erlaubt es zugleich, Beschreibungen zu ändern, sobald bessere Belege verfügbar werden.",
+   "bridgePrompt": "Wann bleibt eine näherungsweise geltende wissenschaftliche Beziehung nützlich?",
+   "question": "Warum hält Poincaré eine Theorie der Optik für untersuchenswert?",
+   "options": [
+    "Sie kann Gesetze verknüpfen, die als erste Näherungen brauchbar sind",
+    "Sie kann Näherungsgesetze unter allen Umständen exakt gültig machen",
+    "Sie kann zeigen, welche Gesetze keine weiteren Beobachtungen erfordern"
+   ]
+  }
+ }
+}

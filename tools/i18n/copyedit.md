@@ -54,3 +54,12 @@ Read every "deepDive" with particular care: that is where most of the clumsy sen
   command, "évidence" for proof, "réaliser" for notice, "assumer" for suppose, "éventuellement" for in the end, "discuter" for quarrel,
   "le travail nomme" and other nouns that act, participles hung at the start of a sentence, "Dans le livre 2, XV" for "Au livre II, chapitre XV".
   A sourceCitation keeps the English edition's title and may add the French one; correct only its French words.
+- **de**: du to the reader, lower-case; „ “ outside, ‚ ‘ inside; – with spaces; new spelling. Watch for: strings of nouns in -ung, -keit, -heit
+  where a verb says it ("die Betrachtung der Anliegen anderer Beteiligter"); stacked genitives; "jemand … jemand anderes" for people who
+  could simply be "ein Nachbar", "eine Kollegin", "man"; "kann/könnte" piled up; "eine Person, die" for "wer"; office words ("erfolgen",
+  "bezüglich", "aufweisen", "stellt … dar", "bewältigen", "Maßnahme"); "das/dies" as a vague subject; a verb that arrives too late in a long
+  sentence; nouns that act ("das Kapitel argumentiert"). False friends: "eventuell" for in the end, "realisieren" for notice, "sensibel" for
+  sensible, "Evidenz" for evidence, "konsequent" for consequently, "Kontrolle" for control over something, "Autoritäten" for officials,
+  "Passage" for a walkway, "Sympathie" for pity, "Humanität" for mankind, "in 1848", "macht Sinn", "am Ende des Tages", "einmal mehr". Commas
+  (before zu-clauses and dass), case after prepositions, strong verbs, separable verbs whose second half got lost. Takeaways in the du imperative.
+  Masculine "er" for "someone" is fine, but women in the passage stay women ("Freundin", "Schülerinnen").
