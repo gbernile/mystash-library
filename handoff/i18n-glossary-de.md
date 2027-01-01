@@ -437,3 +437,8 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | life-florence-nightingale | Das Leben von Florence Nightingale | Edward Tyas Cook | settled |
 | letters-from-egypt | Briefe aus Ägypten | Lucie Duff Gordon | settled |
 | australian-in-china | Ein Australier in China | George Ernest Morrison | settled |
+
+| economic-consequences-peace | Die wirtschaftlichen Folgen des Friedensvertrages | John Maynard Keynes | settled |
+| short-history-world-wells | Die Geschichte unserer Welt | H. G. Wells | settled |
+| time-machine | Die Zeitmaschine | H. G. Wells | settled |
+| crime-and-punishment | Schuld und Sühne | Fjodor Dostojewski | settled |
