@@ -255,7 +255,7 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | story-african-farm | Geschichte einer afrikanischen Farm | Olive Schreiner | settled |
 | north-and-south | Norden und Süden | Elizabeth Gaskell | settled |
 | south | Mit der Endurance ins ewige Eis | Ernest Shackleton | settled |
-| bliss-other-stories | Seligkeit | Katherine Mansfield | check |
+| bliss-other-stories | Glück und andere Erzählungen | Katherine Mansfield | settled |
 | anne-green-gables | Anne auf Green Gables | Lucy Maud Montgomery | settled |
 | great-expectations | Große Erwartungen | Charles Dickens | settled |
 | little-women | Betty und ihre Schwestern | Louisa May Alcott | settled |
