@@ -136,7 +136,7 @@
    "question": "Qu’illustre l’exemple du jardinier ?",
    "options": [
     "Le revenu d’une personne doit être compté comme une seule sorte de rémunération",
-    "On peut distinguer le revenu foncier d’une personne de son travail",
+    "Le revenu d’une personne vient d’ordinaire d’un seul type de travail",
     "Le revenu d’une personne peut mêler salaire, profit et rente"
    ]
   },
@@ -166,7 +166,7 @@
    "question": "Pourquoi Smith dit-il que les travailleurs et les employeurs ont des intérêts différents ?",
    "options": [
     "Ils peuvent vouloir mesurer la production de manières différentes",
-    "Ils peuvent souhaiter des conditions de rémunération différentes",
+    "Les uns veulent des salaires plus élevés, les autres plus bas",
     "Ils dépendent de sources différentes de main-d’œuvre"
    ]
   },
@@ -195,9 +195,9 @@
    "bridgePrompt": "Pourquoi deux emplois qui exigent des compétences semblables pourraient-ils offrir des salaires différents ?",
    "question": "Quel facteur Smith identifie-t-il comme pertinent pour les écarts de salaires entre métiers ?",
    "options": [
-    "Les conditions de travail et l’attrait que l’on prête au métier",
-    "L’expérience requise pour trouver le travail en question",
-    "Le nombre de personnes rémunérées pour le travail"
+    "Le caractère agréable ou pénible du travail",
+    "Le temps qu’il faut pour trouver le travail",
+    "Le nombre de personnes payées pour le travail"
    ]
   },
   "wealth-of-nations-014": {
@@ -217,13 +217,13 @@
   },
   "wealth-of-nations-015": {
    "headline": "La hausse des prix agricoles peut accroître la rente",
-   "insight": "Lorsque les prix des récoltes augmentent sans nécessiter davantage de travail, affirme Smith, la part des propriétaires fonciers peut augmenter. Dans son analyse, le remplacement nécessaire du capital et le profit ordinaire absorbent une part plus réduite, laissant une plus grande part au propriétaire. Il s’agit de répartition, et pas seulement de production.",
+   "insight": "Lorsque les prix des produits agricoles augmentent sans nécessiter davantage de travail, affirme Smith, la part des propriétaires fonciers peut augmenter. Dans son analyse, le remplacement nécessaire du capital et le profit ordinaire absorbent une part plus réduite, laissant une plus grande part au propriétaire. Il s’agit de répartition, et pas seulement de production.",
    "takeaway": "Demande qui reçoit le surplus d’argent quand un projet collectif vend quelque chose plus cher que prévu.",
    "sourceQuote": "Ce produit, après l’augmentation de son prix réel, ne requiert pas davantage de travail pour être recueilli qu’auparavant. Une proportion moindre de ce produit suffira donc à reconstituer, avec le profit ordinaire, le capital qui emploie ce travail. Une proportion plus grande doit par conséquent revenir au propriétaire foncier.",
    "sourceCitation": "La Richesse des nations, livre I, chapitre XI, conclusion (1776 ; Standard Ebooks)",
    "deepDive": "La conclusion de la longue analyse que Smith consacre à la rente foncière relie les améliorations et les variations des prix agricoles à la façon dont les gens se partagent les revenus. Dans l’exemple cité, recueillir la même quantité de produits ne demande pas davantage de travail, même si leur prix réel augmente. Dans les conditions supposées, le montant nécessaire pour couvrir le rendement ordinaire du capital représente une proportion moindre des recettes. Smith en conclut qu’une plus grande part de la valeur peut revenir au propriétaire foncier. Les détails reflètent sa théorie classique de la rente et ne peuvent être pris simplement pour un résultat automatique sur chaque marché foncier.\n\nLes rentes contemporaines dépendent notamment des contrats, des modes de faire-valoir, des contraintes de l’offre, de la productivité, de la réglementation et du pouvoir de négociation. Une hausse de prix peut aussi s’accompagner d’une augmentation des coûts ou de variations de la production, que l’exemple suppose inchangés. La distinction porte sur la valeur créée et la manière dont se la partagent les participants qui ont des droits différents sur elle. Comparer les parts des revenus, et pas seulement la recette totale, peut éclairer pourquoi des groupes différents ressentent différemment la même évolution économique.",
    "bridgePrompt": "Qui peut y gagner lorsque le prix d’un produit existant augmente ?",
-   "question": "Que se passe-t-il dans l’exemple de Smith si le prix réel des produits augmente sans exiger plus de travail ?",
+   "question": "Que se passe-t-il dans l’exemple de Smith si le prix des produits augmente, mais que les obtenir n’exige pas plus de travail ?",
    "options": [
     "La part des travailleurs peut augmenter le plus",
     "Le remplacement du capital peut coûter davantage",
@@ -240,9 +240,9 @@
    "bridgePrompt": "Quelles ressources continuent de créer de la valeur tout en restant en usage ?",
    "question": "Qu’est-ce qui caractérise le capital fixe chez Smith ?",
    "options": [
-    "Il peut produire un revenu sans changer de propriétaire pendant son usage",
-    "Il ne produit un revenu que lorsque sa production achevée est vendue",
-    "Il produit un revenu en étant échangé contre d’autres biens productifs"
+    "Il rapporte pendant que son propriétaire le garde",
+    "Il ne rapporte que lorsqu’il est vendu",
+    "Il rapporte lorsqu’il est prêté à d’autres"
    ]
   },
   "wealth-of-nations-017": {
@@ -285,9 +285,9 @@
    "bridgePrompt": "En quoi ce que nous gardons pour plus tard diffère-t-il de ce que nous produisons aujourd’hui ?",
    "question": "Quelle distinction est au cœur de ce passage ?",
    "options": [
-    "L’activité productive fournit les ressources, tandis que l’épargne accroît le capital accumulé",
-    "L’activité productive utilise le capital, tandis que l’épargne détermine combien elle produit",
-    "L’activité productive accroît le capital, tandis que l’épargne modifie le prix des biens"
+    "Le travail produit des biens, tandis que l’épargne fait croître le capital",
+    "Le travail consomme le capital, tandis que l’épargne maintient les prix bas",
+    "Le travail fait croître le capital, tandis que l’épargne le freine"
    ]
   },
   "wealth-of-nations-020": {
@@ -360,9 +360,9 @@
    "bridgePrompt": "Qu’est-ce que les gens pourraient fabriquer d’autre s’ils n’avaient pas besoin de produire eux-mêmes un bien particulier ?",
    "question": "Quelle est l’idée principale de Smith à propos d’une marchandise importée moins chère ?",
    "options": [
-    "Des ressources pourraient être réservées à la fabrication du produit importé",
-    "Des ressources pourraient servir à réduire le prix des produits existants",
-    "Des ressources pourraient produire d’autres biens que l’on peut échanger"
+    "Mieux vaut apprendre à la fabriquer chez soi pour moins cher",
+    "Mieux vaut la taxer jusqu’à ce que les prix soient égaux",
+    "Mieux vaut l’acheter et fabriquer autre chose"
    ]
   },
   "wealth-of-nations-025": {
@@ -448,11 +448,11 @@
    "sourceCitation": "La Richesse des nations, livre V, chapitre II, partie II (1776 ; Standard Ebooks)",
    "deepDive": "La première des quatre maximes fiscales de Smith concerne la capacité relative des gens à contribuer à l’entretien du gouvernement. Il établit une analogie avec des copropriétaires qui participent aux frais de gestion d’un domaine commun en proportion de leurs intérêts dans celui-ci. L’importance qu’il accorde au revenu dont on jouit sous la protection publique fonde son analyse de l’impôt sur la relation entre les ressources privées et les institutions communes. Celle-ci ne fournit pas un ensemble complet de taux, d’exonérations ou de catégories fiscales modernes. Elle laisse également ouverte la question de savoir comment mesurer la capacité de payer.\n\nLes approches contemporaines peuvent évaluer le revenu, le patrimoine, la consommation, les avantages reçus ou d’autres aspects pertinents, et les systèmes diffèrent dans la manière d’employer ces mesures. Les analystes distinguent aussi la personne légalement redevable d’un impôt de celles qui en supportent en définitive les effets économiques. Smith lui-même examine comment des impôts peuvent se répercuter d’une source de revenus à une autre. Lire cette maxime en même temps que ses autres critères de certitude, de commodité et d’économie dans la perception montre qu’il évalue l’impôt selon plusieurs dimensions. Le passage offre un cadre historique pour s’interroger sur la répartition des dépenses publiques.",
    "bridgePrompt": "Quelles conceptions différentes de l’équité peuvent guider la manière de partager les coûts communs ?",
-   "question": "Comment Smith décrit-il sa première maxime fiscale ?",
+   "question": "Que dit la première maxime fiscale de Smith ?",
    "options": [
-    "Les contributions doivent correspondre au coût des services dont chacun profite",
-    "Les contributions doivent être égales pour les gens exerçant le même métier",
-    "Les contributions doivent être liées au revenu dont on jouit sous la protection de l’État"
+    "Chacun doit payer pour les services qu’il utilise",
+    "Les gens du même métier doivent payer autant",
+    "Chacun doit payer en proportion de ses revenus"
    ]
   }
  }
