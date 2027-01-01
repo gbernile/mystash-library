@@ -136,7 +136,7 @@
    "question": "Che cosa illustra l’esempio dell’ortolano?",
    "options": [
     "Il reddito di una persona va contato come un solo tipo di guadagno",
-    "Il reddito che una persona trae dalla terra è separabile dal suo lavoro",
+    "Il reddito di una persona viene di solito da un solo tipo di lavoro",
     "Il reddito di una persona può unire salario, profitto e rendita"
    ]
   },
@@ -166,7 +166,7 @@
    "question": "Perché Smith dice che lavoratori e datori di lavoro hanno interessi diversi?",
    "options": [
     "Lavoratori e datori cercano modi diversi di misurare la produzione",
-    "Lavoratori e datori possono cercare condizioni di paga diverse",
+    "I lavoratori vogliono paghe più alte, i datori paghe più basse",
     "Lavoratori e datori dipendono da fonti di lavoro diverse"
    ]
   },
@@ -195,9 +195,9 @@
    "bridgePrompt": "Perché due lavori che richiedono capacità simili possono essere pagati diversamente?",
    "question": "Quale fattore indica Smith tra quelli che spiegano le differenze di salario tra i mestieri?",
    "options": [
-    "Le condizioni del lavoro e quanto appare attraente",
-    "La quantità di esperienza richiesta per trovare il lavoro",
-    "Il numero di persone pagate per svolgere quel lavoro"
+    "Quanto è piacevole o sgradevole il lavoro",
+    "Quanto tempo ci vuole per trovare il lavoro",
+    "Quante persone sono pagate per il lavoro"
    ]
   },
   "wealth-of-nations-014": {
@@ -216,14 +216,14 @@
    ]
   },
   "wealth-of-nations-015": {
-   "headline": "Se i raccolti rincarano, i proprietari possono guadagnarci",
-   "insight": "Quando il prezzo dei raccolti sale senza che serva più lavoro, Smith sostiene che i proprietari terrieri possono ottenere una quota maggiore. Nel suo ragionamento, il necessario reintegro del capitale e il profitto ordinario assorbono una quota più piccola, lasciandone una più grande al proprietario. Si tratta di distribuzione, non solo di produzione.",
+   "headline": "Se i prodotti agricoli rincarano, i proprietari possono guadagnarci",
+   "insight": "Quando il prezzo dei prodotti agricoli sale senza che serva più lavoro, Smith sostiene che i proprietari terrieri possono ottenere una quota maggiore. Nel suo ragionamento, il necessario reintegro del capitale e il profitto ordinario assorbono una quota più piccola, lasciandone una più grande al proprietario. Si tratta di distribuzione, non solo di produzione.",
    "takeaway": "Chiedi chi riceve il denaro in più quando un progetto comune vende qualcosa a più del previsto.",
    "sourceQuote": "Quel prodotto, dopo l’aumento del suo prezzo reale, non richiede per essere raccolto più lavoro di prima. Una sua proporzione minore basterà, perciò, a reintegrare, con il profitto ordinario, il capitale che impiega quel lavoro. Una proporzione maggiore di esso deve, di conseguenza, appartenere al proprietario.",
    "sourceCitation": "La ricchezza delle nazioni, Libro I, capitolo XI, conclusione (1776; Standard Ebooks)",
    "deepDive": "La conclusione del lungo discorso di Smith sulla rendita della terra collega le migliorie e le variazioni dei prezzi agricoli al modo in cui le persone si dividono il reddito. Nell’esempio citato, ottenere la stessa quantità di prodotto non richiede lavoro in più, anche se il suo prezzo reale sale. Nelle condizioni ipotizzate, quanto serve a coprire il rendimento ordinario del capitale assorbe una parte più piccola del ricavato. Smith conclude che al proprietario può andare una parte maggiore del valore. I particolari riflettono la sua teoria classica della rendita e non si possono considerare un esito automatico per ogni mercato della terra.\n\nOggi gli affitti dipendono, tra l’altro, da contratti, forme di conduzione, limiti dell’offerta, produttività, regole e potere di contrattazione. Un aumento dei prezzi può anche accompagnarsi a costi più alti o a variazioni della produzione, circostanze che l’esempio tiene da parte. La distinzione è tra il valore creato e il modo in cui se lo dividono persone con diritti diversi. Confrontare le quote di reddito, e non soltanto il ricavo totale, può chiarire perché gruppi diversi vivono in modo diverso lo stesso sviluppo economico.",
    "bridgePrompt": "Chi può guadagnarci quando sale il prezzo di un prodotto che esiste già?",
-   "question": "Che cosa succede nell’esempio di Smith se il prezzo reale del prodotto sale senza richiedere più lavoro?",
+   "question": "Che cosa succede nell’esempio di Smith se il prezzo del prodotto sale, ma per ottenerlo serve lo stesso lavoro di prima?",
    "options": [
     "La quota dei lavoratori può aumentare più di tutte",
     "Reintegrare il capitale può costare di più",
@@ -240,9 +240,9 @@
    "bridgePrompt": "Quali risorse continuano a creare valore mentre restano in uso?",
    "question": "Che cosa caratterizza il capitale fisso di Smith?",
    "options": [
-    "Può rendere senza cambiare proprietario mentre è in uso",
-    "Rende soltanto quando viene venduto il prodotto finito",
-    "Rende quando viene scambiato con altri beni produttivi"
+    "Rende mentre resta in mano al proprietario",
+    "Rende soltanto quando viene venduto",
+    "Rende quando viene prestato ad altri"
    ]
   },
   "wealth-of-nations-017": {
@@ -285,9 +285,9 @@
    "bridgePrompt": "In che cosa ciò che teniamo per dopo è diverso da ciò che produciamo oggi?",
    "question": "Quale distinzione è al centro di questo passo?",
    "options": [
-    "L’operosità fornisce risorse, il risparmio accresce il capitale accumulato",
-    "L’operosità usa il capitale, il risparmio decide quanto essa produce",
-    "L’operosità accresce il capitale, il risparmio cambia il prezzo dei beni"
+    "Il lavoro produce beni, il risparmio fa crescere il capitale",
+    "Il lavoro consuma il capitale, il risparmio tiene bassi i prezzi",
+    "Il lavoro fa crescere il capitale, il risparmio lo frena"
    ]
   },
   "wealth-of-nations-020": {
@@ -360,9 +360,9 @@
    "bridgePrompt": "Che altro si potrebbe produrre se non si dovesse fare da sé un certo bene?",
    "question": "Qual è il punto principale di Smith su una merce importata più a buon mercato?",
    "options": [
-    "Le risorse si potrebbero riservare a produrre l’articolo importato",
-    "Le risorse si potrebbero usare per abbassare il prezzo dei prodotti esistenti",
-    "Le risorse potrebbero produrre altri beni da dare in cambio"
+    "Conviene imparare a produrla in patria a meno",
+    "Conviene tassarla finché i prezzi sono uguali",
+    "Conviene comprarla e produrre qualcos’altro"
    ]
   },
   "wealth-of-nations-025": {
@@ -448,11 +448,11 @@
    "sourceCitation": "La ricchezza delle nazioni, Libro V, capitolo II, parte II (1776; Standard Ebooks)",
    "deepDive": "La prima delle quattro massime fiscali di Smith riguarda la diversa capacità delle persone di contribuire al sostegno del governo. Propone un’analogia con i comproprietari di una tenuta comune, che pagano la sua gestione in proporzione alle loro quote. L’accento sul reddito goduto sotto la protezione pubblica fonda il discorso sulle imposte nel rapporto tra risorse private e istituzioni comuni. Non offre un quadro completo di aliquote, esenzioni o categorie moderne. Lascia anche aperto come si debba misurare la capacità di pagare.\n\nGli approcci di oggi possono considerare il reddito, il patrimonio, i consumi, i benefici ricevuti o altri elementi, e sistemi diversi usano queste misure in modi diversi. Gli studiosi distinguono inoltre chi è tenuto per legge a pagare un’imposta da chi alla fine ne sopporta gli effetti economici. Lo stesso Smith considera come le imposte possano trasferirsi da una fonte di reddito all’altra. Leggere la massima insieme agli altri suoi criteri di certezza, comodità e riscossione economica mostra che egli valuta la tassazione sotto più aspetti. Il passo offre un quadro storico per chiedersi come si distribuiscono i costi pubblici.",
    "bridgePrompt": "Quali diverse idee di equità possono guidare la divisione delle spese comuni?",
-   "question": "Come descrive Smith la prima massima della tassazione?",
+   "question": "Che cosa dice la prima massima di Smith sulle tasse?",
    "options": [
-    "I contributi devono dipendere dal costo dei servizi che ciascuno usa",
-    "I contributi devono essere uguali tra chi fa lo stesso mestiere",
-    "I contributi devono dipendere dal reddito goduto con la tutela dello Stato"
+    "Ognuno deve pagare per i servizi che usa",
+    "Chi fa lo stesso mestiere deve pagare lo stesso",
+    "Ognuno deve pagare in proporzione al suo reddito"
    ]
   }
  }
