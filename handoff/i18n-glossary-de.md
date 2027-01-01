@@ -428,3 +428,5 @@ Do not stop to ask. `check-de.py` compares each deck's title and author with thi
 | history-negro-race-america | Geschichte der Schwarzen in Amerika von 1619 bis 1880 | George Washington Williams | settled |
 
 | south-american-republics | Die südamerikanischen Republiken | Thomas Cleland Dawson | settled |
+
+| emancipation-south-america | Die Befreiung Südamerikas | Bartolomé Mitre | settled |
